@@ -1,0 +1,12 @@
+{
+  "id": "task1",
+  "chapterId": "ch_7",
+  "title": "Psycholinguistic Analysis of Eye-Tracking Fixations during Garden-Path Sentence Parsing",
+  "description": "Analyze millisecond eye fixation durations, first-pass regressions, and pupil dilation patterns to evaluate modular vs. constraint-based syntactic parsing models.",
+  "estimatedMinutes": 12,
+  "problemStatement": "An eye-tracking psycholinguistics laboratory measures reading dynamics across 80 participants reading ambiguous garden-path sentences versus unambiguous controls:\n\n* **Sentence A (Garden-Path)**: *\"While the athlete trained the dog barked loudly outside the gymnasium.\"*\n* **Sentence B (Disambiguated Control)**: *\"While the athlete trained, the dog barked loudly outside the gymnasium.\"*\n\n### Eye-Tracking Fixation Telemetry at Disambiguation Region (\"barked\"):\n* *Sentence A*: Mean first-pass fixation duration = 485 ms; Regressive saccades to *\"dog\"* and *\"trained\"* = 68%.\n* *Sentence B*: Mean first-pass fixation duration = 245 ms; Regressive saccades = 7%.\n\n### Your Psycholinguistic Analysis:\n1. **Parsing Heuristic Identification**: Apply Lyn Frazier's *Late Closure* heuristic to explain why readers initially attach *\"the dog\"* as the direct object of *\"trained\"* in Sentence A.\n2. **Theoretical Model Comparison**: Contrast how Frazier's modular two-stage Garden-Path model accounts for the regressive saccade spike compared to MacDonald's interactive Constraint-Based model.\n3. **Visual World Paradigm Modification**: How would providing an initial visual scene containing an athlete jogging alongside a barking dog alter reading fixations on Sentence A (Tanenhaus et al., 1995)?",
+  "hints": [
+    "Hint 1: Late closure causes the parser to attach incoming noun phrases to the currently active subordinate clause, falsely assuming the athlete trained the dog.",
+    "Hint 2: Constraint-based models predict that real-world visual referents can instantly disambiguate syntactic parse trees before regressive breakdown occurs."
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_1",
+  "title": "Mental Chronometry & The Information Processing Approach",
+  "description": "Master Donders' subtraction method, Sternberg's memory search paradigm, and how reaction times allow scientists to quantify unseen mental operations.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Cognitive Paradigms",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Measuring the Unseen: Donders' Subtraction Method \u23f1\ufe0f",
+      "content": "# The Birth of Mental Chronometry\n\nHow can cognitive scientists measure invisible mental processes? In 1868, Dutch physiologist **Franciscus Cornelis Donders** pioneered **mental chronometry**\u2014using reaction time (RT) to measure the duration of distinct cognitive stages.\n\n### Donders' Three Experimental Paradigms:\n1. **Simple Reaction Time (A-Reaction)**: A single light flashes; the subject presses a button as quickly as possible. This requires only *sensory detection* and *motor execution*.\n2. **Choice Reaction Time (B-Reaction)**: A red or green light flashes; the subject presses the left key for red and the right key for green. This requires sensory detection, *stimulus discrimination*, *response selection*, and motor execution.\n3. **Discrimination Reaction Time (Go/No-Go / C-Reaction)**: A red or green light flashes; the subject presses the button ONLY if red appears. This requires sensory detection, *stimulus discrimination*, and motor execution (no choice between alternative buttons).\n\n| Donders Task | Processing Stages Involved | Subtraction Logic |\n| :--- | :--- | :--- |\n| **Task A (Simple RT)** | Detection + Motor Execution | Baseline RT (e.g., 200 ms) |\n| **Task C (Go/No-Go)** | Detection + Discrimination + Motor Execution | Task C - Task A = **Discrimination Time** (e.g., 260 - 200 = 60 ms) |\n| **Task B (Choice RT)** | Detection + Discrimination + Selection + Motor Execution | Task B - Task C = **Response Selection Time** (e.g., 340 - 260 = 80 ms) |"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: Donders' Subtraction Method \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "If a participant takes 210 ms for Simple RT (Task A) and 285 ms for a Go/No-Go Discrimination task (Task C), how long did stimulus discrimination take according to Donders' subtraction logic?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "495 ms",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "75 ms",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "285 ms",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "142.5 ms",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Subtracting Simple RT (210 ms) from Go/No-Go RT (285 ms) isolates the duration of the discrimination stage: 285 - 210 = 75 ms.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Sternberg's Memory Search Paradigm \ud83d\udd0d",
+      "content": "## How Does the Mind Scan Short-Term Memory?\n\nIn 1966, Saul Sternberg presented subjects with a short memory set of digits (e.g., `3, 9, 5, 2`) and then flashed a single probe digit (e.g., `5`). Subjects responded \"YES\" or \"NO\" whether the probe was present.\n\n### Three Theoretical Search Models:\n* **Parallel Search**: All items in memory are compared simultaneously. Reaction time should remain flat regardless of whether the set size is 1 or 6 items.\n* **Serial Self-Terminating Search**: The mind scans one item at a time and stops as soon as a match is found. \"YES\" responses should be twice as fast on average as \"NO\" responses, creating diverging slopes.\n* **Serial Exhaustive Search**: The mind scans one item at a time through the entire set before executing the decision. \"YES\" and \"NO\" responses should yield identical upward slopes.\n\n### The Surprising Discovery:\nSternberg discovered that reaction times increased linearly at roughly **38 milliseconds per additional item**, and the slopes for \"YES\" and \"NO\" responses were **strictly parallel**. Human short-term memory search is **serial exhaustive**!"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Sternberg Search \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "What empirical finding in Sternberg's memory search task proved that scanning was exhaustive rather than self-terminating?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Reaction times were identical for set sizes of 1 and 6",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "YES and NO responses showed identical linear slopes as memory set size increased",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "YES responses were twice as fast as NO responses across all set sizes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Participants failed to remember lists greater than 3 items",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "In a serial self-terminating search, YES responses have half the slope of NO responses. In Sternberg's data, the slopes were identical and parallel, proving the search scans every item exhaustively before deciding.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Mental Chronometry in UX \ud83d\ude80",
+      "content": "## Subtraction Logic in Modern Human-Computer Interaction\n\nWhen designing user interfaces, Hick-Hyman Law and Donders' subtraction method govern user efficiency:\n* Each additional choice branch in a menu introduces a decision-selection latency penalty.\n* Keeping choices minimal directly removes cognitive processing stages, minimizing user cognitive friction and reaction time."
+    }
+  ]
+}

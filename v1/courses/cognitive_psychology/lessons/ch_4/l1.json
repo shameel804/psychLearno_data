@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_4",
+  "title": "Architecture of Long-Term Memory: Explicit & Implicit Systems",
+  "description": "Deconstruct declarative episodic and semantic memory versus non-declarative procedural systems through the legendary case of Patient H.M.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Memory Taxonomy",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Taxonomy of Long-Term Memory \ud83d\udcda",
+      "content": "# The Multiple Memory Systems of the Human Brain\n\nLong-term memory (LTM) is not a monolithic warehouse. Canadian cognitive psychologist **Endel Tulving** and Larry Squire partitioned LTM into two major branches:\n\n### 1. Explicit (Declarative) Memory (Conscious Recollection):\n* **Episodic Memory**: Memory for personally experienced events bound in a specific time and spatial context (e.g., \"What did you eat for breakfast this morning?\"). Tulving termed this **mental time travel** or **autonoetic consciousness**.\n* **Semantic Memory**: Decontextualized general world knowledge, facts, concepts, and vocabulary (e.g., \"Paris is the capital of France\"). Associated with **noetic consciousness**.\n\n### 2. Implicit (Non-Declarative) Memory (Expressed through Performance):\n* **Procedural Memory**: Motor and cognitive skills, habits (e.g., riding a bicycle, swimming). Relies on the **striatum / basal ganglia** and **cerebellum**.\n* **Priming**: Enhanced identification or processing of a stimulus following prior exposure (e.g., completing `CH_ _K` as `CHUNK` after reading a memory paper).\n* **Classical Conditioning**: Emotional (amygdala) and skeletal (cerebellum) conditioned reflexes.\n\n| Memory System | Conscious Awareness | Brain Substrates | Typical Evaluation Task |\n| :--- | :--- | :--- | :--- |\n| **Episodic** | Explicit (Autonoetic) | Medial temporal lobe, Hippocampus, Prefrontal cortex | Free recall, cued recognition of personal events |\n| **Semantic** | Explicit (Noetic) | Anterior temporal lobes, Neocortex | Vocabulary tests, category generation |\n| **Procedural** | Implicit (Anoetic) | Basal ganglia (striatum), Cerebellum, Motor cortex | Mirror-tracing task, rotary pursuit |\n| **Priming** | Implicit (Anoetic) | Visual / auditory association neocortex | Word-stem completion, perceptual identification |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Episodic vs. Semantic Memory \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Remembering the specific classroom, teacher, and feelings you experienced during your high school graduation is an example of:",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Semantic memory",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Episodic memory (autonoetic consciousness)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Classical conditioning",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Visuospatial sensory echo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Episodic memory involves mental time travel to personally experienced autobiographical events situated within a specific temporal and spatial context.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Patient H.M. & The Biological Dissociation \ud83e\udde0",
+      "content": "## The Landmark Case of Henry Molaison (Patient H.M.)\n\nIn 1953, 27-year-old Henry Molaison underwent bilateral medial temporal lobe resection to alleviate intractable epilepsy. Neurosurgeon William Scoville excised the hippocampus, parahippocampal gyrus, and amygdala bilaterally.\n\n### The Clinical Profile:\n* **Intact Working Memory**: H.M. had normal digit span and could hold a conversation effortlessly.\n* **Intact Remote Memories**: Childhood memories and facts acquired before the surgery remained largely preserved.\n* **Severe Anterograde Amnesia**: Complete inability to form new long-term declarative memories. He never learned the name of Dr. Brenda Milner, despite working with her for decades!\n\n### The Breakthrough Discovery: Intact Procedural Learning\nMilner tested H.M. on the **Mirror-Tracing Task**\u2014tracing a star outline while viewing only its reflection in a mirror. Over three days, H.M.'s tracing errors dropped dramatically from 30 errors to zero! Yet each morning, he swore he had never seen the apparatus in his life. This provided the definitive double dissociation proving that explicit declarative memory and implicit procedural memory rely on anatomically distinct brain systems!"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Patient H.M. \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "What did Patient H.M.'s dramatic improvement on the mirror-tracing task demonstrate to cognitive neuroscience?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The hippocampus is the sole repository of procedural motor skills",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Procedural motor learning can occur completely independent of conscious explicit episodic memory and the hippocampus",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Human memory consists of only a single monolithic storage system",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Mirror tracing relies purely on the occipital primary visual cortex",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "H.M. mastered the motor skill without any conscious recollection of ever practicing it, demonstrating that procedural skill acquisition does not require the medial temporal lobe/hippocampus.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Amnesia Terminology \ud83d\ude80",
+      "content": "## Retrograde vs. Anterograde Amnesia\n\n* **Anterograde Amnesia**: Inability to encode or store NEW memories formed AFTER brain trauma (e.g., Patient H.M. or Clive Wearing).\n* **Retrograde Amnesia**: Loss of memories acquired BEFORE the traumatic event (often following Ribot's Law: recent memories are lost, while remote childhood memories are spared)."
+    }
+  ]
+}

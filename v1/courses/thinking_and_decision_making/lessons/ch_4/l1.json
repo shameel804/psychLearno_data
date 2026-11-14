@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_4",
+  "title": "The Availability Heuristic & The Salience Trap",
+  "description": "Explore how the cognitive ease of mental retrieval distorts frequency estimates, risk assessment, and probability judgments through media amplification.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Availability Dynamics",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "If You Can Think of It, It Must Be Common 🌪️",
+      "content": "# The Availability Heuristic\n\nIn 1973, **Amos Tversky and Daniel Kahneman** published a seminal paper introducing the **Availability Heuristic**: the cognitive shortcut where people assess the frequency, probability, or likelihood of an event based on **how easily concrete examples come to mind**.\n\n### The Letter 'R' Experiment (Tversky & Kahneman, 1973)\nParticipants were asked: *'Does the letter R appear more commonly as the first letter of an English word (e.g., Road) or as the third letter (e.g., caRt)?'*\n* Over **70% of participants** insisted that words starting with R are far more frequent.\n* **The Objective Reality**: In the English language, words with R in the third position are roughly **three times more common** than words starting with R!\n* **Why the Error Occurred**: It is exponentially easier for human memory to search for words starting with a letter than words with that letter in the third slot. Because initial-R words were retrieved with effortless fluency, System 1 concluded they must be more numerous in reality!\n\n| Feature | High Availability (Easily Retrieved) | Low Availability (Hard to Retrieve) |\n| :--- | :--- | :--- |\n| **Memory Driver** | Vivid, sensational, emotionally charged, recent | Statistical, ordinary, quiet, cumulative |\n| **Subjective Feeling** | Fluent, instantaneous recall | Strained, slow retrieval |\n| **Perceived Risk** | Grossly overestimated (e.g., plane crash, shark bite) | Grossly underestimated (e.g., diabetes, car crash) |\n| **Media Influence** | Front-page breaking news coverage | Unreported everyday background rates |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: The Availability Trap 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Immediately following sensational news coverage of an airplane crash, thousands of travelers cancel their flights and choose to drive long distances by car, even though car travel is statistically 45 times more dangerous per mile. Which heuristic drives this decision?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Anchoring and adjustment heuristic",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The availability heuristic triggered by vivid, emotionally salient media imagery",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The sunk cost fallacy",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The framing effect",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because airplane crashes receive sensational, emotionally charged media coverage, vivid memories are retrieved with effortless fluency, causing people to dramatically overestimate the risk.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Ease of Retrieval vs. Content: Norbert Schwarz (1991) 🪞",
+      "content": "## Is It Content, or the Feeling of Effort?\n\nDoes the availability heuristic operate because we count the *number* of instances retrieved, or because of the *subjective feeling of cognitive ease*?\n\nSocial psychologist **Norbert Schwarz** answered this in an ingenious 1991 experiment:\n* **Group 1**: Asked to list **6 examples** of times they acted assertively.\n* **Group 2**: Asked to list **12 examples** of times they acted assertively.\n* Afterwards, all participants rated their own overall assertiveness on a scale from 1 to 10.\n\n### The Counter-Intuitive Discovery:\n* Participants who listed **6 examples** rated themselves as **significantly more assertive**!\n* Participants who had to list **12 examples** struggled after the 6th or 7th example. Their System 1 reasoned: *'If it is this agonizingly difficult for me to think of examples, I must not be an assertive person after all!'*\n\n> [!NOTE]\n> The availability heuristic is driven by the **subjective ease of retrieval (cognitive fluency)**, not the objective quantity of facts retrieved!"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: The 12-Example Paradox 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "In Norbert Schwarz's (1991) assertiveness experiment, why did participants who listed 12 assertive actions rate themselves as LESS assertive than those who listed only 6?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "They forgot the definition of assertiveness during the long task",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The subjective cognitive strain of generating 12 examples led them to infer that assertive behavior was uncharacteristic of them",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The experimenter insulted them halfway through the trial",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "They suffered from physical hand fatigue from writing",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Schwarz demonstrated that people judge traits based on the subjective ease of retrieval: struggling to produce 12 examples led participants to conclude they lacked assertiveness.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "De-Biasing Tool: The Statistical Base Rate Reality Check 🛡️",
+      "content": "## Neutralizing the Availability Heuristic\n\nWhenever you feel intense anxiety about a rare catastrophic event (e.g., terrorist attack, rare medical side effect, or plane crash):\n* Recognize that your emotional brain is reacting to **narrative vividness, not statistical probability**.\n* Force yourself to search for the objective epidemiological or actuarial **denominator** (e.g., '1 in 11 million flights').\n* Replacing vivid mental pictures with cold statistical fractions immediately recalibrates risk perception!"
+    }
+  ]
+}

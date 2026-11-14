@@ -1,0 +1,610 @@
+{
+  "id": "quiz_ch_2",
+  "chapterId": "ch_2",
+  "title": "Chapter 2 Mastery Quiz: Biological & Neural Foundations of Language",
+  "description": "Assess your mastery of Broca's and Wernicke's areas, the Wernicke-Geschwind model, the Hickok-Poeppel Dual-Stream Model, split-brain findings, FOXP2, and neuroplasticity.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch2_q1",
+      "type": "multiple_choice",
+      "question": "Which specific brain area did Paul Broca identify in 1861 as essential for articulate speech production?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Posterior inferior frontal gyrus of the left hemisphere (Brodmann Areas 44 and 45)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Superior temporal gyrus of the right hemisphere",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Primary somatosensory cortex in the postcentral gyrus",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Medial occipital lobe surrounding the calcarine fissure",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Broca's area resides in the left posterior inferior frontal gyrus (pars opercularis and pars triangularis, BA 44/45).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q2",
+      "type": "multiple_choice",
+      "question": "What is the primary characteristic of Wernicke's aphasia resulting from damage to the posterior superior temporal gyrus?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Fluent, grammatically structured speech that is semantically meaningless, accompanied by severe auditory comprehension deficits",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Halting, telegraphic speech with preserved word comprehension",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Complete paralysis of the vocal cords with intact writing",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Loss of the ability to recognize musical melodies only",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Wernicke's aphasia (fluent or sensory aphasia) features effortless speech output with neologisms and paraphasias, coupled with profound failure to understand spoken speech.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q3",
+      "type": "multiple_choice",
+      "question": "In the classical Wernicke-Geschwind model, which white-matter fiber bundle connects Wernicke's area to Broca's area?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Arcuate fasciculus",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Corpus callosum",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Optic radiation",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Anterior commissure",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The arcuate fasciculus is the superior longitudinal white-matter pathway transmitting auditory linguistic codes from temporal regions forward to frontal motor areas.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q4",
+      "type": "multiple_choice",
+      "question": "What clinical syndrome is classically predicted by a selective lesion to the arcuate fasciculus?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Conduction aphasia: preserved comprehension and fluent speech, but marked inability to repeat spoken phrases verbatim",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Global aphasia with total destruction of all language abilities",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Pure word deafness",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Visual agnosia",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Conduction aphasia reflects disconnection between intact auditory comprehension (Wernicke's) and intact motor production (Broca's), manifesting as severe repetition failure.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q5",
+      "type": "multiple_choice",
+      "question": "What functional role was assigned to the angular gyrus (Brodmann Area 39) in Geschwind's expanded connectionist model?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Translating written visual words into auditory/phonological representations for processing in Wernicke's area",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Controlling reflexive eye blinks during reading",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Direct motor execution of the tongue and lips",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Filtering background auditory noise in noisy rooms",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The angular gyrus sits at the junction of temporal, parietal, and occipital lobes, cross-modally integrating visual orthography with phonological codes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q6",
+      "type": "multiple_choice",
+      "question": "In Hickok and Poeppel's Dual-Stream Model, what are the primary computational functions of the ventral and dorsal streams?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Ventral stream maps sounds to meaning (comprehension); Dorsal stream maps sounds to articulatory motor networks (production/repetition)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Ventral stream produces speech; Dorsal stream comprehends syntax",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Ventral stream processes sign language; Dorsal stream processes spoken language",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Both streams perform identical computations on opposite sides of the brain",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The ventral ('what') pathway processes semantics and lexical recognition bilaterally, while the dorsal ('how') pathway translates acoustic speech into frontal motor articulatory codes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q7",
+      "type": "multiple_choice",
+      "question": "Which anatomical characteristic distinguishes the ventral stream from the dorsal stream in the Dual-Stream Model?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The ventral stream is organized bilaterally across both temporal lobes, while the dorsal stream is strongly left-lateralized",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The ventral stream resides purely in the cerebellum",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The dorsal stream exists only in the right hemisphere",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The ventral stream operates only in children under age 7",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Speech comprehension is robustly distributed across both cerebral hemispheres (bilateral ventral stream), while sensorimotor articulation is left-lateralized (dorsal stream).",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q8",
+      "type": "multiple_choice",
+      "question": "What is the critical function of Area Spt (Sylvian parietal temporal) in speech processing?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It acts as a sensorimotor translation interface linking auditory representations with motor articulatory commands",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "It stores long-term semantic knowledge of animal names",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "It controls the visual saccades needed for reading text",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "It secretes dopamine during speech production",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Area Spt exhibits both auditory sensory and motor rehearsal firing, transforming acoustic speech patterns into motor plans.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q9",
+      "type": "multiple_choice",
+      "question": "How does an 'efference copy' operate during human speech production?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The motor cortex sends a predictive forward signal to the auditory cortex to anticipate self-generated vocal sounds and monitor for errors",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "It transcribes heard words into permanent long-term memory traces",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "It transmits copies of thoughts across the corpus callosum to induce sleep",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "It prevents speech from being processed by the ears",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "An efference copy allows internal forward models to predict expected sensory feedback, dampening auditory response to one's own voice and quickly correcting slips.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q10",
+      "type": "multiple_choice",
+      "question": "What percentage of right-handed individuals exhibit left-hemisphere dominance for core language functions?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Approximately 95% to 96%",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Exactly 50%",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Less than 25%",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "100% of all humans regardless of handedness",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Left-hemisphere language dominance is present in roughly 95% of right-handers and approximately 70% of left-handers.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q11",
+      "type": "multiple_choice",
+      "question": "During a Wada test, sodium amytal injected into the left carotid artery of a left-dominant patient causes:",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Temporary right-sided motor paralysis and transient inability to speak or comprehend language",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Hyper-fluent poetic speech without any motor weakness",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Permanent blindness in both eyes",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Loss of long-term memory with fully preserved spontaneous speech",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Wada test transiently puts the left hemisphere to sleep, causing contralateral (right) hemiplegia and acute aphasia in left-dominant patients.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q12",
+      "type": "multiple_choice",
+      "question": "In split-brain research, what visual arrangement allows researchers to send an image exclusively to the patient's right hemisphere?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Flashing the image briefly in the Left Visual Field while the patient fixates centrally",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Flashing the image in the Right Visual Field",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Covering the patient's right ear",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Presenting the stimulus for at least 5 seconds to ensure deep encoding",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Because visual field projections are crossed, stimuli presented to the Left Visual Field project exclusively to the right cerebral hemisphere.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q13",
+      "type": "multiple_choice",
+      "question": "When a split-brain patient is shown a picture of a hammer in their Left Visual Field, why do they verbally deny seeing anything?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The image reached the right hemisphere, which cannot communicate with the verbal left hemisphere across the severed corpus callosum",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The patient suffered retinal damage during the callosotomy procedure",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The hammer is an emotionally traumatic stimulus that triggers repression",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The right hemisphere cannot perceive shapes or tools",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The left hemisphere generates speech output; having received no input from the disconnected right hemisphere, the verbal left hemisphere honestly reports seeing nothing.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q14",
+      "type": "multiple_choice",
+      "question": "What is the specialized communicative contribution of the right cerebral hemisphere?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Emotional prosody, intonation contours, narrative discourse coherence, and pragmatic interpretation of metaphors",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Morphological inflections and grammatical suffix parsing",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Phonemic categorical discrimination based on voice onset time",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Motor speech articulation via the corticobulbar tract",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The right hemisphere is vital for the emotional and social dimensions of language: prosody, sarcasm, humor, metaphors, and global discourse context.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q15",
+      "type": "multiple_choice",
+      "question": "What symptom typically characterizes patients suffering from aprosodia following right-hemisphere damage?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Monotonic, flat vocal delivery lacking emotional inflection and difficulty interpreting emotional tone in others",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Inability to pronounce multi-syllabic nouns",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Excessive, involuntary rhyming of words",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Complete deafness to high-frequency tones",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Aprosodia is the loss of emotional vocal melody and intonation, leaving speech flat and robotic and impairing emotional comprehension.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q16",
+      "type": "multiple_choice",
+      "question": "What genetic finding was made regarding the KE family who exhibited severe developmental speech apraxia?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "A point mutation in the FOXP2 gene on chromosome 7 disrupting fronto-striatal speech motor sequencing circuits",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "An extra copy of chromosome 21 causing Down syndrome",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Complete deletion of the BDNF gene in the occipital cortex",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "A mitochondrial DNA mutation preventing ATP synthesis in the ear",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The KE family carried a heterozygous point mutation in the FOXP2 gene, which regulates the development of fronto-striatal neural loops governing rapid orofacial motor control.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q17",
+      "type": "multiple_choice",
+      "question": "Why is FOXP2 more accurately described as a transcription factor regulating neural development rather than a 'grammar gene'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It regulates the expression of hundreds of downstream genes that build basal ganglia and corticostriatal motor circuits across many vertebrates",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "It directly synthesizes grammatical suffixes in the endoplasmic reticulum",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "It is active only in the vocal cords and not in the central nervous system",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "It was invented in a genetic engineering laboratory in 2005",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "FOXP2 encodes a DNA-binding transcription factor regulating brain pathways involved in procedural learning, motor coordination, and vocal imitation.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "ch2_q18",
+      "type": "multiple_choice",
+      "question": "What neurodevelopmental outcome is observed when a child undergoes complete left hemispherectomy at age 3?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Remarkable functional plasticity allows the intact right hemisphere to develop near-normal spoken language abilities",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Permanent mutism without any recovery of speech or comprehension",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Immediate regrowth of the left hemisphere within 12 months",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Total loss of memory for all events prior to age 18",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Early childhood developmental plasticity permits the right hemisphere to be recruited to organize syntactic and lexical language networks when the left hemisphere is removed early in life.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q19",
+      "type": "multiple_choice",
+      "question": "When deaf native signers process American Sign Language (ASL), which brain regions show predominant neural activation?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The classical left perisylvian language areas (Broca's and Wernicke's areas), identical to hearing individuals listening to spoken language",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Exclusively the primary somatosensory cortex of the hands",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The right occipital lobe only",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "No cerebral cortical areas show significant activation",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "fMRI studies demonstrate that the human left perisylvian network is specialized for symbolic grammatical processing regardless of whether the output modality is auditory or visual-spatial.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q20",
+      "type": "multiple_choice",
+      "question": "What happens when a native deaf signer suffers a stroke localized to Broca's area in the left hemisphere?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Sign-language aphasia: difficulty formulating fluent grammatical manual signs, while non-linguistic gestures and pantomime remain intact",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Loss of all motor control in the legs",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Inability to see colors in the environment",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Spontaneous emergence of spoken German speech",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Left-hemisphere lesions in signers produce sign-language aphasia, demonstrating a double dissociation between linguistic signing (impaired) and non-linguistic pantomime (preserved).",
+      "xpReward": 10,
+      "difficulty": 2
+    }
+  ]
+}

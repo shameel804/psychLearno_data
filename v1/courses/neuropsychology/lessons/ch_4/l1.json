@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_4",
+  "title": "The Architecture of Human Memory: Explicit vs. Implicit Neural Substrates",
+  "description": "Explore the structural taxonomy of memory systems: episodic, semantic, procedural motor skills, priming, and emotional conditioning.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Memory Architecture",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Memory is Not a Unitary System \ud83c\udfdb\ufe0f",
+      "content": "# The Multiple Memory Systems Framework\n\nFor much of the twentieth century, memory was treated as a monolithic recording device. Pioneering work by Larry Squire, Endel Tulving, and Brenda Milner established that human memory is fractionated into anatomically and functionally distinct neurocognitive systems:\n\n### 1. Declarative (Explicit) Memory:\nConscious, intentional recollection of facts and events. Dependent upon the **Medial Temporal Lobe (MTL)** and diencephalon.\n* **Episodic Memory**: Personally experienced events situated in a specific spatio-temporal context ('mental time travel', e.g. remembering your high school graduation).\n* **Semantic Memory**: Decontextualized conceptual knowledge, language meanings, and facts about the world (e.g. knowing that Paris is the capital of France).\n\n### 2. Non-Declarative (Implicit) Memory:\nExpressed through performance without conscious awareness. Sparing of MTL does not abolish these systems:\n* **Procedural Memory (Skills & Habits)**: Motor, perceptual, and cognitive skills (e.g. riding a bicycle, mirror tracing) mediated by the **Basal Ganglia (Striatum)** and **Cerebellum**.\n* **Priming & Perceptual Learning**: Enhanced identification of recently encountered stimuli mediated by the **Neocortex**.\n* **Classical Conditioning**: Emotional conditioning (fear learning) mediated by the **Amygdala**; skeletal motor conditioning mediated by the **Cerebellum**."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Declarative vs. Procedural \ud83d\udeb4",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Which neural structure is primarily responsible for acquiring and executing motor procedural skills such as riding a bicycle or playing a musical scale?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Hippocampus",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Basal Ganglia (Striatum) and Cerebellum",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Primary visual cortex exclusively",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Corpus callosum splenium",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Procedural motor learning relies upon corticostriatal loops through the basal ganglia and cerebellar tuning, completely independent of the hippocampal declarative memory system.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Taxonomy of Human Memory Systems \ud83d\udcca",
+      "content": "## Summary Table of Memory Subsystems\n\n| Memory System | Primary Brain Substrates | Typical Test Paradigm | Conscious Awareness |\n| :--- | :--- | :--- | :--- |\n| **Episodic** | Medial Temporal Lobe (Hippocampus, Entorhinal), Prefrontal Cortex | Free recall, word-list learning (CVLT), autobiographical interviews | Explicit (Autonoetic) |\n| **Semantic** | Anterior/Lateral Temporal Cortex, Inferior Parietal Lobule | Vocabulary, picture naming (BNT), category fluency | Explicit (Noetic) |\n| **Procedural** | Dorsal Striatum (Caudate/Putamen), Cerebellum, Premotor Cortex | Mirror tracing, Pursuit rotor, Serial reaction time task | Implicit (Anoetic) |\n| **Priming** | Sensory Neocortex (Occipital, Temporal) | Word-stem completion, masked picture identification | Implicit (Anoetic) |\n| **Emotional Conditioning** | Amygdala, Ventromedial Prefrontal Cortex | Fear conditioning (GSR to auditory CS) | Implicit / Autonomic |"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: The Amnesic Sparing \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "In a patient with bilateral hippocampal destruction, which of the following memory tasks will be completely preserved?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Remembering what they ate for breakfast 30 minutes ago",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Acquiring a novel motor skill across repeated daily practice trials",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Recalling the names of new nurses introduced today",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Memorizing a list of 15 paired words for delayed recall",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Motor procedural learning is non-declarative and mediated by the striatum and cerebellum, remaining entirely intact despite complete hippocampal destruction.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Tulving's Consciousness Varieties \ud83c\udf0c",
+      "content": "### Autonoetic, Noetic & Anoetic Consciousness\n\n* **Autonoetic (Self-Knowing)**: Required for episodic memory; reliving the personal past through subjective mental time travel.\n* **Noetic (Knowing)**: Operating in semantic memory; awareness of objective facts without personal recollection of the learning event.\n* **Anoetic (Non-Knowing)**: Operating in procedural and perceptual systems; behavioral adaptation without conscious mental reference."
+    }
+  ]
+}

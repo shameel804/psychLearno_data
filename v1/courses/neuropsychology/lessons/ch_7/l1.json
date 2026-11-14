@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_7",
+  "title": "Alzheimer's Disease: Neuropathology, Biomarkers & Cognitive Staging",
+  "description": "Master the molecular cascade of amyloid plaques, hyperphosphorylated tau Braak staging, CSF/PET biomarkers, and amnestic cognitive profiles.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Alzheimer's Pathology",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Pathological Hallmark of Alzheimer's Disease \ud83d\udd2c",
+      "content": "# The Dual Proteopathy\n\n**Alzheimer's Disease (AD)** is the most common cause of dementia, accounting for 60-80% of all neurodegenerative cases. Definite neuropathological diagnosis requires two core pathological hallmarks:\n\n1. **Extracellular Amyloid-Beta (A\u03b2) Neuritic Plaques**: Formed by the abnormal enzymatic cleavage of Amyloid Precursor Protein (APP) by \u03b2-secretase and \u03b3-secretase, releasing hydrophobic **A\u03b242** peptides that aggregate into neurotoxic oligomers and fibrillar plaques.\n2. **Intracellular Neurofibrillary Tangles (NFTs)**: Composed of hyperphosphorylated **tau protein** that detaches from axonal microtubules, aggregating into paired helical filaments that destabilize the neuronal cytoskeleton and arrest axonal transport.\n\n### Braak Staging of Tau Pathology:\n* **Stages I-II (Transentorhinal Stage)**: Confined to transentorhinal and entorhinal cortices (clinically silent or subjective memory complaints).\n* **Stages III-IV (Limbic Stage)**: Spreads into the hippocampus proper, amygdala, and thalamus (amnestic Mild Cognitive Impairment).\n* **Stages V-VI (Isocortical Stage)**: Engulfs temporal, parietal, and frontal association neocortices (moderate to severe dementia)."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Alzheimer's Neuropathology \ud83e\uddec",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Which abnormal protein constitutes the intracellular paired helical filaments found in neurofibrillary tangles in Alzheimer's disease?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Hyperphosphorylated tau protein",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Alpha-synuclein",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Prion protein scrapie",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Huntingtin protein",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Neurofibrillary tangles consist of intracellular aggregated hyperphosphorylated tau protein, whereas amyloid plaques are extracellular aggregates of A\u03b242.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "The Amnestic Neuropsychological Signature \ud83d\udcc9",
+      "content": "# The Storage Deficit Profile\n\nThe earliest and most prominent cognitive deficit in typical Alzheimer's disease is an **amnestic consolidation failure** resulting from early entorhinal and hippocampal atrophy.\n\n### Key Psychometric Signs on Memory Batteries (e.g. CVLT):\n* **Rapid Forgetting**: Severe loss of information over a 20-30 minute delay, generating a steeply declining retention curve.\n* **No Benefit from Semantic Cueing or Recognition**: When given multiple-choice recognition options, AD patients continue to fail because the information was never consolidated into permanent storage. They also commit numerous **false-positive errors** (claiming they saw distractors).\n* **Contrasting Subcortical Memory Profiles**: By contrast, patients with subcortical dementias (Parkinson's, Huntington's) fail free recall due to frontal retrieval search failure, but normalize when provided with recognition cues!"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Memory Testing Dynamics \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "On the California Verbal Learning Test (CVLT), an Alzheimer's patient demonstrates which specific delayed memory signature?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Flat learning slope, severe rapid forgetting across delay, and failure to improve on forced-choice recognition testing",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Flawless delayed free recall but severe motor tremor",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Normal delayed recall with isolated visual field blindness",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Instant recovery of 100% recall when given phonetic cues",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because hippocampal synaptic consolidation is compromised, memory traces cannot be stored; hence delayed free recall and recognition testing are both severely impaired.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "AT(N) Biomarker Framework \ud83e\uddea",
+      "content": "### Modern Biological Diagnosis\n\nThe National Institute on Aging-Alzheimer's Association (NIA-AA) defines AD biologically using the **AT(N)** framework regardless of clinical symptoms:\n* **A (Amyloid)**: Low CSF A\u03b242 (or A\u03b242/A\u03b240 ratio) or positive Amyloid PET imaging.\n* **T (Tau)**: Elevated CSF phosphorylated tau (p-tau181/217) or positive Tau PET.\n* **N (Neurodegeneration)**: Elevated CSF neurofilament light chain (NfL), FDG-PET hypometabolism in temporoparietal cortex, or medial temporal atrophy on volumetric MRI."
+    }
+  ]
+}

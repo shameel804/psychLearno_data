@@ -1,0 +1,670 @@
+{
+  "id": "quiz_ch_3",
+  "chapterId": "ch_3",
+  "title": "Chapter 3 Mastery Quiz: Dual-Process Architecture",
+  "description": "Assess your comprehensive mastery of System 1 vs System 2, Cognitive Reflection Test dynamics, pupillometry, default-interventionism, conflict monitoring in the ACC, and the science of ego depletion.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch3_q1",
+      "type": "multiple_choice",
+      "question": "Which of the following operational characteristics is an exclusive hallmark of System 1 processing?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Slow, serial, voluntary computation requiring deliberate effort",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Fast, automatic, implicit processing that operates with little or no conscious effort",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Strict dependence on verbal working memory capacity limits (7±2 chunks)",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Exclusive localization to the dorsolateral prefrontal cortex",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "System 1 is characterized by fast, automatic, parallel, and effortless processing that operates largely outside conscious voluntary control.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q2",
+      "type": "multiple_choice",
+      "question": "Which cognitive task is primarily driven by System 2 deliberate processing?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Detecting an angry facial expression across the room",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Calculating 17 × 24 in your head without paper",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Ducking involuntarily when a baseball flies toward your head",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Recognizing your native language being spoken on a podcast",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Mental multiplication of double-digit numbers requires serial, effortful, conscious steps that fully recruit System 2 working memory resources.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q3",
+      "type": "multiple_choice",
+      "question": "Why did Daniel Kahneman describe System 2 as 'cognitively lazy' in Thinking, Fast and Slow?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Because it refuses to activate during daytime hours",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Because the brain economizes energy by passively endorsing System 1 intuitions unless an explicit error or demand mobilizes it",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Because it has no access to long-term memory",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Because System 2 is only an illusion and does not exist",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "To minimize biological and cognitive expenditure, System 2 typically acts as a passive monitor, defaulting to accepting effortless System 1 suggestions.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q4",
+      "type": "multiple_choice",
+      "question": "In the famous Bat-and-Ball problem from Shane Frederick's Cognitive Reflection Test (CRT), what is the intuitive answer versus the correct mathematical solution?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Intuitive: 5 cents; Correct: 10 cents",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Intuitive: 10 cents; Correct: 5 cents",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Intuitive: $1.00; Correct: 10 cents",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Intuitive: 1 cent; Correct: 5 cents",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "System 1 intuitively latches onto $0.10 ($1.10 - $1.00). But if the ball is $0.10, the bat is $1.10, totaling $1.20. The correct answer is 5 cents ($0.05 + $1.05 = $1.10).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q5",
+      "type": "multiple_choice",
+      "question": "In the CRT widget problem: 'If 5 machines take 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?' What is the correct answer?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "100 minutes",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "5 minutes",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "500 minutes",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "1 minute",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Each individual machine takes 5 minutes to make 1 widget. Therefore, 100 machines running concurrently will produce 100 widgets in exactly 5 minutes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q6",
+      "type": "multiple_choice",
+      "question": "What physiological metric was shown by Kahneman and Beatty (1966) to serve as a reliable, direct index of System 2 cognitive effort and working memory load?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Body temperature drops in extremities",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Pupil dilation (pupillometry)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Salivary cortisol surges",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Galvanic skin resistance increases",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Pupil dilation linearly tracks the mental effort and working memory capacity allocated to complex System 2 computations.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q7",
+      "type": "multiple_choice",
+      "question": "What is 'inattentional deafness' or 'inattentional blindness' in the context of high cognitive load?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Physical damage to the cochlea or retina caused by mental calculations",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "The complete failure to perceive conspicuous sensory events because System 2 attention is fully monopolized by a demanding task",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "A sleep disorder occurring exclusively during cognitive testing",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The intentional refusal to listen to experimental instructions",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "When System 2 concentrates heavily on an effortful problem, perceptual bandwidth is constrained, rendering prominent visual or auditory stimuli completely unnoticed.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q8",
+      "type": "multiple_choice",
+      "question": "In the Default-Interventionist model of reasoning (Evans & Stanovich), what role does System 2 serve relative to System 1?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It acts as a primary reflex that generates initial impulses",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "It monitors the intuitive default output from System 1 and intervenes to inhibit and override it when errors or conflicts arise",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "It only operates when the eyes are closed",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "It permanently deactivates after adolescence",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Default-interventionism holds that System 1 rapidly produces an intuitive default response, which System 2 supervises and can intervene to correct if necessary.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q9",
+      "type": "multiple_choice",
+      "question": "What major empirical discovery did Wim De Neys make regarding cognitive conflict detection in reasoning biases?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Biased participants show no brain response whatsoever to logical violations",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Even when people give biased intuitive responses, their Anterior Cingulate Cortex (ACC) activates and skin conductance spikes, indicating subconscious conflict detection",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "System 1 and System 2 are located in separate hemispheres with no anatomical communication",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Cognitive conflict only occurs in individuals with high mathematical training",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "De Neys proved that the human brain detects cognitive conflict at a subconscious level via the ACC, even when the person ultimately commits the intuitive heuristic error.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "ch3_q10",
+      "type": "multiple_choice",
+      "question": "What anatomical structure in the medial prefrontal cortex is recognized as the brain's critical hub for monitoring cognitive conflict and signaling the need for executive control?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Hippocampal dentate gyrus",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Anterior Cingulate Cortex (ACC)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Primary somatosensory cortex",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Inferior olivary nucleus",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Anterior Cingulate Cortex (ACC) monitors conflicts between competing computational streams (e.g., intuitive defaults vs logical rules) and calls upon executive dlPFC resources.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q11",
+      "type": "multiple_choice",
+      "question": "According to Keith Stanovich's tripartite model of mind, what is 'mindware'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The physical hardware of the skull and meninges",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "The stored rules, strategies, procedures, and knowledge (e.g., probability logic) retrieved by System 2 to override biased intuitions",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Involuntary autonomic nervous reflexes like the patellar kick",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "A commercial brand of electroencephalography headsets",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Stanovich coined 'mindware' to designate the learned knowledge structures, heuristics, and algorithmic tools (like Bayesian probability or formal logic) that enable rational overrides.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q12",
+      "type": "multiple_choice",
+      "question": "What is a 'mindware gap' in Stanovich's taxonomy of rational thinking failures?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The absence of the necessary declarative knowledge or formal reasoning tools required to solve a problem correctly",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "A physical tear in the blood-brain barrier",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The temporary loss of consciousness during general anesthesia",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Having high intelligence but low emotional empathy",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A mindware gap occurs when an individual fails to think rationally simply because they have never learned the appropriate rules or principles (e.g., base-rate logic).",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q13",
+      "type": "multiple_choice",
+      "question": "What did Roy Baumeister's (1998) 'Radish Experiment' ostensibly demonstrate about human willpower?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Consuming radishes increases spatial reasoning ability by 50%",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Exerting self-control to resist temptation (cookies) depleted a finite psychological resource, reducing persistence on subsequent difficult puzzles",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Hunger eliminates all System 2 cognitive processing entirely",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Participants who ate chocolate became clinically hyperactive",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Baumeister argued that resisting cookies depleted a finite ego resource, leading participants to give up on unsolvable puzzles significantly sooner than controls.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q14",
+      "type": "multiple_choice",
+      "question": "What was the outcome of the massive 2016 Registered Replication Report (RRR) on ego depletion led by Martin Hagger across 24 laboratories?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It confirmed the original ego depletion effect with overwhelming statistical power",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "The ego depletion effect failed to replicate, producing an effect size indistinguishable from zero",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "It proved that only participants over age 60 exhibit ego depletion",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "All 24 laboratories withdrew their participation due to technical failures",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The 2016 multi-lab replication crisis study found that the classic ego depletion paradigm produced a null effect size, sparking a major theoretical overhaul of willpower science.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "ch3_q15",
+      "type": "multiple_choice",
+      "question": "In Michael Inzlicht's 'Process Model' of self-control, what actually occurs when people feel mentally fatigued after prolonged effort?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Brain glucose drops to dangerous physiological hypoglycemia levels",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "The brain executes an adaptive motivational shift from 'have-to' duty goals toward 'want-to' leisure and reward exploration",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Neurons in the prefrontal cortex undergo temporary apoptosis",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "System 1 permanently takes over all conscious decision making",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Inzlicht's Process Model argues that perceived cognitive fatigue reflects an evolutionary motivational shift prioritizing pleasurable, rewarding tasks over tedious labor.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "ch3_q16",
+      "type": "multiple_choice",
+      "question": "What did Carol Dweck and colleagues discover regarding individual lay theories of willpower?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "People who view willpower as self-renewing and non-limited do not experience ego depletion after demanding tasks",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Willpower beliefs have zero influence on actual behavioral endurance",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Belief in unlimited willpower leads to immediate physical collapse",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Only individuals with high blood sugar can maintain an unlimited willpower mindset",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Dweck demonstrated that believing willpower is an unlimited resource inoculates individuals against the classic performance drops associated with ego depletion.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q17",
+      "type": "multiple_choice",
+      "question": "Under a heavy working memory load (e.g., memorizing a 7-digit number), what happens to human decision-making behavior?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Decision makers become hyper-rational and impervious to bias",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "System 2 capacity is tied up, making people significantly more prone to impulsive choices, cognitive biases, and emotional defaults",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Participants become unable to speak their native language",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "System 1 completely shuts down to prioritize the digits",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "High working memory load drains System 2 resources, preventing it from monitoring and correcting System 1's impulsive, biased heuristic suggestions.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q18",
+      "type": "multiple_choice",
+      "question": "What is 'belief bias' in syllogistic reasoning?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The tendency to accept an invalid conclusion simply because it aligns with one's real-world prior beliefs",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The refusal to believe any scientific claim without photographic evidence",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The belief that all logical arguments must be false",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "A psychological disorder characterized by religious mania",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Belief bias occurs when System 1 evaluates the real-world plausibility of a conclusion rather than verifying whether it logically follows from the premises.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q19",
+      "type": "multiple_choice",
+      "question": "Which brain region provides the primary neural basis for deliberate working memory operations, hypothetical mental simulation, and cognitive rule following?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Dorsolateral Prefrontal Cortex (dlPFC)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Primary visual cortex (V1)",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Medulla oblongata",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Substantia nigra pars compacta",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The dorsolateral prefrontal cortex (dlPFC) is the key cortical seat for executive control, working memory maintenance, and deliberate System 2 computations.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q20",
+      "type": "multiple_choice",
+      "question": "What is the relationship between Cognitive Reflection Test (CRT) scores and temporal discounting (time preference)?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "High CRT scorers display greater patience, showing lower temporal discounting and preferring larger delayed rewards over smaller immediate rewards",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "High CRT scorers show extreme impulsivity, always choosing immediate cash",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "There is zero statistical correlation between CRT and time preference",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Low CRT scorers refuse all monetary rewards",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Higher cognitive reflection reflects stronger executive override of immediate gratification, leading to lower temporal discounting rates.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q21",
+      "type": "multiple_choice",
+      "question": "How does emotional arousal (e.g., acute stress or fear) impact the balance between System 1 and System 2?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It shuts off System 1 and activates deep analytical System 2 reflection",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "It activates amygdala and sympathetic responses, shifting cognitive control toward fast System 1 heuristic reflexes while impairing System 2 deliberative capacity",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "It causes immediate retrograde amnesia for mathematical symbols",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "It has no measurable influence on prefrontal cognitive circuits",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Acute stress triggers catecholamine surges that suppress dorsolateral prefrontal cortex functioning, delegating behavioral control to habitual System 1 circuits.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q22",
+      "type": "multiple_choice",
+      "question": "Why is 'cognitive fluency' (the ease with which information is processed) a primary trigger for System 1 endorsement?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "High fluency signals to the brain that the situation is familiar and safe, leading System 2 to remain dormant and accept the information as true",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Fluency causes temporary blindness in the left visual field",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Fluent text is impossible for System 1 to process",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Fluency increases pupil dilation to maximum thresholds",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Information that is cognitively fluent feels effortless and familiar, leading the brain to assume accuracy and truth without engaging System 2 verification.",
+      "xpReward": 10,
+      "difficulty": 2
+    }
+  ]
+}

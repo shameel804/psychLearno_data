@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_4",
+  "title": "Information Processing & Early Core Knowledge",
+  "description": "Investigate executive functions, Baillargeon's violation-of-expectation experiments, innate core knowledge, and DeLoache's dual representation.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Cognitive Science",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "The Developing Mind as an Information Processor 💻",
+      "content": "# The Mind's Control Systems\n\nRather than grand qualitative stages, the **Information Processing approach** views cognitive development as continuous quantitative growth in processing speed, working memory capacity, and **Executive Function (EF)**—the suite of top-down neurocognitive control processes governed by the prefrontal cortex:\n\n### The Three Core Pillars of Executive Function:\n1. **Inhibitory Control**: The conscious capacity to suppress prepotent, automatic impulsive impulses and resist distractions in favor of goal-directed actions.\n   * *Classic Paradigm*: Walter Mischel's **Stanford Marshmallow Test** (delay of gratification in preschoolers) or the Day-Night Stroop Task (saying 'night' to a picture of the sun).\n2. **Working Memory Updating**: The mental workspace for temporarily holding, actively manipulating, and updating information in the presence of interference.\n3. **Cognitive Flexibility (Set-Shifting)**: The mental adaptability to switch between different rules, mindsets, or task dimensions.\n   * *Classic Paradigm*: Philip Zelazo's **Dimensional Change Card Sort (DCCS)**: 3-year-olds easily sort cards by color, but when told to switch and sort by shape, they perseverate on the color rule despite explicitly stating the shape rule out loud! By age 4.5–5, prefrontal networks allow effortless switching."
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Check: Executive Function Components 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "A preschooler playing the Dimensional Change Card Sort (DCCS) correctly sorts red stars and blue trucks by color. When the experimenter announces, 'Now we play the shape game! Stars go here, trucks go there!', the 3-year-old continues sorting cards by color. What executive function deficit does this perseveration demonstrate?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Failure of sensory retinal transduction",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Immaturity in cognitive flexibility and rule set-shifting",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "A total lack of object permanence",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Profound sensory hearing loss",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Perseveration on the initial sorting dimension in the DCCS task is a classic marker of immature prefrontal cognitive flexibility and attentional shifting in 3-year-olds.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Core Knowledge Theory & Violation-of-Expectation 🌌",
+      "content": "## Was Piaget Wrong About Infant Capacities?\n\nCognitive scientists **Renée Baillargeon** and **Elizabeth Spelke** revolutionized infant research by revealing that Piaget's motor-action tasks severely underestimated infant knowledge:\n\n### The Violation-of-Expectation Paradigm:\n* Piaget required infants to physically reach and remove blankets to prove object permanence. But what if infants know an object exists, yet lack the motor planning and motor inhibition to coordinate the reach?\n* **Baillargeon's Rotating Screen Experiment (1987)**:\n  * Habituation: 3.5-month-old infants watched a metallic drawbridge screen rotate back and forth 180 degrees on a table.\n  * Test Event 1 (Possible): A solid wooden block was placed behind the screen; the screen rotated upward and stopped abruptly when touching the block.\n  * Test Event 2 (Impossible): Through a hidden optical trapdoor, the screen appeared to rotate smoothly through the space occupied by the solid block, completing a full 180-degree sweep!\n  * **Result**: 3.5-month-old infants looked significantly longer at the *impossible event* than at the possible event, demonstrating that infants know the hidden block continues to exist and that two solid objects cannot occupy the same space!\n\n### Judy DeLoache & Dual Representation:\n* **Dual Representation**: Understanding that a symbolic artifact (e.g., a scale model room or map) is simultaneously a physical object in itself AND a symbol representing a real-world entity.\n* DeLoache hid 'Little Snoopy' in a doll-sized scale model room, then asked toddlers to find 'Big Snoopy' in the identical life-sized real room. 2.5-year-olds fail, while 3-year-olds succeed because they can manage dual representations."
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: Violation-of-Expectation & Dual Representation ⚡",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "What fundamental conclusion did Renée Baillargeon draw from her violation-of-expectation drawbridge experiments with 3.5-month-old infants?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Infants cannot perceive objects until voluntary bipedal walking begins at 12 months",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Infants possess early intuitive physical knowledge and object permanence months earlier than Piaget's motor reach tasks suggested",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Infants prefer impossible magic shows over normal physics displays",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Visual looking time has no relationship to infant cognitive processing",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Baillargeon's violation-of-expectation paradigms demonstrated that infants possess object permanence and intuitive physics by 3.5 to 4.5 months, proving that Piaget's motor reach requirements masked early competence.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Information Processing Pro Tip: Executive Function Predicts Academic Success 🚀",
+      "content": "## EF Trumps IQ in Early School Readiness\n\nLongitudinal research (Blair & Razza, Moffitt et al.) demonstrates that preschool **Executive Function** (inhibitory control, working memory, and mental flexibility) is a stronger predictor of kindergarten math and reading success than general IQ:\n\n* A child who can sit quietly, wait their turn, remember two-step instructions, and shift attention from play to work will thrive academically.\n* Executive function can be strengthened through games like 'Simon Says', musical instruments, and martial arts!"
+    }
+  ]
+}

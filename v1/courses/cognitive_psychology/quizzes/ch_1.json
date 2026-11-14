@@ -1,0 +1,670 @@
+{
+  "id": "quiz_ch_1",
+  "chapterId": "ch_1",
+  "title": "Chapter 1 Mastery Quiz: Foundations of Cognitive Psychology & Information Processing",
+  "description": "Assess your mastery of the cognitive revolution, mental chronometry, neuroimaging methodologies, double dissociations, and cognitive architectures.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch1_q1",
+      "type": "multiple_choice",
+      "question": "Which psychologist published the seminal 1967 textbook that officially established and named the field of 'Cognitive Psychology'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "B.F. Skinner",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Ulric Neisser",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "John B. Watson",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "William James",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Ulric Neisser's 1967 textbook 'Cognitive Psychology' synthesized the emerging science of mental representations and gave the discipline its official name.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q2",
+      "type": "multiple_choice",
+      "question": "Noam Chomsky's 1959 critique of Skinner's 'Verbal Behavior' proved that human language acquisition requires:",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Innate cognitive rule systems and mental representations beyond basic stimulus-response associations",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Rigid operant conditioning schedules with continuous food reinforcement",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Complete biological equipotentiality across all cortical areas",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Observation of motor reflexes without any internal processing",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Chomsky showed that language productivity, grammar, and rapid child acquisition require internal cognitive structures that cannot be reduced to operant reinforcement.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q3",
+      "type": "multiple_choice",
+      "question": "In Franciscus Donders' subtraction method, what mental operation is isolated by subtracting Simple Reaction Time (Task A) from Go/No-Go Reaction Time (Task C)?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Motor execution time",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Response selection time",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Stimulus discrimination time",
+          "isCorrect": true
+        },
+        {
+          "id": "opt4",
+          "text": "Retinal transduction latency",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "In Task C, the subject must discriminate the stimulus before responding, but has only one response option. Subtracting Task A isolates the duration of stimulus discrimination.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q4",
+      "type": "multiple_choice",
+      "question": "What key assumption of Donders' subtraction method posits that adding a cognitive processing stage does not alter existing stages?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Mass action",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Pure insertion",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Spreading activation",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Feature integration",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The assumption of pure insertion asserts that introducing a new mental operation leaves all other stages of processing completely unchanged in duration.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q5",
+      "type": "multiple_choice",
+      "question": "In Sternberg's memory search paradigm, what did the parallel slopes of YES and NO responses demonstrate about human short-term memory retrieval?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Memory search is parallel and instantaneous",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Memory search is serial exhaustive rather than serial self-terminating",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Memory retrieval relies purely on peripheral sensory feedback",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Items are retrieved in random order with self-termination",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "If scanning were self-terminating, YES trials would require searching only half the list on average, yielding half the slope of NO trials. Identical slopes prove exhaustive search.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q6",
+      "type": "multiple_choice",
+      "question": "Approximately how many milliseconds per item did Sternberg find was added to reaction time as memory set size increased?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "About 38 milliseconds",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "About 250 milliseconds",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "About 5 milliseconds",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "About 1 second",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Sternberg observed a reliable, robust slope of approximately 38 ms per digit added to the short-term memory set.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q7",
+      "type": "multiple_choice",
+      "question": "Which cognitive neuroscience method provides millisecond-level temporal resolution by recording electrical activity directly from the scalp?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Functional Magnetic Resonance Imaging (fMRI)",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Positron Emission Tomography (PET)",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Electroencephalography / Event-Related Potentials (EEG/ERP)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt4",
+          "text": "Computed Tomography (CT)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "EEG and ERPs capture postsynaptic electrical potentials through scalp electrodes at millisecond-level precision.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q8",
+      "type": "multiple_choice",
+      "question": "What ERP waveform component typically peaks around 400 ms following the presentation of a semantically anomalous or unexpected word?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "P300",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "N400",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "P100",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "N170",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The N400 is a negative-going ERP deflection peaking around 400 ms that indexes semantic processing violations and expectancy.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q9",
+      "type": "multiple_choice",
+      "question": "What physiological signal does functional MRI (fMRI) measure to indirectly infer regional neural activation?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Direct intracellular action potentials",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Blood-Oxygen-Level-Dependent (BOLD) hemodynamic response",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Radioactive glucose decay emissions",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Cerebrospinal fluid electrical resistance",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "fMRI tracks changes in the ratio of oxygenated to deoxygenated hemoglobin via the BOLD response to map localized metabolic demand.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q10",
+      "type": "multiple_choice",
+      "question": "Unlike fMRI and EEG which provide correlational data, which non-invasive technique allows researchers to test causal brain-behavior links by creating temporary 'virtual lesions'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Transcranial Magnetic Stimulation (TMS)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Structural DTI",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Magnetoencephalography (MEG)",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Event-Related Potentials (ERP)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "TMS uses magnetic pulses to temporarily disrupt neural firing in a targeted cortical area, permitting causal inferences regarding that area's contribution to a task.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q11",
+      "type": "multiple_choice",
+      "question": "A clinical patient can comprehend spoken speech but cannot produce fluent language. Another patient produces fluent speech but cannot comprehend language. This represents a:",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Single association",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Single dissociation",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Double dissociation",
+          "isCorrect": true
+        },
+        {
+          "id": "opt4",
+          "text": "Reverse inference",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A double dissociation occurs when two distinct patients demonstrate complementary functional deficits, proving the independence of the two underlying cognitive systems.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q12",
+      "type": "multiple_choice",
+      "question": "What is the logical fallacy of concluding that a specific psychological state occurred merely because a particular brain region activated during fMRI?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Pure insertion",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Reverse inference",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Graceful degradation",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Serial exhaustion",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Reverse inference incorrectly reasons backwards from observed neural activation to an inferred mental state, ignoring the fact that brain areas participate in multiple distinct functions.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q13",
+      "type": "multiple_choice",
+      "question": "In John Anderson's ACT-R cognitive architecture, what is the format used to represent declarative knowledge chunks?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Discrete symbolic structures representing facts, properties, and relationships",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Continuous numerical matrix weights without semantic symbols",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Sensory muscle twitch triggers",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Purely biological gene transcription factors",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "In ACT-R, declarative knowledge is represented as symbolic cognitive chunks specifying schema-like slots and attribute values.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q14",
+      "type": "multiple_choice",
+      "question": "In production systems like ACT-R, how is procedural knowledge structured?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "As conditional IF-THEN rules matching active goals and memory chunks",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "As static lookup tables of uncompressed visual pixels",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "As a single undifferentiated global energy function",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "As retroactive interference buffers",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Procedural knowledge in production systems consists of IF-THEN condition-action rules that execute when matching preconditions are met in memory.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q15",
+      "type": "multiple_choice",
+      "question": "How do Parallel Distributed Processing (PDP) connectionist models store a concept like 'robin' or 'canary'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "In a single dedicated grandmother cell node",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "As a distributed pattern of activation across interconnected weighted units",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Within an isolated hard-coded text file string",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Exclusively in the peripheral motor cortex",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Connectionist models utilize distributed representation, where every concept corresponds to a specific pattern of activity distributed across many interconnected nodes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q16",
+      "type": "multiple_choice",
+      "question": "What happens when a connectionist neural network suffers damage to a small portion of its nodes or connection weights?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The entire system immediately crashes with fatal syntax errors",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "It exhibits graceful degradation, showing mild, gradual performance decline",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "It immediately achieves zero error rate across all tasks",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Its processing speed doubles instantaneously",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Graceful degradation ensures that partial damage does not cause catastrophic system failure, matching the resilient behavioral characteristics of biological brains.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q17",
+      "type": "multiple_choice",
+      "question": "George Miller's influential 1956 paper established that human short-term memory has an approximate capacity limit of:",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "7 \u00b1 2 chunks of information",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "20 \u00b1 4 items regardless of grouping",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Exactly 1 single continuous sentence",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Unlimited information provided it is presented verbally",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Miller demonstrated that immediate memory capacity is constrained to approximately seven plus or minus two chunks of organized information.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q18",
+      "type": "multiple_choice",
+      "question": "Allen Newell and Herbert Simon contributed to the cognitive revolution in 1956 by developing:",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The Logic Theorist, an early AI program proving logic theorems via heuristic search",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The first operational fMRI scanner",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Operant conditioning Skinner boxes for pigeons",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "A chemical dye for staining hippocampal synapses",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Newell and Simon's 'Logic Theorist' demonstrated that computer programs could simulate human symbolic problem-solving and mathematical reasoning.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q19",
+      "type": "multiple_choice",
+      "question": "Which of the following describes the difference between an algorithm and a heuristic in cognitive problem solving?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Algorithms are mental shortcuts, whereas heuristics guarantee a correct solution",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Algorithms guarantee a solution through exhaustive step-by-step procedures; heuristics are practical mental shortcuts",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Heuristics can only be executed by digital computers, not human minds",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "There is no theoretical or practical distinction between them",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Algorithms are deterministic step-by-step procedures that guarantee correct answers; heuristics are cognitive rules of thumb that are fast but error-prone.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q20",
+      "type": "multiple_choice",
+      "question": "What is the primary spatial resolution limitation of scalp-recorded electroencephalography (EEG)?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The skull and tissue blur electrical volume conduction, creating the inverse problem of source localization",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "EEG cannot measure electrical activity faster than once every 10 seconds",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "EEG requires radioactive isotope injections that obscure deep cortical structures",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "EEG signals can only be recorded from the left temporal lobe",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Because electrical signals disperse as they conduct through brain tissue, skull, and scalp, determining the precise intracranial source of EEG signals (the inverse problem) is mathematically ill-posed.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q21",
+      "type": "multiple_choice",
+      "question": "In cognitive psychology, the term 'mental chronometry' specifically denotes:",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The measurement of the time course of cognitive operations using reaction time paradigms",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The subjective feeling that time slows down during stressful events",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The biological circadian rhythm controlling sleep-wake cycles",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The age at which a child acquires the concept of past and future",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Mental chronometry is the scientific study of cognitive processing speed and stage duration using precise reaction time measurements.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q22",
+      "type": "multiple_choice",
+      "question": "Why did radical behaviorism reject the study of internal cognitive states such as thoughts and mental images?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Because they believed internal mental events were fundamentally unobservable directly and therefore unscientific",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Because they proved that animals do not possess cerebral cortex tissue",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Because reaction time experiments had shown that humans react instantaneously without processing",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Because they believed computers would replace biological psychology by 1960",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Radical behaviorists argued that since internal mental processes cannot be directly observed from the outside, psychology must restrict itself strictly to observable stimuli and behavioral responses.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_2",
+  "title": "The Prefrontal Cortex: DLPFC, OFC, and Anterior Cingulate Circuitry",
+  "description": "Deconstruct the functional subregions of the prefrontal cortex and the parallel frontostriatal circuits governing cognition and emotion.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Prefrontal Anatomy",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Conductor of the Human Brain \ud83c\udfbc",
+      "content": "# The Prefrontal Cortex (PFC)\n\nThe human prefrontal cortex occupies nearly one-third of the entire neocortex. Unlike primary sensory and motor cortices, the PFC is granular neocortex (rich in Layer IV internal granule cells) that receives heavily processed multimodal inputs to guide goal-directed behavior across time.\n\n### The Major Prefrontal Subregions:\n* **Dorsolateral Prefrontal Cortex (DLPFC; BA 9, 46)**: Positioned on the lateral convexity. Serves as the computational hub for working memory, abstract reasoning, planning, and task rule maintenance.\n* **Orbitofrontal / Ventromedial PFC (OFC/VMPFC; BA 11, 12, 25, 47)**: Situated on the ventral orbital plate directly above the eye sockets. Computes reward value, assesses risk, guides social decision-making, and integrates emotional somatic markers.\n* **Anterior Cingulate Cortex (ACC; BA 24, 32)**: Located on the medial surface surrounding the corpus callosum. Functions as an executive alarm system: monitors cognitive conflict, registers errors, allocates mental effort, and drives emotional volition.\n* **Frontopolar Cortex (BA 10)**: The most rostral tip of the frontal lobes. Coordinates branching between multiple goals and meta-reasoning."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Prefrontal Functional Anatomy \ud83d\udccd",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Which prefrontal subregion is primarily engaged when a person actively holds a phone number in mind while mentally reversing the digits?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Orbitofrontal cortex (OFC)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Dorsolateral prefrontal cortex (DLPFC)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Calcarine sulcus",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Primary motor cortex",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Active manipulation and mental maintenance of information in working memory is driven primarily by the dorsolateral prefrontal cortex (DLPFC, BA 9/46).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "The Frontostriatal Circuit Architecture \ud83d\udd04",
+      "content": "## Alexander & DeLong's Five Parallel Loops\n\nThe frontal cortex does not operate in isolation. It forms five segregated, topographically organized **frontostriatal loops** with the basal ganglia and thalamus:\n\n1. **Skeletomotor Loop**: Supplementary motor area to putamen to globus pallidus to ventral lateral thalamus.\n2. **Oculomotor Loop**: Frontal eye fields to caudate to dorsomedial thalamus (controls voluntary saccades).\n3. **Dorsolateral Prefrontal Loop**: DLPFC to dorsolateral caudate to globus pallidus to ventral anterior thalamus (mediates executive functioning and working memory).\n4. **Lateral Orbitofrontal Loop**: OFC to ventromedial caudate to medial globus pallidus to thalamus (mediates behavioral inhibition and social restraint).\n5. **Anterior Cingulate Loop**: ACC to ventral striatum (nucleus accumbens) to ventral pallidum to thalamus (mediates motivated drive and exploratory volition).\n\n| Circuit | Cortical Origin | Striatal Target | Clinical Lesion Manifestation |\n| :--- | :--- | :--- | :--- |\n| **DLPFC Loop** | BA 9/46 | Dorsolateral Caudate | Dysexecutive syndrome, poor planning, perseveration |\n| **OFC Loop** | BA 11/12/47 | Ventromedial Caudate | Disinhibition, social inappropriateness, risk-taking |\n| **ACC Loop** | BA 24/32 | Ventral Striatum | Akinetic mutism, profound apathy, abulia |"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Frontostriatal Disruptions \u2699\ufe0f",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "A patient with a focal stroke in the head of the caudate nucleus exhibits symptoms identical to dorsolateral prefrontal damage. Why does this occur?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The patient also has an undiagnosed visual impairment",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The stroke disrupted the frontostriatal loop connecting the DLPFC to the caudate nucleus",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The caudate nucleus synthesizes all cortical neurotransmitters",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Subcortical structures cannot cause cognitive symptoms",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because frontal cortex and basal ganglia form closed functional loops, subcortical disruption of the caudate disconnects the circuit, mimicking focal cortical DLPFC pathology.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Neuroscience Pro Tip \ud83d\udca1",
+      "content": "### The Error-Related Negativity (ERN)\n\nWhen a person makes an error on an executive task, electroencephalography (EEG) records a sharp negative deflection peaking 50-100 ms after the mistake, termed the **Error-Related Negativity (ERN)**. This neural signal originates in the **Anterior Cingulate Cortex (ACC)** and reflects real-time conflict and error monitoring."
+    }
+  ]
+}

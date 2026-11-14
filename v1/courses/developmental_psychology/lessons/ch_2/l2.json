@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_2",
+  "title": "Teratology & Critical Periods of Prenatal Vulnerability",
+  "description": "Master Wilson's principles of teratology, critical windows of susceptibility, fetal alcohol spectrum disorders, and environmental toxins.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Teratology",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Principles of Teratogenic Action 🧪",
+      "content": "# Environmental Threats to the Unborn\n\nA **teratogen** (from the Greek *teras*, meaning monster) is any environmental agent—chemical compound, pharmaceutical drug, infectious pathogen, maternal disease, or toxic metal—that crosses the placental membrane and damages the developing embryo or fetus.\n\n### James Wilson's Six Principles of Teratology:\n1. **Susceptibility Depends on Developmental Stage**: The effect of a teratogen depends strictly on the exact gestational timing of exposure. The embryonic stage is the **critical period** for severe structural malformations.\n2. **Dose-Response Contingency**: Higher concentrations and longer durations of exposure produce progressively more severe developmental damage.\n3. **Genetic Susceptibility**: Maternal and fetal genotype dictates metabolic enzyme efficiency in detoxifying harmful compounds.\n4. **Specific Mechanisms of Pathogenesis**: Different teratogens attack specific cellular targets (e.g., inhibiting angiogenesis, causing cell apoptosis, disrupting neural crest migration).\n5. **Manifestations of Deviant Development**: Teratogenic outcomes culminate in four major clinical endpoints: death, malformation, growth retardation, and functional neurobehavioral deficits.\n\n| Teratogen Class | Common Examples | Primary Clinical Pathology & Target Systems |\n| :--- | :--- | :--- |\n| **Pharmaceuticals** | Thalidomide, Isotretinoin (Accutane) | Phocomelia (limb reduction), severe craniofacial and cardiovascular defects |\n| **Substances** | Alcohol, Nicotine, Cocaine | Fetal Alcohol Spectrum Disorders (FASD), placental abruption, low birth weight, SIDS |\n| **Infectious Pathogens** | Rubella, Cytomegalovirus, Zika Virus | Congenital rubella syndrome (cataracts, deafness), severe microcephaly, intracranial calcification |\n| **Environmental Toxins** | Methylmercury, Lead | Cerebral palsy, cognitive retardation, neurodevelopmental attention deficits |"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: Timing & Teratogen Sensitivity 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "A fetus is exposed to a toxic chemical during gestational week 5 (embryonic period) vs. gestational week 32 (late fetal period). What is the expected difference in pathology according to teratological principles?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Week 5 produces major anatomical malformations of organs; Week 32 produces functional, cognitive, or growth impairments",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Week 5 has no effect because the placenta blocks all molecules prior to week 12",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Week 32 produces missing limb buds while Week 5 produces minor behavioral quirks",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Both exposures produce identical phenotypes regardless of developmental timing",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Wilson's principles state that organogenesis during the embryonic period is vulnerable to gross anatomical malformations, whereas the fetal period is vulnerable to subtle functional, neurocognitive, and growth deficits.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Fetal Alcohol Spectrum Disorders (FASD) & Neural Mechanisms 🧠",
+      "content": "## Alcohol: The Leading Preventable Cause of Intellectual Disability\n\nEthanol readily diffuses across the placental barrier into fetal circulation. Because the immature fetal liver produces negligible amounts of **alcohol dehydrogenase**, the fetus is bathed in high blood alcohol concentrations for extended periods:\n\n### The FASD Continuum:\n* **Fetal Alcohol Syndrome (FAS)**: The most severe manifestation, defined by three diagnostic criteria:\n  1. **Characteristic Craniofacial Dysmorphology**: Smooth philtrum (absence of vertical groove above upper lip), thin upper lip vermilion, and shortened palpebral fissures (small eye openings).\n  2. **Prenatal and Postnatal Growth Retardation**: Height and weight persistently below the 10th percentile.\n  3. **Central Nervous System Damage**: Microcephaly, partial or complete agenesis of the **corpus callosum**, severe deficits in executive function, working memory, impulse regulation, and mathematical reasoning.\n* **Alcohol-Related Neurodevelopmental Disorder (ARND)**: Normal physical appearance and facial structures, but profound cognitive, attentional, and behavioral deficits resulting from binge drinking during second or third trimester fetal brain growth spurts."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Pathophysiology of FASD ⚡",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "Which set of physical features constitutes the classic facial dysmorphology triad observed in full Fetal Alcohol Syndrome (FAS)?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Prominent brow ridge, macrocephaly, and cleft palate",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Smooth philtrum, thin upper lip vermilion, and shortened palpebral fissures",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Large low-set ears, hyper-pigmented retina, and polydactyly",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Underdeveloped jaw, high nasal bridge, and ocular albinism",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Full FAS is clinically identified by the classic craniofacial triad: flattened philtrum, thin upper vermilion border, and short palpebral fissures.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "warning",
+      "title": "Clinical Warning: The Zero-Threshold Rule for Alcohol ⚠️",
+      "content": "## No Safe Trimester, No Safe Dose\n\nUnlike certain medications with established minimal therapeutic margins, **there is no known safe threshold of alcohol consumption during any stage of pregnancy**:\n\n* Even moderate maternal drinking can disrupt radial glial cell scaffolding in the fetal cortex, causing aberrant neuronal migration.\n* Medical guidelines globally advocate complete abstinence throughout conception, pregnancy, and lactation."
+    }
+  ]
+}

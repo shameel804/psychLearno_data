@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_4",
+  "title": "Working Memory Capacity, Cognitive Load & Measurement",
+  "description": "Examine Operation Span (O-Span) metrics, fluid intelligence correlations, and Sweller's Cognitive Load Theory.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Applied Working Memory",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Measuring the Mind's RAM: Complex Span Tasks 💻",
+      "content": "# Working Memory Capacity (WMC)\n\nSimple digit span (repeating numbers forward) merely measures passive storage. To measure dynamic executive working memory, researchers use **Complex Working Memory Span Tasks** that combine simultaneous storage and processing:\n\n### The Operation Span (O-Span) Paradigm (Turner & Engle, 1989):\nParticipants must verify a math equation while memorizing an unrelated letter:\n1. Solve: `(5 * 2) - 3 = 7?` (Click TRUE/FALSE) -> See letter: `K`\n2. Solve: `(8 / 4) + 6 = 9?` (Click TRUE/FALSE) -> See letter: `R`\n3. Solve: `(3 * 3) - 1 = 8?` (Click TRUE/FALSE) -> See letter: `M`\n4. Recall the letters in exact sequence: `K - R - M`.\n\n### Why WMC Matters Immensely:\n* WMC correlates extraordinarily highly with **General Fluid Intelligence (G_f)** ($r = 0.60$ to $0.80$).\n* High-WMC individuals are far better at maintaining goal-directed focus, filtering out cocktail-party distractions (Conway et al., 2001), resisting proactive interference, and solving complex problems under acute pressure!"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Check: Operation Span Metrics 📊",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "Why is an Operation Span (O-Span) task a much stronger predictor of real-world academic performance and reasoning ability than a standard forward digit span test?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It requires concurrent information processing and executive attentional control while actively maintaining items in memory",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It measures non-associative habituation in the spinal cord",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It requires perfect photographic visual memory",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It tests physical finger tapping speed",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Complex span tasks like O-Span evaluate executive attention: the ability to actively maintain goals in memory while executing demanding cognitive operations.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Cognitive Load Theory: John Sweller 🎒",
+      "content": "## Engineering Effective Learning Experiences\n\nAustralian educational psychologist **John Sweller** formulated **Cognitive Load Theory (CLT)** based directly on human working memory capacity limits. Since working memory is strictly finite, instructional design must optimize three types of cognitive load:\n\n### 1. Intrinsic Cognitive Load\n* The inherent difficulty of the material itself, determined by **element interactivity** (how many concepts must be processed simultaneously).\n* *Example*: Learning chemical bond balancing has higher intrinsic load than learning isolated state capitals.\n\n### 2. Extraneous Cognitive Load (The Enemy!)\n* Mental effort wasted on poor instructional design, confusing layouts, or redundant explanations.\n* *Example*: Splitting text and diagrams across different pages, forcing the learner to constantly look back and forth (**Split-Attention Effect**).\n\n### 3. Germane Cognitive Load (The Hero!)\n* Mental capacity devoted directly to constructing and automating schemas and long-term memory structures.\n\n| Type of Load | Source | Goal in Course Design |\n| :--- | :--- | :--- |\n| **Intrinsic** | Complexity of the psychological subject matter | Manage by chunking & scaffolding |\n| **Extraneous** | Confusing UI, clutter, redundant text | Minimize or eliminate |\n| **Germane** | Active schema construction & mastery practice | Maximize within working memory limits |"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: Cognitive Load Types 📚",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "A physics textbook separates an engine diagram on Page 10 from its explanatory labels on Page 12, forcing students to flip back and forth repeatedly. In Cognitive Load Theory, this design flaw creates high:",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Extraneous cognitive load",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Intrinsic cognitive load",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Germane cognitive load",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Sensory iconic capacity",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Extraneous cognitive load is mental effort wasted on poorly designed instructional formats (the split-attention effect) rather than learning the actual concept.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "The Modality Effect in Instructional Design 🎧",
+      "content": "## Expand Your Working Memory Bandwidth!\n\nAccording to Sweller and Mayer, you can effectively expand a learner's working memory capacity by utilizing **both** working memory channels simultaneously:\n* Instead of presenting an animation with heavy on-screen text (which clogs the visuospatial sketchpad and phonological reading loops),\n* Present the animation visually while delivering the explanation via **spoken narration**!\n* This splits the load across the Visuospatial Sketchpad and Phonological Loop, dramatically boosting learning efficiency!"
+    }
+  ]
+}

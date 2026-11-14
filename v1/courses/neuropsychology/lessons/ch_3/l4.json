@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_3",
+  "title": "Hemispheric Lateralization, Dichotic Listening & Split-Brain Phenotypes",
+  "description": "Explore Sperry and Gazzaniga's Nobel-winning split-brain discoveries, callosotomy manifestations, and right-ear advantage dynamics.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Hemispheric Specialization",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Sperry & Gazzaniga's Split-Brain Revolution \ud83e\udde0\u26a1",
+      "content": "# Two Minds in One Cranium?\n\nTo prevent the spread of lethal, intractable epileptic seizures, neurosurgeons performed **corpus callosotomy**\u2014surgically severing the 200+ million axonal fibers of the corpus callosum. In the 1960s, **Roger Sperry** (Nobel Prize 1981) and **Michael Gazzaniga** revealed that this surgical bisection creates two independent conscious cognitive systems operating in parallel within a single skull.\n\n### The Classic Split-Brain Experiment:\n* Fixating on a central cross: Visual stimuli flashed for <150 ms in the Left Visual Field (LVF) project exclusively to the **Right Hemisphere**.\n* Stimuli flashed in the Right Visual Field (RVF) project exclusively to the **Left Hemisphere**.\n\n### The Surprising Behavioral Dissociation:\n1. **Word flashed to RVF (Left Hemisphere)**: The patient immediately states the word aloud ('Apple') because the left hemisphere possesses speech production (Broca's area).\n2. **Word flashed to LVF (Right Hemisphere)**: The patient verbally insists: *'I saw nothing!'* However, if asked to reach behind a screen with their **left hand** (controlled by the right hemisphere), the left hand unerringly picks up an apple from a tray of objects!\n3. **The Left Hemisphere 'Interpreter'**: If the left hand performs an action dictated by the right hemisphere, the talking left hemisphere immediately fabricates a plausible rationalization to explain why it did it."
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Check: Split-Brain Processing \ud83d\udc41\ufe0f",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "A picture of a spoon is tachistoscopically flashed to the Left Visual Field (LVF) of a callosotomy patient. What will the patient report verbally, and what can their hands do?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "They say 'Spoon' and pick up the spoon with their right hand",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "They verbally claim to have seen nothing, but their left hand can tactilely identify and select the spoon",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "They experience immediate epileptic seizure",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "They write 'Spoon' with their right hand while singing",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The LVF projects to the mute right hemisphere. The patient cannot name it verbally, but the right hemisphere directs the contralateral left hand to retrieve the object tactilely.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Hemispheric Asymmetries & Dichotic Listening \ud83c\udfa7",
+      "content": "## Hemispheric Specialization Profiles\n\n* **Left Hemisphere Specialization**: Sequential, analytic processing, fine temporal resolution, phonological and grammatical syntax, and speech production.\n* **Right Hemisphere Specialization**: Holistic, synthetic processing, spatial configurations, facial recognition, emotional prosody (tone of voice), and metaphorical pragmatics.\n\n### Dichotic Listening & The Right-Ear Advantage (REA):\nDeveloped by Doreen Kimura, **dichotic listening** presents two competing auditory stimuli simultaneously into both ears (e.g. 'ba' in left ear, 'da' in right ear).\n* In over 85% of right-handed individuals, words presented to the **right ear** are reported with significantly higher accuracy (**Right-Ear Advantage**).\n* **Mechanism**: Contralateral auditory pathways are denser and faster than ipsilateral pathways. Stimuli entering the right ear travel directly to the left temporal language cortex, whereas left-ear speech must cross the corpus callosum, suffering slight attenuation and transmission latency."
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: Dichotic Listening Dynamics \ud83d\udc42",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "What is the primary anatomical explanation for the Right-Ear Advantage (REA) in verbal dichotic listening tasks?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The right ear canal is physically wider than the left ear canal",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Contralateral auditory projections are dominant, sending right-ear inputs directly to the language-dominant left hemisphere",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The right ear receives higher decibel audio signals",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The left ear has no connection to the thalamus",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Contralateral acoustic projections dominate ipsilateral pathways during competition; signals from the right ear cross directly to the left language cortex.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Callosal Alien Hand Syndrome \ud83d\udd90\ufe0f",
+      "content": "### When Hands Fight Each Other\n\nFollowing callosotomy or anterior corpus callosum stroke, patients may develop **intermanual conflict (Alien Hand Syndrome)**. The left hand operates autonomously against the patient's conscious will\u2014e.g. as the right hand buttons up a shirt, the alien left hand follows behind unbuttoning it, reflecting unintegrated right-hemisphere intentionality."
+    }
+  ]
+}

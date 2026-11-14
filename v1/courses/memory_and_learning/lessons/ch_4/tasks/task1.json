@@ -1,0 +1,12 @@
+{
+  "id": "task1",
+  "chapterId": "ch_4",
+  "title": "Deconstructing Sperling's Partial Report Paradigm: Calculating Iconic Decay Constants",
+  "description": "Analyze raw tachistoscope datasets across immediate vs delayed pitch-cue intervals to calculate iconic memory decay dynamics.",
+  "estimatedMinutes": 12,
+  "problemStatement": "A cognitive neuroscience laboratory replicates George Sperling's (1960) 3x4 letter matrix experiment (12 total letters presented for 50 ms). In the Partial Report condition, an auditory tone cues participants to recall one randomly chosen 4-letter row at varying Stimulus Onset Asynchronies (SOAs):\n\n* **Condition 1 (0 ms delay - immediate cue)**: Mean items recalled per row = 3.6 letters (out of 4).\n* **Condition 2 (150 ms delay)**: Mean items recalled per row = 2.8 letters.\n* **Condition 3 (300 ms delay)**: Mean items recalled per row = 2.1 letters.\n* **Condition 4 (1,000 ms delay)**: Mean items recalled per row = 1.3 letters.\n* **Baseline Whole Report Condition**: Mean total letters recalled = 4.2 letters (out of 12).\n\n### Your Analytical Mission:\n1. **Total Available Information Estimation**: Calculate the estimated total letters available in the sensory buffer for each of the 4 delay conditions (Formula: `Estimated Total = Mean Recalled per Row * 3 Rows`).\n2. **Decay Trajectory Graphing & Interpretation**: Explain why Condition 4's estimated total converges on the Whole Report baseline. What does this reveal about iconic decay kinetics?\n3. **Visual Masking Prediction**: Predict what would happen to partial report recall at 0 ms delay if a bright flash of light (visual masking) were presented immediately upon letter offset.",
+  "hints": [
+    "Hint 1: At 0 ms delay, 3.6 * 3 = 10.8 letters out of 12 were available in iconic memory!",
+    "Hint 2: Visual backward masking disrupts the iconic sensory register by overwriting retinal photoreceptor activation."
+  ]
+}

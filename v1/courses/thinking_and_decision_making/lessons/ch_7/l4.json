@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_7",
+  "title": "Formal & Informal Fallacies in Everyday Discourse",
+  "description": "Audit critical logical fallacies including ad hominem, straw man, false dilemma, post hoc ergo propter hoc, circular reasoning, and appeal to ignorance.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Fallacy Detection",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Corruptions of Logic: Formal vs. Informal Fallacies 🎭",
+      "content": "# What is a Fallacy?\n\nA **logical fallacy** is a flaw in reasoning that renders an argument invalid, unsound, or deceptive. In philosophical and psychological discourse, fallacies are categorized into two major classes:\n\n* **Formal Fallacies**: Structural breakdowns in the deductive form of the argument. Even if all premises were true, the structural syntax is broken (e.g., *Affirming the Consequent* or *Denying the Antecedent*).\n* **Informal Fallacies**: Flaws residing in the **content, relevance, or context** of the argument rather than its mathematical structure.\n\n### The Core Informal Fallacies of Modern Discourse:\n\n| Fallacy Name | Mechanism | Everyday Example |\n| :--- | :--- | :--- |\n| **Ad Hominem**<br>(To the Person) | Attacking the advocate's character, motive, or identity rather than refuting their argument | *'Don't listen to his climate model; he drives an SUV!'* |\n| **Straw Man** | Distorting, exaggerating, or oversimplifying an opponent's argument to make it easily defeated | *'My opponent wants to reduce military spending by 2%; clearly, she wants our nation to be invaded!'* |\n| **False Dilemma**<br>(Bifurcation) | Forcing a complex issue into two binary extremes while hiding viable middle options | *'Either you support this surveillance bill 100%, or you support terrorists!'* |\n| **Post Hoc Ergo Propter Hoc** | Falsely assuming that because Event B occurred after Event A, Event A must have caused Event B | *'I wore my lucky socks, and our team won; the socks caused the victory!'* |"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Identifying the Fallacy 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "A politician argues: 'Senator Davis claims we should invest more in public bus routes. But Davis wants to abolish all private automobiles and force every citizen to ride a bicycle in the snow!' What fallacy is being committed?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Modus Tollens",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Straw Man Fallacy (caricaturing and exaggerating the opponent's argument to make it ridiculous)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Begging the Question",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The Sunk Cost Fallacy",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The politician creates an exaggerated, extreme caricature of the original proposal (replacing 'more bus routes' with 'abolishing cars and forcing snow bicycles') to tear it down easily.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "The Traps of Ignorance & Circularity 🔄",
+      "content": "## Advanced Cognitive Fallacies\n\n### 1. Circular Reasoning (*Petitio Principii* / Begging the Question)\nAn argument where the conclusion is already smuggled into one of the premises. The arguer simply restates their claim in different words rather than providing external evidence.\n* *Example*: *'The CEO is a trustworthy person because she told us she never lies, and an honest person would never lie about their trustworthiness!'*\n\n### 2. Appeal to Ignorance (*Argumentum ad Ignorantiam*)\nClaiming that a proposition must be true simply because it has not yet been proven false (or claiming it must be false because it hasn't been proven true).\n* *Example*: *'No scientist has ever produced conclusive evidence that telepathy does not exist; therefore, telepathy is real!'*\n* *Logical Rule*: Absence of evidence is not automatically evidence of absence, but lack of disproof never constitutes proof of existence.\n\n### 3. The Slippery Slope Fallacy\nAsserting without evidence that an initial minor action will inevitably trigger a catastrophic chain reaction of extreme events.\n* *Example*: *'If we allow employees to work from home on Friday, soon nobody will ever work, productivity will hit zero, and the company will collapse!'*"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: The Appeal to Ignorance 🛸",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "A speaker asserts: 'Conspiracy X is definitely true because the government has failed to release any documents proving it didn't happen!' Which logical fallacy is this?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Appeal to Ignorance (Argumentum ad Ignorantiam)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Affirming the Consequent",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The Dunning-Kruger effect",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Anchoring and adjustment",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "An Appeal to Ignorance fallaciously shifts the burden of proof, claiming a claim must be accepted simply because the negative has not been definitively proven.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Debating Protocol: The Steel-Manning Technique 🛡️",
+      "content": "## The Antidote to the Straw Man\n\nIn elite philosophical and intellectual debates, practitioners employ **Steel-Manning**:\n* Before critiquing an opponent's perspective, **re-state their argument in the strongest, most compelling, and most persuasive form possible**.\n* Ask them: *'Did I capture your argument fairly, or did I miss anything?'*\n* Only when your opponent confirms you have articulated their position better than they could themselves do you begin your critique. Steel-manning elevates truth over ego!"
+    }
+  ]
+}

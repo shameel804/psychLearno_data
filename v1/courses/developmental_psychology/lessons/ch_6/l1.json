@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_6",
+  "title": "Theories of Language Acquisition: Nature vs. Interaction",
+  "description": "Examine Chomsky's Nativist LAD, Skinner's operant conditioning model, Bruner's LASS, and neural sensitive periods.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Theories of Language",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Great Linguistic Debate 🗣️",
+      "content": "# How Do Humans Master Language?\n\nWithin the first four years of life, every neurologically normal child masters the astonishingly complex grammar of their native language without formal academic schooling. How is this feat accomplished?\n\n### The Three Grand Theoretical Paradigms:\n1. **The Behaviorist Perspective (B.F. Skinner, 1957)**: Proposed that language is learned through standard operant conditioning, associative pairing, and imitation. Caregivers reinforce vocalizations that resemble words with smiles, food, and attention.\n2. **The Nativist Revolution (Noam Chomsky, 1959)**: Chomsky devastated behaviorism by articulating the **Poverty of the Stimulus** argument: the linguistic input children hear is full of slips of the tongue, broken sentences, and pauses, yet children effortlessly construct intricate syntactic rules. Chomsky proposed that humans are born with an innate **Language Acquisition Device (LAD)** containing an innate **Universal Grammar (UG)**—a pre-wired biological brain module containing the abstract principles common to all human languages.\n3. **The Social Interactionist Model (Jerome Bruner & Michael Tomasello)**: Argues that innate biological capacities interact dynamically with a rich social support network (**Language Acquisition Support System, LASS**). Children possess a powerful social drive to share mental states with caregivers, who scaffold linguistic growth through responsive dialogue.\n\n| Theoretical Model | Primary Driving Mechanism | View on Environmental Input | Theoretical Originator |\n| :--- | :--- | :--- | :--- |\n| **Behaviorist** | Operant reinforcement, stimulus-response association | Sole driver; shapes raw vocal behavior | B.F. Skinner |\n| **Nativist** | Innate biological Language Acquisition Device (LAD) | Merely triggers pre-wired Universal Grammar | Noam Chomsky |\n| **Social Interactionist** | Dynamic reciprocal synergy of biological predisposition and social interaction | Essential scaffold (LASS) providing social communicative context | Jerome Bruner & Michael Tomasello |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Chomsky's LAD vs. Skinner's Operant Conditioning 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "What central empirical argument did Noam Chomsky utilize to demonstrate that language cannot be acquired purely through operant conditioning and imitation?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Children only speak when physically isolated from parents",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The poverty of the stimulus and the infinite generativity of child sentences they have never heard or been reinforced for",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "All children learn Latin before their native tongue",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Language is controlled exclusively by peripheral motor reflexes in the tongue",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Chomsky pointed out that children constantly generate novel, grammatically creative sentences that they could never have heard or been reinforced for, requiring an internal generative rule system (the LAD).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Neurobiology & Sensitive Periods for Language 🧠",
+      "content": "## Specialized Neural Architecture\n\nLanguage is strongly lateralized to the left cerebral hemisphere in roughly 95% of right-handed individuals:\n\n* **Broca's Area** (Left inferior frontal gyrus): Dedicated to grammatical structure processing and motor speech production.\n* **Wernicke's Area** (Left posterior superior temporal gyrus): Dedicated to phonological decoding and semantic word comprehension.\n* **Arcuate Fasciculus**: The massive white matter tract connecting Broca's and Wernicke's areas, allowing seamless bidirectional translation between comprehension and speech planning.\n\n### Sensitive Periods for Language Acquisition:\n* **The Case of Genie**: Severely isolated and abused from age 20 months until age 13, Genie was entirely deprived of linguistic input during childhood. Despite intensive adult rehabilitation, while she learned hundreds of vocabulary words, she never mastered syntax, morphology, or grammatical recursion, demonstrating that the human brain's syntactic LAD operates within a **sensitive period that closes around puberty**.\n* **Deaf Children of Hearing Parents**: Deaf children not exposed to sign language until late childhood or adulthood display permanent grammatical deficits compared to native signers exposed to sign from infancy."
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Broca's Area & Sensitive Periods ⚡",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "What did the longitudinal study of severely isolated children like Genie reveal about the sensitive period for language acquisition?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Any adult can master complex native syntax regardless of age of first exposure",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "While semantic vocabulary can be learned in adulthood, native-level grammatical syntax requires linguistic exposure during an early sensitive period",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Human language requires zero social interaction to develop perfectly",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Syntax is localized exclusively in the right cerebellar hemisphere",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Genie's case demonstrated that syntax and recursive grammar depend on early neural exposure during a sensitive period; late learners can acquire vocabulary but struggle permanently with complex grammatical structures.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Linguistic Pro Tip: Statistical Learning in Infancy 🚀",
+      "content": "## Infants as Computational Statistical Trackers\n\nJenny Saffran's groundbreaking experiments revealed that 8-month-old infants detect word boundaries in fluent speech through **statistical probability learning**:\n\n* In a continuous stream like 'prettybaby', the probability that 'ty' follows 'pre' is very high (within a word).\n* But the probability that 'ba' follows 'ty' is much lower (crossing a word boundary).\n* Infants computationally track transitional probabilities across phonemes to carve words out of continuous audio streams!"
+    }
+  ]
+}

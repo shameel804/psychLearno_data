@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_4",
+  "title": "Representativeness, Base Rate Neglect & The Linda Problem",
+  "description": "Deconstruct Kahneman and Tversky's representativeness heuristic, the conjunction fallacy, and how stereotypic similarity overrides Bayes' rule.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Representativeness",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Judging by Similarity: The Representativeness Heuristic 👥",
+      "content": "# What is the Representativeness Heuristic?\n\nWhen evaluating probability, our brains naturally substitute a difficult question (*'What is the mathematical probability that X belongs to category Y?'*) with an easier question (*'How similar is X to my mental prototype of category Y?'*). This is the **Representativeness Heuristic** (Kahneman & Tversky, 1972).\n\n### The Lawyer-Engineer Paradigm (Kahneman & Tversky, 1973)\nParticipants were told that a psychological panel evaluated 100 professionals:\n* **Condition A**: 70 Engineers and 30 Lawyers.\n* **Condition B**: 30 Engineers and 70 Lawyers.\n* Participants read a personality sketch: *'Jack is a 45-year-old married man with four children. He is generally conservative, ambitious, and shows no interest in political or social issues. He spends most of his free time on home carpentry and mathematical puzzles.'*\n* **The Result**: In both conditions, participants estimated the probability that Jack was an engineer at over **90%**! They completely ignored the objective 70/30 base rates.\n\n### Base Rate Neglect:\n**Base rate neglect** is the cognitive tendency to overlook general prior statistical probabilities (the base rate) in favor of specific, individualized descriptive details, leading to massive diagnostic errors in medicine, law, and finance."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Base Rate Fallacy 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "A rare disease affects 1 in 10,000 people. A diagnostic test has a 99% accuracy rate (both true positive and true negative). If a randomly selected person tests positive, what is the approximate probability they actually have the disease?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "99%",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Less than 1% (roughly 1 in 100)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "50%",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "99.9%",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Out of 10,000 people, 1 has the disease (tests positive). Of the remaining 9,999 healthy people, a 1% false positive rate generates roughly 100 false positives! Thus, a positive test means roughly 1 true case out of 101 positive results (~1%). Ignoring the 1/10,000 base rate causes clinicians to assume 99%.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "The Linda Problem & The Conjunction Fallacy 🏦",
+      "content": "## Amos Tversky & Daniel Kahneman (1983)\n\nTo demonstrate the power of representativeness over mathematical logic, Tversky and Kahneman presented participants with the profile of a fictional character named **Linda**:\n> *'Linda is 31 years old, single, outspoken, and very bright. She majored in philosophy. As a student, she was deeply concerned with issues of discrimination and social justice, and also participated in anti-nuclear demonstrations.'*\n\nParticipants were asked which statement was more probable:\n1. **Statement A**: *'Linda is a bank teller.'*\n2. **Statement B**: *'Linda is a bank teller and is active in the feminist movement.'*\n\n### The Conjunction Fallacy:\n* **Over 85% of respondents** (including graduate students in statistics) declared that Statement B was more probable than Statement A!\n* **The Logical Violation**: By basic probability theory, the probability of two independent events occurring together (*conjunction*) can **never be greater** than the probability of either event alone:\n$$\\text{Prob}(\\text{Bank Teller } \\& \\text{ Feminist}) \\le \\text{Prob}(\\text{Bank Teller})$$\n* Every feminist bank teller is, by definition, a bank teller. The set of bank tellers contains all feminist bank tellers plus all non-feminist bank tellers!\n* Why did people fail? Because Statement B matches the vivid prototype of Linda's personality, System 1 substitutes stereotypic resemblance for probability logic."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: The Conjunction Fallacy ⚖️",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "Why is ranking 'Linda is a bank teller and active in the feminist movement' as more likely than 'Linda is a bank teller' a formal logical fallacy?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Because philosophy majors are legally barred from banking",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The conjunction of two conditions (A and B) can never be statistically more probable than either condition alone (A)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Because feminism is unrelated to social justice",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Because the Linda experiment was disproven during the replication crisis",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A subcategory (feminist bank tellers) cannot be larger than the overarching category that contains it (all bank tellers). Adding descriptive conditions strictly reduces or equals total probability.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Bayesian Thinking Protocol: Natural Frequencies 📊",
+      "content": "## Gerd Gigerenzer's Cure for Base Rate Neglect\n\nWhen medical professionals and judges are presented with probabilities formatted as percentages (e.g., '1% prevalence, 5% false positive rate'), over 80% fail to calculate true odds.\n\n* **The Natural Frequency Solution**: Translate percentages into concrete whole-number frequencies:\n  * *'Out of 1,000 women: 10 have breast cancer (9 test positive). Of the 990 who do not, 50 test positive by mistake. Total positive tests = 59. Therefore, 9 out of 59 have cancer (~15%).'*\n* Converting abstract percentages into natural counts activates our evolutionary counting mind, completely eliminating base rate neglect!"
+    }
+  ]
+}

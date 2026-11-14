@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_1",
+  "title": "Non-Associative Learning: Habituation, Sensitization & Dual-Process Theory",
+  "description": "Explore how single stimuli modify behavioral responsiveness without association, examining habituation, sensitization, and Kandel's Aplysia neurobiology.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Foundations of Learning",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Simplest Form of Learning 🌿",
+      "content": "# What is Non-Associative Learning?\n\nBefore animals learn to connect two separate events (like lightning and thunder), their nervous systems can learn from exposure to a **single repeated stimulus**. This fundamental adaptation is called **non-associative learning**.\n\n### The Two Core Mechanisms:\n* **Habituation**: A progressive *decrease* in the vigor or frequency of a behavioral response following repeated presentations of a benign, non-threatening stimulus.\n  * *Everyday Analogy*: You stop noticing the hum of an air conditioner or the ticking of a wall clock after sitting in a room for ten minutes.\n* **Sensitization**: A progressive *increase* in behavioral responsiveness following exposure to a noxious, intense, or highly arousing stimulus.\n  * *Everyday Analogy*: After hearing a terrifying car crash outside your window, you jump violently at a light tap on your shoulder.\n\n| Feature | Habituation | Sensitization |\n| :--- | :--- | :--- |\n| **Behavioral Outcome** | Response decreases over time | Response increases over time |\n| **Stimulus Valence** | Typically low-intensity, harmless | Intense, painful, or threatening |\n| **Adaptive Function** | Conserves cognitive resources & energy | Heightens vigilance & defensive readiness |\n| **Stimulus Specificity** | Highly stimulus-specific | Tends to generalize across sensory modalities |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Habituation vs Sensitization 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "A student moves into a dorm next to a train station. During week one, train whistles wake them repeatedly. By week four, the student sleeps soundly through passing trains. What psychological process occurred?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Sensitization",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Habituation",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Operant extinction",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Sensory fatigue",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Habituation is the decrease in behavioral response to a repeated, harmless stimulus. Unlike sensory fatigue (where sensory receptors are exhausted), habituated organisms can still perceive the stimulus if its characteristics change.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Dual-Process Theory & The Aplysia Breakthrough 🔬",
+      "content": "## Groves & Thompson's Dual-Process Theory\n\nPsychologists **Philip Groves and Richard Thompson (1970)** proposed that habituation and sensitization are not mutually exclusive; they occur concurrently in separate neural pathways:\n\n1. **The S-R (Stimulus-Response) System**: Operates along the shortest reflex arc connecting sensory input to motor output. It always produces **habituation** with repetition.\n2. **The State System**: Involves generalized arousal mechanisms (such as the reticular activating system and limbic structures). It produces **sensitization** when an organism is emotionally primed or threatened.\n\n### Eric Kandel's Nobel Prize Discovery in Aplysia\nNeuroscientist **Eric Kandel** studied the marine sea slug *Aplysia californica*, which possesses a simple nervous system with roughly 20,000 large, identifiable neurons:\n\n* **Gill-Withdrawal Reflex**: Gently touching the siphon causes the slug to withdraw its delicate gill for protection.\n* **Synaptic Habituation**: Repeated harmless squirts of water cause **presynaptic depression**: fewer calcium ions enter sensory terminals, reducing the quantity of glutamate neurotransmitter vesicles released onto motor neurons.\n* **Synaptic Sensitization**: Applying a brief electric shock to the tail activates facilitating serotonergic interneurons. Serotonin elevates intracellular cyclic AMP (cAMP) and Protein Kinase A (PKA), closing potassium channels and prolonging action potentials, triggering massive glutamate release!"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Synaptic Mechanisms ⚡",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "In Eric Kandel's seminal research on Aplysia, what cellular mechanism directly caused short-term habituation of the gill-withdrawal reflex?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Complete death of sensory neurons in the abdominal ganglion",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "A reduction in neurotransmitter (glutamate) vesicle release from presynaptic sensory terminals",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Loss of all post-synaptic glutamate receptors on motor neurons",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "A permanent blockade of all voltage-gated sodium channels",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Short-term habituation in Aplysia is driven by presynaptic depression: reduced influx of calcium ions leading to fewer glutamate vesicles fusing with the presynaptic membrane.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Distinguishing Habituation from Adaptation 💡",
+      "content": "## Psychology Pro Tip: The Dishabituation Test\n\nHow do researchers prove that a subject is genuinely habituated rather than experiencing **sensory receptor adaptation** (e.g., photoreceptors bleaching in bright light) or **motor fatigue** (tired muscles)?\n\nThey test for **dishabituation**!\n* If you introduce a novel, unexpected stimulus (e.g., a sudden soft beep), and the habituated response immediately returns to full strength, the sensory organs and muscles were never fatigued.\n* Dishabituation proves that habituation is a true central nervous system learning phenomenon!"
+    }
+  ]
+}

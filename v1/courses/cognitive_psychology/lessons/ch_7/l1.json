@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_7",
+  "title": "Structure of Language: Phonemes, Morphemes & Syntax",
+  "description": "Deconstruct the hierarchical layers of human language, from acoustic phonemes and morphological rules to generative syntax and Gricean pragmatics.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Linguistic Foundations",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Infinite Generativity of Human Language \ud83d\udcac",
+      "content": "# The Architecture of Speech & Thought\n\nUnlike animal communication systems, human language possesses **infinite generativity** (productivity)\u2014the capacity to combine a finite set of discrete symbols into an infinite variety of novel, grammatically legal sentences.\n\n### The Hierarchical Structure of Language:\n1. **Phonology (Phonemes)**: The smallest contrastive acoustic units of sound that distinguish meaning. For instance, swapping `/b/` for `/p/` transforms `bit` into `pit`. English utilizes roughly **44 phonemes**.\n2. **Morphology (Morphemes)**: The smallest meaningful units of language:\n   * **Free Morphemes**: Can stand alone as independent words (e.g., `dog`, `run`, `gentle`).\n   * **Bound Morphemes**: Prefixes, suffixes, and inflections that must attach to a stem (e.g., `un-`, `re-`, `-s`, `-ed`, `-ly`). The word `unbreakable` contains three morphemes: `[un-]` (bound) + `[break]` (free) + `[-able]` (bound).\n3. **Syntax**: The formal rule system specifying legal arrangements of words into phrases and sentences (e.g., Phrase Structure Grammar: $S \\rightarrow NP + VP$).\n4. **Semantics**: The literal meaning of words, phrases, and sentences.\n5. **Pragmatics**: The social rules governing language use in context to convey intended communicative meaning."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Morpheme Anatomy \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "How many morphemes are contained in the English word 'REPLAYED'?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "1 morpheme",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "2 morphemes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "3 morphemes ('re-' + 'play' + '-ed')",
+            "isCorrect": true
+          },
+          {
+            "id": "opt4",
+            "text": "7 morphemes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "'Replayed' consists of three distinct meaningful units: the prefix 're-' (again), the root 'play', and the past-tense inflection '-ed'.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Pragmatics & Paul Grice's Conversational Maxims \ud83d\udde3\ufe0f",
+      "content": "## Pragmatics: Understanding Between the Lines\n\nIf someone asks you at dinner, *\"Can you pass the salt?\"*, you do not reply, *\"Yes, I am physically capable,\"* and sit motionless. You understand the pragmatic conversational request.\n\nPhilosopher of language **Paul Grice (1975)** identified the **Cooperative Principle**, governed by four conversational maxims:\n\n1. **Maxim of Quantity**: Make your contribution as informative as required, but no more informative than necessary.\n2. **Maxim of Quality**: Do not state what you believe to be false or that for which you lack adequate evidence.\n3. **Maxim of Relation (Relevance)**: Be relevant to the current ongoing topic of conversation.\n4. **Maxim of Manner**: Avoid obscurity of expression and ambiguity; be brief and orderly.\n\nWhen speakers deliberately flout a maxim (e.g., answering *\"How was your date?\"* with *\"He had very clean shoes\"*), listeners generate conversational **implicatures** (inferring that the date was an unmitigated disaster!)."
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Gricean Maxims \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "If a professor writing a letter of recommendation for a doctoral program writes only: 'The candidate is punctual and has neat handwriting', which Gricean maxim is being flouted to communicate an implicature?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Maxim of Quantity (providing far less relevant information than demanded)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Maxim of Quality",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Phonological coarticulation",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Categorical boundary shift",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "By flouting the Maxim of Quantity (giving minimal superficial praise rather than substantive academic endorsement), the writer implicitly signals that the student is mediocre.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Surface vs. Deep Structure (Chomsky) \ud83d\ude80",
+      "content": "## Transformational Grammar\n\nNoam Chomsky demonstrated that sentences can share identical **Deep Structure** (underlying semantic meaning) while having completely different **Surface Structure** (phonetic/grammatical phrasing):\n* Active: *\"The dog chased the cat.\"*\n* Passive: *\"The cat was chased by the dog.\"*\nBoth convey identical deep propositional structures!"
+    }
+  ]
+}

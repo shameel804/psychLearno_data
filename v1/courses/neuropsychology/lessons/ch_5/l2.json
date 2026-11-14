@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_5",
+  "title": "Visual Object Agnosias: Apperceptive vs. Associative Deficits & Prosopagnosia",
+  "description": "Deconstruct Lissauer's dichotomy of visual agnosias, the Fusiform Face Area, face-blindness mechanics, achromatopsia, and akinetopsia.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Agnosias",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Lissauer's Classical Agnosia Dichotomy \ud83d\uddbc\ufe0f",
+      "content": "# What is Visual Agnosia?\n\nFirst coined by Sigmund Freud in 1891, **visual agnosia** is the inability to recognize visually presented objects that cannot be attributed to elementary sensory visual loss (acuity, visual fields), generalized intellectual decline, or language aphasia.\n\nIn 1890, Heinrich Lissauer divided visual agnosias into two fundamental stages of breakdown:\n\n### 1. Apperceptive Visual Agnosia:\n* **Mechanism**: Failure of early visual perceptual integration and structural representation. The patient cannot bind line segments into a coherent 3D shape.\n* **Clinical Features**: Cannot copy drawings of simple objects; cannot match identical shapes; fails the **Unusual Views Test**.\n* **Etiology**: Typically diffuse hypoxic/ischemic damage to bilateral lateral occipital cortices (e.g. following carbon monoxide poisoning).\n\n### 2. Associative Visual Agnosia:\n* **Mechanism**: Perceptual representation is constructed normally, but disconnected from stored semantic knowledge (*'normal percept stripped of its meaning'*).\n* **Clinical Features**: Can flawlessly copy complex drawings and match shapes, yet has no idea what the object is! Can immediately identify the object if allowed to touch it or hear it make a sound."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: Apperceptive vs. Associative \ud83c\udfa8",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "A stroke patient copies an intricate drawing of an anchor with photographic precision, but when asked what it is, guesses: 'An umbrella? A bird?'. When handed the physical anchor, they immediately exclaim 'It's an anchor!'. What is the diagnosis?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Associative visual agnosia",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Apperceptive visual agnosia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Wernicke's aphasia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Cortical blindness",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Intact copying proves normal perceptual construction; inability to name or explain the visual percept with preserved tactile recognition defines associative visual agnosia.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Prosopagnosia: Face-Blindness in the Human Brain \ud83d\udc64",
+      "content": "## Specialized Face Architecture\n\nHuman faces are processed holistically (as a unified gestalt) rather than by piecemeal features. **Prosopagnosia** is the inability to recognize familiar human faces, including close family members and even one's own reflection in a mirror!\n\n* **Neural Substrate**: Bilateral or right-lateralized lesions in the **Fusiform Face Area (FFA)** located in the fusiform gyrus (BA 37) and Occipital Face Area (OFA).\n* **Compensatory Strategies**: Prosopagnosic patients rely on non-facial cues to identify people: voice timbre, distinctive gait, eyeglasses, hairstyles, or jewelry.\n* **Covert (Unconscious) Recognition**: When shown photos of familiar versus unfamiliar faces, prosopagnosic patients show elevated **Skin Conductance Responses (SCR)** to familiar faces, proving that autonomic emotional recognition circuits operate unconsciously despite conscious face-blindness!"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Covert Face Recognition \ud83d\udcc8",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "What empirical finding demonstrates 'covert' (unconscious) face recognition in patients with severe prosopagnosia?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Significant autonomic skin conductance responses when viewing photos of family members compared to strangers",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Ability to sketch faces from memory",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Writing the names of famous celebrities",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Intact color perception in both eyes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Autonomic galvanic skin conductance responses spike when prosopagnosics view familiar faces, demonstrating spared implicit limbic recognition circuits.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Capgras Delusion vs. Prosopagnosia \ud83d\udc65",
+      "content": "### The Mirror Syndrome: Capgras Delusion\n\nNotice the stunning anatomical double dissociation:\n* **Prosopagnosia**: Conscious face recognition is destroyed, but unconscious autonomic emotional response is preserved.\n* **Capgras Delusion**: Conscious face recognition is intact (*'That woman looks exactly like my wife'*), but the unconscious emotional autonomic response is destroyed! Because the patient feels no warmth, they conclude: *'She must be an impostor/clone posing as my wife!'*"
+    }
+  ]
+}

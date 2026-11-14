@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_1",
+  "title": "Conditioning Phenomena: Acquisition, Extinction & Generalization",
+  "description": "Trace the lifecycle of a conditioned response from acquisition curves to extinction, spontaneous recovery, renewal, and stimulus generalization gradients.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Conditioning Dynamics",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "The Lifecycle of a Conditioned Response 📈",
+      "content": "# Dynamics of Classical Learning\n\nA conditioned response is not a static reflex; it evolves dynamically across repeated trials, environments, and temporal delays.\n\n### 1. Acquisition\n* The initial phase where an association is forged between CS and UCS.\n* Typically follows a negatively accelerating curve: learning happens rapidly during early trials and asymptotes as associative strength reaches maximum physiological capacity.\n\n### 2. Extinction: Not Unlearning, But Inhibitory Learning!\n* When the CS is presented repeatedly **without** the UCS, the amplitude and probability of the CR progressively decline.\n* **Crucial Discovery**: Extinction does **NOT erase** the original memory trace! Instead, the animal forms a new, competing inhibitory memory: \"The CS now signals no UCS.\"\n\n| Phenomenon | Description | Proof of Incomplete Erasure |\n| :--- | :--- | :--- |\n| **Spontaneous Recovery** | Reappearance of an extinguished CR after a rest interval without training | Shows original memory survived extinction |\n| **Renewal Effect** | Extinguished CR reappears when tested in a different physical context | Proves extinction is context-dependent |\n| **Reinstatement** | Free presentation of the UCS alone triggers recovery of extinguished CR | UCS re-activates latent associative pathways |"
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Extinction & Spontaneous Recovery 🔄",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "A dog's conditioned salivation to a bell is completely extinguished after 50 presentations of the bell without food. 24 hours later, the bell rings, and the dog salivates again. What is this phenomenon?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Sensitization",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Spontaneous recovery",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Sensory preconditioning",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Stimulus discrimination",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Spontaneous recovery is the sudden re-emergence of an extinguished conditioned response following a temporal delay, demonstrating that extinction is new inhibitory learning rather than memory erasure.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Generalization Gradients & Discrimination Training 🎯",
+      "content": "## Stimulus Generalization vs. Discrimination\n\nOnce an organism learns to fear or salivate to a specific stimulus, how does it respond to variations in the environment?\n\n### Stimulus Generalization\n* The tendency for stimuli resembling the original CS to evoke the CR.\n* **The Generalization Gradient**: The closer a novel test stimulus is to the original trained CS on physical dimensions (e.g., pitch, frequency, color wavelength), the stronger the elicited response.\n* *Evolutionary Advantage*: A predator's roar sounds slightly different each time; treating similar roars as dangerous promotes survival.\n\n### Stimulus Discrimination\n* The learned ability to distinguish between the reinforced CS and other non-reinforced stimuli.\n* Achieved through differential conditioning: presenting **CS+** (paired with UCS) alongside **CS-** (presented alone without UCS). Over trials, the organism responds vigorously to CS+ while showing zero response to CS-."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Generalization Gradients 🔍",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "In a conditioning experiment, a pigeon is trained to peck a key when illuminated by a 550 nm green light. When tested with 540 nm and 480 nm lights, the pigeon pecks rapidly at 540 nm but barely responds to 480 nm. What does this response pattern demonstrate?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "A stimulus generalization gradient",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Complete extinction of visual acuity",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Backward conditioning failure",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Motor fatigue in the neck muscles",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A generalization gradient shows that behavioral responding drops systematically as the test stimulus deviates farther from the original training stimulus along a physical dimension.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "warning",
+      "title": "Clinical Implication: The Renewal Effect in Addiction ⚠️",
+      "content": "## Why Context Matters in Therapy\n\nIn substance use disorders and phobia treatment, patients undergo extinction therapy in a clean, quiet clinic. They appear cured!\n\nHowever, when returning to their home neighborhood or social environment, the conditioned cravings or anxiety can suddenly return at full blast. This is the **ABA Renewal Effect**:\n* Learning occurred in Context A.\n* Extinction occurred in Context B.\n* Testing in Context A (or novel Context C) removes the inhibitory context signal!\n\n*Therapeutic Fix*: Clinicians must conduct extinction therapy across multiple diverse environments to generalize the inhibitory memory."
+    }
+  ]
+}

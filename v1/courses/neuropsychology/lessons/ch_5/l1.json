@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_5",
+  "title": "The Dual Visual Streams: Ventral 'What' and Dorsal 'Where/How' Pathways",
+  "description": "Examine Ungerleider & Mishkin's and Goodale & Milner's dual-stream models, Patient D.F., and the dissociation between perception and action.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Visual Pathways",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Beyond the Striate Cortex: Two Visual Streams \ud83d\udc41\ufe0f",
+      "content": "# Cortical Visual Architecture\n\nVisual processing begins in the retina and passes via the lateral geniculate nucleus to the primary visual cortex (**V1 / Striate Cortex, BA 17**). Upon exiting V1, visual information diverges into two anatomically and functionally distinct processing streams:\n\n### 1. The Ventral Stream ('What' Stream):\n* **Route**: V1 -> V2 -> V4 (color/form) -> Inferior Temporal Cortex (IT; BA 20, 21, 37).\n* **Function**: Object identification, shape recognition, conscious perceptual representation, and semantic matching.\n\n### 2. The Dorsal Stream ('Where' / 'How' Stream):\n* **Route**: V1 -> V2 -> V3 -> Area MT/V5 (motion) -> Posterior Parietal Cortex (BA 7, 39, 40).\n* **Function**: Spatial localization ('Where'), motion perception, and visually guided action ('How')\u2014directing reaching, grasping, and eye movements in real-time."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Visual Streams \ud83c\udfaf",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Which cortical visual pathway travels to the inferior temporal lobe to mediate conscious object recognition and form analysis?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Ventral 'What' stream",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Dorsal 'Where/How' stream",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Corticospinal tract",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Spinothalamic pathway",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The ventral stream projects from V1 into the inferior temporal lobe and is specialized for conscious object identification ('what').",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Patient D.F.: Perception vs. Action Dissociation \u2709\ufe0f",
+      "content": "## Goodale & Milner's Landmark Case\n\nIn 1988, a patient known as **D.F.** suffered hypoxic damage from carbon monoxide poisoning, causing bilateral necrosis in her lateral occipital ventral stream while sparing her primary visual cortex and dorsal parietal stream.\n\n### The Double Dissociation Paradigm (The Mail Slot Task):\n* **Perceptual Matching**: D.F. is shown a slotted disc tilted at various angles. When asked to rotate a hand-held card to match the slot's orientation, she performs at pure chance level\u2014she cannot consciously perceive the slot's angle.\n* **Visuomotor 'Posting' Action**: When instructed to *'slip the card into the slot like posting a letter'*, D.F. immediately reaches out and rotates her hand with flawless, millimeter-accurate orientation, posting the card smoothly on every trial!\n\n| Task | Patient D.F. (Ventral Lesion) | Optic Ataxia Patient (Dorsal Lesion) | Theoretical Meaning |\n| :--- | :--- | :--- | :--- |\n| **Perceptual Matching** | Severely Impaired (Chance) | Intact (Normal) | Ventral stream mediates conscious perception |\n| **Visuomotor Posting** | Intact (Flawless) | Severely Impaired | Dorsal stream mediates real-time motor action |"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Patient D.F. Insights \ud83d\udcec",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "What did Goodale and Milner conclude from Patient D.F.'s ability to post a card into a slot despite being unable to perceive its orientation?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The dorsal visual stream computes visual metrics for motor guidance independently of conscious ventral perception",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Vision is not processed in the brain at all",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Motor actions require the frontal lobes only",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Carbon monoxide poisoning cures blindness",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "D.F. established that unconscious visuomotor action ('vision-for-action') is mediated by the dorsal stream, separate from conscious 'vision-for-perception' in the ventral stream.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Specialized Visual Cortices: V4 & V5/MT \ud83c\udf08\ud83c\udfac",
+      "content": "### Modularity in Extrastriate Cortex\n\n* **Area V4 (Lingual / Fusiform Gyri)**: Specialized for color constancy. Lesions cause **cerebral achromatopsia** (the world appears in shades of dirty gray, while acuity remains intact).\n* **Area MT / V5 (Junction of Temporal, Parietal, Occipital)**: Specialized for motion perception. Lesions cause **akinetopsia** (motion blindness, Patient L.M.: moving objects appear as frozen freeze-frame snapshots; pouring tea appears frozen like a glacier)."
+    }
+  ]
+}

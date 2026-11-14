@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_3",
+  "title": "Learned Helplessness, Insight Learning & Mirror Neurons",
+  "description": "Investigate Seligman's learned helplessness, Köhler's chimpanzee insight paradigms, and Rizzolatti's discovery of cortical mirror neurons.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Advanced Cognitive Paradigms",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Learned Helplessness: Martin Seligman 🛑",
+      "content": "# When Control Is Lost: Learned Helplessness\n\nIn 1967, **Martin Seligman and Steven Maier** made a sobering discovery while investigating fear conditioning in dogs using a triadic experimental design:\n\n* **Group 1 (Escapable Shock)**: Received electric shocks but could turn them off by pressing a panel with their nose (controllable).\n* **Group 2 (Inescapable Yoked Shock)**: Received the exact same duration and intensity of shocks as Group 1, but their own panel did nothing. Their shocks were completely uncontrollable!\n* **Group 3 (No Shock Control)**.\n\n### The Shuttle Box Test Phase:\nAll dogs were placed in a two-compartment shuttle box where a warning light signaled upcoming shock. Dogs could easily escape by leaping over a low barrier.\n\n### The Tragic Behavioral Breakdown:\n* Group 1 and Group 3 learned to jump the barrier in seconds.\n* **Group 2 made zero attempt to escape!** They lay down on the electrified grid, whimpering quietly and passively absorbing the painful shocks.\n* **Learned Helplessness**: The debilitating expectation that outcomes are independent of one's actions, leading to motivational deficits, emotional depression, and cognitive blindness to future escape opportunities."
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Check: Learned Helplessness 🐕",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "What is the critical causal factor that induces learned helplessness in Seligman's experimental paradigms?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Experiencing an aversive event that is objectively uncontrollable and independent of one's behavior",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The absolute physical voltage of the shock",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "A biological lack of motor reflexes in the legs",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Receiving continuous reinforcement on a fixed ratio schedule",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "It is not the pain of the shock that creates helplessness, but the cognitive realization of lack of control (the outcome is independent of any voluntary action).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Insight Learning & The Mirror Neuron System 💡",
+      "content": "## Wolfgang Köhler's Insight Learning (\"Aha!\")\n\nDuring World War I, Gestalt psychologist **Wolfgang Köhler** studied chimpanzees on Tenerife island. He placed bananas out of reach outside the cage, providing bamboo sticks that were individually too short, but could be fitted together like a fishing rod.\n\nInstead of Thorndike's gradual trial-and-error, the chimp **Sultan** sat quietly, stared at the sticks and bananas, and suddenly assembled the two sticks and retrieved the food in one smooth motion!\n* **Insight Learning**: The sudden, novel restructuring of one's perceptual field that produces an immediate problem solution without physical trial-and-error.\n\n### The Neurobiology of Empathy: Mirror Neurons\nIn the 1990s, Italian neuroscientist **Giacomo Rizzolatti** recorded single neurons in macaque monkey **premotor cortex (Area F5)**:\n* A specific neuron fired when the monkey picked up a peanut.\n* Amazingly, the **exact same neuron fired** when the monkey simply watched the human researcher pick up a peanut!\n* **Mirror Neurons**: Specialized fronto-parietal circuits that fire both when performing an action and when observing another perform that same action, providing the physiological foundation for observational learning, empathy, and theory of mind."
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: Mirror Neurons 🐒",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "What neurobiological discovery in the premotor cortex provided a cellular mechanism explaining how animals can learn through observation?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Mirror neurons",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Purkinje cells",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Glial Schwann cells",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Occipital photoreceptors",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mirror neurons fire both during action execution and action observation, simulating observed behaviors directly within the motor system.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Pessimistic Explanatory Styles 🌧️",
+      "content": "## The Human Cognitive Side of Helplessness\n\nIn humans, Martin Seligman and Lyn Abramson found that learned helplessness is mediated by **explanatory style**:\n* **Pessimistic Style (High Depression Risk)**: Attributing failures to causes that are *Internal* (\"I am stupid\"), *Stable* (\"I will always fail\"), and *Global* (\"I ruin everything I touch\").\n* **Optimistic Style (Resilience)**: Attributing failures to causes that are *External* (\"That exam was tricky\"), *Unstable* (\"I'll prepare differently next time\"), and *Specific* (\"I struggle with trigonometry, but I'm great at geometry\")."
+    }
+  ]
+}

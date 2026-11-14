@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_3",
+  "title": "The Central Executive & Attentional Control",
+  "description": "Explore the supervisory attentional system, Miyake's three executive functions (updating, shifting, inhibition), and Baddeley's episodic buffer.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Executive Control",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "The Conductor of the Orchestra: Central Executive \ud83c\udfbc",
+      "content": "# The Central Executive\n\nThe **Central Executive** does not store data; it is an attentional control system managing the allocation of mental resources, focusing selective attention, switching tasks, and suppressing irrelevant habits.\n\n### Akira Miyake's Three Executive Functions (2000):\n1. **Inhibition of Prepotent Responses**: Overriding automatic, habit-driven impulses (tested via the Stroop task or Stop-Signal task).\n2. **Shifting / Cognitive Flexibility**: Switching fluidly between multiple tasks, operations, or mental sets (tested via the Wisconsin Card Sorting Test / WCST).\n3. **Updating Working Memory Representations**: Continuously monitoring and replacing outdated information with novel inputs (tested via the N-back or Keep-Track task).\n\n### Neural Substrate & Pathology:\nThe central executive relies critically on the **Prefrontal Cortex (PFC)**, particularly the Dorsolateral PFC (DLPFC). Damage leads to **Dysexecutive Syndrome**, characterized by:\n* **Perseveration**: Repeatedly performing a rule or action even after being informed it is incorrect.\n* **Utilization Behavior**: Involuntarily grabbing and using objects in sight (e.g., putting on someone else's eyeglasses on a desk)."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Miyake's Executive Functions \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "Which of Akira Miyake's three core executive functions is primarily measured by the Wisconsin Card Sorting Test (WCST)?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Acoustic rehearsal",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Cognitive task shifting / set-switching",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Sensory iconic decay",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Feature binding in V1",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "In the WCST, sorting rules change without notice (e.g., from color to shape). Participants must inhibit old rules and shift mental set, directly measuring cognitive flexibility/shifting.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "The Missing Link: Baddeley's Episodic Buffer (2000) \ud83d\udce6",
+      "content": "## The 4th Component of Working Memory\n\nIn 2000, Alan Baddeley updated his original model by adding a fourth component: the **Episodic Buffer**.\n\n### Why Was It Needed?\n* The phonological loop holds ~2 seconds of speech (about 5-6 words). Yet healthy humans can effortlessly recall a meaningful 16-word sentence verbatim!\n* How do visual images bind with phonological descriptions to form a single conscious experience? Neither the loop nor the sketchpad could integrate multi-modal information.\n\n### Key Features of the Episodic Buffer:\n* **Multimodal Binding**: Integrates phonological, visual, spatial, and long-term memory information into unified **episodic chunks**.\n* **Temporary Capacity**: A limited-capacity storage buffer controlled by the central executive.\n* **Bridge to LTM**: Serves as the crucial workspace where active working memory interfaces with long-term episodic memory storage."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: The Episodic Buffer \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "What primary theoretical problem motivated Alan Baddeley to introduce the Episodic Buffer into his working memory model in 2000?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Explaining how multimodal information (verbal, visual, LTM) is bound into unified conscious representations",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Proving that short-term memory has infinite storage capacity",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Replacing the prefrontal cortex with the cerebellum",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Demonstrating that sleep is unnecessary for memory retention",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The Episodic Buffer was added to explain how working memory combines diverse streams of information (phonological, visual, and semantic LTM) into coherent, temporary multimodal episodes.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Working Memory Architecture \ud83d\ude80",
+      "content": "## Complete Baddeley Model Architecture\n\n```\n          [ CENTRAL EXECUTIVE ]\n           /        |        \\\n          v         v         v\n    [Phonological [Episodic  [Visuospatial\n        Loop]       Buffer]    Sketchpad]\n          \\         |        /\n           v        v       v\n      [ LONG-TERM MEMORY STORAGE ]\n```\nAlways remember: The slave systems store information, the Central Executive directs attention, and the Episodic Buffer binds them together!"
+    }
+  ]
+}

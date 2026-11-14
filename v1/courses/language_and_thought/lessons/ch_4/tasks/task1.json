@@ -1,0 +1,12 @@
+{
+  "id": "task1",
+  "chapterId": "ch_4",
+  "title": "Statistical Learning Experiment Design: Segmenting Artificial Speech Streams",
+  "description": "Design a controlled psycholinguistic artificial language experiment measuring transitional probabilities, infant habituation, and preferential head-turn fixation times.",
+  "estimatedMinutes": 15,
+  "problemStatement": "You are a developmental cognitive psychology researcher replicating and extending Saffran, Aslin, & Newport's (1996) statistical word segmentation paradigm.\n\n### Your Research Mission:\n1. **Language Inventory Construction**: Formulate an artificial lexicon consisting of four 3-syllable trisyllabic nonsense words constructed from 12 distinct CV syllables (e.g., `dutaba`, `pidolu`, `kagomi`, `tesanu`). Specify the transitional probabilities within words ($TP = 1.0$) and calculate the exact transitional probabilities across word boundaries.\n2. **Acoustic Standardization**: Describe how the synthetic audio stream will be generated to eliminate confounding acoustic cues (e.g., controlling fundamental pitch, duration, and eliminating coarticulation).\n3. **Preferential Head-Turn Protocol**: Detail the behavioral testing setup: habituation phase duration, side-lamp fixation monitors, and operational definition of listening time across test trials comparing intact 'words' versus 'part-words' (syllable pairs spanning word boundaries).\n4. **Statistical Hypothesis Formulation**: Formulate directional hypotheses predicting millisecond fixation times for novel part-words vs familiar words under the novelty-preference framework.",
+  "hints": [
+    "Hint 1: Recall that with 4 words concatenated randomly without immediate repetition, the boundary transitional probability is 1/3 (~0.33).",
+    "Hint 2: Infants exhibit a novelty preference after sufficient familiarization, looking significantly longer toward the speaker playing part-word strings."
+  ]
+}

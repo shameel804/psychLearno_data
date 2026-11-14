@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_3",
+  "title": "Written Language Disorders: Alexia without Agraphia & Agraphia Classifications",
+  "description": "Deconstruct Dejerine's classic callosal disconnection syndrome of pure alexia, angular gyrus alexia with agraphia, and central agraphia subtypes.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Alexia & Agraphia",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Dejerine's Pure Alexia (Alexia without Agraphia) \ud83d\udcd6\u270d\ufe0f",
+      "content": "# The Splenial Disconnection Syndrome\n\nIn 1892, French neurologist **Joseph Jules Dejerine** described one of the most celebrated cases in behavioral neurology: a patient who completely lost the ability to read written text (**alexia**), yet could write long letters with perfect syntax and spelling (**without agraphia**). Hours later, the patient was utterly incapable of reading what he had just written!\n\n### The Neuroanatomical Double Lesion:\nPure alexia is caused by occlusion of the **left Posterior Cerebral Artery (PCA)** producing two simultaneous focal lesions:\n1. **Infarction of the Left Calcarine Occipital Cortex**: Blinds the patient to the right visual field (right homonymous hemianopia). The patient can only perceive visual text in their intact left visual field (processed by the right occipital cortex).\n2. **Infarction of the Splenium of the Corpus Callosum**: Destroys the white matter bridge that transfers visual information from the intact right occipital lobe over to the left angular gyrus (the language reading center).\n\n*The Result*: The language centers in the left hemisphere are fully functional for writing and speaking, but are entirely cut off from visual input."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Pure Alexia Mechanism \ud83d\udd0d",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "Why is a patient with pure alexia able to write fluently to dictation but unable to read back their own handwriting?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Their hands are controlled by the spinal cord without brain input",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Left hemisphere motor and orthographic writing centers are intact, but callosal damage prevents visual input from reaching the left angular gyrus",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "They suffer from selective blindness for letters printed in blue ink",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Reading and writing are handled in identical neurons in the cerebellum",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Writing utilizes intact left motor and language networks. However, visual input from the intact right occipital lobe cannot cross the damaged splenium to reach the left reading center.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Alexia with Agraphia & Agraphia Subtypes \u270d\ufe0f",
+      "content": "## Cortical Reading Centers vs. Spelling Routes\n\n### 1. Alexia with Agraphia (Angular Gyrus Syndrome):\n* **Anatomy**: Focal lesion in the left **Angular Gyrus (BA 39)**.\n* **Clinical Picture**: Severe loss of both reading and writing abilities. Spoken language comprehension and fluency remain relatively preserved.\n\n### 2. Neuropsychological Classification of Agraphias:\n* **Central Agraphias** (Disruption of spelling knowledge and lexical routes):\n  - **Surface (Lexical) Agraphia**: Impairment of the direct orthographic word-form route. Patients can spell regular words and phonetically transparent pseudo-words ('gosp'), but make regularisation errors on irregular words (spelling 'yacht' as 'Y-O-T' or 'flood' as 'F-L-U-D').\n  - **Phonological Agraphia**: Disruption of phoneme-to-grapheme conversion rules. Patients spell familiar regular and irregular words correctly, but completely fail to spell novel pronounceable non-words ('chark').\n  - **Deep Agraphia**: Disruption of both routes with semantic paragraphias in writing (e.g. dictated the word 'chair', but writes 'table')."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Surface Agraphia \ud83d\udcdd",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "A patient spells 'island' as 'I-L-A-N-D' and 'choir' as 'K-W-A-Y-R', relying entirely on phonetic sounding out. What type of agraphia does this represent?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Surface (Lexical) Agraphia",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Phonological Agraphia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Motor Apraxic Agraphia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Spatial Agraphia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Surface agraphia involves loss of access to visual orthographic word memories, forcing patients to rely on phoneme-to-grapheme rules which fail on irregular English words.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Bedside Letter-by-Letter Reading \ud83d\udd24",
+      "content": "### Letter-by-Letter Reading (Spelling Dyslexia)\n\nPatients recovering from pure alexia frequently adopt a compensatory **letter-by-letter reading strategy**. Instead of recognizing words as holistic visual units, they name each letter sequentially aloud ('C-A-T... cat!'). Reading latency increases linearly with word length (an extra 1-2 seconds per additional letter)."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_6",
+  "title": "Memory Consolidation: Synaptic vs. Systems Consolidation",
+  "description": "Trace how fleeting neural traces crystallize into permanent memories across synaptic cellular and hippocampal-neocortical systems.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Consolidation Dynamics",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "From Fragile Trace to Permanent Engram 🧬",
+      "content": "# The Stabilization of Memory\n\nWhen a new event is experienced, the memory trace is fragile, unstable, and vulnerable to disruption (head trauma, protein synthesis inhibitors, seizures). The biological process that progressively transforms this fragile trace into a stable, enduring long-term memory is **Consolidation**.\n\nNeuroscientists distinguish between two distinct temporal phases of consolidation:\n\n### 1. Synaptic (Cellular) Consolidation\n* Occurs at the local dendritic synapse level within **minutes to hours** following learning.\n* Driven by **Long-Term Potentiation (LTP)**:\n  * Influx of calcium via NMDA receptors triggers intracellular cascades (cAMP, PKA, MAPK).\n  * Activates transcription factors like **CREB** (cAMP response element-binding protein).\n  * Induces **gene transcription and de novo protein synthesis**, physically remodeling the synapse (enlarging dendritic spines and inserting AMPA receptors).\n* *Key Finding*: If a protein synthesis inhibitor (such as anisomycin) is injected within hours of training, the animal learns normally in the short term, but shows **zero long-term retention** 24 hours later!"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: Synaptic Consolidation 🧪",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "What happens if a rodent is administered a protein synthesis inhibitor immediately after acquiring an inhibitory avoidance task?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Short-term memory remains intact for 1-2 hours, but long-term memory fails to form 24 hours later",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The rodent exhibits photographic lifelong memory",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The rodent develops immediate cardiac arrest",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Sensory iconic memory increases to 10 minutes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Synaptic consolidation requires new protein synthesis to permanently remodel dendritic spines; blocking protein synthesis prevents long-term memory stabilization.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Systems Consolidation: The Hippocampus to Neocortex Hand-off 🧠",
+      "content": "## Systems Consolidation (Weeks, Months & Years)\n\nWhile synaptic consolidation stabilizes individual connections, **Systems Consolidation** reorganizes brain-wide memory representations across anatomical networks over weeks, months, or years.\n\n### 1. The Standard Consolidation Model (Squire & Alvarez, 1995):\n* **Early Stage**: The hippocampus acts as an essential centralized \"index\" or conductor, binding distributed sensory fragments across the neocortex (auditory cortex, visual cortex, motor cortex).\n* **Consolidation Phase**: Repeated co-activation (especially during slow-wave sleep) gradually forges direct **cortico-cortical connections** between these neocortical regions.\n* **Late Stage**: Neocortical links become self-sufficient. The memory becomes fully independent of the hippocampus!\n* *Clinical Proof*: Explains **Ribot's Law of Retrograde Amnesia**—amnesic patients lose recent memories prior to brain injury (which were still hippocampus-dependent) while preserving remote childhood memories (which had completed systems consolidation into neocortex).\n\n### The Role of Sleep in Systems Consolidation:\n* During **Slow-Wave Sleep (SWS)**, the hippocampus produces high-frequency **Sharp-Wave Ripples (SWRs)**, replaying waking neural firing sequences at 10x-20x speed, transferring representations to the neocortex!"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Ribot's Law ⏳",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "Why did Patient H.M. maintain intact, vivid memories of his childhood before age 16, despite having both hippocampi surgically removed in adulthood?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Childhood memories had completed systems consolidation over decades, becoming stored directly within neocortical circuits independent of the hippocampus",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Childhood memories are stored in spinal cord reflexes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The surgeons accidentally left one hippocampus intact",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "H.M. never actually possessed any childhood memories",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Systems consolidation transfers remote memories into distributed neocortical networks, rendering them immune to subsequent hippocampal lesions.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Reconsolidation: Memories Are Vulnerable When Recalled 🔓",
+      "content": "## Memories Are Not Stone Tablets!\n\nGroundbreaking research by Karim Nader (2000) revealed **Reconsolidation**:\n* Whenever a consolidated long-term memory is retrieved, it becomes **temporarily labile and unstable** again, requiring protein synthesis to re-lock!\n* *Clinical Application*: By administering beta-blockers (propranolol) or behavioral extinction during this reconsolidation window, therapists can weaken the emotional charge of traumatic PTSD memories!"
+    }
+  ]
+}

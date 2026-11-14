@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_2",
+  "title": "Thorndike's Law of Effect & Skinner's Operant Chamber",
+  "description": "Trace the foundation of instrumental learning from Thorndike's puzzle box cats to Skinner's operant conditioning and the three-term contingency.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Operant Foundations",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Thorndike's Puzzle Box & The Law of Effect 🐱",
+      "content": "# The Origins of Instrumental Conditioning\n\nIn 1898, American psychologist **Edward Thorndike** placed hungry cats inside wooden \"puzzle boxes\". To escape and obtain a piece of fish outside, the cat had to perform a specific action (such as pulling a loop of string or pressing a lever).\n\nInitially, the cats engaged in frantic, random scratching. By chance, they triggered the release mechanism. Across successive trials, the latency to escape steadily declined without sudden flashes of insight.\n\n### Thorndike's Law of Effect:\n* **Satisfying State of Affairs**: Responses followed by satisfying consequences become more strongly connected to the situation, making them **more likely to recur**.\n* **Annoying State of Affairs**: Responses followed by uncomfortable or annoying consequences have their connections weakened, making them **less likely to recur**.\n\n| Pioneer | Paradigm | Organism's Role | Key Concept |\n| :--- | :--- | :--- | :--- |\n| **Ivan Pavlov** | Classical Conditioning | Passive recipient of paired stimuli | Reflexive respondent behavior |\n| **Edward Thorndike** | Instrumental Conditioning | Active explorer emitting trial responses | Law of Effect & stamped-in habits |\n| **B.F. Skinner** | Operant Conditioning | Operates on the environment | Functional consequences & reinforcement |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Thorndike's Law of Effect 🧩",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "What primary conclusion did Edward Thorndike draw from his puzzle box experiments with cats?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Animals solve mechanical problems through sudden cognitive insight and mental reasoning",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Behaviors followed by satisfying consequences are stamped into the nervous system through gradual trial-and-error learning",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Instrumental learning requires direct observational imitation of other animals",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Cats only escape when guided by classical Pavlovian conditioning reflexes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Thorndike observed gradual, incremental latency curves: the cats learned through trial-and-error, where successful actions were reinforced and unsuccessful actions stamped out.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "B.F. Skinner & The Three-Term Contingency 🕹️",
+      "content": "## Skinner's Operant Paradigm\n\n**B.F. Skinner** expanded Thorndike's ideas into a comprehensive science of behavior: **Operant Conditioning**. While Pavlovian conditioning deals with *involuntary respondent* reflexes elicited by preceding stimuli, operant conditioning deals with *voluntary behaviors* emitted by the organism that \"operate\" upon the environment to produce consequences.\n\n### The Operant Chamber (\"Skinner Box\")\nA sound-attenuated chamber with a lever (or pigeon peck-key), a food dispenser, and stimulus lights. Every lever press is recorded automatically on a **cumulative recorder**, graphing rate of response in real time.\n\n### The Three-Term Contingency (The ABCs of Behavior):\n1. **A - Antecedent / Discriminative Stimulus (S^D)**: The environmental context or cue signaling whether a particular response will be reinforced (e.g., a green light is illuminated).\n2. **B - Behavior / Operant Response (R)**: The measurable action emitted by the organism (e.g., pressing the lever).\n3. **C - Consequence / Stimulus Consequence (S^R)**: The environmental change immediately following the behavior (e.g., a food pellet delivered or an electric shock avoided)."
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: The Discriminative Stimulus 🚦",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "In an operant chamber, a rat receives a food pellet for pressing a lever ONLY when a green light is lit. When a red light is lit, lever presses produce nothing. What is the green light?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Unconditioned Stimulus (UCS)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Discriminative Stimulus (S^D)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Conditioned Response (CR)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Primary Punisher",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A discriminative stimulus (S^D) sets the occasion for operant responding by signaling that reinforcement is available if the behavior is emitted.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Operant vs. Classical in Daily Life 💡",
+      "content": "## How to Instantly Tell the Difference\n\nAsk yourself: **Who controls the outcome?**\n* In **Classical Conditioning**, the outcome (food, shock) occurs regardless of what the subject does. The dog gets food whether it salivates or not.\n* In **Operant Conditioning**, the consequence is strictly contingent on the subject's behavior. If the rat doesn't press the lever, no food appears!"
+    }
+  ]
+}

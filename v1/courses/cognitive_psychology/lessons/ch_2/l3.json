@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_2",
+  "title": "Selective Attention & Auditory Filter Models",
+  "description": "Deconstruct the cocktail party phenomenon, dichotic listening, and the historic debate between Broadbent's early filter and Treisman's attenuation theory.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Selective Attention",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "The Cocktail Party Problem & Dichotic Listening \ud83c\udfa7",
+      "content": "# How Do We Focus Amid Chaos?\n\nAt a crowded, noisy cocktail party, dozens of conversations occur simultaneously. Yet, you can smoothly focus on your friend's voice while tuning out the surrounding roar. Colin Cherry (1953) termed this the **Cocktail Party Problem** and invented the **Dichotic Listening Paradigm**:\n\n* **Method**: Participants wear headphones presenting two different auditory messages simultaneously\u2014one to the left ear, one to the right ear. They are instructed to **shadow** (repeat aloud continuously) the message in the attended ear.\n\n### What Penetrates the Unattended Ear?\n* **Detected**: Physical auditory changes (e.g., switch from a male to a female voice, pitch changes, loud tones).\n* **Unnoticed**: Semantic shifts (e.g., switching the unattended speech from English to German, or playing speech backwards).\n* **The Anomaly**: If someone in the room utters your own name, your attention snaps to it immediately! Cherry's strict sensory filter could not explain this."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Dichotic Listening \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "In Cherry's dichotic shadowing experiments, which change in the unattended channel was virtually always noticed by participants?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The language switching from English to Latin",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The speech being played in reverse",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The speaker's voice switching from male to high-pitched female",
+            "isCorrect": true
+          },
+          {
+            "id": "opt4",
+            "text": "The message changing from poetry to mathematics",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Participants reliably detect low-level acoustic/physical alterations (such as voice gender, pitch, or volume) in the unattended ear, but miss semantic or linguistic changes.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Filter Theories: Broadbent, Treisman & Late Selection \ud83c\udf9a\ufe0f",
+      "content": "## Where Does the Attentional Bottleneck Lie?\n\nCognitive psychologists spent two decades debating the precise location of the attentional filter:\n\n### 1. Donald Broadbent's Early Filter Model (1958):\n* Sensory buffer holds all incoming signals briefly.\n* An all-or-nothing **filter** selects information based strictly on physical characteristics (pitch, ear of arrival).\n* Only filtered information passes into the limited-capacity channel for semantic meaning. Unattended information decays completely.\n\n### 2. Anne Treisman's Attenuation Theory (1964):\n* Replaced the all-or-nothing filter with an **attenuator** (\"volume knob\"). Unattended messages are not blocked; they are weakened.\n* Words pass to a **dictionary unit** where words have varying activation thresholds:\n  * Low threshold (easily activated): Your own name, \"Fire!\", emergency danger words.\n  * High threshold (requires loud, attended signal): Rare words (e.g., \"platypus\").\n\n### 3. Deutsch & Deutsch / Norman Late Selection Model (1963):\n* All sensory inputs are fully processed for semantic meaning; the bottleneck occurs later, at the point of conscious response selection and entry into memory."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Filter Bottlenecks \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "How did Anne Treisman explain why hearing your own name in an unattended ear captures conscious attention?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Your name bypasses the auditory cortex entirely",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Your name has an exceptionally low activation threshold in the dictionary unit",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The auditory filter turns off every 500 milliseconds",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "All words in the language possess identical sensory thresholds",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "In Treisman's attenuation theory, personally salient stimuli like your own name have permanently lowered activation thresholds, meaning even an attenuated (weakened) signal is sufficient to trigger recognition.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "warning",
+      "title": "Attentional Bottleneck Summary \u26a0\ufe0f",
+      "content": "## Early vs. Late Filter Comparison\n\n| Model | Filter Location | Processing of Unattended Inputs | Key Supporting Phenomenon |\n| :--- | :--- | :--- | :--- |\n| **Broadbent (1958)** | Early (before meaning) | Physical features only; no semantics | Shadowing failure for reverse speech |\n| **Treisman (1964)** | Early Attenuator | Weakened signal; activated if low threshold | Cocktail party name recognition |\n| **Deutsch & Norman (1963)** | Late (after meaning) | Complete semantic processing | Subliminal priming in unattended ear |"
+    }
+  ]
+}

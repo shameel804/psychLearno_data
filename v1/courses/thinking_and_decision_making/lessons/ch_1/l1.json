@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_1",
+  "title": "Mental Representations: Analogical Images vs. Symbolic Concepts",
+  "description": "Explore how the mind constructs internal models of the external world through analogical mental imagery, mental rotation, and symbolic propositional codes.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Representational Architecture",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Theater of the Mind 🎭",
+      "content": "# What is Thinking?\n\nAt its core, **thinking** is the internal cognitive manipulation of mental representations of information. When you contemplate what to eat for dinner, calculate a tip, or recall your childhood bedroom, your brain is not interacting directly with physical reality—it is manipulating internal surrogates called **mental representations**.\n\n### The Two Primary Mental Codes:\nCognitive psychologists classify mental representations into two distinct formats:\n\n* **Analogical Representations**: Mental representations that preserve the physical and perceptual characteristics of the stimulus they represent.\n  * *Example*: A mental picture of a golden retriever, a map of your hometown, or the sound of your mother's voice. When you picture a cat, your mental image has ears on top and four legs below, mirroring the spatial layout of a real cat.\n* **Symbolic (Propositional) Representations**: Abstract, arbitrary mental representations that do not physically resemble the objects or ideas they signify.\n  * *Example*: The written word \"CAT\", the spoken word \"gato\", or the number \"7\". There is nothing inherently furry or feline about the letters C-A-T; the link is purely conventional and symbolic.\n\n| Dimension | Analogical Representation | Symbolic Representation |\n| :--- | :--- | :--- |\n| **Relationship to Object** | Direct structural/perceptual resemblance | Abstract, arbitrary convention |\n| **Modality** | Sensory-rich (visual, auditory, spatial) | Linguistic, semantic, mathematical |\n| **Processing Mechanism** | Spatial scanning, mental transformation | Logical syntax, rule-based operations |\n| **Neural Substrates** | Primary & secondary sensory cortices | Left-hemisphere perisylvian language areas |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Mental Codes 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Which of the following represents an analogical mental representation rather than a symbolic one?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The algebraic equation E = mc²",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "A mental image of your living room furniture layout used to plan a rearrangement",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The dictionary definition of the word 'furniture'",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The traffic sign 'STOP' written in red capital letters",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A mental image of your living room layout preserves the spatial and physical dimensions of the physical objects, making it an analogical representation. Words and equations are symbolic representations.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Mental Rotation & The Shepard-Metzler Paradigm 🔄",
+      "content": "## Evidence for Analogical Imagery: Roger Shepard & Jacqueline Metzler (1971)\n\nDo we truly rotate pictures in our minds like 3D objects, or do we translate them into abstract propositional computer code? In 1971, **Roger Shepard and Jacqueline Metzler** conducted a legendary experiment that settled this debate.\n\n### The Experimental Setup:\n* Participants were shown pairs of three-dimensional geometric block figures.\n* In some pairs, the second object was identical to the first but rotated in 2D or 3D space by an angle between 0° and 180°.\n* In other pairs, the second object was a non-matching mirror-image distractor.\n* Participants pressed a button as quickly as possible to declare whether the objects were 'same' or 'different'.\n\n### The Groundbreaking Result:\nReaction time was **linearly proportional** to the angular difference between the two shapes! Rotating an object 120° took exactly twice as long as rotating it 60°. Participants actively swept the object through intermediate angles at a constant internal mental speed (roughly 60 degrees per second).\n\n> [!NOTE]\n> This proved that human visual mental imagery relies on analogical spatial codes: internal mental rotation mirrors physical rotation in real Euclidean space!"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Mental Rotation Findings 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "In Shepard and Metzler's mental rotation experiments, what critical finding supported the existence of analogical mental representations?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Participants responded in constant time regardless of rotation angle",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Reaction time increased linearly with the degree of angular disparity between figures",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Language areas in Broca's region showed maximal activation during rotation",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Participants could only rotate 2D shapes, failing completely on 3D objects",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The linear relationship between angular disparity and reaction time demonstrated that mental rotation is a continuous, analog process that mirrors physical rotation in space.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Dual-Coding Advantage 🚀",
+      "content": "## Paivio's Dual-Coding Theory\n\nPsychologist **Allan Paivio** demonstrated that memory and conceptual learning are dramatically enhanced when information is encoded using **both analogical (visual) and symbolic (verbal) representations** simultaneously.\n\n* When you study a psychological concept like the *Amygdala*, do not just memorize its verbal definition (*symbolic*).\n* Pair it with a vivid spatial image of an almond nestled deep inside the medial temporal lobe (*analogical*).\n* This creates two independent retrieval pathways, doubling your cognitive access speed!"
+    }
+  ]
+}

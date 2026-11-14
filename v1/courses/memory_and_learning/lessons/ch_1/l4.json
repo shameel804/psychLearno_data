@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_1",
+  "title": "Biological Preparedness, The Garcia Effect & Higher-Order Conditioning",
+  "description": "Investigate evolutionary constraints on learning, taste aversion mechanisms violating equipotentiality, and multi-tier second-order conditioning chains.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Advanced Conditioning",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "The Fall of Equipotentiality: The Garcia Effect 🐀",
+      "content": "# Biological Constraints on Learning\n\nFor decades, early radical behaviorists held the **Equipotentiality Principle**: the belief that any arbitrary stimulus (light, tone, smell) could be conditioned to any arbitrary response with equal ease in any species.\n\nIn 1966, **John Garcia and Robert Koelling** shattered this doctrine with their famous \"Bright, Noisy, Tasty Water\" experiment:\n\n* Rats drank sweet water paired simultaneously with flashing lights and loud clicking noises.\n* **Group 1** was made nauseous hours later by radiation or lithium chloride injection.\n* **Group 2** received immediate painful electric foot shocks.\n\n### The Astonishing Findings:\n* Nauseous rats developed a violent aversion to the **sweet taste**, but showed zero fear of the light or noise!\n* Shocked rats developed intense fear of the **light and noise**, but happily continued drinking the sweet water!\n\n| Conditioning Pair | Result with Nausea | Result with Electric Shock |\n| :--- | :--- | :--- |\n| **Taste (Internal cue)** | Robust Aversion Learned | Zero Conditioning |\n| **Light & Sound (External cues)** | Zero Conditioning | Robust Fear Learned |"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Check: The Garcia Effect 🧪",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "Why did Garcia and Koelling's findings on conditioned taste aversion fundamentally challenge traditional classical conditioning dogma?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Conditioning occurred with a delay of several hours and selectively paired internal visceral illness with taste cues",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It showed that animals can never learn to avoid poison under any circumstances",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It proved that electric shock is an ineffective unconditioned stimulus",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It demonstrated that extinction is physiologically impossible in mammals",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conditioned taste aversion violates two classic behaviorist rules: it forms across multi-hour delays (defying millisecond contiguity) and exhibits evolutionary selectivity (violating equipotentiality).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Seligman's Preparedness & Higher-Order Conditioning 🪜",
+      "content": "## Seligman's Biological Preparedness Theory\n\nPsychologist **Martin Seligman** proposed that evolutionary history places organisms on a biological preparedness continuum:\n* **Prepared Learning**: Associations critical for survival (e.g., taste-illness, heights, snakes, spiders) are acquired rapidly, often in a single trial.\n* **Unprepared Learning**: Neutral associations requiring standard effort (e.g., bells and food).\n* **Contraprepared Learning**: Associations an animal is biologically ill-equipped to learn (e.g., pairing a flash of light with stomach sickness in rats).\n\n### Higher-Order Conditioning (Second-Order Conditioning)\nConditioning can expand beyond direct primary reinforcers:\n1. **First-Order**: Light (CS1) is paired with Food (UCS) -> Light elicits Salivation (CR).\n2. **Second-Order**: A Tone (CS2) is repeatedly paired with the Light (CS1) without any food!\n3. **Result**: The Tone alone now elicits Salivation, despite never having touched food.\n* *Limitation*: Higher-order conditioning is typically weaker and highly vulnerable to extinction because CS1 is presented without UCS during second-order training."
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: Higher-Order Conditioning 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "A flashing red light is paired with a mild electric shock until it elicits fear. Later, a buzz sound is repeatedly paired with the red light without any shock. If the buzz sound alone now elicits fear, what is this an example of?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Sensory preconditioning",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Second-order conditioning",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Habituation",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Spontaneous recovery",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Second-order conditioning occurs when an established conditioned stimulus (CS1, red light) acts as an unconditioned stimulus to condition a second neutral stimulus (CS2, buzz).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Advertising & Higher-Order Conditioning 📱",
+      "content": "## How Marketers Leverage Second-Order Conditioning\n\nEver wonder why luxury brands pay celebrity athletes millions to stand next to a perfume bottle or wristwatch?\n* **First-Order Association**: The celebrity (CS1) is already associated with positive emotions, charisma, and social status (UCS) in the consumer's brain.\n* **Second-Order Pairing**: Placing the new product (CS2) beside the celebrity transfers those pleasant emotional responses (CR) directly to the product.\n* You buy the product because your brain has formed a second-order conditioned affective response!"
+    }
+  ]
+}

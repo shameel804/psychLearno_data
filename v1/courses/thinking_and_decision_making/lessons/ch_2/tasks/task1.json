@@ -1,0 +1,12 @@
+{
+  "id": "task1",
+  "chapterId": "ch_2",
+  "title": "Means-Ends Analysis & Subgoaling: Deconstructing the Tower of Hanoi",
+  "description": "Map the complete state-space search graph for a 3-disk Tower of Hanoi problem, analyzing intermediate subgoals, operator constraints, and working memory load.",
+  "estimatedMinutes": 12,
+  "problemStatement": "You are a cognitive architecture consultant analyzing human problem solving using Newell and Simon's Means-Ends Analysis framework on the classic 3-Disk Tower of Hanoi puzzle (Initial state: Disks 1, 2, 3 stacked on Peg A; Goal state: Disks stacked on Peg C; Rules: Move one disk at a time; never place a larger disk atop a smaller disk).\n\n### Your Analytical Mission:\n1. **Subgoal Decomposition**:\n   * Formulate the primary goal and decompose it into the three mandatory recursive subgoals required to achieve the minimal 7-move solution ($2^n - 1$).\n   * Identify the exact move where an inexperienced human player usually experiences the highest working memory load and hesitates.\n2. **Difference Reduction & Obstacle Handling**:\n   * Explain how the operator compares Peg A with Peg C to calculate the largest difference.\n   * Describe the precise cognitive subroutine invoked when a player attempts to place Disk 3 on Peg C but discovers Peg C is occupied by Disk 1.\n3. **Frontal Lobe Assessment**:\n   * The Tower of Hanoi is used clinically to assess executive dysfunction. Explain why patients with dorsolateral prefrontal cortex (dlPFC) lesions chronically violate rules or fail to set subgoals on this task.",
+  "hints": [
+    "Hint 1: To move Disk 3 to Peg C, Peg C must be empty, and Peg B must hold Disks 1 and 2. Therefore, moving Disks 1 and 2 to Peg B is a crucial mandatory subgoal.",
+    "Hint 2: Executive planning requires maintaining subgoals in working memory while suppressing the impulse to make moves that look immediately attractive but violate subgoals."
+  ]
+}

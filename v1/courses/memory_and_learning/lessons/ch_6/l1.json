@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_6",
+  "title": "Craik & Lockhart's Levels of Processing & Elaboration",
+  "description": "Deconstruct shallow versus deep semantic processing, Craik & Tulving's elaboration, and the powerful Self-Reference Effect.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Encoding Mechanisms",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Depth of Processing: Craik & Lockhart (1972) 🌊",
+      "content": "# It's Not How Long You Rehearse, It's How You Process!\n\nThe modal model claimed that simply holding an item in short-term memory through maintenance rehearsal automatically transferred it into long-term memory. But everyday experience proves this wrong: you can stare at a penny thousands of times in your life without being able to draw its exact face!\n\nIn 1972, **Fergus Craik and Robert Lockhart** proposed the **Levels of Processing (LOP)** framework: memory durability is a direct function of the **depth of mental analysis** applied during encoding:\n\n### The Hierarchy of Processing Depths:\n1. **Structural (Orthographic) Processing (Shallowest)**: Analyzing visual physical features (e.g., *\"Is the word printed in CAPITAL letters?\"*).\n2. **Phonemic (Acoustic) Processing (Intermediate)**: Analyzing speech sounds and rhyming (e.g., *\"Does the word rhyme with 'WEIGHT'?\"*).\n3. **Semantic Processing (Deepest)**: Analyzing meaning, conceptual relationships, and category membership (e.g., *\"Does the word fit into the sentence: 'The ___ galloped across the pasture'?\"*).\n\n### The Incidental Learning Discovery:\nIn incidental learning experiments, participants are NOT told they will be tested on memory; they are merely asked to answer structural, phonemic, or semantic questions. On subsequent surprise memory tests, **semantically processed words show 3 to 4 times higher recall** than structurally processed words!"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Levels of Processing 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "A student studying anatomy wants to remember the term 'Hippocampus'. According to Levels of Processing theory, which question will produce the most durable long-term memory trace?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "'Does the word sound like 'campus'?' (Phonemic)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "'Is the word printed in 14-point bold font?' (Structural)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "'How does this sea-horse shaped structure function in consolidating my personal episodic experiences?' (Deep Semantic)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt4",
+            "text": "'How many vowels are in the word?' (Structural)",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Deep semantic processing links the concept's meaning and functional role to existing cognitive schemas, creating a robust, retrievable memory trace.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Elaboration & The Self-Reference Effect 🪞",
+      "content": "## Expanding the Deep Code: Craik & Tulving (1975)\n\nDepth alone isn't the whole story. **Elaboration**—the richness of the associative network woven around the target item—dramatically boosts retention:\n* **Simple Frame**: *\"She cooked the [CHICKEN].\"* -> 30% Recall.\n* **Complex Elaborate Frame**: *\"The great bird swooped down and carried off the struggling [CHICKEN].\"* -> **75% Recall**!\n* Elaborative frames create multiple distinct retrieval pathways and descriptive cognitive hooks.\n\n### The Self-Reference Effect: Rogers, Kuiper, & Kirker (1977)\nWhat is the deepest semantic hook in the human brain? **Yourself!**\n* When participants evaluate whether adjectives describe themselves (*\"Are you GENEROUS?\"*), their recall is significantly higher than standard semantic processing (*\"Does GENEROUS mean the same as benevolent?\"*).\n* The self-concept is the most richly interconnected, emotionally salient schema in the human brain!"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: The Self-Reference Effect 👤",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "Why does relating a psychological theory to your own personal life experiences produce superior retention compared to standard textbook reading?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The Self-Reference Effect: the self-concept acts as an exceptionally rich, highly organized cognitive schema providing multiple associative retrieval routes",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Self-referencing triggers adrenaline surges that destroy sensory registers",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The brain stops using working memory when thinking about the self",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Self-referencing is an involuntary non-associative reflex",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The Self-Reference Effect provides the most potent mnemonic advantage by anchoring new material to our most elaborate cognitive schema: ourselves.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "The Generation Effect: Active Production ✍️",
+      "content": "## Slamecka & Graf's Generation Breakthrough\n\nIf you read a word pair: `FAST - SLOW`, you remember it moderately well.\nIf you are forced to generate the antonym yourself: `FAST - S____`, recall jumps by **50%**!\n* Generating information from your own cognitive operations produces vastly deeper semantic encoding than passive reading!"
+    }
+  ]
+}

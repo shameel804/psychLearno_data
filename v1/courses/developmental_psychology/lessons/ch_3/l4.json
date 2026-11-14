@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_3",
+  "title": "Sleep Cycles, Early Homeostasis & Infant Health",
+  "description": "Investigate infant sleep architecture, REM autostimulation, the triple-risk model of SIDS, and nutritional foundations.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Homeostasis & Health",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Infant Sleep Architecture & SIDS Epidemiology 🌙",
+      "content": "# Sleep: The Infant's Primary Occupation\n\nNewborns sleep 16 to 18 hours per day, divided into roughly six brief sleep periods spread across 24 hours. By 6 months, circadian melatonin secretion consolidates sleep into longer night stretches:\n\n### The REM Autostimulation Theory:\n* In adults, Rapid Eye Movement (REM) sleep constitutes roughly 20% of total sleep time. In full-term newborns, **REM sleep comprises 50%** (and up to 80% in premature infants!).\n* **Autostimulation Theory**: Because preverbal infants spend limited waking hours processing complex environmental stimuli, intense endogenous neural activation during REM sleep provides vital stimulation to promote central nervous system growth and synaptic stabilization.\n\n### Sudden Infant Death Syndrome (SIDS) & The Triple-Risk Model:\nSIDS is the sudden, unexpected death of an infant under 1 year of age that remains unexplained after thorough autopsy and death scene investigation. Medical consensus models SIDS via the **Triple-Risk Model**:\n1. **Vulnerable Infant**: An underlying biological defect in brainstem serotonergic signaling regulating autonomic arousal, cardiac control, and respiratory recovery from hypoxia.\n2. **Critical Developmental Window**: Peak incidence between 2 and 4 months, when cardiorespiratory autonomic reflexes transition from fetal subcortical to voluntary cortical control.\n3. **Exogenous Stressor**: Prone (stomach) sleeping position, soft bedding, co-sleeping on couches, maternal smoking exposure, or overheating.\n\n| Safe Sleep Recommendation | Underlying Pathophysiological Mechanism |\n| :--- | :--- |\n| **Supine (Back) Sleeping** | Keeps airway patent and prevents rebreathing exhaled carbon dioxide |\n| **Firm Sleep Surface without Pillows** | Eliminates suffocation hazards and entrapment risks |\n| **Room-Sharing without Bed-Sharing** | Facilitates parental monitoring while avoiding accidental rollover overlay accidents |\n| **Pacifier at Nap and Bedtime** | Enhances autonomic arousal threshold and maintains open upper airway |"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Check: SIDS Risk Factors & Triple-Risk Model 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "Under the Triple-Risk Model of SIDS, what anatomical/physiological defect has been repeatedly identified in the brainstems of infants who succumbed to SIDS?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Abnormalities in serotonergic receptor systems that regulate autonomic respiratory arousal from hypoxia",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Excessive enlargement of the frontal lobes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Premature ossification of the temporal bones",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Complete absence of the optic chiasm",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Autopsy studies demonstrate that SIDS victims often possess structural defects in brainstem serotonin (5-HT) receptors, impairing their ability to wake up or turn their heads when oxygen levels drop.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Nutrition, Breastfeeding & Early Growth Faltering 🍼",
+      "content": "## Fueling Infant Growth\n\nAn infant's energy needs are twice those of an adult per pound of body weight, with 50% of ingested caloric energy dedicated solely to supporting rapid brain growth:\n\n### Breast Milk vs. Formula:\n* **Human Breast Milk**: The evolutionary gold standard for the first 6 months of life. It supplies ideal lactose-to-protein ratios, easily digestible whey, long-chain polyunsaturated fatty acids (DHA and ARA) vital for retinal and brain myelination, and maternal **secretory Immunoglobulin A (IgA)** antibodies that line the infant's gut, drastically reducing bacterial gastrointestinal infections and otitis media.\n\n### Severe Nutritional Faltering Syndromes:\n* **Marasmus**: A devastating wasting disease caused by severe, diet-wide starvation lacking both protein and calories. The infant's body cannibalizes its own adipose and muscle tissue, producing an emaciated appearance, wrinkled skin, and extreme lethargy.\n* **Kwashiorkor**: Results from a diet severely deficient in protein despite adequate starch/carbohydrate calories. Hypoalbuminemia causes oncotic pressure failure in the blood, leading to fluid leaking into tissues and producing a characteristic **distended, swollen abdomen** (edema), skin lesions, and hair depigmentation."
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: Infant Malnutrition & Growth ⚡",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "A 14-month-old child weaned onto a pure starchy cassava gruel exhibits a swollen, distended abdomen, thinning depigmented reddish hair, and swollen ankles despite normal caloric intake. What condition is this child suffering from?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Marasmus",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Kwashiorkor",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Anorexia nervosa",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Positional plagiocephaly",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Kwashiorkor is caused by severe protein deficiency in the presence of adequate carbohydrate calories, causing abdominal fluid edema due to lack of blood albumin proteins.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Pediatric Pro Tip: Safe Infant Sleep Environment 🚀",
+      "content": "## The ABCs of Safe Sleep\n\nPublic health agencies summarize safe sleep guidance with the **ABC** mnemonic:\n\n* **A - ALONE**: In their own crib or bassinet, without soft pillows, bumper pads, plush toys, or heavy blankets.\n* **B - on their BACK**: Every single sleep, both night and naps.\n* **C - in a CRIB**: A firm, flat safety-approved mattress covered by a fitted sheet.\n\nFollowing these three rules has saved tens of thousands of infant lives worldwide!"
+    }
+  ]
+}

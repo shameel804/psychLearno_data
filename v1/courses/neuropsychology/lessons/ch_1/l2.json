@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_1",
+  "title": "The Neuropsychological Method: Double Dissociations & Lesion Studies",
+  "description": "Master the logic of the lesion method, single dissociations, and why double dissociations remain the cornerstone of cognitive modularity.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Methodology",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "The Lesion Method: Causality in Brain Science \ud83d\udd2c",
+      "content": "# Inferring Function from Dysfunction\n\nIn neuroscience, functional neuroimaging (fMRI, PET) reveals brain regions that are **correlated** with a cognitive task. However, correlation does not establish necessity. The **lesion method** remains uniquely powerful because it demonstrates **causality**: if damage to Structure X reliably abolishes Function Y, Structure X is essential for Function Y.\n\n### Etiologies of Lesions in Human Neuropsychology:\n* **Vascular Accidents (Stroke)**: Ischemic infarcts (arterial occlusion) or hemorrhagic bleeding produce focal neural necrosis.\n* **Traumatic Brain Injury (TBI)**: Focal contusions from skull impact and diffuse axonal injury from shearing forces.\n* **Neoplasms (Brain Tumors)**: Gliomas, meningiomas, and metastatic lesions cause focal compression and infiltration.\n* **Surgical Resections**: Planned ablations for intractable epilepsy (e.g. unilateral temporal lobectomy).\n* **Neurodegenerative Disease**: Selective vulnerability of neural populations (e.g. entorhinal cortex in early Alzheimer's)."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: Correlation vs. Causation \u26a1",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "Why does the lesion method provide causal evidence that fMRI alone cannot?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "fMRI only measures blood oxygenation correlates, whereas lesioning demonstrates which structures are necessary for performance",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Lesions always affect only a single neuron at a time",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "fMRI cannot record images in live human participants",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The lesion method does not require any behavioral testing",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "fMRI detects hemodynamic changes correlated with task performance, but active areas may be incidental epiphenomena. Lesions demonstrate whether a region is indispensable.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Single vs. Double Dissociations \ud83e\udde9",
+      "content": "## Establishing Functional Modularity\n\nHow do cognitive neuropsychologists prove that two cognitive tasks rely on independent neurological systems?\n\n### 1. Single Dissociation:\n* A patient with a lesion in Area A is tested on Task X and Task Y. The patient fails Task X but performs normally on Task Y.\n* **The Fatal Flaw**: Task X may simply be harder than Task Y! A damaged brain might fail the more resource-demanding task without there being two separate modules.\n\n### 2. Double Dissociation (The Gold Standard):\n* **Patient 1** (Lesion in Area A): Severely impaired on Task X, but intact on Task Y.\n* **Patient 2** (Lesion in Area B): Intact on Task X, but severely impaired on Task Y.\n\n| Dissociation Type | Patient 1 Pattern | Patient 2 Pattern | Theoretical Conclusion |\n| :--- | :--- | :--- | :--- |\n| **Single Dissociation** | Impaired on X, Intact on Y | *None tested* | Weak: Task X might simply be more difficult than Task Y. |\n| **Double Dissociation** | Impaired on X, Intact on Y | Intact on X, Impaired on Y | Strong: Tasks X and Y rely on separate, functionally independent neural systems. |"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: The Logic of Dissociation \ud83c\udfaf",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "Patient Alpha can comprehend spoken speech but cannot speak fluently. Patient Beta speaks fluently but cannot comprehend spoken speech. What does this double dissociation establish?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Speech production is simply more difficult than speech comprehension",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Speech production and comprehension depend on distinct, functionally separable cognitive and neural mechanisms",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Both patients suffer from generalized cognitive slowing",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Speech comprehension is handled exclusively by the right hemisphere",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because each patient is selectively impaired on one task while intact on the other, the pattern cannot be explained by task difficulty, proving modular functional independence.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "warning",
+      "title": "Methodological Pitfall: Diaschisis \u26a0\ufe0f",
+      "content": "### Beware the Distant Ripple: Diaschisis\n\nFirst described by Constantin von Monakow, **diaschisis** refers to a sudden loss of function in an anatomically intact, distant brain region caused by the sudden deprivation of excitatory input from a damaged site (e.g., crossed cerebellar diaschisis following a contralateral cerebral cortical stroke). Neuropsychologists must ensure that a deficit is not mistakenly attributed solely to the distant uninjured area."
+    }
+  ]
+}

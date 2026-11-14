@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_5",
+  "title": "False Memory Paradigms & Flashbulb Memories",
+  "description": "Deconstruct the DRM semantic lure paradigm, rich false memory implantation, and why flashbulb memories feel 100% accurate despite decaying in truth.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Memory Illusions",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "The Deese-Roediger-McDermott (DRM) Paradigm \ud83d\ude34",
+      "content": "# The Power of Semantic Association\n\nCan false memories be generated reliably in a laboratory within 60 seconds? James Deese (1959) and Henry Roediger & Kathleen McDermott (1995) created the **DRM Paradigm**:\n\n### The Experiment:\nParticipants listen to a 15-word list of strong semantic associates:\n`bed, awake, tired, dream, snore, yawn, blanket, doze, slumber, night, nap, sheet, pillow, rest, clock`\n\nNotice that the word **\"SLEEP\"** is never spoken. It is the unstated **critical lure**.\n\n### The Astonishing Results:\n* **False Recall**: Between **40% and 55% of participants falsely recall writing down \"sleep\"**!\n* **Phenomenology**: Participants report intense \"Remember\" judgments, claiming they vividly remember hearing the speaker pronounce the word.\n\n### Spreading Activation & Fuzzy Trace Theory:\n* **Spreading Activation**: Hearing each associated word sends converging activation along neural pathways into the central semantic node \"sleep\". The node becomes so hyper-activated that the brain attributes it to external sensory input.\n* **Fuzzy Trace Theory (Brainerd & Reyna)**: Memory encodes two traces: a detailed **verbatim trace** (surface words) and a conceptual **gist trace** (overall meaning). The critical lure matches the robust gist trace perfectly!"
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: The DRM Paradigm \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "In the DRM paradigm, what is the 'critical lure'?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "A loud noise that distracts the participant during recall",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The highly associated target word (e.g., 'sleep') that was never actually presented on the study list",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The monetary bonus awarded for perfect recall",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The first item on the list subject to the primacy effect",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The critical lure is the central non-presented thematic word that receives converging semantic activation from all list items, creating false recall.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Implanting Entire False Autobiographies & Flashbulb Memories \ud83d\udca5",
+      "content": "## Implanting Memories & Flashbulb Myths\n\nCan someone be made to remember an entire childhood event that never occurred?\n\n* **Loftus & Pickrell's \"Lost in the Mall\" Study (1995)**: Experimenters interviewed family members to obtain real childhood memories, then inserted one fabricated event: being lost in a shopping mall at age 5, crying, and being rescued by an elderly woman. By the third interview, **25% of participants fully believed the event occurred**, generating vivid sensory details and emotional dialogue!\n\n### Flashbulb Memories (Brown & Kulik, 1977):\nVivid, detailed memories for the circumstances under which one learned of shocking, highly consequential public tragedies (e.g., Challenger explosion, 9/11 attacks).\n\n### The Great Flashbulb Paradox (Neisser & Harsch, 1992; Talarico & Rubin, 2003):\n* **Subjective Confidence**: Remains at 100% over years; people swear their memory is photographic.\n* **Objective Factual Accuracy**: Decays at the exact same rate as ordinary everyday memories (e.g., where you parked your car last Tuesday)! Ulric Neisser re-tested students 2.5 years after the Challenger explosion: 25% gave completely conflicting accounts of where they were, despite supreme confidence."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Flashbulb Memories \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "What did empirical longitudinal studies by Neisser & Harsch and Talarico & Rubin reveal about flashbulb memories?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "They are biologically preserved by the amygdala and remain 100% factually accurate forever",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "While subjective confidence remains exceptionally high, objective factual accuracy decays at the same rate as ordinary memories",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Flashbulb memories are completely forgotten within 48 hours",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "They occur only in individuals with photographic eidetic memory",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Research shows a dissociation: emotional arousal inflates subjective confidence and vividness, but does NOT protect against factual memory decay and distortion over time.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Confidence vs. Accuracy \ud83d\ude80",
+      "content": "## Never Equate Confidence with Truth\n\nIn both clinical psychology and courtroom testimony, subjective certainty (\"I am 1000% sure I remember that\") correlates weakly with objective historical truth. High confidence reflects fluent retrieval, not factual accuracy!"
+    }
+  ]
+}

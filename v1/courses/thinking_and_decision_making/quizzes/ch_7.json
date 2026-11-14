@@ -1,0 +1,670 @@
+{
+  "id": "quiz_ch_7",
+  "chapterId": "ch_7",
+  "title": "Chapter 7 Mastery Quiz: Deductive & Inductive Reasoning",
+  "description": "Assess your comprehensive mastery of deductive vs inductive logic, syllogisms, validity vs truth, belief bias, Modus Ponens and Modus Tollens, Wason's selection task, mental models theory, and critical formal & informal fallacies.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch7_q1",
+      "type": "multiple_choice",
+      "question": "What is the defining characteristic of valid deductive reasoning compared to inductive reasoning?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "If the premises are true and the deductive form is valid, the conclusion is guaranteed to be true with logical necessity",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Deduction moves from specific observations to broad probabilistic generalizations",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Deduction can never be used in mathematical proofs",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Deductive conclusions are always subject to statistical margins of error",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Deduction provides logically necessary conclusions: if the premises are factually true and the structure is valid, the conclusion must be true.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q2",
+      "type": "multiple_choice",
+      "question": "In formal logic, what is the critical difference between 'validity' and 'truth'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "There is no difference; they are exact synonyms",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Validity refers strictly to the structural relationship between premises and conclusion, whereas truth refers to the empirical factual accuracy of the statements in the real world",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Validity applies only to science, while truth applies only to religion",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "An argument can only be valid if its premises are physically observable",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Validity is a structural property: an argument is valid if its premises logically force its conclusion, even if the premises themselves are factually false.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q3",
+      "type": "multiple_choice",
+      "question": "Consider the syllogism: 'Premise 1: All fish have wings. Premise 2: A salmon is a fish. Conclusion: Therefore, a salmon has wings.' What is the correct logical evaluation?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Structurally invalid and unsound",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Structurally valid, but unsound because Premise 1 is factually false",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Structurally sound and empirically true",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "An inductive generalization",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The syllogism is valid (the conclusion follows necessarily from the premises), but it is unsound because Premise 1 is empirically false in reality.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q4",
+      "type": "multiple_choice",
+      "question": "What is 'Belief Bias' in deductive syllogistic reasoning (Jonathan Evans, 1983)?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The tendency to judge the logical validity of an argument based on whether its conclusion matches one's real-world prior beliefs rather than its formal structure",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The belief that all logical puzzles are impossible to solve",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "A religious preference for ancient philosophy",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Refusing to accept mathematical theorems without visual graphs",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Belief bias leads people to accept invalid arguments with believable conclusions, and reject valid arguments with unbelievable conclusions.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q5",
+      "type": "multiple_choice",
+      "question": "In conditional reasoning ('If P, then Q'), what is the valid deductive inference rule known as 'Modus Tollens'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "P is true; therefore Q is true",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Q is false (not-Q); therefore P is false (not-P)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Q is true; therefore P is true",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "P is false; therefore Q is false",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Modus Tollens (denying the consequent) states that if 'If P, then Q' is true, and Q is false, then P must necessarily be false.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q6",
+      "type": "multiple_choice",
+      "question": "What is the logical status of the inference: 'If it rains, the baseball game is cancelled. The game was cancelled; therefore, it definitely rained'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Valid deduction via Modus Ponens",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Invalid formal fallacy: Affirming the Consequent",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Valid deduction via Modus Tollens",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "An inductive causal proof",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Affirming the Consequent is an invalid fallacy. The cancellation (Q) could have been caused by power outages, team illness, or scheduling conflicts, not just rain (P).",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q7",
+      "type": "multiple_choice",
+      "question": "In Peter Wason's classic (1966) Four-Card Task ([E], [K], [4], [7]), testing the rule: 'If a card has a vowel on one side, it has an even number on the other side', which cards MUST be turned over?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "[E] and [4]",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "[E] and [7]",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "All four cards",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Only [E]",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Card [E] tests Modus Ponens (must have even on back). Card [7] tests Modus Tollens (if it has a vowel on back, rule is dead!). Card [4] is irrelevant because consonants can have even numbers.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q8",
+      "type": "multiple_choice",
+      "question": "Why do over 60% of intelligent participants mistakenly choose to turn over Card [4] in Wason's selection task?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "They commit the fallacy of Affirming the Consequent, driven by a confirmation bias to seek matching even numbers",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "They misread the number 4 as the letter A",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Card [4] is mathematically required to prove the theorem",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Card [4] is physically closer to the subject's right hand",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Turning over [4] is Affirming the Consequent. The rule states 'Vowel implies Even', NOT 'Even implies Vowel'. A consonant on the back of [4] violates nothing.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q9",
+      "type": "multiple_choice",
+      "question": "According to evolutionary psychologists Leda Cosmides and John Tooby, why do people solve the Wason selection task with >75% accuracy when framed as a drinking-age social contract?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Alcohol expands working memory capacity by 50%",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Human cognitive architecture evolved specialized 'cheater-detection modules' to monitor social contracts (detecting individuals taking benefits without paying costs)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Abstract letters require verbal linguistic centers, while beer requires visual cortex",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Law students were the only participants in the drinking study",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Cosmides and Tooby demonstrated that human reasoning has evolved specialized adaptations for social exchange, enabling effortless detection of cheaters violating social rules.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q10",
+      "type": "multiple_choice",
+      "question": "In Philip Johnson-Laird's Mental Models Theory of deductive reasoning, what core cognitive mechanism replaces abstract formal logic?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Solvers construct internal spatial and perceptual mental simulations of the states of the world described by the premises",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Solvers consult truth tables stored in the cerebellum",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Solvers rely strictly on Pavlovian conditioning",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Reasoning is performed entirely by acoustic echoic loops",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Mental Models Theory asserts that humans reason by building concrete mental representations of possibilities, verifying if the conclusion holds across all simulated models.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q11",
+      "type": "multiple_choice",
+      "question": "What is the 'Principle of Truth' in Mental Models Theory?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Humans are incapable of telling lies",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "To minimize working memory load, individuals construct mental models representing what is true, but systematically fail to represent what is false, causing illusory inferences",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "All scientific theories must be accepted as absolute truth",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "A philosophical doctrine originating in ancient Greece",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Principle of Truth states that mental models represent true possibilities while omitting false states to save cognitive resources, leading to predictable reasoning errors.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "ch7_q12",
+      "type": "multiple_choice",
+      "question": "What is the core distinction between Deductive Reasoning and Inductive Reasoning?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Deduction provides absolute logical necessity from premises, whereas induction provides probabilistic likelihood based on empirical observations",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Deduction is only used by children, while induction is used by adults",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Induction is always 100% mathematically infallible",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Deduction requires scientific laboratory equipment",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Deductive arguments guarantee their conclusions if valid and sound; inductive arguments provide probable support that can be strengthened or weakened by new data.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q13",
+      "type": "multiple_choice",
+      "question": "What is the 'Problem of Induction' famously articulated by Scottish philosopher David Hume?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Induction cannot be logically justified without assuming that the future will resemble the past (a circular justification)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Electric induction coils overheat in cold climates",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Inductive logic causes brain damage in the parietal lobe",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Humans lack the sensory acuity to perceive birds",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Hume pointed out that no amount of past observations can logically prove that future events will follow the same pattern without circular reasoning.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "ch7_q14",
+      "type": "multiple_choice",
+      "question": "In Dedre Gentner's Structure-Mapping Theory of analogical reasoning, what differentiates a superficial comparison from a deep structural analogy?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Superficial comparisons match surface perceptual traits, whereas deep analogies map interconnected relational systems and causal laws between source and target",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Deep analogies must contain at least 500 words",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Superficial analogies only apply to animal behavior",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Deep analogies require EEG verification",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Insightful analogies map causal relations and functional structures across domains (e.g., solar system to atom), ignoring superficial physical attributes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q15",
+      "type": "multiple_choice",
+      "question": "What is an 'Ad Hominem' logical fallacy?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Attacking the personal character, motives, or identity of the speaker rather than addressing the substance and validity of their argument",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Assuming that all human actions are driven by instinct",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Concluding that an argument is true because a celebrity said it",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Arguing that nature is always superior to artificial technology",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "An Ad Hominem fallacy bypasses the actual argument and inappropriately targets the proponent's character or background.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q16",
+      "type": "multiple_choice",
+      "question": "What is the 'Straw Man' fallacy?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Building a scarecrow to keep birds out of fields",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Misrepresenting, exaggerating, or caricaturing an opponent's argument to make it easy to attack and refute",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Using physical threats to win a debate",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Claiming that an argument has no premises",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A straw man fallacy sets up a distorted, flimsy version of an opponent's true position and easily demolishes it to claim victory.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q17",
+      "type": "multiple_choice",
+      "question": "What is a 'False Dilemma' (Bifurcation fallacy)?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Framing an argument as if there are only two mutually exclusive alternatives, while deliberately ignoring nuanced intermediate possibilities",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Having to choose between two identical identical twins",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "A situation where no decision can ever be made",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "A legal dispute involving two corporations",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A false dilemma artificially constrains choice to an extreme 'either-or' binary, concealing middle grounds or alternate options.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q18",
+      "type": "multiple_choice",
+      "question": "What is the 'Post Hoc Ergo Propter Hoc' causal fallacy?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Falsely assuming that because Event B followed Event A in time, Event A must have been the direct cause of Event B",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Writing letters in Latin to appear intelligent",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Assuming that future events cause past events",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Arguing that correlation always disproves causation",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Post hoc ergo propter hoc ('after this, therefore because of this') conflates mere temporal correlation with genuine causal mechanisms.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q19",
+      "type": "multiple_choice",
+      "question": "What is 'Circular Reasoning' (Begging the Question / Petitio Principii)?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "An argument whose conclusion is already assumed or explicitly stated within one of its premises",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Walking in a circle while delivering a lecture",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Using geometric compasses to prove algebraic formulas",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "A discussion that lasts for more than 24 hours",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Circular reasoning smuggles the claim being argued into the supporting premises, producing no independent evidence for the conclusion.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q20",
+      "type": "multiple_choice",
+      "question": "What is an 'Appeal to Ignorance' (Argumentum ad Ignorantiam)?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Claiming that a proposition must be true because it has not yet been conclusively proven false (or vice versa)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Admitting that you do not know the answer to a question",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Insulting an opponent's educational background",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Voting for political candidates who have no policy platform",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Appeal to ignorance fallaciously asserts that lack of disproof serves as positive proof of a proposition's truth.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q21",
+      "type": "multiple_choice",
+      "question": "What is the 'Slippery Slope' fallacy?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Asserting without evidentiary support that an initial minor action will inevitably trigger an extreme, catastrophic chain of events",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Falling while skiing on ice",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "A gradual increase in corporate revenue",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The continuous decay of radioactive isotopes",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A slippery slope argument claims that taking one modest step will uncontrollably lead to an extreme disaster without providing causal evidence for the intermediate links.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q22",
+      "type": "multiple_choice",
+      "question": "What is the intellectual debating technique known as 'Steel-Manning'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Constructing the strongest, most charitable, and most compelling version of an opponent's argument before attempting to critique it",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Wearing physical armor during philosophical debates",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Refusing to concede any point even when proven mathematically wrong",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Shouting down opponents using a megaphone",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Steel-manning is the deliberate antidote to the straw man: you construct and refute the strongest possible formulation of the opposing viewpoint.",
+      "xpReward": 10,
+      "difficulty": 2
+    }
+  ]
+}

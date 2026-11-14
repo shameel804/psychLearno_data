@@ -1,0 +1,12 @@
+{
+  "id": "task1",
+  "chapterId": "ch_8",
+  "title": "Psychometric Analysis & Score Conversion in Clinical Neuropsychology",
+  "description": "Transform raw psychometric scores into Z-scores, T-scores, and percentile ranks to identify clinical impairment across a normative profile.",
+  "estimatedMinutes": 12,
+  "problemStatement": "A 45-year-old accountant who suffered an anterior communicating artery aneurysm rupture completes a standardized neuropsychological battery. Demographically adjusted normative data (Age: 45, Education: 16 years) are provided:\n\n* **Test 1: WAIS-IV Matrix Reasoning**: Raw = 18. Normative Mean = 10, SD = 3. (Scaled Score metric)\n* **Test 2: CVLT-3 Long-Delay Free Recall**: Raw = 4. Normative Mean = 12, SD = 2.5.\n* **Test 3: Trail Making Test Part B (Time in seconds)**: Patient Time = 145 sec. Normative Mean = 65 sec, SD = 20 sec.\n* **Test 4: Test of Memory Malingering (TOMM Trial 2)**: Score = 49 / 50.\n\n### Your Clinical Mission:\n1. **Score Transformations**: Calculate the Z-score and T-score for Tests 1, 2, and 3.\n2. **Impairment Classification**: Classify each test performance as Superior, Average, Mildly Impaired, Moderately Impaired, or Severely Impaired.\n3. **Effort Integrity**: Interpret the patient's score of 49/50 on the TOMM in terms of effort validity and forensic admissibility.",
+  "hints": [
+    "Hint 1: On TMT-B, higher time means worse performance! Z = -(145 - 65) / 20 = -4.0 (T = 10).",
+    "Hint 2: A TOMM score \u2265 45 on Trial 2 indicates intact, valid effort, ruling out suboptimal performance."
+  ]
+}

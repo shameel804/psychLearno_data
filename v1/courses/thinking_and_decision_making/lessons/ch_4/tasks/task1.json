@@ -1,0 +1,12 @@
+{
+  "id": "task1",
+  "chapterId": "ch_4",
+  "title": "Empirical Heuristic Audit: Replicating the Linda Problem & Base Rate Neglect",
+  "description": "Design and execute an experimental survey testing the Conjunction Fallacy and Lawyer-Engineer Base Rate Neglect across varying framing conditions.",
+  "estimatedMinutes": 12,
+  "problemStatement": "Tversky and Kahneman's heuristics research demonstrated that similarity and narrative plausibility consistently override probability theory.\n\n### Your Analytical Mission:\n1. **The Conjunction Fallacy Framing Duel**:\n   * Create two versions of the Linda Problem:\n     * Version 1 (Standard): Standard probability phrasing ('Which is more probable? A: Linda is a bank teller; B: Linda is a bank teller and active in the feminist movement').\n     * Version 2 (Natural Frequency): Frequencies phrasing ('There are 100 people who fit Linda's description. How many are: A: Bank tellers? B: Bank tellers and active in the feminist movement?').\n   * Explain why the Natural Frequency framing causes conjunction fallacy rates to plummet from 85% to under 20%.\n2. **The Medical Diagnostic Trap**:\n   * Calculate the true posterior probability for a patient who tests positive for a disease with 0.1% prevalence, 95% sensitivity, and a 5% false-positive rate.\n   * Explain how base rate neglect leads over 80% of practicing physicians to tell the patient they have a 95% probability of having the disease when the true probability is under 2%!",
+  "hints": [
+    "Hint 1: In natural frequency terms: out of 1,000 patients, 1 has the disease (tests positive), while 999 are healthy and 5% of them (~50 people) get a false positive. Total positive tests = 51. The true probability is 1/51 ≈ 1.96%!",
+    "Hint 2: Frequency framing forces the brain to visualize overlapping sets rather than comparing descriptive stereotypes against abstract single-event probabilities."
+  ]
+}

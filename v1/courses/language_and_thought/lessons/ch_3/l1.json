@@ -1,0 +1,134 @@
+{
+  "id": "l1",
+  "chapterId": "ch_3",
+  "title": "Real-Time Speech Perception & Auditory Illusions",
+  "description": "Examine the problem of acoustic invariance, coarticulation, Warren's phonemic restoration effect, the multisensory McGurk effect, and the Ganong effect.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Speech Perception",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Problem of Invariance & Coarticulation \ud83c\udf0a",
+      "content": "# Decoding the Acoustic Stream\n\nWhen we listen to someone speak, speech sounds reach our ears at a staggering rate of **15 to 25 phonemes per second**. Yet the physical sound wave contains no silent pauses between words! Furthermore, speech perception confronts the **Problem of Invariance**: there is no one-to-one correspondence between a specific acoustic waveform and a perceived phoneme.\n\n### Why Invariance Fails:\n* **Coarticulation**: Human articulators (tongue, lips, jaw) are in continuous physical motion. The production of one sound overlaps in time with the sounds immediately preceding and following it. The /d/ in 'di' has a rising acoustic formant frequency, while the /d/ in 'du' has a falling formant frequency, yet our brain perceives both as /d/.\n* **Speaker Variability**: Voices vary drastically in fundamental pitch, vocal tract length, regional accents, and speaking rates.\n\nTo solve this, the brain deploys powerful top-down perceptual mechanisms to reconstruct incoming auditory signals."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Coarticulation \ud83c\udf99\ufe0f",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "What is coarticulation in speech production?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The simultaneous physical movement of vocal articulators for adjacent phonemes, causing acoustic overlap between sounds",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Speaking two languages at the exact same moment",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "A clinical speech defect caused by damage to the cerebellum",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The complete absence of pauses between paragraphs",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Coarticulation occurs because speech muscles continuously prepare for subsequent phonemes while executing the current one, blending acoustic signatures.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Auditory Illusions: Phonemic Restoration & McGurk \ud83c\udfad",
+      "content": "## Illusions that Reveal the Mind\n\nPsycholinguists exploit sensory illusions to dissect real-time speech perception:\n\n### 1. The Phonemic Restoration Effect (Warren, 1970):\nWhen researchers remove an entire phoneme from a recorded sentence (e.g., the /s/ in 'legislatures') and replace it with an extraneous non-speech noise like a **cough** or a burst of static, listeners hear the complete, intact word *and* hear the cough occurring simultaneously in the background! Top-down contextual expectations literally hallucinate the missing phoneme into conscious auditory experience.\n\n### 2. The McGurk Effect (McGurk & MacDonald, 1976):\nA profound multisensory illusion:\n* Visual video shows a speaker's mouth articulating: **'GA-GA'**\n* Audio track plays the synchronized acoustic sound: **'BA-BA'**\n* What the brain actually hears: **'DA-DA'**!\n\nThe brain automatically fuses conflicting visual and auditory streams into an integrated perceptual compromise."
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Quick Check: The McGurk Effect \ud83d\udc41\ufe0f\ud83d\udc42",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "The McGurk effect demonstrates that speech perception is:",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "A multimodal perceptual process that automatically integrates visual lip-reading cues with auditory acoustic signals",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "A purely acoustic phenomenon entirely independent of visual information",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "An auditory defect found only in patients with temporal lobe lesions",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Limited to children under 5 years of age",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The McGurk effect shows that visual cues (lip movements) directly alter what we hear, demonstrating that speech perception is inherently multimodal.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "The Ganong Effect: Lexical Influence on Phonemes \ud83e\udde0",
+      "content": "## Top-Down Lexical Bias: The Ganong Effect\n\nIn 1980, William Ganong created an acoustic continuum between the voiceless stop /t/ and the voiced stop /d/ and appended them to word and non-word frames:\n* When an ambiguous sound halfway between /t/ and /d/ is placed before '-ash', listeners hear **'dash'** (a real word) rather than 'tash'.\n* When the exact same ambiguous sound is placed before '-ask', listeners hear **'task'** (a real word) rather than 'dask'.\n\nThis proves that top-down lexical knowledge (the contents of your mental dictionary) exerts an immediate gravitational pull on low-level acoustic phonetic categorization."
+    },
+    {
+      "id": "s_l1_6",
+      "type": "quiz",
+      "title": "Quick Check: The Ganong Effect \u2696\ufe0f",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_3",
+        "type": "multiple_choice",
+        "question": "What does the Ganong effect demonstrate about the interaction between word knowledge and speech perception?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Lexical knowledge creates a top-down bias that shifts ambiguous phonetic sounds into real words rather than non-words",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Acoustic signals are parsed without any influence from top-down vocabulary memory",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Non-words are recognized faster than familiar words in acoustic noise",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Phonemes are processed only after a sentence is completely finished",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The Ganong effect demonstrates that our knowledge of real words provides top-down feedback that resolves ambiguous acoustic inputs into known lexical entries.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

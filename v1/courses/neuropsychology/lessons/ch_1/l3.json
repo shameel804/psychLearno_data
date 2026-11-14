@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_1",
+  "title": "Functional Neuroanatomy for Neuropsychologists: Cortical & Subcortical Organization",
+  "description": "Review cortical lobes, Brodmann areas, subcortical basal ganglia and thalamic loops, and major white matter fasciculi essential for clinical localization.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Neuroanatomy",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "The Cortical Landscape: Brodmann's Map \ud83d\uddfa\ufe0f",
+      "content": "# Cytoarchitecture and Cortical Lobes\n\nIn 1909, German anatomist Korbinian Brodmann divided the human cerebral cortex into 52 distinct regions based on **cytoarchitecture**\u2014the microscopic organization and laminar thickness of cellular layers (Layers I through VI).\n\n### The Four Cortical Lobes:\n* **Frontal Lobe**: Bounded posteriorly by the **Central Sulcus** (Rolandic fissure). Subdivided into Primary Motor Cortex (BA 4), Premotor/Supplementary Motor areas (BA 6), and the vast Prefrontal Cortex (DLPFC, OFC, VMPFC, ACC).\n* **Parietal Lobe**: Extends from the Central Sulcus back to the Parieto-Occipital Sulcus. Contains Primary Somatosensory Cortex (BA 3, 1, 2), Superior Parietal Lobule (visuomotor integration), and Inferior Parietal Lobule (Supramarginal BA 40 and Angular BA 39 gyri).\n* **Temporal Lobe**: Separated from the frontal and parietal lobes by the **Lateral Sulcus** (Sylvian fissure). Houses Primary Auditory Cortex (Heschl's gyrus, BA 41/42), Wernicke's area (BA 22), and medial temporal structures (hippocampus, amygdala).\n* **Occipital Lobe**: Primary Visual Cortex (striate cortex, BA 17 / V1) surrounding the calcarine sulcus, bordered by visual association areas (extrastriate cortex, BA 18/19)."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Brodmann Areas \ud83d\udccd",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "Which Brodmann area corresponds to the primary motor cortex located on the precentral gyrus?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Brodmann Area 17",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Brodmann Area 4",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Brodmann Area 44",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Brodmann Area 3",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Brodmann Area 4 comprises the primary motor cortex on the precentral gyrus, characterized by giant Betz pyramidal cells that project directly down the corticospinal tract.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Subcortical Gateways & White Matter Highways \ud83d\ude84",
+      "content": "## Subcortical Loops & Connectivity\n\nCognition does not reside in the cortex alone. Subcortical nuclei and myelinated white matter tracts coordinate large-scale brain dynamics:\n\n* **The Thalamus**: The ultimate relay station. Specific nuclei project to discrete cortical sectors (e.g. Lateral Geniculate Nucleus to V1; Medial Geniculate Nucleus to A1; Pulvinar to parietal attention networks; Dorsomedial Nucleus to prefrontal cortex).\n* **The Basal Ganglia**: Striatum (Caudate + Putamen), Globus Pallidus, Subthalamic Nucleus, and Substantia Nigra. Modulate motor initiation, procedural habit learning, and executive frontostriatal loops.\n\n### Critical White Matter Fasciculi:\n| Tract Name | Trajectory | Primary Functional Role |\n| :--- | :--- | :--- |\n| **Corpus Callosum** | Interhemispheric bridge (200+ million axons) | Transfers sensorimotor and cognitive information between hemispheres |\n| **Arcuate Fasciculus** | Connects superior temporal to inferior frontal gyrus | Critical for phonological repetition and language transmission |\n| **Superior Longitudinal Fasciculus** | Connects frontal and parietal association cortices | Spatial attention, working memory, and visuomotor praxis |\n| **Uncinate Fasciculus** | Connects anterior temporal lobe to orbitofrontal cortex | Emotion regulation, semantic retrieval, and memory association |"
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Subcortical Systems \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "Which thalamic nucleus serves as the primary subcortical relay station for visual information traveling from the retina to the striate cortex?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Medial Geniculate Nucleus (MGN)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Lateral Geniculate Nucleus (LGN)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Ventral Posteromedial Nucleus (VPM)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Anterior Thalamic Nucleus",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The Lateral Geniculate Nucleus (LGN) relays retinal ganglion cell inputs to primary visual cortex (V1), whereas the MGN relays auditory inputs.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Anatomical Planes of Section \ud83e\udded",
+      "content": "### Visualizing the 3D Brain\n\nWhen viewing neuroimaging (CT, MRI), keep these standard planes in mind:\n* **Coronal (Frontal)**: Slices like a loaf of bread, dividing anterior from posterior.\n* **Sagittal**: Slices down the midline, dividing left from right. (Mid-sagittal shows the corpus callosum and medial cortex).\n* **Axial (Horizontal / Transverse)**: Slices horizontally, dividing superior (dorsal) from inferior (ventral)."
+    }
+  ]
+}

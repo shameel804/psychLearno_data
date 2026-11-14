@@ -1,0 +1,134 @@
+{
+  "id": "l4",
+  "chapterId": "ch_1",
+  "title": "Sentence Structure: Syntax, Generative Grammar & Ambiguity",
+  "description": "Explore Noam Chomsky's generative grammar, phrase structure rules, structural vs lexical ambiguity, and the power of syntactic recursion.",
+  "xpReward": 25,
+  "estimatedMinutes": 8,
+  "section": "Syntactic Architecture",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Syntax & Phrase Structure Grammars \ud83c\udf32",
+      "content": "# Syntax: The Rules of Sentence Architecture\n\n**Syntax** refers to the cognitive rules and constraints that dictate how words combine into grammatical phrases and sentences. A sentence is not a flat linear string of bead-like words; it is an organized, hierarchical tree structure.\n\nIn 1957, Noam Chomsky published *Syntactic Structures*, revolutionizing linguistics and cognitive psychology. Chomsky demonstrated that sentences possess internal hierarchical groupings called **constituents** (noun phrases [NP], verb phrases [VP], prepositional phrases [PP]).\n\n### The famous sentence that changed psychology:\n> *'Colorless green ideas sleep furiously.'*\n\nThis sentence is syntactically flawless (NP + VP with adverbial modification), yet semantically nonsensical ('green' cannot be 'colorless'; 'ideas' cannot 'sleep' or do so 'furiously'). Chomsky used this sentence to prove that **syntax is autonomous from semantics**: our minds process structural grammar independently of conceptual meaning."
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Syntax vs. Semantics \ud83c\udfaf",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "What did Chomsky's famous sentence 'Colorless green ideas sleep furiously' demonstrate to cognitive scientists?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Syntactic structure operates autonomously from semantic meaning",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "All grammatical sentences must make logical, real-world sense",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Language processing requires conscious visual mental imagery",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Semantics always precedes syntactic parsing in comprehension",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Chomsky showed that native speakers instantly recognize the grammatical validity of a sentence even when its conceptual semantics are completely impossible, establishing syntax as an autonomous cognitive module.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Lexical vs. Structural Ambiguity \ud83d\udd00",
+      "content": "## Unraveling Linguistic Ambiguity\n\nCognitive psycholinguists study how the brain resolves linguistic ambiguity to uncover real-time parsing mechanisms:\n\n* **Lexical Ambiguity**: A single word possesses multiple distinct meanings (e.g., 'He went to the bank'\u2014riverbank or financial institution?).\n* **Structural (Syntactic) Ambiguity**: A sentence can be parsed into multiple distinct phrase-structure trees with differing semantic interpretations, even though every individual word has an unambiguous meaning.\n\n### Classic Example of Structural Ambiguity:\n> *'The detective watched the spy with binoculars.'*\n\n1. **Interpretation A (Instrumental PP)**: The detective used binoculars to watch the spy. [VP -> watched [NP the spy] [PP with binoculars]]\n2. **Interpretation B (Modifier PP)**: The detective watched a spy who was holding binoculars. [NP -> the spy [PP with binoculars]]\n\n| Ambiguity Type | Cause | Example | Resolution Mechanism |\n| :--- | :--- | :--- | :--- |\n| **Lexical** | Polysemous or homophonic word | 'She held the bat.' | Contextual semantic priming |\n| **Structural** | Alternative hierarchical tree attachments | 'We saw the man with a telescope.' | Minimal attachment, late closure, situational context |"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Quick Check: Identifying Ambiguity \u2696\ufe0f",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "In the headline 'Enraged Cow Injures Farmer with Pitchfork', what type of ambiguity makes the sentence unintentionally humorous?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Structural ambiguity, because the prepositional phrase 'with pitchfork' can modify either the verb 'injures' or the subject 'cow'",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Phonemic ambiguity due to voice onset time delays",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Morphological overregularization",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Lexical ambiguity of the word 'farmer'",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "This is structural ambiguity: syntax permits two parse trees\u2014one where the farmer holds the pitchfork during the attack, and a bizarre one where the enraged cow wields the pitchfork.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Recursion: The Engine of Human Thought \ud83d\udd01",
+      "content": "## Syntactic Recursion\n\n**Recursion** is the syntactic operation that allows a phrase of a certain category to be embedded inside a phrase of the exact same category (e.g., a sentence inside a sentence, or a noun phrase inside a noun phrase):\n\n* *'Maria believes [that John knows [that Sarah suspected [that David lied]]].'*\n\nChomsky, Hauser, and Fitch (2002) proposed that syntactic recursion may be the single unique cognitive capacity evolved exclusively in human language (the 'Faculty of Language in the Narrow Sense'). Recursion allows finite brains to think and express unbounded, nested thoughts."
+    },
+    {
+      "id": "s_l4_6",
+      "type": "quiz",
+      "title": "Quick Check: Recursion \ud83d\udd04",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_3",
+        "type": "multiple_choice",
+        "question": "Which syntactic capability allows a speaker to embed a sentence inside another sentence indefinitely, producing statements like 'Alex thinks that Brenda knows that Chris left'?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Recursion",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Phonotactics",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Allophonic aspiration",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Inflectional leveling",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Recursion enables hierarchical self-embedding, allowing human minds to formulate infinite layers of nested propositional thoughts and social mental models.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

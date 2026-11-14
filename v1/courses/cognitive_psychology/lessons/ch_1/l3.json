@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_1",
+  "title": "Neuroimaging & Research Methods in Cognitive Psychology",
+  "description": "Evaluate the strengths and trade-offs of EEG, ERP, fMRI, PET, TMS, and the logic of double dissociations in establishing modular cognitive systems.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Neuroscience Methods",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Windows into the Thinking Brain: Temporal vs. Spatial Resolution \ud83d\udd2c",
+      "content": "# Resolving Brain Function in Time & Space\n\nCognitive neuroscience bridges mental models and neural physiology using techniques that differ across two critical dimensions: **temporal resolution** (when it happens) and **spatial resolution** (where it happens).\n\n### Primary Neuroimaging Techniques:\n* **Electroencephalography (EEG) & Event-Related Potentials (ERPs)**:\n  * *Strengths*: Superb millisecond-level temporal resolution; tracks ongoing neural oscillations.\n  * *Signature Waveforms*: **N400** (indexes semantic anomaly, e.g., reading \"He took his coffee with milk and socks\"); **P300** (indexes stimulus novelty and context updating).\n  * *Limitations*: Poor spatial localization due to the \"inverse problem\" of electrical volume conduction through the skull.\n* **Functional Magnetic Resonance Imaging (fMRI)**:\n  * *Mechanism*: Measures the **Blood-Oxygen-Level-Dependent (BOLD)** hemodynamic response.\n  * *Strengths*: High spatial resolution (~1-2 millimeters); captures deep subcortical structures.\n  * *Limitations*: Sluggish temporal resolution (~2-6 second hemodynamic delay).\n* **Transcranial Magnetic Stimulation (TMS)**:\n  * *Mechanism*: Applies magnetic pulses over the scalp to temporarily disrupt cortical processing (\"virtual lesion\").\n  * *Key Power*: Unlike fMRI and EEG which are correlational, TMS establishes **causality**.\n\n| Technique | Temporal Resolution | Spatial Resolution | Invasiveness | Causal vs. Correlational |\n| :--- | :--- | :--- | :--- | :--- |\n| **EEG / ERP** | Milliseconds (< 5 ms) | Low (> 2 cm) | Non-invasive | Correlational |\n| **fMRI (BOLD)** | Seconds (2-6 s) | High (1-3 mm) | Non-invasive | Correlational |\n| **TMS** | Milliseconds | Moderate (~1 cm) | Non-invasive | **Causal** |\n| **Lesion Method** | Static / Permanent | Varies | Invasive / Pathological | **Causal** |"
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Spatial vs. Temporal Resolution \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "Which neuroimaging technique provides millisecond-level temporal resolution to track the instant a cognitive semantic violation occurs?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Structural MRI",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Event-Related Potentials (ERP / EEG)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Positron Emission Tomography (PET)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Standard BOLD fMRI",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Event-Related Potentials (ERPs) directly capture continuous postsynaptic electrical currents with millisecond precision, making them ideal for tracking linguistic anomalies such as the N400 waveform.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "The Gold Standard: Single vs. Double Dissociations \ud83e\udde9",
+      "content": "## Dissociations and Cognitive Modularity\n\nHow do cognitive psychologists prove that two mental faculties\u2014such as face recognition and object recognition\u2014are mediated by independent cognitive systems?\n\n* **Single Dissociation**: Patient X has a lesion and performs poorly on Task A (faces), but normal on Task B (tools).\n  * *The Flaw*: Task A might simply be inherently harder than Task B! It does not prove separate neural modules.\n* **Double Dissociation**:\n  * Patient X: Impaired on Task A (faces), Intact on Task B (tools).\n  * Patient Y: Intact on Task A (faces), Impaired on Task B (tools).\n\n### Why Double Dissociations Matter:\nA double dissociation decisively refutes the task-difficulty explanation. It provides rock-solid empirical proof that Task A and Task B rely on functionally separate, modular cognitive systems."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Double Dissociations \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "Why is a double dissociation scientifically superior to a single dissociation in cognitive neuropsychology?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It requires only a single patient to prove complete brain modularity",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "It rules out the alternative explanation that one task was simply more difficult or demanding than the other",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "It can only be detected using radioactive tracer isotopes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It demonstrates that the brain functions as an equipotential aggregate mass",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A double dissociation requires two contrasting patient profiles, which conclusively eliminates the confound that one cognitive task was simply more difficult or sensitive to general brain damage.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "warning",
+      "title": "Methodological Warning: Reverse Inference \u26a0\ufe0f",
+      "content": "## Beware of the Reverse Inference Fallacy\n\nA common error in popular neuroimaging reports is **reverse inference**:\n* *Forward inference (valid)*: If a subject experiences romantic love, the anterior insula and caudate activate.\n* *Reverse inference (invalid)*: The anterior insula activated while viewing a smartphone, therefore the user loves their smartphone!\n\nBecause brain areas are multifunctional and participate in numerous distinct networks, observing activation in an area does not prove a specific emotional or cognitive state was occurring."
+    }
+  ]
+}

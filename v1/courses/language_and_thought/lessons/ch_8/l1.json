@@ -1,0 +1,134 @@
+{
+  "id": "l1",
+  "chapterId": "ch_8",
+  "title": "Clinical Aphasiology: Classical Syndromes & Lesion Mapping",
+  "description": "Master differential diagnosis across Broca's, Wernicke's, conduction, global, anomic, and transcortical aphasia syndromes through fluency, comprehension, and repetition.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Aphasia Syndromes",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Diagnostic Triad in Aphasiology \ud83e\ude7a\ud83e\udde0",
+      "content": "# The Clinical Map of Aphasia\n\n**Aphasia** is an acquired impairment of language production, comprehension, reading, or writing resulting from focal neuropathology (most commonly a left middle cerebral artery stroke).\n\nIn clinical cognitive neuropsychology, speech-language pathologists and neurologists classify aphasias using a systematic **Diagnostic Triad** of three core behavioral dimensions:\n1. **Fluency**: Is spontaneous speech output fluent (smooth cadence, normal phrase length, normal rate) or non-fluent (halting, effortful, telegraphic, fewer than 50 words per minute)?\n2. **Auditory Comprehension**: Can the patient comprehend single words, complex syntactic sentences, and multi-step conversational commands?\n3. **Repetition**: Can the patient repeat words and multi-word phrases verbatim after an examiner?\n\n| Aphasia Syndrome | Spontaneous Fluency | Auditory Comprehension | Verbatim Repetition | Primary Lesion Site |\n| :--- | :--- | :--- | :--- | :--- |\n| **Broca's** | Non-fluent (agrammatic) | Preserved | Impaired | Left posterior IFG (BA 44/45) |\n| **Wernicke's** | Fluent (jargon/paraphasias) | Severely Impaired | Impaired | Left posterior STG (BA 22) |\n| **Conduction** | Fluent | Preserved | **Severely Impaired** | Left arcuate fasciculus / Area Spt |\n| **Global** | Non-fluent | Severely Impaired | Severely Impaired | Extensive left perisylvian MCA territory |\n| **Anomic** | Fluent | Preserved | Preserved | Left anterior/inferior temporal lobe |\n| **Transcortical Motor** | Non-fluent | Preserved | **Preserved** | Dorsolateral frontal anterior to Broca's |\n| **Transcortical Sensory** | Fluent | Impaired | **Preserved** | Posterior parieto-occipital watershed |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Differential Diagnosis \ud83d\udcca",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "A stroke patient speaks in a fluent, melodic voice with normal grammar, understands spoken conversation well, but exhibits a catastrophic inability to repeat phrases like 'No ifs, ands, or buts'. What is the diagnosis?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Conduction aphasia",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Broca's aphasia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Global aphasia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Wernicke's aphasia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conduction aphasia is characterized by the hallmark combination of fluent spontaneous speech, preserved auditory comprehension, and selectively impaired verbatim repetition.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "The Transcortical Aphasias: The Power of Repetition \ud83d\udd04",
+      "content": "## Sparing the Perisylvian Circuit\n\nWhat distinguishes **Transcortical Aphasias** from the classic perisylvian syndromes? **Repetition is remarkably preserved!**\n\nIn watershed infarctions (hypoperfusion between the middle cerebral artery and anterior/posterior cerebral arteries):\n* The perisylvian language core (Broca's area, Wernicke's area, and the connecting arcuate fasciculus) remains anatomically intact, but is disconnected from the surrounding association cortex.\n* **Transcortical Motor Aphasia**: The patient is non-fluent and struggles to initiate spontaneous speech, but when the examiner says 'Repeat: The quick brown fox jumps over the lazy dog', they repeat the entire sentence fluently and effortlessly!\n* **Transcortical Sensory Aphasia**: The patient speaks fluently and repeats words perfectly (often exhibiting involuntary **echolalia**), yet has zero comprehension of what the words mean."
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Quick Check: Transcortical Syndromes \u26a1",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "What is the defining clinical characteristic that separates Transcortical aphasias from Broca's and Wernicke's aphasias?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Remarkably preserved verbatim repetition ability due to an intact perisylvian arcuate circuit",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Complete absence of any spoken output",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Permanent blindness in both eyes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Preserved musical whistled language only",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because the central perisylvian arcuate bridge remains intact while surrounding association cortex is damaged, verbatim repetition is preserved in transcortical aphasias.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Anomic Aphasia & Tip-of-the-Tongue States \ud83c\udff7\ufe0f",
+      "content": "## Anomic Aphasia: The Isolated Word Retrieval Deficit\n\nPatients with **anomic aphasia** speak fluently with normal grammar, comprehend language, and repeat phrases flawlessly. Their isolated, pervasive deficit is **anomia**: severe difficulty retrieving specific nominal labels (nouns and verbs).\n\nWhen attempting to name a pen, they experience a permanent, debilitating version of the 'tip-of-the-tongue' phenomenon:\n* *'It's the... you know... that thing you write with... it has ink inside... the scribbler...'* (**circumlocution**).\n\nAnomia provides clinical evidence that the phonological word-form lexicon (the acoustic label) is neurologically distinct from the underlying semantic conceptual network."
+    },
+    {
+      "id": "s_l1_6",
+      "type": "quiz",
+      "title": "Quick Check: Anomic Circumlocution \ud83d\udd8a\ufe0f",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_3",
+        "type": "multiple_choice",
+        "question": "When an anomic patient cannot retrieve the word 'clock' and says 'the round machine on the wall with the numbers that tells you when to wake up', what compensatory strategy are they using?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Circumlocution: talking around the unretrieved target word using intact semantic descriptions",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Phonemic restoration error",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Echolalia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Agrammatic syntax collapse",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Circumlocution is the classic compensatory hallmark of anomia: using descriptive phrases to communicate a concept whose specific lexical label cannot be accessed.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

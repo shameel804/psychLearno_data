@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_3",
+  "title": "Information Processing, Executive Function & Theory of Mind",
+  "description": "Deconstruct working memory capacity, the Marshmallow test, inhibitory control, and the False Belief Sally-Anne task of mentalizing.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Information Processing & ToM",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "The Mind as Computer: Information Processing & Executive Function 🖥️",
+      "content": "# Hardware Upgrades in the Child's Brain\n\nWhile Piaget focused on overarching qualitative stages, the **Information Processing perspective** views children's cognitive development as continuous improvements in computational 'hardware' (brain processing speed, working memory capacity) and 'software' (cognitive strategies, attention control).\n\n### Core Pillars of Executive Function (Prefrontal Cortex):\n* **Working Memory**: The mental workspace holding and manipulating information over short intervals (expands from 2 items at age 2, to 4–5 items at age 7, to 7 items in adulthood).\n* **Inhibitory Control**: The ability to suppress a prepotent (automatic) impulse in favor of a rule-governed action.\n  * *The Dimensional Change Card Sort (DCCS)*: Children sort cards by color (red vs. blue). Then the experimenter switches the rule to shape (rabbits vs. boats). 3-year-olds know the new rule verbally, but suffer **perseveration**—they physically keep sorting by color! By age 4–5, inhibitory control matures, and they switch rules effortlessly.\n* **Cognitive Flexibility**: Shifting attention between different task demands or changing perspectives.\n* **Delay of Gratification (Walter Mischel's Marshmallow Test)**: Children are given one treat and promised two if they can wait 15 minutes alone without eating it. Longitudinal follow-ups demonstrated that strategies (distraction, looking away, cognitive reframing) are the key to self-regulation.\n\n| Executive Function | Laboratory Measure | Real-World Child Manifestation |\n| :--- | :--- | :--- |\n| **Inhibitory Control** | Simon Says / Day-Night Stroop | Raising hand and waiting to be called on instead of shouting out |\n| **Working Memory** | Backward Digit Span | Remembering multi-step instructions ('Put on boots, grab backpack') |\n| **Cognitive Flexibility** | Dimensional Change Card Sort (DCCS) | Seamlessly transitioning from free play to cleanup time |"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Executive Function & DCCS 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "In the Dimensional Change Card Sort (DCCS) task, an experimenter tells a 3-year-old child: 'We are not playing the color game anymore. Now we play the shape game! Stars go here, trucks go there.' When shown a red truck, the child correctly says 'trucks go there,' but immediately places the card into the red bin. Why does this happen?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The child suffers from color blindness and cannot see trucks",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The child possesses the declarative rule knowledge, but immature prefrontal inhibitory control causes perseveration on the previously rewarded motor action",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The child has regressed into primary circular reactions",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The child is intentionally rebelling against the experimenter",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "This classic dissociation between knowledge and action in 3-year-olds demonstrates immature prefrontal inhibitory control: the child cannot suppress the dominant automated sorting response.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Theory of Mind (ToM) & The False Belief Breakthrough 🕵️",
+      "content": "## Reading Other Minds\n\n**Theory of Mind (ToM)** is the crucial social-cognitive understanding that other people possess their own internal mental states—desires, beliefs, perspectives, emotions, and knowledge—that differ from one's own, and that their behavior is guided by those mental states.\n\n### The False Belief Milestone (Ages 4 to 5):\nTo prove a child has a genuine Theory of Mind, researchers must show the child understands that someone else can hold a **false belief** (a belief that contradicts physical reality).\n\n### The Classic Sally-Anne Task (Baron-Cohen et al., 1985):\n1. Sally puts her marble into her **basket** and leaves the room.\n2. While Sally is away, mischievous Anne moves the marble into her **box**.\n3. Sally returns to look for her marble. The experimenter asks the child: *'Where will Sally look for her marble?'*\n* **The 3-Year-Old's Answer**: *'In the box!'* (Fails. The child assumes Sally knows what the child knows).\n* **The 4- to 5-Year-Old's Answer**: *'In the basket!'* (Passes! The child realizes Sally holds a false mental representation based on where she last left it).\n\n| Age | Theory of Mind Capacity | Response to False Belief Task |\n| :--- | :--- | :--- |\n| **Under 3.5 yrs** | Understands desires; struggles with beliefs | Predicts person will search where object actually is (Box) |\n| **4 to 5 yrs** | Understands representational mind & false beliefs | Predicts person will search where they mistakenly believe it is (Basket) |\n| **6+ yrs** | Second-order false beliefs ('He thinks she thinks...') | Complex social deception, sarcasm, irony, tactical secrecy |"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Quick Check: The Sally-Anne False Belief Task 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "In the Sally-Anne false belief task, what does a child's answer that Sally will look for her marble in the 'basket' signify?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The child failed to pay attention to Anne moving the marble",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The child has achieved Theory of Mind, recognizing Sally holds a false belief distinct from reality",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The child is exhibiting preoperational animism",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The child has poor working memory and forgot the box existed",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Passing the false belief task by predicting Sally will search where she mistakenly thinks it is (the basket) proves the child understands people act based on their mental beliefs rather than objective reality.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Developmental Insight: The Emergence of Lying 🚀",
+      "content": "## Why A Child's First Lie is a Cognitive Triumph!\n\nWhen a 4-year-old with chocolate smeared across their face insists: *'I didn't eat the cupcake, an invisible bear did!'*, parents are often horrified.\n\n* **The Developmental Reality**: Lying requires immense cognitive sophistication! To tell a lie, a child must:\n  1. Hold the truth in working memory.\n  2. Inhibit the impulse to blurt out the truth.\n  3. Understand **Theory of Mind**—recognizing that the parent's mind holds a different set of beliefs that can be intentionally manipulated!\n* Celebrate the cognitive leap in Theory of Mind, while gently teaching moral honesty."
+    }
+  ]
+}

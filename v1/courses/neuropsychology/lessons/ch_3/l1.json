@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_3",
+  "title": "Classical & Modern Models of Language: From Wernicke-Geschwind to Dual Streams",
+  "description": "Trace language processing from Lichtheim's connectionist house to Hickok & Poeppel's dorsal and ventral dual-stream neurobiology.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Language Networks",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Wernicke-Geschwind Connectionist Model \ud83c\udfdb\ufe0f",
+      "content": "# The Classical Blueprint of Language\n\nIn the late 19th century, Carl Wernicke and Ludwig Lichtheim introduced the first connectionist model of brain function, later popularized by **Norman Geschwind** in the 1960s.\n\n### The Classical Wernicke-Geschwind Pathway:\n1. **Auditory Reception**: Sound enters the ears, arrives at primary auditory cortex (Heschl's gyrus, BA 41/42).\n2. **Phonological Comprehension**: Information passes to **Wernicke's Area** (left posterior superior temporal gyrus, BA 22), where sounds are matched to word meanings.\n3. **Transmission**: The **Arcuate Fasciculus** transfers phonological representations from Wernicke's area forward to the frontal lobe.\n4. **Articulatory Programming**: **Broca's Area** (left posterior inferior frontal gyrus, BA 44/45) translates language plans into motor programs for speech.\n5. **Vocal Execution**: Primary Motor Cortex (BA 4) directs the tongue, lips, and larynx to speak.\n\n*Reading aloud* followed a similar sequential pathway: primary visual cortex (BA 17) to **Angular Gyrus** (BA 39, which translates visual orthography into auditory phonology), then to Wernicke's area, arcuate fasciculus, and Broca's area."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: The Classical Language Model \ud83d\udde3\ufe0f",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "In the classical Wernicke-Geschwind model, which anatomical structure translates written words into auditory-phonological representations during reading?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Angular Gyrus (BA 39)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Substantia Nigra",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Cerebellar Vermis",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Corpus Callosum Splenium",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The angular gyrus sits at the junction of temporal, parietal, and occipital lobes, functioning as a cross-modal hub translating visual letters into phonological speech codes.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "The Modern Dual-Stream Model: Hickok & Poeppel \ud83c\udf0a",
+      "content": "## Beyond Sequential Modularity\n\nModern cognitive neuroscience revealed that the Wernicke-Geschwind model is overly simplified. Gregory Hickok and David Poeppel established the **Dual-Stream Model of Speech Processing**:\n\n### 1. Ventral Stream ('What' Pathway - Sound-to-Meaning):\n* **Trajectory**: Bilateral mid-to-anterior Superior and Middle Temporal Gyri to Temporal Pole and Inferior Temporal Cortex.\n* **Function**: Maps acoustic speech signals onto conceptual semantic representations.\n* **Key Feature**: **Bilateral organization**\u2014either hemisphere can comprehend everyday conversational speech, explaining why unilateral stroke rarely causes complete loss of auditory comprehension.\n\n### 2. Dorsal Stream ('How' Pathway - Sound-to-Action):\n* **Trajectory**: Strongly left-hemisphere dominant. Posterior Sylvian parietal-temporal junction (Area Spt) to premotor cortex and Broca's area via the arcuate fasciculus.\n* **Function**: Auditory-motor integration: translates acoustic speech signals into articulatory motor commands for production and verbatim repetition.\n\n| Stream | Lateralization | Anatomical Route | Primary Functional Goal |\n| :--- | :--- | :--- | :--- |\n| **Ventral Stream** | Bilateral | STG / MTG to Anterior Temporal Cortex | Sound-to-meaning (speech comprehension) |\n| **Dorsal Stream** | Left-Dominant | Area Spt / Arcuate to Premotor / Broca | Sound-to-action (speech articulation & repetition) |"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Dual-Stream Dynamics \ud83d\udd04",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "Why does a unilateral left temporal stroke typically spare basic speech comprehension while devastating complex grammatical articulation?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The ventral sound-to-meaning stream is bilaterally organized, allowing the right temporal lobe to compensate",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Comprehension requires zero cortical tissue",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The dorsal stream only functions in childhood",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Left temporal strokes only affect visual reading",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because the ventral sound-to-meaning stream is organized bilaterally across both temporal lobes, the intact right temporal cortex supports core semantic comprehension.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Neuroanatomy Pearl: Area Spt \ud83d\udccd",
+      "content": "### The Sensorimotor Hub: Area Spt\n\nLocated inside the Sylvian fissure at the parietal-temporal junction, **Area Spt** exhibits both sensory auditory responses and motor articulatory responses. It serves as the sensorimotor interface coordinator of the dorsal stream, ensuring that your vocal cords hit the acoustic target your ears expect to hear."
+    }
+  ]
+}

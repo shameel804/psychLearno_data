@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_3",
+  "title": "Cognitive Load, Working Memory & The Bat-and-Ball Trap (CRT)",
+  "description": "Analyze Shane Frederick's Cognitive Reflection Test, pupillometry as a window into mental effort, and working memory constraints on analytical thought.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Cognitive Effort",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "The Bat-and-Ball Problem: Shane Frederick's CRT ⚾",
+      "content": "# The Cognitive Reflection Test\n\nIn 2005, MIT professor **Shane Frederick** introduced the **Cognitive Reflection Test (CRT)**—a three-item test that measures an individual's propensity to suppress an intuitive, impulsive System 1 response and deploy deliberate System 2 reflection to reach the correct answer.\n\n### The Legendary Bat-and-Ball Problem:\n> *'A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?'*\n\n### What Happens in the Brain?\n* An intuitive number immediately springs to mind: **10 cents** ($0.10). This is System 1 jumping at the salient difference between $1.10 and $1.00.\n* If you check the math with System 2:\n  * If the ball costs $0.10 and the bat costs $1.00 more, the bat costs $1.10.\n  * Total cost = $1.10 + $0.10 = **$1.20**! (Wrong!).\n* **The Correct Solution**:\n  * Let Ball = $x$. Bat = $x + 1.00$.\n  * $x + (x + 1.00) = 1.10 \\rightarrow 2x + 1.00 = 1.10 \\rightarrow 2x = 0.10 \\rightarrow x = **$0.05** (5 cents)!\n\nEven at elite universities (Harvard, MIT, Princeton), more than 50% of students provide the impulsive 10-cent answer. They do not fail because they lack math skills; they fail because their System 2 failed to monitor and override System 1!"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: The CRT Lily Pad Problem 🪷",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "In a lake, there is a patch of lily pads. Every day, the patch doubles in size. If it takes 48 days for the patch to cover the entire lake, how many days would it take for the patch to cover half the lake?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "24 days",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "47 days",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "12 days",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "40 days",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "System 1 instinctively divides 48 in half to yield 24 days. But because the patch doubles every single day, it was half the lake's size exactly one day before covering it completely: 47 days!",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Pupillometry: The Physical Signature of Mental Effort 👁️",
+      "content": "## Measuring the Brain's Energy Meter\n\nHow do we know how hard System 2 is working? In 1966, **Daniel Kahneman and Jackson Beatty** hooked participants up to pupillometers while they performed mental arithmetic tasks:\n\n* **The Pupil as an Effort Meter**: As cognitive load and working memory demands increase, the **pupil dilates in direct linear proportion**.\n* When asked to remember a 4-digit number (e.g., 5-2-9-1), pupils dilate moderately.\n* When asked to add 1 to each digit and recite the result in rhythm (e.g., transforming 5-2-9-1 into 6-3-0-2), pupils dilate dramatically (up to 50% expansion!).\n* If an unexpected loud sound occurs during maximum dilation, participants often completely fail to hear it, suffering **inattentional deafness** because System 2 has monopolized all attentional bandwidth!\n\n| Mental Task | Pupil Dilation | Cognitive System Engaged |\n| :--- | :--- | :--- |\n| Looking at a happy face | Minimal (~0.1 mm) | System 1 (Automatic) |\n| Multiplying 2 × 3 | Slight (~0.2 mm) | System 1 (Retrieved from memory) |\n| Retaining 7 random digits | Substantial (~0.5 mm) | System 2 (Working Memory capacity limit) |\n| Multiplying 19 × 27 | Maximum (~0.8 mm) | System 2 (Heavy computational strain) |"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Cognitive Load & Working Memory 💾",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "What physiological change occurs when a person transitions from effortless System 1 tasks to high-demand System 2 calculations?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Pupils dilate significantly and glucose/oxygen consumption spikes in prefrontal cortices",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Pupils constrict to pinpoints to reduce optical light input",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Heart rate drops to deep restorative resting levels",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Cerebral blood flow shifts completely to the cerebellum",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "High cognitive load causes the pupils to dilate measurably and triggers metabolic recruitment of the dorsolateral prefrontal cortex.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Decision Tip: Protect Your Working Memory 🛡️",
+      "content": "## Avoiding Cognitive Depletion Traps\n\nWhen your working memory is overloaded (e.g., multitasking, answering emails during a meeting, or holding complex numbers in your head):\n* System 2 becomes **incapacitated**.\n* You become up to **400% more vulnerable** to impulsive purchases, bad dietary choices, and cognitive biases.\n* Always make critical strategic choices in low-distraction environments with a clear working memory slate!"
+    }
+  ]
+}

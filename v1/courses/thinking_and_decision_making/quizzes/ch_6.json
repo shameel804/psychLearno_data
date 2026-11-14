@@ -1,0 +1,670 @@
+{
+  "id": "quiz_ch_6",
+  "chapterId": "ch_6",
+  "title": "Chapter 6 Mastery Quiz: Choice Architecture & Behavioral Economics",
+  "description": "Assess your comprehensive mastery of Expected Utility Theory vs Prospect Theory, reference points, the S-shaped value function, loss aversion, the endowment effect, framing effects, probability weighting, the fourfold pattern of risk, nudge theory, and the paradox of choice.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch6_q1",
+      "type": "multiple_choice",
+      "question": "What is the foundational difference between classical Expected Utility Theory (EUT) and Kahneman & Tversky's Prospect Theory?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "EUT evaluates outcomes based on final states of total wealth, whereas Prospect Theory evaluates outcomes as gains and losses relative to a neutral reference point",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "EUT assumes people hate money, while Prospect Theory assumes people love money",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Prospect Theory only applies to decisions made under complete certainty",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "EUT incorporates emotional regret, while Prospect Theory ignores psychology",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Prospect Theory broke with classical economics by proving that human decision makers evaluate changes relative to a subjective reference point rather than absolute global wealth.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q2",
+      "type": "multiple_choice",
+      "question": "In Prospect Theory's S-shaped value function, what mathematical curvature defines the domain of gains versus the domain of losses?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Linear for gains, exponential for losses",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Concave for gains (producing risk aversion) and convex for losses (producing risk seeking)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Convex for gains and concave for losses",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "A completely flat horizontal line across all quadrants",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Diminishing marginal sensitivity creates a concave curve for gains (risk-averse) and a convex curve for losses (risk-seeking).",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q3",
+      "type": "multiple_choice",
+      "question": "What is 'Loss Aversion' in behavioral economics?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The psychological reality that the emotional pain of an objective loss is roughly twice as intense as the pleasure of an equivalent gain",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "A clinical fear of losing keys or wallets",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The desire of investors to only buy losing stocks to pay lower taxes",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The rule that companies never record financial losses",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Loss aversion describes the asymmetric psychological weighting of negative versus positive outcomes, where losses loom roughly 2 to 2.5 times larger than gains.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q4",
+      "type": "multiple_choice",
+      "question": "In a fair coin toss where tails loses $100, what is the typical minimum dollar amount that human subjects demand to win on heads before agreeing to gamble?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "$101",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "$200 to $250",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "$50",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "$1,000,000",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Because the human loss aversion coefficient (λ) clusters around 2.0 to 2.5, people require a potential gain of $200–$250 to balance the visceral threat of losing $100.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q5",
+      "type": "multiple_choice",
+      "question": "What is the Endowment Effect demonstrated by Richard Thaler and colleagues (1990) in the famous Cornell coffee mug experiment?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "People demand significantly more money to sell an object they own (WTA) than they would be willing to pay to acquire it (WTP)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "People give away all their possessions to charity upon reaching age 50",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Students prefer drinking coffee over studying psychology",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The market price of coffee mugs rises continuously due to inflation",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The endowment effect shows that mere ownership endows an item with extra subjective value, because surrendering it is coded as a painful loss.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q6",
+      "type": "multiple_choice",
+      "question": "In the Asian Disease Problem (Tversky & Kahneman, 1981), what happened when the identical public health policy was framed in terms of 'lives lost' rather than 'lives saved'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Participants made identical choices across both frames",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Participants reversed their preferences, shifting from risk-averse (choosing the sure saved lives) to risk-seeking (gambling to avoid certain deaths)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Participants refused to vote for either program",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Participants became 100% risk-neutral",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Framing in terms of losses (deaths) shifted participants onto the convex loss curve of Prospect Theory, provoking a dramatic flip to risk-seeking gambling.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q7",
+      "type": "multiple_choice",
+      "question": "What is the 'Certainty Effect' in Prospect Theory's probability weighting function?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "A psychological premium where individuals disproportionately value moving from a high probability (e.g., 99%) to absolute certainty (100%)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The certainty that all scientific models are wrong",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The mathematical fact that probabilities always sum to 1.0",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "A personality trait characterized by absolute dogmatism",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The certainty effect reflects the massive psychological value attached to completely eliminating risk (jumping to 100% certainty), far outweighing equal intermediate shifts.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q8",
+      "type": "multiple_choice",
+      "question": "What is the 'Possibility Effect' in Prospect Theory?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Overweighting low-probability events, where moving from 0% to a tiny 1% probability creates a massive qualitative leap from impossibility to hope",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The belief that all parallel universes exist simultaneously",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The tendency to procrastinate on difficult homework",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "An optical illusion occurring during solar eclipses",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The possibility effect explains why people buy lottery tickets: a 1-in-a-million chance is psychologically overweighted compared to its true mathematical value.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q9",
+      "type": "multiple_choice",
+      "question": "According to Kahneman and Tversky's 'Fourfold Pattern of Risk', what attitude toward risk is adopted in the domain of Low-Probability Losses (e.g., rare catastrophic home fires)?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Risk-seeking (hoping for a fire to get an insurance payout)",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Risk-averse (eagerly buying expensive insurance policies to eliminate the threat of catastrophe)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Total indifference",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Risk-neutral calculation matching actuarial value",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Low-probability losses trigger the possibility effect and intense fear, driving people to be risk-averse and purchase insurance at rates far above expected actuarial loss.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q10",
+      "type": "multiple_choice",
+      "question": "What attitude toward risk is adopted in the domain of High-Probability Losses (e.g., facing a lawsuit with a 95% chance of losing $100,000 vs settling for $90,000)?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Risk-averse (happily paying the $90,000 settlement)",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Risk-seeking (fighting in court on a desperate gamble to avoid locking in a certain loss)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Flipping a coin to determine settlement",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Complete cognitive apathy",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "When facing high-probability losses, the convex value curve makes people risk-seeking: individuals take reckless gambles in court or markets to avoid locking in a sure loss.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q11",
+      "type": "multiple_choice",
+      "question": "What core philosophical principle underlies Thaler and Sunstein's concept of 'Libertarian Paternalism' in Nudge Theory?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The government must confiscate all private wealth and distribute it equally",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Institutions can legitimately design choice environments to encourage better choices for health and wealth, provided individuals remain completely free to opt out",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Citizens should never be allowed to make their own dietary or retirement choices",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Free markets operate perfectly without any cognitive design",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Libertarian paternalism preserves complete individual freedom to choose while structuring choice architecture to encourage welfare-enhancing outcomes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q12",
+      "type": "multiple_choice",
+      "question": "Which of the following interventions is an authentic 'Nudge' rather than an economic mandate or regulation?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Banning plastic bags and issuing a $50 fine for non-compliance",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Painting green footsteps on the sidewalk leading pedestrians toward recycling bins",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Doubling the excise tax on cigarettes",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Making voting in national elections legally mandatory under penalty of law",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Painting footsteps alters the physical choice context to encourage a behavior without restricting any choices or altering economic costs/fines.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q13",
+      "type": "multiple_choice",
+      "question": "In Thaler and Benartzi's 'Save More Tomorrow' (SMarT) retirement program, how did they overcome employee loss aversion regarding retirement savings?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "By legally seizing 10% of every employee's salary",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "By committing employees in advance to allocate a portion of future pay raises toward savings, ensuring nominal take-home pay never drops",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "By offering free lottery tickets to anyone who contributes to a 401(k)",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "By threatening employees with immediate termination if they opted out",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Synchronizing savings hikes with future pay raises prevents take-home pay from declining, framing increased savings as a foregone gain rather than a painful loss.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q14",
+      "type": "multiple_choice",
+      "question": "In Sheena Iyengar and Mark Lepper's (2000) gourmet jam experiment, what surprising outcome occurred when shoppers encountered 24 jam flavors versus 6 flavors?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Shoppers at the 24-jam display purchased 10 times more jam",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "While the 24-jam display attracted more browsers, shoppers at the 6-jam display were 10 times more likely to actually buy a jar (30% vs 3%)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Shoppers refused to taste any jams in either condition",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Shoppers in the 6-jam condition complained of severe deprivation",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The 24-jam display induced choice overload: excessive variety paralyzed decision making, causing purchase conversion to collapse from 30% down to 3%.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q15",
+      "type": "multiple_choice",
+      "question": "What is Barry Schwartz's 'Paradox of Choice'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The counter-intuitive finding that beyond a modest threshold, an abundance of choices leads to anxiety, decision paralysis, post-choice regret, and reduced satisfaction",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The idea that people can only make choices when under extreme physical distress",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The theory that having no choices produces the highest human happiness",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "A mathematical paradox in quantum game theory",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Schwartz demonstrated that excessive options overwhelm cognitive processing, creating regret, opportunity cost anxiety, and lower overall satisfaction.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q16",
+      "type": "multiple_choice",
+      "question": "Why do 'Maximizers' experience lower life satisfaction and higher regret than 'Satisficers' according to Barry Schwartz?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Maximizers suffer from chronic brain damage in the temporal lobe",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Maximizers feel compelled to exhaustively compare all options to find the absolute best, constantly ruminating over foregone alternatives and counterfactuals",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Satisficers refuse to purchase consumer goods",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Maximizers are incapable of using System 2 reasoning",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Maximizers obsess over finding the optimum choice, leaving them vulnerable to regret and FOMO; satisficers stop once their criteria are met, enjoying contentment.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q17",
+      "type": "multiple_choice",
+      "question": "What is 'Mental Accounting' as described by Richard Thaler (1985)?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The tendency to treat money as non-fungible by assigning different funds into separate mental accounts based on source or intended use (e.g., 'gift money' vs 'hard-earned salary')",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The ability of accountants to perform balance sheets without calculators",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "A psychological disorder characterized by compulsive coin hoarding",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The calculation of calories burned during cognitive tasks",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Mental accounting violates economic fungibility: people compartmentalize money into separate psychological buckets, spending windfall money much more carelessly than salary.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q18",
+      "type": "multiple_choice",
+      "question": "In Thaler's classic theater ticket experiment, what happened when participants lost a $100 theater ticket on the way to the show, versus losing a $100 cash bill?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "People reacted identically in both conditions",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Most participants who lost the ticket refused to spend another $100 to buy a replacement (feeling the play now cost $200), whereas most who lost $100 cash still bought the ticket",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Participants called the police in both conditions",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Losing cash produced significantly more sadness than losing a ticket",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "In mental accounting, losing the ticket is charged to the 'Theater account' (making a replacement feel like $200 for one show); losing cash is charged to the general 'Wealth account'.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q19",
+      "type": "multiple_choice",
+      "question": "What is the 'Decoy Effect' (Asymmetric Dominance Effect) in consumer choice architecture?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Introducing an inferior third option that is completely dominated by one of the existing choices, shifting consumer preference dramatically toward the dominating option",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Using plastic duck decoys to test visual perception in children",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Offering discounts only during midnight flash sales",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Hiding the true price of an item until checkout",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The decoy effect occurs when an asymmetrically dominated third alternative makes one of the original options appear significantly more attractive by comparison.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q20",
+      "type": "multiple_choice",
+      "question": "In Dan Ariely's famous experiment with The Economist subscription options ($59 Web only, $125 Print only, $125 Print + Web), what happened when the 'Print only' decoy option was removed?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Subscription purchases remained completely unchanged",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Students overwhelmingly switched from the expensive $125 Print + Web bundle to the cheap $59 Web-only option",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Students refused to subscribe to the magazine",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Print-only subscriptions rose by 400%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The 'Print only' option at $125 was a decoy that made the $125 'Print + Web' look like an irresistible bargain. Removing the decoy caused buyers to pick the cheap $59 option.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q21",
+      "type": "multiple_choice",
+      "question": "Why is 'hyperbolic discounting' (present bias) a major barrier to long-term financial and physical well-being?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "People value immediate rewards disproportionately more than future rewards, but show patience when choosing between two distant future periods",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "People completely refuse to spend money in the present",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Interest rates in commercial banks decrease hyperbolically over time",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The human brain cannot comprehend calendar dates past one year",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Hyperbolic discounting creates present bias: our immediate impulses demand immediate gratification now, but our abstract plans show rational patience for the distant future.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q22",
+      "type": "multiple_choice",
+      "question": "How does 'Default Choice Architecture' utilize human cognitive inertia to achieve high social compliance?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "By making the desired socially beneficial action the automatic default outcome if the citizen takes no active physical steps",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "By locking citizens inside polling booths until they submit forms",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "By using subliminal hypnotic frequencies on public radio",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "By penalizing non-compliant individuals with heavy tax surcharges",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Default architecture harnesses natural status quo bias and effort minimization: if an option is pre-selected as the default, the vast majority of people accept it.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

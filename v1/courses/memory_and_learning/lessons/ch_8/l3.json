@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_8",
+  "title": "Long-Term Potentiation (LTP) & Synaptic Plasticity Mechanisms",
+  "description": "Master Hebbian plasticity, NMDA coincidence detection, calcium cascades, CaMKII, AMPA receptor trafficking, and LTD.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Cellular Mechanisms",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Donald Hebb & Synaptic Plasticity ⚡",
+      "content": "# 'Neurons That Fire Together, Wire Together'\n\nIn 1949, Canadian psychologist **Donald Hebb** proposed a revolutionary postulate: when an axon of cell A repeatedly and persistently fires upon cell B, metabolic growth or structural changes occur in one or both cells such that A's efficiency in firing B is increased.\n\nIn 1973, **Terje Lømo and Timothy Bliss** discovered the physiological proof of Hebb's postulate in the rabbit hippocampus: **Long-Term Potentiation (LTP)**.\n* Delivering a high-frequency burst of electrical stimulation (**Tetanus**, e.g., 100 Hz for 1 second) to the perforant path produced an immediate, long-lasting increase in the size of the postsynaptic Excitatory Postsynaptic Potentials (EPSPs) in the dentate gyrus that persisted for hours or weeks!\n\n### The Three Hallmarks of LTP:\n1. **Input Specificity**: Potentiation occurs ONLY at synapses that received the active tetanic stimulation, not at inactive neighboring synapses.\n2. **Cooperativity**: Weak stimulation from multiple converging axons can combine to induce LTP.\n3. **Associativity**: Pairing a weak input with a strong input to the same postsynaptic cell potentiates the weak input (the cellular basis of classical conditioning!)."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Hallmarks of LTP 🧬",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "What does the property of 'associativity' in Long-Term Potentiation (LTP) mean?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "A weak synaptic input that normally fails to induce LTP will become potentiated if it is stimulated concurrently with a strong input to the same postsynaptic neuron",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "All synapses on a neuron are potentiated regardless of stimulation",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Neurons can only connect to glial cells",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "LTP only occurs when an animal is asleep",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Associativity allows a weak conditioned stimulus to be strengthened when paired with a strong unconditioned stimulus, forming the cellular basis of associative learning.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "The Molecular Coincidence Detector: The NMDA Receptor 🔬",
+      "content": "## The Chemical Symphony of LTP Induction\n\nAt excitatory glutamatergic synapses in CA1, induction of LTP depends on two ionotropic glutamate receptors:\n\n### 1. The AMPA Receptor (Sodium Gate)\n* Binds glutamate, opens its channel, allowing **Sodium (Na+)** ions to rush in.\n* Produces standard basal baseline EPSPs.\n\n### 2. The NMDA Receptor (The Coincidence Detector!)\n* At resting membrane potentials (-70 mV), the NMDA channel pore is physically plugged by a **Magnesium ion (Mg2+)**! Even if glutamate binds, nothing passes.\n* **The Coincidence Requirement**:\n  1. Presynaptic Glutamate must bind to the NMDA receptor.\n  2. The postsynaptic membrane must be **strongly depolarized** (via massive sodium influx from neighboring AMPA channels) to electrically expel the positively charged Mg2+ cork!\n\n### The Calcium Cascade:\n* Once unblocked, **Calcium (Ca2+)** rushes through the NMDA channel into the dendritic spine.\n* Calcium acts as a second messenger, activating **CaMKII (Calcium/Calmodulin-dependent Protein Kinase II)** and **PKC**.\n* CaMKII phosphorylates existing AMPA receptors (increasing their ion conductance) and **traffics brand-new AMPA receptors from intracellular reserve pools directly into the postsynaptic membrane**, doubling synaptic sensitivity to future glutamate release!"
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: NMDA Coincidence Detection 🧪",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "Why is the NMDA glutamate receptor categorized as a 'molecular coincidence detector' in synaptic plasticity?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It requires BOTH presynaptic glutamate release AND simultaneous postsynaptic membrane depolarization to expel the magnesium (Mg2+) block and allow calcium influx",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It only fires when two people speak at the exact same instant",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It responds equally to light, sound, and smell",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It detects when potassium leaves the bloodstream",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The NMDA receptor opens only when presynaptic neurotransmitter release coincides with strong postsynaptic depolarization, fulfilling Hebb's dual requirement.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Long-Term Depression (LTD): The Inverse of LTP 📉",
+      "content": "## Synapses Must Weaken Too!\n\nIf synapses only strengthened, your brain would reach maximal saturation within days.\n* **Long-Term Depression (LTD)**: Prolonged low-frequency stimulation (e.g., 1 Hz for 15 minutes) produces a modest, slow influx of calcium.\n* This activates **phosphatases (calcineurin and PP1)** rather than kinases.\n* Phosphatases cause **AMPA receptors to be internalized (endocytosed)** away from the synapse, systematically weakening synaptic efficiency and clearing obsolete memories!"
+    }
+  ]
+}

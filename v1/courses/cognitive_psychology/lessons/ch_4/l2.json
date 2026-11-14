@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_4",
+  "title": "Encoding Mechanisms & Levels of Processing",
+  "description": "Master Craik and Lockhart's levels of processing, the self-reference effect, and Roediger's testing effect in memory retention.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Encoding Dynamics",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Craik & Lockhart's Levels of Processing (1972) \ud83d\udca1",
+      "content": "# Depth of Processing Determines Durability\n\nIn the Atkinson-Shiffrin model, simply holding information in STM via maintenance rehearsal was supposed to transfer it to LTM. In 1972, Fergus Craik and Robert Lockhart proved this was wrong: **mere repetition without meaning produces brittle, weak memories**.\n\nInstead, memory durability is a direct function of the **depth of mental processing** during encoding:\n\n### The Three Processing Levels:\n1. **Shallow / Structural Processing**: Focusing on physical, visual appearance (e.g., \"Is the word in CAPITAL letters?\" -> `HORSE`).\n2. **Intermediate / Phonemic Processing**: Focusing on sound and acoustic properties (e.g., \"Does the word rhyme with coarse?\" -> `horse`).\n3. **Deep / Semantic Processing**: Focusing on meaning and associative relationships (e.g., \"Does the word fit in the sentence: 'The farmer rode a ___ into the barn'?\" -> `horse`).\n\n### Craik & Tulving's (1975) Empirical Results:\nIn subsequent recognition tests, semantically processed words were recognized **over three times more accurately** (81%) than structurally processed words (18%), even when participants did not know they would be tested!"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: Levels of Processing \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "According to Craik and Lockhart's Levels of Processing theory, which question asked during study will produce the strongest long-term memory trace for the word 'DAFFODIL'?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "'Is the word printed in lowercase letters?'",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "'Does the word rhyme with crocodile?'",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "'Is this a type of yellow spring flower that grows from a bulb?'",
+            "isCorrect": true
+          },
+          {
+            "id": "opt4",
+            "text": "'Does the word contain eight letters?'",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Asking about the word's biological meaning requires deep semantic elaboration, creating rich associative linkages in semantic memory.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "The Self-Reference Effect & The Testing Effect \ud83d\udcdd",
+      "content": "## Supercharging Encoding Strength\n\nCognitive psychologists have discovered two exceptionally powerful principles that multiply encoding durability beyond standard semantic processing:\n\n### 1. The Self-Reference Effect (Rogers et al., 1977):\nWhen participants evaluate whether an adjective describes themselves (e.g., \"Are you *generous*?\"), recall is significantly superior to any standard semantic processing question. The self-concept is the most richly developed, interconnected schema in human long-term memory, providing an extensive network of retrieval cues.\n\n### 2. The Testing Effect / Retrieval Practice (Roediger & Karpicke, 2006):\nStudents often believe that repeatedly rereading a textbook chapter (Study-Study-Study-Study) is the best study method. Henry Roediger and Jeffrey Karpicke tested two groups:\n* Group 1: Studied a passage 4 times (SSSS).\n* Group 2: Studied once and took 3 practice retrieval recall tests (STTT).\n\n*The Results*: While SSSS students felt more confident immediately, testing after one week revealed that **the retrieval practice group retained 50% more material** than the rereading group! Actively retrieving memory alters and strengthens the neural memory trace."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: The Testing Effect \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "Why does practicing active retrieval (taking practice tests) produce superior long-term retention compared to passive rereading?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Rereading induces physical fatigue in the optic nerve",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The act of active retrieval reconsolidates the memory trace, creates multiple retrieval pathways, and inoculates against forgetting",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Testing eliminates the need for nighttime sleep",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Testing converts declarative knowledge into involuntary reflexes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The testing effect demonstrates that retrieving knowledge from long-term memory is an active learning event that reconstructs and strengthens neural retrieval routes.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Spaced Repetition (The Spacing Effect) \ud83d\ude80",
+      "content": "## Massed vs. Distributed Practice\n\nHermann Ebbinghaus first demonstrated the **Spacing Effect**: studying 1 hour a day for 5 days yields dramatically superior long-term retention than cramming 5 hours in a single night. Spacing forces memory traces to undergo repeated retrieval and synaptic consolidation!"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_2",
+  "title": "Cognitive Obstacles: Mental Sets & Functional Fixedness",
+  "description": "Investigate Luchins's water jug mental set rigidity, Karl Duncker's candle problem, and cognitive barriers that blind thinkers to novel solutions.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Cognitive Barriers",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Trapped by Past Success: Mental Sets 🔒",
+      "content": "# The Einstellung Effect (Mental Set)\n\nExperience is often our greatest asset, but it can also become a cognitive prison. A **mental set** (or *Einstellung effect*, German for 'mindset' or 'attitude') is a cognitive tendency to approach a problem in one particular way, typically because that method was successful in the past, even when simpler or more appropriate solutions exist.\n\n### Abraham Luchins's Water Jug Experiment (1942)\nLuchins gave participants three empty water jugs (Jugs A, B, and C) with specific capacities and asked them to measure out an exact volume of water:\n* For Problems 1 through 5, the solution required a complex formula: **Desired Volume = Jug B - Jug A - 2(Jug C)**.\n* For Problem 6, the capacities were Jug A = 23, Jug B = 49, Jug C = 3, and the target was **20 quarts**.\n* Participants who had completed Problems 1-5 blindly applied the convoluted formula: $49 - 23 - 2(3) = 20$.\n* In contrast, control participants who had not seen the prior problems immediately saw the obvious two-step solution: **Jug A - Jug C = 20 quarts ($23 - 3 = 20$)**!\n\n> [!WARNING]\n> Once a successful algorithmic procedure is primed in working memory, the brain suppresses alternative pathways, creating cognitive tunnel vision!"
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Quick Check: Mental Sets 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "In Abraham Luchins's classic water jug experiment, why did experimental participants fail to notice the simple solution (A - C) in the test trials?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "They lacked basic mathematical arithmetic ability",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Prior successful trials induced a rigid mental set (Einstellung), blinding them to simpler alternative operators",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The test jugs were made of non-transparent metal",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "They suffered from acute sensory adaptation in the retina",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Repeated practice with a complex formula primed a rigid mental set, leading participants to mechanically apply the old formula even when an obvious two-step subtraction was available.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Karl Duncker's Candle Problem: Functional Fixedness 🕯️",
+      "content": "## Functional Fixedness\n\nA specific, pervasive form of mental set is **functional fixedness**—the cognitive inability to perceive an object as having a function other than its conventional, designated use.\n\n### Duncker's Candle Problem (1945)\nGestalt psychologist **Karl Duncker** presented participants with:\n* A wax candle\n* A box of thumbtacks\n* A book of matches\n* *The Challenge*: Mount the candle to a corkboard wall so that it burns cleanly without dripping wax onto the table or floor.\n\n### The Breakthrough:\n* Most participants tried to melt wax to stick the candle directly to the wall or tack the candle through its wick (both failed).\n* **The Solution**: Empty the box of thumbtacks, tack the empty cardboard box to the wall as a **candle shelf**, and place the candle inside!\n* *The Obstacle*: When the box was presented full of tacks, participants viewed it strictly as a **container**. When Duncker presented the tacks *outside* the box (the box sitting empty on the table), solution rates jumped from 20% to nearly 90%!"
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Functional Fixedness 📦",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "In Norman Maier's (1931) Two-String Problem, participants had to tie together two cords hanging from the ceiling that were too far apart to hold simultaneously. To solve it, participants had to tie a pair of heavy pliers to one cord and swing it like a pendulum. What cognitive obstacle delayed their solution?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Sensory overload from acoustic resonance",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Functional fixedness (viewing pliers exclusively as a gripping tool rather than as a pendulum bob)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": " Retroactive memory decay of the string lengths",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Lack of physical motor strength to pull cords",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Functional fixedness prevented participants from seeing the pliers in an alternative physical role—as a heavy pendulum weight to create momentum.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Problem Solving Hack: The Generic-Parts Technique 🛠️",
+      "content": "## Tony McCaffrey's De-biasing Technique\n\nTo destroy functional fixedness in engineering and innovation, cognitive scientist **Tony McCaffrey** developed the **Generic-Parts Technique**:\n1. Deconstruct an object into its most generic physical components (e.g., a candle is a cylinder of wax with a piece of string; a tack box is an open rectangular cardboard tray).\n2. Remove the object's commercial name and intended function.\n3. Ask: *'What are the raw physical affordances of this shape and material?'*\n\nThis simple mental shift dissolves functional fixedness and increases creative solution rates by over 67%!"
+    }
+  ]
+}

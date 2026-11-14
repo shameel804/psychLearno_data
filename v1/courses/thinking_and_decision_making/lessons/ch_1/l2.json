@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_1",
+  "title": "Category Formation: Defining Attributes vs. Prototype Theory",
+  "description": "Contrast Aristotle's classical rule-based categories with Eleanor Rosch's groundbreaking prototype theory, typicality effects, and fuzzy boundary gradients.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Categorization Models",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "How We Carve Reality: Concepts & Categories 📦",
+      "content": "# Why Do We Categorize?\n\nIf your brain treated every dog, chair, or cup you encountered as a completely unique, unprecedented object, your cognitive system would collapse from informational overload. To survive, the brain uses **categorization**—the cognitive process of grouping objects, events, or ideas based on shared characteristics.\n\n* **Concept**: A mental representation of a category of items or ideas (e.g., your mental construct of what a 'dog' is).\n* **Category**: The actual class or collection of objects or entities grouped together in the external world.\n\n### The Classical Definitional View (Aristotle)\nFor centuries, Western philosophy and early psychology assumed categories operated through **defining attributes**—strict sets of **necessary and sufficient** features.\n* *Necessary*: Every member of the category MUST possess this feature.\n* *Sufficient*: If an entity possesses all these features, it is GUARANTEED to be in the category.\n* *Geometric Example*: A triangle is defined as a closed three-sided planar polygon whose interior angles sum to 180°. Every shape that meets these criteria is a triangle; no triangle lacks them.\n\n### The Collapse of the Classical View\nPhilosopher **Ludwig Wittgenstein (1953)** pointed out that natural human categories rarely conform to rigid definitions. Consider the concept of a **'Game'**:\n* Is competition necessary? (Solitaire has no opponent).\n* Is winning/losing necessary? (A toddler tossing a ball against a wall).\n* Are rules necessary? (Freeform make-believe games).\nInstead of strict definitions, members of natural categories share a loose pattern of overlapping traits called **family resemblance**."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Family Resemblance 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "What primary theoretical limitation caused cognitive psychologists to abandon Aristotle's classical defining-attribute model for natural categories?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Natural categories have clear, indisputable mathematical definitions",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Natural categories exhibit fuzzy boundaries and lack necessary and sufficient features common to all members",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Human brains cannot store geometric rules or abstract propositions",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The classical view was rejected because prototypes take too long to compute mathematically",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Wittgenstein and subsequent cognitive researchers demonstrated that natural categories like 'games' or 'furniture' have fuzzy boundaries and no single set of necessary and sufficient features that all members share.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Eleanor Rosch's Prototype Theory 🐦",
+      "content": "## The Prototype: An Idealized Mental Average\n\nIn the 1970s, cognitive psychologist **Eleanor Rosch** revolutionized cognitive science by proposing **Prototype Theory**. According to Rosch, category membership is not all-or-nothing; instead, our mental concept is anchored by a **prototype**—an idealized abstract 'average' or statistical central tendency of all category members we have experienced.\n\n### Core Properties of Prototype Theory:\n1. **Graded Membership**: Category boundaries are fuzzy. Instead of binary inside/outside inclusion, members exist along a gradient of membership.\n2. **The Typicality Effect**: Highly typical members are processed faster, learned earlier in childhood, and retrieved first during free recall.\n   * *Robin vs. Penguin*: For the category 'BIRD', a robin or sparrow is close to the prototype (feathers, small, flies, perches in trees). A penguin or ostrich is far from the prototype. People verify 'A robin is a bird' significantly faster than 'A penguin is a bird'!\n3. **Levels of Categorization**: Rosch discovered categories are organized hierarchically across three universal tiers:\n\n| Level | Example | Characteristics |\n| :--- | :--- | :--- |\n| **Superordinate** | Animal, Furniture, Vehicle | High generality, low perceptual similarity, few shared physical features |\n| **Basic Level** | Dog, Chair, Car | **Cognitively privileged**, fastest naming speed, first learned by children, optimal info balance |\n| **Subordinate** | Siberian Husky, Rocking Chair, Sedan | High specificity, rich perceptual detail, slower retrieval unless expert |"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: The Basic Level Privilege 🏷️",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "A person looks at an object in the living room and naturally says, 'Please pass the guitar,' rather than 'Please pass the musical instrument' or 'Please pass the Gibson Les Paul Standard'. Which level of categorization is being accessed?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Superordinate level",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Basic level",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Subordinate level",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Abstract propositional level",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "'Guitar' is at the basic level of categorization. Rosch proved that the basic level is cognitively preferred for everyday discourse because it strikes the optimal balance between distinctiveness and informative detail.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "warning",
+      "title": "Cognitive Warning: Boundary Distortion ⚠️",
+      "content": "## The Perils of Category Boundaries\n\nWhile categorization allows for rapid cognitive efficiency, it also induces **accentuation effects**:\n* **Perceptual Assimilation**: Items placed within the same category are perceived as more similar to each other than they actually are.\n* **Categorical Differentiation**: Items placed on opposite sides of a category boundary are perceived as vastly more different than their objective measurements indicate.\n\nThis fundamental categorical distortion is the foundational cognitive engine underlying social stereotyping and out-group prejudice!"
+    }
+  ]
+}

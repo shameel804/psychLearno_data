@@ -1,0 +1,134 @@
+{
+  "id": "l2",
+  "chapterId": "ch_3",
+  "title": "Models of Lexical Access: Cohort vs. TRACE",
+  "description": "Analyze how the brain retrieves words in milliseconds, evaluating Marslen-Wilson's Cohort model, McClelland & Elman's TRACE model, and Swinney's cross-modal priming.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Lexical Access",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "The Speed of Lexical Access \u26a1",
+      "content": "# Accessing the Mental Dictionary\n\nWhen listening to continuous speech, a native listener recognizes a spoken word in approximately **200 to 250 milliseconds**\u2014often before the speaker has finished pronouncing the word itself!\n\nHow does the brain select one specific target word from a mental lexicon containing over 50,000 candidates with such breathtaking speed and accuracy?\n\nTwo landmark computational models provide the answer:\n1. **The Cohort Model** (William Marslen-Wilson)\n2. **The TRACE Model** (James McClelland & Jeffrey Elman)"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Lexical Access Timing \u23f1\ufe0f",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "On average, how quickly does the human brain recognize a spoken word after acoustic onset?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Within 200 to 250 milliseconds, often before the word has finished playing",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "After a mandatory pause of 1.5 seconds between words",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Exactly 10 milliseconds",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Only when the complete sentence has been spoken",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Lexical access is astonishingly fast: within roughly 200-250 ms, the listener isolates the word's identity in real time.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "The Cohort Model & The Uniqueness Point \ud83c\udfaf",
+      "content": "## Marslen-Wilson's Cohort Model\n\nProposed by William Marslen-Wilson in 1987, the **Cohort Model** operates in three sequential stages:\n\n1. **Access Stage**: As the initial 100-150 ms of acoustic speech sounds arrive (e.g., /k-\u00e6-p/), all words in the mental lexicon matching those initial phonemes are activated into an initial **candidate cohort** (e.g., *captain, captive, capsule, capital, cappuccino, cap*).\n2. **Selection Stage**: As further acoustic information streams in sequentially, inconsistent candidates are pruned away from the cohort.\n3. **Integration Stage**: Semantic and syntactic properties of the recognized word are integrated into the discourse context.\n\n### The Uniqueness Point (Recognition Point):\nThe exact acoustic moment during a word at which it diverges from all other words in the language. For example, in the word *'trespass'*, once the speaker reaches *'tresp-'*, no other English word exists matching that sequence. At that precise millisecond\u2014the **uniqueness point**\u2014lexical identification is achieved!"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Quick Check: Uniqueness Point \ud83d\udccd",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "What is the 'uniqueness point' in the Cohort Model of spoken word recognition?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The exact acoustic millisecond where a spoken word diverges from all other lexical competitors in the language",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The first time a child learns a new vocabulary word",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The point in a sentence where grammar rules are broken",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The physical pitch maximum of the human vocal cords",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The uniqueness point is the temporal milestone where incoming phonemes uniquely specify a single lexical entry, allowing instant recognition.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "The TRACE Model & Cross-Modal Priming \ud83d\udca1",
+      "content": "## TRACE: Connectionist Interactive Activation\n\nWhile the Cohort model relies strictly on bottom-up phoneme sequences from word onsets, McClelland & Elman's **TRACE Model** (1986) uses an artificial neural network with three interconnected layers:\n* **Acoustic Features** <-> **Phonemes** <-> **Words**\n* Connections feature bidirectional excitation and lateral inhibition. Hearing /p-l-\u028c-\u0261/ excites 'plug', which in turn laterally inhibits competitors like 'plum' or 'slug'. Crucially, higher-order word nodes send **top-down excitation** back down to ambiguous phoneme nodes, explaining the Ganong effect!\n\n### David Swinney's Cross-Modal Priming Experiment (1979):\nListeners heard a sentence containing a lexical ambiguity: *'He found spiders, roaches, and other bugs in the room.'*\n* At the exact offset of the word 'bugs', targets related to **BOTH meanings** ('SPY' and 'ANT') were primed and responded to faster than controls!\n* Within **200 ms later**, the context had suppressed the irrelevant meaning, leaving only 'ANT' primed.\n* This proved that lexical access is initially **modular and exhaustive**, rapidly followed by contextual selection!"
+    },
+    {
+      "id": "s_l2_6",
+      "type": "quiz",
+      "title": "Quick Check: Swinney's Ambiguity Paradigm \ud83d\udc1c\ud83d\udd75\ufe0f",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_3",
+        "type": "multiple_choice",
+        "question": "In David Swinney's cross-modal priming study on ambiguous words (e.g., 'bugs'), what did reaction times reveal about initial lexical access?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "All meanings of an ambiguous word are automatically activated initially, regardless of contextual bias, before context filters the irrelevant meaning within 200 ms",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Context immediately suppresses all alternative meanings before any lexical access occurs",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Listeners can only access one meaning of an ambiguous word in their entire lifetime",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Words with multiple meanings take 5 seconds longer to recognize",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Swinney demonstrated that initial lexical activation is automatic and exhaustive: both 'insect' and 'surveillance device' are momentarily activated before context selects the appropriate meaning.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

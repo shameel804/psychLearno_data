@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_3",
+  "title": "Infant Neurodevelopment: Synaptic Pruning & Plasticity",
+  "description": "Examine synaptogenesis, synaptic pruning, myelination, and Greenough's experience-expectant vs. experience-dependent brain growth models.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Neurodevelopment",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Explosive Architecture of the Infant Brain 🧠",
+      "content": "# The Rapidly Wiring Infant Brain\n\nAt birth, the human brain weighs approximately 25% of its adult mass, surging to 75% by age 2 and 90% by age 5. This rapid hypertrophy is not driven by the creation of new neurons (most neurogenesis is completed prenatally), but by explosive synaptic interconnectivity and glial cell proliferation:\n\n### Core Neurodevelopmental Processes:\n* **Synaptogenesis**: The formation of trillions of synaptic junctions between neurons. During infancy, the brain produces an exuberant overabundance of synapses (peaking at approximately 15,000 synapses per neuron in the visual and auditory cortex by age 1).\n* **Synaptic Pruning**: A programmed 'use-it-or-lose-it' neurodevelopmental process. Synapses that are repeatedly activated by environmental stimulation are chemically reinforced and stabilized, while inactive, redundant synapses are systematically trimmed away by microglial cells. Roughly 40% of all formed synapses are pruned by adulthood.\n* **Myelination**: Oligodendrocytes coat axon fibers with an insulating layer of fatty myelin, accelerating the speed of electrical action potential conduction from 2 meters/second to over 100 meters/second.\n\n| Neural Mechanism | Functional Biological Role | Peak Timing in Sensory vs. Prefrontal Cortex |\n| :--- | :--- | :--- |\n| **Synaptogenesis** | Massive overproduction of neural communication junctions | Peaks around 4–8 months in visual cortex; 2–4 years in prefrontal cortex |\n| **Synaptic Pruning** | Eliminates redundant circuits, maximizing computational efficiency | Continues through childhood and surges during adolescence in prefrontal cortex |\n| **Myelination** | Insulates axons to accelerate nerve impulse velocity | Sensory pathways myelinate in infancy; prefrontal tracts continue into mid-20s |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Synaptic Pruning Mechanisms 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "What is the primary neurodevelopmental purpose of synaptic pruning during early childhood?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "To destroy damaged neurons following accidental head trauma",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "To eliminate unexercised, redundant neural connections and streamline computational brain efficiency",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "To permanently prevent any further neuroplasticity or memory formation",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "To convert grey matter entirely into cerebrospinal fluid",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Synaptic pruning selectively eliminates unexercised connections, tailoring the brain's computational architecture to the child's specific environmental inputs and enhancing signal efficiency.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Experience-Expectant vs. Experience-Dependent Brain Growth 🔬",
+      "content": "## William Greenough's Dual Model of Plasticity\n\nNeuroscientist **William Greenough** established that neuroplasticity operates through two distinct evolutionary mechanisms:\n\n### 1. Experience-Expectant Brain Growth:\n* The young brain's rapidly developing organization, which depends on ordinary, universal environmental experiences that the evolutionary history of our species 'expects' all normal infants to encounter (e.g., patterned visual light, human speech sounds, caregiver touch, opportunities to grasp objects).\n* Occurs early in life and is tied to **sensitive periods**. If an infant is deprived of these species-typical experiences (e.g., congenital cataracts blocking light from the retina during the first 6 months), the expected neural circuits fail to wire correctly and result in permanent cortical atrophy.\n\n### 2. Experience-Dependent Brain Growth:\n* Lifelong neuroplastic growth and refinement of brain structures resulting from specific, idiosyncratic environmental learning unique to an individual's culture, vocation, or hobbies.\n* *Examples*: Learning to read violin sheet music, mastering complex video games, memorizing London street maps (hippocampal enlargement in taxi drivers), or learning a rare foreign language."
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Greenough's Brain Growth Types ⚡",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "An infant born with congenital cataracts undergoes corrective surgery at age 12. Despite having physically clear lenses post-surgery, the child remains functionally visually impaired. What neurodevelopmental principle explains this tragic outcome?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Failure of experience-dependent vocabulary acquisition",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Disruption of experience-expectant brain wiring during a critical/sensitive period for visual cortex organization",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Sudden onset of Alzheimer's amyloid pathology",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Excessive myelination of the auditory cranial nerve",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The visual cortex relies on experience-expectant stimulation during early infancy. When cataracts deprive the visual cortex of patterned light during this sensitive period, the unexercised visual synapses are permanently pruned.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Neurodevelopment Pro Tip: The Romanian Orphanage Studies 🚀",
+      "content": "## Institutional Deprivation & The 6-Month Threshold\n\nLongitudinal studies of children reared in severely neglectful Romanian orphanages (Nelson, Fox, & Zeanah) revealed a critical neurodevelopmental threshold:\n\n* Children adopted into loving families **before 6 months of age** showed complete catch-up in cognitive, electroencephalographic (EEG), and attachment development.\n* Children adopted **after 6 months** demonstrated persistent reductions in brain grey/white matter volume and elevated risks of social and attentional deficits, illustrating the profound power of early sensitive periods."
+    }
+  ]
+}

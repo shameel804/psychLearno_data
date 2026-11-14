@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_5",
+  "title": "Hemispatial Neglect: Parietal Lesions, Attentional Gradients & Extinction",
+  "description": "Analyze right parietal neglect, sensory extinction, bedside tests (line bisection, clock drawing), and Bisiach's representational neglect.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Spatial Neglect",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "The Vanished Left World: Hemispatial Neglect \ud83c\udf0d",
+      "content": "# A Failure of Spatial Attention\n\n**Hemispatial Neglect** is a profound failure to attend, respond, orient, or explore stimuli in the hemispace contralateral to a brain lesion, which cannot be explained by primary sensory or motor deficits.\n\n### Neuroanatomy and Hemispheric Asymmetry:\n* Occurs overwhelmingly following acute strokes to the **Right Parietal Lobe** (specifically the Right Inferior Parietal Lobule / Temporoparietal Junction, BA 39/40).\n* **Why is neglect rarely seen after left parietal damage?**\n  - The **Left Hemisphere** directs attention strictly to the contralateral right visual space.\n  - The **Right Hemisphere** directs attention **bilaterally** to both left and right hemispaces!\n  - *Thus, when the left hemisphere is damaged, the right hemisphere compensates for both sides. When the right hemisphere is damaged, the left hemisphere attends only to the right, abandoning the left side of space.*"
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Neglect Asymmetry \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "Why is clinically severe and persistent hemispatial neglect overwhelmingly caused by right-hemisphere rather than left-hemisphere strokes?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The right hemisphere allocates spatial attention to both hemispaces, whereas the left hemisphere attends only to the contralateral right hemispace",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The left hemisphere has no parietal lobe",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Right hemisphere strokes are always fatal within 24 hours",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The right hemisphere processes only black-and-white vision",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Kinsbourne and Heilman showed that the right hemisphere provides bilateral attentional coverage, making left neglect severe when this broad attentional vector is lost.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Bedside Diagnostic Testing of Neglect \u23f0",
+      "content": "## Clinical Manifestations and Tests\n\nPatients with severe neglect eat food only from the right side of the tray, shave only the right side of the face, and collide with doorframes on the left.\n\n### Classic Neuropsychological Tests:\n1. **Line Bisection Test**: Patient marks the exact midpoint of horizontal lines. Neglect patients systematically shift their bisection far to the **right of center**, ignoring the left segment.\n2. **Target Cancellation Tasks (Albert's Test, Bells Test)**: Patients cross out targets scattered across a page; left-sided targets are omitted entirely.\n3. **Clock Drawing & Copying**: When asked to draw a clock face, patients cram all 12 numbers onto the right half of the circle (1 to 12 compressed between 12 and 6 o'clock).\n4. **Sensory Extinction**: A subtle sign tested by presenting bilateral simultaneous tactile or visual stimuli; the contralesional stimulus is extinguished only when presented in competition with the ipsilesional stimulus."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Bedside Clock Drawing \ud83d\udd70\ufe0f",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "On the Clock Drawing Test, a patient with acute right parietal neglect will typically:",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Crowd all 12 numbers into the right hemispace of the circle, leaving the left side completely blank",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Draw only the clock hands without any circle",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Refuse to pick up the pencil",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Write the names of animals instead of numbers",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Right parietal neglect causes attentional pull toward the right, resulting in patients cramming all numbers into the right hemisphere of the clock face.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "The Milan Cathedral Experiment \u26ea",
+      "content": "### Representational Neglect (Bisiach & Luzzatti 1978)\n\nItalian researchers asked neglect patients in Milan to imagine standing on the steps of the famous Milan Cathedral looking across the Piazza del Duomo, and describe the buildings from memory. Patients accurately named buildings on the right side of the square, neglecting the left.\n\n*Then, the researchers asked them to imagine standing at the opposite end of the square looking back at the cathedral!* Instantly, patients named the buildings they had just neglected (which were now on their imagined right) and neglected the buildings they had just named! This proved neglect is a deficit of **internal mental representation**, not just physical retina vision."
+    }
+  ]
+}

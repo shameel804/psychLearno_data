@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_5",
+  "title": "Status Quo Bias, The Sunk Cost Fallacy & Belief Perseverance",
+  "description": "Analyze Samuelson & Zeckhauser's status quo inertia, Arkes & Blumer's sunk cost trap, Lord's capital punishment polarization, and belief persistence.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Belief Traps",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "The Magnetic Grip of the Default: Status Quo Bias 🛑",
+      "content": "# The Power of Inertia\n\nWhen faced with choices, human decision makers overwhelmingly disproportionately stick with the preexisting baseline or default option. This is the **Status Quo Bias** (William Samuelson & Richard Zeckhauser, 1988).\n\n### The European Organ Donation Study: Eric Johnson & Daniel Goldstein (2003)\nWhy do neighboring European countries with similar cultural values have vastly different organ donation rates?\n* **Opt-In Countries (Explicit Consent)**: In Germany and the UK, citizens must actively check a box to become an organ donor. Donation rates hover around **12% to 17%**.\n* **Opt-Out Countries (Presumed Consent)**: In Austria and France, citizens are automatically enrolled as donors unless they actively check a box to opt out. Donation rates exceed **99%**!\n* People do not choose to donate based on profound philosophical contemplation; they stick with the **default architecture** established by the form designer!\n\n> [!NOTE]\n> Why does the status quo possess such magnetic power? Because parting with the current state triggers **Loss Aversion**: the potential disadvantages of leaving the baseline loom twice as large as the potential advantages!"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Status Quo Bias 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "In Johnson and Goldstein's (2003) organ donation study, what single factor explained why countries like Austria had 99% donor rates while Germany had 12%?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Religious differences regarding the afterlife",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The default setting: presumed consent (opt-out) versus explicit registration (opt-in)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Financial cash incentives paid to donor families",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Differences in medical malpractice legislation",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The default choice architecture harnesses status quo bias: when being a donor is the default, people stay with the default; when non-donation is the default, people stay non-donors.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Throwing Good Money After Bad: The Sunk Cost Fallacy 💸",
+      "content": "# The Sunk Cost Fallacy\n\nIn economics and rational decision theory, only **future incremental costs and future incremental benefits** should influence a decision. Prior unrecoverable expenses (money, time, or emotional energy spent in the past) are **sunk costs** and should be completely irrelevant to current choices.\n\nYet humans consistently fall into the **Sunk Cost Fallacy** (Hal Arkes & Catherine Blumer, 1985): continuing a failing endeavor simply because of the resources already invested.\n\n### The Concorde Fallacy:\n* The British and French governments continued pouring hundreds of millions of dollars into developing the supersonic Concorde airliner long after it was economically obvious that the aircraft would never operate profitably.\n* Politicians argued: *'We have invested too much money to pull out now!'*\n* This is irrational: pouring more money into a doomed project does not recover past losses; it only compounds future losses!\n\n### The Ski Trip Experiment (Arkes & Blumer, 1985)\n* Participants paid $100 for a ski trip to Michigan and $50 for a ski trip to Wisconsin, only to discover both trips are booked for the exact same weekend.\n* The Wisconsin trip is much more fun and preferred. The tickets cannot be refunded.\n* Over 50% of participants chose to go on the **inferior Michigan trip** simply because the ticket was more expensive! They sacrificed a better future experience to avoid the subjective pain of 'wasting' $100."
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: The Sunk Cost Trap ⛷️",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "A business executive continues pouring $500,000 per month into a failing software platform that customers refuse to use, arguing: 'If we cancel this project now, the $10 million we already spent will be completely wasted.' What cognitive fallacy is being committed?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The Sunk Cost Fallacy",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The Gambler's Fallacy",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The Peak-End Rule",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The Fundamental Attribution Error",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The prior $10 million is spent and unrecoverable regardless of whether the project continues. Spending an additional $500,000/month on a product customers refuse to use is a classic sunk cost fallacy.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "warning",
+      "title": "Cognitive Trap: Belief Perseverance 🔒",
+      "content": "## When Evidence Fails: Lee Ross (1975)\n\nIn **Belief Perseverance** experiments, participants were given feedback that they were either exceptionally gifted or severely impaired at detecting real versus fake suicide notes:\n* Researchers then conducted a thorough **debriefing**, explicitly informing participants that the feedback was completely fabricated and assigned randomly.\n* Shockingly, when later asked to rate their actual ability, participants who received the fake positive feedback still believed they were superior, while those who received negative feedback still believed they were inferior!\n\nOnce an initial belief takes root, the brain constructs supporting causal explanations that **survive the complete destruction of the original evidence**!"
+    }
+  ]
+}

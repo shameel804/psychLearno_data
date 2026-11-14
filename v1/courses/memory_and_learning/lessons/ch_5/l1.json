@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_5",
+  "title": "Taxonomy of Long-Term Memory: Declarative vs. Non-Declarative",
+  "description": "Explore Larry Squire's comprehensive taxonomy of long-term memory, comparing explicit conscious recall with implicit behavioral expression.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "LTM Architecture",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Larry Squire's Long-Term Memory Taxonomy 🌳",
+      "content": "# The Architecture of Long-Term Memory\n\nFor much of the 20th century, psychologists spoke of \"memory\" as a single unified store. Groundbreaking discoveries in cognitive neuropsychology proved that long-term memory is fractionated into anatomically and functionally distinct systems.\n\nNeuroscientist **Larry Squire** synthesized this into the premier taxonomy of mammalian memory:\n\n### 1. Declarative (Explicit) Memory\n* Memories that can be consciously recalled, reflected upon, and declared in verbal propositions or mental images.\n* Requires the **Medial Temporal Lobe (Hippocampus)** and diencephalon.\n  * **Episodic Memory**: Personal autobiographical events situated in specific times and places (e.g., your high school graduation).\n  * **Semantic Memory**: Generalized factual knowledge, concepts, language, and facts independent of personal context (e.g., knowing Paris is the capital of France).\n\n### 2. Non-Declarative (Implicit) Memory\n* Expressed through **behavior, performance, and altered reflexes** without conscious recollection (\"knowing how\" rather than \"knowing that\").\n* Does NOT depend on the hippocampus!\n  * **Procedural Memory**: Motor and cognitive skills (Basal Ganglia / Striatum).\n  * **Priming**: Enhanced identification or generation of stimuli (Neocortex).\n  * **Classical Conditioning**: Emotional fear responses (Amygdala) and skeletal motor reflexes (Cerebellum).\n  * **Non-Associative Learning**: Habituation and sensitization (Reflex pathways)."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Declarative vs Non-Declarative 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Which of the following memories is an example of non-declarative (implicit) memory?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Riding a bicycle along a winding road without consciously thinking about balance",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Recalling the exact date the Declaration of Independence was signed",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Describing your 16th birthday party in detail",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Remembering the definition of classical conditioning",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Riding a bicycle is a motor skill mediated by the procedural memory system (basal ganglia and cerebellum) without requiring conscious declarative retrieval.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Neuropsychological Dissociations: Patient H.M. 🔬",
+      "content": "## The Double Dissociation That Changed Science\n\nHow do we know declarative and non-declarative memory are truly separate physical systems in the brain?\n\nThrough **neuropsychological dissociations** in patients like **Henry Molaison (Patient H.M.)**:\n* In 1953, H.M. underwent bilateral medial temporal lobe resection to treat intractable epilepsy, removing both hippocampi.\n* **The Declarative Deficit**: H.M. developed profound, dense **anterograde amnesia**. He could not form a single new conscious episodic or semantic memory. If an investigator stepped out of the room for 5 minutes, H.M. would greet them as a total stranger upon return.\n* **The Implicit Miracle (Milner, 1962)**: Psychologist Brenda Milner had H.M. practice the **Mirror-Drawing Task** (tracing a star while looking only at its reflection in a mirror). Over three days of practice, H.M.'s tracing errors dropped to near zero—exhibiting a perfect learning curve!\n* Yet, at the start of each session, H.M. swore: *\"I have never seen this apparatus or done this task before in my life!\"*\n\n| Memory Dimension | Patient H.M. Status | Brain Structure Required |\n| :--- | :--- | :--- |\n| **Declarative Memory** | Completely Destroyed | Hippocampus & Medial Temporal Lobe |\n| **Procedural Motor Skills** | Completely Preserved | Basal Ganglia, Motor Cortex, Cerebellum |"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Patient H.M.'s Preservation 🗝️",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "What did Brenda Milner's mirror-drawing experiments with Patient H.M. conclusively prove about human memory?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Procedural motor skill learning can occur completely independently of the hippocampus and conscious declarative recollection",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "H.M. was faking his amnesia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The hippocampus is the sole storage site for motor habits",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Human memory is a unitary system that cannot be divided",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Milner's discovery provided the first empirical proof that procedural motor learning relies on neural circuits distinct from the medial temporal lobe explicit memory system.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Knowing That vs. Knowing How 💡",
+      "content": "## Gilbert Ryle's Philosophical Distinction\n\nBritish philosopher Gilbert Ryle distinguished between:\n* **Knowing That (Declarative)**: Knowing that a guitar has 6 strings, or that Beethoven was deaf.\n* **Knowing How (Procedural)**: Knowing how to execute a lightning-fast guitar solo.\n* You can know everything *about* how an airplane flies without possessing the motor procedural competence to land a Boeing 737!"
+    }
+  ]
+}

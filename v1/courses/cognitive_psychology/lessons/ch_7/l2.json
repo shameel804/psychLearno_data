@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_7",
+  "title": "Speech Perception & Word Recognition",
+  "description": "Master categorical perception, the McGurk multisensory effect, Warren's phonemic restoration, and the word superiority effect.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Psycholinguistic Processing",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "The Acoustic Challenge & Categorical Perception \ud83c\udf9a\ufe0f",
+      "content": "# Why Speech Perception Is a Miracle\n\nWhen viewing an acoustic spectrogram of continuous spoken speech, there are **no physical pauses or silent gaps between words**. Pauses in speech occur *inside* consonants, not between words! How does the brain segment this continuous auditory stream?\n\n### 1. Categorical Perception & Voice Onset Time (VOT):\n* **Voice Onset Time**: The time delay in milliseconds between the release of a consonantal burst and the vibration of the vocal cords.\n* In speech synthesis, as VOT is incrementally shifted from 0 ms to 50 ms in 5 ms steps, human listeners do not hear a gradual blend. They hear an abrupt, sharp categorical boundary: everything under 25 ms is heard cleanly as **/ba/**; everything over 25 ms is heard cleanly as **/pa/**!\n\n### 2. The McGurk Effect (McGurk & MacDonald, 1976):\n* Participants watch a video of a person's mouth moving to pronounce **\"ga-ga\"**, while the audio soundtrack plays **\"ba-ba\"**.\n* *The Perceptual Illusion*: The brain automatically integrates the conflicting visual and auditory streams to produce a fused third percept: participants vividly hear **\"da-da\"**! Speech perception is inherently multisensory."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: The McGurk Effect \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "What does the McGurk effect prove about human speech perception?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Speech perception is a multisensory process where visual lip movements actively shape and alter what we consciously hear",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Auditory processing is completely immune to visual input",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Hearing requires conscious cognitive effort in the motor cortex",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Visual lip movements only distract from acoustic waveforms",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The McGurk effect demonstrates that visual articulatory cues are automatically and obligatorily bound with acoustic signals to generate phoneme perception.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Top-Down Context: Phonemic Restoration & Word Superiority \ud83d\udcd6",
+      "content": "## Top-Down Influences on Language Perception\n\nOur language architecture relies intensely on top-down contextual expectations to repair degraded auditory and visual inputs:\n\n### 1. The Phonemic Restoration Effect (Richard Warren, 1970):\nWarren recorded the sentence: *\"The state governors met with their respective legi[cough]latures convening in the capital.\"*\n* The `/s/` sound in *legislatures* was completely spliced out and replaced by a recording of a loud cough.\n* *Result*: **100% of listeners heard the complete word \"legislatures\" with the /s/ intact**! Even when informed that a sound was missing, listeners could not locate where the cough had occurred. Top-down semantic knowledge hallucinated the missing acoustic phoneme!\n\n### 2. The Word Superiority Effect (Reicher, 1969; Wheeler, 1970):\nA letter (e.g., `K`) is flashed for 30 ms followed by a visual mask, and participants choose whether `K` or `D` was displayed:\n* When `K` is presented inside a real word (`WORK`): **Highest accuracy**.\n* When `K` is presented in isolation (`K`): Lower accuracy.\n* When `K` is presented in an unpronounceable nonword (`ORWK`): Lowest accuracy.\n\nIn McClelland and Rumelhart's **Interactive Activation Model**, top-down feedback from word-level nodes pre-activates constituent letter-level nodes, accelerating identification!"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Word Superiority Effect \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "Why is the letter 'R' recognized more accurately when flashed inside the word 'WORD' than when flashed completely by itself?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Top-down feedback from the activated word-level representation reinforces and accelerates feature detection of the constituent letter",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Single letters require more physical retinal illumination",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Isolated letters cause immediate retrograde amnesia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The phonological store cannot hold single consonants",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The Word Superiority Effect illustrates top-down processing: real word representations provide reciprocal excitatory feedback to lower-level letter nodes in neural networks.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Typoglycemia & Proofreading \ud83d\ude80",
+      "content": "## Why Proofreading Your Own Writing Is Hard\n\n`\"It deosn't mttaer in waht oredr the ltteers in a wrod are...\"` You can read this easily because your brain's top-down lexical processor automatically restores correct spelling based on context. This is why you must read your own drafts backwards or aloud to catch typographical errors!"
+    }
+  ]
+}

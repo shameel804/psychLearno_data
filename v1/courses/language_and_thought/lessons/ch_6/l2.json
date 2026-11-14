@@ -1,0 +1,134 @@
+{
+  "id": "l2",
+  "chapterId": "ch_6",
+  "title": "The Cooperative Principle: Grice's Conversational Maxims",
+  "description": "Master H. Paul Grice's four conversational maxims (Quantity, Quality, Relation, Manner), conversational implicature, and the cognitive art of flouting maxims.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Gricean Pragmatics",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "The Cooperative Principle: H. Paul Grice (1975) \ud83e\udd1d",
+      "content": "# The Logic of Conversation\n\nHow do we understand what someone means when what they say is completely different from the literal words they utter? In 1975, philosopher **H. Paul Grice** published *Logic and Conversation*, proposing that human discourse is guided by an overarching **Cooperative Principle**:\n\n> *'Make your conversational contribution such as is required, at the stage at which it occurs, by the accepted purpose or direction of the talk exchange in which you are engaged.'*\n\nTo operationalize this principle, Grice formulated four fundamental **Conversational Maxims**:\n\n1. **Maxim of Quantity**: \n   * Make your contribution as informative as required for the current purpose.\n   * Do not make your contribution more informative than required.\n2. **Maxim of Quality**:\n   * Do not say what you believe to be false.\n   * Do not say that for which you lack adequate evidence.\n3. **Maxim of Relation (Relevance)**:\n   * Be relevant!\n4. **Maxim of Manner**:\n   * Avoid obscurity of expression.\n   * Avoid ambiguity.\n   * Be brief (avoid unnecessary prolixity).\n   * Be orderly."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: The Four Maxims \ud83e\udded",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "A friend asks 'What time is it?' and you respond: 'The big hand is pointing at the Roman numeral twelve, and the solar angle indicates afternoon.' Which Gricean maxim did you violate?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Maxim of Manner (obscurity, failure to be brief)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Maxim of Quality",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Maxim of Phonology",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Maxim of Categorical Perception",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The Maxim of Manner obligates speakers to be clear, brief, orderly, and avoid unnecessary obscurity.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Conversational Implicature & Flouting Maxims \ud83d\udd75\ufe0f\ud83d\udca1",
+      "content": "## The Magic of Flouting Maxims\n\nA speaker can handle a maxim in several ways:\n* **Adhering**: Speaking truthfully, informatively, and clearly.\n* **Violating**: Secretly breaking a maxim to deceive or mislead (lying violates Quality).\n* **Flouting**: Blatantly, visibly breaking a maxim in front of the listener! Because the listener assumes the speaker is still being cooperative, they infer an unstated meaning: a **Conversational Implicature**.\n\n### Classic Examples of Flouting:\n\n1. **Flouting Relation (Relevance)**:\n   * Speaker A: *'I really don't like Sarah's new boyfriend.'*\n   * Speaker B (seeing Sarah walking behind A): *'Lovely weather we're having today, isn't it?'*\n   * *Implicature*: 'Be quiet! Sarah is right behind you!'\n\n2. **Flouting Quantity**:\n   * A professor writes a graduate school letter of recommendation: *'Dear Admissions, Mr. Jones was always on time for class and his handwriting is exceptionally neat. Sincerely, Prof. Davis.'*\n   * *Implicature*: By omitting any mention of intellectual capability or research skill, the professor implicates that Mr. Jones is academically hopeless."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Quick Check: Conversational Implicature \ud83d\udcec",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "What is a 'conversational implicature' in Gricean pragmatics?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "An unstated meaning that a listener deduces based on the assumption that the speaker is obeying the Cooperative Principle despite blatantly flouting a maxim",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "A direct dictionary definition of a rare noun",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "A motor speech impediment caused by stroke",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "An insult that results in immediate physical retaliation",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conversational implicature is the inferred proposition that bridges the gap between what is literally said and what is communicated.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "warning",
+      "title": "Scalar Implicatures in Reasoning \u2696\ufe0f",
+      "content": "## Scalar Implicatures: 'Some' vs. 'All'\n\nConsider the statement: *'I ate some of the cookies.'*\n* In formal logic, 'some' means 'at least one, and possibly all'.\n* In human conversational pragmatics, by choosing the weaker term on the scale (some < many < all), you flout or restrict Quantity: the listener automatically infers that **you did NOT eat all of the cookies**!\n\nIf it turns out you actually ate every single cookie, your statement was technically logically true, but **pragmatically deceptive**."
+    },
+    {
+      "id": "s_l2_6",
+      "type": "quiz",
+      "title": "Quick Check: Scalar Implicatures \ud83c\udf6a",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_3",
+        "type": "multiple_choice",
+        "question": "When someone states 'Some of the students passed the exam', why does a listener infer that not all students passed?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Due to a scalar implicature under the Maxim of Quantity: if all students had passed, the cooperative speaker would have used the more informative term 'all'",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Because 'some' is the Latin word for 'none'",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Because exams are mathematically designed to fail 50% of test takers",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Due to a phonemic restoration error",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Under the Maxim of Quantity, choosing 'some' implies that the stronger informational claim ('all') does not hold.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

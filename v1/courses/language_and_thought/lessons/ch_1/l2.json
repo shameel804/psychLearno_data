@@ -1,0 +1,134 @@
+{
+  "id": "l2",
+  "chapterId": "ch_1",
+  "title": "The Acoustic Building Blocks: Phonetics & Phonology",
+  "description": "Analyze acoustic speech streams, articulatory phonetics, phonemes vs allophones, categorical perception, and voice onset time (VOT).",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Sound Systems",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Phonemes vs. Allophones \ud83c\udfa7",
+      "content": "# The Sound Architecture of Speech\n\nWhen we speak, we produce a continuous acoustic waveform of moving air. Yet listeners hear crisp, discrete speech sounds.\n\n* **Phoneme**: The smallest structural unit of sound in a language that can distinguish one word from another. In English, swapping the phoneme /b/ for /p/ converts 'bat' into 'pat'. English has approximately 44 phonemes (ranging across dialects), while languages worldwide range from 11 (Rotokas) to over 140 (!X\u00f3\u00f5).\n* **Allophone**: Physical variations of a single phoneme that do not change word meaning. For example, in English, the /p/ in 'pit' is aspirated (accompanied by a small puff of air, [p\u02b0]), whereas the /p/ in 'spit' is unaspirated ([p]). Native English speakers treat both sounds as instances of the same phoneme /p/.\n\n| Sound Unit | Definition | Distinguishes Word Meaning? | Example |\n| :--- | :--- | :--- | :--- |\n| **Phoneme** | Abstract mental sound category | Yes (minimal pairs: /b/ vs /p/) | 'bit' vs 'pit' |\n| **Allophone** | Concrete acoustic phonetic variant | No (environmental variation) | Aspirated [p\u02b0] in 'pin' vs unaspirated [p] in 'spin' |"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Phonemic Distinction \ud83e\udde9",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "If altering a single acoustic sound changes the identity and meaning of a word in a given language, that sound represents a distinct:",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Phoneme",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Allophone",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Grapheme blend",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Bound affix",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A phoneme is the minimal contrastive unit in phonology capable of differentiating one word meaning from another (e.g., 'cat' vs 'bat').",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Categorical Perception & Voice Onset Time \u23f1\ufe0f",
+      "content": "## Categorical Perception of Speech\n\nIn physical reality, acoustic variations occur along smooth, continuous physical dimensions. One crucial dimension is **Voice Onset Time (VOT)**: the temporal interval between the release of a vocal tract constriction (e.g., parting the lips) and the onset of vocal cord vibration (voicing).\n\n* In English, for the bilabial stop /b/ (voiced), vocal cord vibration begins almost immediately (VOT ~ 0 to +20 ms).\n* For /p/ (voiceless), there is a significant delay before the vocal cords vibrate (VOT ~ +40 to +80 ms).\n\n### The Miracle of Categorical Perception:\nWhen experimenters synthesize artificial speech and gradually shift VOT from 0 ms to 60 ms in 5 ms increments, listeners do NOT hear a gradual blending of sounds. Instead, up until roughly +25 ms, listeners hear 100% pure /b/. Suddenly, crossing the **phonetic boundary** at 25-30 ms, perception snaps abruptly to 100% pure /p/.\n\nThe human auditory cortex discards within-category acoustic differences while sharply amplifying between-category boundaries."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Quick Check: Voice Onset Time \ud83d\udcca",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "What is the defining characteristic of categorical perception in speech processing?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Continuous physical variations in acoustic stimuli are perceived as discrete, all-or-nothing perceptual categories",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Listeners can identify every subtle 1-millisecond difference in voice onset time with equal accuracy",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Vowels are recognized faster than consonants in all languages",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Adults preserve the ability to perceive all non-native phonetic contrasts equally well",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Categorical perception means that continuous acoustic variation is warped by the brain into sharp, discrete categories, making it easy to discriminate sounds across category boundaries while ignoring irrelevant within-category acoustic noise.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "warning",
+      "title": "Perceptual Narrowing Warning \u26a0\ufe0f",
+      "content": "## Perceptual Narrowing in Infancy\n\nInfants are born as 'citizens of the world': a 6-month-old infant can discriminate phonetic contrasts from any human language (such as the Hindi dental vs retroflex /d/, or the Japanese /r/ vs /l/).\n\nHowever, between **6 and 12 months of age**, neural circuits undergo **perceptual narrowing**. Through exposure to the ambient language, the infant brain tunes its phonetic boundaries strictly to native speech sounds, losing the ability to distinguish non-native phonemic contrasts unless preserved by bilingual exposure."
+    },
+    {
+      "id": "s_l2_6",
+      "type": "quiz",
+      "title": "Quick Check: Perceptual Narrowing \ud83d\udc76",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_3",
+        "type": "multiple_choice",
+        "question": "Janet Werker's classic infant speech experiments showed that around 10-12 months of age, infants:",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Lose the ability to distinguish phonetic contrasts not present in their native language",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Gain the ability to speak complete grammatical sentences",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Stop responding to human speech sounds altogether",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Become immune to categorical perception",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "During the first year of life, perceptual narrowing reorganizes the infant auditory cortex to specialize exclusively in the phonemic inventory of the native language.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

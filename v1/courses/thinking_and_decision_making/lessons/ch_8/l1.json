@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_8",
+  "title": "Convergent vs. Divergent Thinking (Guilford, Torrance & Mednick)",
+  "description": "Contrast J.P. Guilford's convergent logic with divergent ideational fluency, Torrance's creativity metrics, and Sarnoff Mednick's Remote Associates Test.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Creative Architecture",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Two Polarities of Mind: Convergent vs. Divergent 🎨",
+      "content": "# The Dual Engines of Intellect\n\nIn his historic 1950 American Psychological Association presidential address, **J.P. Guilford** sparked the modern scientific study of creativity by proving that traditional intelligence (IQ) tests measure only half of human cognitive capability. Guilford dissociated intellect into two fundamental modes:\n\n* **Convergent Thinking**: The cognitive ability to narrow down a multitude of data points to identify the **single correct, optimal, or conventional solution** to a well-defined problem.\n  * *Characteristics*: Relies on formal logic, deductive rules, speed, and accuracy.\n  * *Examples*: Multiple-choice exams, arithmetic calculations (e.g., $144 / 12 = 12$), standardized IQ tests.\n* **Divergent Thinking**: The cognitive ability to generate a broad array of **novel, varied, and unconventional ideas or solutions** from a single open-ended starting point.\n  * *Characteristics*: Relies on broad associative retrieval, cognitive flexibility, and suspension of premature judgment.\n  * *Examples*: Brainstorming product names, proposing alternative uses for discarded materials, improvisational jazz.\n\n| Dimension | Convergent Thinking | Divergent Thinking |\n| :--- | :--- | :--- |\n| **Goal** | Find the single correct answer | Generate numerous diverse possibilities |\n| **Evaluative Stance** | Critical, pruning, analytical | Generative, exploratory, non-judgmental |\n| **Cognitive Metric** | Speed, logical accuracy | Fluency, flexibility, originality, elaboration |\n| **Testing Format** | Standardized IQ, multiple-choice | Alternative Uses Task, open-ended scenarios |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Convergent vs Divergent 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Which of the following tasks relies primarily on divergent thinking rather than convergent thinking?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Calculating the standard deviation of a dataset using a formula",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Generating 20 novel, non-traditional uses for an ordinary cardboard box during a design sprint",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Finding the capital city of Australia on a geography quiz",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Solving a Sudoku puzzle using deduction",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Generating multiple novel and varied uses for an open-ended object (cardboard box) requires divergent ideation, whereas math and puzzles have single convergent solutions.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Measuring the Unconventional: Torrance & Mednick 📏",
+      "content": "## E. Paul Torrance's Four Metrics of Creativity (1966)\n\nPsychologist **E. Paul Torrance** formalized the **Torrance Tests of Creative Thinking (TTCT)**. In the classic *Alternative Uses Task* (e.g., *'Name as many uses as you can for a wooden pencil'*), responses are scored across four dimensions:\n\n1. **Fluency**: The total number of valid, interpretable ideas generated.\n2. **Flexibility**: The number of distinct conceptual categories represented (e.g., using a pencil as a writing tool vs. a hair pin vs. a drumstick vs. a sundial gnomon = 4 categories).\n3. **Originality**: The statistical rarity of the idea across a norming population (< 5% prevalence).\n4. **Elaboration**: The depth of detail, narrative embellishment, and execution refinement provided.\n\n## Sarnoff Mednick's Remote Associates Test (RAT, 1962)\nMednick showed that creative minds possess **flatter associative hierarchies**: when a concept is activated, activation spreads widely to remote, unusual associates rather than just obvious neighbors.\n* In the **RAT**, participants find a single unifying fourth word that links three disparate words:\n  * *Prompt*: **Cottage / Swiss / Cake** $\\rightarrow$ **Solution**: *Cheese*\n  * *Prompt*: **Night / Wrist / Stop** $\\rightarrow$ **Solution**: *Watch*\n  * *Prompt*: **Rocking / Wheel / High** $\\rightarrow$ **Solution**: *Chair*"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Remote Associates Test 🧩",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "In Sarnoff Mednick's Remote Associates Test (RAT), what single fourth word links the three stimulus words: 'CRACKER / FLY / FIGHTER'?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Bird",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Fire (Firecracker / Firefly / Firefighter)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Box",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Plane",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "'Fire' forms compound words or concepts with all three stimulus words: firecracker, firefly, and firefighter, which tests the ability to forge remote semantic links.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Creative Ideation Protocol: Category Hopping 🦘",
+      "content": "## Maximizing Ideational Flexibility\n\nWhen brainstorming new product features or solutions:\n* Most people get stuck in a single cognitive category (generating 10 minor variations of the same basic concept).\n* **The Category-Hopping Constraint**: After generating 3 ideas in one domain (e.g., mechanical), force yourself to ban that category and jump to a completely alien domain (e.g., biological, musical, culinary).\n* Forcing categorical leaps activates distant semantic networks, elevating both flexibility and originality scores!"
+    }
+  ]
+}

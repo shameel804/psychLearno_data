@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_2",
+  "title": "Schedules of Reinforcement: Ratio, Interval & Extinction Resistance",
+  "description": "Deconstruct Fixed Ratio, Variable Ratio, Fixed Interval, and Variable Interval schedules, comparing cumulative records and the partial reinforcement extinction effect.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Schedules of Reinforcement",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Intermittent Reinforcement & Cumulative Records 📊",
+      "content": "# Schedules of Reinforcement\n\nIn the real world, behaviors are rarely reinforced every single time they occur (**Continuous Reinforcement, CRF**). Instead, reinforcement occurs on **intermittent (partial) schedules**.\n\nB.F. Skinner discovered that the pattern of reinforcement exerts profound, mathematical control over the rate, consistency, and endurance of behavior.\n\n### The Four Fundamental Simple Schedules:\n* **Fixed Ratio (FR)**: Reinforcement delivered after a specific, constant number of responses (e.g., FR-5 = reward every 5th lever press).\n  * *Pattern*: Rapid burst of responding followed by a brief **post-reinforcement pause (PRP)**.\n* **Variable Ratio (VR)**: Reinforcement delivered after an unpredictable, varying number of responses around an average (e.g., VR-20 = reward after an average of 20 presses).\n  * *Pattern*: Extremely high, steady, constant rate of response with **zero pauses**! This is the engine powering slot machines and gambling games.\n* **Fixed Interval (FI)**: Reinforcement delivered for the first response emitted after a fixed duration of time has elapsed (e.g., FI-2 min).\n  * *Pattern*: **Scalloped response curve**—little or no responding early in the interval, surging to rapid responding as time expiration approaches (e.g., cramming before a scheduled Friday exam).\n* **Variable Interval (VI)**: Reinforcement delivered for the first response after varying, unpredictable time intervals (e.g., VI-5 min).\n  * *Pattern*: Moderate, exceptionally stable, steady rate of response (e.g., checking social media feeds or email for new messages)."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Identifying Reinforcement Schedules 🎰",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "A casino slot machine pays out a jackpot on average once every 50 pulls, but the exact pull that wins is completely unpredictable. What schedule of reinforcement is this?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Fixed Ratio (FR)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Variable Ratio (VR)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Fixed Interval (FI)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Variable Interval (VI)",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because reinforcement depends on the number of responses (pulls) and the exact ratio varies unpredictably around an average, it is a Variable Ratio schedule.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "The Partial Reinforcement Extinction Effect (PREE) ⏳",
+      "content": "## Why Intermittent Behaviors Never Die\n\nIf you want a behavior to persist indefinitely, should you reward it continuously or intermittently?\n\n### The Partial Reinforcement Extinction Effect (PREE):\n* Behaviors trained under **partial (intermittent) schedules** are dramatically more resistant to extinction than behaviors trained under continuous reinforcement!\n\n### Why Does PREE Occur?\n1. **The Discrimination Hypothesis**: When an animal on CRF stops receiving rewards, it detects the change immediately (1 failure = obvious change). On a VR schedule, missing 10 rewards is normal, so the animal continues responding thousands of times before realizing reinforcement has ended.\n2. **The Frustration Hypothesis (Amsel)**: Non-reward produces frustration. Under intermittent schedules, the sensation of frustration becomes an internal discriminative stimulus signaling that responding will eventually pay off!"
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Extinction Resistance 🛡️",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "A vending machine (continuous reinforcement) and a slot machine (variable ratio) both break down and stop paying out. Which user will give up first and stop inserting coins?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The vending machine user, due to low resistance to extinction from continuous reinforcement",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The slot machine player, because gambling has low motivation",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Both users will stop at the exact same number of attempts",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Neither user will ever stop due to spontaneous recovery",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Continuous reinforcement produces rapid extinction when stopped (vending machine). Intermittent reinforcement (slot machine) generates massive resistance to extinction.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Understanding the Post-Reinforcement Pause ⏸️",
+      "content": "## Pro Insight: The Fixed Ratio Pause\n\nWhy do students procrastinate immediately after turning in a massive term paper?\n* That is the **post-reinforcement pause (PRP)** characteristic of high Fixed Ratio schedules!\n* The size of the pause is directly proportional to the upcoming workload: the larger the ratio requirement (e.g., FR-100 vs FR-5), the longer the organism rests before resuming work."
+    }
+  ]
+}

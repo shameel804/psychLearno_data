@@ -1,0 +1,18 @@
+{
+  "id": "project1",
+  "title": "Mental Chronometry Experiment Design: Measuring Attentional Conflict in a Custom Stroop Paradigm",
+  "description": "Design, program, and statistically analyze a mental chronometry experiment dissociating automatic lexical processing from controlled executive inhibition.",
+  "difficulty": "Intermediate",
+  "estimatedHours": "3-5",
+  "problemStatement": "In this project, you will act as a cognitive psychology researcher designing a computerized chronometric experiment to investigate attentional conflict and executive control.\n\n### Your Research Mission:\n1. **Experimental Design Specification**: Formulate a 3-condition Stroop paradigm comparing Congruent trials (`RED` in red ink), Incongruent trials (`RED` in blue ink), and Neutral control trials (`XXXX` in red ink). Specify trial numbers, randomization schemes, and visual masking parameters.\n2. **Chronometric Stage Deconstruction**: Apply Donders' subtraction method and Sternberg's Additive Factors Logic to isolate:\n   * *Facilitation Latency*: Neutral RT minus Congruent RT.\n   * *Interference Latency*: Incongruent RT minus Neutral RT.\n3. **Hypothesis & Statistical Analysis Plan**: Formulate directional hypotheses predicting millisecond reaction times and error rates across conditions. Define repeated-measures ANOVA models and specify expected effect sizes ($ partial \\eta^2 $).\n4. **Executive Function Neural Mapping**: Integrate neuroimaging literature to explain the complementary roles of the Anterior Cingulate Cortex (conflict monitoring) and Dorsolateral Prefrontal Cortex (attentional set maintenance) during incongruent resolution.",
+  "requirements": [
+    "Detail the complete experimental trial sequence, stimulus onset asynchrony (SOA), and inter-trial intervals (ITIs).",
+    "Formulate explicit mathematical formulas isolating Stroop interference and facilitation latencies using Donders' subtraction logic.",
+    "Provide an expected dataset table displaying hypothetical mean reaction times and error percentages across all three experimental conditions.",
+    "Synthesize cognitive neuroscience literature explaining the fronto-striatal circuits that resolve response competition."
+  ],
+  "hints": [
+    "Hint 1: Remember that neutral trials (e.g., colored geometric shapes or letter strings like 'XXXX') provide the essential baseline to separate interference from facilitation.",
+    "Hint 2: Incongruent trials elicit both slower reaction times and higher error rates due to failure of executive inhibition in the prefrontal cortex."
+  ]
+}

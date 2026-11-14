@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_4",
+  "title": "The Medial Temporal Lobe Circuitry: Hippocampus, Entorhinal Cortex & Consolidation",
+  "description": "Trace the trisynaptic hippocampal circuit (DG-CA3-CA1) and compare the Standard Consolidation Model with Multiple Trace Theory.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Medial Temporal Circuitry",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "The Trisynaptic Hippocampal Loop \ud83c\udf00",
+      "content": "# Anatomy of the Medial Temporal Lobe (MTL)\n\nThe medial temporal lobe memory system forms a hierarchical funnel. Widespread cortical association areas project to the **Parahippocampal** and **Perirhinal** cortices, which channel inputs into the **Entorhinal Cortex (EC)**\u2014the grand bidirectional portal to the hippocampus proper.\n\n### The Classical Trisynaptic Circuit:\n1. **Perforant Path**: Axons from Layer II of the Entorhinal Cortex penetrate the hippocampal fissure to synapse on granule cells of the **Dentate Gyrus (DG)**.\n2. **Mossy Fibers**: Unmyelinated axons from the Dentate Gyrus project to pyramidal neurons in the **Cornu Ammonis 3 (CA3)** field.\n3. **Schaffer Collaterals**: Axonal collaterals from CA3 project forward to pyramidal cells in **CA1**.\n4. **Outflow**: CA1 pyramidal cells project to the **Subiculum**, which sends reciprocal projections back through deep layers of the Entorhinal Cortex to neocortical association areas, as well as subcortically via the **Fornix** to the mammillary bodies."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: The Trisynaptic Pathway \u26a1",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "What is the correct sequence of synaptic information flow in the classical trisynaptic hippocampal circuit?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Entorhinal Cortex -> Dentate Gyrus -> CA3 -> CA1 -> Subiculum",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "CA1 -> Dentate Gyrus -> Entorhinal Cortex -> CA3",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Subiculum -> CA3 -> Dentate Gyrus -> Perforant Path",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Cerebellum -> Hippocampus -> Amygdala -> Thalamus",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The trisynaptic loop flows from Entorhinal cortex (perforant path) to Dentate Gyrus, then via mossy fibers to CA3, and via Schaffer collaterals to CA1, exiting through the Subiculum.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Theories of Memory Consolidation \u23f3",
+      "content": "# How Memories Become Permanent\n\n**Memory Consolidation** is the time-dependent process whereby newly encoded, fragile memory traces are transformed into stable, long-term representations resistant to disruption.\n\n### 1. Standard Consolidation Model (Squire & Alvarez):\n* Newly formed episodic memories initially require the hippocampus as a central binding index.\n* Through repeated reactivation (especially during slow-wave sleep), direct cortico-cortical connections are gradually strengthened.\n* Over years, the memory trace becomes fully independent of the hippocampus and resides entirely within the neocortex.\n* *Prediction*: Remote autobiographical memories survive complete hippocampal damage.\n\n### 2. Multiple Trace Theory (Nadel & Moscovitch):\n* Each time an episodic memory is retrieved, the hippocampus lays down a new, distinct physical trace (engram).\n* Semantic facts eventually become neocorticalized, but **true rich episodic recollection (mental time travel) always requires the hippocampus**, regardless of how old the memory is!\n* *Prediction*: Extensive bilateral hippocampal damage abolishes vivid episodic detail across the entire lifespan, sparing only stripped-down semantic gist."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Consolidation Debates \ud83d\udd2c",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "According to Multiple Trace Theory, why does extensive bilateral hippocampal ablation impair rich episodic memory recall even for childhood events?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "True vivid episodic reliving permanently requires hippocampal scaffolding, no matter how remote",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Childhood memories are stored exclusively in the retina",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The patient forgets how to speak English",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The cerebellum atrophies immediately",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Multiple Trace Theory argues that while semantic facts can reside in neocortex alone, vivid episodic recollection always requires hippocampal coordinate indexing.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Pattern Separation vs. Completion \ud83d\udd00",
+      "content": "### Computational Wonders of CA3 & Dentate Gyrus\n\n* **Pattern Separation (Dentate Gyrus)**: Taking two highly similar perceptual inputs (e.g. where you parked your car today vs yesterday) and converting them into distinct, non-overlapping neural codes.\n* **Pattern Completion (CA3 recurrent collaterals)**: Reconstructing a complete memory trace from a partial sensory cue (e.g. smelling a familiar perfume and instantly recalling an entire romantic evening)."
+    }
+  ]
+}

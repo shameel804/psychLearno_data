@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_4",
+  "title": "Forgetting, Interference & Systems Consolidation",
+  "description": "Explore the Ebbinghaus forgetting curve, proactive versus retroactive interference, and hippocampal-neocortical systems consolidation.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Consolidation & Forgetting",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Ebbinghaus's Forgetting Curve & Savings Method \ud83d\udcc9",
+      "content": "# Why Do Memories Fade?\n\nIn 1885, German psychologist **Hermann Ebbinghaus** conducted the first rigorous quantitative investigation of human memory by memorizing lists of nonsense syllables (e.g., `WID, ZOF, KEB`) and measuring his recall over intervals ranging from 20 minutes to 31 days.\n\n### The Discovery of the Forgetting Curve:\n* **Exponential Decay**: Forgetting is steepest immediately after learning. Roughly **50% of information is lost within the first hour**, and 66% within 24 hours!\n* **The Asymptote**: After the initial precipitous drop, forgetting levels off into a stable, durable long-term asymptote.\n* **The Savings Method**: Even when Ebbinghaus could not recall a single syllable consciously, relearning the list required significantly fewer trials than original acquisition. The time saved represented subconscious residual retention (**savings**)."
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Check: Ebbinghaus Forgetting Curve \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "What is the characteristic mathematical trajectory of Hermann Ebbinghaus's classic forgetting curve?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "A linear steady decline of 5% per week",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "A rapid exponential decline in the first 24 hours that gradually plateaus over time",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "A flat line followed by catastrophic loss after 30 days",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "An upward curve showing improvement without study",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ebbinghaus showed that forgetting is rapid immediately following encoding (most lost in hours), followed by a stable plateau for remaining traces.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Interference Theory & Systems Consolidation \u26a1",
+      "content": "## Decay vs. Interference\n\nCognitive research proves that most everyday forgetting is not caused by passive time decay, but by **interference** from competing memories:\n\n* **Proactive Interference (PI)**: Past memories interfere with the retrieval of newly learned information (e.g., accidentally typing your old password after creating a new one).\n* **Retroactive Interference (RI)**: Newly acquired information interferes with the retrieval of older memories (e.g., learning your new phone number makes it difficult to recall your old one).\n* **Release from PI (Wickens, 1972)**: When successive lists of words belong to the same category (fruits), recall drops across trials due to proactive interference. But switching to a new category (professions) causes recall to rebound dramatically to baseline!\n\n### Synaptic vs. Systems Consolidation:\n* **Synaptic Consolidation**: Occurs within minutes to hours at individual synapses via **Long-Term Potentiation (LTP)** and protein synthesis.\n* **Systems Consolidation (Standard Model)**: Occurs over weeks, months, or years. The **hippocampus** acts as a temporary index coordinator, gradually transferring and binding memory traces across distributed networks in the cerebral **neocortex** until the memory becomes independent of the hippocampus!"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: Interference & Consolidation \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "If learning Spanish vocabulary this semester causes you to forget French vocabulary you learned last year, what form of memory interference has occurred?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Proactive interference",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Retroactive interference",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Anterograde amnesia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Articulatory suppression",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Retroactive interference occurs when new learning (Spanish) disrupts or impairs the retrieval of older established memories (French).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Sleep & Memory Consolidation \ud83d\ude80",
+      "content": "## Sleep Is Active Neural Replay\n\nDuring slow-wave non-REM sleep, the hippocampus replays waking neuronal firing sequences at accelerated speed, transmitting the synaptic patterns to the neocortex. Cutting sleep short immediately halts systems consolidation and degrades retention!"
+    }
+  ]
+}

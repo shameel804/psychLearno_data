@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_2",
+  "title": "Algorithms vs. Heuristics: Exhaustive Search vs. Means-Ends Analysis",
+  "description": "Contrast guaranteed algorithmic procedures with rule-of-thumb heuristics, including hill-climbing, working backward, and means-ends subgoaling.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Solution Strategies",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Two Roads to a Solution ⚙️",
+      "content": "# Algorithms vs. Heuristics\n\nWhen navigating a problem space, the human cognitive architecture can deploy two fundamentally distinct search strategies:\n\n* **Algorithm**: A step-by-step, methodical logical rule or procedure that **guarantees a correct solution** if followed correctly.\n  * *Example*: Long division, baking a cake by following an exact gram-measured recipe, or unscrambling an anagram by writing down all $n!$ mathematical permutations.\n  * *Pros & Cons*: 100% reliable, but cognitively laborious, slow, and impossible for large problem spaces.\n* **Heuristic**: A cognitive rule-of-thumb or mental shortcut that allows rapid decision making and problem solving without exploring all possible paths.\n  * *Example*: Unscrambling the anagram 'SPLOCK' by looking for common English letter pairs like 'CH', 'ST', or 'CL' rather than generating all 720 permutations.\n  * *Pros & Cons*: Lightning fast, saves working memory, but **prone to systematic errors and dead ends**.\n\n| Feature | Algorithm | Heuristic |\n| :--- | :--- | :--- |\n| **Guarantee of Solution** | Guaranteed 100% | Not guaranteed (probabilistic) |\n| **Processing Speed** | Slow, methodical | Rapid, intuitive |\n| **Cognitive Resource Cost** | High computational demand | Low working memory load |\n| **Vulnerability to Errors** | Error-free if execution is perfect | Vulnerable to cognitive traps & local maxima |"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Algorithm vs Heuristic 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "A shopper searching for vanilla extract walks systematically down every single aisle of a 30-aisle supermarket, inspecting every shelf from left to right. What problem-solving strategy is being used?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Means-ends heuristic search",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Exhaustive algorithmic search",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Hill-climbing heuristic",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Subgoaling incubation",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "An exhaustive, systematic examination of every possible location in the search space is an algorithmic approach; it guarantees finding the item, but at tremendous time and energy cost.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "The Master Heuristics 🧭",
+      "content": "## Three Powerful Problem-Solving Heuristics\n\nCognitive psychologists have isolated three universal heuristics humans use to navigate complex problem spaces:\n\n### 1. Hill-Climbing Heuristic\nAt each decision point, you select the operator that moves you most directly toward the goal state (like a hiker climbing a mountain in dense fog by always stepping uphill).\n* **The Fatal Trap**: You easily get trapped on a **local maximum** (a false peak) or reach a ravine where you must temporarily move *downhill* (away from the goal) to find the bridge to the true summit.\n\n### 2. Working Backward\nYou begin at the desired goal state and trace the sequence of necessary preconditions backwards to the initial state.\n* *Ideal For*: Mazes with multiple dead-end branches from the start but only a single unobstructed path leading out from the finish, or financial retirement planning.\n\n### 3. Means-Ends Analysis & Subgoaling\nThe cornerstone of Newell and Simon's **General Problem Solver (GPS)**:\n1. Compare your current state with the goal state to identify the **largest difference**.\n2. Create a **subgoal** to reduce this difference.\n3. Identify an operator that can achieve this subgoal.\n4. If the operator cannot be applied immediately due to an obstacle, create a secondary subgoal to remove the obstacle!\n* *Classic Laboratory Model*: The **Tower of Hanoi** puzzle, where larger disks cannot be placed on smaller ones."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Means-Ends Analysis 🗼",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "In the Tower of Hanoi puzzle, a player notices that they cannot move the largest disk to the destination peg because a medium disk is currently on top of it. They establish a sub-target to move the medium disk to the auxiliary peg first. Which strategy is this?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Exhaustive trial and error",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Means-ends analysis with subgoaling",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Gestalt perceptual closure",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Classical operant shaping",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Means-ends analysis works by identifying the difference between the current state and the goal state, and setting subgoals to eliminate obstacles preventing legal moves.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Strategy Tip: Overcoming Hill-Climbing Traps 🚀",
+      "content": "## Tolerating Temporary Regression\n\nMany difficult life and business problems cannot be solved by continuous forward progress. When you hit an impasse, recognize that you may be stuck on a **local peak**.\n\n* Be willing to take a deliberate step 'backward' (e.g., rewriting code, redesigning an architecture, or retraining a skill) to open up the pathway to the true global optimum!"
+    }
+  ]
+}

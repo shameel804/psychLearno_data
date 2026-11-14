@@ -1,0 +1,134 @@
+{
+  "id": "l4",
+  "chapterId": "ch_6",
+  "title": "Discourse Comprehension & Mental Situation Models",
+  "description": "Analyze Kintsch's Construction-Integration model, tracking how readers construct multi-dimensional situation models and generate bridging inferences in narrative text.",
+  "xpReward": 25,
+  "estimatedMinutes": 8,
+  "section": "Discourse Models",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Beyond the Sentence: Discourse Comprehension \ud83d\udcd6",
+      "content": "# The Architecture of Discourse\n\nReal-world communication rarely consists of isolated, single sentences. We read novels, listen to lectures, and participate in extended conversations. How does the mind knit individual sentences into a cohesive tapestry of understanding?\n\nIn 1983 and 1988, **Walter Kintsch and Teun van Dijk** introduced the seminal **Construction-Integration (CI) Model**, proposing that discourse comprehension operates across three hierarchical representational levels:\n\n1. **The Surface Code**: The verbatim, exact linguistic form of the words and syntax (fades from memory within seconds).\n2. **The Textbase**: The network of semantic propositions explicitly stated in the text (e.g., [SWALLOWED, DOG, BONE]).\n3. **The Situation Model (Mental Model)**: A rich, multi-dimensional mental simulation of the real or fictional world described by the text. When you remember a book you read years ago, you have long forgotten the exact words (surface code) and propositional phrasing (textbase)\u2014what endures in your long-term memory is the **Situation Model**!"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Three Levels of Representation \ud83c\udfdb\ufe0f",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "In Kintsch's Construction-Integration Model, which representational level endures the longest in human memory after reading a story?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The Situation Model: the integrated mental simulation of the events, characters, and situations described",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The Surface Code: the exact verbatim font and syntactic word order",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The acoustic waveform of the paper rustling",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "All three levels decay completely within 10 milliseconds",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The situation model is the deep conceptual simulation of the narrative world that persists in episodic memory long after verbatim phrasing has faded.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "The Five Dimensions of Situation Models \ud83c\udf10",
+      "content": "## Zwaan & Radvansky's Event-Indexing Model\n\nCognitive scientists **Rolf Zwaan and Gabriel Radvansky** (1998) showed that when we comprehend discourse, our situation models continuously track reality along **five fundamental dimensions**:\n\n1. **Time**: Chronological flow and temporal shifts ('Two hours later...', 'The next morning...'). Significant temporal jumps cause measurable reading slowdowns as the model resets!\n2. **Space**: Spatial layout and proximity of objects and characters. Readers are faster to recognize words referring to objects near the protagonist than objects far away.\n3. **Protagonist**: Tracking character identities, psychological traits, and physical states.\n4. **Causality**: Tracking why events happen and how current actions link to past causes.\n5. **Intentionality / Goals**: Tracking characters' internal motivations and progress toward goals."
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Quick Check: Event-Indexing Dimensions \ud83e\udded",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "What happens to a reader's gaze duration when encountering the phrase 'Twenty years later...' in a narrative?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Reading speed slows significantly as the cognitive parser updates the temporal dimension of its active situation model",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The reader permanently forgets the protagonist's name",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The reader's eyes accelerate by 500%",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The situation model is completely deleted and cannot be reconstructed",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Updating the temporal index of a situation model demands cognitive resources, manifesting as measurable processing slowdowns in eye-tracking.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Bridging vs. Elaborative Inferences \ud83c\udf09",
+      "content": "## Inferences: Filling in the Blanks\n\nNo text specifies every detail; discourse comprehension relies on **inferences**:\n\n* **Bridging (Backward) Inferences**: Mandatory inferences required to establish coherence between adjacent sentences.\n  * *'Mary poured water on the fire. The flames went out.'*\n  * *Bridging Inference*: The water caused the flames to extinguish. Without this inference, the two sentences are disconnected.\n* **Elaborative (Forward) Inferences**: Optional inferences that extrapolate details beyond the text based on world knowledge.\n  * *'The fragile crystal vase fell off the seventeenth-floor balcony onto the concrete pavement.'*\n  * *Elaborative Inference*: The vase shattered into thousands of pieces! (Readers anticipate this consequence before it is stated).\n\nPsycholinguistic priming shows that bridging inferences are generated **automatically and immediately**, while elaborative inferences depend on reading goals and working memory capacity."
+    },
+    {
+      "id": "s_l4_6",
+      "type": "quiz",
+      "title": "Quick Check: Bridging Inferences \ud83d\udd17",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_3",
+        "type": "multiple_choice",
+        "question": "Consider the passage: 'Mark took an aspirin. His headache disappeared.' What cognitive operation links these two sentences into a coherent narrative?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "A bridging causal inference connecting the pharmacological action of the aspirin to the relief of the headache",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "A syntactic garden-path reanalysis",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "An allophonic phonetic substitution",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "A violation of the Maxim of Manner",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Bridging inferences automatically integrate incoming information with prior discourse context to maintain causal coherence.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_2",
+  "title": "Clinical Neuropsychological Testing of Executive Functions",
+  "description": "Master clinical assessment tools including the WCST, Stroop interference, Trail Making Test Part B, Tower of London, and fluency metrics.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Assessment Tools",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "The Gold Standard Executive Battery \ud83d\udee0\ufe0f",
+      "content": "# Measuring the Unmeasurable\n\nExecutive functions are notoriously challenging to test because the testing environment itself provides structure, explicit instructions, and external motivation\u2014the very functions the damaged frontal lobe cannot generate on its own!\n\n### Classical Executive Instruments:\n* **Wisconsin Card Sorting Test (WCST)**: Patients sort cards matching by color, shape, or number without being told the sorting rule, receiving only 'right' or 'wrong' feedback. After 10 consecutive correct sorts, the rule shifts unexpectedly. Measures **set-shifting** and **perseverative errors**.\n* **Stroop Color and Word Test**: Word page (reading color words), Color page (naming colored patches), and Color-Word Interference page (naming ink color when words say contrasting colors, e.g. the word 'RED' printed in blue ink). Measures **prepotent response inhibition**.\n* **Trail Making Test (TMT)**:\n  - **Part A**: Connect numbers 1 to 25 sequentially (measures processing speed and visuomotor scanning).\n  - **Part B**: Alternate sequentially between numbers and letters (1-A-2-B-3-C... to 13). Measures **cognitive set-shifting** and divided attention.\n  - **TMT B minus A**: Isolates the pure executive shifting cost from basic motor speed."
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Check: The Wisconsin Card Sorting Test \ud83c\udfb4",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "What specific error type on the WCST is most indicative of dorsolateral prefrontal cortex pathology?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Dropping the cards on the floor",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Perseverative errors (continuing to sort according to an old rule despite negative feedback)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Naming the colors too quickly",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Sorting all cards in under 30 seconds",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Perseverative errors reflect cognitive inflexibility: the patient recognizes the feedback is 'wrong' yet cannot inhibit the previously reinforced sorting set.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Verbal Fluency: Phonemic vs. Semantic \ud83d\udde3\ufe0f",
+      "content": "## Dissociating Frontal from Temporal Deficits\n\nVerbal fluency tasks provide an elegant clinical dissociation between frontal search strategies and temporal semantic stores:\n\n### 1. Phonemic (Letter) Fluency (e.g. FAS Test):\n* **Task**: Generate as many words beginning with the letters F, A, and S in 60 seconds each, excluding proper nouns and variations of the same root.\n* **Neural Substrate**: Left dorsolateral and inferior frontal cortex.\n* **Cognitive Demand**: Requires novel, non-habitual lexical search strategies and active suppression of semantic clustering.\n\n### 2. Semantic (Category) Fluency (e.g. Animals, Fruits):\n* **Task**: Generate as many items belonging to a semantic category in 60 seconds.\n* **Neural Substrate**: Left anterior and lateral temporal lobe.\n* **Cognitive Demand**: Relies on natural associative links within the organized semantic storage network.\n\n| Measure | Cortical Substrate | Deficit Characteristic |\n| :--- | :--- | :--- |\n| **Phonemic (FAS)** | Frontal (Left DLPFC / Broca) | Impaired strategic search, poor switching between clusters |\n| **Semantic (Animals)** | Temporal (Anterior/Lateral Temporal) | Degraded conceptual knowledge base (e.g. in Semantic Dementia) |"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: Fluency Dissociations \ud83d\udcca",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "A patient produces 22 animal names on category fluency, but produces only 4 words starting with the letter 'F' on phonemic fluency. Where is the cognitive deficit localized?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Temporal lobe semantic storage breakdown",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Frontal strategic search and executive initiation breakdown",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Primary visual cortex blindness",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Peripheral acoustic neuropathy",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Intact category fluency demonstrates preserved semantic stores, whereas disproportionately impaired phonemic fluency points directly to frontal executive search and initiation failure.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Clinical Tip: The Frontal Assessment Battery (FAB) \ud83e\ude7a",
+      "content": "### Rapid Bedside Executive Screening\n\nThe **FAB** is a 6-item bedside screening tool that assesses: 1) Conceptualization (Similarities), 2) Mental flexibility (Phonemic fluency), 3) Motor programming (Luria alternating hand sequences: fist-edge-palm), 4) Sensitivity to interference (conflicting instructions), 5) Inhibitory control (Go-No-Go task), and 6) Environmental autonomy (prehension behavior)."
+    }
+  ]
+}

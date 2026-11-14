@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_7",
+  "title": "Mental Models Theory & Inductive Inference",
+  "description": "Examine Philip Johnson-Laird's mental model theory of reasoning, cognitive truth principles, inductive generalization, and analogical mapping.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Mental Models & Induction",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Simulating Possibilities: Johnson-Laird's Mental Models 🏛️",
+      "content": "# How Do Humans Reason?\n\nFor decades, cognitive scientists debated whether human reasoning operates like a computer executing formal logic code (**Mental Logic Theory**). In 1983, British psychologist **Philip Johnson-Laird** proposed a radically different architecture: **Mental Models Theory**.\n\n* Humans do not manipulate formal abstract logical syntax ($P \\rightarrow Q$).\n* Instead, we construct internal, quasi-perceptual **mental simulations (models)** of the physical or conceptual world described by the premises.\n* An argument is judged valid if the conclusion holds true across **all possible mental models** compatible with the premises!\n\n### The Working Memory Bottleneck:\n* **One-Model Problems**: Simple syllogisms that require holding only a single mental scenario in mind are solved rapidly with near-100% accuracy.\n* **Multiple-Model Problems**: Complex syllogisms containing disjunctions (*'Either A or B, but not both'*) require maintaining 3 or 4 distinct mental worlds simultaneously. Working memory capacity is overwhelmed, and error rates skyrocket to over 80%!\n\n| Premise Type | Number of Mental Models Required | Cognitive Load | Error Rate |\n| :--- | :--- | :--- | :--- |\n| *A is to the left of B; B is to the left of C* | 1 Model: [A - B - C] | Very Low | < 5% |\n| *A is above B, or B is below C (exclusive)* | 2–3 Competing Models | High | ~45% |\n| *Complex disjunctive syllogisms with negation* | 4+ Models | Severe Working Memory Overload | > 80% |"
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Quick Check: Mental Models 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "According to Philip Johnson-Laird's Mental Models theory, what is the primary determinant of how difficult a deductive reasoning problem is for human solvers?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The physical font size of the printed letters",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The number of distinct mental models that must be constructed and held simultaneously in working memory to verify the conclusion",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Whether the solver is left-handed or right-handed",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The number of syllables in the conclusion",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Johnson-Laird demonstrated that reasoning error rates are directly proportional to the number of mental models required to evaluate the argument.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Bottom-Up Probability: Inductive & Analogical Reasoning 🔬",
+      "content": "# Inductive Reasoning\n\nWhile deduction moves from general premises down to certain conclusions, **inductive reasoning** moves from specific empirical observations up to general, probabilistic conclusions.\n\n* *Example*: *'Every crow I have observed in my life is black; therefore, all crows on Earth are probably black.'*\n* **Fundamental Property**: Induction **never yields absolute certainty**—only degrees of probability or strength. A million white swans cannot guarantee all swans are white.\n\n### The Three Pillars of Inductive Strength:\n1. **Representativeness of Observations**: How well do the observed cases reflect the broader population?\n2. **Number of Observations**: A medical study on 10,000 patients provides stronger inductive backing than a study on 5 patients.\n3. **Quality of Evidence**: Controlled double-blind measurements vs. uncontrolled anecdotes.\n\n## Analogical Reasoning: Dedre Gentner's Structure Mapping\nMuch of human scientific breakthrough relies on **analogical reasoning**—transferring relational structures from a familiar **source domain** to a novel **target domain**:\n* *Ernest Rutherford (1911)*: Used the familiar solar system (*source*) to model the atom (*target*), mapping planets orbiting the sun to electrons orbiting the nucleus!\n* **Structure-Mapping Theory**: Analogy succeeds when thinkers align **higher-order relational systems** rather than surface perceptual features."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Analogical Mapping 🪐",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "In Dedre Gentner's Structure-Mapping Theory of analogical reasoning, what makes a cross-domain analogy deeply insightful rather than superficial?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Both objects share identical surface colors and physical textures",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The analogy maps systematic, higher-order relational systems (causal rules and structural interactions) rather than mere superficial surface traits",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The target domain is completely identical to the source domain in every detail",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The analogy must be expressed strictly in mathematical algebra",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Gentner showed that powerful analogies (like Rutherford's solar system model of the atom) succeed by mapping causal systems and relational networks, ignoring surface features.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Scientific Thinking Protocol: Counter-Model Search 🔍",
+      "content": "## Falsifying Through Mental Models\n\nWhen evaluating a complex policy, medical diagnosis, or technical architecture:\n* Do not stop once you have constructed a single mental model that makes the idea look brilliant.\n* Actively task your mind to **construct an explicit Counter-Model**—a plausible parallel state of the world where all your premises hold true, but the desired outcome fails.\n* If you can build a viable counter-model, your argument is invalid and your plan has a catastrophic blind spot!"
+    }
+  ]
+}

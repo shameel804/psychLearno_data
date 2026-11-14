@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_9",
+  "title": "Spaced Repetition & Distributed Practice Paradigms",
+  "description": "Master massed versus distributed learning, the lag effect, optimal spacing intervals, and the Leitner algorithmic box system.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Temporal Spacing",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Cramming vs. Spacing: The Spacing Effect ⏳",
+      "content": "# Why Cramming Fails\n\nEvery student has crammed for an all-night exam. You pass the test the next morning, but by next week, 90% of the material has evaporated from your mind.\n\nThis demonstrates the difference between:\n* **Massed Practice (Cramming)**: Compressing all study sessions into one continuous block of time. Generates high immediate retrieval strength but negligible long-term storage strength.\n* **Distributed Practice (Spaced Repetition)**: Distributing study sessions across time with intervening intervals.\n\n### The Spacing Effect & The Lag Effect:\n* **The Spacing Effect**: Distributed study yields vastly superior long-term retention compared to massed study for identical total study time.\n* **The Lag Effect**: Long spacing intervals between study sessions produce better retention for long-term delays than short spacing intervals.\n* **Cepeda et al. (2008) Optimal Ratio Rule**: The optimal spacing gap between study sessions is roughly **10% to 20% of the desired retention interval** (e.g., if you want to remember material for 1 year, your review sessions should be spaced roughly 1 to 2 months apart!)."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: The Spacing Effect ⏱️",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "Two students have 6 total hours to study for a comprehensive exam taking place in 3 months. Student A studies for 6 continuous hours the night before. Student B studies for 1 hour every two weeks. What outcome does cognitive psychology predict?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Student B will exhibit dramatically higher long-term retention and exam mastery due to the Spacing Effect",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Student A will retain 100% of the material forever",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Both students will perform identically because total study time is equal",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Spacing only works for physical sports, not academic learning",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The Spacing Effect demonstrates that distributed learning produces far superior long-term retention than massed cramming across identical total study hours.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "The Leitner System & Algorithmic Flashcards 📦",
+      "content": "## Automated Spaced Retrieval: Sebastian Leitner (1972)\n\nHow do you manage spaced repetition without drowning in flashcards? German science journalist **Sebastian Leitner** devised the **Leitner Box System**:\n\n* Flashcards are placed in a series of boxes (Box 1 to Box 5):\n  * **Box 1**: Reviewed every single day.\n  * **Box 2**: Reviewed every 3 days.\n  * **Box 3**: Reviewed once a week.\n  * **Box 4**: Reviewed every two weeks.\n  * **Box 5**: Reviewed once a month.\n\n### The Inviolable Dynamic Rules:\n1. If you successfully recall a card from Box 1, it **advances to Box 2**.\n2. If you successfully recall a card from Box 2, it **advances to Box 3**.\n3. **The Brutal Penalty Rule**: If you fail to recall a card at ANY stage (even Box 5!), it **drops immediately all the way back to Box 1**!\n\n*Modern Software*: Today, software like Anki and SuperMemo use modified **SM-2 algorithms** that calculate expanding mathematical spacing intervals based on Ebbinghaus forgetting curve models!"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: The Leitner System 🃏",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "In the Leitner box spaced repetition system, what happens when a student incorrectly recalls a flashcard that had successfully reached Box 4 (reviewed every two weeks)?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The card is demoted all the way back to Box 1 for daily review until mastery is re-established",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The card is permanently deleted from the deck",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The card stays in Box 4 automatically",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The student must pay a monetary penalty",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "In the Leitner system, any retrieval failure resets the card back to Box 1, ensuring that fragile traces receive immediate frequent review.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Expanding Retrieval Practice 📈",
+      "content": "## Review Just as You Are About to Forget!\n\nThe optimal moment to review a concept is **right at the threshold where you are about to forget it**.\n* Reviewing too early (when retrieval is effortless) produces minimal boost to storage strength.\n* Reviewing too late (when completely forgotten) requires full relearning from scratch.\n* Expanding spaced intervals catch the trace right at the sweet spot!"
+    }
+  ]
+}

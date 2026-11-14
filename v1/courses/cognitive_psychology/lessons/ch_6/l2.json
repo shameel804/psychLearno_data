@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_6",
+  "title": "Semantic Networks & Spreading Activation",
+  "description": "Master Collins and Quillian's hierarchical network model, cognitive economy, and Collins and Loftus's spreading activation model of semantic priming.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Semantic Networks",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Collins & Quillian's Hierarchical Model (1969) \ud83d\udd78\ufe0f",
+      "content": "# Mapping the Mind's Web of Meaning\n\nHow is semantic knowledge organized in long-term memory? Allan Collins and M. Ross Quillian proposed the first major computational model: the **Hierarchical Semantic Network**.\n\n### Core Structural Principles:\n* **Nodes & Links**: Concepts are stored as **nodes** connected by labeled relational **links** (e.g., `is-a` or `has-property`).\n* **Cognitive Economy**: To prevent redundant storage, properties are stored at the highest possible conceptual level. For example, the property *\"can breathe\"* is stored once at the `ANIMAL` node, rather than duplicated across `CANARY`, `SHARK`, and `BEAR`.\n\n### The Sentence Verification Paradigm:\nCollins and Quillian tested the model by measuring reaction times to true/false sentences. Processing time corresponded directly to the number of link traversals across the hierarchy:\n* *\"A canary is a canary\"* -> 0 links (Fastest: ~1000 ms)\n* *\"A canary is a bird\"* -> 1 link (~1160 ms)\n* *\"A canary is an animal\"* -> 2 links (~1240 ms)\n* *\"A canary can sing\"* -> 0 links (property stored directly at canary)\n* *\"A canary can fly\"* -> 1 link (property stored at bird)\n* *\"A canary has skin\"* -> 2 links (property stored at animal)"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: Cognitive Economy \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "In Collins and Quillian's hierarchical semantic network, what does the principle of 'cognitive economy' dictate?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Shared properties are stored only at the highest applicable superordinate node rather than duplicated at each specific subordinate node",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The brain only stores words that have fewer than five letters",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "All memories are deleted after 24 hours to conserve glucose",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Sentences are verified in reverse alphabetical order",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cognitive economy avoids redundant storage by placing shared features (e.g., 'has wings') at the general category node ('BIRD') rather than copying it to robin, sparrow, and canary.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "The Spreading Activation Model (Collins & Loftus, 1975) \u26a1",
+      "content": "## Overcoming the Hierarchy\n\nCollins and Quillian's rigid model soon ran into fatal empirical anomalies:\n1. **The Typicality Effect**: People verify *\"A robin is a bird\"* faster than *\"An ostrich is a bird\"*, even though both require traversing exactly 1 link in the hierarchy!\n2. **Category Distance Inversion**: People verify *\"A pig is an animal\"* faster than *\"A pig is a mammal\"*, despite animal being higher up the hierarchy.\n\n### Collins & Loftus's Spreading Activation Revolution:\nIn 1975, Allan Collins and Elizabeth Loftus abandoned rigid hierarchies in favor of a dynamic **Spreading Activation Model**:\n* **Semantic Distance**: The length of a link reflects psychological relatedness (short link = close semantic associate).\n* **Spreading Activation**: When a concept node is stimulated, activation ripples outward through all connected links like ripples in a pond, decaying over time and distance.\n\n### David Meyer & Roger Schvaneveldt's Lexical Decision Task (1971):\nParticipants saw pairs of letter strings and decided if both were real words (`YES/NO`).\n* Related pair: `BREAD - BUTTER` -> Reaction Time: **855 ms**\n* Unrelated pair: `NURSE - BUTTER` -> Reaction Time: **940 ms**\n\nSeeing `BREAD` pre-activated the `BUTTER` node via spreading activation, facilitating recognition by nearly **100 milliseconds** (**Semantic Priming**)!"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Spreading Activation & Priming \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "In Meyer and Schvaneveldt's lexical decision task, why were participants faster to verify the word 'BUTTER' when preceded by 'BREAD' compared to 'NURSE'?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Activating the 'BREAD' node sent spreading activation across the semantic network, pre-priming the linked 'BUTTER' node",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Butter and bread look identical to the primary visual cortex",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The word 'nurse' causes automatic articulatory suppression",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Participants had an innate fear of hospitals",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Semantic priming occurs because activation spreads outward from the prime node ('bread') along associative links, pre-activating the target node ('butter') prior to its visual presentation.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Semantic Networks in Search Engines \ud83d\ude80",
+      "content": "## Spreading Activation in Knowledge Graphs\n\nModern search engines like Google's Knowledge Graph and vector embeddings in Large Language Models (LLMs) operate on spreading activation principles: querying \"Eiffel Tower\" automatically raises the activation probability of \"Paris\", \"France\", \"Gustave Eiffel\", and \"Architecture\"!"
+    }
+  ]
+}

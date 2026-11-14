@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_4",
+  "title": "The Amnesic Syndromes: Anterograde, Retrograde & Patient H.M.'s Legacy",
+  "description": "Analyze Scoville & Milner's landmark investigation of Henry Molaison (H.M.), Ribot's Law of temporal grading, and transient global amnesia.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Amnesic Syndromes",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "The Case of Henry Molaison (Patient H.M.) \ud83e\udde0",
+      "content": "# The Most Important Case in Memory Science\n\nIn 1953, a 27-year-old man named **Henry Molaison (H.M.)** underwent experimental bilateral medial temporal lobe resection performed by neurosurgeon William Scoville to relieve devastating, intractable epilepsy. The resection removed the anterior two-thirds of his hippocampi, parahippocampal cortices, entorhinal cortices, and amygdalae.\n\n### The Neuropsychological Legacy (Brenda Milner):\n* **Dense Anterograde Amnesia**: H.M. could not commit new declarative facts, events, or faces to long-term memory. He lived perpetually in an ongoing present of ~30 seconds.\n* **Temporally Graded Retrograde Amnesia**: H.M. lost memories for events in the 1-2 years immediately preceding the surgery, but had crystal-clear recall of his early childhood.\n* **Intact Working Memory**: He could hold a 3-digit number in mind for several minutes using active verbal rehearsal, but forgot it within seconds of distraction.\n* **Intact Implicit / Procedural Memory**: He demonstrated normal learning curves on motor tasks (Mirror Tracing, Rotary Pursuit) across consecutive days, despite vehemently denying having ever seen the apparatus before."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Patient H.M.'s Dissociations \ud83e\udde9",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "What fundamental principle about human memory was definitively proven by Brenda Milner's studies of Patient H.M.?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Immediate short-term/working memory and long-term declarative storage rely on distinct neural mechanisms",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The hippocampus is the permanent storage site for all remote memories",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Episodic and procedural learning occur in the exact same brain cells",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Language comprehension is mediated by the medial temporal lobes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because H.M. had normal working memory span (Digit Span = 7) but completely failed long-term consolidation, Milner proved short-term and long-term memory are neuroanatomically dissociable.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Ribot's Law & Transient Amnesias \u23f3",
+      "content": "## Temporal Dynamics of Amnesia\n\n* **Anterograde Amnesia**: Inability to form new declarative memories following brain trauma or lesion onset.\n* **Retrograde Amnesia**: Loss of memories acquired prior to the injury.\n\n### Ribot's Law of Retrograde Amnesia (1881):\n* In retrograde amnesia, **recent memories are far more vulnerable to destruction than remote childhood memories**.\n* This creates a 'temporally graded' memory slope: older memories have undergone decades of systemic consolidation, distributing copies across extensive neocortical networks.\n\n### Transient Global Amnesia (TGA):\n* A benign, sudden-onset clinical syndrome typically affecting older adults (ages 50-70).\n* Characterized by sudden, profound anterograde amnesia and repetitive questioning (*'What am I doing here? What year is this?'*), lasting 4 to 24 hours.\n* High-resolution MRI during the acute phase frequently demonstrates tiny, punctate hyperintensities in the **CA1 field of the hippocampus** reflecting transient cellular ischemia or metabolic stress."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Ribot's Law \ud83d\udcc9",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "A patient with traumatic head injury cannot remember the car crash or the past 6 months, but remembers their 10th birthday party with vivid clarity. What principle explains this?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Ribot's Law of temporally graded retrograde amnesia",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Weber's law of sensory perception",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Lashley's equipotentiality",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Dejerine's disconnection rule",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ribot's law states that older memories are more resistant to disruption because they have undergone extensive systemic consolidation into neocortical networks.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Clinical Pearl: Distinguishing TGA from Psychogenic Amnesia \ud83e\ude7a",
+      "content": "### Preserving Personal Identity\n\nIn **Transient Global Amnesia (TGA)**, patients are disoriented to time and place, but **never lose their personal identity** (they know their own name, date of birth, and family members). By contrast, in **Psychogenic (Dissociative) Fugue**, patients typically lose personal autobiographical identity while semantic knowledge and temporal orientation remain curiously intact."
+    }
+  ]
+}

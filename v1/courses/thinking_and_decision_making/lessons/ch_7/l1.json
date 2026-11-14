@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_7",
+  "title": "Deductive Reasoning: Syllogisms, Validity vs. Truth & Belief Bias",
+  "description": "Distinguish between logical validity and factual empirical truth in categorical syllogisms, and dissect how prior beliefs hijack deductive analysis.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Deductive Foundations",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Top-Down Certainty: Deductive Reasoning 📐",
+      "content": "# What is Deductive Reasoning?\n\n**Deductive reasoning** is the cognitive process of drawing logically necessary conclusions from general statements (premises). In formal deduction, if the premises are true and the rules of logic are correctly followed, **the conclusion is guaranteed to be true** with mathematical certainty.\n\n### The Categorical Syllogism (Aristotle)\nA classic deductive argument consists of two premises and a conclusion:\n* **Major Premise**: All humans are mortal.\n* **Minor Premise**: Socrates is a human.\n* **Conclusion**: Therefore, Socrates is mortal.\n\n### Validity vs. Truth: The Critical Distinction\nOne of the most difficult cognitive distinctions for the human brain to grasp is the separation between **logical validity** and **factual empirical truth**:\n\n* **Validity (Structure)**: Refers strictly to the logical relationship between premises and conclusion. An argument is valid if and only if it is impossible for the premises to be true and the conclusion to be false at the same time.\n* **Soundness (Truth + Validity)**: An argument is sound only when its structure is valid AND all its premises are factually true in the real world!\n\n| Argument Example | Validity | Empirical Truth | Soundness |\n| :--- | :--- | :--- | :--- |\n| *All dogs are mammals. All collies are dogs. $\\rightarrow$ All collies are mammals.* | **Valid** | **True** | **Sound** |\n| *All birds can fly. Ostriches are birds. $\\rightarrow$ Ostriches can fly.* | **Valid** | **False Premise & Conclusion** | **Unsound** |\n| *All fish swim. Whales swim. $\\rightarrow$ Whales are fish.* | **INVALID** | **True Premises, False Conclusion** | **Unsound** |\n| *Some apples are fruit. Some fruits are red. $\\rightarrow$ Some apples are red.* | **INVALID** | **True Premises & True Conclusion!** | **Unsound (Faulty logic!)** |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Validity vs Truth 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Consider this argument: 'Premise 1: All cats are reptiles. Premise 2: All reptiles have fur. Conclusion: Therefore, all cats have fur.' What is the logical status of this syllogism?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It is structurally invalid because cats are mammals",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "It is structurally valid, but unsound because its premises are factually false",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "It is completely sound and factually true",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It is an inductive generalization",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The syllogism is logically valid: IF the premises were true, the conclusion would follow with 100% necessity. However, because both premises are empirically false, the argument is unsound.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Belief Bias: When Prior Knowledge Hijacks Logic 🥊",
+      "content": "## Jonathan Evans's Belief Bias Paradigm (1983)\n\nCan human beings evaluate logical structure without being blinded by what they know about the real world? In 1983, cognitive psychologist **Jonathan Evans** presented participants with four types of syllogisms, crossing validity with real-world believability:\n\n### The Conflict Trial (Invalid Argument with Believable Conclusion):\n> *Premise 1: All living things need water.*\n> *Premise 2: Roses need water.*\n> *Conclusion: Therefore, roses are living things.*\n\n* **The Logical Reality**: This argument is **COMPLETELY INVALID** (just because two categories share a property does not mean one belongs to the other; cars need fuel, lawnmowers need fuel, but lawnmowers are not cars!).\n* **The Human Response**: **Over 70% of intelligent participants accepted this argument as logically valid**!\n* **Why?**: The conclusion (*'Roses are living things'*) is factually true in reality. System 1 evaluates the believability of the conclusion and approves it, short-circuiting System 2's formal verification of the logical premises!"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Belief Bias in Action 🌹",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "Why do over 70% of people mistakenly accept the invalid syllogism: 'All living things need water; roses need water; therefore roses are living things'?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "They do not know what a rose is",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Belief bias: because the conclusion is empirically true in the real world, System 1 accepts it without checking whether it logically follows from the premises",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The premise contains a grammatical error in syntax",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Roses are biologically classified as non-living mineral crystals",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Belief bias occurs when individuals evaluate the real-world believability of a conclusion rather than analyzing whether the argument's deductive structure is valid.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Analytical Protocol: The Nonsense-Word Substitution 🛡️",
+      "content": "## Immunizing Against Belief Bias\n\nTo audit whether a real-world legal, political, or corporate argument is logically valid without being blinded by your own emotional biases:\n* **Substitute Meaningless Nonsense Words**: Replace real-world words with abstract symbols or nonsense terms (e.g., *'All Gorks need water. Ziblets need water. Therefore Ziblets are Gorks'*).\n* Stripping away real-world emotional associations instantly forces System 2 to evaluate the pure structural mechanics of the argument!"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_8",
+  "title": "Amnesic Syndromes, Korsakoff's & Alzheimer's Pathology",
+  "description": "Investigate clinical amnesias, diencephalic confabulation in Korsakoff's syndrome, and amyloid/tau cascades in Alzheimer's disease.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Clinical Neuropsychology",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Anterograde vs. Retrograde Amnesia 🏥",
+      "content": "# When Memory Fails: Clinical Amnesias\n\nClinical neurology categorizes memory disorders by their temporal vector relative to the precipitating trauma or onset of disease:\n\n* **Anterograde Amnesia**: The inability to form **new** declarative memories following the injury. Patients live in an eternal present, unable to retain what happened 5 minutes ago.\n* **Retrograde Amnesia**: The loss of memories acquired **prior** to the trauma. Typically exhibits Ribot's temporal gradient, where recent memories are lost while childhood memories survive.\n\n### Transient Global Amnesia (TGA):\n* A sudden, temporary episode of severe anterograde amnesia and repetitive questioning (*\"Where are we? What day is it?\"*) lasting 4 to 24 hours.\n* Typically triggered by extreme physical exertion, cold water immersion, or emotional stress, causing temporary bilateral hippocampal ischemia with full spontaneous recovery!"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Check: Anterograde vs Retrograde ⏱️",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "A patient involved in a high-speed collision can vividly describe their childhood and remember the year of their wedding, but cannot remember the name of their attending doctor 10 minutes after being introduced. This patient presents with:",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Dense anterograde amnesia",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Severe retrograde amnesia exclusively",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Complete semantic dementia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Sensory receptor fatigue",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Inability to form new long-term memories following the incident is the hallmark of anterograde amnesia.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Korsakoff's Syndrome & Confabulation 🍷",
+      "content": "## Diencephalic Amnesia: Sergei Korsakoff (1889)\n\nNot all amnesias stem from hippocampal resection. **Korsakoff's Syndrome** is a devastating diencephalic amnesia caused by severe, chronic deficiency of **Thiamine (Vitamin B1)**, typically secondary to chronic alcoholism and malnutrition:\n\n### Neuropathological Lesions:\n* Severe bilateral atrophy of the **Mammillary Bodies** and the **Dorsomedial Thalamic Nucleus** (part of the circuit of Papez).\n* Damage disrupts the connection between the hippocampus and prefrontal cortex.\n\n### The Hallmark Symptom: Confabulation ('Honest Lying')\n* Patients exhibit dense anterograde amnesia, but unlike H.M. (who knew he had memory loss), Korsakoff's patients often lack insight (**anosognosia**).\n* When asked, *\"Where were you this morning?\"*, a hospitalized Korsakoff patient might cheerfully reply, *\"I was having coffee with the Prime Minister discussing railroad schedules!\"*\n* **Confabulation**: Fabricating plausible but completely false memories to fill memory voids, without any conscious intent to deceive!"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: Korsakoff's Syndrome 🍷",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "What nutritional deficiency causes Korsakoff's syndrome, and what distinctive clinical behavior characterizes affected patients?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Thiamine (Vitamin B1) deficiency; characterized by spontaneous confabulation (fabricating false memories without intent to deceive)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Vitamin C deficiency; characterized by hyperactivity",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Iron deficiency; characterized by total deafness",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Calcium deficiency; characterized by loss of pain reflexes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Thiamine deficiency leads to mammillary body and thalamic degeneration, causing dense amnesia accompanied by confabulation.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Alzheimer's Disease: Amyloid & Tau Cascades 🧬",
+      "content": "## The Dual Neuropathology of Alzheimer's\n\nAlzheimer's Disease (AD) is characterized by two hallmark protein misfolding pathologies:\n1. **Extracellular Amyloid-Beta (Aβ42) Plaques**: Toxic oligomers that disrupt synaptic transmission and induce neuroinflammation.\n2. **Intracellular Hyperphosphorylated Tau Neurofibrillary Tangles (NFTs)**: Collapse the microtubule cytoskeleton, destroying axonal transport.\n* **Origin**: Pathology begins in the **Transentorhinal Cortex and Hippocampus** (explaining early episodic memory loss) and loss of **Cholinergic Neurons in the Nucleus Basalis of Meynert**!"
+    }
+  ]
+}

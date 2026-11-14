@@ -1,0 +1,12 @@
+{
+  "id": "task2",
+  "chapterId": "ch_3",
+  "title": "Interpreting ERP Waveforms: Dissociating N400 Semantic Surprisal from P600 Syntactic Repair",
+  "description": "Deconstruct microvolt electroencephalographic waveforms to identify semantic incongruity, syntactic agreement violations, and garden-path reanalysis signatures.",
+  "estimatedMinutes": 15,
+  "problemStatement": "A cognitive neuroscience laboratory presents 64-channel EEG recordings collected while participants read sentences presented one word at a time (Rapid Serial Visual Presentation at 300 ms per word). Four experimental conditions are tested:\n\n1. *'The pilot landed the airplane safely on the runway.'* (Baseline Control)\n2. *'The pilot landed the submarine safely on the runway.'* (Semantic Incongruity)\n3. *'The pilot landed the airplanes safely on the runway.'* (Plausible Alternative)\n4. *'The pilot landed the airplane safely on the runways was praised.'* (Syntactic Garden-Path)\n\n### Your Analytical Mission:\n1. **Component Attribution**: For each condition, specify the expected ERP component (N400, P600, or baseline), indicating its expected peak latency (in ms), polarity (negative vs positive), and primary scalp distribution (centroparietal, frontal, etc.).\n2. **Cloze Probability Analysis**: Explain how Cloze probability quantitatively modulates N400 amplitude in Condition 1 vs Condition 3.\n3. **Mechanistic Interpretation**: Provide a detailed cognitive explanation of why semantic anomalies modulate N400 (lexical retrieval and contextual integration) while syntactic reanalysis modulates P600 (structural repair and syntactic revision).",
+  "hints": [
+    "Hint 1: 'Submarine' is a valid word and syntactically permissible noun, but its semantic features clash violently with 'landing on the runway', triggering an N400.",
+    "Hint 2: Condition 4 crashes when 'was praised' arrives, forcing a syntactic reanalysis of the entire sentence, generating a P600."
+  ]
+}

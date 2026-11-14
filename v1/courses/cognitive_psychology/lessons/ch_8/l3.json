@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_8",
+  "title": "Deductive & Inductive Reasoning",
+  "description": "Analyze conditional logic (modus ponens, modus tollens), the Wason 4-card selection task, confirmation bias, and evolutionary cheater detection.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Logical Reasoning",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Conditional Logic: Modus Ponens & Modus Tollens \u2696\ufe0f",
+      "content": "# Deductive Validity vs. Cognitive Fallacies\n\n**Deductive reasoning** moves from general premises to specific, logically certain conclusions. In conditional propositional logic ($P \\rightarrow Q$, *\"If P, then Q\"*), there are four argument structures:\n\n### The Two Valid Forms:\n1. **Modus Ponens (Affirming the Antecedent)**: *If P, then Q. P is true. Therefore, Q is true.* (Easy for humans; ~98% accuracy).\n   * *Example*: \"If it rains, the street gets wet. It is raining. Therefore, the street is wet.\"\n2. **Modus Tollens (Denying the Consequent)**: *If P, then Q. Not Q. Therefore, Not P.* (Difficult for humans; ~60% error rate!).\n   * *Example*: \"If it rains, the street gets wet. The street is not wet. Therefore, it is not raining.\"\n\n### The Two Logical Fallacies (Invalid Forms):\n3. **Affirming the Consequent**: *If P, then Q. Q is true. Therefore, P.* (INVALID! The street could be wet from a fire hydrant).\n4. **Denying the Antecedent**: *If P, then Q. Not P. Therefore, Not Q.* (INVALID! Even if it doesn't rain, a street sweeper could wet it).\n\n| Conditional Form | Premise Given | Valid Conclusion? | Common Human Intuition |\n| :--- | :--- | :--- | :--- |\n| **Modus Ponens** | $P$ | **Yes ($\therefore Q$)** | Natural and effortless |\n| **Modus Tollens** | $\\neg Q$ | **Yes ($\therefore \\neg P$)** | Counterintuitive; frequently missed |\n| **Affirming Consequent** | $Q$ | **NO (Fallacy!)** | Frequently accepted mistakenly |\n| **Denying Antecedent** | $\\neg P$ | **NO (Fallacy!)** | Frequently accepted mistakenly |"
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Conditional Logic Forms \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "Consider the rule: 'If an employee is a manager, they have a key to the safe.' Given the observation: 'Sarah does NOT have a key to the safe', what valid conclusion follows by Modus Tollens?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Sarah is definitely a manager",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Sarah is definitely not a manager",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The safe is completely empty",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "No logical conclusion is possible",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Modus Tollens states that denying the consequent (~Q: no key) logically necessitates denying the antecedent (~P: Sarah is not a manager).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "The Wason 4-Card Selection Task & Cheater Detection \ud83c\udfb4",
+      "content": "## Peter Wason's Selection Task (1966)\n\nYou are shown four cards showing: `[ E ] [ K ] [ 4 ] [ 7 ]`.\n* Rule to test: *\"If a card has a vowel on one side, then it has an even number on the other side.\"*\n* Question: *Which cards MUST you turn over to definitively test whether the rule is true or false?*\n\n### What People Choose:\n* Almost everyone correctly chooses **`[ E ]`** (Modus Ponens: vowel must have even number).\n* Most people mistakenly choose **`[ 4 ]`** (Affirming the Consequent\u2014invalid! The rule doesn't say odd cards can't have even numbers!).\n* **Less than 10% choose `[ 7 ]`** (Modus Tollens: if `7` has a vowel on the back, the rule is destroyed!).\n* *The Correct Answer*: **`[ E ]` and `[ 7 ]`**.\n\n### The Evolutionary Turn: Social Contract Theory\nWhen Griggs and Cox (1982) framed the exact same logical problem as a legal drinking age rule:\n`[ Drinking Beer ] [ Drinking Soda ] [ Age 25 ] [ Age 16 ]`\n* *Rule*: \"If a person is drinking beer, they must be over 21.\"\n* Suddenly, **over 75% of participants got it right** (`Beer` and `16`)! Leda Cosmides and John Tooby proved that the human mind evolved specialized cognitive modules for **social exchange and cheater detection**, rather than abstract formal logic."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: The Wason Selection Task \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "Why did participants perform dramatically better on the Wason Selection Task when framed as a drinking age law compared to abstract letters and numbers?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Human evolutionary cognitive architecture is specialized for detecting cheaters in social contracts rather than solving abstract logical formulas",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Alcohol improves deductive logic performance",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Numbers trigger an automatic Stroop interference penalty",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The drinking task had fewer cards to choose from",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cosmides and Tooby demonstrated that humans possess innate social cheater detection mechanisms, making deontic social contract logic intuitive compared to abstract conditional rules.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Confirmation Bias in Science \ud83d\ude80",
+      "content": "## Wason's 2-4-6 Task\n\nWhen given the number sequence `2 - 4 - 6` and told to discover the hidden rule, people constantly test confirmatory hypotheses (`8-10-12`, `20-22-24`). The actual rule was simply: *\"Any three ascending numbers!\"* True scientific discovery requires Karl Popper's **falsificationism**\u2014deliberately seeking data that would disprove your hypothesis!"
+    }
+  ]
+}

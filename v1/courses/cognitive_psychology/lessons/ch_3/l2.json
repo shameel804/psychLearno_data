@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_3",
+  "title": "Baddeley's Multicomponent Working Memory System",
+  "description": "Master the phonological loop, the visuospatial sketchpad, the word length effect, and empirical proofs of separate sensory-specific working memory buffers.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Working Memory Components",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "From Passive STM to Active Working Memory \u2699\ufe0f",
+      "content": "# Why the Modal Model Failed\n\nIn Atkinson and Shiffrin's model, STM was a single, passive holding pen. But in 1974, British psychologists **Alan Baddeley and Graham Hitch** discovered a paradox: participants could hold a 6-digit number in memory while simultaneously comprehending complex paragraphs or reasoning through logic puzzles with only minor slowing!\n\nIf STM was a unitary bottleneck, filling it with 6 digits should completely freeze reasoning. Baddeley and Hitch concluded that memory is not a passive box, but a dynamic, multicomponent **Working Memory System** that manipulates information during complex thought.\n\n### The Original Baddeley-Hitch Tripartite Architecture:\n1. **Phonological Loop**: Stores and manipulates verbal and acoustic information.\n2. **Visuospatial Sketchpad**: Stores and manipulates visual imagery and spatial layouts.\n3. **Central Executive**: Attentional supervisor allocating cognitive resources and coordinating the slave systems."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: The Working Memory Breakthrough \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "What key empirical finding led Alan Baddeley and Graham Hitch to reject the unitary short-term memory model?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "People could perform simultaneous visual and auditory tasks with minimal interference, disproving a single bottleneck",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Amnesic patients could remember events from childhood",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Reaction times in Sternberg tasks were completely random",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Sensory iconic memory lasted for over two hours",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Baddeley and Hitch showed that loading verbal short-term memory with digits caused only minor impairment on simultaneous reasoning tasks, proving that working memory consists of multiple modular components.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "The Phonological Loop & Visuospatial Sketchpad \ud83c\udfa7\ud83d\udcd0",
+      "content": "## Anatomy of the Slave Systems\n\n### 1. The Phonological Loop:\nConsists of two subcomponents:\n* **Phonological Store (\"Inner Ear\")**: Holds speech-based sound traces for 1.5\u20132 seconds before decay.\n* **Articulatory Rehearsal Process (\"Inner Voice\")**: Subvocal repetition that refreshes memory traces.\n\n*Key Experimental Proofs*:\n* **Phonological Similarity Effect**: Memory span is worse for lists of rhyming words (`cat, map, bat, tap`) than non-rhyming words (`pen, day, cow, run`), proving verbal memory is coded acoustically.\n* **Word Length Effect**: Memory span is greater for short monosyllabic words (`tea, dog, pen`) than long multisyllabic words (`university, tuberculosis, representative`). Capacity is determined by how many words you can speak in ~2 seconds!\n* **Articulatory Suppression**: Repeating an irrelevant sound aloud (`the, the, the`) occupies the inner voice, destroying rehearsal and abolishing the word length effect.\n\n### 2. The Visuospatial Sketchpad:\nHandles visual forms, colors, and mental rotation. Roger Shepard and Jacqueline Metzler (1971) proved that reaction time to decide if two rotated 3D figures match increases linearly with the angle of rotation, demonstrating analog mental manipulation!"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Phonological Loop Effects \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "Why does repeating the syllable 'the, the, the' out loud (articulatory suppression) reduce verbal memory span?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It deprives the brain of oxygen",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "It blocks the articulatory rehearsal mechanism ('inner voice') from refreshing decaying traces in the phonological store",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "It permanently erases long-term episodic memories",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It blinds the visuospatial sketchpad to printed words",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Articulatory suppression engages the motor speech apparatus, preventing subvocal rehearsal from refreshing verbal representations in the phonological store.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Cross-Modal Independence \ud83d\ude80",
+      "content": "## The Power of Dual Coding\n\nLee Brooks (1968) demonstrated that spatial tracking interferes severely with spatial mental imagery, but does not interfere with verbal sentence memorization. If you want to retain complex information, pair visual diagrams with verbal audio narration\u2014distributing the cognitive load across both working memory subsystems!"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_8",
+  "title": "Problem-Solving Frameworks & Cognitive Obstacles",
+  "description": "Explore Gestalt insight, Duncker's candle problem, functional fixedness, Luchins' water jar mental set, and the incubation effect.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Problem Solving",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Gestalt Insight vs. Incremental Problem Solving \ud83d\udca1",
+      "content": "# The Flash of Discovery\n\nHow do humans solve problems when the solution path is not immediately obvious? Early behaviorists claimed problem solving was blind, repetitive trial-and-error.\n\n### The Gestalt Counter-Revolution:\nIn World War I, Gestalt psychologist **Wolfgang K\u00f6hler** observed chimpanzees on Tenerife island. Faced with bananas suspended from a ceiling out of reach, a chimpanzee named Sultan paced agitatedly, stopped, and suddenly stacked two wooden crates together to reach the fruit! K\u00f6hler termed this **Insight**\u2014a sudden, non-gradual mental restructuring of the problem elements.\n\n### Janet Metcalfe & David Wiebe's Experiment (1987):\nMetcalfe and Wiebe gave subjects algebra problems (non-insight) vs. insight puzzles, asking for \"warmth ratings\" (1 = cold, 10 = hot) every 15 seconds:\n* **Non-Insight (Algebra)**: Warmth ratings climbed steadily and predictably ($3 \\rightarrow 5 \\rightarrow 7 \\rightarrow 9 \\rightarrow 10$).\n* **Insight Puzzles**: Warmth ratings stayed flat at \"cold\" ($2 \\rightarrow 2 \\rightarrow 2$) until suddenly jumping to 10 seconds before the solution (**The 'Aha!' Moment**)!\n\n| Dimension | Incremental (Analytical) Problems | Insight Problems |\n| :--- | :--- | :--- |\n| **Subjective Feeling** | Steady, predictable progress (\"getting warmer\") | Sudden, discrete leap from cold to hot (\"Aha!\") |\n| **Cognitive Process** | Step-by-step algorithms and means-ends subgoaling | Structural restructuring of the mental problem space |\n| **Key Neural Correlate** | Left prefrontal cortex (deliberate search) | Right anterior superior temporal gyrus (burst of gamma waves) |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: Insight Problem Solving \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "In Metcalfe and Wiebe's warmth rating experiment, what distinct pattern characterized insight problems compared to standard algebra problems?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Warmth ratings climbed gradually and steadily over 5 minutes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Warmth ratings remained flat and cold until a sudden, precipitous leap immediately prior to discovering the solution",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Participants showed zero brain activity throughout the entire experiment",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Warmth ratings started high and decreased over time",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Insight problems produce sudden restructuring: participants feel completely cold until the moment the solution reorganizes in consciousness.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Cognitive Obstacles: Functional Fixedness & Mental Sets \ud83d\udd6f\ufe0f",
+      "content": "## Trapped by Our Own Knowledge\n\nPast experience is usually an asset, but in problem solving, it often acts as a cognitive straightjacket:\n\n### 1. Functional Fixedness (Karl Duncker, 1945):\n* *The Candle Problem*: Subjects are given a candle, a box of thumb-tacks, and a book of matches. The task is to mount the candle on a corkboard wall so wax won't drip on the table.\n* *The Block*: Most subjects try tacking the candle directly to the wall or melting its side. They fail because they see the box merely as a container for tacks (**functional fixedness**\u2014the inability to perceive that an object can serve a novel function outside its customary purpose).\n* *The Solution*: Empty the tacks, tack the empty box to the wall as a shelf, and place the candle inside!\n\n### 2. Mental Set / Einstellung Effect (Abraham Luchins, 1942):\n* *The Water Jar Problem*: Subjects use three jars of varying capacities (Jars A, B, C) to measure exact target amounts. After solving five problems using the complex formula `Target = B - A - 2C`, Problem 6 can be solved trivially with `Target = A - C`.\n* *Result*: **Over 70% of participants blindly continued using the complex formula**, failing to see the simple 2-second shortcut! A mental set locks the solver into a habitual strategy."
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Functional Fixedness \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "In Karl Duncker's classic Candle Problem, what cognitive obstacle prevented participants from seeing the tack box as a wall shelf?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Functional fixedness (fixation on the box's conventional role as a container)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Total anterograde amnesia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Damage to their primary visual cortex",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The Stroop interference effect",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Functional fixedness is the cognitive bias that restricts individuals to using an object only in the manner in which it is traditionally used.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: The Incubation Effect \ud83d\ude80",
+      "content": "## Walk Away to Solve the Puzzle\n\nWhen stuck on a problem, taking a break produces the **Incubation Effect**. Unconscious processing continues quietly, and more importantly, stepped-away time allows misleading mental sets and fixation pathways to decay from working memory!"
+    }
+  ]
+}

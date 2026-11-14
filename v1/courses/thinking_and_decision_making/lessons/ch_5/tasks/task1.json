@@ -1,0 +1,12 @@
+{
+  "id": "task1",
+  "chapterId": "ch_5",
+  "title": "Wason 2-4-6 Hypothesis Testing Simulation: Falsification Protocol",
+  "description": "Construct an interactive hypothesis-testing experimental protocol isolating positive test strategy from genuine Popperian falsification strategies.",
+  "estimatedMinutes": 12,
+  "problemStatement": "Peter Wason's 2-4-6 task demonstrated that human intuition is obsessed with verification and terrified of falsification.\n\n### Your Analytical Mission:\n1. **The Experimental Architecture**:\n   * Define a hidden rule for number sequences that contains an intuitive trap (e.g., Target Rule: 'Any three numbers where the sum is odd'; Seed Triple: '1 - 3 - 5').\n   * Predict the spontaneous intuitive hypothesis 90% of subjects will generate (e.g., 'Consecutive odd numbers').\n2. **The Falsification Intervention**:\n   * Formulate two experimental conditions:\n     * Control: Standard instructions ('Generate triples to discover the rule').\n     * Intervention: Falsification instructions ('Before announcing your rule, you MUST generate at least two triples you expect will receive a NO response').\n   * Predict the rule-discovery success rates between conditions based on cognitive science literature.\n3. **Application to Software & Science**:\n   * Explain why software engineers fall into the exact same confirmation trap by only writing unit tests for 'happy paths' (inputs that work) rather than testing edge cases designed to break the system.",
+  "hints": [
+    "Hint 1: When solvers only test instances consistent with their hypothesis, their hypothesis can remain an undetected subset of the true broader rule indefinitely.",
+    "Hint 2: Actively seeking a 'NO' response is counter-intuitive for System 1, but is the only definitive way to prune the problem space."
+  ]
+}

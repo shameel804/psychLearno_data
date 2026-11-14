@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_6",
+  "title": "Categorization: Classical, Prototype & Exemplar Theories",
+  "description": "Examine how the mind structures knowledge, from Wittgenstein's critique of classical definitions to Rosch's prototype theory and exemplar models.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Concept Formation",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Problem of Categories & Wittgenstein's Challenge \ud83d\uddc2\ufe0f",
+      "content": "# How Does the Mind Carve Nature at Its Joints?\n\nWithout categories, every individual object in the universe would be an overwhelming, unique enigma. Concepts allow cognitive economy by grouping distinct entities into functional classes.\n\n### The Classical (Definitional) View:\nDating back to Aristotle, the classical view posits that concepts are defined by a list of **necessary and sufficient features**:\n* *Necessary*: Every instance must possess the feature.\n* *Sufficient*: Anything possessing all features is guaranteed membership.\n\n### Why the Classical View Collapsed:\nIn 1953, philosopher **Ludwig Wittgenstein** asked a deceptively simple question: *What is the definition of a \"game\"?*\n* Board games, card games, Olympic sports, children playing hide-and-seek...\n* Does a game require winning/losing? (No, children tossing a ball don't).\n* Does it require physical skill? (Chess doesn't).\n* Does it require amusement? (Professional high-stakes poker is intense labor).\n\nWittgenstein proved that natural categories do not possess rigid boundaries or universal checklists. Instead, category members share a **family resemblance**\u2014a web of overlapping similarities where no single feature is universally shared by all!"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Check: The Classical View vs. Family Resemblance \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "What central critique did Ludwig Wittgenstein make against the classical definitional theory of categorization?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Natural categories lack strict necessary and sufficient boundaries, sharing overlapping 'family resemblance' instead",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Humans only store visual templates of game boards",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Concepts are processed exclusively by the cerebellum",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Only mathematical definitions exist in human memory",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Wittgenstein showed that common concepts (like 'game') cannot be captured by rigid necessary and sufficient checklists; members instead share a loose cluster of family resemblances.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Rosch's Prototype Theory & Basic Level Primacy \ud83d\udc26",
+      "content": "## Eleanor Rosch & The Architecture of Concepts\n\nIn the 1970s, Eleanor Rosch revolutionized cognitive science with **Prototype Theory**:\n\n* **The Prototype**: A category is represented by an idealized \"cognitive average\" or central tendency summarizing characteristic features. An item belongs to a category if it is sufficiently similar to the prototype.\n* **The Typicality Effect**: Highly prototypical members are verified faster in sentence verification tasks. People verify *\"A robin is a bird\"* significantly faster than *\"A penguin is a bird\"*!\n\n### The Three Hierarchical Levels of Categorization:\n1. **Superordinate Level (High generality)**: e.g., `Vehicle`, `Animal`, `Furniture`. Low within-category similarity.\n2. **Basic Level (Psychologically Privileged)**: e.g., `Car`, `Bird`, `Chair`.\n   * *Why Privileged?* First level acquired by children; fastest naming speed; maximizes distinctive shared features; common motor programs (you sit in a chair; you drive a car).\n3. **Subordinate Level (High specificity)**: e.g., `Sedan`, `Robin`, `Rocking Chair`. High within-category similarity, but low distinctiveness from neighboring classes.\n\n### Prototype vs. Exemplar Theory:\n* **Prototype Theory**: The mind abstracts a single generalized summary average.\n* **Exemplar Theory (Medin & Schaffer)**: The mind stores hundreds of specific, individual encountered instances (**exemplars**). When categorizing a new creature, you compare it to all stored exemplars, easily accounting for atypical variants like penguins or ostriches!"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Check: Rosch's Basic Level \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "When shown a picture of a golden retriever, why do most adults spontaneously identify it as a 'dog' rather than an 'animal' or a 'golden retriever'?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "'Dog' is at the basic level of categorization, which is psychologically privileged in naming speed and common perceptual features",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The word 'dog' is stored in the sensory iconic buffer",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Adults cannot understand subordinate classifications",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The phonological loop refuses to pronounce 'retriever'",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The basic level ('dog') provides the optimal balance of informativeness and category distinctiveness, making it the default, fastest retrieval entry point in human cognition.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Expertise Shifts the Basic Level \ud83d\ude80",
+      "content": "## How Expertise Alters Categorization\n\nWhile a novice identifies a bird as \"bird\" (basic level), an expert ornithologist spontaneously names it \"eastern bluebird\" (subordinate level). Experience and expertise shift the psychologically privileged basic level down into subordinate specializations!"
+    }
+  ]
+}

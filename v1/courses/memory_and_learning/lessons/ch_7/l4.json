@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_7",
+  "title": "Loftus's Misinformation Effect, False Memories & Eyewitness Science",
+  "description": "Investigate Elizabeth Loftus's car crash studies, the DRM paradigm, memory implantation, and source monitoring errors.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Memory Distortion",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Elizabeth Loftus & The Fragility of Eyewitness Testimony 🚗",
+      "content": "# The Malleability of Memory\n\nIn the courtroom, eyewitness testimony is often considered the gold standard of proof. Cognitive psychologist **Elizabeth Loftus** proved that memory can be contaminated, rewritten, and outright invented through suggestive questioning.\n\n### The Classic Car Crash Study (Loftus & Palmer, 1974):\nParticipants watched short film clips of traffic accidents and were asked:\n* *\"About how fast were the cars going when they [VERB] each other?\"*\n* The verb was manipulated across five conditions:\n  * *Smashed*: **40.5 mph**\n  * *Collided*: 39.3 mph\n  * *Bumped*: 38.1 mph\n  * *Hit*: 34.0 mph\n  * *Contacted*: **31.8 mph**\n\n### The Broken Glass Trap (1 Week Later):\nParticipants returned a week later and were asked: *\"Did you see any broken glass?\"*\n* There was **zero broken glass** in the film!\n* **32% of participants in the 'smashed' condition falsely remembered broken glass**, compared to only 14% in the 'hit' condition!\n* **The Misinformation Effect**: Post-event misleading information becomes integrated directly into the original memory representation, creating a permanent composite distortion."
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Check: Loftus & Palmer 💥",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "In Loftus and Palmer's (1974) experiment, what was the primary consequence of replacing the verb 'hit' with 'smashed' when questioning participants about a car crash?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Participants gave significantly higher speed estimates and were more than twice as likely to falsely recall seeing broken glass one week later",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Participants refused to answer questions",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Participants developed retrograde amnesia for the entire video",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Speed estimates dropped to zero",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The leading verb 'smashed' introduced misleading connotations of extreme violence, which reconstructed the memory to include non-existent broken glass.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "The DRM Paradigm & Memory Implantation 🧸",
+      "content": "## Implanting Whole False Autobiographical Memories\n\nCan an entire life event that never happened be implanted in a person's brain?\n\n### The 'Lost in the Mall' Technique (Loftus & Pickrell, 1995):\n* Researchers recruited adult participants and their families.\n* Booklets contained 3 genuine childhood events confirmed by parents, and **1 completely fabricated false event**: getting lost in a shopping mall at age 5, crying, and being rescued by an elderly woman.\n* Across interviews, **25% of participants developed rich, detailed, confident false memories** of getting lost in the mall! They described the rescuer's clothes, their personal panic, and what store they were in!\n\n### The Deese-Roediger-McDermott (DRM) Paradigm:\n* Listen to this word list: `bed, awake, tired, dream, snore, yawn, blanket, doze, slumber, night, pillow`.\n* In free recall, up to **80% of participants falsely recall the word 'SLEEP'** with high confidence!\n* `SLEEP` is the **critical lure**: it was never spoken, but spreading activation through semantic networks activated it so strongly that participants believe they heard it!"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: The DRM Paradigm 🛏️",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "In the DRM (Deese-Roediger-McDermott) false memory paradigm, why do participants exhibit near-universal false recall of the unpresented 'critical lure' (e.g., SLEEP)?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Converging spreading activation across multiple closely related semantic associates activates the critical lure above the threshold of conscious retrieval",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Participants suffer from non-associative sensitization",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The experimenter plays an ultrasonic sound wave",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The critical lure was secretly flashed on a screen for 5 milliseconds",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Every word on the list sends activation spreading directly toward the central semantic prototype (the critical lure), creating an undeniable feeling of familiarity.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Marcia Johnson's Source Monitoring Framework 🔍",
+      "content": "## Where Did That Memory Come From?\n\nPsychologist **Marcia Johnson** revealed that false memories often result from **Source Monitoring Errors**:\n* You remember an event, but misattribute its origin!\n* *External Source Confusion*: Did Sarah tell you that gossip, or did you read it on Twitter?\n* *Internal-External Confusion (Cryptomnesia)*: Did you genuinely invent that catchy song melody yourself, or did you hear it on the radio three weeks ago and mistake familiarity for original inspiration?"
+    }
+  ]
+}

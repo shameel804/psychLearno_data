@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_2",
+  "title": "Divided Attention, Cognitive Load & The Stroop Effect",
+  "description": "Analyze central attentional capacity limits, inattentional blindness, automatic vs. controlled processing, and the neural mechanisms of the Stroop effect.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Divided Attention & Automaticity",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Capacity Limits, Inattentional Blindness & Change Blindness \ud83e\udd39",
+      "content": "# The Limits of Multitasking\n\nHuman attention is a finite cognitive resource. Daniel Kahneman (1973) proposed that attention operates as a central pool of limited processing capacity allocated based on arousal and task difficulty.\n\n### The Perils of Inattention:\n* **Inattentional Blindness**: Failure to notice a clearly visible, salient stimulus when attention is focused elsewhere. In Simons and Chabris's (1999) famous \"Invisible Gorilla\" experiment, 50% of observers counting basketball passes completely failed to see a person in a gorilla suit walk across the court!\n* **Change Blindness**: Difficulty detecting visual changes in a scene when the change occurs during a brief disruption (e.g., an eye saccade, screen flicker, or occluding door passing by).\n\n### Multiple Resource Theory:\nChristopher Wickens showed that multitasking succeeds when tasks draw upon separate cognitive resource pools (e.g., listening to a podcast while folding laundry), but collapses when tasks compete for the *same* sensory modality or processing code (e.g., reading a text while listening to complex lecture audio)."
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Check: Inattentional Blindness \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "What primary cognitive mechanism explains why 50% of participants missed the gorilla in Simons and Chabris's experiment?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Visual acuity degradation in the fovea",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Selective focal attention consumed entirely by tracking ball passes",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Color blindness to black fur",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Retrograde amnesia wiping working memory",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because attentional resources were fully committed to the demanding task of tracking white-shirted basketball passes, the visual system filtered out the unexpected stimulus\u2014a phenomenon known as inattentional blindness.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Automaticity & The Stroop Effect \ud83d\udea6",
+      "content": "## Automatic vs. Controlled Processing\n\nWalter Schneider and Richard Shiffrin (1977) categorized cognitive processes into two operational modes:\n\n1. **Automatic Processing**: Fast, involuntary, demands minimal attentional capacity, runs outside conscious awareness, and develops after extensive practice (e.g., reading familiar words, expert driving on an empty highway).\n2. **Controlled Processing**: Slow, deliberate, highly capacity-limited, under conscious voluntary control (e.g., solving long division, learning to drive a manual transmission).\n\n### The Stroop Effect (1935):\nWhen asked to name the ink color of the word **<span style=\"color:red;\">BLUE</span>**, participants experience significant response latency and error rates.\n* *Why?* Reading the word is an overlearned, automatic process. Suppressing the automatic reading response to name the physical ink color requires controlled executive inhibition mediated by the **Anterior Cingulate Cortex (ACC)** and **Dorsolateral Prefrontal Cortex (DLPFC)**.\n\n| Feature | Automatic Processing | Controlled Processing |\n| :--- | :--- | :--- |\n| **Speed** | Rapid (milliseconds) | Slow and deliberate |\n| **Attentional Demand** | Minimal | High (capacity-limited) |\n| **Conscious Awareness** | Low / absent | High (explicit) |\n| **Modifiability** | Difficult to interrupt | Highly flexible and adaptable |"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: The Stroop Effect \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "In the classic Stroop task, why does naming the ink color of incongruent words (e.g., the word 'RED' printed in blue ink) produce slower reaction times?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Color perception neurons fire more slowly than phonological units",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The automatic process of reading the word conflicts with and must be inhibited by the controlled process of naming the ink color",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Blue ink absorbs more light on computer monitors",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Participants suffer temporary episodic memory failure",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reading is an automatic, involuntary habit in literate adults. When the word meaning contradicts the ink color, executive control must intervene to suppress the prepotent reading response, adding response latency.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Cognitive Pro Tip: Driving and Hands-Free Phones \ud83d\ude80",
+      "content": "## Hands-Free Is Not Brain-Free\n\nCognitive psychology research by David Strayer proves that using a hands-free cellphone while driving causes just as much impairment as holding a phone. The impairment is not motoric (holding the wheel); it is an **attentional bottleneck** in the central executive, causing drivers to miss traffic signals due to inattentional blindness!"
+    }
+  ]
+}

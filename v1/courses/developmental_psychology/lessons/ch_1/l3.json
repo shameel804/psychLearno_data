@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_1",
+  "title": "Developmental Research Methodologies",
+  "description": "Compare cross-sectional, longitudinal, and sequential research designs while dissecting cohort effects and selective attrition.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Research Designs",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Cross-Sectional vs. Longitudinal Designs 📊",
+      "content": "# How Do We Study Developmental Change?\n\nTo study how humans change over chronological time, developmental scientists rely on distinct structural research paradigms, each with unique mathematical trade-offs:\n\n### The Two Classical Designs:\n* **Cross-Sectional Design**: Researchers test multiple age groups (e.g., 20-year-olds, 40-year-olds, and 60-year-olds) simultaneously at a single point in time.\n  * *Strengths*: Rapid data collection, low cost, no participant attrition (dropouts), no practice effects from repeated testing.\n  * *Fatal Vulnerability*: It confounds chronological age with **cohort effects**—differences between age groups resulting from distinct sociohistorical eras, schooling levels, and technology exposure rather than true developmental aging.\n* **Longitudinal Design**: Researchers track a single group of participants repeatedly across multiple years or decades as they age.\n  * *Strengths*: Measures true intra-individual developmental trajectories and stability/change over time.\n  * *Fatal Vulnerabilities*: Extremely expensive, requires decades, vulnerable to **selective attrition** (systematic dropout of unhealthy or disadvantaged participants), and **testing effects** (improved performance due to test familiarity).\n\n| Feature | Cross-Sectional Design | Longitudinal Design |\n| :--- | :--- | :--- |\n| **Time Commitment** | Days to months | Years to decades |\n| **Measurement Focus** | Inter-individual age differences | Intra-individual age changes |\n| **Primary Confounder** | Cohort effects (generational history) | Selective attrition and practice effects |\n| **Financial Cost** | Low to moderate | Extremely high |"
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Check: Cohort Effects & Longitudinal Confounders 🎯",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "A 2026 study finds that 20-year-olds score significantly higher on a spatial mobile app test than 75-year-olds. The researcher concludes that spatial processing declines drastically with age. What fatal methodological error did the researcher commit?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Failing to account for selective attrition",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Confusing a cohort effect (lifelong digital familiarity) with true age-related biological decline",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Inducing testing fatigue via repeated longitudinal measurements",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Violating Piagetian formal operational logic",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "In cross-sectional studies, differences between young digital natives and elderly individuals often reflect historical cohort exposure to computers and screens rather than purely biological aging.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Sequential Designs & Microgenetic Paradigms 🔬",
+      "content": "## Overcoming the Trade-offs: Sequential Designs\n\nTo disentangle chronological age, cohort effects, and time of measurement, developmentalists invented **Cross-Sequential (Cohort-Sequential) Designs**:\n\n* **The Mechanism**: Researchers recruit multiple distinct birth cohorts (e.g., individuals born in 1990, 2000, and 2010) and then track all of them longitudinally across multiple test waves (e.g., testing every cohort in 2020, 2025, and 2030).\n* **The Power**: By comparing different cohorts at the *same age* (e.g., comparing 20-year-olds in 2010 vs. 20-year-olds in 2020), scientists isolate pure cohort effects. By comparing the same cohort across time, they isolate pure developmental change!\n\n### The Microgenetic Design: High-Density Observation\n* Instead of testing once a decade, the **microgenetic method** observes children intensively across the entire duration of a developmental transition.\n* *Example*: Robert Siegler observed children solving arithmetic problems every single day for three weeks, recording the exact moment a child shifted from finger-counting to memory retrieval strategies."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Check: Disentangling Age and Cohort ⚡",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "What is the primary scientific advantage of a cross-sequential design over a simple cross-sectional design?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It can be completed in a single afternoon without participant re-testing",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "It mathematically disentangles true age changes from historical cohort generational effects",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "It completely eliminates the financial need for grant funding",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It relies exclusively on non-human animal models",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cross-sequential designs track multiple cohorts across multiple time points, providing the statistical power to separate age effects from cohort effects.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Methodological Pro Tip: The Cohort Trap 🚀",
+      "content": "## Spotting Cohort Confounders in Media Headlines\n\nWhenever a news article claims 'Younger generation has lower attention spans than older generation', check the methodology:\n* Did they test 20-year-olds and 60-year-olds at the same time? (Cross-sectional).\n* If so, the difference might simply reflect workplace demands, cultural expectations, or social media norms rather than an irreversible generational neurocognitive deficit!"
+    }
+  ]
+}

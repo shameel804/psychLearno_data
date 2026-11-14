@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_1",
+  "title": "Schemas, Scripts & Cognitive Stereotypes in Real-World Thought",
+  "description": "Analyze Bartlett's schema theory, Schank & Abelson's event scripts, default cognitive fill-in, and how structural knowledge scaffolds expectations.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Cognitive Schemas",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Mental Scaffolding: Bartlett's Schemas 🏗️",
+      "content": "# What is a Schema?\n\nA **schema** (plural: *schemata* or *schemas*) is an integrated mental framework of knowledge about a specific topic, event, object, or person, developed through prior experience. Schemas act like mental blueprints that allow us to process complex situations effortlessly by predicting what should happen next.\n\n### Sir Frederic Bartlett's Discovery (1932)\nBritish psychologist **Sir Frederic Bartlett** asked British participants to read a Native American folktale titled *'The War of the Ghosts'*, filled with cultural concepts foreign to them. Over repeated recall sessions across weeks and months, Bartlett discovered:\n* **Assimilation**: Participants transformed cultural details to match their British schemas (e.g., 'canoes' became 'boats', 'hunting seals' became 'fishing').\n* **Leveling**: Stories became shorter and less detailed as unfamiliar elements were pruned.\n* **Sharpening**: Certain familiar details were exaggerated to make the narrative logically coherent.\n\nBartlett demonstrated that human memory is **reconstructive**, not reproductive. We use schemas to reconstruct the past using generic default assumptions!"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Bartlett's Reconstructive Memory 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "In Sir Frederic Bartlett's 'War of the Ghosts' experiment, how did participants' cultural schemas influence their long-term recall of the story?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Participants remembered every detail with photographic accuracy",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Participants altered unfamiliar narrative elements to fit their own cultural expectations and schemas",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Participants completely forgot the names of the main human characters while preserving ghost descriptions",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Participants recalled the story backwards due to retroactive inhibition",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Bartlett found that memory is reconstructive: participants normalized unfamiliar cultural elements into familiar cultural schema defaults (assimilation, leveling, and sharpening).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Event Schemas: The Restaurant Script 🍽️",
+      "content": "## Schank & Abelson's Scripts (1977)\n\nWhile a schema can describe a physical object (like a classroom or kitchen), a **script** is an event schema—a standardized, structured sequence of expected behaviors and actions in a particular context.\n\n### The Classic 'Restaurant Script':\nCognitive scientists **Roger Schank and Robert Abelson** analyzed everyday event scripts. When you walk into a sit-down restaurant, you do not need instructions on how to behave because your script guides you through standard chronological slots:\n1. **Entering**: Waiting for the host, being seated, receiving menus.\n2. **Ordering**: Browsing choices, stating order to the waiter.\n3. **Eating**: Food arrival, using utensils, consuming meal.\n4. **Exiting**: Requesting the bill, tipping, paying, leaving.\n\n### The Office Experiment: Brewer & Treyens (1981)\nWilliam Brewer and James Treyens seated participants in a graduate student's office for 35 seconds, then unexpectedly tested their memory for the room's contents:\n* **Schema Fill-In Error**: 30% of participants falsely remembered seeing **books** on the shelves—even though the researchers intentionally ensured no books were present!\n* **Schema Incongruence Boost**: Highly atypical objects (like a skull resting on a shelf) were remembered vividly because they violated schema expectations."
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Check: Schema-Driven Memory Distortions 📚",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "In Brewer and Treyens's (1981) office memory study, why did participants falsely recall seeing books in the room?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The experimenter verbally suggested books were present during the debriefing",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Their academic office schema contained strong default expectations that an office contains books, leading to schema-driven reconstruction",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "They experienced anterograde amnesia during the 35-second waiting interval",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The lighting was too dim to distinguish book covers from blank shelves",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Our schema for an academic office includes books as a strong default expectation. When retrieving the memory of the room, the brain automatically fills in schema-consistent items.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "warning",
+      "title": "Cognitive Warning: Stereotyping & Confirmation ⚠️",
+      "content": "## When Schemas Harm: Social Stereotypes\n\nWhen schemas are applied to social groups, they become **stereotypes**—oversimplified generalizations about the characteristics of group members.\n\n* **Attention Filter**: Schemas cause people to selectively attend to behavior that confirms the schema while ignoring contradictory evidence.\n* **Memory Distortion**: Ambiguous actions are reconstructed to align with schema expectations.\n* **Self-Fulfilling Prophecy**: Treating individuals according to stereotypic schemas can provoke the very behavior expected, artificially confirming the cognitive bias."
+    }
+  ]
+}

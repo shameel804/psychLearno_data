@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_3",
+  "title": "The Aphasia Syndromes: Broca's, Wernicke's, Conduction & Transcortical Aphasias",
+  "description": "Master the diagnostic taxonomy of perisylvian and transcortical aphasias utilizing the core triad of fluency, comprehension, and repetition.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Clinical Aphasias",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "The Clinical Classification Matrix \ud83e\udde9",
+      "content": "# The Diagnostic Triad\n\nIn clinical neuropsychology, aphasia (an acquired impairment in language) is classified using three foundational clinical parameters:\n1. **Fluency**: Is spontaneous phrase length normal (fluent, >5 words per utterance) or effortful and halting (non-fluent, 1-2 words per utterance)?\n2. **Auditory Comprehension**: Can the patient understand spoken single words, complex syntactic questions, and multi-step commands?\n3. **Repetition**: Can the patient repeat verbatim phrases ('No ifs, ands, or buts')?\n\n### The Eight Classical Aphasia Syndromes:\n| Syndrome | Fluency | Comprehension | Repetition | Typical Lesion Localization |\n| :--- | :--- | :--- | :--- | :--- |\n| **Broca's** | Non-fluent | Intact | Impaired | Left posterior inferior frontal gyrus (BA 44/45) |\n| **Wernicke's** | Fluent (Paraphasic) | Impaired | Impaired | Left posterior superior temporal gyrus (BA 22) |\n| **Conduction** | Fluent | Intact | Impaired | Arcuate fasciculus / supramarginal gyrus (BA 40) |\n| **Global** | Non-fluent | Impaired | Impaired | Extensive left perisylvian territory (total MCA stroke) |\n| **Transcortical Motor (TCM)** | Non-fluent | Intact | **Intact** | Left dorsolateral frontal / SMA (sparing Broca) |\n| **Transcortical Sensory (TCS)** | Fluent | Impaired | **Intact** | Left temporo-parieto-occipital junction (sparing Wernicke) |\n| **Mixed Transcortical (Isolation)** | Non-fluent | Impaired | **Intact** | Watershed borderzone infarcts isolating perisylvian core |\n| **Anomic** | Fluent | Intact | Intact | Left angular gyrus or anterior/inferior temporal lobe |"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: Aphasia Profiling \ud83d\udd0d",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "A stroke patient produces fluent, rapid speech laden with nonsensical paraphasias and neologisms. The patient cannot follow simple commands and cannot repeat phrases, yet appears unaware of their speech errors. What is the diagnosis?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Broca's aphasia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Wernicke's aphasia",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Transcortical motor aphasia",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Conduction aphasia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Fluent speech + impaired comprehension + impaired repetition + anosognosia for speech errors is the pathognomonic presentation of Wernicke's (sensory/receptive) aphasia.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Conduction & Transcortical Dissociations \u26a1",
+      "content": "## Disconnection vs. Watershed Pathology\n\nTwo syndromes highlight critical neuroanatomical principles:\n\n### 1. Conduction Aphasia:\n* **Profile**: Fluent spontaneous speech, intact auditory comprehension, but **severely impaired verbatim repetition**.\n* **Mechanism**: Disconnection of temporal speech comprehension from frontal motor execution (arcuate fasciculus lesion). The patient understands the sentence perfectly and can paraphrase its meaning, but cannot transfer exact acoustic-phonetic codes forward for reproduction.\n* **Hallmark Sign**: Frequent phonemic paraphasias with **conduite d'approche** (repeated, frustrating self-correction attempts, e.g. 'pipe... no, pipe... pi... wipe... pipe!').\n\n### 2. Transcortical Aphasias (Preserved Repetition):\n* **Pathology**: Typically caused by **watershed (borderzone) infarcts** between ACA/MCA or MCA/PCA arterial territories.\n* **Key Feature**: The central perisylvian language core (Broca, Wernicke, Arcuate) remains intact, but is disconnected from surrounding association cortices.\n* **Result**: Repetition is remarkably preserved, often resulting in involuntary **echolalia** (compulsive echoing of examiner words)."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: The Transcortical Hallmark \ud83e\ude9e",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "What is the single clinical feature that distinguishes Transcortical Motor Aphasia from Broca's Aphasia?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Fluency of conversational speech",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Verbatim repetition is preserved in Transcortical Motor, but impaired in Broca's",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Transcortical Motor patients have right visual field cuts",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Broca's aphasia only occurs in children",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Both syndromes feature non-fluent speech and preserved comprehension. However, Broca's patients fail repetition, whereas Transcortical Motor patients repeat sentences flawlessly.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Paraphasia Subtypes \ud83c\udfaf",
+      "content": "### Classifying Speech Errors\n\n* **Phonemic (Literal) Paraphasia**: Substituting or transposing speech sounds within a target word (e.g., 'papple' for 'apple', 'televasion' for 'television').\n* **Semantic (Verbal) Paraphasia**: Substituting an entire real word semantically related to the target (e.g., saying 'fork' when meaning 'spoon', or 'cat' for 'dog').\n* **Neologism**: Uttering completely novel, non-existent words (e.g., 'snorket' for 'pencil')."
+    }
+  ]
+}

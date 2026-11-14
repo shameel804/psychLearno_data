@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_8",
+  "title": "Psychometrics, Demographic Adjustments & Symptom Validity Testing (Malingering)",
+  "description": "Explore Z/T-score standardization, premorbid IQ estimation, and Performance Validity Tests (TOMM, Reliable Digit Span) to detect suboptimal effort.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Psychometrics & Validity",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Psychometric Foundations: Standardized Scores \ud83d\udcca",
+      "content": "# Converting Raw Data into Clinical Meaning\n\nRaw scores on cognitive tests are meaningless without reference to a normative sample. Neuropsychologists transform raw scores into standardized metrics:\n\n* **Z-Score**: Mean = 0, Standard Deviation = 1.0 (Calculated as: `(Raw - Mean) / SD`).\n* **T-Score**: Mean = 50, Standard Deviation = 10. Widely used in memory and executive tests.\n* **Standard Score (IQ metric)**: Mean = 100, Standard Deviation = 15.\n* **Scaled Score**: Mean = 10, Standard Deviation = 3 (used on Wechsler subtests).\n\n### Clinical Impairment Thresholds:\n| Metric | Superior | Average | Mild Impairment | Moderate Impairment | Severe Impairment |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Z-Score** | > +1.5 | -1.0 to +1.0 | -1.5 to -1.9 | -2.0 to -2.9 | \u2264 -3.0 |\n| **T-Score** | > 65 | 40 to 60 | 31 to 35 | 21 to 30 | \u2264 20 |\n| **Percentile** | > 93rd | 16th to 84th | 7th to 15th | 2nd to 6th | < 2nd |"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: Score Conversions \ud83d\udcc8",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "A patient scores two standard deviations below the mean on an executive processing test. What are the corresponding Z-score and T-score?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Z = -2.0, T = 30",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Z = 0.0, T = 50",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Z = -1.0, T = 40",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Z = +2.0, T = 70",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A score 2 SD below the mean is Z = -2.0. In T-score distribution (Mean 50, SD 10), 50 - (2 * 10) = 30.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Performance Validity Testing & Malingering \ud83d\udd75\ufe0f",
+      "content": "# Ensuring Test Effort Integrity\n\nA valid cognitive profile assumes the patient gave full effort. In forensic, compensation, or disability settings, individuals may intentionally feign or exaggerate cognitive deficits (**malingering**).\n\n### Performance Validity Tests (PVTs):\n* **The Magic of Forced-Choice Paradigms**: In tests like the **Test of Memory Malingering (TOMM)**, patients view 50 picture drawings, followed by 50 two-alternative forced-choice recognition trials.\n* **The Binomial Probability Rule**: Even severe amnesics like Patient H.M. score >45/50 because the task is so simple. By pure guessing (flipping a coin), a person achieves ~25/50. If a litigant scores **below chance (<25/50)**, it is statistically impossible without active, deliberate knowledge of the correct answer and conscious selection of the wrong answer!\n* **Embedded Validity Indicators**: Reliable Digit Span (RDS: sum of longest forward + backward spans without error; RDS \u2264 6 suggests invalid effort)."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Below-Chance Performance \ud83c\udfb2",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "On a two-alternative forced-choice memory validity test with 50 items, a personal injury litigant scores 14 out of 50. How must this result be interpreted mathematically?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Definitive proof of intentional suboptimal effort / feigning, because scoring below 50% chance requires active knowledge of the correct answer",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Proof of total bilateral hippocampal necrosis",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Normal performance for someone who is tired",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "An indication that the test was printed upside down",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "With two choices, pure random guessing yields ~25/50. A score of 14/50 is significantly below chance (p < 0.001), proving deliberate evasion of correct answers.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Hold Tests & Premorbid IQ \ud83d\udcda",
+      "content": "### Estimating the Individual Baseline\n\nHow do we know how smart a patient was before a stroke? Neuropsychologists use **'Hold' tests**\u2014crystallized abilities resistant to brain damage, such as reading phonetically irregular words (e.g. **Wechsler Test of Adult Reading - WTAR**, TOPF: reading words like 'yacht', 'pint', 'subtle'). Because pronunciation rules must be learned prior to injury, reading ability serves as a robust proxy for premorbid intellect."
+    }
+  ]
+}

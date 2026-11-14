@@ -1,0 +1,134 @@
+{
+  "id": "l3",
+  "chapterId": "ch_4",
+  "title": "Statistical Learning: How Infants Discover Word Boundaries",
+  "description": "Analyze Saffran, Aslin, & Newport's seminal paradigm demonstrating how 8-month-old infants compute transitional probabilities across continuous acoustic speech streams.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Statistical Mechanisms",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "The Word Segmentation Problem \ud83e\udde9",
+      "content": "# Slicing Continuous Sound\n\nWhen adults listen to fluent speech in an unfamiliar foreign language, it sounds like an unbroken stream of sound. There are no silent gaps between words in speech waveforms!\n\nHow do 7- to 8-month-old infants\u2014who do not yet know the meanings of words\u2014figure out where one word ends and the next begins? For decades, linguists assumed this required innate linguistic knowledge. Then in 1996, **Jenny Saffran, Richard Aslin, and Elissa Newport** conducted a landmark experiment published in *Science* revealing that infants possess an astonishing general computational ability: **Statistical Learning**."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Quick Check: Segmentation Challenge \ud83c\udf0a",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "Why is 'word segmentation' a formidable computational challenge for human infants?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Because physical speech waves contain continuous acoustic energy with no silent gaps or pauses between words",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Because adults whisper all words to infants",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Because consonants cannot be heard until age 2",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Because human babies are born deaf for the first 6 months",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Speech is a continuous acoustic stream; discovering word boundaries requires the infant brain to parse continuous sound into discrete words.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Transitional Probabilities in Infant Learning \ud83d\udcca",
+      "content": "## Saffran, Aslin, & Newport's 1996 Paradigm\n\nResearchers created a monotonous, computer-synthesized stream of four 3-syllable nonsense words: *'bidaku'*, *'padoti'*, *'golabu'*, *'tupiro'*. The stream played continuously without pauses, intonation, or stress cues: *'...bidakupadotigolabubidakutupiro...'* for just two minutes!\n\n### The Statistical Secret: Transitional Probability (TP)\nThe statistical likelihood that syllable Y follows syllable X:\n* **Within a word**: The syllable *'bi'* was ALWAYS followed by *'da'*, and *'da'* was ALWAYS followed by *'ku'* (Transitional Probability = 1.0 or 100%).\n* **Across word boundaries**: The final syllable of one word (*'ku'*) could be followed by any of the other three word onsets (*'pa'*, *'go'*, or *'tu'*) (Transitional Probability = 0.33 or 33%).\n\n### The Behavioral Result (Head-Turn Preference):\nAfter only **two minutes** of passive listening, 8-month-old infants showed a significant listening preference for 'part-words' (syllable pairs spanning word boundaries) compared to intact 'words'! The infant brain tracks conditional statistical transitional probabilities across syllables to extract word candidates from raw noise."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Quick Check: Transitional Probabilities \ud83e\uddee",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "In continuous speech, how do transitional probabilities typically differ between syllables within a word versus syllables spanning a word boundary?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Transitional probabilities are high within words and drop sharply at word boundaries",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Transitional probabilities are zero inside words and 1.0 across boundaries",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Transitional probabilities are identical everywhere in speech",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Transitional probabilities only apply to vowels",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Syllables within a word co-occur with high consistency (high TP), while syllables across boundaries occur together much less frequently (low TP).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "exercise",
+      "title": "Domain-General or Language-Specific? \ud83c\udf10",
+      "content": "## The Significance of Statistical Learning\n\nSubsequent research demonstrated that statistical learning is not restricted to human speech sounds:\n\n* Infants apply identical statistical tracking to **musical tones** and **visual geometric shapes** presented in temporal sequences.\n* Non-human animals (such as cotton-top tamarins and domestic rats) also extract statistical transitional probabilities from speech streams.\n\nThis proves that statistical learning is a powerful **domain-general computational mechanism**. While it may not explain abstract syntactic recursion (Chomsky's UG), it powerfully solves the early perceptual problem of word segmentation."
+    },
+    {
+      "id": "s_l3_6",
+      "type": "quiz",
+      "title": "Quick Check: Domain-General Computation \ud83d\udcbb",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_3",
+        "type": "multiple_choice",
+        "question": "What evidence indicates that statistical learning in infants is domain-general rather than exclusive to language?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Infants track transitional probabilities in visual shape sequences and musical tones with equal statistical efficiency",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Infants cannot learn words until they understand algebra",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Statistical learning is only found in computer software and not living organisms",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Deaf infants are completely incapable of statistical learning",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because infants track statistical regularities in visual patterns and musical tones, statistical learning operates as a broad, domain-general cognitive capacity.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

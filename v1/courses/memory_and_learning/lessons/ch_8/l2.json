@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_8",
+  "title": "The Distributed Memory Network: Amygdala, Cerebellum & Striatum",
+  "description": "Examine how emotional arousal modulates memory, cerebellar motor conditioning, and striatal habit automation.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Subcortical Memory Systems",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "The Emotional Amplifier: The Basolateral Amygdala ⚡",
+      "content": "# Why Do Emotional Events Stick?\n\nWhy do you remember the exact details of where you were during a traumatic accident or a terrifying earthquake, while ordinary days blur into nothingness?\n\nThe answer lies in the **Amygdala**, specifically the **Basolateral Amygdala (BLA)**, acting as an emotional volume knob for memory consolidation:\n\n### James McGaugh's Memory Modulation Hypothesis:\n* During acute emotional stress, the adrenal glands release **Epinephrine (Adrenaline)** and **Cortisol** (corticosterone in rodents).\n* Epinephrine activates the vagus nerve, which stimulates the locus coeruleus to release **Norepinephrine** directly into the BLA.\n* Norepinephrine activates beta-adrenergic receptors in the BLA.\n* **The Crucial Step**: The activated BLA projects directly to the **Hippocampus** and **Cortex**, dramatically accelerating synaptic consolidation and enhancing the longevity of the memory!\n* *Clinical Proof*: Administering a beta-blocker (like **Propranolol**) immediately after an emotional event blocks this adrenergic boost, preventing the hyper-consolidation of traumatic memories without erasing basic factual recall!"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Check: Emotional Memory Modulation 💉",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "In James McGaugh's experiments, what happens to emotional memory consolidation if a beta-adrenergic receptor antagonist (such as propranolol) is injected into the basolateral amygdala immediately following training?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The memory enhancement normally produced by emotional arousal is blocked, causing emotional memories to be recalled at the same modest level as neutral memories",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The animal's memory capacity increases 10-fold",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The animal suffers complete retrograde amnesia for its entire lifespan",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The animal develops immediate insomnia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Propranolol blocks beta-adrenergic receptors in the BLA, preventing stress hormones from hyper-consolidating emotional memories.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Motor Circuitry: Cerebellum & The Dorsal Striatum 🏛️",
+      "content": "## Subcortical Engines of Implicit Memory\n\nWhile the hippocampus and amygdala manage explicit events and emotional valence, distinct subcortical systems automate motor performance:\n\n### 1. The Cerebellum: Classical Conditioning & Motor Timing\n* **Richard Thompson's Eyeblink Paradigm**: In rabbits, pairing a tone with a corneal air-puff conditions an eyeblink. Thompson proved that lesioning the **Interpositus Nucleus** of the cerebellum permanently destroys the conditioned response while leaving the reflexive unconditioned blink completely intact!\n* **Purkinje Cells**: Receive inputs from climbing fibers (error signals from inferior olive) and parallel fibers (sensory cues from granule cells), adjusting synaptic weights via Long-Term Depression (LTD).\n\n### 2. The Basal Ganglia (Dorsal Striatum): Habits & Skills\n* Composed of the **Caudate Nucleus** and **Putamen**.\n* Receives dense dopaminergic projections from the **Substantia Nigra pars compacta**.\n* Encodes stimulus-response (S-R) habits through gradual reinforcement. Early in training, neurons fire throughout a task; as the behavior automates into a habit, striatal firing concentrates into **Task-Bracketing Ensembles** (firing bursts exclusively at the initiation and completion of the behavioral chunk)!"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Check: Thompson's Eyeblink Localization 👁️",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "What brain structure did Richard Thompson conclusively identify as the essential site of plasticity for discrete motor classical conditioning (such as conditioned eyeblink responses)?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The Cerebellar Interpositus Nucleus",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The Hippocampal CA1 field",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The Primary Visual Cortex",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The Pineal Gland",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Thompson's lesion and recording studies demonstrated that the cerebellar interpositus nucleus is the indispensable neural engine for eye-blink conditioning.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "tip",
+      "title": "Flashbulb Memories: High Confidence, Flawed Accuracy 📸",
+      "content": "## The Illusion of Photographic Emotional Memory\n\nPeople swear they remember every second of 9/11 or the Challenger explosion with photographic precision (**Flashbulb Memories**).\n* Elizabeth Phelps and Ulric Neisser demonstrated that while emotional amygdala activation produces **extraordinarily high confidence**, the objective factual accuracy of flashbulb memories decays at the exact same rate as everyday memories!\n* High emotional arousal creates vividness, not immunity to error!"
+    }
+  ]
+}

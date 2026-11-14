@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_2",
+  "title": "Prenatal Periods, Teratogens & Embryonic Critical Windows",
+  "description": "Trace germinal, embryonic, and fetal development while analyzing teratogenic vulnerabilities and structural organogenesis windows.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Prenatal Development & Teratology",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "The Three Trimesters of Prenatal Life 🐣",
+      "content": "# From Single Cell to Newborn\n\nPrenatal development spans approximately 38 to 40 weeks, divided biologically into three distinct developmental periods:\n\n### 1. The Germinal Period (Conception to Week 2)\n* Begins with fertilization creating the single-celled **zygote**.\n* The cell divides rapidly (**cleavage**) into a hollow ball of cells called a **blastocyst**.\n* The period ends when the blastocyst successfully implants into the uterine wall (implantation fails in roughly 50% of conceptions).\n\n### 2. The Embryonic Period (Weeks 3 to 8)\n* The most vulnerable, high-stakes window of development! The blastocyst differentiates into three primary cell layers: **ectoderm** (nervous system, skin), **mesoderm** (muscles, skeleton, circulatory system), and **endoderm** (digestive and respiratory systems).\n* **Organogenesis**: All major bodily organs and physiological systems form in rudimentary fashion. The heart begins beating around Day 21–22.\n\n### 3. The Fetal Period (Week 9 to Birth)\n* Characterized by rapid physical growth, cellular specialization, and brain maturation.\n* **Age of Viability**: Around 22 to 24 gestational weeks, the fetus reaches the threshold where survival outside the womb is possible with intensive neonatal intensive care.\n\n| Prenatal Period | Duration | Primary Developmental Milestone | Vulnerability to Structural Defects |\n| :--- | :--- | :--- | :--- |\n| **Germinal** | Conception to 2 weeks | Zygote division, blastocyst formation & uterine implantation | All-or-nothing (miscarriage or intact recovery) |\n| **Embryonic** | Weeks 3 to 8 | Organogenesis (heart, neural tube, limbs, eyes) | Maximum vulnerability to major structural anomalies |\n| **Fetal** | Week 9 to 38-40 weeks | Weight gain, brain myelination, functional organ systems | Vulnerability primarily to functional/cognitive deficits |"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Embryonic Organogenesis 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "During which prenatal developmental period are developing organs and anatomical structures most vulnerable to major irreversible physical malformations from toxic exposures?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The germinal period (conception to week 2)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The embryonic period (weeks 3 to 8)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The late fetal period (weeks 32 to 38)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The neonatal transition period (first week of birth)",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The embryonic period is the window of organogenesis, when major physiological structures form; toxic disruptions during this critical window cause severe structural abnormalities.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Teratology: Principles of Toxic Exposures ⚠️",
+      "content": "## Environmental Hazards to the Unborn\n\nA **teratogen** is any environmental agent—chemical, viral, or physical—that can cross the placental barrier and cause birth defects, growth retardation, or behavioral impairment.\n\n### The Five Principles of Teratology:\n1. **Dose-Response Relationship**: Greater exposure volume and duration yield greater damage.\n2. **Time of Exposure (Critical Period)**: An exposure during week 4 (neural tube closure) produces far worse structural damage than identical exposure at week 34.\n3. **Genetic Susceptibility**: Maternal and fetal genetic variations influence how toxins are metabolized.\n4. **Cumulative Exposure**: Multiple risk factors (e.g., poor maternal nutrition combined with toxic exposure) interact synergistically.\n5. **Sleeper Effects**: Some impairments (e.g., behavioral attention deficits or learning disorders) do not manifest at birth, emerging years later in school.\n\n### Key Teratogenic Agents:\n* **Alcohol (Fetal Alcohol Spectrum Disorder - FASD)**: Alcohol freely crosses the placenta; leading cause of non-genetic intellectual disability, characterized by facial dysmorphology (smooth philtrum, thin upper lip), microcephaly, and executive dysfunction.\n* **Nicotine**: Constricts uterine blood vessels, reducing oxygen transfer; leads to low birth weight, prematurity, and elevated risk of Sudden Infant Death Syndrome (SIDS).\n* **Zika Virus**: Attacks developing neural progenitor cells, causing severe microcephaly and intracranial calcifications.\n\n| Teratogen | Key Physiological Action | Common Clinical Presentation |\n| :--- | :--- | :--- |\n| **Alcohol** | Neuronal migration arrest, cellular apoptosis | FASD: smooth philtrum, microcephaly, intellectual disability |\n| **Nicotine** | Vasoconstriction, fetal hypoxia | Low birth weight, preterm birth, SIDS risk |\n| **Thalidomide** | Angiogenesis inhibition during weeks 4–7 | Phocomelia (severe limb reduction/absence) |\n| **Zika Virus** | Destruction of radial glial & neural progenitor cells | Congenital Zika syndrome, microcephaly, visual defects |"
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Quick Check: Fetal Alcohol Spectrum Disorder 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "An infant presents with microcephaly, a smooth philtrum (absence of the vertical groove above the upper lip), a thin upper lip, and subsequent intellectual delays. Which teratogenic exposure is most consistent with this clinical profile?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Maternal caffeine intake",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Prenatal alcohol exposure (Fetal Alcohol Syndrome)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Vitamin D deficiency",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Ultrasound soundwave radiation",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A smooth philtrum, thin vermilion border, microcephaly, and neurocognitive deficits are pathognomonic physical markers of Fetal Alcohol Syndrome (FAS).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "warning",
+      "title": "Teratology Warning: The Safe Threshold Myth ⚠️",
+      "content": "## Is There a 'Safe' Amount of Alcohol?\n\nExpectant parents often ask if an occasional glass of wine during pregnancy is harmless.\n\n* **The Clinical Verdict**: Major medical bodies (AAP, CDC, WHO) state that **there is no established safe threshold** or safe gestational window for alcohol consumption.\n* **Why?** The fetal liver produces minimal alcohol dehydrogenase enzyme, causing fetal blood alcohol concentrations to linger significantly higher and longer than maternal levels, disrupting fragile neuronal migration at all gestational stages."
+    }
+  ]
+}
