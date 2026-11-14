@@ -1,0 +1,12 @@
+{
+  "id": "task1",
+  "chapterId": "ch_1",
+  "title": "Disentangling Cohort Effects from Biological Aging in Cognitive Data",
+  "description": "Analyze a hypothetical 40-year cognitive dataset to identify cohort confounds, Flynn effect shifts, and true longitudinal decline.",
+  "estimatedMinutes": 12,
+  "problemStatement": "You are a research geropsychologist reviewing a controversial report on adult intelligence. The author claims that 'human intelligence peaks at age 22 and plummets precipitously by age 50', pointing to a cross-sectional study comparing 20-, 40-, and 60-year-olds in 1980.\n\nHowever, a colleague reviews the Seattle Longitudinal Study data for the same cohorts and observes that inductive reasoning and verbal memory remained robust and stable through age 65.\n\n### Your Analytical Mission:\n1. **Identify the Methodological Confounder**: Deconstruct why the 1980 cross-sectional dataset generated a steep 'pseudo-decline' in intelligence compared to the longitudinal data.\n2. **Cohort & Flynn Effect Analysis**: Explain how differences in formal education levels, childhood nutrition, infectious disease rates, and historical workplace complexity (the Flynn Effect) confounded the cross-sectional findings.\n3. **Sequential Design Solution**: Propose how K. Warner Schaie's cohort-sequential design systematically isolates age changes, cohort differences, and time-of-measurement confounds in adult cognitive development.",
+  "hints": [
+    "Hint 1: In 1980, average 60-year-olds were born in 1920 (during the Great Depression era) with far fewer years of formal high school and college education than the 20-year-olds born in 1960.",
+    "Hint 2: A sequential design tests multiple cohorts simultaneously across multiple time periods, separating generational advantages from intra-individual aging trajectories."
+  ]
+}

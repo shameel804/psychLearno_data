@@ -1,0 +1,12 @@
+{
+  "id": "task1",
+  "chapterId": "ch_7",
+  "title": "Auditing Illusory Correlation & Outgroup Homogeneity in AI Recruiting Algorithms",
+  "description": "Analyze an automated resume screening algorithm for illusory correlations and outgroup homogeneity distortions under Hamilton's cognitive framework.",
+  "estimatedMinutes": 12,
+  "problemStatement": "A global management consulting firm deployed a machine-learning algorithm to rank 10,000 applicant resumes for associate consulting roles. An internal audit reveals a sharp demographic distortion:\n\n* **Training Data Artifact**: The algorithm was trained on 10 years of historical firm hires. In that historical dataset, 90% of consultants were graduates of Ivy League universities ('Group A'), and 10% were graduates of public state universities ('Group B').\n* In that historical dataset, exactly 2% of Group A consultants had been terminated for client billing infractions (18 out of 900), and exactly 2% of Group B consultants had been terminated for billing infractions (2 out of 100). The mathematical ratios were identical (2%).\n* **The Algorithmic Output**: The model systematically flags state university applicants as 'high risk for ethical compliance violations' and deprioritizes their applications by 45%!\n\n### Your Algorithmic Bias Audit:\n1. **Cognitive Machine Learning Parallel**: Map this algorithmic distortion onto David Hamilton and Robert Gifford's (1976) **Illusory Correlation** experiment. Why did the co-occurrence of a low-frequency group (state university grads) and a low-frequency negative event (billing termination) capture mathematical salience and create a phantom statistical bias?\n2. **Outgroup Homogeneity Amplification**: Explain how the hiring algorithm manifests the **Outgroup Homogeneity Effect** by treating all public university applicants as an undifferentiated, high-risk monolithic block while recognizing rich idiosyncratic talent among Ivy League applicants.\n3. **De-biasing Engineering Protocol**: Formulate a structural algorithmic retraining specification that eliminates illusory correlation and mandates blinded evaluation rubrics compliant with Gaertner and Dovidio's aversive racism safeguards.",
+  "hints": [
+    "Hint 1: Distinctiveness drives the machine: rare group + rare event = high distinctiveness feature weight, exactly mirroring human illusory correlation in Hamilton's Group B.",
+    "Hint 2: Outgroup homogeneity occurs when individual variation in an outgroup is ignored in favor of a broad categorical label."
+  ]
+}

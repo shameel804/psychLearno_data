@@ -1,0 +1,105 @@
+{
+  "id": "l4",
+  "chapterId": "ch_7",
+  "title": "Algorithmic Bias, Machine Learning & Digital Discrimination",
+  "description": "Investigate how automated systems encode human prejudice: biased training data, facial recognition disparities, and proxy variables.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Systemic & Contemporary Bias",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "The Myth of Objective Technology \ud83d\udcbb",
+      "content": "# When Math Discriminates\n\nAs artificial intelligence and machine learning algorithms increasingly govern our world\u2014determining who gets a bank loan, who is interviewed for a job, who receives medical care, and who is granted criminal bail\u2014many assume these algorithms are objective and immune to human bias.\n\nComputer science and psychological research reveal a startling reality: **Algorithms do not eliminate bias; they automate, amplify, and scale human bias at machine speed!**\n\n### The Core Computational Dilemma:\nMachine learning models learn by identifying patterns in **historical training data**. If the historical data reflects past human prejudice, systemic inequality, or exclusionary hiring, the algorithm will mathematically treat those historical patterns as ground truth!"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: How Algorithmic Bias Forms \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "Why do advanced machine learning algorithms frequently reproduce racial and gender discrimination in hiring and credit scoring?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Algorithms are trained on historical data that already contains human prejudice and structural inequalities, learning past bias as optimal patterns",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Computer microchips harbor unconscious evolutionary fear of predators",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Software code is legally required to discriminate against low-income users",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Algorithms are only written by high-RWA authoritarian programmers",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Machine learning algorithms trained on historical human decisions ingest the historical prejudices present in the training set and codify them into predictive rules.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Joy Buolamwini & 'Gender Shades' (2018) \ud83d\udd2c",
+      "content": "# Facial Recognition Disparities Across Demographics\n\nIn 2018, computer scientist **Joy Buolamwini** (MIT Media Lab) and **Timnit Gebru** published the groundbreaking study *Gender Shades*, evaluating commercial facial recognition systems developed by major tech giants (Microsoft, IBM, Face++):\n\n| Demographic Subgroup | Classification Accuracy | Error Rate (Misclassification) |\n| :--- | :--- | :--- |\n| **Lighter-Skinned Males** | **99.2%** | **0.8%** (Virtually flawless) |\n| **Lighter-Skinned Females** | 93.0% | 7.0% |\n| **Darker-Skinned Males** | 88.0% | 12.0% |\n| **Darker-Skinned Females** | **65.3%** | **34.7% (Over 1 in 3 misclassified!)** |\n\n### The Root Cause:\nThe algorithms were trained on benchmark facial datasets that were over **75% male and over 80% lighter-skinned**! Because darker female faces were statistically rare in the training set, the neural networks failed to learn the facial geometry of darker women, creating a massive 34% error rate that led to wrongful arrests and biometric security failures."
+    },
+    {
+      "id": "s_l4_4",
+      "type": "text",
+      "title": "The Trap of Proxy Variables & COMPAS \u26a1",
+      "content": "## Removing the Protected Label Isn't Enough\n\nSoftware engineers often believe that if they simply delete 'Race' and 'Gender' from the dataset, the algorithm will be mathematically colorblind.\n\nThis fails because of **Proxy Variables**: other variables in the dataset that correlate strongly with protected identities:\n\n* **Zip Codes & Neighborhoods**: Act as a direct proxy for race due to decades of historical housing segregation.\n* **Attending Women's Colleges or Mentioning Sports**: Acts as a direct proxy for gender in resume screening (e.g., Amazon's scrapped hiring algorithm penalized resumes containing the word *'women's'*).\n\n### The COMPAS Recidivism Algorithm (ProPublica, 2016):\nJudges across the U.S. use the COMPAS risk assessment tool to determine bail and prison sentencing. A landmark journalistic investigation by ProPublica revealed that although race was not an explicit input, **the algorithm was twice as likely to falsely flag Black defendants as high-risk recidivists who never reoffended**, and **twice as likely to mistakenly label White defendants as low-risk when they went on to commit violent crimes**!"
+    },
+    {
+      "id": "s_l4_5",
+      "type": "quiz",
+      "title": "Quick Check: The Proxy Variable Trap \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "Why does simply removing demographic attributes (like race or gender) from an AI training dataset fail to prevent algorithmic discrimination?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The algorithm can easily reconstruct demographic identities through correlated proxy variables like postal code, browsing history, and extracurricular activities",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Computer cameras physically scan the user through the power outlet",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Removing variables causes the computer's CPU to overheat and shut down",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Data scientists intentionally re-type demographic labels into the source code at night",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because modern datasets contain thousands of correlated features (proxies), algorithms effortlessly infer race and gender from zip codes, school names, and linguistic habits.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_6",
+      "type": "tip",
+      "title": "Psychology Pro Tip: Algorithmic Audits & Disparate Impact Testing \ud83d\ude80",
+      "content": "## Algorithmic Governance\n\nNever deploy an AI evaluation system without rigorous **Disparate Impact Auditing**:\n\nCalculate the **Four-Fifths (80%) Rule**: if the selection rate for a protected demographic group is less than 80% of the rate for the highest-performing group, the algorithm is legally and empirically suspect! Auditing algorithmic outputs for parity is the only way to detect covert proxy bias."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "l3",
+  "chapterId": "ch_2",
+  "title": "Illusory Correlations & Distinctiveness Biases",
+  "description": "Examine Hamilton & Gifford's classic 1976 paradigm, joint cognitive distinctiveness, and how statistical illusions generate group stereotypes.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Cognitive Architecture",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Illusory Correlation: Finding Patterns in the Void \ud83d\udd0d",
+      "content": "# Statistical Illusions in Human Judgment\n\nHow do negative stereotypes develop against minority groups even when their actual rate of negative behavior is no higher than the majority's?\n\nIn 1976, psychologists **David Hamilton and Robert Gifford** published a landmark study demonstrating that the brain creates **Illusory Correlations** through pure cognitive arithmetic, entirely independent of prior prejudice or malice.\n\n### Definition of Illusory Correlation:\nAn illusory correlation is the perception of a statistical relationship between two variables (e.g., group membership and a specific behavior) when no real relationship exists, or the perception of a relationship as much stronger than it actually is."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Quick Check: Defining Illusory Correlation \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "What is an illusory correlation in social psychology?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "A proven statistical law that operates across all sociodemographic variables",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The psychological perception of a relationship between two distinctive variables when no actual correlation exists",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "A mathematical error caused by software malfunction",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The deliberate manipulation of survey respondents by an experimenter",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "An illusory correlation is the cognitive tendency to perceive an association between two salient or infrequent events where none statistically exists.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Hamilton & Gifford's Classic 1976 Experiment \ud83d\udd2c",
+      "content": "## Group A vs. Group B: The Mathematical Proof\n\nHamilton and Gifford showed participants a series of 39 slides, each describing an individual from either 'Group A' (the majority) or 'Group B' (the numerical minority) performing either a desirable (positive) or undesirable (negative) action:\n\n| Group Category | Total Actions | Desirable Behaviors (+) | Undesirable Behaviors (-) | Actual Statistical Ratio (+ to -) |\n| :--- | :--- | :--- | :--- | :--- |\n| **Group A (Majority)** | 26 statements | 18 positive (69.2%) | 8 negative (30.8%) | **2.25 to 1** |\n| **Group B (Minority)** | 13 statements | 9 positive (69.2%) | 4 negative (30.8%) | **2.25 to 1** |\n\n### The Critical Mathematical Fact:\nThe objective ratio of positive to negative behaviors was **exactly identical** (roughly 9:4 or 69% positive) for both groups! Group B members were no more likely to behave badly than Group A members.\n\n### The Shocking Participant Perception:\nDespite the identical statistical ratios, participants consistently rated Group B far more negatively! When asked to estimate frequencies, participants grossly **overestimated the number of undesirable acts committed by Group B**."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "text",
+      "title": "The Mechanism: Joint Distinctiveness \u26a1",
+      "content": "## Why Did the Illusion Occur?\n\nThe psychological engine driving this distortion is **Joint Cognitive Distinctiveness**:\n\n1. **Infrequent Group**: Group B was seen only half as often as Group A, making any encounter with Group B cognitively salient and distinctive.\n2. **Infrequent Behavior**: Undesirable behavior occurred only about 30% of the time, making negative actions distinctive and attention-grabbing.\n3. **The Distinctiveness Collision**: When a member of **Group B** (rare) committed an **undesirable act** (rare), the co-occurrence of two rare events created a mental 'flashbulb' of salience!\n\nThis double-distinctiveness caused the event to be encoded more deeply in episodic memory, retrieved with greater cognitive ease (**the Availability Heuristic**), and subsequently inflated in statistical recall.\n\n### Real-World Media Implication:\nMinority communities are, by demographic definition, encountered less frequently by the majority. When sensationalist news broadcasts disproportionately spotlight violent crime (rare behavior) involving a minority individual (rare demographic in mainstream media), viewers' brains automatically forge an illusory correlation linking that minority group with criminality!"
+    },
+    {
+      "id": "s_l3_5",
+      "type": "quiz",
+      "title": "Quick Check: Joint Distinctiveness \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "In Hamilton and Gifford's (1976) paradigm, why did participants falsely remember Group B as committing a disproportionate number of bad deeds?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Group B committed twice as many negative actions as Group A in reality",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The combination of a minority group member (infrequent) and an undesirable act (infrequent) was jointly distinctive and hyper-memorable",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Participants had strong pre-existing hatred for the letter 'B'",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The experimenters explicitly instructed participants to rate Group B poorly",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Joint distinctiveness: because both Group B and negative actions were numerically rare, their co-occurrence commanded heightened attention and biased memory retrieval.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_6",
+      "type": "tip",
+      "title": "Psychology Pro Tip: Countering Illusory Correlations \ud83d\ude80",
+      "content": "## Media Literacy & Editorial Safeguards\n\nWhen consuming or reporting news, be vigilant for distinctiveness bias:\n\nNotice whether headlines highlight an individual's minority identity when reporting crimes (e.g., 'Foreign National Arrested in Shoplifting Case') while omitting identity when reporting on majority offenders ('Local Man Arrested'). Asymmetrical reporting feeds the human brain's natural vulnerability to illusory correlation!"
+    }
+  ]
+}

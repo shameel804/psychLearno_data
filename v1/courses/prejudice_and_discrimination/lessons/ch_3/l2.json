@@ -1,0 +1,105 @@
+{
+  "id": "l2",
+  "chapterId": "ch_3",
+  "title": "The Implicit Association Test (IAT): Mechanics, Debates & Validity",
+  "description": "Deconstruct Greenwald's IAT reaction-time paradigm, compatible vs. incompatible blocks, the D-score, and scientific validity debates.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Implicit Bias & Automaticity",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "The Birth of the IAT \u23f1\ufe0f",
+      "content": "# Anthony Greenwald, Mahzarin Banaji & Brian Nosek (1998)\n\nIn 1998, social psychologists introduced the **Implicit Association Test (IAT)**, an instrument that became one of the most widely administered psychological tools in history, taken by tens of millions of people online.\n\n### The Core Underlying Hypothesis:\nIf two mental concepts are strongly connected in associative neural networks (e.g., *'Bird'* and *'Fly'*), categorizing them using the same computer key will be rapid and effortless. Conversely, if two concepts clash or share no pre-existing associative link (e.g., *'Bird'* and *'Underwater'*), sorting them using the same response key will cause cognitive friction, resulting in a measurable **reaction time delay (latency)**."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: IAT Latency Logic \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "On the Implicit Association Test, what does a faster response time during a 'Compatible' block compared to an 'Incompatible' block indicate?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The participant possesses superior motor coordination in their right hand",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The paired concepts share stronger, more easily accessible associative connections in the participant's memory",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The computer monitor has an uneven refresh rate",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The participant is deliberately trying to fail the experiment",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Faster reaction times indicate associative ease: concepts that are mentally linked are sorted together quickly with minimal cognitive friction.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "IAT Experimental Architecture \ud83d\udd2c",
+      "content": "## The 7-Block Structure\n\nA standard Race-Evaluative IAT pairs White vs. Black faces with Good vs. Bad words across sequential sorting tasks:\n\n| Block | Task Type | Left Key ('E') Assignment | Right Key ('I') Assignment | Purpose |\n| :--- | :--- | :--- | :--- | :--- |\n| **1** | Practice | Target Category A (e.g., White faces) | Target Category B (e.g., Black faces) | Train target face discrimination |\n| **2** | Practice | Evaluative Valence (e.g., 'Good' words) | Evaluative Valence (e.g., 'Bad' words) | Train word valence discrimination |\n| **3 & 4** | **Test (Compatible)** | **White faces + Good words** | **Black faces + Bad words** | Measure reaction latency when culturally aligned |\n| **5** | Practice | Target Category B (Black faces - reversed) | Target Category A (White faces - reversed) | Retrain motor finger mapping |\n| **6 & 7** | **Test (Incompatible)** | **Black faces + Good words** | **White faces + Bad words** | Measure reaction latency when culturally conflicting |\n\n### The Metric: The D-Score:\nThe algorithm subtracts mean response latency in the compatible blocks from the incompatible blocks, dividing by the pooled standard deviation to produce the **D-score**."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "text",
+      "title": "Scientific Debates & Methodological Critiques \u26a1",
+      "content": "## What Does the IAT Actually Measure?\n\nDespite its global popularity, the IAT has sparked fierce scientific debates among psychometricians (e.g., Blanton & Jaccard, 2006; Oswald et al., 2013):\n\n### 1. Modest Test-Retest Reliability:\nA person who takes the IAT on Monday may score as having 'Strong Automatic Bias' and on Thursday score as 'Slight Bias' (test-retest reliability ranges from r = 0.40 to 0.55, far lower than standard personality or IQ tests).\n\n### 2. Cultural Knowledge vs. Personal Prejudice:\nDoes a high D-score reflect your personal inner prejudice, or does it merely capture your awareness of ambient cultural stereotypes? A person who grew up watching 10,000 Hollywood movies can have strong associations without endorsing them.\n\n### 3. Weak Prediction of Individual Behavior:\nMeta-analyses show that an individual's IAT score is a **weak predictor** of whether that specific individual will discriminate in a single specific hiring decision (correlation r ~ 0.14 to 0.20).\n\n### The Consensus:\nThe IAT is a valuable metric for examining **aggregate group-level phenomena and cultural exposure**, but it cannot and should not be used as an individual 'diagnostic test' for personal racism in hiring or judicial fitness."
+    },
+    {
+      "id": "s_l2_5",
+      "type": "quiz",
+      "title": "Quick Check: Psychometric Limits of the IAT \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "Why do psychometricians strongly caution against using individual IAT scores to make high-stakes employment decisions (e.g., deciding whether to hire a police officer or judge)?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The IAT has moderate test-retest reliability and is only a weak predictor of specific individual real-world discriminatory actions",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Computers are legally forbidden in corporate human resource offices",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The test measures musical rhythm instead of psychological attitudes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "100% of participants receive identical scores on the test",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because of modest test-retest reliability and low statistical power for predicting specific individual acts, the IAT is inappropriate as an individual diagnostic tool.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_6",
+      "type": "tip",
+      "title": "Psychology Pro Tip: Systems Over Mind-Reading \ud83d\ude80",
+      "content": "## Structural Fixes Beat Bias Tests\n\nRather than trying to 'fix' employees' subconscious IAT scores with mandatory one-hour workshops, successful organizations redesign **systems**:\n\nBlind resumes (removing names, photos, and addresses) prevent implicit associations from ever being triggered in the first place! When you fix the system, you render implicit bias powerless."
+    }
+  ]
+}

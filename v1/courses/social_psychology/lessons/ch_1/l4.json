@@ -1,0 +1,105 @@
+{
+  "id": "l4",
+  "chapterId": "ch_1",
+  "title": "Ethics, Deception & Institutional Review Boards",
+  "description": "Examine the ethics of deception, demand characteristics, the Belmont Report, and the vital role of thorough debriefing.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Foundations & Methods",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "The Methodological Dilemma of Deception ⚖️",
+      "content": "# Why Do Social Psychologists Use Cover Stories?\n\nIf you tell participants, *'We are measuring your tendency to conform to peer pressure,'* what will they do? They will naturally resist conformity to appear independent, or alter their behavior to appease the researcher!\n\nThis highlights two major research threats:\n* **Demand Characteristics**: Subtle cues in an experimental design that convey to participants what behavior is expected of them, altering natural performance.\n* **Social Desirability Bias**: The urge of subjects to portray themselves in the most favorable, virtuous light.\n\nTo bypass these artifacts and achieve genuine psychological realism, social psychologists frequently employ **deception** through a **cover story**—a false or incomplete description of the study's real purpose that keeps the participant engaged without revealing the true hypothesis."
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Demand Characteristics 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "Why do social psychology experiments often utilize confederates (trained actors posing as fellow participants) and cover stories?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "To prevent demand characteristics and induce spontaneous, authentic psychological reactions",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "To reduce the financial cost of running university laboratories",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "To avoid having to obtain university ethical approval",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Because computer surveys were banned by psychological associations",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Deception and confederates help create high psychological realism and prevent participants from figuring out the hypothesis, which would trigger demand characteristics or self-conscious impression management.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Ethical Guardrails: The Belmont Report & IRBs 🏛️",
+      "content": "## Institutional Protections for Human Subjects\n\nHistorically, controversial studies such as Stanley Milgram's obedience experiments (1963) and Philip Zimbardo's Stanford Prison Experiment (1971) prompted fierce debates over human subject welfare.\n\nToday, research institutions require all studies to be reviewed and approved by an **Institutional Review Board (IRB)**, guided by the foundational 1979 **Belmont Report**:\n\n| Belmont Principle | Core Requirement | Practical Implementation |\n| :--- | :--- | :--- |\n| **Respect for Persons** | Individuals must be treated as autonomous agents entitled to protection | Comprehensive **Informed Consent**; freedom to withdraw at any time without penalty |\n| **Beneficence** | Do no harm; maximize possible benefits and minimize potential harms | Thorough risk-benefit analysis; confidentiality protections |\n| **Justice** | Fair distribution of the burdens and benefits of research | Equal selection of subjects; vulnerable populations cannot be exploited |"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Quick Check: The Belmont Report 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "Which principle of the Belmont Report requires researchers to secure voluntary informed consent and respect a subject's autonomy to exit an experiment at any time?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Justice",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Respect for Persons",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Beneficence",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Operational Parity",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Respect for Persons affirms individual autonomy and mandates voluntary, uncoerced informed consent with clear rights to withdraw.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "text",
+      "title": "The Science of Debriefing: Dehoaxing & Desensitizing 🛡️",
+      "content": "## Rebuilding Trust and Restoring Well-Being\n\nWhenever deception or psychological stress is introduced, post-experimental **debriefing** is legally and ethically mandatory.\n\nA comprehensive debriefing process contains two vital components:\n\n1. **Dehoaxing**: Fully disclosing the true nature of the experiment, explaining the cover story, and demonstrating why deception was scientifically necessary to investigate the phenomenon.\n2. **Desensitizing**: The psychological process of alleviating any stress, anxiety, embarrassment, or diminished self-esteem the participant experienced as a result of the study.\n\n### The Goal of Debriefing:\nParticipants should leave the laboratory feeling as good as, or better than, when they entered, with a heightened educational appreciation for scientific inquiry."
+    },
+    {
+      "id": "s_l4_6",
+      "type": "tip",
+      "title": "Psychology Pro Tip: The Funneled Debriefing Technique 🚀",
+      "content": "## Detecting Suspicion Without Biasing the Data\n\nMethodologists use a **funneled debriefing** protocol, gradually asking increasingly specific questions to see if the participant guessed the cover story:\n\n1. *'What do you think the study was about?'*\n2. *'Did anything in the experiment seem unusual or suspicious?'*\n3. *'Did you feel that any task was connected to another task?'*\n4. *'At any point, did you think our instructions had a different purpose?'*\n\nIf a participant accurately identified the deception before completing the dependent measure, their data can be analyzed separately or excluded from final statistical modeling."
+    }
+  ]
+}

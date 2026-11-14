@@ -1,0 +1,105 @@
+{
+  "id": "l3",
+  "chapterId": "ch_7",
+  "title": "Institutional & Systemic Discrimination: Structural Inequity",
+  "description": "Analyze systemic discrimination without individual malice: redlining, sentencing disparities, and Bertrand & Mullainathan's audit studies.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Systemic & Contemporary Bias",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Beyond Individual Hearts and Minds \ud83c\udfe2",
+      "content": "# When Systems Discriminate Autonomously\n\nMost people imagine discrimination as a prejudiced individual actively mistreating someone: a bigoted landlord refusing a tenant, or an angry boss hurling slurs. But social scientists emphasize that the most pervasive inequalities are **Institutional and Systemic**.\n\n### Institutional Discrimination Defined:\nInstitutional discrimination refers to the established laws, customs, practices, and institutional procedures that systematically produce differential, disadvantageous outcomes for marginalized groups, **even if the individuals running the institutions harbor zero conscious racial prejudice or malice**."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Quick Check: Institutional Discrimination \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "What is the defining feature of Institutional Discrimination?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It is embedded in institutional policies, historical precedents, and systemic structures that produce unequal outcomes without requiring individual conscious prejudice",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It requires every employee in the organization to pass an implicit bias test",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It occurs only in government post offices",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It is completely eliminated as soon as people learn to read",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Institutional discrimination operates structurally through rules, legacy policies, and systemic criteria that perpetuate disparate impacts independent of personal intent.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Historical & Contemporary Systemic Case Studies \ud83d\udd2c",
+      "content": "## Structural Mechanisms of Inequality\n\n| Domain | Historical / Structural Mechanism | How the Mechanism Functions | Compounding Intergenerational Consequence |\n| :--- | :--- | :--- | :--- |\n| **Housing & Wealth** | **Redlining (HOLC 1930s)** | Government and private banks drew red lines on maps around minority neighborhoods, denying mortgages and insurance | Blocked Black families from building home equity for 50 years; today, White median family wealth is roughly 6\u20138 times higher than Black family wealth |\n| **Criminal Justice** | **Mandatory Minimums & Crack vs. Powder Cocaine** | Federal 100:1 sentencing disparity (5g of crack = 5 yrs; 500g of powder cocaine = 5 yrs) | Disproportionate mass incarceration of urban minority youth; loss of voting rights and parental presence |\n| **Higher Education** | **Legacy Admissions** | Preferential admissions points granted to children of alumni | Mechanically reproduces historical wealth and white privilege at elite universities with zero individual racist intent |\n\n### The Compounding Effect:\nBecause wealth, housing zip codes, property tax-funded schools, and social networks are interconnected, historical discrimination continues to compound mathematically into the present!"
+    },
+    {
+      "id": "s_l3_4",
+      "type": "text",
+      "title": "The Landmark Resume Audit: Bertrand & Mullainathan (2004) \u26a1",
+      "content": "# 'Are Emily and Greg More Employable Than Lakisha and Jamal?'\n\nIn 2004, economists **Marianne Bertrand and Sendhil Mullainathan** conducted a monumental field experiment that provided undeniable empirical proof of systemic hiring discrimination in modern labor markets.\n\n### The Experimental Methodology:\n* Researchers submitted **nearly 5,000 identical fictitious resumes** in response to 1,300 real help-wanted advertisements in Boston and Chicago newspapers.\n* Resumes were matched identically on educational credentials, employment history, honors, and computer skills.\n* The only variable manipulated was the name at the top: half were randomly assigned stereotypical White-sounding names (e.g., *Emily Walsh, Greg Baker*), and half were assigned stereotypical Black-sounding names (e.g., *Lakisha Washington, Jamal Jones*).\n\n### The Devastating Findings:\n1. **The Callback Gap**: Resumes with White names received **50% more interview callbacks** than identical resumes with Black names (1 callback per 10 resumes for White names vs. 1 callback per 15 for Black names).\n2. **The High-Quality Resume Paradox**: When researchers improved the resume quality (adding credentials, prestigious awards, internships), the callback rate for White applicants shot up by **30%**, but the callback rate for Black applicants barely budged!\n\nA prestigious resume rewarded White candidates, but provided virtually zero benefit to Black candidates."
+    },
+    {
+      "id": "s_l3_5",
+      "type": "quiz",
+      "title": "Quick Check: Resume Audit Studies \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "In Bertrand and Mullainathan's (2004) classic resume audit study, what was the primary outcome when resumes were identical except for candidate names?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Resumes with stereotypically White names received 50% more interview callbacks than identical resumes with stereotypically Black names",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Black candidates received higher salary offers across all industries",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Employers called 100% of all submitted applicants for phone screens",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Employers refused to hire anyone under the age of 40",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Bertrand and Mullainathan proved that identical credentials yield 50% fewer callbacks when the applicant's name signals Black racial identity.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_6",
+      "type": "tip",
+      "title": "Psychology Pro Tip: Anonymized Review Pipelines \ud83d\ude80",
+      "content": "## Disrupting Systemic Filters\n\nAudit studies prove that human recruiters unconsciously filter resumes based on demographic signifiers. To eliminate this structural barrier:\n\nImplement **anonymized application pipelines**: software platforms should automatically scrub applicant names, physical home addresses, graduation years, and college names before human reviewers ever see the application. Focus evaluation exclusively on work samples, skills assessments, and anonymized problem-solving challenges!"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "l2",
+  "chapterId": "ch_8",
+  "title": "Altruism & Evolutionary Motives: Empathy vs. Egoism",
+  "description": "Master Hamilton's kin selection, Trivers's reciprocal altruism, Batson's empathy-altruism hypothesis, and Cialdini's negative-state relief.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Prosociality, Aggression & Attraction",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "The Evolutionary Puzzle of Altruism 🧬",
+      "content": "# Why Risk Your Life for Another?\n\nIn classical Darwinian natural selection, organisms compete for individual reproductive survival. If self-sacrificing behavior leads to an organism's death, why didn't evolution weed out altruism millions of years ago?\n\nEvolutionary social psychologists resolved this dilemma through two foundational genetic mechanisms:\n\n### 1. Kin Selection & Inclusive Fitness (W.D. Hamilton, 1964)\nNatural selection operates at the level of the **gene**, not the individual body. By helping genetic relatives survive and reproduce, an organism ensures the survival of its shared genetic lineage.\n* **Hamilton's Rule**: Altruistic genes spread when **rB > C** (where **r** is the genetic relatedness coefficient, **B** is the reproductive benefit to the recipient, and **C** is the reproductive cost to the altruist).\n* We share 50% of our genes with siblings and children, 25% with nieces/nephews, and 12.5% with first cousins. Cross-cultural research proves that in life-or-death emergencies (e.g., house fires), people overwhelmingly save biological relatives first!\n\n### 2. Reciprocal Altruism (Robert Trivers, 1971)\nHumans also help unrelated strangers. Trivers posited that helping non-relatives evolved because of the expectation that **the favor will be returned in the future** (*'You share food when I am starving today; I will share food when you are starving next month'*)."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Kin Selection 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "According to Hamilton's Rule (rB > C), an individual is evolutionarily most likely to risk their life in a burning building to rescue which of the following individuals?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Their biological sister (r = 0.50)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Their first cousin (r = 0.125)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "An unfamiliar neighbor with no biological kinship (r = 0.0)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Their second cousin once removed (r = 0.031)",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Kin selection posits that altruism scales with genetic relatedness (r): full siblings share 50% of genes, yielding the highest inclusive fitness payoff under Hamilton's Rule.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "The Empathy-Altruism Hypothesis (Batson, 1981) ❤️",
+      "content": "## Does Pure, Selfless Altruism Truly Exist?\n\nAre all human good deeds secretly selfish? Social psychologist **C. Daniel Batson** argued **NO**: true, selfless altruism exists when motivated by **empathic concern**.\n\n### The 'Elaine' Shock Experiment (Batson et al., 1981):\nParticipants watched a confederate named 'Elaine' receive painful, traumatic electric shocks while struggling to recall digit sequences:\n\n* **Empathy Manipulation**: Participants were led to feel either **High Empathy** (told Elaine had similar values and personality) or **Low Empathy** (told she was very different).\n* **Ease of Escape Manipulation**: In the **Easy Escape** condition, participants were told they could leave after watching two trials. In the **Difficult Escape** condition, they had to sit and watch all 10 agonizing shock trials.\n* Participants were then asked if they would volunteer to take Elaine's place and receive the painful shocks themselves!\n\n### The Critical Result:\n* When empathy was **Low**, people in the Easy Escape condition immediately fled the room (**only 18% helped**).\n* But when empathy was **High**, **over 80% volunteered to take the shocks**, even when they could have effortlessly walked away and never seen Elaine again! Batson concluded that empathy motivates pure, non-egoistic altruism."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Quick Check: Batson's Elaine Paradigm 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "In Batson's Elaine experiment, what proved that high empathy motivated selfless altruism rather than the selfish desire to escape uncomfortable visual distress?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "High-empathy participants volunteered to take the painful shocks even when they were given the opportunity to easily leave the building and escape the scene",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Participants demanded to be paid $500 for taking the shocks",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "All participants refused to help under all conditions",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Participants threw the shock generator out the window",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "If helping were solely about relieving one's own discomfort, people in the Easy Escape condition would simply walk away. High-empathy individuals chose to suffer shocks instead of leaving.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "text",
+      "title": "The Negative-State Relief Model (Cialdini, 1987) ⚖️",
+      "content": "## The Egoistic Counterpoint\n\nRobert Cialdini countered Batson with the **Negative-State Relief Model**:\n\n> *Witnessing another human being suffer triggers an aversive, unpleasant internal mood (personal distress, sadness, guilt) in the observer. People help others not out of pure altruism, but as an egoistic strategy to alleviate their own negative emotional state!*\n\n### The Mood Repair Experiment:\nCialdini demonstrated that if you induce sadness in participants by having them witness suffering, but then **repair their mood** with an unexpected financial gift, a funny comedy film, or praise *before* they are asked to help, **their helping behavior plummets back to baseline!**\n\nIf mood is already repaired, there is no personal distress left to soothe, eliminating the selfish incentive to help."
+    },
+    {
+      "id": "s_l2_6",
+      "type": "tip",
+      "title": "Psychology Pro Tip: Mobilizing Charitable Giving 🎁",
+      "content": "## Leveraging Identifiable Victims\n\nResearch on prosociality shows that people donate vastly more money to save a **single, named individual child** with a photograph and story (**the Identifiable Victim Effect**) than to relieve a famine affecting 10,000,000 abstract statistical victims.\n\n* **Large Statistics Trigger Psychic Numbing**: Numbers activate cold System 2 calculation, inducing feelings of helplessness (*'What can my $10 do for 10 million people?'*).\n* **Single Victims Trigger Vivid Empathy**: A single face activates immediate emotional empathy and maternal/paternal protective circuits."
+    }
+  ]
+}

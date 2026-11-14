@@ -1,0 +1,105 @@
+{
+  "id": "l2",
+  "chapterId": "ch_2",
+  "title": "Cognitive Heuristics & Judgment Biases",
+  "description": "Analyze the availability heuristic, representativeness and base-rate neglect, anchoring effects, and counterfactual thinking.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Social Cognition",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Mental Shortcuts: Cognitive Heuristics 🧭",
+      "content": "# The Efficiency-Accuracy Tradeoff\n\nWhen making fast social decisions, we rarely gather exhaustive statistical data. Instead, we use **heuristics**—mental shortcuts or rules of thumb that provide fast, efficient judgments with acceptable accuracy, but produce systematic errors and cognitive biases.\n\nPioneered by **Amos Tversky** and **Daniel Kahneman**, heuristic research uncovered three foundational shortcuts:\n\n### 1. The Availability Heuristic\nWe judge the frequency, probability, or likelihood of an event based on how easily concrete instances come to mind in memory.\n\n* **Classic Demonstration**: People estimate deaths from dramatic plane crashes, shark attacks, or terrorist events as far more frequent than deaths from diabetes or asthma, because spectacular accidents receive intense news coverage and are effortlessly retrieved from memory."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Availability Heuristic 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "After watching a graphic documentary on serial killers, an individual refuses to walk to their neighborhood mailbox at dusk, convinced that violent crime has spiked across their peaceful suburban town. What heuristic explains this exaggerated risk perception?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The availability heuristic, because vivid media images made crime examples immediately retrievable from memory",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The representativeness heuristic based on demographic base rates",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Social comparison theory",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Downward counterfactual reasoning",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The availability heuristic leads people to overestimate the frequency of vivid or sensational events because ease of recall is mistaken for statistical probability.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Representativeness & Base-Rate Neglect 🎯",
+      "content": "## Judging by Prototype Rather Than Probability\n\nThe **Representativeness Heuristic** occurs when people classify something based on how similar it is to a typical prototype, while ignoring actual mathematical probabilities (**base-rate neglect**).\n\n### The Linda Problem (Tversky & Kahneman, 1983):\nParticipants read:\n> *'Linda is 31 years old, single, outspoken, and very bright. She majored in philosophy. As a student, she was deeply concerned with issues of discrimination and social justice, and participated in anti-nuclear demonstrations.'*\n\nWhen asked which is more probable:\n1. *Linda is a bank teller.*\n2. *Linda is a bank teller and active in the feminist movement.*\n\nOver 85% of participants chose Option 2! This violates the basic law of probability (the **conjunction fallacy**): a subcategory (A + B) can never be more probable than the general category (A alone). Because the description resembled their prototype of a feminist, participants abandoned logic."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Quick Check: Base-Rate Neglect 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_2",
+        "type": "multiple_choice",
+        "question": "A traveler meets a quiet, bespectacled passenger reading classic Latin literature on a train and assumes he must be an Ivy League classics professor rather than a truck driver, despite truck drivers outnumbering classics professors 10,000 to 1. What error does this reflect?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Representativeness heuristic causing neglect of population base rates",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The foot-in-the-door technique",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The halo effect in physical attraction",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Informational conformity",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The traveler relied on the passenger's resemblance to the prototype of a scholar, ignoring the overwhelming base rate of truck drivers in the general population.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "text",
+      "title": "Anchoring & Framing Effects ⚓",
+      "content": "## How Initial Values & Context Shape Judgments\n\n### Anchoring and Adjustment Heuristic\nWhen estimating an unknown quantity, people start with an initial reference value (**the anchor**) and make insufficient adjustments away from it.\n\n* **Experimental Evidence**: When asked, *'Did Mahatma Gandhi die before or after age 140?'*, people gave an average death age of 67. When asked, *'Did Gandhi die before or after age 9?'*, people estimated 50! Even absurd, impossible anchors pull final estimates toward themselves.\n\n### Framing Effects\nThe way information is presented dramatically impacts decisions:\n* **Gain Framing**: Emphasizing benefits (e.g., *'This medical surgery has a 90% survival rate'* encourages patients to accept it).\n* **Loss Framing**: Emphasizing hazards (e.g., *'This surgery has a 10% mortality rate'* causes patients to reject the exact same procedure!)."
+    },
+    {
+      "id": "s_l2_6",
+      "type": "tip",
+      "title": "Psychology Pro Tip: Counterfactual Thinking 🥉",
+      "content": "## 'What Might Have Been'\n\n**Counterfactual Thinking** involves mentally simulating alternative outcomes: *'If only I had studied 10 more minutes...'* or *'At least I didn't break my arm.'*\n\n### The Olympic Medalists Study (Medvec, Madey, & Gilovich, 1995):\nResearchers analyzed video footage and facial expressions of Olympic medalists on the victory podium:\n* **Silver Medalists** frequently looked disappointed or distressed. Their counterfactual was **Upward** (*'I was 0.02 seconds away from Gold!'*).\n* **Bronze Medalists** appeared ecstatic and joyful. Their counterfactual was **Downward** (*'I was 0.02 seconds away from 4th place and winning nothing!'*).\n\n**Application**: Cultivate downward counterfactuals to foster gratitude and resilience in high-stakes environments."
+    }
+  ]
+}

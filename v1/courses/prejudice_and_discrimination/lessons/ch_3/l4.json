@@ -1,0 +1,105 @@
+{
+  "id": "l4",
+  "chapterId": "ch_3",
+  "title": "Neurobiology of Intergroup Bias & The Shooter Bias Paradigm",
+  "description": "Investigate amygdala threat responses, ACC/dlPFC conflict monitoring, and Correll's classic police simulation tasks.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Implicit Bias & Automaticity",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "The Neural Circuitry of Social Perception \ud83e\udde0",
+      "content": "# What Happens in the Brain During Intergroup Encounters?\n\nFunctional Magnetic Resonance Imaging (fMRI) and event-related potential (ERP) studies have illuminated the neural circuitry engaged during social categorization and bias:\n\n* **The Amygdala**: Located deep within the temporal lobe, the amygdala rapidly detects emotional significance, novelty, and potential environmental threat. Early fMRI studies (e.g., Hart et al., 2000; Phelps et al., 2000) revealed elevated bilateral amygdala blood-oxygenation (BOLD) responses when White participants viewed unfamiliar Black male faces, with the intensity of amygdala activation correlating with their IAT bias scores.\n* **Fusiform Face Area (FFA)**: Specialized in fine-grained configural facial processing. FFA shows reduced activation when viewing out-group faces compared to in-group faces, mirroring out-group homogeneity at the neural level."
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Neural Correlates \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "In cognitive neuroscience studies of social perception, what brain structure exhibits heightened initial activation in response to unfamiliar out-group faces in individuals with high implicit bias?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The Amygdala",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The Hippocampus exclusively",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The Occipital Pole",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The Primary Auditory Cortex",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The amygdala, which detects potential threat and salience, exhibits rapid initial activation when processing unfamiliar out-group faces.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "The Neural Control Network: ACC & dlPFC \ud83d\udd2c",
+      "content": "## How the Frontal Cortex Overrides Primitive Bias\n\nThe brain does not surrender passively to amygdala arousal. Neuroscience shows that the human brain contains a powerful supervisory control circuit:\n\n| Neural Structure | Functional Psychological Role | Temporal Window | Cognitive Mechanism |\n| :--- | :--- | :--- | :--- |\n| **Anterior Cingulate Cortex (ACC)** | Conflict Detector | ~200 milliseconds | Monitors mental friction between an automatic biased impulse and conscious egalitarian goals |\n| **Dorsolateral Prefrontal Cortex (dlPFC)** | Executive Inhibitor | ~400\u2013600 milliseconds | Deploys top-down cognitive control to dampen amygdala arousal and steer behavior toward fair actions |\n| **Ventromedial Prefrontal Cortex (vmPFC)** | Empathy & Mentalizing | Variable | Active when perceiving individuals as fully human; suppressed during extreme dehumanization |\n\n### The Neural Ballet:\nWhen an egalitarian person sees an out-group cue, their amygdala may fire for a split-second, but their **ACC immediately detects the conflict**, signaling the **dlPFC to suppress the amygdala response** and enforce conscious values!"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "text",
+      "title": "The Shooter Bias Paradigm (Correll et al., 2002) \u26a1",
+      "content": "# Split-Second Life-or-Death Decisions\n\nIn 2002, social psychologist **Joshua Correll** and his colleagues designed a video simulation to study how implicit racial stereotypes distort high-stakes tactical decisions: **The Police Officer's Dilemma (Shooter Bias)**.\n\n### The Experimental Paradigm:\nParticipants see images of young Black and White men appearing in various realistic urban settings (e.g., alleys, parks, train stations). Each target is holding either:\n* A **Lethal Weapon** (gun)\n* A **Harmless Neutral Object** (cellphone, wallet, soda can)\n\nParticipants must press a 'Shoot' button if the target has a gun or a 'Don't Shoot' button if they hold a neutral object, all within an unforgiving 600\u2013850 millisecond window.\n\n### The Robust Empirical Findings:\n1. **Reaction Time Asymmetry**: Participants were significantly faster to correctly shoot an armed Black target than an armed White target, and faster to correctly spare an unarmed White target than an unarmed Black target.\n2. **Error Rate Asymmetry**: When forced to make split-second decisions under strict time limits, participants were **significantly more likely to mistakenly 'shoot' an unarmed Black target** holding a cellphone, and **mistakenly 'not shoot' an armed White target** holding a revolver!\n\nCrucially, this shooter bias was exhibited by both White and Black participants and correlated with cultural stereotype awareness rather than personal explicit racial hostility."
+    },
+    {
+      "id": "s_l4_5",
+      "type": "quiz",
+      "title": "Quick Check: Shooter Bias Errors \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "In Joshua Correll's Shooter Bias video simulation tasks, what was the most frequent false-alarm error made by participants under strict time pressure?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Mistakenly shooting an unarmed Black target holding a harmless object like a phone or wallet",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Shooting every single target regardless of whether they were White or Black",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Failing to shoot any target holding a weapon",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Pressing the pause button repeatedly",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The classic shooter bias error is the false alarm: mistakenly shooting an unarmed Black target holding a harmless object due to culturally primed threat associations.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_6",
+      "type": "tip",
+      "title": "Psychology Pro Tip: Tactical Deceleration \ud83d\ude80",
+      "content": "## Training Against Shooter Bias\n\nCorrell's research on active-duty law enforcement officers revealed that **intensive virtual reality simulation training with thousands of repeated trials** eliminates the shooter bias error disparity!\n\nAdditionally, tactical police departments train **tactical deceleration**: rather than rushing around blind corners with guns drawn, officers use physical cover and distance to create time. When an officer has 3 seconds instead of 600 milliseconds, their prefrontal cortex engages, eliminating split-second stereotypic errors!"
+    }
+  ]
+}

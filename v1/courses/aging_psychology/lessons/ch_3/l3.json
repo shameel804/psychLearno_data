@@ -1,0 +1,99 @@
+{
+  "id": "l3",
+  "chapterId": "ch_3",
+  "title": "Memory Architecture: What Declines and What Endures",
+  "description": "Differentiate vulnerable episodic memory from resilient semantic and procedural systems, and dissect time-based vs. event-based prospective memory.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Memory Systems",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "The Memory Taxonomy: Vulnerable vs. Resilient 🧩",
+      "content": "# Memory Is Not a Monolith\n\nWhen older adults worry, 'My memory is fading', they are usually experiencing changes in one specific memory system while other memory stores remain completely intact. Neuropsychologists divide long-term memory into distinct functional subsystems:\n\n### 1. Episodic Memory (Vulnerable)\n* **Nature**: Memory for personally experienced events situated in a specific time and place (e.g., 'What did you eat for breakfast yesterday?' or 'Where did you park the car this morning?').\n* **Characteristics**: Requires **autonoetic (self-knowing) consciousness** and robust hippocampal-prefrontal binding.\n* **Aging Profile**: Exhibits the most pronounced, earliest normative decline across adulthood.\n\n### 2. Semantic Memory (Resilient / Spared)\n* **Nature**: Decontextualized conceptual knowledge, vocabulary, historical facts, and rules of grammar (e.g., 'Paris is the capital of France' or 'What is the function of a carburetor?').\n* **Aging Profile**: Highly preserved and often superior in older adults compared to younger cohorts!\n* **Common Glitch**: The **Tip-of-the-Tongue (TOT) phenomenon**—a retrieval access block for proper names where the semantic concept is known, but the phonological word-form cannot be retrieved.\n\n### 3. Procedural & Implicit Memory (Fully Spared)\n* **Nature**: Motor skills, learned physical habits, and non-conscious perceptual priming (e.g., riding a bicycle, swimming, playing a musical instrument, typing).\n* **Substrate**: Dependent on basal ganglia and cerebellum, which are exceptionally resilient to normal aging."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Quick Check: Episodic vs. Semantic Memory 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "An older adult remembers the detailed historical causes of the 1929 stock market crash, but struggles to recall what room she stayed in during a hotel trip last weekend. What memory pattern does this reflect?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Preserved semantic memory paired with normative age-related decline in context-rich episodic memory",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Complete retrograde amnesia with preserved working memory",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Destruction of all procedural memory circuits",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Normal episodic memory paired with impaired semantic storage",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Semantic memory (factual knowledge) remains robust into late life, whereas episodic memory (recalling specific personal events and contexts) shows normal age-related vulnerability.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Prospective Memory: Remembering to Do 📅",
+      "content": "## Remembering the Future\n\nWhile retrospective memory involves recalling past information, **prospective memory** is the ability to remember to execute an intended action at some point in the future (e.g., 'Remember to take your cardiac medication' or 'Remember to turn off the stove').\n\nGerontologists differentiate two types of prospective memory:\n\n### 1. Time-Based Prospective Memory (Age-Vulnerable)\n* **Trigger**: Performing an action at a specific time or after an elapsed interval (e.g., 'Take medication at exactly 2:00 PM' or 'Call the doctor in 45 minutes').\n* **Cognitive Demand**: Demands heavy **self-initiated monitoring** and frontal executive time-tracking. Older adults show substantial deficits because there are no external environmental cues.\n\n### 2. Event-Based Prospective Memory (Spared / Resilient)\n* **Trigger**: Performing an action when an external environmental cue appears (e.g., 'Take pills when the breakfast alarm chimes' or 'Give Sarah the letter when she walks through the door').\n* **Cognitive Demand**: The external cue automatically triggers retrieval with minimal self-initiated cognitive burden. Age differences are minimal or non-existent!\n\n| Prospective Type | Trigger Mechanism | Cognitive Load | Age Difference |\n| :--- | :--- | :--- | :--- |\n| **Time-Based** | Clock time / Elapsed duration | High self-initiated tracking | Substantial age-related decline |\n| **Event-Based** | Environmental perceptual cue | Low (automatic retrieval pop) | Spared / minimal age difference |"
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Quick Check: Prospective Memory Triggers 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "Why do older adults perform significantly better on event-based prospective memory tasks than on time-based prospective memory tasks?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Event-based tasks provide external perceptual cues that trigger automatic retrieval, bypassing the need for demanding self-initiated mental monitoring",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Older adults have lost the concept of time due to brain atrophy",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Time-based tasks only utilize procedural motor reflexes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Event-based tasks are only tested in children",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Event-based triggers rely on external environmental reminders that alleviate frontal working memory strain, whereas time-based triggers require continuous internal clock checking.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Geropsychology Scaffolding Tip: Cognitive Prosthetics 🛠️",
+      "content": "## Turning Time-Based Tasks into Event-Based Routines\n\nGeropsychologists train older adults to implement **cognitive prosthetics**—external environmental scaffolds that transform vulnerable time-based intentions into robust event-based cues:\n\n* Never rely on: 'I will remember to take my blood pressure pill at 8:00 PM.'\n* Instead: Place the pillbox directly adjacent to the evening toothbrush. The physical act of picking up the toothbrush becomes the salient environmental cue that automatically triggers medication intake!"
+    }
+  ]
+}

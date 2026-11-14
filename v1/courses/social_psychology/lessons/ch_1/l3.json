@@ -1,0 +1,105 @@
+{
+  "id": "l3",
+  "chapterId": "ch_1",
+  "title": "Research Methods: Experiments, Realism & Validity",
+  "description": "Master experimental vs. correlational designs, random assignment, mundane vs. psychological realism, and internal vs. external validity.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Foundations & Methods",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Scientific Rigor in Social Inquiry 🔬",
+      "content": "# Moving Beyond Hindsight Bias\n\nMany people think social psychology is merely 'common sense.' However, common sense is riddled with contradictory folk sayings (e.g., *'birds of a feather flock together'* versus *'opposites attract'*).\n\nFurthermore, after learning a psychological finding, people routinely exhibit the **hindsight bias** (the *'I-knew-it-all-along'* phenomenon)—believing they would have predicted the outcome effortlessly.\n\n### Core Elements of the Scientific Method:\n1. **Theoretical Construct**: The abstract psychological concept under study (e.g., 'aggression,' 'social rejection').\n2. **Operational Definition**: The specific, measurable concrete procedure used to manipulate or record that construct (e.g., measuring hot sauce administered to a partner or measuring heart rate variability).\n3. **Independent Variable (IV)**: The variable manipulated by the experimenter to test its causal effect.\n4. **Dependent Variable (DV)**: The outcome variable measured to assess the effect of the IV."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Quick Check: Operational Definitions 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "A researcher hypothesizes that exposure to violent media causes increased interpersonal hostility. To test this, she randomly assigns participants to play either a racing game or a shooter game for 20 minutes, then measures how loud an unpleasant noise blast they choose to deliver to an opponent. In this study, what is the operational definition of the dependent variable?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The genre of the video game played (racing vs. shooter)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The decibel volume of the unpleasant noise blast delivered to the opponent",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "The participant's pre-existing aggression scores",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The length of time the experimenter took to debrief the subject",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The dependent variable is the measured outcome. Its operational definition is the concrete measure used: the decibel volume of the noise blast chosen by the participant.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Correlational vs. Experimental Designs 📊",
+      "content": "## Establishing Causality vs. Association\n\nTo understand social reality, researchers choose between two primary methodological architectures:\n\n| Feature | Correlational Research | Experimental Research |\n| :--- | :--- | :--- | |\n| **Core Goal** | Measure natural association between variables | Determine cause-and-effect relationships |\n| **Manipulation** | No manipulation; passive recording | Active systematic manipulation of the IV |\n| **Key Tool** | Surveys, naturalistic observations, archival records | Laboratory or field experiments with control groups |\n| **Randomization** | Random sampling from a population | **Random assignment** to experimental conditions |\n| **Limitation** | Cannot prove causation (reverse causality, 3rd variables) | Artificial settings may reduce generalizability |\n\n### The Gold Standard: Random Assignment\nRandom assignment ensures that each participant has an equal chance of being placed in any condition. This equalizes individual differences (e.g., personality, IQ, mood) across groups before any experimental manipulation begins."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Quick Check: Causation vs. Correlation 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "A survey reveals a strong positive correlation between the number of hours spent on social media and feelings of loneliness among university undergraduates. Why can the researcher NOT claim that social media causes loneliness?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Because reverse causality (lonely people seek social media) or third variables (lack of offline social activities) might explain the correlation",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Because surveys are completely illegal in psychological science",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Because correlations only apply to physical sciences like chemistry",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Because the sample size must exceed 100,000 for causation",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Correlation does not imply causation. The relationship could be bidirectional, or driven by an unmeasured third variable such as social isolation or depressive affect.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "text",
+      "title": "Validity & The Two Types of Realism 🎯",
+      "content": "## Internal Validity vs. External Validity\n\n* **Internal Validity**: Confidence that only the independent variable caused changes in the dependent variable (ensured by tight experimental control and random assignment).\n* **External Validity**: The degree to which experimental findings generalize to other people, settings, and historical times.\n\n### Elliot Aronson's Crucial Distinction:\nIn 1968, Elliot Aronson and J. Merrill Carlsmith distinguished two forms of experimental realism:\n\n1. **Mundane Realism**: How closely the experimental setting resembles everyday physical events (e.g., setting up a mock grocery store or simulated living room).\n2. **Psychological Realism**: The extent to which the psychological processes triggered in the laboratory are genuine, engrossing, and impactful for the participant.\n\n> *A study can have low mundane realism (e.g., sitting in a cubicle delivering mild electric shocks) but extremely high psychological realism if the participant takes the social dilemma completely seriously and experiences genuine conflict!*"
+    },
+    {
+      "id": "s_l3_6",
+      "type": "exercise",
+      "title": "Methods Workshop: Designing an Experiment 🛠️",
+      "content": "## Challenge: Test the Effect of Bystander Size\n\nImagine you want to test whether being surrounded by 5 bystanders reduces the likelihood of reporting smoke billowing from an air vent compared to being alone.\n\n### Your Experimental Checklist:\n1. **Formulate the IV**: Condition 1 (Participant alone in room) vs. Condition 2 (Participant in room with 2 passive confederates).\n2. **Formulate the DV**: Time elapsed in seconds until the participant leaves the room to report the smoke.\n3. **Random Assignment**: Randomly allocate 60 participants using a random number table.\n4. **Operationalization of Smoke**: Pump non-toxic stage vapor through the air vent at a consistent rate of 2 cubic feet per minute.\n5. **Standardized Confederates**: Instruct confederates to look up, shrug, and continue filling out their surveys."
+    }
+  ]
+}

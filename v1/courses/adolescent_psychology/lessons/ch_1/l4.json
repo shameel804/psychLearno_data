@@ -1,0 +1,99 @@
+{
+  "id": "l4",
+  "chapterId": "ch_1",
+  "title": "Research Methodologies & Ethics in Adolescent Science",
+  "description": "Master developmental designs (cross-sectional, longitudinal, sequential), Ecological Momentary Assessment (EMA), and assent/consent ethics.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Contexts & Paradigms",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Developmental Research Designs in Adolescent Science \ud83d\udd2c",
+      "content": "# How We Study Developing Teenagers\n\nInvestigating change over time requires specialized research designs that can isolate true developmental maturation from cohort effects and historical trends.\n\n### Primary Research Designs:\n* **Cross-Sectional Design**: Compares different age cohorts at a single historical point in time (e.g., testing 12-year-olds, 15-year-olds, and 18-year-olds in 2026). Quick and cost-effective, but vulnerable to **cohort effects** (differences due to cultural generation rather than age).\n* **Longitudinal Design**: Tracks a single cohort repeatedly across time (e.g., following the same group of youth from age 12 to 25). Tracks true individual growth trajectories, but is expensive, vulnerable to **participant attrition** (dropout), and subject to **practice effects**.\n* **Sequential (Cross-Sequential / Accelerated Longitudinal) Design**: Combines cross-sectional and longitudinal approaches by recruiting multiple age cohorts (e.g., 10-year-olds and 14-year-olds) and tracking each longitudinally for 4 years. Uniquely disentangles age changes, cohort effects, and time-of-measurement effects!\n\n| Research Design | Data Collection Timeline | Major Advantage | Critical Vulnerability |\n| :--- | :--- | :--- | :--- |\n| **Cross-Sectional** | Single snapshot in time | Fast, economical, zero attrition | Confounds age changes with cohort differences |\n| **Longitudinal** | Repeated tests across years | Isolates intra-individual growth curves | High cost, selective attrition, practice bias |\n| **Cross-Sequential** | Multiple cohorts followed across multiple intervals | Disentangles age, cohort, and measurement time | Methodologically complex, high resource demands |"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Sequential vs. Longitudinal Designs \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "A research team wants to study adolescent smartphone addiction across ages 12 to 18 while ensuring their findings are not simply an artifact of a newly launched viral social app. Which research design is best suited to disentangle age maturation from cohort/time effects?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Cross-sectional design surveying high school seniors only",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Cross-sequential (cohort-sequential) design tracking multiple age cohorts over several years",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Naturalistic retrospective case study of one student",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Laboratory animal conditioning experiment",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A cross-sequential design isolates developmental age changes from unique socio-historical cohort effects by tracking distinct cohorts simultaneously across overlapping developmental spans.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Ecological Momentary Assessment (EMA) & Ethical Safeguards \ud83d\udcf1",
+      "content": "## Capturing the Fleeting Reality of Adolescent Life\n\nTraditional laboratory surveys suffer from **retrospective recall bias**\u2014when a teenager is asked on Friday, *'How anxious did you feel on Tuesday afternoon?'*, their memory is distorted by their current mood.\n\n### Ecological Momentary Assessment (EMA):\n* Uses smartphones or wearables to ping adolescents randomly multiple times a day in their natural habitats (school hallways, bedrooms, soccer fields).\n* Participants answer micro-surveys measuring instant emotional state, current peer company, and physiological stress markers (heart-rate variability).\n* Provides unparalleled **ecological validity**.\n\n### The Ethics of Youth Research:\n* **Informed Consent vs. Assent**: Because minors under 18 cannot legally give informed consent, researchers must obtain **legal parental consent** PLUS the adolescent's own active, voluntary **developmental assent**.\n* **The Assent Right to Refuse**: Even if parents consent, if the adolescent says 'no', research cannot proceed.\n* **Limits of Confidentiality & Safety Protocols**: In adolescent studies probing depression or substance use, researchers must explicitly delineate the boundary of confidentiality: threats of imminent self-harm, suicide, or abuse trigger mandatory reporting to clinical intervention teams."
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Quick Check: Youth Research Ethics \ud83d\udca1",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_2",
+        "type": "multiple_choice",
+        "question": "A 15-year-old's parents sign a consent form for their daughter to participate in an after-school psychological study on peer popularity. When the researcher hands the girl the survey, she firmly states: 'I do not want to do this.' What is the ethical requirement of the research team?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Proceed with testing because parental consent overrides minor preferences in non-clinical research",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Respect the adolescent's refusal to assent immediately and exclude her from data collection",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Offer financial payment directly to the student to convince her to change her mind",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Report the adolescent's non-compliance to the school principal",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ethical research standards require affirmative minor assent; parental consent is necessary but never sufficient to compel an unwilling adolescent's research participation.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "tip",
+      "title": "Adolescent Psychology Pro Tip: Overcoming Social Desirability Bias \ud83d\ude80",
+      "content": "## Trust is Everything with Teenagers\n\nAdolescents are acutely perceptive of adult judgment and hypocrisy. If they suspect their answers might be disclosed to parents, teachers, or law enforcement, they will either lie or supply socially desirable answers.\n\nTo collect valid adolescent data:\n* Use encrypted, confidential digital forms.\n* Clearly explain the Certificate of Confidentiality.\n* Treat youth as active, respected scientific co-partners!"
+    }
+  ]
+}

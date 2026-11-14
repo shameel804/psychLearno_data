@@ -1,0 +1,105 @@
+{
+  "id": "l1",
+  "chapterId": "ch_8",
+  "title": "Social Dilemmas: Cooperation vs. Defection",
+  "description": "Deconstruct the Prisoner's Dilemma, Tragedy of the Commons, and Robert Axelrod's evolutionary Tit-for-Tat tournament.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Cooperation & Conflict Resolution",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Anatomy of Social Dilemmas ⚖️",
+      "content": "# The Clash Between Self-Interest and the Collective Good\n\nWhat happens when an action that makes total sense for an individual produces catastrophic ruin if everyone does it?\n\nIn social psychology, this fundamental paradox is called a **Social Dilemma**:\n\n> *A situation in which an individual profits from selfish choices unless everyone chooses selfishly, in which case the whole group loses.*\n\n### The Classic Prisoner's Dilemma:\nFormulated in 1950 by Merrill Flood and Melvin Dresher (formalized by Albert Tucker), two criminal accomplices are arrested and interrogated in separate rooms:\n\n| Prisoner A / Prisoner B | Prisoner B Cooperates (Remains Silent) | Prisoner B Defects (Confesses & Betrays) |\n| :--- | :--- | :--- |\n| **Prisoner A Cooperates (Remains Silent)** | Both get **1 year** in prison | Prisoner A gets **10 years**; Prisoner B goes **free (0 years)** |\n| **Prisoner A Defects (Confesses & Betrays)** | Prisoner A goes **free (0 years)**; Prisoner B gets **10 years** | Both get **5 years** in prison |\n\nIndividually, defecting is the strictly rational choice (you go free or avoid 10 years). But when both pursue rational self-interest, both end up with 5 years instead of the 1 year they would have enjoyed through mutual cooperation!"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Prisoner's Dilemma Logic 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Why is mutual defection considered a tragic outcome in the Prisoner's Dilemma game?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Because both players end up worse off than if both had mutually cooperated, despite each acting out of individual self-interest",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Because both players are sentenced to life imprisonment in another country",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Because the interrogators are arrested by the police",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Because it violates the rules of mathematics",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Individual rationality drives both toward defection, yielding a collectively inferior result compared to mutual cooperation.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Commons Dilemmas vs. Public Goods 🌊",
+      "content": "## Two Real-World Dilemma Architectures\n\nSocial dilemmas appear across modern human civilization in two primary structural forms:\n\n### 1. Resource Dilemmas (Tragedy of the Commons - Garrett Hardin, 1968):\n* **Structure**: A shared, finite, replenishing resource (e.g., pasture grazing, ocean fisheries, clean air, freshwater aquifers).\n* **The Trap**: Each individual extracts a little extra for personal profit (*'One more cow won't hurt'*). But collective overuse exhausts the resource to total extinction.\n\n### 2. Public Goods Dilemmas:\n* **Structure**: A shared resource that everyone can enjoy regardless of contribution, but which requires collective investment to create and maintain (e.g., public broadcasting, Wikipedia, blood banks, taxation).\n* **The Trap**: Individuals are tempted to **free-ride** without contributing, causing the public good to collapse from underfunding."
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Quick Check: Resource vs. Public Goods 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "Commercial fishing trawlers catching as many bluefin tuna as possible before competing vessels catch them, depleting the global breeding stock to near-extinction, represents which dilemma?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The Tragedy of the Commons (Resource Dilemma)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "A Public Goods Dilemma",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The Sucker Effect",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Autokinetic Transduction",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Extracting from a shared common resource pool faster than it can replenish is the classic Tragedy of the Commons.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "text",
+      "title": "Robert Axelrod & The Evolution of Cooperation 🏆",
+      "content": "## The Master Strategy: Tit-for-Tat\n\nIn 1980, political scientist **Robert Axelrod** invited game theorists, economists, and computer scientists worldwide to submit algorithmic strategies for an iterated Prisoner's Dilemma tournament.\n\nThe tournament champion was the simplest program submitted: **Tit-for-Tat**, created by Anatol Rapoport, consisting of just four lines of code!\n\n### The 4 Pillars of Tit-for-Tat's Dominance:\n1. **Nice**: It never defects first; it always begins with cooperation.\n2. **Retaliatory**: If the partner defects, it immediately defects on the very next round, preventing exploitation.\n3. **Forgiving**: The instant the partner returns to cooperation, it immediately returns to cooperation without harboring grudges.\n4. **Clear & Transparent**: Its behavior is completely predictable, allowing partners to understand that cooperation will always be rewarded and defection will always be punished."
+    },
+    {
+      "id": "s_l1_6",
+      "type": "tip",
+      "title": "Psychology Pro Tip: Applying Tit-for-Tat in Negotiation 🚀",
+      "content": "## Managing Professional Alliances\n\nIn work and business partnerships:\n* Start with transparent, generous cooperation (**Be Nice**).\n* If a partner takes advantage of you, immediately hold a firm boundary (**Retaliate**).\n* The moment they correct their behavior, reset the relationship immediately (**Be Forgiving**).\n\nClarity and swift, predictable reciprocity build enduring mutual trust!"
+    }
+  ]
+}
