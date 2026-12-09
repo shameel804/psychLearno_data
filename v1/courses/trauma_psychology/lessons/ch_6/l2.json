@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_6",
+  "title": "Self-Report Screening: PCL-5, ITQ & DES-II",
+  "description": "Utilize psychometric screening instruments: PCL-5 cutoff scores, International Trauma Questionnaire (ITQ), and Dissociative Experiences Scale (DES-II).",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Psychometrics",
+  "slides": [
+    {
+      "id": "s_ch6_l2_1",
+      "type": "text",
+      "title": "The Primary Self-Report Arsenal \ud83d\udcca",
+      "content": "# Psychometric Triangulation\n\nWhile structured clinician interviews provide definitive diagnoses, **self-report psychometrics** are vital for intake screening, triage, and tracking longitudinal treatment efficacy:\n\n### 1. The PTSD Checklist for DSM-5 (PCL-5)\n* 20 self-report items rating DSM-5 symptom distress over the past month on a 0-4 Likert scale (Total score: 0 to 80).\n* **Clinical Cutoff**: A total score between **31 and 33** indicates probable PTSD warranting full diagnostic interview.\n* **Treatment Response**: A drop of **5 to 10 points** represents clinically meaningful improvement; a reduction of **10+ points** represents statistically reliable change.\n\n### 2. The International Trauma Questionnaire (ITQ)\n* Validated specifically for **ICD-11**, measuring both core PTSD (6 items) and Disturbances in Self-Organization (6 items) to differentiate classic PTSD from Complex PTSD.\n\n### 3. The Dissociative Experiences Scale (DES-II)\n* 28 items measuring the percentage of time (0% to 100%) an individual experiences dissociative amnesia, absorption, and depersonalization/derealization in daily life.\n* **Cutoff**: Scores > **30** indicate significant dissociative pathology warranting structured dissociation evaluation (e.g., SCID-D)."
+    },
+    {
+      "id": "s_ch6_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: PCL-5 Interpretation \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_ch6_l2_1",
+        "type": "multiple_choice",
+        "question": "A patient completes the PCL-5 at clinical intake and scores 48. After 12 weeks of trauma-focused psychotherapy, their score drops to 22. How should this psychometric change be interpreted?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "A statistically and clinically reliable reduction that brings the patient well below the provisional diagnostic cutoff threshold (31-33)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "A complete failure of treatment requiring immediate electroconvulsive therapy",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "A meaningless statistical artifact that should be ignored",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Evidence of worsening acute dissociation",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A 26-point drop on the PCL-5 far exceeds the 10-point reliable change benchmark and moves the patient below the 31-33 cutoff, reflecting substantial clinical recovery.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch6_l2_3",
+      "type": "text",
+      "title": "The DES-II Taxon for Pathological Dissociation \ud83d\udcc8",
+      "content": "# The Dissociative Experiences Scale Taxon\n\nDeveloped by Eve Bernstein Carlson and Frank Putnam, the **DES-II** is the premier screening tool for dissociative disorders:\n\n* **Normative Population Baseline**: The general population typically scores between **4 and 8** on the DES-II.\n* **PTSD Cohort**: Uncomplicated PTSD populations typically score between **15 and 25**.\n* **The DES Taxon (DES-T)**: A specific subset of 8 questions (measuring identity alteration, lost time amnesia, and voices conversing inside the head). High scores on the DES-T identify individuals belonging to a distinct, discrete dissociative taxon (Dissociative Identity Disorder and OSDD).\n* **Clinical Rule**: A high score on the DES-II is a screener that flags the need for clinical investigation; it is **never** a standalone diagnosis."
+    },
+    {
+      "id": "s_ch6_l2_4",
+      "type": "quiz",
+      "title": "Quick Check: DES-II Screening \ud83c\udfaf",
+      "content": "",
+      "quizData": {
+        "id": "q_ch6_l2_2",
+        "type": "multiple_choice",
+        "question": "If a therapy client scores 44 on the DES-II, what is the most appropriate next clinical action?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Administer a structured clinical dissociative interview (such as the SCID-D or DDIS) to rigorously assess for a dissociative disorder",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Immediately diagnose them with Dissociative Identity Disorder without further assessment",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Discharge them from the clinic for providing invalid questionnaire data",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Instruct them to stop daydreaming during working hours",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A score above 30 on the DES-II flags high dissociative risk, necessitating follow-up with a comprehensive diagnostic interview like the SCID-D.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch6_l2_5",
+      "type": "warning",
+      "title": "Clinical Warning: Screening vs. Diagnosing \u26a0\ufe0f",
+      "content": "## Avoiding Questionnaire Diagnoses\n\nNever assign a formal diagnosis of PTSD or DID based solely on self-report questionnaires (PCL-5 or DES-II):\n\n* Questionnaires are vulnerable to symptom exaggeration, somatic misunderstandings, malingering, or reading comprehension errors.\n* Always corroborate with comprehensive clinical interviews and collateral history."
+    }
+  ]
+}

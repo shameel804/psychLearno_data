@@ -1,0 +1,93 @@
+{
+  "id": "l4",
+  "chapterId": "ch_1",
+  "title": "Clinical Assessment & Diagnostic Frameworks",
+  "description": "Compare categorical DSM-5-TR classification with dimensional psychopathology, examine gold-standard psychometrics (GAD-7, PHQ-9), and rule out medical mimics.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Clinical Assessment",
+  "slides": [
+    {
+      "id": "s_ch1_l4_1",
+      "type": "text",
+      "title": "Diagnostic Models: Categorical vs. Dimensional 📊",
+      "content": "# Classifying Distress: Two Competing Models\n\nPsychiatric diagnostic systems attempt to bring scientific order to the wide spectrum of human emotional suffering. Two primary conceptual models exist:\n\n### 1. The Categorical Approach (DSM-5-TR / ICD-11)\n* Treats mental disorders as distinct, discrete clinical entities (e.g., 'You either have Generalized Anxiety Disorder or you do not').\n* **Strengths**: Provides clear communication among medical teams, billing codes for insurance reimbursement, and structured inclusion criteria for pharmaceutical trials.\n* **Weaknesses**: High rates of arbitrary cutoffs (e.g., meeting 4 of 5 criteria leaves a patient 'sub-threshold' despite severe distress) and rampant diagnostic comorbidity.\n\n### 2. The Dimensional Approach (HiTOP Framework)\n* Conceptualizes psychopathology along continuous dimensions or spectra (e.g., Internalizing vs Externalizing dimensions).\n* **Strengths**: Accurately reflects that anxiety and depressive symptoms exist on a continuum of severity without artificial thresholds."
+    },
+    {
+      "id": "s_ch1_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Diagnostic Classification Models 🧩",
+      "content": "",
+      "quizData": {
+        "id": "q_ch1_l4_1",
+        "type": "multiple_choice",
+        "question": "What is a major clinical criticism of the strict categorical diagnostic model utilized by the DSM-5-TR?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Patients meeting just below the required number of symptom criteria may be denied care despite experiencing significant functional impairment",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Categorical frameworks make it impossible to establish standardized diagnostic criteria for research",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The model eliminates all forms of diagnostic comorbidity across patients",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It relies entirely on brain MRI scans rather than clinical behavioral observations",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Strict categorical cutoffs create an all-or-nothing threshold where a patient experiencing substantial impairment may fail to receive treatment reimbursement if they fall one symptom short.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch1_l4_3",
+      "type": "text",
+      "title": "Standardized Psychometrics & Ruling Out Medical Mimics 🩺",
+      "content": "## Clinical Measurement Tools\n\nClinicians utilize validated self-report instruments to quantify symptom severity and monitor treatment trajectory over time:\n\n| Assessment Instrument | Domain Measured | Scoring & Cutoffs |\n| :--- | :--- | :--- |\n| **GAD-7** (Generalized Anxiety Disorder 7) | Core cognitive and somatic anxiety symptoms | 5-9: Mild, 10-14: Moderate, $\\ge 15$: Severe |\n| **PHQ-9** (Patient Health Questionnaire 9) | Depressive episode criteria and suicidal ideation | 5-9: Mild, 10-14: Moderate, 15-19: Moderately Severe, 20+: Severe |\n| **HAM-A** (Hamilton Anxiety Rating Scale) | Clinician-administered psychic and somatic anxiety | Total score $> 17$: Mild-to-moderate, $> 25$: Moderate-to-severe |\n\n### Mandatory Medical Rule-Outs\nBefore confirming an anxiety or mood disorder diagnosis, clinicians must exclude organic biological etiologies:\n\n* **Endocrine**: Hyperthyroidism (elevated T3/T4 causing tremors, tachycardia, heat intolerance).\n* **Adrenal**: Pheochromocytoma (catecholamine-secreting tumor causing sudden violent hypertensive panic surges).\n* **Cardiovascular**: Paroxysmal Supraventricular Tachycardia (PSVT) and Mitral Valve Prolapse.\n* **Toxicological**: Caffeine intoxication, amphetamine use, or alcohol/benzodiazepine withdrawal."
+    },
+    {
+      "id": "s_ch1_l4_4",
+      "type": "quiz",
+      "title": "Quick Check: Differential Medical Rule-Outs 🏥",
+      "content": "",
+      "quizData": {
+        "id": "q_ch1_l4_2",
+        "type": "multiple_choice",
+        "question": "A 29-year-old patient reports unexplained palpitations, sweating, resting tachycardia, and involuntary hand tremors. Which laboratory test should be ordered first to rule out an endocrine mimic of anxiety?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Thyroid Stimulating Hormone (TSH) and free Thyroxine (FT4) to assess for hyperthyroidism",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Serum troponin I to rule out acute pancreatitis",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Comprehensive lumbar puncture for bacterial meningitis",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Polysomnography sleep latency recording",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Hyperthyroidism accelerates basal metabolic and adrenergic activity, perfectly mimicking somatic anxiety; checking TSH and FT4 is an essential baseline medical rule-out.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

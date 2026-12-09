@@ -1,0 +1,140 @@
+{
+  "id": "l1",
+  "chapterId": "ch_2",
+  "title": "Generalized Anxiety Disorder & Specific Phobias",
+  "description": "Explore the cognitive architecture of chronic worry, Mowrer's two-factor conditioning model for phobias, and inhibitory learning exposure models.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Anxiety Spectrum",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Anatomy of Fear vs. Anxiety ⚡",
+      "content": "# Fear vs. Anxiety: Two Neural Systems\n\nAlthough often used interchangeably, clinical science sharply demarcates **fear** from **anxiety**:\n\n* **Fear**: An immediate alarm reaction to present, imminent danger. Mediated by the autonomic sympathetic nervous system (fight-or-flight surge, epinephrine release, heart rate spikes).\n* **Anxiety**: A future-oriented, apprehension-laden emotional state regarding anticipated, unpredictable threats. Characterized by muscle tension, vigilance, and cognitive worry.\n\n### Generalized Anxiety Disorder (GAD)\n* **Diagnostic Criteria (DSM-5-TR)**: Excessive anxiety and worry occurring more days than not for **at least 6 months**, across multiple life domains (finances, family health, minor routine hassles).\n* **Symptom Triad**: The person finds the worry uncontrollable and exhibits at least 3 of 6 somatic symptoms: restlessness, fatigue, concentration difficulties, irritability, muscle tension, and sleep disturbance.\n\n| Feature | Fear / Phobia | Generalized Anxiety Disorder |\n| :--- | :--- | :--- |\n| **Temporal Orientation** | Present, immediate threat | Future, ambiguous anticipatory threat |\n| **Autonomic Profile** | Acute sympathetic surge (tachycardia, hyperventilation) | Sustained autonomic restriction with chronic somatic muscle tension |\n| **Cognitive Focus** | Immediate escape from danger | Repetitive 'What if...?' catastrophic worry loops |\n| **Primary Treatment** | In vivo exposure & extinction | CBT for intolerance of uncertainty & relaxation training |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Fear vs. Anxiety 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_ch2_l1_1",
+        "type": "multiple_choice",
+        "question": "What primary feature distinguishes Generalized Anxiety Disorder (GAD) from normal daily worry?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The worry is excessive, pervasive across multiple domains, persists for at least 6 months, and feels uncontrollable",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "GAD only occurs in individuals with severe neurological skull fractures",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The worry in GAD is strictly restricted to one specific animal species",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "GAD never causes any physical or somatic symptoms like muscle tension",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "GAD involves uncontrollable, pervasive, future-oriented worry lasting 6+ months accompanied by chronic somatic tension.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Mowrer's Two-Factor Model for Phobias 🐾",
+      "content": "## How Phobias Form & Persist\n\nA **Specific Phobia** is marked, persistent, out-of-proportion fear of a circumscribed object or situation (e.g., snakes, heights, flying, blood/injections) lasting >= 6 months.\n\n### Mowrer's Two-Factor Model (1947):\nO. Hobart Mowrer explained why phobias do not naturally extinguish over time:\n\n```\nFactor 1: Classical Conditioning (Acquisition) \nFactor 2: Operant Conditioning (Maintenance)\n```\n\n1. **Factor 1: Acquisition via Classical Conditioning**:\n   * A neutral stimulus (CS: dog) is paired with an aversive unconditioned stimulus (UCS: painful bite) yielding unconditioned fear (UCR).\n   * The dog becomes a conditioned stimulus (CS) evoking conditioned fear (CR).\n2. **Factor 2: Maintenance via Operant Conditioning**:\n   * Every time the person spots a dog from afar, they immediately cross the street or run away (**Avoidance**).\n   * Escape brings an instantaneous drop in acute anxiety (**Negative Reinforcement**).\n   * **The Tragedy of Avoidance**: Because the person always escapes, they never remain in the presence of the dog long enough to learn that most dogs will not bite them (**extinction is prevented**)."
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Quick Check: Mowrer's Two-Factor Model 🐕",
+      "content": "",
+      "quizData": {
+        "id": "q_ch2_l1_2",
+        "type": "multiple_choice",
+        "question": "According to Mowrer's Two-Factor Model, why does phobic avoidance persist for decades without diminishing?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Avoidance produces immediate anxiety relief (negative reinforcement), preventing extinction learning",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The conditioned stimulus permanently destroys the hippocampus",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Phobic patients lack all capacity for operant reinforcement",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Classical conditioning cannot be reversed by any known therapeutic intervention",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Avoidance prevents the individual from experiencing corrective safety data, reinforcing the avoidance response through negative reinforcement.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "text",
+      "title": "Preparedness Theory & Inhibitory Learning 🧬",
+      "content": "## Why Are Some Phobias So Common?\n\n* **Seligman's Preparedness Theory**: Humans are biologically primed through evolution to rapidly acquire fears of ancestral threats (snakes, spiders, heights, darkness) that endangered hominid survival.\n* Modern technological dangers (electrical outlets, automobiles, firearms) kill vastly more people today, yet phobias of power outlets are exceptionally rare!\n\n### The Revolution in Exposure Therapy: Inhibitory Learning\n* **Old Model (Habituation)**: Therapists believed exposure worked by forcing the patient to stay until anxiety plummeted to zero through autonomic exhaustion.\n* **Modern Science (Michelle Craske's Inhibitory Learning)**:\n  * Exposure does *not* erase the original fear memory; it builds a brand new, competitive **Safety Memory** in the prefrontal cortex.\n  * **Expectancy Violation**: The goal of exposure is not calm relaxation, but systematically testing and disconfirming catastrophic predictions (e.g., *'I predict the elevator will plummet; let us ride it to test this hypothesis'*).\n  * When the feared catastrophe fails to materialize, the brain encodes new inhibitory connections from the ventromedial prefrontal cortex (vmPFC) to the amygdala."
+    },
+    {
+      "id": "s_l1_6",
+      "type": "quiz",
+      "title": "Quick Check: Inhibitory Learning Model 🎯",
+      "content": "",
+      "quizData": {
+        "id": "q_ch2_l1_3",
+        "type": "multiple_choice",
+        "question": "In contemporary inhibitory learning models of exposure therapy, what is the primary clinical objective of an exposure trial?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Maximizing expectancy violation by testing and disconfirming the patient's catastrophic prediction",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Teaching the patient deep trance hypnosis so they fall asleep during the exposure",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Completely erasing the amygdala fear trace from cellular storage",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Ensuring the patient never experiences any heart rate elevation",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Craske's inhibitory learning framework demonstrates that violating threat expectancies builds robust prefrontal inhibitory control over fear expressions.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_7",
+      "type": "tip",
+      "title": "Pro Tip: Building a SUDS Exposure Hierarchy 🪜",
+      "content": "## Structuring Graduated Exposure\n\nWhen designing an exposure plan, clinicians co-create a ladder ranked using the **Subjective Units of Distress Scale (SUDS)** from 0 (total tranquility) to 100 (peak panic):\n\n* **SUDS 25**: Looking at a photo of a harmless garden spider.\n* **SUDS 50**: Watching a high-definition video of a spider crawling.\n* **SUDS 75**: Standing 2 feet away from a terrarium containing a tarantula.\n* **SUDS 100**: Allowing a non-venomous spider to crawl across an outstretched hand."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "l1",
+  "chapterId": "ch_7",
+  "title": "Somatic Symptom & Functional Neurological Disorders",
+  "description": "Master Somatic Symptom Disorder, Illness Anxiety Disorder, central sensitization, Hoover's sign in Conversion Disorder, and FND.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Somatic Spectrum",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Somatic Symptom Disorder (SSD) vs. Illness Anxiety (IAD) 🩺",
+      "content": "# The Mind-Body Interface\n\nIn DSM-5, somatic disorders underwent a conceptual revolution: diagnosis no longer requires proving that symptoms are medically unexplained. Instead, the focus is on **abnormal, disproportionate psychological responses** to somatic sensations.\n\n### 1. Somatic Symptom Disorder (SSD)\n* **Criterion A**: One or more somatic symptoms that are distressing or result in significant disruption of daily life (e.g., chronic pain, gastrointestinal distress, fatigue).\n* **Criterion B**: Excessive thoughts, feelings, or behaviors related to the somatic symptoms or associated health concerns manifested by at least one of:\n  1. Disproportionate and persistent thoughts about the seriousness of one's symptoms.\n  2. Persistently high level of anxiety about health or symptoms.\n  3. Excessive time and energy devoted to these symptoms or health concerns.\n* **Criterion C**: Typically persistent for **at least 6 months**.\n\n### 2. Illness Anxiety Disorder (IAD - Formerly Hypochondriasis)\n* Preoccupation with having or acquiring a serious, undiagnosed medical illness.\n* **Crucial Rule**: **Somatic symptoms are NOT present, or if present, are only mild in intensity** (e.g., normal transient tinnitus or burping).\n* Exhibits high anxiety about health and performs excessive health-related checks (Care-Seeking type) or maladaptively avoids doctors and hospitals (Care-Avoidant type).\n\n| Clinical Metric | Somatic Symptom Disorder (SSD) | Illness Anxiety Disorder (IAD) |\n| :--- | :--- | :--- |\n| **Physical Symptoms** | **Prominent, distressing somatic symptoms are PRESENT** | Physical symptoms are **ABSENT or minimal** |\n| **Core Anxiety** | The distress, pain, and disability caused by actual bodily sensations | Terror of the hypothetical disease diagnosis (e.g., cancer, ALS) |\n| **Cognitive Focus** | *'This back pain is destroying my life and requires endless care'* | *'This harmless skin mole is a malignant melanoma that will kill me'* |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: SSD vs. IAD 🔍",
+      "content": "",
+      "quizData": {
+        "id": "q_ch7_l1_1",
+        "type": "multiple_choice",
+        "question": "A patient experiences no significant physical pain or bodily symptoms, but is consumed by relentless terror that they will develop pancreatic cancer, spending 5 hours a day researching oncology forums. What is the diagnosis?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Illness Anxiety Disorder (IAD)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Somatic Symptom Disorder (SSD) with severe pain",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Conversion Disorder",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Factitious Disorder",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Because prominent somatic symptoms are absent, the preoccupation with acquiring a catastrophic illness classifies as Illness Anxiety Disorder.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Conversion Disorder (Functional Neurological Disorder - FND) ⚡",
+      "content": "## When Neurological Hardware Is Intact\n\n**Conversion Disorder (Functional Neurological Symptom Disorder - FND)** is characterized by one or more symptoms of altered voluntary motor or sensory function.\n\n### The Defining Clinical Criterion:\n* Clinical findings provide **clear evidence of incompatibility between the symptom and recognized neurological or medical conditions**.\n* The patient is **not faking or malingering**; the symptom is experienced as authentic, involuntary, and disabling.\n\n### Classic Clinical Neurological Incompatibilities:\n* **Hoover's Sign**: In functional leg weakness (paralysis), when the patient attempts to push the paretic leg down against the bed, weakness is observed. However, when the patient flexes the contralateral normal hip against resistance, involuntary extension force returns to the 'paralyzed' leg through normal spinal reflexes!\n* **Tubular / Tunnel Vision**: In functional blindness or tunnel vision, the visual field diameter remains identical whether tested at 1 meter or 5 meters from a screen (violating basic laws of optical geometry).\n* **Psychogenic Non-Epileptic Seizures (PNES)**: Seizure-like convulsions with pelvic thrusting, side-to-side head shaking, and closed eyes resisting forced eyelid opening, with continuous normal EEG activity throughout the episode."
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Quick Check: Hoover's Sign in FND 🦵",
+      "content": "",
+      "quizData": {
+        "id": "q_ch7_l1_2",
+        "type": "multiple_choice",
+        "question": "What does a positive Hoover's sign demonstrate during a neurological examination of a patient with sudden leg paralysis?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Voluntary leg extension is weak, but involuntary extension strength restores when the opposite hip flexes, proving functional rather than structural nerve lesion",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The patient has a massive hemorrhagic stroke in the brainstem",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The patient is consciously lying to collect insurance money",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "All spinal nerves have been severed by trauma",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Hoover's sign demonstrates the preservation of involuntary motor pathways, establishing clinical incompatibility with an organic structural neurological lesion.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "text",
+      "title": "Neurocircuitry: The Software Glitch 💻",
+      "content": "## The Modern Functional Neuroimaging Model\n\nHistorical psychoanalysis termed this condition 'conversion' under the hypothesis that repressed sexual trauma was converted into physical paralysis. Modern functional neuroimaging (fMRI) reveals a distinct neurobiological mechanism:\n\n### The Amygdala-Motor Disruption:\n* When an FND patient attempts to move a paralyzed limb, fMRI shows **hyperactivation in the amygdala and anterior cingulate cortex (ACC)** coupled with **abnormal functional connectivity to the supplementary motor area (SMA)**.\n* The limbic emotional alarm system exerts an involuntary, aberrant inhibitory brake over motor planning circuits.\n* *The Patient Analogy*: **'Your brain hardware (cables, nerves, muscles) is completely healthy and undamaged; the problem is in the software running the system.'** Explaining this to patients produces profound relief and accelerates physical therapy recovery."
+    },
+    {
+      "id": "s_l1_6",
+      "type": "quiz",
+      "title": "Quick Check: FND Neuroimaging 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_ch7_l1_3",
+        "type": "multiple_choice",
+        "question": "How do modern cognitive neuroscientists explain the motor paralysis seen in Functional Neurological Disorder (FND)?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Hyperactive limbic emotional circuits (amygdala/ACC) exert an involuntary inhibitory brake over motor execution areas",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Permanent destruction of all alpha motor neurons in the spinal cord",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "A total lack of blood circulation to the lower extremities",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The patient is pretending to be asleep",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "fMRI shows that emotional circuits abnormally disrupt motor planning areas, producing genuine involuntary functional paralysis.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_7",
+      "type": "tip",
+      "title": "Clinical Tip: Delivering the FND Diagnosis 🤝",
+      "content": "## Words That Heal vs. Words That Harm\n\n* **What NOT to Say**: *'We ran all tests and found nothing wrong; it is all in your head.'* (This alienates the patient and drives medical doctor-shopping).\n* **What TO Say**: *'Your diagnostic tests confirm that your nerves are physically intact and capable of full recovery. The diagnosis is Functional Neurological Disorder—a reversible disruption in how brain signals are transmitted. Specialized physical therapy can retrain these pathways.'*"
+    }
+  ]
+}

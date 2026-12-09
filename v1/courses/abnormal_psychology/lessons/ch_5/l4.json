@@ -1,0 +1,140 @@
+{
+  "id": "l4",
+  "chapterId": "ch_5",
+  "title": "Course, Spectrum & Multimodal Treatment",
+  "description": "Trace prodromal to residual phases, differential criteria for schizoaffective disorder, atypical antipsychotics, and family Expressed Emotion.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Spectrum & Interventions",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Phases of Illness & The Psychotic Spectrum ⏱️",
+      "content": "# The Trajectory of Psychosis\n\nSchizophrenia typically unfolds across three progressive stages:\n1. **Prodromal Phase**: Subclinical warning signs occurring months or years prior to overt psychosis: social isolation, deterioration in personal hygiene, odd beliefs, magical thinking, and drop in academic performance.\n2. **Active (Acute) Phase**: Florid positive symptoms (hallucinations, delusions, severe formal thought disorder) triggered by stress or neurochemical changes.\n3. **Residual Phase**: Attenuation of positive symptoms (often aided by antipsychotics), with persistent negative symptoms and cognitive deficits.\n\n### The Diagnostic Spectrum:\n\n| Disorder | Key Distinguishing Feature | Duration Requirement |\n| :--- | :--- | :--- |\n| **Brief Psychotic Disorder** | Sudden onset of psychotic symptoms with complete, full return to premorbid functioning | **1 day to less than 1 month** |\n| **Schizophreniform Disorder** | Identical clinical presentation to schizophrenia | **At least 1 month, but less than 6 months** |\n| **Schizophrenia** | Continuous signs of disturbance including prodromal or residual phases | **At least 6 continuous months** |\n| **Schizoaffective Disorder** | Concurrent active psychotic symptoms alongside a major mood episode (depressive or manic), PLUS $\\ge 2$ weeks of psychosis without mood symptoms | Lifetime co-occurrence with distinct uncoupled psychotic window |\n| **Delusional Disorder** | Presence of $\\ge 1$ delusions with functioning not markedly impaired outside the delusion | **At least 1 month**; no other Criterion A symptoms |"
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Schizoaffective Disorder 🎭",
+      "content": "",
+      "quizData": {
+        "id": "q_ch5_l4_1",
+        "type": "multiple_choice",
+        "question": "What critical criterion is required to establish a diagnosis of Schizoaffective Disorder rather than Major Depressive Disorder with Psychotic Features?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Delusions or hallucinations must persist for at least 2 weeks in the absence of a major mood episode",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The patient must have a legal record of corporate embezzlement",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Mood symptoms must never occur at any point in the patient's lifespan",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The patient must be over the age of 85",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Schizoaffective disorder requires that psychotic symptoms exist independently for at least 2 weeks without prominent mood symptoms; in mood disorder with psychosis, psychosis only occurs during mood episodes.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "Pharmacological Management: Typical vs. Atypical 💊",
+      "content": "## Balancing Efficacy and Toxicity\n\nAntipsychotic pharmacotherapy is the biological cornerstone of stabilization:\n\n### 1. First-Generation Antipsychotics (FGAs / Typicals: Haloperidol, Chlorpromazine)\n* Potent D2 receptor antagonists.\n* Highly effective for positive hallucinations and delusions.\n* **Major Motor Side Effects** (Extrapyramidal Symptoms - EPS):\n  * *Acute Dystonia*: Painful, sustained muscle spasms (e.g., torticollis, oculogyric crisis).\n  * *Akathisia*: Severe, unbearable internal motor restlessness and pacing.\n  * *Parkinsonism*: Tremor, cogwheel rigidity, masked facies.\n  * *Tardive Dyskinesia (TD)*: Irreversible involuntary choreoathetoid movements of the tongue, face, and jaw resulting from chronic D2 receptor supersensitivity.\n\n### 2. Second-Generation Antipsychotics (SGAs / Atypicals: Olanzapine, Risperidone, Clozapine)\n* Dual 5-HT2A serotonin and D2 dopamine antagonists. Lower risk of EPS and TD.\n* **Major Metabolic Side Effects**: Rapid weight gain, dyslipidemia, insulin resistance, type II diabetes.\n* **Clozapine**: The most potent antipsychotic for treatment-resistant schizophrenia and suicide reduction; requires strict absolute neutrophil count (ANC) blood monitoring due to risk of life-threatening **agranulocytosis** (complete collapse of infection-fighting white blood cells)."
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Quick Check: Clozapine & Agranulocytosis 🩸",
+      "content": "",
+      "quizData": {
+        "id": "q_ch5_l4_2",
+        "type": "multiple_choice",
+        "question": "Why does treatment with Clozapine require mandatory, regular absolute neutrophil count (ANC) blood testing?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Risk of drug-induced agranulocytosis (a lethal depletion of white blood cells)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Risk of rapid transformation into a vampire bat",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Risk of excessive bone calcification",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "To measure the patient's emotional empathy quotient",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Clozapine carries a 1–2% risk of agranulocytosis, requiring strict hematological registries to monitor neutrophil levels and prevent fatal sepsis.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "text",
+      "title": "Psychosocial Systems & Expressed Emotion (EE) 🏡",
+      "content": "## The Interpersonal Climate of Relapse\n\nWhile medication controls positive symptoms, the patient's social environment heavily dictates long-term relapse risk:\n\n### Expressed Emotion (EE) in Families\nPioneered by George Brown, **Expressed Emotion (EE)** evaluates the emotional climate within the patient's primary home environment across three dimensions:\n1. **Critical Comments**: Hostile resentment (*'You are just lazy; why don't you get a job like everyone else?'*).\n2. **Hostility**: Generalized rejection of the patient's personhood.\n3. **Emotional Over-Involvement (EOI)**: Intrusive, suffocating overprotectiveness, micromanagement, and catastrophic emotional reactions to minor setbacks.\n\n### Relapse Dynamics:\n* Patients returning to **High-EE families** relapse at rates exceeding **50% within 9 months**, even when fully adherent to antipsychotic medication!\n* Patients in **Low-EE, supportive environments** maintain relapse rates below **15%**.\n* **Family Psychoeducation**: Training families to view negative symptoms as neurological deficits rather than laziness drastically slashes hospital re-admissions."
+    },
+    {
+      "id": "s_l4_6",
+      "type": "quiz",
+      "title": "Quick Check: Family Expressed Emotion 📉",
+      "content": "",
+      "quizData": {
+        "id": "q_ch5_l4_3",
+        "type": "multiple_choice",
+        "question": "What is the clinical impact of high Expressed Emotion (EE) within a family on a patient recovering from a schizophrenic episode?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It significantly increases the risk of psychotic symptom relapse, even when the patient takes medication",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It instantly eliminates all negative symptoms permanently",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It has no measurable statistical effect on patient outcomes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It increases the patient's intelligence quotient by 30 points",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "High family EE (criticism, hostility, over-involvement) creates chronic stress that overwhelms fragile dopaminergic and prefrontal circuits, precipitating relapse.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_7",
+      "type": "exercise",
+      "title": "Clinical Exercise: Coordinated Specialty Care (CSC) 🌟",
+      "content": "## First-Episode Psychosis Intervention\n\nThe contemporary standard for treating first-episode psychosis is **Coordinated Specialty Care (CSC)** (e.g., the NAVIGATE model):\n1. Low-dose second-generation antipsychotic pharmacotherapy.\n2. Individual CBT for psychosis (CBTp) targeting coping mechanisms.\n3. Family psychoeducation and support.\n4. Supported employment and education (helping the patient return to school or job).\n* *Takeaway*: Early, multidisciplinary intervention within the first 1-2 years of symptom onset prevents neurotoxic progression and preserves cognitive trajectory."
+    }
+  ]
+}

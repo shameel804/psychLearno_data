@@ -1,0 +1,73 @@
+{
+  "id": "l1",
+  "chapterId": "ch_5",
+  "title": "Sleep Architecture, Circadian Rhythms & CBT-I",
+  "description": "Explore NREM/REM sleep cycles, Process S and Process C, sleep hygiene myths, and Cognitive Behavioral Therapy for Insomnia.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Rest & Recovery",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Two-Process Model of Sleep 🌙",
+      "content": "# Why You Feel Sleepy at Night\n\nSleep is not passive—it is an active biological maintenance shift regulated by **two interacting clocks** (Borbely's Two-Process Model):\n\n1. **Process S (Sleep Pressure):** From the moment you wake up, a chemical called **adenosine** builds up in your brain like sand in an hourglass. Caffeine works by temporarily *blocking* adenosine receptors.\n2. **Process C (Circadian Rhythm):** Your internal 24-hour master clock in the **suprachiasmatic nucleus (SCN)** responds to morning sunlight and signals **melatonin** release at dusk.\n\nEach night cycles through **90-minute waves** of **NREM** (deep slow-wave physical repair) and **REM** (dreaming, emotional memory processing)."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "How does caffeine keep you feeling alert even when your brain has accumulated high sleep pressure?",
+        "options": [
+          {"id": "opt1", "text": "It permanently destroys adenosine in the bloodstream", "isCorrect": false},
+          {"id": "opt2", "text": "It temporarily blocks adenosine receptors so sleep pressure signals cannot land", "isCorrect": true},
+          {"id": "opt3", "text": "It doubles REM sleep during the day", "isCorrect": false},
+          {"id": "opt4", "text": "It resets the suprachiasmatic nucleus to midnight", "isCorrect": false}
+        ],
+        "explanation": "Caffeine is an adenosine receptor antagonist—it parks in the receptors so adenosine cannot signal drowsiness, though adenosine keeps building up underneath.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "CBT-I: The Gold Standard for Insomnia 🛏️",
+      "content": "# Beyond Basic Sleep Hygiene\n\nFor chronic insomnia, **Cognitive Behavioral Therapy for Insomnia (CBT-I)** outperforms sleeping pills long-term. Two core behavioral pillars:\n\n| CBT-I Technique | How It Works | Why It Helps |\n| :--- | :--- | :--- |\n| **Stimulus Control** | Use bed *only* for sleep and intimacy; if awake > 20 min, get up and read in dim light | Breaks the conditioned link between your bed and anxious tossing/turning |\n| **Sleep Restriction (Consolidation)** | Temporarily limit time in bed to match actual sleep time, then gradually expand | Builds strong **Process S** sleep drive so you fall asleep fast and stay asleep |"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Quick Check 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_2",
+        "type": "multiple_choice",
+        "question": "In CBT-I, why is a person with insomnia instructed to leave the bed if they lie awake and frustrated for more than 20 minutes?",
+        "options": [
+          {"id": "opt1", "text": "To weaken the classical conditioning that pairs the bed with frustration and wakefulness", "isCorrect": true},
+          {"id": "opt2", "text": "To expose the eyes to bright blue screen light", "isCorrect": false},
+          {"id": "opt3", "text": "To eliminate NREM deep sleep", "isCorrect": false},
+          {"id": "opt4", "text": "To raise cortisol levels before morning", "isCorrect": false}
+        ],
+        "explanation": "Stimulus control re-trains the brain to associate the bed exclusively with rapid, restful sleep rather than worry.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "tip",
+      "title": "Morning Light Anchors Your Clock 🚀",
+      "content": "## The 10-Minute Morning Reset\n\nGetting **10–15 minutes of outdoor daylight** within an hour of waking signals your **SCN** to shut off melatonin and start a 14–16 hour countdown to nighttime sleepiness—even on cloudy days, outdoor light is far brighter than indoor bulbs."
+    },
+    {
+      "id": "s_l1_6",
+      "type": "exercise",
+      "title": "Audit Your Caffeine & Wake Anchor ✍️",
+      "content": "## Sleep Consistency Check\n\n1. Check your **wake time** variability: keeping wake-up time within a 1-hour window (even on weekends) prevents **social jetlag**.\n2. Set a **caffeine curfew** 8–10 hours before bedtime so half-life clearance doesn't fragment deep NREM sleep."
+    }
+  ]
+}

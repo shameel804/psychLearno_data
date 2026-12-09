@@ -1,0 +1,93 @@
+{
+  "id": "l4",
+  "chapterId": "ch_3",
+  "title": "Differential Diagnosis & Medical Mimics",
+  "description": "Differentiate panic disorder from arrhythmias (PSVT), mitral valve prolapse, hyperthyroidism, pheochromocytoma, and substance withdrawal.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Medical Differential",
+  "slides": [
+    {
+      "id": "s_ch3_l4_1",
+      "type": "text",
+      "title": "Cardiovascular & Endocrine Mimics 🏥",
+      "content": "# Ruling Out Organic Pathologies\n\nBecause panic attacks manifest with violent somatic symptoms, a comprehensive clinical evaluation must rigorously distinguish panic disorder from medical conditions:\n\n### 1. Paroxysmal Supraventricular Tachycardia (PSVT)\n* **Pathology**: An abnormal electrical re-entrant circuit in the heart triggering abrupt ventricular heart rates of 160–220 bpm.\n* **Diagnostic Distinction**: PSVT begins and terminates abruptly with 'light-switch' suddenness (instant on, instant off). Panic tachycardia builds in a rapid crescendo over 2–5 minutes and decelerates gradually.\n* **Assessment**: 24-48 hour Holter cardiac monitor or event recorder.\n\n### 2. Pheochromocytoma\n* **Pathology**: A rare neuroendocrine tumor of the adrenal medulla chromaffin cells that episodically hypersecretes catecholamines (epinephrine, norepinephrine).\n* **Diagnostic Distinction**: Manifests with the classic clinical triad: episodic headache, profuse sweating, and severe refractory hypertension. Diagnosed via 24-hour urinary fractionated metanephrines."
+    },
+    {
+      "id": "s_ch3_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: PSVT vs. Panic Tachycardia 💓",
+      "content": "",
+      "quizData": {
+        "id": "q_ch3_l4_1",
+        "type": "multiple_choice",
+        "question": "Which clinical presentation feature strongly favors a cardiac arrhythmia like PSVT over a psychiatric panic attack?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Instantaneous 'light-switch' onset and sudden termination of extreme tachycardia (180+ bpm) documented on an EKG trace",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Gradual crescendo of autonomic symptoms over 3-5 minutes accompanied by catastrophic thoughts of dying",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Complete remission of tachycardia following cognitive reassurance",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Occurrence exclusively following an intense interpersonal argument",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cardiac arrhythmias like PSVT switch on and off instantly due to re-entrant electrical pathways, whereas panic-driven adrenergic tachycardia follows a neurochemical crescendo and gradual clearance.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch3_l4_3",
+      "type": "text",
+      "title": "Substances, Medications, and Withdrawal Syndromes 💊",
+      "content": "## Exogenous Triggers of Panic\n\nDiagnostic criteria state that symptoms cannot be attributable to the direct physiological effects of a substance:\n\n* **Caffeine Intoxication**: Consumption exceeding 250–500 mg acts as an adenosine receptor antagonist, stimulating central catecholamine release and precipitating panic in vulnerable individuals.\n* **Sympathomimetics**: Amphetamines, methylphenidate, cocaine, and OTC decongestants containing pseudoephedrine directly stimulate alpha and beta adrenergic receptors.\n* **Sedative / Alcohol Withdrawal**: Abrupt cessation of heavy alcohol or benzodiazepine use removes chronic positive allosteric modulation of GABAA receptors, triggering life-threatening adrenergic rebound, profound panic surges, and potential seizure activity (delirium tremens)."
+    },
+    {
+      "id": "s_ch3_l4_4",
+      "type": "quiz",
+      "title": "Quick Check: Substance-Induced Panic ⚡",
+      "content": "",
+      "quizData": {
+        "id": "q_ch3_l4_2",
+        "type": "multiple_choice",
+        "question": "Why does abrupt discontinuation of chronic benzodiazepine medication frequently trigger severe rebound panic attacks?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "GABA receptors are down-regulated, and without the drug's inhibitory allosteric enhancement, central adrenergic excitability rebounds unchecked",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The patient's thyroid gland instantly enlarges five-fold",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Benzodiazepines permanently convert into toxic adrenaline compounds upon cessation",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It eliminates all acetylcholine production in the parasympathetic vagal nerve",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Chronic benzodiazepine use causes adaptive neuroreceptor downregulation; abrupt cessation removes GABAergic brake tone, precipitating acute rebound hyperexcitability and panic.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "l2",
+  "chapterId": "ch_1",
+  "title": "The Diagnostic Architecture: DSM-5-TR & ICD-11",
+  "description": "Master diagnostic classification systems, categorical versus dimensional modeling, reliability and validity, and the impact of psychiatric labeling.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Classification",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Classification Systems: DSM-5-TR vs. ICD-11 📚",
+      "content": "# Organizing Psychopathology\n\nTo communicate effectively, conduct epidemiological research, and select targeted interventions, clinicians require standardized diagnostic systems.\n\n### The Two Global Frameworks:\n1. **DSM-5-TR (Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision)**:\n   * Published by the American Psychiatric Association (APA) in 2022.\n   * Primarily utilized in the United States and North American clinical research.\n   * Employs explicit criterion sets with specified inclusion, exclusion, and duration rules.\n2. **ICD-11 (International Classification of Diseases, 11th Revision)**:\n   * Published by the World Health Organization (WHO) for global health monitoring.\n   * Covers both general medical conditions and mental disorders across all 194 WHO member states.\n\n| Classification Approach | Underlying Premise | Clinical Advantage | Diagnostic Limitation |\n| :--- | :--- | :--- | :--- |\n| **Categorical** | Qualitative division: one either has the disorder or does not (like pregnancy) | Clear clinical communication, insurance billing, decision clarity | Ignores subthreshold suffering; high comorbidity overlap |\n| **Dimensional** | Symptoms exist on continuous quantitative spectrums (like blood pressure) | Captures nuanced severity and individual variation | Difficult to establish binary cutoffs for medication or hospitalization |\n| **Prototypal** | Identifies core clinical prototype; patients must match key features | Accommodates clinical heterogeneity across patients | Fuzzy diagnostic boundaries; variable inter-rater consensus |"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Categorical vs. Dimensional 📊",
+      "content": "",
+      "quizData": {
+        "id": "q_ch1_l2_1",
+        "type": "multiple_choice",
+        "question": "What is a major conceptual criticism of the traditional categorical classification model used in earlier editions of the DSM?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It creates arbitrary all-or-nothing cutoffs, failing to capture subthreshold clinical distress and high comorbidity",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It completely forbids clinicians from billing healthcare insurance companies",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It requires every patient to undergo daily genetic genome sequencing",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It eliminates all formal criteria for major depressive episodes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Categorical models impose rigid thresholds (e.g., requiring 5 out of 9 symptoms). A patient with 4 debilitating symptoms receives no diagnosis, illustrating the categorical boundary limitation.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_3",
+      "type": "text",
+      "title": "Reliability, Validity & Comorbidity 🔬",
+      "content": "## Psychometric Standards of Diagnosis\n\nA classification manual is only as valuable as its psychometric precision:\n\n### Reliability (Consistency)\n* **Inter-Rater Reliability**: The extent to which two independent clinicians assess the same patient and arrive at identical diagnostic conclusions.\n* **Test-Retest Reliability**: Consistency of diagnostic classifications over repeated assessments when symptoms remain clinically stable.\n* In DSM-III (1980), Robert Spitzer introduced explicit operational criteria to rescue psychiatry from abysmal inter-rater agreement.\n\n### Validity (Accuracy)\n* **Construct Validity**: Does the diagnostic category accurately delineate an authentic clinical syndrome separate from other syndromes?\n* **Etiological Validity**: Do patients sharing the diagnosis share identical causal mechanisms or genetic vulnerabilities?\n* **Predictive (Prognostic) Validity**: Does the diagnostic category accurately predict future illness trajectory and treatment response?\n\n### The Challenge of Comorbidity\n* **Comorbidity**: The simultaneous presence of two or more distinct disorders in the same individual (e.g., Major Depressive Disorder and Generalized Anxiety Disorder co-occurring in 50%+ of patients).\n* High comorbidity rates suggest underlying transdiagnostic vulnerabilities (e.g., high neuroticism or emotional dysregulation) rather than entirely distinct disease entities."
+    },
+    {
+      "id": "s_l2_4",
+      "type": "quiz",
+      "title": "Quick Check: Psychometric Integrity ⚖️",
+      "content": "",
+      "quizData": {
+        "id": "q_ch1_l2_2",
+        "type": "multiple_choice",
+        "question": "If three independent psychiatrists evaluate the same patient using a standardized diagnostic interview and all three diagnose Bipolar I Disorder, the diagnostic system demonstrates high:",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Inter-rater reliability",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Etiological divergence",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Statistical regression to the mean",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Predictive invalidity",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Inter-rater reliability measures the agreement among different raters evaluating the same clinical subject.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_5",
+      "type": "text",
+      "title": "The Dangers of Stigma & The Rosenhan Study 🏷️",
+      "content": "## Labeling Theory & The Self-Fulfilling Prophecy\n\nWhile diagnostic labels facilitate insurance reimbursement and targeted research, they carry profound clinical and sociopolitical risks.\n\n### David Rosenhan's Landmark Study (1973)\nIn *'On Being Sane in Insane Places'*, psychologist David Rosenhan and seven pseudopatients gained admission to psychiatric hospitals across the US by claiming they heard empty, thudding voices saying *'empty', 'hollow', 'thud'*.\n* Once admitted, the pseudopatients ceased faking symptoms and behaved completely normally.\n* **Results**: None of the pseudopatients were detected by hospital staff. All were discharged with diagnoses of *'Schizophrenia in remission'*. Normal behaviors (such as pacing in hallways out of boredom or taking field notes) were pathologized by staff as 'agitation' or 'obsessive note-taking'.\n\n### Modern Countermeasures:\n* **Person-First Language**: Saying *'an individual living with schizophrenia'* rather than *'a schizophrenic'*.\n* Recognizing that diagnostic labels are descriptive constructs, not fixed personal identities."
+    },
+    {
+      "id": "s_l2_6",
+      "type": "quiz",
+      "title": "Quick Check: Labeling & Cognitive Bias 🎯",
+      "content": "",
+      "quizData": {
+        "id": "q_ch1_l2_3",
+        "type": "multiple_choice",
+        "question": "What key phenomenon did the Rosenhan (1973) hospital study demonstrate regarding diagnostic labels?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Diagnostic labels create confirmation bias where benign behaviors are misinterpreted as pathological signs",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Hospital nurses were significantly more accurate than chief psychiatrists at curing psychosis",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Pseudopatients were immediately exposed and arrested for fraud within twelve minutes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Biological medications were ineffective for organic bacterial infections",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Rosenhan showed that once an individual is labeled mentally ill, hospital staff interpret all subsequent benign actions through the lens of that pathology.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_7",
+      "type": "warning",
+      "title": "Clinical Warning: Diagnostic Reification ⚠️",
+      "content": "## Do Not Confuse the Map for the Territory\n\n* **Reification**: Treating an abstract, hypothetical construct (such as 'Major Depressive Disorder') as an independently existing physical object in nature.\n* Remember: The DSM is a consensual nomenclature created by expert committees. Diagnoses are evolving scientific hypotheses designed to guide treatment, not unalterable physical truths etched in stone."
+    }
+  ]
+}

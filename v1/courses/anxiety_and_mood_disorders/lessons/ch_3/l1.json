@@ -1,0 +1,93 @@
+{
+  "id": "l1",
+  "chapterId": "ch_3",
+  "title": "Anatomy of a Panic Attack: Surges & Symptoms",
+  "description": "Deconstruct DSM-5-TR panic attack criteria, 13 autonomic and cognitive symptoms, nocturnal panic, and Klein's suffocation false alarm theory.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Panic Phenomenology",
+  "slides": [
+    {
+      "id": "s_ch3_l1_1",
+      "type": "text",
+      "title": "The Physiology of a Panic Surge ⚡",
+      "content": "# What is a Panic Attack?\n\nA **Panic Attack** is an abrupt surge of intense fear or intense discomfort that reaches a crescendo peak within minutes, accompanied by severe physiological and cognitive symptoms.\n\n### The 13 Diagnostic Symptoms (At least 4 required):\n| Symptom Category | DSM-5-TR Somatic & Cognitive Manifestations |\n| :--- | :--- |\n| **Cardiovascular** | Palpitations, pounding heart, or accelerated heart rate |\n| **Respiratory** | Sensations of shortness of breath (dyspnea) or smothering; feeling of choking |\n| **Neurological / Vestibular** | Dizziness, unsteadiness, lightheadedness, or feeling faint; paresthesias (numbness/tingling) |\n| **Autonomic / Thermoregulatory** | Sweating; trembling or shaking; chills or heat sensations |\n| **Gastrointestinal** | Nausea or abdominal distress |\n| **Perceptual / Dissociative** | Derealization (feelings of unreality) or depersonalization (detached from self) |\n| **Cognitive Catastrophes** | Fear of losing control or 'going crazy'; fear of impending death |\n\n* Panic attacks can be **Expected** (tied to an obvious cue like a spider) or **Unexpected** (striking 'out of the blue' while resting)."
+    },
+    {
+      "id": "s_ch3_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Panic Attack Criteria 🩺",
+      "content": "",
+      "quizData": {
+        "id": "q_ch3_l1_1",
+        "type": "multiple_choice",
+        "question": "How quickly does a clinical panic attack typically reach its peak intensity, and how many of the 13 DSM-5-TR symptoms must be present?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Peaks within minutes; requires at least 4 of the 13 somatic or cognitive symptoms",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Builds slowly over 48 hours; requires at least 8 symptoms",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Peaks within 10 seconds; requires loss of consciousness in every case",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Only occurs during REM dreaming; requires hallucinations",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "By definition, a panic attack is an abrupt surge that reaches peak intensity within minutes and features at least 4 of the 13 characteristic somatic and cognitive symptoms.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch3_l1_3",
+      "type": "text",
+      "title": "Nocturnal Panic & The Suffocation Alarm Theory 🌙",
+      "content": "## Waking in Terror: Nocturnal Panic\n\nApproximately 40% to 70% of individuals with panic disorder experience **Nocturnal Panic Attacks**—abruptly waking from deep sleep in a state of autonomic terror.\n\n* **Distinct from Nightmares**: Polysomnography reveals that nocturnal panic occurs during **non-REM Stage 3 (slow-wave delta) sleep**, not during vivid REM dream states.\n* The individual awakens directly into tachycardia, dyspnea, and intense dread without any narrative nightmare content.\n\n### Klein's Suffocation False Alarm Theory\nPsychiatrist Donald Klein hypothesized that panic disorder originates from an evolutionary **suffocation monitor** located in the brainstem (medullary respiratory center):\n* When medullary chemoreceptors detect transient elevations in arterial carbon dioxide ($CO_2$) or brain lactate, they misinterpret this as imminent asphyxiation.\n* The brainstem instantly triggers a massive panic discharge to force rapid hyperventilation and escape."
+    },
+    {
+      "id": "s_ch3_l1_4",
+      "type": "quiz",
+      "title": "Quick Check: Suffocation False Alarm 🫁",
+      "content": "",
+      "quizData": {
+        "id": "q_ch3_l1_2",
+        "type": "multiple_choice",
+        "question": "According to Donald Klein's Suffocation False Alarm theory, what physiological stimulus triggers the brainstem to misfire a panic surge?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Hypersensitive chemoreceptors detecting slight fluctuations in carbon dioxide (CO2) or brain lactate",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Excessive oxygen saturation exceeding 100% in arterial blood",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Sudden depletion of glucose within the occipital lobe",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "A total shutdown of the cardiac sinoatrial node",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Klein proposed that brainstem suffocation monitors are hypersensitive in panic patients, erroneously firing an emergency suffocating alarm when minor CO2 or lactate shifts occur.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

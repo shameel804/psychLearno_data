@@ -1,0 +1,93 @@
+{
+  "id": "l2",
+  "chapterId": "ch_1",
+  "title": "The Neurobiology of Emotion: Amygdala & Prefrontal Cortex",
+  "description": "Deconstruct Joseph LeDoux's dual-route model of fear, cortical top-down inhibition by the vmPFC, and key neurotransmitters GABA, glutamate, and serotonin.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Neurocircuitry",
+  "slides": [
+    {
+      "id": "s_ch1_l2_1",
+      "type": "text",
+      "title": "LeDoux's Dual-Route Model of Fear 🛤️",
+      "content": "# The Dual Neural Highways\n\nNeuroscientist Joseph LeDoux uncovered that sensory information about potential threats travels through two distinct anatomical pathways simultaneously:\n\n### 1. The 'Low Road' (Subcortical: Fast & Dirty)\n* **Circuit**: Sensory Receptor $\\rightarrow$ Sensory Thalamus $\\rightarrow$ **Lateral Amygdala**.\n* **Speed**: Approximately 12 milliseconds in humans.\n* **Function**: Transmits crude, unprocessed sensory signals. It allows the amygdala to initiate emergency autonomic defenses before the conscious mind can even perceive what the stimulus is (e.g., jumping back from a coiled garden hose that looks like a snake).\n\n### 2. The 'High Road' (Cortical: Slow & Precise)\n* **Circuit**: Sensory Thalamus $\\rightarrow$ **Primary Sensory Cortex** $\\rightarrow$ **Association Cortex** $\\rightarrow$ **Amygdala**.\n* **Speed**: Approximately 30 to 40 milliseconds.\n* **Function**: Conducts high-resolution, detailed cognitive appraisal. It evaluates whether the coiled object is indeed a venomous viper or an innocuous hose, allowing top-down signals to either sustain or abort the alarm."
+    },
+    {
+      "id": "s_ch1_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: The Low Road vs. High Road ⚡",
+      "content": "",
+      "quizData": {
+        "id": "q_ch1_l2_1",
+        "type": "multiple_choice",
+        "question": "Why is the subcortical 'Low Road' pathway evolutionary advantageous even though it frequently generates false-positive alarms?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The evolutionary cost of reacting to a harmless object as a predator is low, whereas mistaking a predator for a harmless object is fatal",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The low road completely bypasses the thalamus to eliminate sensory latency",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The low road generates conscious logical deductions faster than the prefrontal cortex",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Subcortical structures consume zero glucose and oxygen during emergency activation",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Evolutionary psychology describes this as the 'smoke detector principle': natural selection favors hypersensitive threat detection because a false alarm carries minor energetic costs, whereas a false negative means death.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch1_l2_3",
+      "type": "text",
+      "title": "Cortical Regulation & Key Neurotransmitters 🧠",
+      "content": "## Top-Down Regulation\n\nThe amygdala is not an uncontrolled rogue organ. Under healthy conditions, it is tightly regulated by the **prefrontal cortex (PFC)**:\n\n* **Ventromedial Prefrontal Cortex (vmPFC)**: Directly projects inhibitory signals to the intercalated GABAergic neurons of the amygdala, serving as the biological brake pedal that extinguishes conditioned fear.\n* **Anterior Cingulate Cortex (ACC)**: Monitors conflict, emotional appraisal, and error detection.\n\n### Neurochemical Mediators\n| Neurotransmitter | Physiological Role in Anxiety | Clinical Significance |\n| :--- | :--- | :--- |\n| **GABA** (Gamma-Aminobutyric Acid) | Primary inhibitory neurotransmitter; opens chloride channels, hyperpolarizing neurons | Target of benzodiazepines (positive allosteric modulators) |\n| **Glutamate** | Primary excitatory neurotransmitter; binds NMDA and AMPA receptors | Crucial for synaptic plasticity and fear learning extinction |\n| **Serotonin** (5-HT) | Modulates emotional tone, impulsivity, and amygdala reactivity | Upregulated by Selective Serotonin Reuptake Inhibitors (SSRIs) |\n| **Norepinephrine** (NE) | Locus coeruleus signaling; drives vigilance, tachycardia, and arousal | Hyperactive in panic disorder and trauma flashbacks |"
+    },
+    {
+      "id": "s_ch1_l2_4",
+      "type": "quiz",
+      "title": "Quick Check: Neurochemical Modulation 💊",
+      "content": "",
+      "quizData": {
+        "id": "q_ch1_l2_2",
+        "type": "multiple_choice",
+        "question": "Which neurochemical mechanism best explains the rapid anxiolytic effect produced by benzodiazepine medications?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Enhancing the inhibitory action of GABA by binding allosterically to GABAA receptor complexes",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Directly blocking postsynaptic glutamate NMDA receptors in the hippocampus",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Selectively preventing the presynaptic reuptake of dopamine in the prefrontal cortex",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Depleting acetylcholine reserves within the neuromuscular junction",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Benzodiazepines bind to allosteric sites on GABAA receptors, increasing chloride ion influx, hyperpolarizing neuronal membranes, and dampening central nervous system excitability.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

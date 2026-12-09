@@ -1,0 +1,73 @@
+{
+  "id": "l3",
+  "chapterId": "ch_1",
+  "title": "Research Methods in Health Psychology",
+  "description": "Distinguish correlational studies, prospective cohorts, and randomized controlled trials to evaluate health claims critically.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Methodology",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Correlation vs. Causation 📊",
+      "content": "# Why Headlines Mislead Us\n\nSuppose a study finds that people who drink three cups of coffee a day live longer. Does coffee *cause* longevity?\n\nNot necessarily! **Correlational studies** measure whether two variables move together, but **correlation does not prove causation**. Two traps often hide behind correlations:\n\n1. **Reverse Causality:** Maybe healthier people are simply more able to tolerate caffeine, rather than coffee making them healthy.\n2. **Third Variable (Confound):** Maybe coffee drinkers in the study also walk to work or socialize more—and *those* habits extend life."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Quick Check 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "A survey finds that people who own expensive running shoes have lower resting heart rates. If wealth allows people both to buy expensive shoes and to afford gym memberships and healthy food, wealth is acting as a:",
+        "options": [
+          {"id": "opt1", "text": "Random assignment", "isCorrect": false},
+          {"id": "opt2", "text": "Third variable (confound)", "isCorrect": true},
+          {"id": "opt3", "text": "Placebo response", "isCorrect": false},
+          {"id": "opt4", "text": "Dependent variable", "isCorrect": false}
+        ],
+        "explanation": "A third variable (socioeconomic wealth) explains both shoe purchases and heart health, creating a correlation without shoes causing lower heart rate.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Prospective Cohorts vs. RCTs 🔬",
+      "content": "# Choosing the Right Study Design\n\nHealth psychologists rely on three major designs, each with strengths and limits:\n\n| Design | How It Works | Can It Prove Cause? | Best Used When |\n| :--- | :--- | :--- | :--- |\n| **Cross-Sectional** | Snapshot at one point in time | No | Estimating current prevalence |\n| **Prospective Cohort** | Follows healthy people forward over years (e.g., Framingham Heart Study) | Suggests temporal order, not full proof | Studying risks we cannot ethically assign (like smoking) |\n| **Randomized Controlled Trial (RCT)** | Randomly assigns people to treatment vs. control group | **Yes** (gold standard) | Testing a therapy, drug, or stress program |"
+    },
+    {
+      "id": "s_l3_4",
+      "type": "quiz",
+      "title": "Quick Check 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_2",
+        "type": "multiple_choice",
+        "question": "Why can researchers NOT use a Randomized Controlled Trial to test whether 20 years of heavy smoking causes lung cancer in humans?",
+        "options": [
+          {"id": "opt1", "text": "RCTs cannot measure lung health", "isCorrect": false},
+          {"id": "opt2", "text": "It is unethical to randomly assign participants to a harmful behavior like heavy smoking", "isCorrect": true},
+          {"id": "opt3", "text": "Prospective cohorts are always faster than RCTs", "isCorrect": false},
+          {"id": "opt4", "text": "Smoking is a psychological variable, not a behavioral one", "isCorrect": false}
+        ],
+        "explanation": "Ethics forbid assigning people to known harms, so researchers use prospective cohort studies that track smokers and non-smokers over decades.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_5",
+      "type": "tip",
+      "title": "Double-Blind Magic 🕶️",
+      "content": "## Preventing Bias in Trials\n\nIn a **single-blind** trial, participants don't know whether they received the active treatment or a control. In a **double-blind** trial, *neither* the participants nor the researchers measuring outcomes know who got which condition until the study ends. This prevents experimenter expectations from subtly skewing results."
+    },
+    {
+      "id": "s_l3_6",
+      "type": "exercise",
+      "title": "Critique a Health Headline ✍️",
+      "content": "## Critical Thinking Drill\n\nImagine seeing this headline: *\"Study: People Who Eat Dark Chocolate Every Day Have 30% Less Anxiety!\"*\n\nBefore stocking up on chocolate, ask three health-psychology questions:\n1. Was this a **cross-sectional** survey or an **RCT**?\n2. Could **reverse causality** explain it (calm people eat more mindfully)?\n3. What **confounding variables** (income, sleep, overall diet) were controlled?"
+    }
+  ]
+}

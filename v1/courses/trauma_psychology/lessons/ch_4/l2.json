@@ -1,0 +1,99 @@
+{
+  "id": "l2",
+  "chapterId": "ch_4",
+  "title": "The Adverse Childhood Experiences (ACE) Study",
+  "description": "Deconstruct Felitti and Anda's seminal CDC-Kaiser ACE Study, toxic stress biology, and long-term epidemiological health outcomes.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Developmental Epidemiology",
+  "slides": [
+    {
+      "id": "s_ch4_l2_1",
+      "type": "text",
+      "title": "The Landmark CDC-Kaiser ACE Study \ud83d\udd2c",
+      "content": "# The Epidemiology of Childhood Adversity\n\nConducted in the late 1990s by Dr. Vincent Felitti and Dr. Robert Anda on over 17,000 adult participants, the **Adverse Childhood Experiences (ACE) Study** revolutionized public health by revealing the staggering connection between childhood adversity and adult physical disease.\n\n### The 10 Core ACE Categories\nThe survey measures 10 types of childhood trauma occurring prior to age 18:\n* **Abuse**: (1) Physical Abuse, (2) Emotional Abuse, (3) Sexual Abuse.\n* **Neglect**: (4) Physical Neglect, (5) Emotional Neglect.\n* **Household Dysfunction**: (6) Parental Substance Abuse, (7) Parental Mental Illness, (8) Incarcerated Household Member, (9) Domestic Violence against Mother, (10) Parental Separation / Divorce.\n\nEach positive category adds **1 point** to an individual's ACE score (ranging from 0 to 10)."
+    },
+    {
+      "id": "s_ch4_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Calculating ACE Scores \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_ch4_l2_1",
+        "type": "multiple_choice",
+        "question": "A client experienced severe emotional abuse, witnessed severe domestic violence against their mother, and grew up with a parent who suffered from severe alcoholism. What is this client's ACE score?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "3 (one point for each distinct ACE category experienced)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "10 (maximum score automatically assigned)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "1 (only physical injuries count toward the total)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "0 (substance abuse is excluded from ACE metrics)",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The ACE tool scores 1 point per category endorsed: emotional abuse (1) + domestic violence (1) + parental alcoholism (1) = ACE score of 3.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch4_l2_3",
+      "type": "text",
+      "title": "The Dose-Response Relationship & Toxic Stress \ud83d\udcc8",
+      "content": "# The Graded Dose-Response Gradient\n\nThe ACE study uncovered a powerful, graded **dose-response relationship**: as an individual's ACE score climbs, the risk of developing catastrophic health, mental, and social problems in adulthood increases exponentially:\n\n* **ACE Score >= 4 Compared to Score 0**:\n  * **460% increase** in risk of suffering clinical depression.\n  * **1,220% (12-fold) increase** in attempted suicide.\n  * **700% increase** in developing chronic alcoholism.\n  * **240% increase** in contracting hepatitis or sexually transmitted infections.\n  * Substantial elevations in ischemic heart disease, chronic obstructive pulmonary disease (COPD), and autoimmune disorders.\n\n### Toxic Stress Physiology\nChildhood adversity is not just 'remembered'\u2014it biological alters brain architecture, resets the HPA axis, shortens telomeres, and keeps inflammatory immune markers chronically elevated across the lifespan."
+    },
+    {
+      "id": "s_ch4_l2_4",
+      "type": "quiz",
+      "title": "Quick Check: The Dose-Response Gradient \ud83c\udfaf",
+      "content": "",
+      "quizData": {
+        "id": "q_ch4_l2_2",
+        "type": "multiple_choice",
+        "question": "What primary public health finding emerged from the dose-response relationship in the ACE study?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Higher ACE scores correlate in a graded, predictable manner with dramatic increases in adult chronic illness, mental health disorders, and premature mortality",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Childhood adversity has zero measurable impact on adult cardiovascular health",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Only sexual abuse predicts negative outcomes; household dysfunction is completely benign",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "ACE scores decrease as an individual gets older due to natural cell regeneration",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The landmark ACE discovery demonstrated a graded dose-response curve: cumulative childhood adversity directly drives adult physical morbidity, addiction, and psychiatric mortality.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch4_l2_5",
+      "type": "warning",
+      "title": "Clinical Warning: ACE Scores Are Not Destiny \u26a0\ufe0f",
+      "content": "## Avoiding Epidemiological Fatalism\n\nClinicians must remember that the ACE questionnaire was designed as an **epidemiological population research instrument**, not an individual prognostic crystal ball:\n\n* **A high ACE score is not a life sentence**: It does not measure protective factors, relational resilience, adult healing, or community support.\n* **Never weaponize the score**: Use the ACE framework to foster compassionate self-understanding, never to tell a patient they are biologically doomed."
+    }
+  ]
+}

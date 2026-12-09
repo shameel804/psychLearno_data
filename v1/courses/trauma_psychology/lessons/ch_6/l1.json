@@ -1,0 +1,99 @@
+{
+  "id": "l1",
+  "chapterId": "ch_6",
+  "title": "The Clinician-Administered PTSD Scale (CAPS-5)",
+  "description": "Master the gold-standard semi-structured interview for PTSD: CAPS-5 administration, 5-point ordinal scoring, and DSM-5-TR diagnostic mapping.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Clinical Assessment",
+  "slides": [
+    {
+      "id": "s_ch6_l1_1",
+      "type": "text",
+      "title": "The Gold Standard: The CAPS-5 \ud83d\udccb",
+      "content": "# The Gold Standard of PTSD Assessment\n\nThe **Clinician-Administered PTSD Scale for DSM-5 (CAPS-5)**, developed by the National Center for PTSD, is universally recognized as the gold-standard semi-structured interview for establishing a definitive diagnosis of PTSD in clinical and forensic settings.\n\n### Administration Overview\n* **Structure**: 30 structured interview questions corresponding directly to DSM-5-TR diagnostic criteria.\n* **Administration Time**: 45 to 90 minutes depending on trauma complexity.\n* **Dual Assessment**: Evaluates both past-month (current diagnosis) and lifetime diagnostic status.\n* **Behavioral Anchors**: The clinician does not simply accept a 'yes' or 'no'\u2014each question features standardized behavioral probes to evaluate explicit symptom manifestations."
+    },
+    {
+      "id": "s_ch6_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: CAPS-5 Clinical Status \ud83e\udde0",
+      "content": "",
+      "quizData": {
+        "id": "q_ch6_l1_1",
+        "type": "multiple_choice",
+        "question": "Why is the CAPS-5 considered the gold standard for clinical and forensic PTSD evaluation, rather than self-report questionnaires?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It is a comprehensive clinician-administered interview that rigorously probes symptom frequency, intensity, behavioral anchors, and objective impairment",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It is the only test that measures direct cerebrospinal fluid catecholamine levels",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It can be completed automatically by artificial intelligence without clinical supervision",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It guarantees that no patient will ever experience distress during testing",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The CAPS-5 uses structured clinical probing with behavioral anchors, allowing clinicians to objectively determine true symptom presence and rule out malingering or misunderstanding.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch6_l1_3",
+      "type": "text",
+      "title": "The 5-Point Ordinal Severity Metric \ud83d\udccf",
+      "content": "# CAPS-5 Scoring Architecture\n\nUnlike older versions that scored frequency and intensity separately, the CAPS-5 integrates frequency and intensity into a single **5-point ordinal severity rating (0 to 4)** for each symptom item:\n\n* **0 = Absent**: The symptom did not occur, or occurs at subclinical levels.\n* **1 = Mild / Subthreshold**: Occurs minimally, with little to no distress or functional disruption.\n* **2 = Moderate / Threshold**: Occurs with clear regularity and causes noticeable distress, but remains manageable. **(Score >= 2 is required to count as an endorsed symptom!)**\n* **3 = Severe / Markedly Elevated**: Occurs frequently, produces marked distress, and severely disrupts functioning.\n* **4 = Extreme / Incapacitating**: Continuous, overwhelming symptom manifestation causing total incapacitation.\n\n### The Diagnostic Rule\nA symptom is officially considered **endorsed (present)** only if it receives a rating of **2 (Moderate) or higher**."
+    },
+    {
+      "id": "s_ch6_l1_4",
+      "type": "quiz",
+      "title": "Quick Check: The CAPS-5 Scoring Threshold \ud83c\udfaf",
+      "content": "",
+      "quizData": {
+        "id": "q_ch6_l1_2",
+        "type": "multiple_choice",
+        "question": "On the CAPS-5 ordinal rating scale (0 to 4), what minimum item score is required for a symptom to be counted as clinically present for DSM-5-TR diagnostic calculation?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "A score of 2 (Moderate / Threshold) or higher",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "A score of 1 (Mild / Subthreshold)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "A score of 4 (Extreme) exclusively",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Any score greater than 0",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Under the standard CAPS-5 scoring rule (the F1/I2 rule equivalent in CAPS-5), an item must receive a score of at least 2 (Moderate) to meet diagnostic threshold.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch6_l1_5",
+      "type": "tip",
+      "title": "Interviewing Skill: Pacing the Interview \ud83d\udca1",
+      "content": "## Clinical Compassion During CAPS-5\n\nAdministering the CAPS-5 can be emotionally taxing for trauma survivors:\n\n* **Frame the interview**: Inform the client: *'I will be asking specific questions about your reactions. You do not need to describe the graphic details of what happened; we are looking at how it affects you today.'*\n* **Take breaks**: Check in periodically and offer grounding pauses if autonomic hyperarousal spikes."
+    }
+  ]
+}

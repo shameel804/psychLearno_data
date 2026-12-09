@@ -1,0 +1,140 @@
+{
+  "id": "l4",
+  "chapterId": "ch_8",
+  "title": "Forensic Psychology: Competence, Insanity & Commitment",
+  "description": "Master the Dusky trial competence standard, M'Naghten and Model Penal Code insanity tests, civil commitment, and the Tarasoff duty to protect.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Forensics & Legal Ethics",
+  "slides": [
+    {
+      "id": "s_l4_1",
+      "type": "text",
+      "title": "Competence to Stand Trial: The Dusky Standard ⚖️",
+      "content": "# Psychology at the Bar\n\nForensic psychology bridges clinical science with jurisprudence. Legal concepts are constitutional standards established by appellate courts, not clinical diagnoses.\n\n### Competence to Stand Trial (CST)\n* Evaluates the defendant's **PRESENT mental state at the time of legal proceedings**.\n* Rooted in the Sixth Amendment right to a fair trial and the landmark U.S. Supreme Court decision **Dusky v. United States (1960)**:\n\n> *'A defendant is competent to stand trial if they have: (1) sufficient present ability to consult with their lawyer with a reasonable degree of rational understanding, and (2) a rational as well as factual understanding of the proceedings against them.'*\n\n### The Two Competence Prongs:\n1. **Factual Understanding**: Knowing the roles of the courtroom participants (judge, jury, prosecutor, defense counsel), the nature of the charges, and potential penalties.\n2. **Rational Understanding & Capacity to Assist Counsel**: Ability to make reasoned legal decisions (e.g., accepting a plea bargain) and cooperate productively with defense counsel without delusional paranoia distorting courtroom strategy.\n* *Outcome*: If found Incompetent to Stand Trial (IST), the trial is halted, and the defendant is committed for **competency restoration** (usually psychiatric medication in a forensic hospital)."
+    },
+    {
+      "id": "s_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: The Dusky Competence Standard 🏛️",
+      "content": "",
+      "quizData": {
+        "id": "q_ch8_l4_1",
+        "type": "multiple_choice",
+        "question": "What does an evaluation of Competence to Stand Trial (CST) under the Dusky standard assess?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The defendant's current, present mental capacity to rationally understand courtroom proceedings and assist their defense attorney",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The defendant's mental state at the exact moment the crime was committed 2 years ago",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Whether the defendant has an IQ score above 130",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Whether the defendant is guilty of the alleged felony",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Competence to Stand Trial focuses strictly on the defendant's present courtroom functioning and ability to assist counsel, completely independent of guilt or past mental state.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_3",
+      "type": "text",
+      "title": "The Insanity Defense: Criminal Responsibility 📜",
+      "content": "## Mental State at the Time of the Offense (MSO)\n\nUnlike competence (which assesses *present* trial ability), the **Insanity Defense (Not Guilty by Reason of Insanity - NGRI)** evaluates the defendant's **mental state at the exact moment the criminal offense occurred**.\n\n### Legal Standards for Insanity:\n1. **The M'Naghten Rule (1843 - The Cognitive Test)**:\n   * Due to a disease of the mind, the defendant: (1) Did not understand the nature and quality of the act, OR (2) Did not know that what they were doing was morally or legally wrong.\n2. **The Irresistible Impulse Test (Volitional Test)**:\n   * Even if the defendant knew the act was wrong, mental illness destroyed their free will and power to choose, compelling the act.\n3. **The American Law Institute (ALI) / Model Penal Code Standard**:\n   * Combines cognitive and volitional prongs: lacked substantial capacity either to *appreciate the criminality of their conduct* (cognitive) OR *conform their conduct to the requirements of the law* (volitional).\n\n### Common Public Myths vs. Empirical Reality:\n\n| Public Myth | Empirical Forensic Reality |\n| :--- | :--- |\n| *'Insanity is used constantly by clever criminals to escape punishment'* | Raised in **less than 1% of all felony indictments** |\n| *'When raised, it almost always succeeds'* | Fails in **75% of the cases where it is attempted** (succeeds in only 0.25% of all trials) |\n| *'NGRI defendants go free immediately'* | Committed indefinitely to secure forensic psychiatric hospitals; **average hospital stay is often longer than the equivalent prison sentence!** |"
+    },
+    {
+      "id": "s_l4_4",
+      "type": "quiz",
+      "title": "Quick Check: The M'Naghten Insanity Rule ⚖️",
+      "content": "",
+      "quizData": {
+        "id": "q_ch8_l4_2",
+        "type": "multiple_choice",
+        "question": "Under the classic M'Naghten rule, what cognitive deficit must be established to secure a verdict of Not Guilty by Reason of Insanity?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Due to a mental defect, the defendant did not understand the nature of the act, or did not know that what they were doing was wrong",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The defendant felt angry at the victim during a heated argument",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The defendant consumed three beers prior to driving",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The defendant's attorney failed the bar examination",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "M'Naghten is a strict cognitive test: the defendant must either fail to comprehend the nature of their physical action or fail to know that the action was wrong.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_5",
+      "type": "text",
+      "title": "Civil Commitment & The Tarasoff Mandate 🚨",
+      "content": "## Ethical & Legal Mandates\n\n### Involuntary Civil Commitment\nThe legal process by which an individual with severe mental illness is detained in a psychiatric facility against their will:\n* **Constitutional Standard** (*O'Connor v. Donaldson*, 1975): A state cannot constitutionally confine a non-dangerous individual who is capable of surviving safely in freedom.\n* **Modern Criteria**: Must prove by clear and convincing evidence that due to mental illness, the person is:\n  1. An **imminent danger to self** (active suicidal intent/behavior).\n  2. An **imminent danger to others** (active violent threats/acts).\n  3. **Grave disability** (inability to provide for basic survival needs: food, shelter, clothing).\n\n### The Tarasoff Ruling: The Duty to Protect\n* *Tarasoff v. Regents of the University of California (1976)*: Prosenjit Poddar disclosed to his university psychologist that he intended to kill Tatiana Tarasoff. The psychologist notified campus police, but no warning was given to Tatiana or her family. Poddar subsequently murdered her.\n* **The Legal Mandate**: When a mental health clinician determines that a patient presents a **serious, credible danger of violence to a reasonably identifiable third party**, the clinician has an affirmative **Duty to Protect** the potential victim.\n* *Action Required*: The clinician must legally breach patient confidentiality to warn the intended victim, notify local law enforcement, or initiate emergency hospitalization."
+    },
+    {
+      "id": "s_l4_6",
+      "type": "quiz",
+      "title": "Quick Check: The Tarasoff Mandate 📞",
+      "content": "",
+      "quizData": {
+        "id": "q_ch8_l4_3",
+        "type": "multiple_choice",
+        "question": "Under the California Tarasoff ruling, what legal duty overrides psychotherapist-patient confidentiality?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The duty to protect an identifiable potential victim when a patient communicates a credible, serious threat of violence",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The duty to report all patients who fail to pay their therapy fees on time",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The duty to inform insurance companies of a patient's political views",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The duty to notify employers whenever a patient takes vacation leave",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tarasoff established that protective privilege ends where public peril begins: therapists must breach confidentiality to protect identifiable targets of credible violent threats.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l4_7",
+      "type": "exercise",
+      "title": "Forensic Ethics Exercise: Tarasoff Case Formulation ⚖️",
+      "content": "## Clinical Ethics in Crisis\n\nA therapy patient, 'Greg', furious over a divorce, states: *'I bought a shotgun yesterday. Tomorrow at 9 AM, I am going to my ex-wife Sarah's office at 400 Main Street and shooting her.'*\n\n1. **Identify Tarasoff Thresholds**: Is there an explicit threat? (Yes). Is there a lethal plan and means? (Yes). Is the victim identifiable? (Yes: Sarah at her office).\n2. **Required Action**: You must immediately notify law enforcement and take reasonable steps to warn Sarah directly.\n3. **Documentation**: Document exact quotes, clinical rationale, time stamps of calls, and notifications made."
+    }
+  ]
+}

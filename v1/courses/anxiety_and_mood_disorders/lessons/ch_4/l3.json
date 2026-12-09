@@ -1,0 +1,93 @@
+{
+  "id": "l3",
+  "chapterId": "ch_4",
+  "title": "Exposure and Response Prevention (ERP)",
+  "description": "Master the gold-standard behavioral protocol: constructing SUDS hierarchies, blocking compulsive neutralization, and inhibitory learning models.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "ERP Intervention",
+  "slides": [
+    {
+      "id": "s_ch4_l3_1",
+      "type": "text",
+      "title": "The Gold Standard: Exposure & Response Prevention (ERP) 🛡️",
+      "content": "# Exposure and Response Prevention (ERP)\n\nPioneered by clinical psychologist Edna Foa, **ERP** is the first-line, evidence-based psychotherapy for OCD.\n\n### The Two Interlocking Pillars:\n1. **Exposure (E)**: Prolonged, repeated, and voluntary contact with the objects, images, or thoughts that provoke obsessive fear (e.g., touching a public bathroom doorknob, imagining a terrible outcome).\n2. **Response Prevention (RP)**: The absolute and voluntary refusal to engage in any overt or covert compulsive ritual, checking behavior, or reassurance-seeking to neutralize the distress.\n\n### Why ERP Works: Inhibitory Learning\n* **Old Model (Habituation)**: Thought that distress must simply drop down during the session.\n* **Modern Model (Inhibitory Learning - Craske)**: ERP creates **new inhibitory neural memories** that compete with the old fear conditioning. The patient learns: *'I can tolerate intense uncertainty and disgust, and my feared catastrophe DOES NOT occur even when I refuse to wash.'*"
+    },
+    {
+      "id": "s_ch4_l3_2",
+      "type": "quiz",
+      "title": "Quick Check: The Two Pillars of ERP 🎯",
+      "content": "",
+      "quizData": {
+        "id": "q_ch4_l3_1",
+        "type": "multiple_choice",
+        "question": "What happens to the therapeutic efficacy of an ERP trial if a patient touches a contaminated object (Exposure) but then secretly washes their hands for 3 seconds (compulsion)?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The trial fails because the neutralization behavior reinforces the belief that the compulsion was necessary for safety",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The trial is still 100% successful because the exposure phase was completed",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It permanently cures the CSTC loop through partial extinction",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The patient develops instant immunity to obsessive doubting",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Response prevention must be complete; even brief or subtle compulsions maintain the operant cycle by falsely convincing the brain that disaster was averted by the ritual.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch4_l3_3",
+      "type": "text",
+      "title": "Constructing an ERP Hierarchy: The SUDS Scale 🪜",
+      "content": "## Building the Exposure Ladder\n\nTherapists and clients collaborate to construct a graded exposure hierarchy using the **Subjective Units of Distress Scale (SUDS)**, scored from 0 (complete calm) to 100 (maximum imaginable panic):\n\n| Step | Exposure Task | Feared Obsession / Consequence | Response Prevention Rule | SUDS Rating |\n| :--- | :--- | :--- | :--- | :--- |\n| 1 | Touching clean office desk and eating a chip | Contracting bacterial sickness | No hand sanitizing for 2 hours | 35 |\n| 2 | Touching public library computer keyboard | Becoming contaminated with flu virus | No washing hands before driving home | 55 |\n| 3 | Touching public transit handrail | Spreading disease to family members | No hand washing or clothes changing | 75 |\n| 4 | Touching hospital outpatient waiting room floor | Fatal sepsis contamination | No washing until scheduled bedtime shower | 95 |"
+    },
+    {
+      "id": "s_ch4_l3_4",
+      "type": "quiz",
+      "title": "Quick Check: ERP Hierarchy Principles 📈",
+      "content": "",
+      "quizData": {
+        "id": "q_ch4_l3_2",
+        "type": "multiple_choice",
+        "question": "When designing an ERP hierarchy, why is it critical to explicitly establish the 'Response Prevention Rule' before initiating each exposure step?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "To identify and pre-emptively block both overt and covert rituals that would otherwise neutralize the exposure",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "To guarantee that the patient's blood pressure drops to near-zero levels",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "To allow the patient to negotiate taking extra tranquilizers during the task",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "To prove that the therapist has legal power of attorney",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Without explicit response prevention rules, patients instinctively substitute subtle covert rituals or partial cleaning, which sabotages the inhibitory learning process.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

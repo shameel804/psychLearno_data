@@ -1,0 +1,93 @@
+{
+  "id": "l1",
+  "chapterId": "ch_5",
+  "title": "Major Depressive Episode: Clinical Features & Specifiers",
+  "description": "Master DSM-5-TR criteria using the SIGECAPS framework, explore melancholic vs atypical features, and evaluate peripartum and psychotic specifiers.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Depression Phenomenology",
+  "slides": [
+    {
+      "id": "s_ch5_l1_1",
+      "type": "text",
+      "title": "The Anatomy of a Major Depressive Episode 🌧️",
+      "content": "# Major Depressive Disorder (MDD)\n\nUnder DSM-5-TR guidelines, a **Major Depressive Episode** requires the presence of **at least 5 of the following 9 symptoms** during the same **2-week period**, representing a clear change from previous functioning.\n\n* **Cardinal Rule**: At least ONE of the symptoms must be either **(1) Depressed Mood** or **(2) Anhedonia** (loss of interest or pleasure in almost all activities).\n\n### The Clinical SIGECAPS Framework:\n| Letter | Diagnostic Symptom | Manifestation |\n| :--- | :--- | :--- |\n| **S** | **Sleep** disturbance | Insomnia (initial, middle, or terminal early-morning awakening) OR Hypersomnia |\n| **I** | **Interest** deficit | Marked anhedonia across hobbies, work, social life, and intimacy |\n| **G** | **Guilt** / Worthlessness | Excessive, inappropriate, or delusional feelings of self-reproach |\n| **E** | **Energy** loss | Pervasive chronic fatigue; even minor tasks require monumental effort |\n| **C** | **Concentration** impairment | Indecisiveness, memory fog, slowed processing speed |\n| **A** | **Appetite** / Weight shift | Unintentional weight loss/gain ($>5\\%$ in a month) or daily appetite change |\n| **P** | **Psychomotor** changes | Observable psychomotor agitation (pacing) OR psychomotor retardation (slowed speech/gait) |\n| **S** | **Suicidal** ideation | Recurrent thoughts of death, passive death wishes, active intent, or suicide attempts |"
+    },
+    {
+      "id": "s_ch5_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Core MDD Criteria 📋",
+      "content": "",
+      "quizData": {
+        "id": "q_ch5_l1_1",
+        "type": "multiple_choice",
+        "question": "Which symptom combination is legally and clinically required to meet DSM-5-TR Criterion A for a Major Depressive Episode?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "At least 5 of 9 SIGECAPS symptoms present for 2 weeks, with at least one being depressed mood or anhedonia",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "All 9 symptoms present continuously for at least 6 months",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Any 3 somatic symptoms occurring after an identifiable grief event",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Documented low serotonin metabolites measured in cerebrospinal fluid",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "DSM-5-TR requires at least 5 of the 9 SIGECAPS symptoms persisting for at least 2 weeks, and at least one must be depressed mood or loss of interest/pleasure (anhedonia).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch5_l1_3",
+      "type": "text",
+      "title": "Clinical Specifiers: Melancholic vs. Atypical Features 🎭",
+      "content": "## Diagnostic Specifiers in MDD\n\nDepressive episodes present with distinct phenotypic variations called **specifiers**:\n\n### 1. Melancholic Features (Severe Endogenous Presentation)\n* Complete loss of pleasure in all activities; lack of mood reactivity (does not brighten even temporarily when something good happens).\n* Distinct quality of depressed mood (profound despondency/emptiness), depression regularly worse in the morning, early morning awakening (at least 2 hours before normal), and severe psychomotor retardation.\n\n### 2. Atypical Features (Reactivity & Somatic Heaviness)\n* **Mood Reactivity**: The individual's mood brightens in response to actual or potential positive events.\n* Accompanied by **at least 2 of the following**:\n  1. Significant weight gain or increase in appetite (hyperphagia / carbohydrate craving)\n  2. Hypersomnia (sleeping $>10$ hours/day)\n  3. **Leaden paralysis** (heavy, lead-like feelings in arms or legs)\n  4. Long-standing pattern of interpersonal rejection sensitivity."
+    },
+    {
+      "id": "s_ch5_l1_4",
+      "type": "quiz",
+      "title": "Quick Check: Atypical Depressive Specifier 🪶",
+      "content": "",
+      "quizData": {
+        "id": "q_ch5_l1_2",
+        "type": "multiple_choice",
+        "question": "A depressed patient reports that their mood temporarily lifts when visited by friends, but they sleep 12 hours a day, crave sugary foods, and feel their limbs are weighed down by heavy lead. Which specifier applies?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "With Atypical Features",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "With Melancholic Features",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "With Catatonic Features",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "With Seasonal Pattern exclusively",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Atypical features are defined by preserved mood reactivity, hypersomnia, hyperphagia, leaden paralysis in the extremities, and rejection sensitivity.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

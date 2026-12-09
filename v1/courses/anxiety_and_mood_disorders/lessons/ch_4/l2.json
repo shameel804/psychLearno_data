@@ -1,0 +1,93 @@
+{
+  "id": "l2",
+  "chapterId": "ch_4",
+  "title": "Neurocircuitry & Cognitive Models: The CSTC Loop",
+  "description": "Examine Cortico-Striato-Thalamo-Cortical (CSTC) circuit hyperactivity ('brain lock'), Salkovskis' cognitive model, and Thought-Action Fusion.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Neurobiology & Cognition",
+  "slides": [
+    {
+      "id": "s_ch4_l2_1",
+      "type": "text",
+      "title": "The CSTC Loop: The 'Brain Lock' Circuit 🧠",
+      "content": "# The Cortico-Striato-Thalamo-Cortical (CSTC) Circuit\n\nFunctional neuroimaging (fMRI, PET) reveals that OCD is rooted in hyperactivity within a dedicated fronto-striatal neural network known as the **CSTC Loop**:\n\n```text\n      [Orbitofrontal Cortex (OFC)]  <── Hyperactive 'Error Detector' (Something is wrong!)\n                   │\n                   ▼\n   [Anterior Cingulate Cortex (ACC)] <── Drives Emotional Distress & Visceral Urgency\n                   │\n                   ▼\n        [Striatum (Caudate Nucleus)] <── 'Gating Deficit': Fails to filter/inhibit signals\n                   │\n                   ▼\n               [Thalamus]            <── Relays uncontrolled excitation back to Cortex!\n```\n\n### The Neurobiological Gating Failure:\n* In healthy brains, the **caudate nucleus** filters out minor intrusive or irrelevant sensory-motor thoughts.\n* In OCD, striatal gating fails. The hyperactive direct excitatory pathway overpowers the indirect inhibitory pathway, locking the brain into an unrelenting error signal that will not clear until a compulsion is executed."
+    },
+    {
+      "id": "s_ch4_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: CSTC Neurocircuitry 🔬",
+      "content": "",
+      "quizData": {
+        "id": "q_ch4_l2_1",
+        "type": "multiple_choice",
+        "question": "Which brain structure within the CSTC circuit exhibits a structural or functional 'gating deficit', failing to filter out intrusive signals and leading to the 'brain lock' of OCD?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The Caudate Nucleus (Striatum)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The Occipital Visual Cortex",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The Cervical Spinal Ganglion",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The Pituitary Anterior Lobe",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The caudate nucleus in the basal ganglia normally acts as a gating filter; in OCD, striatal dysfunction allows unchecked primitive distress signals from the OFC to circulate indefinitely.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch4_l2_3",
+      "type": "text",
+      "title": "Cognitive Models: Thought-Action Fusion & Responsibility ⚖️",
+      "content": "## Salkovskis' Cognitive Appraisal Model\n\nPsychologist Paul Salkovskis demonstrated that over 90% of non-clinical human populations experience occasional intrusive, violent, or bizarre thoughts. Why do only some people develop OCD?\n* The disorder develops because the OCD patient makes a catastrophic appraisal: **Inflated Responsibility** (*'Because I thought this, I am personally responsible for preventing catastrophe'*).\n\n### Thought-Action Fusion (TAF)\nCoined by Stanley Rachman, TAF is a cognitive distortion where the boundary between mental thoughts and external physical reality dissolves:\n\n1. **Moral TAF**: Believing that having an unacceptable intrusive thought is morally equivalent to performing the actual behavior (*'Thinking about harming my brother makes me just as evil as a murderer'*).\n2. **Likelihood TAF**: Believing that having an intrusive thought increases the real-world statistical probability that the catastrophic event will occur (*'If I think about a car crash, I make it more likely to happen'*)."
+    },
+    {
+      "id": "s_ch4_l2_4",
+      "type": "quiz",
+      "title": "Quick Check: Thought-Action Fusion 💡",
+      "content": "",
+      "quizData": {
+        "id": "q_ch4_l2_2",
+        "type": "multiple_choice",
+        "question": "A patient believes that having an intrusive mental image of a plane crashing makes it statistically more likely that their spouse's flight will crash. Which cognitive bias is operating?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Likelihood Thought-Action Fusion",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Moral Thought-Action Fusion",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Interoceptive Classical Conditioning",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Dichotomous Categorical Reasoning",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Likelihood Thought-Action Fusion is the specific cognitive distortion where having an internal mental thought is believed to directly alter external statistical probabilities.",
+        "xpReward": 10
+      }
+    }
+  ]
+}
