@@ -1,0 +1,67 @@
+{
+  "id": "l2",
+  "chapterId": "ch_2",
+  "title": "The Two Stress Highways: SAM & HPA Axes",
+  "description": "Trace the fast adrenaline surge of the SAM axis and the slower cortisol cascade of the HPA axis.",
+  "xpReward": 30,
+  "estimatedMinutes": 7,
+  "section": "Neurobiology",
+  "slides": [
+    {
+      "id": "s_ch2_l2_1",
+      "type": "text",
+      "title": "The Fast Track: SAM Axis ⚡",
+      "content": "# Seconds Matter\n\nWhen you hear a loud crash behind you, your body reacts in milliseconds via the **SAM Axis (Sympathetic-Adrenomedullary Axis)**:\n\n1. The **hypothalamus** signals the spinal cord and sympathetic nerves.\n2. The **adrenal medulla** (inner core of the adrenal glands) dumps **epinephrine (adrenaline)** and **norepinephrine** into the bloodstream.\n3. Within seconds, heart rate spikes, blood pressure rises, and stored glycogen turns into quick energy.\n\nThink of the SAM axis as **text messaging**: ultra-fast, high-voltage, and built for immediate action."
+    },
+    {
+      "id": "s_ch2_l2_2",
+      "type": "quiz",
+      "title": "Quick Check 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_ch2_l2_1",
+        "type": "multiple_choice",
+        "question": "Which hormones are released by the adrenal medulla during the rapid SAM axis response?",
+        "options": [
+          {"id": "opt1", "text": "Epinephrine (adrenaline) and norepinephrine", "isCorrect": true},
+          {"id": "opt2", "text": "Cortisol and melatonin", "isCorrect": false},
+          {"id": "opt3", "text": "Insulin and serotonin", "isCorrect": false},
+          {"id": "opt4", "text": "Oxytocin and dopamine", "isCorrect": false}
+        ],
+        "explanation": "The Sympathetic-Adrenomedullary (SAM) axis triggers the adrenal medulla to release epinephrine and norepinephrine for rapid fight-or-flight mobilization.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch2_l2_3",
+      "type": "text",
+      "title": "The Slow Track: HPA Axis 🐢",
+      "content": "# Sustained Fuel for Ongoing Stress\n\nIf the stressor doesn't disappear in 30 seconds, a second, slower hormonal chain—the **HPA Axis (Hypothalamic-Pituitary-Adrenal Axis)**—kicks in:\n\n1. **Hypothalamus** releases **CRH** (corticotropin-releasing hormone).\n2. **Pituitary gland** releases **ACTH** (adrenocorticotropic hormone) into the blood.\n3. **Adrenal cortex** (outer layer) releases **cortisol**.\n\nCortisol peaks roughly **15–30 minutes** after a stressor starts. It keeps blood sugar elevated, sharpens threat memory, and temporarily suppresses non-essential functions like reproduction and tissue repair."
+    },
+    {
+      "id": "s_ch2_l2_4",
+      "type": "quiz",
+      "title": "Quick Check 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_ch2_l2_2",
+        "type": "multiple_choice",
+        "question": "What is the correct sequence of signals in the HPA axis?",
+        "options": [
+          {"id": "opt1", "text": "Hypothalamus (CRH) -> Pituitary (ACTH) -> Adrenal cortex (Cortisol)", "isCorrect": true},
+          {"id": "opt2", "text": "Adrenal medulla -> Pituitary -> Hypothalamus", "isCorrect": false},
+          {"id": "opt3", "text": "Pituitary (Cortisol) -> Hypothalamus (ACTH) -> Adrenal cortex (CRH)", "isCorrect": false},
+          {"id": "opt4", "text": "Vagus nerve -> Adrenal medulla -> Melatonin", "isCorrect": false}
+        ],
+        "explanation": "The HPA cascade flows from the hypothalamus (CRH) to the pituitary gland (ACTH) to the adrenal cortex, which secretes cortisol.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch2_l2_5",
+      "type": "warning",
+      "title": "The Thermostat Loop ⚠️",
+      "content": "## Cortisol's Built-In Off Switch\n\nNormally, cortisol acts like a **thermostat**: when blood levels rise, cortisol binds to receptors in the **hippocampus** and **hypothalamus**, telling them to stop releasing CRH. Under relentless chronic stress, these receptors become desensitized—so the thermostat breaks and cortisol stays elevated."
+    }
+  ]
+}
