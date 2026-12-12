@@ -1,0 +1,48 @@
+{
+  "id": "l2",
+  "chapterId": "ch_7",
+  "title": "UI Dark Patterns & Subscription Traps (Brignull)",
+  "description": "Identify Confirmshaming, Roach Motel, Sneak-into-Basket, and Nagging in apps.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Digital & Financial Hooks",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Deceptive Design: Brignull's Dark Patterns",
+      "content": "UX researcher **Harry Brignull** coined **Dark Patterns** (deceptive design) for interfaces engineered to trick users into spending money, sharing data, or keeping unwanted subscriptions:\n\n| Dark Pattern | How It Manipulates | Everyday Example |\n| :--- | :--- | :--- |\n| **Roach Motel** | Easy to enter, maze-like to exit | 1-click subscribe, yet must call a hidden phone line during weekday hours to cancel |\n| **Confirmshaming** | Uses guilt/mockery on the 'No' button | *\"No thanks, I hate saving money and staying healthy\"* |\n| **Preselection / Sneak-into-Basket** | Pre-checks paid add-ons silently | Automatic travel insurance or recurring donation boxes |\n| **Nagging** | Repeatedly interrupts until you misclick | Endless *\"Turn on tracking/notifications?\"* popups |"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "text",
+      "title": "Why Dark Patterns Exploit Friction Asymmetry",
+      "content": "Human attention is limited. By making **\"Accept All\"** huge, bright, and effortless while burying **\"Reject / Cancel\"** behind five gray clicks, deceptive interfaces exploit **default bias and decision fatigue**."
+    },
+    {
+      "id": "s_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: UI Dark Patterns 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "A streaming service lets you sign up in one tap, but forces you to navigate four hidden menus and call an office only open 9–11 AM on Tuesdays to cancel. Which dark pattern is this?",
+        "options": [
+          {"id": "opt1", "text": "Roach Motel", "isCorrect": true},
+          {"id": "opt2", "text": "Confirmshaming", "isCorrect": false},
+          {"id": "opt3", "text": "Healthy friction", "isCorrect": false},
+          {"id": "opt4", "text": "Out-of-band verification", "isCorrect": false}
+        ],
+        "explanation": "A Roach Motel makes getting in effortless and getting out deliberately exhausting.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_4",
+      "type": "tip",
+      "title": "Use Virtual Cards & Calendar Reminders 🚀",
+      "content": "Set a calendar alert 48 hours before any free trial renews—and inspect final checkout totals line by line to catch pre-checked add-ons."
+    }
+  ]
+}

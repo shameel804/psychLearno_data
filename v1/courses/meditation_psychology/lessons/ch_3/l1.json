@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_3",
+  "title": "EEG Basics: Alpha, Theta & Relaxed Alertness",
+  "description": "Review Lomas et al.'s systematic review of alpha and frontal-midline theta signatures.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Oscillatory Dynamics",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Listening to Brain Rhythms with EEG 📈",
+      "content": "**Electroencephalography (EEG)** records synchronized electrical potentials from cortical pyramidal neurons with **millisecond temporal precision**. Neurons oscillate across characteristic frequency bands:\n\n| Band | Frequency | Typical Functional Correlate |\n| :--- | :--- | :--- |\n| **Delta** | 0.5–4 Hz | Deep slow-wave (N3) sleep |\n| **Theta** | 4–7 Hz | Drowsiness OR **frontal-midline (Fmθ) executive focus** |\n| **Alpha** | 8–12 Hz | Relaxed wakefulness, eyes-closed **sensory gating** |\n| **Beta** | 13–25 Hz | Active external problem-solving or anxious hypervigilance |\n| **Gamma** | 25–80 Hz | Large-scale **neural binding**, insight, & high-integration awareness |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "text",
+      "title": "Lomas et al. (2015): Alpha & Frontal-Midline Theta",
+      "content": "In a comprehensive systematic review of 56 EEG studies, **Lomas, Ivtzan, and Fu (2015)** concluded that mindfulness and Shamatha practices are most consistently associated with **enhanced Alpha and Theta power**:\n- **Posterior/Global Alpha:** Reflects **relaxed, non-striving wakefulness** and active suppression of irrelevant external distraction (sensory gating).\n- **Frontal-Midline Theta (Fmθ):** Generated near the **anterior cingulate cortex (ACC)** and medial PFC, Fmθ signals **sustained, effortless internalized attention** and autonomic parasympathetic balance (Aftanas & Golocheikine, 2001)."
+    },
+    {
+      "id": "s_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Alpha & Theta 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "According to Lomas et al.'s (2015) systematic review, which two EEG frequency bands most consistently increase during mindfulness meditation compared to eyes-closed rest?",
+        "options": [
+          {"id": "opt1", "text": "Alpha and Theta", "isCorrect": true},
+          {"id": "opt2", "text": "Delta and Sleep Spindles", "isCorrect": false},
+          {"id": "opt3", "text": "Beta surges only", "isCorrect": false},
+          {"id": "opt4", "text": "Flatline isoelectric EEG", "isCorrect": false}
+        ],
+        "explanation": "Enhanced alpha (relaxed sensory gating) and frontal-midline theta (ACC-mediated internalized attention) are the most consistent EEG findings.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_4",
+      "type": "tip",
+      "title": "Context Matters in Brainwaves 🚀",
+      "content": "Theta is NOT always sleepiness! **Posterior/diffuse theta** signals drifting into drowsiness, whereas **frontal-midline theta (Fmθ)** paired with alpha reflects alert, concentrated presence."
+    }
+  ]
+}

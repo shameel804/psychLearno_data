@@ -1,0 +1,284 @@
+{
+  "id": "quiz_ch_3",
+  "chapterId": "ch_3",
+  "title": "Chapter 3 Mastery Quiz",
+  "description": "Test your knowledge of EEG frequency bands, Lutz et al.'s gamma synchrony, P300 ERPs, habituation, and sleep vs. meditation.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch3_q1",
+      "type": "multiple_choice",
+      "question": "What is the primary strength of EEG compared to fMRI in meditation neuroscience?",
+      "options": [
+        {"id": "opt1", "text": "Millisecond temporal resolution to track rapid oscillatory and evoked brain dynamics", "isCorrect": true},
+        {"id": "opt2", "text": "Sub-millimeter deep subcortical spatial imaging", "isCorrect": false},
+        {"id": "opt3", "text": "Direct measurement of salivary cortisol", "isCorrect": false},
+        {"id": "opt4", "text": "Eliminating all electrical artifacts automatically", "isCorrect": false}
+      ],
+      "explanation": "EEG captures neuronal voltage fluctuations at millisecond speed.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q2",
+      "type": "multiple_choice",
+      "question": "Which EEG frequency band (8–12 Hz) reflects relaxed wakefulness and sensory gating during eyes-closed meditation?",
+      "options": [
+        {"id": "opt1", "text": "Alpha", "isCorrect": true},
+        {"id": "opt2", "text": "Delta", "isCorrect": false},
+        {"id": "opt3", "text": "Gamma", "isCorrect": false},
+        {"id": "opt4", "text": "Sleep spindles", "isCorrect": false}
+      ],
+      "explanation": "Alpha oscillations reflect calm, wakeful sensory gating.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q3",
+      "type": "multiple_choice",
+      "question": "Where is Frontal-Midline Theta (Fmθ, 4–7 Hz) primarily generated, and what does it signal in meditation?",
+      "options": [
+        {"id": "opt1", "text": "Near the anterior cingulate cortex (ACC)/mPFC, signaling sustained, effortless internalized attention", "isCorrect": true},
+        {"id": "opt2", "text": "In the retina, signaling eye fatigue", "isCorrect": false},
+        {"id": "opt3", "text": "In the spinal cord, signaling paralysis", "isCorrect": false},
+        {"id": "opt4", "text": "In the occipital lobe, signaling Stage N3 coma", "isCorrect": false}
+      ],
+      "explanation": "ACC-linked Fmθ is a hallmark of concentrated, calm meditative attention.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q4",
+      "type": "multiple_choice",
+      "question": "What did Lomas, Ivtzan, and Fu (2015) conclude in their systematic review of 56 EEG mindfulness studies?",
+      "options": [
+        {"id": "opt1", "text": "Alpha and theta power increases are the most consistent EEG markers of mindfulness meditation", "isCorrect": true},
+        {"id": "opt2", "text": "Delta waves dominate every mindfulness session", "isCorrect": false},
+        {"id": "opt3", "text": "EEG shows zero differences between meditation and panic", "isCorrect": false},
+        {"id": "opt4", "text": "Beta surges are the sole marker of calm", "isCorrect": false}
+      ],
+      "explanation": "Lomas et al. (2015) found alpha and theta enhancement to be the most reliable findings across studies.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q5",
+      "type": "multiple_choice",
+      "question": "In Lutz et al.'s (2004) study of Tibetan Buddhist experts during non-referential compassion meditation, what was observed?",
+      "options": [
+        {"id": "opt1", "text": "Sustained high-amplitude gamma-band (25–42 Hz) oscillations and long-distance frontoparietal phase synchrony", "isCorrect": true},
+        {"id": "opt2", "text": "Complete absence of gamma activity", "isCorrect": false},
+        {"id": "opt3", "text": "Immediate onset of Stage N2 sleep spindles", "isCorrect": false},
+        {"id": "opt4", "text": "Loss of all resting baseline rhythms", "isCorrect": false}
+      ],
+      "explanation": "Lutz et al. (2004) documented unprecedented high-amplitude gamma synchrony correlated with lifetime practice hours.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q6",
+      "type": "true_false",
+      "question": "In Lutz et al. (2004), experienced meditators also showed elevated baseline gamma-to-slow-wave ratios even BEFORE starting formal meditation.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": true},
+        {"id": "opt2", "text": "False", "isCorrect": false}
+      ],
+      "explanation": "True. Baseline resting differences indicated a trait effect correlated with lifetime hours.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q7",
+      "type": "multiple_choice",
+      "question": "Why is facial/jaw EMG a critical confound in gamma-band EEG meditation studies?",
+      "options": [
+        {"id": "opt1", "text": "Muscle micro-contractions generate 25–80 Hz electrical noise that mimics cortical gamma unless removed with ICA/controls", "isCorrect": true},
+        {"id": "opt2", "text": "EMG generates 1 Hz delta waves", "isCorrect": false},
+        {"id": "opt3", "text": "EMG only affects blood pressure cuffs", "isCorrect": false},
+        {"id": "opt4", "text": "Jaw muscles silence the visual cortex", "isCorrect": false}
+      ],
+      "explanation": "High-frequency EMG artifacts overlap gamma frequencies and must be rigorously separated.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q8",
+      "type": "multiple_choice",
+      "question": "In ERP research, what does the P300 (~300 ms) component reflect?",
+      "options": [
+        {"id": "opt1", "text": "Attentional resource allocation, context updating, and detection of rare/salient targets", "isCorrect": true},
+        {"id": "opt2", "text": "Deep slow-wave sleep", "isCorrect": false},
+        {"id": "opt3", "text": "Peripheral nerve conduction in the foot", "isCorrect": false},
+        {"id": "opt4", "text": "Muscle cramping", "isCorrect": false}
+      ],
+      "explanation": "P300 tracks cognitive resource allocation and stimulus evaluation.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q9",
+      "type": "multiple_choice",
+      "question": "What did Kasamatsu and Hirai (1966) discover when exposing Zen masters to 20 repeated auditory clicks?",
+      "options": [
+        {"id": "opt1", "text": "Zen masters resisted habituation, showing fresh alpha-blocking responses to late clicks just like the first click", "isCorrect": true},
+        {"id": "opt2", "text": "Zen masters habituated after 1 click", "isCorrect": false},
+        {"id": "opt3", "text": "Zen masters fell asleep immediately", "isCorrect": false},
+        {"id": "opt4", "text": "Controls showed zero habituation while Zen masters tuned out", "isCorrect": false}
+      ],
+      "explanation": "Non-habituation reflects sustained present-moment perceptual freshness ('beginner's mind').",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q10",
+      "type": "multiple_choice",
+      "question": "In oddball ERP studies of experienced meditators, what pattern of P300/P3a indicates sharper signal-to-noise filtering?",
+      "options": [
+        {"id": "opt1", "text": "Stronger P300 to attended target oddballs paired with smaller P3a reactivity to irrelevant distractors", "isCorrect": true},
+        {"id": "opt2", "text": "Zero response to targets and huge panic to distractors", "isCorrect": false},
+        {"id": "opt3", "text": "Equal confusion between targets and noise", "isCorrect": false},
+        {"id": "opt4", "text": "Complete absence of N100", "isCorrect": false}
+      ],
+      "explanation": "Meditators allocate attention cleanly to relevant signals while remaining less hijacked by distractors.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q11",
+      "type": "multiple_choice",
+      "question": "Which brainwaves define Stage N3 deep restorative sleep rather than alert meditation?",
+      "options": [
+        {"id": "opt1", "text": "High-amplitude slow Delta waves (0.5–4 Hz)", "isCorrect": true},
+        {"id": "opt2", "text": "Frontoparietal gamma synchrony", "isCorrect": false},
+        {"id": "opt3", "text": "Alpha sensory gating", "isCorrect": false},
+        {"id": "opt4", "text": "Active beta focus", "isCorrect": false}
+      ],
+      "explanation": "Delta waves dominate deep N3 slow-wave sleep.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q12",
+      "type": "multiple_choice",
+      "question": "How do researchers distinguish meditative theta from Stage N1 drowsy sleep theta?",
+      "options": [
+        {"id": "opt1", "text": "Meditative theta is localized to frontal-midline (Fmθ) with preserved alpha, upright posture, and meta-awareness", "isCorrect": true},
+        {"id": "opt2", "text": "Stage N1 sleep has higher gamma synchrony", "isCorrect": false},
+        {"id": "opt3", "text": "Meditative theta only occurs with snoring", "isCorrect": false},
+        {"id": "opt4", "text": "They cannot be distinguished on EEG", "isCorrect": false}
+      ],
+      "explanation": "Topography (frontal-midline vs. diffuse), alpha preservation, and intact meta-awareness separate meditation from drowsiness.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q13",
+      "type": "multiple_choice",
+      "question": "What did Britton et al. (2014) and Ferrarelli et al. (2013) find regarding meditation and arousal/sleep?",
+      "options": [
+        {"id": "opt1", "text": "Meditation promotes alert wakefulness (reducing daytime sleepiness), and very high retreat doses can even shorten sleep duration", "isCorrect": true},
+        {"id": "opt2", "text": "Meditation acts like a general anesthetic", "isCorrect": false},
+        {"id": "opt3", "text": "Meditation forces 14 hours of sleep per night", "isCorrect": false},
+        {"id": "opt4", "text": "Meditation has zero effect on wakefulness", "isCorrect": false}
+      ],
+      "explanation": "Meditation cultivates calm wakeful alertness rather than sedation.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q14",
+      "type": "true_false",
+      "question": "High-amplitude, long-range gamma synchrony is typically observed within the first 5 minutes of a beginner's very first meditation.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": false},
+        {"id": "opt2", "text": "False", "isCorrect": true}
+      ],
+      "explanation": "False. Sustained long-distance gamma synchrony is primarily documented in experts with thousands of hours of practice.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q15",
+      "type": "multiple_choice",
+      "question": "What is 'sensory gating' in the context of posterior alpha oscillations?",
+      "options": [
+        {"id": "opt1", "text": "Functional inhibition of irrelevant external sensory distractions so inward attention can stabilize", "isCorrect": true},
+        {"id": "opt2", "text": "Opening every door in a clinic", "isCorrect": false},
+        {"id": "opt3", "text": "Hyperactive startle reflexes", "isCorrect": false},
+        {"id": "opt4", "text": "Loss of auditory nerves", "isCorrect": false}
+      ],
+      "explanation": "Alpha rhythms help gate out task-irrelevant sensory noise.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q16",
+      "type": "multiple_choice",
+      "question": "Which brainwave band is most associated with anxious hypervigilance or active external problem-solving?",
+      "options": [
+        {"id": "opt1", "text": "Beta (13–25 Hz)", "isCorrect": true},
+        {"id": "opt2", "text": "Delta (0.5–4 Hz)", "isCorrect": false},
+        {"id": "opt3", "text": "Sleep spindles", "isCorrect": false},
+        {"id": "opt4", "text": "K-complexes", "isCorrect": false}
+      ],
+      "explanation": "Fast beta activity characterizes active analytical engagement or anxious arousal.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q17",
+      "type": "multiple_choice",
+      "question": "In Braboszcz et al. (2017), elevated gamma power was observed across which meditation traditions?",
+      "options": [
+        {"id": "opt1", "text": "Vipassana, Himalayan Yoga, and Isha Shoonya practitioners", "isCorrect": true},
+        {"id": "opt2", "text": "Only people asleep under anesthesia", "isCorrect": false},
+        {"id": "opt3", "text": "Only non-meditating controls watching TV", "isCorrect": false},
+        {"id": "opt4", "text": "Only infants", "isCorrect": false}
+      ],
+      "explanation": "Elevated gamma in experienced meditators replicated across multiple contemplative traditions.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "ch3_q18",
+      "type": "multiple_choice",
+      "question": "What does 'neural binding' refer to when neuroscientists interpret gamma synchrony?",
+      "options": [
+        {"id": "opt1", "text": "Coordinating distributed sensory, affective, and executive regions into a unified conscious percept", "isCorrect": true},
+        {"id": "opt2", "text": "Tying electrodes tightly with tape", "isCorrect": false},
+        {"id": "opt3", "text": "Shutting down communication between hemispheres", "isCorrect": false},
+        {"id": "opt4", "text": "Inducing muscle cramps", "isCorrect": false}
+      ],
+      "explanation": "Synchronized gamma oscillations facilitate rapid long-range integration across cortical networks.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q19",
+      "type": "multiple_choice",
+      "question": "If a beginner keeps nodding off into Stage N1 sleep during Shamatha, what EEG shift is occurring?",
+      "options": [
+        {"id": "opt1", "text": "Alpha dropout replaced by diffuse slow theta and loss of executive meta-awareness", "isCorrect": true},
+        {"id": "opt2", "text": "Frontoparietal gamma surge", "isCorrect": false},
+        {"id": "opt3", "text": "High beta panic", "isCorrect": false},
+        {"id": "opt4", "text": "Stronger P300 oddball response", "isCorrect": false}
+      ],
+      "explanation": "Drowsy drift is marked by alpha attenuation and diffuse theta replacing alert monitoring.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q20",
+      "type": "true_false",
+      "question": "Independent Component Analysis (ICA) is commonly used in EEG meditation research to separate cortical brainwaves from eye-blink and muscle artifacts.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": true},
+        {"id": "opt2", "text": "False", "isCorrect": false}
+      ],
+      "explanation": "True. ICA isolates independent neural vs. muscular/ocular signal sources.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_8",
+  "title": "Psychometric Assessment: SD3, Dirty Dozen & Impression Bias",
+  "description": "Compare research self-report scales with structured clinical/forensic instruments.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Assessment & Ethics",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "How Scientists Measure Dark Traits 🛡️",
+      "content": "Personality psychologists use standardized questionnaires for **anonymous group research**, never for hiring decisions or diagnosing strangers:\n\n| Instrument | Length & Scope | Strengths & Limitations |\n| :--- | :--- | :--- |\n| **Short Dark Triad (SD3)** (Jones & Paulhus, 2014) | 27 items (9 per trait) | Good balance of brevity and trait differentiation |\n| **Dirty Dozen (DD)** (Jonason & Webster, 2010) | 12 items (4 per trait) | Ultra-brief, but loses nuance between Mach and Psychopathy |\n| **Short Dark Tetrad (SD4)** (Paulhus et al., 2021) | 28 items (adds Sadism) | Distinguishes Sadism from Psychopathy cleanly |\n| **PCL-R** (Hare) | 20 clinician-rated items + file review | Gold-standard forensic tool; requires trained clinical interview & collateral records |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "text",
+      "title": "The Self-Report Paradox: Faking Good",
+      "content": "Why can't HR simply give job applicants the SD3 and reject high scorers? Because **manipulative people lie on self-report tests when stakes are high**!\n- In anonymous university studies, people answer fairly candidly.\n- In hiring, custody battles, or parole hearings, **socially desirable responding (faking good)** invalidates simple self-reports—which is why forensic tools like the PCL-R rely heavily on **collateral criminal/employment records and structured interviews**, not self-report alone."
+    },
+    {
+      "id": "s_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Dark Trait Assessment 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Why are brief self-report scales like the SD3 or Dirty Dozen unsuitable for high-stakes hiring or custody decisions?",
+        "options": [
+          {"id": "opt1", "text": "High-stakes applicants can easily fake good / answer in socially desirable ways, whereas forensic assessment requires collateral records and structured clinical review", "isCorrect": true},
+          {"id": "opt2", "text": "Because the SD3 has 5,000 items", "isCorrect": false},
+          {"id": "opt3", "text": "Because manipulators always confess truthfully on job tests", "isCorrect": false},
+          {"id": "opt4", "text": "Because personality never affects work", "isCorrect": false}
+        ],
+        "explanation": "Self-report questionnaires are vulnerable to impression management in high-stakes contexts.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_4",
+      "type": "tip",
+      "title": "SD4 for Modern Research 🚀",
+      "content": "Paulhus et al.'s (2021) **Short Dark Tetrad (SD4)** is increasingly preferred in modern studies because it separates **impulsive Psychopathy** from **pleasure-driven Sadism**."
+    }
+  ]
+}

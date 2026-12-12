@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_3",
+  "title": "Event-Related Potentials: P300 & Habituation Resistance",
+  "description": "Understand how oddball P300 paradigms test attentional responsiveness and sensory freshness.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Evoked Responses & Vigilance",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "What Are Event-Related Potentials (ERPs)?",
+      "content": "Unlike continuous resting brainwaves, **Event-Related Potentials (ERPs)** measure the brain's averaged voltage response time-locked to a specific sensory event (e.g., an auditory tone or visual flash):\n- **N100 / P200 (100–200 ms):** Early sensory gating and perceptual registration.\n- **P300 (P3a / P3b, ~300 ms):** Reflects **attentional resource allocation, context updating, and novelty detection**.\n\nIn an **auditory oddball paradigm**, participants hear common standard tones (*beep, beep, beep*) interrupted occasionally by rare oddball tones (*boop*), eliciting a crisp P300 wave."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "text",
+      "title": "Habituation Resistance: Hearing Every Tone Freshly",
+      "content": "Ordinary brains rapidly **habituate** to repetitive stimuli—tuning out the ticking clock or background fan. Classic electrophysiology by **Kasamatsu and Hirai (1966)**—and modern ERP studies (Cahn & Polich, 2009; Delgado-Pastor et al., 2013)—revealed a striking pattern in Zen and Vipassana meditators:\n- Unlike non-meditators whose orienting responses fade after a few repetitions, **Zen practitioners showed minimal habituation**, responding to the 20th click almost as freshly as the 1st.\n- Meanwhile, during **oddball tasks**, experienced meditators show **larger P300 to target oddballs** (engaged readiness) alongside **smaller P3a reactivity to irrelevant distractors**—meaning sharper signal-to-noise filtering."
+    },
+    {
+      "id": "s_l3_3",
+      "type": "quiz",
+      "title": "Quick Check: ERPs & Habituation 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "What did Kasamatsu and Hirai (1966) famously observe when presenting repeated auditory clicks to experienced Zen meditators?",
+        "options": [
+          {"id": "opt1", "text": "Zen meditators did not habituate—showing fresh alpha-blocking responses to repeated clicks as if hearing each anew", "isCorrect": true},
+          {"id": "opt2", "text": "Zen meditators were completely deaf to all clicks", "isCorrect": false},
+          {"id": "opt3", "text": "Zen meditators fell into Stage N3 sleep on the first click", "isCorrect": false},
+          {"id": "opt4", "text": "Only visual flashes produced habituation", "isCorrect": false}
+        ],
+        "explanation": "Non-habituation to repeated clicks provided an early neurophysiological correlate of 'beginner's mind' perceptual freshness.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_4",
+      "type": "tip",
+      "title": "Signal vs. Noise in Meditative Attention 🚀",
+      "content": "Combine Chapter 2 and Chapter 3: **Vipassana** reduces *unnecessary over-gripping* (smaller P3b to T1 in Attentional Blink) AND reduces *distractor reactivity* (smaller P3a to irrelevant noise) while keeping perception fresh."
+    }
+  ]
+}

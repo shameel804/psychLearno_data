@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_6",
+  "title": "Foot-in-the-Door, Door-in-the-Face & Low-Balling",
+  "description": "Examine classic sequential compliance engineering from Freedman & Fraser and Cialdini.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Compliance Engineering",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Three Classic Multi-Step Compliance Traps 🗣️",
+      "content": "Manipulators rarely ask for a huge concession cold; instead, they sequence requests to exploit **consistency** or **reciprocal concession**:\n\n| Tactic | Sequence | Psychological Hook |\n| :--- | :--- | :--- |\n| **Foot-in-the-Door (FITD)** (Freedman & Fraser, 1966) | Tiny harmless request -> large real request | Saying yes once shifts self-image (*\"I'm a helpful person\"*) |\n| **Door-in-the-Face (DITF)** (Cialdini et al., 1975) | Absurd huge request (refused) -> smaller target request | Feels like a 'compromise', triggering obligation to concede back |\n| **Low-Balling** (Cialdini et al., 1978) | Great initial terms (accepted) -> hidden fees/hours added later | Commitment momentum makes walking away feel painful |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "text",
+      "title": "Disarming Sequential Tactics",
+      "content": "Each tactic collapses when you evaluate the **current terms independently**:\n- **Against FITD:** Remember that saying yes to Step 1 creates zero obligation for Step 2.\n- **Against DITF:** Ignore the absurd anchor; ask *\"Would I agree to this second request if it had been asked first?\"*\n- **Against Low-Balling:** Any hidden cost cancels your prior agreement automatically (*\"New terms mean a new decision—I'm passing\"*)."
+    },
+    {
+      "id": "s_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Sequential Compliance 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "A car dealer quotes $22,000, gets you to emotionally commit and sign preliminary paperwork, and then 'discovers' $3,500 in mandatory fees. Which tactic is this?",
+        "options": [
+          {"id": "opt1", "text": "Low-Balling", "isCorrect": true},
+          {"id": "opt2", "text": "Door-in-the-Face", "isCorrect": false},
+          {"id": "opt3", "text": "Silent treatment", "isCorrect": false},
+          {"id": "opt4", "text": "Word salad", "isCorrect": false}
+        ],
+        "explanation": "Low-Balling secures commitment on attractive terms before removing the sweetener or adding hidden costs.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_4",
+      "type": "tip",
+      "title": "Reset the Clock on Changed Terms 🚀",
+      "content": "Whenever someone alters terms after you said yes, treat the agreement as **null and void** and step back for 24 hours."
+    }
+  ]
+}

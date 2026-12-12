@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_2",
+  "title": "Kahneman & Tversky's Prospect Theory Value Function",
+  "description": "Understand reference points, diminishing sensitivity, and why losses loom ~2x larger than gains.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Prospect Theory",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Losses Loom Larger Than Gains 📉",
+      "content": "In 1979, **Daniel Kahneman and Amos Tversky** published **Prospect Theory**—the most influential paper in behavioral economics—showing that humans do NOT evaluate total wealth objectively. Instead, we judge outcomes as **changes relative to a neutral Reference Point**:\n\n1. **Loss Aversion (~2x Asymmetry):** The S-shaped value curve is **roughly twice as steep** for losses as for gains. Losing $100 hurts roughly **twice as much** as winning $100 feels good!\n2. **Diminishing Sensitivity:** The difference between $0 and $100 feels huge; the difference between $1,000 and $1,100 feels much smaller (both for gains and losses)."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "text",
+      "title": "Why Reference Points Rule Our Mood",
+      "content": "Imagine two coworkers:\n- **Worker A** expected a $5,000 bonus and received $3,000 -> feels like a **$2,000 loss** (disappointed!).\n- **Worker B** expected $1,000 and received $3,000 -> feels like a **$2,000 gain** (thrilled!).\n\nBoth walked home with the exact same **$3,000**, yet their **reference point** dictated completely opposite emotional reactions."
+    },
+    {
+      "id": "s_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Loss Aversion 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "According to Kahneman and Tversky's Prospect Theory, roughly how much stronger is the psychological pain of a financial loss compared to the pleasure of an equal-sized gain?",
+        "options": [
+          {"id": "opt1", "text": "About twice as strong (~2x asymmetry)", "isCorrect": true},
+          {"id": "opt2", "text": "Exactly equal (1x)", "isCorrect": false},
+          {"id": "opt3", "text": "Half as strong (0.5x)", "isCorrect": false},
+          {"id": "opt4", "text": "100 times weaker", "isCorrect": false}
+        ],
+        "explanation": "Loss aversion typically exhibits a ~2:1 ratio—making people reject favorable 50/50 bets unless potential gains are at least double potential losses.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_4",
+      "type": "tip",
+      "title": "Expectation Management = Happiness 🚀",
+      "content": "Because satisfaction depends on **outcome minus reference point**, keeping lifestyle expectations grounded protects everyday joy far better than chasing higher reference points."
+    }
+  ]
+}

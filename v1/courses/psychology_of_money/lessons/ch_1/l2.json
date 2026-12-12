@@ -1,0 +1,48 @@
+{
+  "id": "l2",
+  "chapterId": "ch_1",
+  "title": "Mental Accounting & The Fungibility Illusion (Thaler)",
+  "description": "Explore how labeling money into emotional jars distorts debt, windfalls, and spending.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Behavioral Foundations",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Why One Dollar Doesn't Always Feel Like One Dollar",
+      "content": "Mathematically, money is **fungible**—every $100 bill has identical purchasing power whether earned from overtime, found in a coat pocket, or refunded by the tax office.\n\nYet **Richard Thaler (1985, 1999)** showed that humans engage in **Mental Accounting**: sorting money into separate psychological jars with totally different rules.\n- **Classic Example:** Keeping $3,000 in a \"Vacation Jar\" earning 1% interest while carrying $3,000 in credit-card debt at 22% APR—losing hundreds in net interest just to preserve the emotional label!"
+    },
+    {
+      "id": "s_l2_2",
+      "type": "text",
+      "title": "Thaler's Theater Ticket Experiment",
+      "content": "In Kahneman and Tversky's classic vignette:\n- **Group A:** Arrives at a theater and discovers they **lost a $20 ticket** they bought earlier. *46% say they would buy another $20 ticket.*\n- **Group B:** Arrives at the theater and discovers they **lost a $20 bill** from their wallet. *88% say they would still buy the $20 ticket.*\n\nEconomically, both groups are down $20! Psychologically, Group A charged the loss to their **\"Entertainment Account\"** (making the movie feel like it now costs $40), whereas Group B charged the lost bill to general cash."
+    },
+    {
+      "id": "s_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Mental Accounting 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "In Kahneman and Tversky's theater-ticket experiment, why were people far more willing to buy a $20 ticket after losing a $20 bill than after losing a $20 ticket?",
+        "options": [
+          {"id": "opt1", "text": "Mental accounting: losing the ticket felt like doubling the cost inside the 'Entertainment' bucket, whereas losing cash stayed in a general bucket", "isCorrect": true},
+          {"id": "opt2", "text": "Because a $20 bill is worth less than a $20 ticket", "isCorrect": false},
+          {"id": "opt3", "text": "Because Group B disliked movies", "isCorrect": false},
+          {"id": "opt4", "text": "Because cash is not fungible", "isCorrect": false}
+        ],
+        "explanation": "Separate mental buckets cause identical $20 losses to feel very different.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_4",
+      "type": "text",
+      "title": "When Mental Accounting Helps vs. Hurts",
+      "content": "Mental accounting is **harmful** when it hides high-interest debt or encourages splurging windfalls—but **helpful** when used intentionally (like locking emergency savings in a separate high-yield account so you don't accidentally spend it on takeout)."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_7",
+  "title": "Social Engineering & Phishing Pretexting",
+  "description": "Analyze how cyber attackers weaponize authority, urgency, and helpfulness.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Digital & Financial Hooks",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Hacking Humans, Not Just Firewalls 💻",
+      "content": "In cybersecurity, **social engineering** exploits human psychology rather than software bugs. Almost every phishing, tech-support, or CEO-fraud scam uses **pretexting**—inventing a believable story that triggers System 1 panic:\n- **Authority + Fear:** *\"IRS / Bank Fraud Alert: Your account will be frozen in 30 minutes unless you verify your PIN now!\"*\n- **Urgency + Isolation:** *\"I'm the CEO in a board meeting—buy $1,000 in gift cards right now and don't tell accounting!\"*\n- **Reciprocity / Helpfulness:** Holding a secure office door open while carrying heavy boxes so someone skips badge swipe."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "text",
+      "title": "The Golden Rule: Out-of-Band Verification",
+      "content": "No matter how convincing an email, caller ID, or AI voice clone sounds, **never verify using the link or phone number inside the suspicious message**. Always use **out-of-band verification**: hang up, open your browser/app independently, or call the official number on the back of your card or internal directory."
+    },
+    {
+      "id": "s_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Social Engineering 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Why do social engineers frequently add 'Keep this confidential / don't call the office' to urgent payment requests?",
+        "options": [
+          {"id": "opt1", "text": "To isolate the target from out-of-band verification and peer reality-checking so System 1 panic stays intact", "isCorrect": true},
+          {"id": "opt2", "text": "To follow standard corporate accounting audits", "isCorrect": false},
+          {"id": "opt3", "text": "To protect the victim's privacy legally", "isCorrect": false},
+          {"id": "opt4", "text": "Because phones never work during flights", "isCorrect": false}
+        ],
+        "explanation": "Secrecy prevents the target from checking with colleagues or official channels.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_4",
+      "type": "tip",
+      "title": "Legitimate Security Welcomes Verification 🚀",
+      "content": "A real bank, IT admin, or executive **never punishes you** for hanging up and calling back through the official company directory."
+    }
+  ]
+}

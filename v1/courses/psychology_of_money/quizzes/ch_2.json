@@ -1,0 +1,286 @@
+{
+  "id": "quiz_ch_2",
+  "chapterId": "ch_2",
+  "title": "Chapter 2 Mastery Quiz",
+  "description": "Test your knowledge of Prospect Theory, loss aversion, the fourfold risk pattern, endowment effect, status quo bias, and framing.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch2_q1",
+      "type": "multiple_choice",
+      "question": "Who won the Nobel Prize for developing Prospect Theory (1979)?",
+      "options": [
+        {"id": "opt1", "text": "Daniel Kahneman (with Amos Tversky)", "isCorrect": true},
+        {"id": "opt2", "text": "Herbert Simon", "isCorrect": false},
+        {"id": "opt3", "text": "Brad Klontz", "isCorrect": false},
+        {"id": "opt4", "text": "Hal Hershfield", "isCorrect": false}
+      ],
+      "explanation": "Kahneman and Tversky's 1979 Prospect Theory paper transformed psychology and economics.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q2",
+      "type": "multiple_choice",
+      "question": "In Prospect Theory, how do people evaluate financial outcomes?",
+      "options": [
+        {"id": "opt1", "text": "As gains and losses relative to a psychological Reference Point, rather than absolute final wealth", "isCorrect": true},
+        {"id": "opt2", "text": "Purely as total lifetime net worth", "isCorrect": false},
+        {"id": "opt3", "text": "By ignoring losses completely", "isCorrect": false},
+        {"id": "opt4", "text": "Randomly without any reference point", "isCorrect": false}
+      ],
+      "explanation": "Reference-dependence explains why identical outcomes feel like wins or losses depending on expectations.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q3",
+      "type": "multiple_choice",
+      "question": "What is the approximate psychological ratio of Loss Aversion in Kahneman and Tversky's value function?",
+      "options": [
+        {"id": "opt1", "text": "Losses hurt roughly twice (~2x) as much as equivalent gains feel good", "isCorrect": true},
+        {"id": "opt2", "text": "Gains feel 10x stronger than losses", "isCorrect": false},
+        {"id": "opt3", "text": "Losses and gains have identical 1:1 impact", "isCorrect": false},
+        {"id": "opt4", "text": "Losses hurt 0.1x as much as gains", "isCorrect": false}
+      ],
+      "explanation": "The value curve is roughly twice as steep in the negative domain as in the positive domain.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q4",
+      "type": "multiple_choice",
+      "question": "Why do most people reject a 50/50 coin flip to win $140 or lose $100 even though the mathematical expected value is +$20?",
+      "options": [
+        {"id": "opt1", "text": "Because under ~2x loss aversion, losing $100 feels like -200 utility units, outweighing +140", "isCorrect": true},
+        {"id": "opt2", "text": "Because expected value is negative", "isCorrect": false},
+        {"id": "opt3", "text": "Because people cannot flip coins", "isCorrect": false},
+        {"id": "opt4", "text": "Because $140 is smaller than $100", "isCorrect": false}
+      ],
+      "explanation": "Loss aversion typically requires at least a 2:1 gain-to-loss ratio before a 50/50 gamble feels attractive.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q5",
+      "type": "multiple_choice",
+      "question": "What does 'diminishing sensitivity' mean on Prospect Theory's S-shaped curve?",
+      "options": [
+        {"id": "opt1", "text": "The subjective difference between $0 and $100 feels much larger than the difference between $1,000 and $1,100 (for both gains and losses)", "isCorrect": true},
+        {"id": "opt2", "text": "People become completely numb to $10,000 losses", "isCorrect": false},
+        {"id": "opt3", "text": "Every extra dollar feels twice as intense as the previous dollar", "isCorrect": false},
+        {"id": "opt4", "text": "Only losses show diminishing sensitivity", "isCorrect": false}
+      ],
+      "explanation": "Marginal psychological impact shrinks as distance from the reference point grows.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q6",
+      "type": "multiple_choice",
+      "question": "When choosing between a SURE $500 gain vs. a 50% chance to win $1,000, what do most people choose—and what risk attitude is this?",
+      "options": [
+        {"id": "opt1", "text": "They take the sure $500 (Risk-Averse in the domain of gains)", "isCorrect": true},
+        {"id": "opt2", "text": "They gamble for $1,000 (Risk-Seeking in gains)", "isCorrect": false},
+        {"id": "opt3", "text": "They refuse both", "isCorrect": false},
+        {"id": "opt4", "text": "They are strictly risk-neutral", "isCorrect": false}
+      ],
+      "explanation": "In moderate/high-probability gains, people prefer certainty over gambling.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q7",
+      "type": "multiple_choice",
+      "question": "When choosing between a SURE $500 loss vs. a 50% chance to lose $1,000 (or $0), what do most people choose?",
+      "options": [
+        {"id": "opt1", "text": "They gamble on the 50/50 coin flip (Risk-Seeking in the domain of losses)", "isCorrect": true},
+        {"id": "opt2", "text": "They calmly accept the sure $500 loss", "isCorrect": false},
+        {"id": "opt3", "text": "They pay $1,000 voluntarily", "isCorrect": false},
+        {"id": "opt4", "text": "They always choose certainty in losses", "isCorrect": false}
+      ],
+      "explanation": "To avoid locking in a painful sure loss, people become risk-seeking.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q8",
+      "type": "multiple_choice",
+      "question": "How does risk-seeking in losses harm everyday investors or homeowners?",
+      "options": [
+        {"id": "opt1", "text": "It tempts them to hold failing investments or double down on risky bets just to avoid realizing a sure loss", "isCorrect": true},
+        {"id": "opt2", "text": "It makes them cut losses too early", "isCorrect": false},
+        {"id": "opt3", "text": "It forces automatic index investing", "isCorrect": false},
+        {"id": "opt4", "text": "It eliminates market volatility", "isCorrect": false}
+      ],
+      "explanation": "Refusing to accept a small loss early often leads to much larger losses later.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q9",
+      "type": "multiple_choice",
+      "question": "What did Kahneman, Knetsch, and Thaler's (1990) coffee-mug experiment demonstrate?",
+      "options": [
+        {"id": "opt1", "text": "The Endowment Effect: owners demanded ~2x more to sell a mug they just received than buyers were willing to pay", "isCorrect": true},
+        {"id": "opt2", "text": "Coffee mugs double in retail value every hour", "isCorrect": false},
+        {"id": "opt3", "text": "Buyers always offer more than sellers demand", "isCorrect": false},
+        {"id": "opt4", "text": "Ownership has zero impact on valuation", "isCorrect": false}
+      ],
+      "explanation": "Ownership turns parting with an object into a perceived loss.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q10",
+      "type": "multiple_choice",
+      "question": "Why do companies offer '30-day free home trials' for mattresses, gadgets, or streaming apps?",
+      "options": [
+        {"id": "opt1", "text": "To trigger the Endowment Effect—once you feel like you own it, returning or canceling feels like a painful loss", "isCorrect": true},
+        {"id": "opt2", "text": "Because they want everyone to return the product", "isCorrect": false},
+        {"id": "opt3", "text": "To reduce sales", "isCorrect": false},
+        {"id": "opt4", "text": "Because Status Quo Bias makes people cancel faster", "isCorrect": false}
+      ],
+      "explanation": "Psychological ownership + status quo inertia boost conversion dramatically.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q11",
+      "type": "multiple_choice",
+      "question": "What is 'Status Quo Bias' (Samuelson & Zeckhauser, 1988)?",
+      "options": [
+        {"id": "opt1", "text": "An emotional preference for keeping current arrangements unchanged—even when better options exist—because switching feels like risking a loss", "isCorrect": true},
+        {"id": "opt2", "text": "Changing banks every single week", "isCorrect": false},
+        {"id": "opt3", "text": "Optimizing every subscription monthly", "isCorrect": false},
+        {"id": "opt4", "text": "Selling all stocks daily", "isCorrect": false}
+      ],
+      "explanation": "Inertia + fear of regret keep people stuck in suboptimal defaults.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q12",
+      "type": "multiple_choice",
+      "question": "Which mental test neutralizes the Endowment Effect for an unused item or stagnant stock?",
+      "options": [
+        {"id": "opt1", "text": "'If I had the cash value in hand today and didn't own this, would I buy it at this price?'", "isCorrect": true},
+        {"id": "opt2", "text": "'How much did I originally pay for it 3 years ago?'", "isCorrect": false},
+        {"id": "opt3", "text": "'How sad will I feel cleaning out my closet?'", "isCorrect": false},
+        {"id": "opt4", "text": "'What was the seller's original markup?'", "isCorrect": false}
+      ],
+      "explanation": "Reframing from cash-in-hand removes ownership bias.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q13",
+      "type": "multiple_choice",
+      "question": "What does a 'Framing Effect' demonstrate in financial psychology?",
+      "options": [
+        {"id": "opt1", "text": "People make opposite choices on mathematically identical options depending on whether they are worded as gains or losses", "isCorrect": true},
+        {"id": "opt2", "text": "People only read spreadsheets carefully", "isCorrect": false},
+        {"id": "opt3", "text": "Wording has zero influence on spending", "isCorrect": false},
+        {"id": "opt4", "text": "Framing only applies to picture frames", "isCorrect": false}
+      ],
+      "explanation": "Gain vs. loss wording shifts reference points and triggers loss aversion selectively.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q14",
+      "type": "multiple_choice",
+      "question": "Why does framing a car payment as '$12 per day' sell more expensive loans than stating '$26,280 over 6 years'?",
+      "options": [
+        {"id": "opt1", "text": "Pennies-a-day framing shrinks perceived reference-point pain, hiding cumulative long-term cost", "isCorrect": true},
+        {"id": "opt2", "text": "Because $12 per day is mathematically less than $26,280 over 6 years", "isCorrect": false},
+        {"id": "opt3", "text": "Because daily payments charge zero interest", "isCorrect": false},
+        {"id": "opt4", "text": "Because buyers prefer paying more", "isCorrect": false}
+      ],
+      "explanation": "Breaking big commitments into tiny daily amounts numbs loss aversion.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q15",
+      "type": "true_false",
+      "question": "Converting percentages and daily/monthly fees into total annual or multi-year dollar impact is an effective debiasing habit against framing.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": true},
+        {"id": "opt2", "text": "False", "isCorrect": false}
+      ],
+      "explanation": "True. Translating pitches into total net dollars strips away misleading framing.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q16",
+      "type": "multiple_choice",
+      "question": "Two coworkers both receive a $3,000 bonus, yet one is thrilled and one is angry because of different prior expectations. Which Prospect Theory concept explains this?",
+      "options": [
+        {"id": "opt1", "text": "Reference-point dependence", "isCorrect": true},
+        {"id": "opt2", "text": "Endowment effect", "isCorrect": false},
+        {"id": "opt3", "text": "Hyperbolic discounting", "isCorrect": false},
+        {"id": "opt4", "text": "Money Avoidance", "isCorrect": false}
+      ],
+      "explanation": "Satisfaction is judged relative to expected reference points, not absolute sums.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q17",
+      "type": "multiple_choice",
+      "question": "Why does an employer switching a 'bonus' into a 'clawback' (giving $2,000 upfront that gets taken back if targets are missed) motivate harder work?",
+      "options": [
+        {"id": "opt1", "text": "Once workers feel they own the $2,000, losing it triggers ~2x loss aversion compared to missing a future gain", "isCorrect": true},
+        {"id": "opt2", "text": "Because $2,000 clawbacks pay double", "isCorrect": false},
+        {"id": "opt3", "text": "Because workers ignore losses", "isCorrect": false},
+        {"id": "opt4", "text": "Because gains feel 2x stronger than losses", "isCorrect": false}
+      ],
+      "explanation": "Loss-framed incentives leverage both endowment and loss aversion.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q18",
+      "type": "true_false",
+      "question": "Because of diminishing sensitivity, people will drive 15 minutes to save $10 on a $20 lamp, yet rarely drive 15 minutes to save $10 on a $2,000 laptop—even though $10 is identical.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": true},
+        {"id": "opt2", "text": "False", "isCorrect": false}
+      ],
+      "explanation": "True. Relative percentage framing + diminishing sensitivity make $10 feel huge on $20 and trivial on $2,000.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q19",
+      "type": "multiple_choice",
+      "question": "Which fee framing feels LEAST painful to consumers even when total cost is identical?",
+      "options": [
+        {"id": "opt1", "text": "'$5 cash discount' on a $105 listed price", "isCorrect": true},
+        {"id": "opt2", "text": "'$5 credit-card surcharge' on a $100 listed price", "isCorrect": false},
+        {"id": "opt3", "text": "'$5 penalty fee'", "isCorrect": false},
+        {"id": "opt4", "text": "'$5 hidden fine'", "isCorrect": false}
+      ],
+      "explanation": "Gain-framed discounts feel far more acceptable than loss-framed surcharges.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q20",
+      "type": "multiple_choice",
+      "question": "How does Prospect Theory help an investor make calmer decisions?",
+      "options": [
+        {"id": "opt1", "text": "By reminding them that discomfort during market dips reflects natural ~2x loss aversion rather than a rational signal to panic-sell", "isCorrect": true},
+        {"id": "opt2", "text": "By promising stocks never drop", "isCorrect": false},
+        {"id": "opt3", "text": "By encouraging checking prices every 5 minutes", "isCorrect": false},
+        {"id": "opt4", "text": "By doubling down on losing gambles", "isCorrect": false}
+      ],
+      "explanation": "Recognizing built-in loss-aversion alarms helps investors stick to long-term plans.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

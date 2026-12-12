@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_8",
+  "title": "Psychometric Assessment: MAAS, FFMQ & TMS",
+  "description": "Compare trait vs. state mindfulness instruments, their factor structures, and self-report limitations.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Measurement & Research",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Measuring an Inner Capacity 📊",
+      "content": "To test whether mindfulness interventions actually work—and *how* they work—psychologists distinguish **trait mindfulness** (dispositional tendency across daily life) from **state mindfulness** (momentary quality immediately after a practice).\n\nThree foundational self-report instruments dominate the literature:\n\n| Scale | Type | Structure & Focus |\n| :--- | :--- | :--- |\n| **MAAS** (Brown & Ryan, 2003) | Trait (15 items) | Unidimensional; measures **attention/awareness vs. autopilot** (mostly reverse-scored mindlessness items) |\n| **FFMQ** (Baer et al., 2006) | Trait (39 items) | Five facets: **Observing, Describing, Acting with Awareness, Non-judging, Non-reactivity** |\n| **TMS** (Lau et al., 2006) | State (13 items) | Administered right after sitting; two factors: **Curiosity** and **Decentering** |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "text",
+      "title": "Methodological Nuances & Self-Report Critiques",
+      "content": "Self-report mindfulness scales face important psychometric challenges:\n- **FFMQ 'Observing' Paradox:** In non-meditators, high *Observing* scores sometimes correlate with **higher anxiety** (hypervigilant scanning), whereas in trained meditators *Observing* pairs with *Non-judging* and predicts well-being.\n- **Grossman's (2011) Semantic Critique:** As novices learn mindfulness, their *standards* for what counts as \"paying attention\" rise—sometimes causing trained meditators to rate themselves *lower* on autopilot scales than naive controls (response-shift bias).\n\nConsequently, modern researchers pair questionnaires with behavioral tasks (breath-counting accuracy) and physiological biomarkers (HRV)."
+    },
+    {
+      "id": "s_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Psychometric Scales 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l1_1",
+        "type": "multiple_choice",
+        "question": "Which scale is specifically designed as a STATE measure administered immediately after a meditation session to assess Curiosity and Decentering?",
+        "options": [
+          {"id": "opt1", "text": "Toronto Mindfulness Scale (TMS)", "isCorrect": true},
+          {"id": "opt2", "text": "Five Facet Mindfulness Questionnaire (FFMQ)", "isCorrect": false},
+          {"id": "opt3", "text": "Mindful Attention Awareness Scale (MAAS)", "isCorrect": false},
+          {"id": "opt4", "text": "Beck Anxiety Inventory (BAI)", "isCorrect": false}
+        ],
+        "explanation": "The Toronto Mindfulness Scale (TMS) measures state Curiosity and Decentering immediately following a practice.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_4",
+      "type": "tip",
+      "title": "Choosing the Right Scale 🚀",
+      "content": "Use **FFMQ** when you need facet-level mediation (e.g., *Did Non-judging or Non-reactivity drive symptom change?*). Use **TMS** for single-session lab experiments, and **MAAS** for brief screening of daily autopilot."
+    }
+  ]
+}

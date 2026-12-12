@@ -1,0 +1,48 @@
+{
+  "id": "l2",
+  "chapterId": "ch_3",
+  "title": "High-Amplitude Gamma Synchrony (Lutz et al., 2004)",
+  "description": "Examine long-range 25–42 Hz gamma phase synchrony in advanced practitioners and EMG artifact controls.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Oscillatory Dynamics",
+  "slides": [
+    {
+      "id": "s_l2_1",
+      "type": "text",
+      "title": "Lutz et al. (2004): Synchronizing Distant Brain Regions",
+      "content": "In a landmark PNAS study, **Antoine Lutz, Richard Davidson, and colleagues (2004)** recorded high-density EEG from **long-term Tibetan Buddhist practitioners** (10,000–50,000 lifetime hours) and matched novices during **non-referential compassion meditation**:\n- As soon as the experienced meditators entered the practice, EEG showed **dramatic, sustained increases in high-amplitude gamma-band (25–42 Hz) oscillations** and **long-distance phase synchrony** across frontoparietal electrodes.\n- Even at **resting baseline** *before* meditating, experts showed elevated gamma-to-slow-wave ratios—an enduring **trait signature** correlated with total lifetime practice hours."
+    },
+    {
+      "id": "s_l2_2",
+      "type": "text",
+      "title": "What Does Gamma Synchrony Mean—and What Are the Controls?",
+      "content": "In neuroscience, **gamma synchrony** is thought to bind distributed sensory, affective, and executive networks into a unified conscious moment. Subsequent studies (e.g., Braboszcz et al., 2017) confirmed elevated gamma across Vipassana, Himalayan Yoga, and Isha Shoonya traditions.\n\n**Crucial Methodological Control (EMG Artifact):** Jaw clenching, brow tension, and eye movements also emit high-frequency electrical noise (25–80 Hz **EMG**). Rigorous EEG studies use independent component analysis (ICA) and scalp muscle controls to verify that meditative gamma originates from **cortical neurons**, not facial tension."
+    },
+    {
+      "id": "s_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Gamma Synchrony 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "Why must EEG researchers carefully control for facial/jaw EMG artifacts when studying gamma-band (25–42+ Hz) oscillations in meditators?",
+        "options": [
+          {"id": "opt1", "text": "Micro-contractions of scalp, jaw, and eye muscles emit high-frequency signals that overlap with cortical gamma frequencies", "isCorrect": true},
+          {"id": "opt2", "text": "Jaw muscles emit slow 1 Hz delta waves", "isCorrect": false},
+          {"id": "opt3", "text": "EMG only affects fMRI blood flow", "isCorrect": false},
+          {"id": "opt4", "text": "Gamma waves only occur during general anesthesia", "isCorrect": false}
+        ],
+        "explanation": "High-frequency muscle (EMG) activity overlaps the gamma band, requiring ICA and spatial filtering to isolate true cortical synchrony.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l2_4",
+      "type": "text",
+      "title": "Gamma Is Rare in Beginners",
+      "content": "While alpha and theta shifts appear within weeks of practice, sustained high-amplitude long-range gamma synchrony is primarily observed in **thousands-of-hours experts**—reinforcing the state-to-trait dose curve."
+    }
+  ]
+}

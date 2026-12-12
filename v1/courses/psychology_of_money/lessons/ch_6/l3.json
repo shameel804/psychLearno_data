@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_6",
+  "title": "Myopic Loss Aversion & Portfolio Checking Frequency",
+  "description": "Review Benartzi and Thaler's (1995) equity-premium finding and why daily charts fuel panic.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Market Cycles",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Why Checking Your Portfolio Daily Makes You Poorer",
+      "content": "Even though broad stocks rise over 10- to 20-year horizons, on any single day the stock market is roughly **50/50 up or down**. In a landmark paper, **Shlomo Benartzi and Richard Thaler (1995)** coined **Myopic Loss Aversion**:\n- **Myopia (Short-Sightedness):** Evaluating long-term investments over tiny daily or hourly windows.\n- **Loss Aversion (~2x):** Seeing red numbers half the time causes **twice the pain** as seeing green numbers gives joy!\n\nWhen Gneezy and Potters (1997) tested investors who saw updates **every round** vs. **every 3 rounds**, the frequent-checkers took **far less productive long-term risk** and earned lower returns."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "text",
+      "title": "The Horizon Cure",
+      "content": "Look at how checking frequency changes your odds of seeing a loss in historical U.S. equities:\n- **Daily:** ~46% red days (feels scary!)\n- **1-Year:** ~25% red years\n- **10-Year:** ~5% red decades\n- **20-Year:** ~0% historical red windows (diversified broad market)\n\n**Fix:** Delete daily stock-ticker widgets and review long-term accounts **quarterly or annually**."
+    },
+    {
+      "id": "s_l3_3",
+      "type": "quiz",
+      "title": "Quick Check: Myopic Loss Aversion 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_l3_1",
+        "type": "multiple_choice",
+        "question": "According to Benartzi and Thaler (1995), what is 'Myopic Loss Aversion'?",
+        "options": [
+          {"id": "opt1", "text": "Combining short-term portfolio checking with ~2x loss aversion, causing investors to overreact to daily volatility and under-invest for the long run", "isCorrect": true},
+          {"id": "opt2", "text": "Nearsightedness when reading small print", "isCorrect": false},
+          {"id": "opt3", "text": "Checking retirement accounts once every 5 years", "isCorrect": false},
+          {"id": "opt4", "text": "Losing money intentionally", "isCorrect": false}
+        ],
+        "explanation": "Frequent evaluation exposes loss-averse brains to short-term noise.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_4",
+      "type": "tip",
+      "title": "Time Horizon Is Your Superpower 🚀",
+      "content": "Volatility is the **admission fee** for long-term equity compounding, not a fine. Checking less often lets you actually collect the ticket."
+    }
+  ]
+}

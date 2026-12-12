@@ -1,0 +1,286 @@
+{
+  "id": "quiz_ch_7",
+  "chapterId": "ch_7",
+  "title": "Chapter 7 Mastery Quiz",
+  "description": "Test your knowledge of social engineering, UI dark patterns, workplace manipulation, and high-pressure recruitment traps.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch7_q1",
+      "type": "multiple_choice",
+      "question": "What is 'pretexting' in cybersecurity social engineering?",
+      "options": [
+        {"id": "opt1", "text": "Inventing a plausible cover story (e.g., bank fraud alert or urgent CEO request) to trigger System 1 panic and extract credentials or money", "isCorrect": true},
+        {"id": "opt2", "text": "Writing clean software documentation", "isCorrect": false},
+        {"id": "opt3", "text": "Using two-factor authentication", "isCorrect": false},
+        {"id": "opt4", "text": "Texting a friend before dinner", "isCorrect": false}
+      ],
+      "explanation": "Pretexting fabricates an authoritative or urgent scenario to bypass verification.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q2",
+      "type": "multiple_choice",
+      "question": "What is 'out-of-band verification'?",
+      "options": [
+        {"id": "opt1", "text": "Independently contacting the official organization via a known trusted number or app—never using links or callbacks inside a suspicious message", "isCorrect": true},
+        {"id": "opt2", "text": "Clicking the big button inside an urgent phishing email", "isCorrect": false},
+        {"id": "opt3", "text": "Calling back the number displayed on a spoofed caller ID", "isCorrect": false},
+        {"id": "opt4", "text": "Sharing your PIN to prove identity fast", "isCorrect": false}
+      ],
+      "explanation": "Out-of-band verification defeats spoofed emails, texts, and AI voice clones.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q3",
+      "type": "multiple_choice",
+      "question": "Why do CEO-fraud emails warn 'Do not tell accounting—I'm in a confidential meeting'?",
+      "options": [
+        {"id": "opt1", "text": "To isolate the target from routine dual-control checks that would instantly expose the scam", "isCorrect": true},
+        {"id": "opt2", "text": "To improve accounting accuracy", "isCorrect": false},
+        {"id": "opt3", "text": "Because CEOs hate written invoices", "isCorrect": false},
+        {"id": "opt4", "text": "To protect company servers", "isCorrect": false}
+      ],
+      "explanation": "Secrecy blocks peer verification.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q4",
+      "type": "multiple_choice",
+      "question": "Who coined the term 'Dark Patterns' for deceptive user-interface design?",
+      "options": [
+        {"id": "opt1", "text": "Harry Brignull", "isCorrect": true},
+        {"id": "opt2", "text": "Susan Forward", "isCorrect": false},
+        {"id": "opt3", "text": "Evan Stark", "isCorrect": false},
+        {"id": "opt4", "text": "George Simon", "isCorrect": false}
+      ],
+      "explanation": "UX researcher Harry Brignull cataloged deceptive UI patterns like Roach Motel and Confirmshaming.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q5",
+      "type": "multiple_choice",
+      "question": "Which UI dark pattern uses mocking or guilt-inducing phrasing on the decline button (e.g., 'No thanks, I prefer paying full price')?",
+      "options": [
+        {"id": "opt1", "text": "Confirmshaming", "isCorrect": true},
+        {"id": "opt2", "text": "Roach Motel", "isCorrect": false},
+        {"id": "opt3", "text": "Sneak-into-Basket", "isCorrect": false},
+        {"id": "opt4", "text": "Out-of-band verification", "isCorrect": false}
+      ],
+      "explanation": "Confirmshaming nudges users toward compliance through micro-shaming.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q6",
+      "type": "multiple_choice",
+      "question": "What defines a 'Roach Motel' dark pattern?",
+      "options": [
+        {"id": "opt1", "text": "Signing up is effortless (1 click), while canceling is hidden behind mazes, broken links, or narrow phone-call hours", "isCorrect": true},
+        {"id": "opt2", "text": "A clear 1-click cancel button", "isCorrect": false},
+        {"id": "opt3", "text": "Pre-checked shipping insurance", "isCorrect": false},
+        {"id": "opt4", "text": "A hotel review site", "isCorrect": false}
+      ],
+      "explanation": "Friction asymmetry traps users in unwanted recurring subscriptions.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q7",
+      "type": "multiple_choice",
+      "question": "What does 'Sneak-into-Basket / Preselection' do at online checkout?",
+      "options": [
+        {"id": "opt1", "text": "Silently pre-checks paid add-ons (like warranties or recurring memberships) hoping users click 'Pay' without noticing", "isCorrect": true},
+        {"id": "opt2", "text": "Gives automatic free discounts", "isCorrect": false},
+        {"id": "opt3", "text": "Requires explicit opt-in for every item", "isCorrect": false},
+        {"id": "opt4", "text": "Deletes your cart", "isCorrect": false}
+      ],
+      "explanation": "Preselection exploits human default bias during fast checkouts.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q8",
+      "type": "multiple_choice",
+      "question": "What is 'Nagging' in deceptive UX design?",
+      "options": [
+        {"id": "opt1", "text": "Repeatedly interrupting the user with 'Turn on tracking/notifications?' prompts until fatigue causes an accidental 'Allow'", "isCorrect": true},
+        {"id": "opt2", "text": "Showing a one-time clear settings menu", "isCorrect": false},
+        {"id": "opt3", "text": "Respecting 'Ask app not to track'", "isCorrect": false},
+        {"id": "opt4", "text": "Sending a monthly receipt", "isCorrect": false}
+      ],
+      "explanation": "Repetitive friction wears down user resistance.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q9",
+      "type": "multiple_choice",
+      "question": "How do covert workplace manipulators often execute 'credit theft'?",
+      "options": [
+        {"id": "opt1", "text": "Asking for your drafts privately ('Don't clutter the team channel') and presenting your work upward as their own", "isCorrect": true},
+        {"id": "opt2", "text": "Tagging you explicitly in shared team docs", "isCorrect": false},
+        {"id": "opt3", "text": "Inviting you to present your own slides", "isCorrect": false},
+        {"id": "opt4", "text": "Using version-controlled repositories", "isCorrect": false}
+      ],
+      "explanation": "Keeping collaboration in private channels hides authorship from managers.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q10",
+      "type": "multiple_choice",
+      "question": "How do you protect yourself from workplace scapegoating when your task depends on another teammate's missing data?",
+      "options": [
+        {"id": "opt1", "text": "Document dependencies politely in writing ('Happy to finalize by 4 PM once Q3 figures arrive by noon')", "isCorrect": true},
+        {"id": "opt2", "text": "Say nothing and miss the deadline silently", "isCorrect": false},
+        {"id": "opt3", "text": "Yell at the teammate in front of clients", "isCorrect": false},
+        {"id": "opt4", "text": "Make up fake numbers", "isCorrect": false}
+      ],
+      "explanation": "Polite written dependency tracking prevents others from blaming you for their delays.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q11",
+      "type": "multiple_choice",
+      "question": "What is 'affinity fraud'?",
+      "options": [
+        {"id": "opt1", "text": "Exploiting shared religious, cultural, alumni, or community trust to disarm financial skepticism", "isCorrect": true},
+        {"id": "opt2", "text": "Disclosing audited financial risks openly", "isCorrect": false},
+        {"id": "opt3", "text": "Using an independent CPA", "isCorrect": false},
+        {"id": "opt4", "text": "Saving money in a regulated index fund", "isCorrect": false}
+      ],
+      "explanation": "Affinity fraud weaponizes Cialdini's Unity principle ('One of us would never cheat you').",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q12",
+      "type": "multiple_choice",
+      "question": "Why do high-pressure MLM recruitment groups urge new members to 'cut off negative friends or skeptical spouses'?",
+      "options": [
+        {"id": "opt1", "text": "To isolate recruits from outside reality-checking that would expose poor net-income math", "isCorrect": true},
+        {"id": "opt2", "text": "To improve family communication", "isCorrect": false},
+        {"id": "opt3", "text": "Because accountants hate math", "isCorrect": false},
+        {"id": "opt4", "text": "To encourage independent due diligence", "isCorrect": false}
+      ],
+      "explanation": "Discrediting skeptics as 'toxic haters' protects group undue influence.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q13",
+      "type": "multiple_choice",
+      "question": "What financial document should you ALWAYS demand before joining an MLM or commission-only business opportunity?",
+      "options": [
+        {"id": "opt1", "text": "An audited net-profit Income Disclosure Statement (after expenses and inventory purchases), not cherry-picked gross stories", "isCorrect": true},
+        {"id": "opt2", "text": "A motivational Instagram photo of a rented sports car", "isCorrect": false},
+        {"id": "opt3", "text": "A verbal promise from a recruiter", "isCorrect": false},
+        {"id": "opt4", "text": "A list of slogans", "isCorrect": false}
+      ],
+      "explanation": "Median net-income data after costs reveals real odds rather than survivor bias.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q14",
+      "type": "true_false",
+      "question": "A legitimate bank or government agency will threaten immediate arrest unless you pay via gift cards or cryptocurrency within 30 minutes.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": false},
+        {"id": "opt2", "text": "False", "isCorrect": true}
+      ],
+      "explanation": "False. Demanding gift cards or crypto under immediate arrest threats is a universal scam signature.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q15",
+      "type": "multiple_choice",
+      "question": "What is 'tailgating' in physical social engineering?",
+      "options": [
+        {"id": "opt1", "text": "Carrying heavy boxes or wearing a fake lanyard so polite employees hold secure badge-access doors open for an unauthorized intruder", "isCorrect": true},
+        {"id": "opt2", "text": "Hosting a football barbecue", "isCorrect": false},
+        {"id": "opt3", "text": "Swiping your own security badge", "isCorrect": false},
+        {"id": "opt4", "text": "Driving safely 3 car lengths behind", "isCorrect": false}
+      ],
+      "explanation": "Physical social engineers exploit normal social politeness to bypass access controls.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q16",
+      "type": "multiple_choice",
+      "question": "Why is 'information hoarding' used in toxic office politics?",
+      "options": [
+        {"id": "opt1", "text": "Withholding key updates or meeting invites makes a rival look unprepared while pretending it was an innocent oversight", "isCorrect": true},
+        {"id": "opt2", "text": "To keep shared wikis up to date", "isCorrect": false},
+        {"id": "opt3", "text": "To help new hires succeed", "isCorrect": false},
+        {"id": "opt4", "text": "To improve team transparency", "isCorrect": false}
+      ],
+      "explanation": "Covert exclusion undermines peers while preserving plausible deniability.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q17",
+      "type": "true_false",
+      "question": "Setting a calendar reminder 48 hours before a free trial ends is a simple practical countermeasure against subscription Roach Motels.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": true},
+        {"id": "opt2", "text": "False", "isCorrect": false}
+      ],
+      "explanation": "True. Proactive reminders defeat forgetfulness and buried renewal terms.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q18",
+      "type": "multiple_choice",
+      "question": "Which combination of levers powers most urgent phishing texts ('Package held—click here within 2 hours!')?",
+      "options": [
+        {"id": "opt1", "text": "Artificial urgency + authority/familiar brand + direct malicious link", "isCorrect": true},
+        {"id": "opt2", "text": "Calm transparency + out-of-band verification", "isCorrect": false},
+        {"id": "opt3", "text": "Wait 48 hours encouragement", "isCorrect": false},
+        {"id": "opt4", "text": "Broken Record assertiveness", "isCorrect": false}
+      ],
+      "explanation": "Urgency pushes users to click before checking the sender domain.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q19",
+      "type": "multiple_choice",
+      "question": "What does 'survivor bias' mean when recruiters showcase three luxury-car earners in an MLM seminar?",
+      "options": [
+        {"id": "opt1", "text": "Spotlighting the tiny top 1% of earners while hiding the 95%+ of members who lost money", "isCorrect": true},
+        {"id": "opt2", "text": "Presenting the median net income of all participants", "isCorrect": false},
+        {"id": "opt3", "text": "Auditing every expense", "isCorrect": false},
+        {"id": "opt4", "text": "Showing balanced statistical distributions", "isCorrect": false}
+      ],
+      "explanation": "Highlighting rare outliers distorts perceived odds of success.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q20",
+      "type": "multiple_choice",
+      "question": "What single habit protects against BOTH digital scams and workplace credit-theft?",
+      "options": [
+        {"id": "opt1", "text": "Transparent written trails and independent verification before acting", "isCorrect": true},
+        {"id": "opt2", "text": "Rushing under pressure and keeping everything secret", "isCorrect": false},
+        {"id": "opt3", "text": "Never reading totals or emails", "isCorrect": false},
+        {"id": "opt4", "text": "Trusting urgency unconditionally", "isCorrect": false}
+      ],
+      "explanation": "Verification and shared written visibility remove the cover manipulation relies on.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}
