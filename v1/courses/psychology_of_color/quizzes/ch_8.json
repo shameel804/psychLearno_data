@@ -1,0 +1,288 @@
+{
+  "id": "quiz_ch_8",
+  "chapterId": "ch_8",
+  "title": "Chapter 8 Quiz: Applied Color Strategy, Testing & Everyday Well-Being",
+  "description": "Assess your mastery of personal color-preference development, scientific A/B color testing, circadian/biophilic daily routines, and the 5-point integrated color audit.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch8_q1",
+      "type": "multiple_choice",
+      "question": "What does historical evidence (documented by Jo Paoletti) show about 'pink for girls, blue for boys' in Western clothing?",
+      "options": [
+        { "id": "opt1", "text": "It is a mid-20th-century retail marketing norm—in 1918, US trade guides actually recommended pink for boys and blue for girls", "isCorrect": true },
+        { "id": "opt2", "text": "It has been biologically fixed in human DNA for 10,000 years", "isCorrect": false },
+        { "id": "opt3", "text": "Blue dye was banned for girls until 1990", "isCorrect": false },
+        { "id": "opt4", "text": "Pink clothes were invented exclusively for hospitals", "isCorrect": false }
+      ],
+      "explanation": "Early 20th-century Western fashion often paired pink with boys (as a diminutive of vigorous red) and blue with girls, proving these norms are culturally constructed.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q2",
+      "type": "multiple_choice",
+      "question": "In LoBue and DeLoache's (2011) developmental study, around what age did a gendered preference for pink versus blue emerge?",
+      "options": [
+        { "id": "opt1", "text": "Around age 2 to 2.5 years, coinciding with gender-identity awareness", "isCorrect": true },
+        { "id": "opt2", "text": "At birth (day 1)", "isCorrect": false },
+        { "id": "opt3", "text": "At age 18", "isCorrect": false },
+        { "id": "opt4", "text": "Never—children only like gray", "isCorrect": false }
+      ],
+      "explanation": "Infants at 12 months showed no gendered pink/blue split; preferences emerged around age 2–2.5 as toddlers learned social gender categories.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q3",
+      "type": "multiple_choice",
+      "question": "How does normal age-related yellowing of the eye's crystalline lens affect color perception in older adults?",
+      "options": [
+        { "id": "opt1", "text": "It filters short blue wavelengths, making subtle blue-vs.-purple or low-contrast distinctions harder without strong luminance contrast", "isCorrect": true },
+        { "id": "opt2", "text": "It turns all red objects bright green", "isCorrect": false },
+        { "id": "opt3", "text": "It eliminates the need for reading contrast", "isCorrect": false },
+        { "id": "opt4", "text": "It doubles sensitivity to ultraviolet light", "isCorrect": false }
+      ],
+      "explanation": "Yellowing of the lens absorbs short wavelengths, so higher luminance contrast and clearer warm/cool separation aid older readers.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q4",
+      "type": "multiple_choice",
+      "question": "When running an A/B test comparing a blue button against an orange button, why must you match luminance contrast ratios against the background?",
+      "options": [
+        { "id": "opt1", "text": "Otherwise contrast/visibility differences confound the test, making it impossible to know whether hue or brightness drove clicks", "isCorrect": true },
+        { "id": "opt2", "text": "Analytics tools crash if two buttons differ in brightness", "isCorrect": false },
+        { "id": "opt3", "text": "Orange buttons cannot be clicked at low contrast", "isCorrect": false },
+        { "id": "opt4", "text": "WCAG bans blue buttons from A/B tests", "isCorrect": false }
+      ],
+      "explanation": "Matching figure-ground contrast isolates the effect of hue from mere visibility differences.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q5",
+      "type": "multiple_choice",
+      "question": "What is the 'novelty effect' in a website color redesign A/B test?",
+      "options": [
+        { "id": "opt1", "text": "Returning users temporarily click a new color simply because it looks unfamiliar, before engagement drifts back to baseline", "isCorrect": true },
+        { "id": "opt2", "text": "Users refuse to visit websites that use more than two colors", "isCorrect": false },
+        { "id": "opt3", "text": "New colors permanently double sales forever after 24 hours", "isCorrect": false },
+        { "id": "opt4", "text": "First-time visitors ignore all buttons", "isCorrect": false }
+      ],
+      "explanation": "Short tests on returning users often mistake temporary surprise at a new look for lasting preference.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q6",
+      "type": "multiple_choice",
+      "question": "Why is 'peeking' and stopping an A/B color test after only 80 clicks a serious error?",
+      "options": [
+        { "id": "opt1", "text": "Tiny sample sizes and early stopping inflate false-positive winners due to random noise", "isCorrect": true },
+        { "id": "opt2", "text": "Browsers stop rendering CSS after 80 clicks", "isCorrect": false },
+        { "id": "opt3", "text": "80 clicks is too large of a sample size", "isCorrect": false },
+        { "id": "opt4", "text": "It violates Berlin and Kay's color sequence", "isCorrect": false }
+      ],
+      "explanation": "Pre-registering sample size and running through full business cycles prevents false conclusions from random early variance.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q7",
+      "type": "multiple_choice",
+      "question": "What do 'guardrail metrics' (like bounce rate or checkout completion) catch in a color A/B test?",
+      "options": [
+        { "id": "opt1", "text": "Whether a loud color boosted curiosity clicks while harming downstream trust, readability, or actual purchases", "isCorrect": true },
+        { "id": "opt2", "text": "Exact Pantone ink formulas", "isCorrect": false },
+        { "id": "opt3", "text": "Server CPU temperature", "isCorrect": false },
+        { "id": "opt4", "text": "Whether users own calibrated OLED monitors", "isCorrect": false }
+      ],
+      "explanation": "Tracking downstream completion and bounce rate prevents optimizing for empty clicks at the expense of trust and revenue.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q8",
+      "type": "multiple_choice",
+      "question": "How does a '5-second impression test' help before launching a full live A/B test?",
+      "options": [
+        { "id": "opt1", "text": "It reveals immediate emotional and brand-personality impressions (e.g., trustworthy vs. cheap) from a brief glance", "isCorrect": true },
+        { "id": "opt2", "text": "It measures 5-year customer lifetime value", "isCorrect": false },
+        { "id": "opt3", "text": "It replaces WCAG contrast calculators", "isCorrect": false },
+        { "id": "opt4", "text": "It tests whether monitors turn on in 5 seconds", "isCorrect": false }
+      ],
+      "explanation": "Five-second tests capture rapid gut impressions of mood, category fit, and focal clarity before expensive rollout.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q9",
+      "type": "multiple_choice",
+      "question": "In a 24-hour mood-supportive routine, why is 10–20 minutes of bright morning daylight near a window or outdoors recommended?",
+      "options": [
+        { "id": "opt1", "text": "Blue-rich daylight stimulates melanopsin ipRGCs to anchor your circadian clock, sharpen alertness, and support nighttime sleep", "isCorrect": true },
+        { "id": "opt2", "text": "Morning light permanently turns all walls blue", "isCorrect": false },
+        { "id": "opt3", "text": "It replaces the need for sleep altogether", "isCorrect": false },
+        { "id": "opt4", "text": "It activates red-cone avoidance motivation", "isCorrect": false }
+      ],
+      "explanation": "Morning short-wavelength daylight suppresses residual melatonin and sets the circadian timer for evening sleep.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q10",
+      "type": "multiple_choice",
+      "question": "Why does placing a living green plant near your desk support midday focus?",
+      "options": [
+        { "id": "opt1", "text": "Biophilic natural greenery provides gentle 'soft fascination' that helps fatigued directed attention recover (Attention Restoration Theory)", "isCorrect": true },
+        { "id": "opt2", "text": "Plants emit 480 nm laser beams", "isCorrect": false },
+        { "id": "opt3", "text": "Green leaves double typing speed mechanically", "isCorrect": false },
+        { "id": "opt4", "text": "Plants block all background noise", "isCorrect": false }
+      ],
+      "explanation": "Natural foliage supports micro-breaks and stress recovery without creating harsh visual clutter.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q11",
+      "type": "multiple_choice",
+      "question": "How can you apply Ecological Valence Theory (EVT) personally to improve your workspace mood?",
+      "options": [
+        { "id": "opt1", "text": "Include 1–2 desk accents (like a mug, mat, or print) in colors tied to places or memories you genuinely love", "isCorrect": true },
+        { "id": "opt2", "text": "Paint every surface muddy olive-brown regardless of taste", "isCorrect": false },
+        { "id": "opt3", "text": "Remove all personal objects and work in a white box", "isCorrect": false },
+        { "id": "opt4", "text": "Use only neon red strobe lights", "isCorrect": false }
+      ],
+      "explanation": "Personal positive object associations make tailored color accents reliable mood lifters.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q12",
+      "type": "multiple_choice",
+      "question": "Which evening lighting adjustment best protects natural melatonin release before bed?",
+      "options": [
+        { "id": "opt1", "text": "Switch to dim, warm 2700K indirect lamps and reduce screen brightness 60–90 minutes before sleep", "isCorrect": true },
+        { "id": "opt2", "text": "Turn on bright 6500K overhead cool-white LEDs at 11:00 PM", "isCorrect": false },
+        { "id": "opt3", "text": "Hold a bright phone at 100% brightness two inches from your eyes", "isCorrect": false },
+        { "id": "opt4", "text": "Use flashing blue desk strips until midnight", "isCorrect": false }
+      ],
+      "explanation": "Warm 2700K light and lower overall lux minimize evening ipRGC stimulation.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q13",
+      "type": "true_false",
+      "question": "Using a dedicated 'deep-work' outfit or blazer that personally symbolizes focus leverages enclothed cognition as a daily transition ritual.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Pairing physical attire with intentional symbolic meaning helps cue a focused mindset.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q14",
+      "type": "multiple_choice",
+      "question": "In the 5-Point Professional Color Audit, what is Checkpoint 1 (Valdez & Mehrabian)?",
+      "options": [
+        { "id": "opt1", "text": "Tune brightness (pleasure) and saturation (arousal)—not just hue name", "isCorrect": true },
+        { "id": "opt2", "text": "Pick the CEO's favorite horoscope hue", "isCorrect": false },
+        { "id": "opt3", "text": "Use maximum neon saturation everywhere", "isCorrect": false },
+        { "id": "opt4", "text": "Ignore lightness completely", "isCorrect": false }
+      ],
+      "explanation": "Brightness and saturation drive far more emotional variance than bare hue labels.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q15",
+      "type": "multiple_choice",
+      "question": "In the 5-Point Professional Color Audit, what does Checkpoint 2 (Elliot & Maier; Bottomley & Doyle) verify?",
+      "options": [
+        { "id": "opt1", "text": "That the palette fits the situational context and product category (functional trust vs. sensory-social indulgence)", "isCorrect": true },
+        { "id": "opt2", "text": "That every product uses Baker-Miller pink", "isCorrect": false },
+        { "id": "opt3", "text": "That financial apps look like candy wrappers", "isCorrect": false },
+        { "id": "opt4", "text": "That context has zero effect on color meaning", "isCorrect": false }
+      ],
+      "explanation": "Context and category appropriateness govern whether a palette triggers approach, avoidance, trust, or friction.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q16",
+      "type": "multiple_choice",
+      "question": "In the 5-Point Professional Color Audit, what does Checkpoint 3 (Von Restorff; Reber & Schwarz) ensure?",
+      "options": [
+        { "id": "opt1", "text": "Primary actions stand out via visual contrast while body text stays effortless to read (high processing fluency)", "isCorrect": true },
+        { "id": "opt2", "text": "Body text is pale gray on white so it looks mysterious", "isCorrect": false },
+        { "id": "opt3", "text": "Every link flashes in neon red", "isCorrect": false },
+        { "id": "opt4", "text": "Buttons blend invisibly into the background", "isCorrect": false }
+      ],
+      "explanation": "Clear focal isolation plus high-contrast typography maximize both attention capture and user trust.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q17",
+      "type": "multiple_choice",
+      "question": "In the 5-Point Professional Color Audit, what does Checkpoint 4 (Cross-Cultural Localization) screen for?",
+      "options": [
+        { "id": "opt1", "text": "Mourning/celebratory inversions, regional financial chart conventions, idiomatic pitfalls, and local user validation", "isCorrect": true },
+        { "id": "opt2", "text": "Assuming every country interprets white and red identically", "isCorrect": false },
+        { "id": "opt3", "text": "Removing all color from international versions", "isCorrect": false },
+        { "id": "opt4", "text": "Using only English text labels", "isCorrect": false }
+      ],
+      "explanation": "Glocalization prevents cultural faux pas while testing directly with local audiences.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q18",
+      "type": "multiple_choice",
+      "question": "In the 5-Point Professional Color Audit, what does Checkpoint 5 (Accessibility & Ethics) require?",
+      "options": [
+        { "id": "opt1", "text": "WCAG 4.5:1 / 3:1 contrast, CVD-safe redundant icons/labels, and honest eco/pricing cues without greenwashing", "isCorrect": true },
+        { "id": "opt2", "text": "Color-only status dots and fake clearance tags", "isCorrect": false },
+        { "id": "opt3", "text": "Printing unhealthy candy in green wrappers to trick buyers", "isCorrect": false },
+        { "id": "opt4", "text": "Ignoring the 8% of men with red-green CVD", "isCorrect": false }
+      ],
+      "explanation": "Inclusive contrast, redundant encoding, and ethical honesty protect both users and long-term brand credibility.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q19",
+      "type": "multiple_choice",
+      "question": "Why is eye-tracking heatmapping a valuable complement to click-rate metrics when testing packaging or web pages?",
+      "options": [
+        { "id": "opt1", "text": "It reveals whether viewers actually notice key claims and CTAs first—or get distracted by competing decorative colors", "isCorrect": true },
+        { "id": "opt2", "text": "It measures customer credit-card limits", "isCorrect": false },
+        { "id": "opt3", "text": "It changes cone photoreceptor ratios permanently", "isCorrect": false },
+        { "id": "opt4", "text": "It automatically translates text into 20 languages", "isCorrect": false }
+      ],
+      "explanation": "Eye-tracking diagnoses visual hierarchy failures that aggregate click counts alone cannot explain.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q20",
+      "type": "multiple_choice",
+      "question": "Which overarching principle best summarizes modern scientific color psychology across all eight chapters?",
+      "options": [
+        { "id": "opt1", "text": "Color shapes perception, emotion, and behavior through subtle, context-dependent, brightness/saturation-driven, and culturally learned pathways—not rigid magic formulas", "isCorrect": true },
+        { "id": "opt2", "text": "Every hue has one fixed, universal meaning that overrides context, lighting, and culture", "isCorrect": false },
+        { "id": "opt3", "text": "Color psychology is 100 percent placebo with zero visual or circadian biology", "isCorrect": false },
+        { "id": "opt4", "text": "Baker-Miller pink and orange buttons solve every behavioral challenge", "isCorrect": false }
+      ],
+      "explanation": "Modern color science unites visual neuroscience, PAD dimensions, Color-in-Context Theory, crossmodal cues, circadian biology, and cultural learning.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "l2",
+  "chapterId": "ch_1",
+  "title": "Measuring Crime: Official Stats, Victim Surveys & Self-Report",
+  "description": "Uncover the 'dark figure of crime' and learn why arrest data alone can mislead researchers.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Crime Data",
+  "slides": [
+    {
+      "id": "s_cp_ch1_l2_1",
+      "type": "text",
+      "title": "The 'Dark Figure of Crime' 📊",
+      "content": "If a purse is stolen on a bus or an assault occurs at home and nobody calls police, it never enters official arrest statistics. Criminologists call unreported, unrecorded crime the **Dark Figure of Crime**.\n\nTo get an honest picture, researchers triangulate **three independent data sources**:\n\n| Data Source | Example | Strengths & Blind Spots |\n|---|---|---|\n| **1. Official Police Data** | FBI **NIBRS** (formerly UCR) | Good for homicides/auto theft; misses unreported crimes & reflects policing priorities |\n| **2. Victimization Surveys** | **NCVS** (National Crime Victimization Survey) | Captures unreported thefts/assaults; misses homicides & white-collar fraud |\n| **3. Self-Report Surveys** | Confidential youth/adult surveys | Reveals hidden minor offending & drug use; relies on honesty |"
+    },
+    {
+      "id": "s_cp_ch1_l2_2",
+      "type": "text",
+      "title": "Why Arrest Stats Can Jump Without More Crime 🚨",
+      "content": "When a city trains officers better or launches a safe reporting hotline, official crime counts often **go up**—not because more harm happened, but because **more victims felt safe reporting**! Never read a single arrest chart without checking victimization surveys."
+    },
+    {
+      "id": "s_cp_ch1_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Measuring Crime 🔍",
+      "content": "Spot the blind spot in official arrest data.",
+      "quizData": {
+        "id": "q_cp_ch1_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "What does the 'Dark Figure of Crime' refer to?",
+        "options": [
+          { "id": "opt1", "text": "All crimes that occur in society yet go unreported to police or unrecorded in official statistics", "isCorrect": true },
+          { "id": "opt2", "text": "Only crimes committed after midnight", "isCorrect": false },
+          { "id": "opt3", "text": "Serial homicides committed by psychopaths", "isCorrect": false },
+          { "id": "opt4", "text": "Errors in DNA lab tests", "isCorrect": false }
+        ],
+        "explanation": "Victimization and self-report surveys consistently show that official police logs capture only a fraction of total offending."
+      }
+    },
+    {
+      "id": "s_cp_ch1_l2_4",
+      "type": "tip",
+      "title": "NIBRS Replaced Old UCR 'Hierarchy' Rules 📋",
+      "content": "The older UCR counted only the single most serious offense in an incident; modern **NIBRS** records *all* offenses, victim-offender relationships, and context—giving criminal psychologists much richer data."
+    }
+  ]
+}

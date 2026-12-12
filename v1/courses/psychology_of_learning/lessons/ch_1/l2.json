@@ -1,0 +1,48 @@
+{
+  "id": "l2",
+  "chapterId": "ch_1",
+  "title": "Synaptic Plasticity, LTP & Sleep Consolidation",
+  "description": "Explore Hebbian learning, Long-Term Potentiation (LTP), hippocampal-neocortical consolidation, and why sleep locks in memory.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Neurobiology of Learning",
+  "slides": [
+    {
+      "id": "s_pl_ch1_l2_1",
+      "type": "text",
+      "title": "Hebbian Plasticity & Long-Term Potentiation",
+      "content": "Donald Hebb summarized neural learning in 1949: 'Neurons that fire together, wire together.' When two connected neurons repeatedly co-activate, their synapse strengthens—a cellular mechanism known as Long-Term Potentiation (LTP), heavily studied in the hippocampus.\n\nLTP involves stronger neurotransmitter sensitivity (AMPA/NMDA receptor dynamics) and structural dendritic spine remodeling. Learning literally reshapes physical brain circuitry (neuroplasticity) across the entire lifespan."
+    },
+    {
+      "id": "s_pl_ch1_l2_2",
+      "type": "text",
+      "title": "Systems Consolidation & The Power of Sleep",
+      "content": "New declarative memories are initially fragile and depend on the hippocampus as a rapid index. Over days and weeks—especially during sleep—the brain performs Systems Consolidation:\n- Slow-Wave Sleep (deep NREM): Hippocampal sharp-wave ripples replay daytime learning, gradually transferring and integrating it into distributed neocortical networks.\n- REM Sleep: Strengthens emotional integration, procedural skills, and creative cross-connections.\n\nPulling all-nighters cuts off this biological save button, causing rapid forgetting."
+    },
+    {
+      "id": "s_pl_ch1_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Neuroplasticity & Sleep",
+      "content": "Connect cellular plasticity and sleep to real study habits.",
+      "quizData": {
+        "id": "q_pl_ch1_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "During slow-wave sleep, how does the brain stabilize newly learned facts and concepts?",
+        "options": [
+          { "id": "opt1", "text": "Hippocampal replay transfers and integrates fragile traces into stable neocortical networks (systems consolidation)", "isCorrect": true },
+          { "id": "opt2", "text": "The brain deletes daytime memories to make room for dreams", "isCorrect": false },
+          { "id": "opt3", "text": "Working memory expands to 50 slots permanently", "isCorrect": false },
+          { "id": "opt4", "text": "Neurons disconnect all existing synapses", "isCorrect": false }
+        ],
+        "explanation": "Sleep-dependent neural replay shifts fragile hippocampal traces into durable cortical schemas."
+      }
+    },
+    {
+      "id": "s_pl_ch1_l2_4",
+      "type": "tip",
+      "title": "Study -> Sleep -> Retrieve",
+      "content": "Spacing study across at least two nights of solid 7–9 hour sleep—and doing a brief recall check the next morning—exploits natural consolidation waves for maximum retention."
+    }
+  ]
+}

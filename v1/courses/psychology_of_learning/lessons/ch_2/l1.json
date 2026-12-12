@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_2",
+  "title": "Classical Conditioning, Prediction Error & Study Contexts",
+  "description": "Explore Pavlovian acquisition, extinction, spontaneous recovery, and the Rescorla-Wagner prediction-error model.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Associative Learning",
+  "slides": [
+    {
+      "id": "s_pl_ch2_l1_1",
+      "type": "text",
+      "title": "Pavlovian Learning & Predictive Cues",
+      "content": "Ivan Pavlov discovered that organisms learn predictive relationships between environmental cues (Conditioned Stimuli, CS) and biologically meaningful events (Unconditioned Stimuli, US). After repeated pairing, the CS alone triggers a Conditioned Response (CR).\n\nRobert Rescorla and Allan Wagner later showed that classical conditioning is NOT mindless repetition—it is driven by Prediction Error: learning happens when an event is surprising relative to what the cue already predicts. Once a cue predicts an outcome perfectly, learning plateaus."
+    },
+    {
+      "id": "s_pl_ch2_l1_2",
+      "type": "text",
+      "title": "Extinction, Spontaneous Recovery & Study Context",
+      "content": "If a CS appears repeatedly without the US, the conditioned response weakens (extinction)—though it is not erased, as shown by spontaneous recovery after a rest! Similarly, stimulus generalization causes responses to spread to similar cues.\n\nIn human learning, your study desk, music playlist, or even anxiety around timed tests become classically conditioned cues. Dedicated focus spaces train your brain to shift rapidly into concentration mode upon sitting down."
+    },
+    {
+      "id": "s_pl_ch2_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Rescorla-Wagner Prediction Error",
+      "content": "Identify what drives associative learning.",
+      "quizData": {
+        "id": "q_pl_ch2_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "According to the Rescorla-Wagner model, when does the strongest associative learning occur?",
+        "options": [
+          { "id": "opt1", "text": "When there is a large prediction error—an outcome is surprising given current expectations", "isCorrect": true },
+          { "id": "opt2", "text": "When two events occur together but the outcome is 100% expected and redundant", "isCorrect": false },
+          { "id": "opt3", "text": "Only after 500 identical repetitions with zero feedback", "isCorrect": false },
+          { "id": "opt4", "text": "When no predictive relationship exists between cue and outcome", "isCorrect": false }
+        ],
+        "explanation": "Prediction error (surprise) signals the brain to update associative weights—which is also why corrective feedback after a wrong guess teaches so powerfully."
+      }
+    },
+    {
+      "id": "s_pl_ch2_l1_4",
+      "type": "tip",
+      "title": "Use Surprise to Your Advantage",
+      "content": "Guessing an answer before checking the solution creates a small prediction error when you are wrong—triggering stronger memory updating than passively reading the answer straight away."
+    }
+  ]
+}

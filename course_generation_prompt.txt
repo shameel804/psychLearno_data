@@ -166,43 +166,36 @@ Quantity & Coverage: Generate a LARGE number of quiz questions (at least 20+ que
 {
   "id": "quiz_ch_{NUMBER}",
   "chapterId": "ch_{NUMBER}",
-  "title": "Chapter {NUMBER} Quiz",
+  "title": "Chapter {NUMBER} Mastery Quiz",
   "description": "Test your knowledge of Chapter {NUMBER} concepts!",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "q1",
-      "type": "mcq",
+      "id": "ch{NUMBER}_q1",
+      "type": "multiple_choice",
       "question": "What is the primary focus of cognitive psychology?",
       "options": [
-        "Studying observable behaviors",
-        "Examining mental processes like memory and problem-solving",
-        "Analyzing unconscious conflicts",
-        "Understanding group dynamics"
+        {"id": "opt1", "text": "Studying observable behaviors", "isCorrect": false},
+        {"id": "opt2", "text": "Examining mental processes like memory and problem-solving", "isCorrect": true},
+        {"id": "opt3", "text": "Analyzing unconscious conflicts", "isCorrect": false},
+        {"id": "opt4", "text": "Understanding group dynamics", "isCorrect": false}
       ],
-      "correctAnswer": 1,
-      "explanation": "Cognitive psychology focuses on internal mental processes, such as how people think, perceive, remember, and learn."
+      "explanation": "Cognitive psychology focuses on internal mental processes, such as how people think, perceive, remember, and learn.",
+      "xpReward": 10,
+      "difficulty": 1
     },
     {
-      "id": "q2",
+      "id": "ch{NUMBER}_q2",
       "type": "true_false",
       "question": "Operant conditioning involves learning through consequences like rewards and punishments.",
-      "correctAnswer": true,
-      "explanation": "Correct. Operant conditioning, introduced by B.F. Skinner, is a method of learning that occurs through rewards and punishments for behavior."
-    },
-    {
-       "id": "q3",
-       "type": "fill_blank",
-       "question": "The ______ effect describes how people tend to better remember information presented at the beginning and end of a list.",
-       "options": [
-          "Serial position",
-          "Placebo",
-          "Bystander",
-          "Halo"
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": true},
+        {"id": "opt2", "text": "False", "isCorrect": false}
       ],
-      "correctAnswer": "Serial position",
-       "explanation": "The serial position effect is a psychological phenomenon associated with memory that says items at the beginning and end of a list are more easily recalled."
+      "explanation": "Correct. Operant conditioning, introduced by B.F. Skinner, is a method of learning that occurs through rewards and punishments for behavior.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }
@@ -290,18 +283,22 @@ Quantity: Generate 5-8 questions per side quest.
 Type 1: Case Study Quest (type: "case_study")
 
 {
-  "id": "sq_[course_id]_2",
+  "id": "sq_[course_id]_1",
   "title": "Behavioral Analysis",
   "triggerChapterIndex": 1,
   "metadata": { "type": "case_study" },
   "questions": [
     {
-      "id": "sq_[course_id]_2_q1",
+      "id": "sq_[course_id]_1_q1",
       "type": "multiple_choice",
       "question": "In this scenario, John exhibits an intense fear of spiders that interferes with his daily life. Which of the following best describes this behavior?",
-      "options": [],
-      "correctAnswer": "",
-      "explanation": "This is a classic example of a specific phobia, a type of anxiety disorder.",
+      "options": [
+        {"id": "opt1", "text": "Specific phobia", "isCorrect": true},
+        {"id": "opt2", "text": "Generalized anxiety disorder", "isCorrect": false},
+        {"id": "opt3", "text": "Social anxiety disorder", "isCorrect": false},
+        {"id": "opt4", "text": "Bipolar disorder", "isCorrect": false}
+      ],
+      "explanation": "This is a classic example of a specific phobia, an intense, irrational fear of a specific object or situation.",
       "xpReward": 20,
       "difficulty": 2
     }
@@ -310,22 +307,21 @@ Type 1: Case Study Quest (type: "case_study")
 
 Type 2: Scenario Analysis Quest (type: "scenario_analysis")
 {
-  "id": "sq_[course_id]_3",
+  "id": "sq_[course_id]_2",
   "title": "Predicting Outcomes",
-  "triggerChapterIndex": 2,
+  "triggerChapterIndex": 4,
   "metadata": { "type": "scenario_analysis" },
   "questions": [
     {
-      "id": "sq_[course_id]_3_q1",
+      "id": "sq_[course_id]_2_q1",
       "type": "multiple_choice",
       "question": "If a child receives a gold star every time they complete their homework, what behavioral principle is being applied?",
       "options": [
-        "Positive reinforcement",
-        "Negative reinforcement",
-        "Positive punishment",
-        "Negative punishment"
+        {"id": "opt1", "text": "Positive reinforcement", "isCorrect": true},
+        {"id": "opt2", "text": "Negative reinforcement", "isCorrect": false},
+        {"id": "opt3", "text": "Positive punishment", "isCorrect": false},
+        {"id": "opt4", "text": "Negative punishment", "isCorrect": false}
       ],
-      "correctAnswer": 0,
       "explanation": "A gold star is added to increase the likelihood of the behavior (completing homework), which is positive reinforcement.",
       "xpReward": 25,
       "difficulty": 1
@@ -335,13 +331,13 @@ Type 2: Scenario Analysis Quest (type: "scenario_analysis")
 
 Type 3: Speed Run Quest (type: "speed")
 {
-  "id": "sq_[course_id]_4",
+  "id": "sq_[course_id]_3",
   "title": "Speedy Psych",
-  "triggerChapterIndex": 3,
+  "triggerChapterIndex": 6,
   "metadata": { "type": "speed" },
   "questions": [
     {
-      "id": "sq_[course_id]_4_q1",
+      "id": "sq_[course_id]_3_q1",
       "type": "true_false",
       "question": "The amygdala is primarily involved in processing emotions such as fear and anger.",
       "isTrue": true,

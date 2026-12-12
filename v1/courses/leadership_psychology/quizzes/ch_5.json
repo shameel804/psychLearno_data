@@ -1,0 +1,288 @@
+{
+  "id": "quiz_ch_5",
+  "chapterId": "ch_5",
+  "title": "Chapter 5 Quiz: Decision-Making, Biases & Strategic Thinking",
+  "description": "Test your knowledge of Bounded Rationality, Kahneman & Klein's intuition rules, cognitive biases, debiasing tools, and the Vroom-Yetton model.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch5_q1",
+      "type": "multiple_choice",
+      "question": "What did Herbert Simon mean by 'Bounded Rationality' in organizational decision-making?",
+      "options": [
+        { "id": "opt1", "text": "Leaders face limits in time, information, and cognitive bandwidth, so they 'satisfice' (choose good-enough options) rather than optimizing everything", "isCorrect": true },
+        { "id": "opt2", "text": "Leaders always possess 100% of future market data", "isCorrect": false },
+        { "id": "opt3", "text": "Only computers can make rational choices", "isCorrect": false },
+        { "id": "opt4", "text": "Leaders should never gather data", "isCorrect": false }
+      ],
+      "explanation": "Bounded rationality recognizes real-world cognitive and time limits, explaining why leaders rely on heuristics and structured decision processes.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q2",
+      "type": "multiple_choice",
+      "question": "In Daniel Kahneman's dual-process model, what distinguishes System 1 from System 2 thinking?",
+      "options": [
+        { "id": "opt1", "text": "System 1 is fast, automatic, and intuitive; System 2 is slower, deliberate, and analytical", "isCorrect": true },
+        { "id": "opt2", "text": "System 1 is always right; System 2 is always wrong", "isCorrect": false },
+        { "id": "opt3", "text": "System 2 operates only during sleep", "isCorrect": false },
+        { "id": "opt4", "text": "System 1 requires spreadsheets", "isCorrect": false }
+      ],
+      "explanation": "System 1 handles rapid pattern recognition, while System 2 steps in for complex calculations, debiasing, and unfamiliar strategic calls.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q3",
+      "type": "multiple_choice",
+      "question": "According to Kahneman & Gary Klein, when is a leader's 'gut intuition' actually trustworthy?",
+      "options": [
+        { "id": "opt1", "text": "In high-validity environments with predictable patterns and thousands of hours of rapid, accurate feedback (e.g., firefighting, ER triage)", "isCorrect": true },
+        { "id": "opt2", "text": "When judging a stranger's future job performance in a 3-minute unstructured chat", "isCorrect": false },
+        { "id": "opt3", "text": "When forecasting brand-new, chaotic 5-year tech disruptions", "isCorrect": false },
+        { "id": "opt4", "text": "Whenever the leader feels overconfident", "isCorrect": false }
+      ],
+      "explanation": "True expert intuition is learned pattern recognition; without regular, accurate feedback, gut feelings are mostly bias.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch5_q4",
+      "type": "multiple_choice",
+      "question": "How should leaders handle 'Two-Way Door' (reversible) vs. 'One-Way Door' (irreversible) decisions?",
+      "options": [
+        { "id": "opt1", "text": "Decide quickly on reversible Two-Way Doors; slow down with System 2, data, and red-teaming on irreversible One-Way Doors", "isCorrect": true },
+        { "id": "opt2", "text": "Spend 6 months debating every minor reversible decision", "isCorrect": false },
+        { "id": "opt3", "text": "Rush irreversible One-Way Doors with zero analysis", "isCorrect": false },
+        { "id": "opt4", "text": "Avoid making any decisions", "isCorrect": false }
+      ],
+      "explanation": "Matching decision rigor to reversibility preserves speed without inviting catastrophic blunders.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q5",
+      "type": "multiple_choice",
+      "question": "What is the 'Planning Fallacy'?",
+      "options": [
+        { "id": "opt1", "text": "Systematically underestimating the time, cost, and risks of future projects by focusing on best-case internal plans instead of past base rates", "isCorrect": true },
+        { "id": "opt2", "text": "Refusing to set any project deadlines", "isCorrect": false },
+        { "id": "opt3", "text": "Using Reference Class Forecasting", "isCorrect": false },
+        { "id": "opt4", "text": "Overestimating how long simple tasks take", "isCorrect": false }
+      ],
+      "explanation": "The planning fallacy ignores historical friction, delays, and dependencies in favor of rosy 'inside-view' optimism.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q6",
+      "type": "multiple_choice",
+      "question": "Why do leaders fall into 'Escalation of Commitment' (Sunk Cost Fallacy) on failing initiatives?",
+      "options": [
+        { "id": "opt1", "text": "They hate feeling that past money, time, or personal reputation was 'wasted,' so they keep investing in a losing bet", "isCorrect": true },
+        { "id": "opt2", "text": "Because zero-based budgeting forces them to continue", "isCorrect": false },
+        { "id": "opt3", "text": "Because pre-set kill criteria encourage it", "isCorrect": false },
+        { "id": "opt4", "text": "Because they ignore past costs completely", "isCorrect": false }
+      ],
+      "explanation": "Ego protection and loss aversion make stopping a failing project feel painful—even when cutting losses is the rational choice.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q7",
+      "type": "multiple_choice",
+      "question": "Which question directly breaks the Sunk Cost Fallacy?",
+      "options": [
+        { "id": "opt1", "text": "\"If we walked in fresh today with zero prior investment, would we choose to fund this project from scratch?\"", "isCorrect": true },
+        { "id": "opt2", "text": "\"How much have we already spent over the last two years?\"", "isCorrect": false },
+        { "id": "opt3", "text": "\"What will critics say if we admit we pivoted?\"", "isCorrect": false },
+        { "id": "opt4", "text": "\"Can we double the budget just to feel better?\"", "isCorrect": false }
+      ],
+      "explanation": "Zero-based framing focuses strictly on future costs and future expected value.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q8",
+      "type": "multiple_choice",
+      "question": "A founder reads only glowing beta-user testimonials while dismissing 200 churn complaints as 'edge cases.' Which bias is active?",
+      "options": [
+        { "id": "opt1", "text": "Confirmation Bias", "isCorrect": true },
+        { "id": "opt2", "text": "Reference Class Forecasting", "isCorrect": false },
+        { "id": "opt3", "text": "Balanced Processing", "isCorrect": false },
+        { "id": "opt4", "text": "Hindsight Bias", "isCorrect": false }
+      ],
+      "explanation": "Confirmation bias selectively seeks and weights evidence that confirms pre-existing beliefs.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q9",
+      "type": "multiple_choice",
+      "question": "What is 'Survivorship Bias' in business strategy?",
+      "options": [
+        { "id": "opt1", "text": "Drawing lessons solely from visible winners while forgetting the thousands of failed companies that used the exact same tactic", "isCorrect": true },
+        { "id": "opt2", "text": "Running a pre-mortem before launch", "isCorrect": false },
+        { "id": "opt3", "text": "Tracking customer retention accurately", "isCorrect": false },
+        { "id": "opt4", "text": "Listening to quiet employees", "isCorrect": false }
+      ],
+      "explanation": "Studying only survivors distorts risk odds; always check the full base rate including failures.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q10",
+      "type": "multiple_choice",
+      "question": "How does 'Reference Class Forecasting' (the Outside View) cure the Planning Fallacy?",
+      "options": [
+        { "id": "opt1", "text": "It anchors budgets and timelines in the actual historical outcomes of similar past projects rather than optimistic internal guesses", "isCorrect": true },
+        { "id": "opt2", "text": "It asks the project's biggest fan for a gut estimate", "isCorrect": false },
+        { "id": "opt3", "text": "It removes all deadlines", "isCorrect": false },
+        { "id": "opt4", "text": "It relies on confirmation bias", "isCorrect": false }
+      ],
+      "explanation": "Checking real base rates from comparable projects brings realistic accuracy to forecasts.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch5_q11",
+      "type": "multiple_choice",
+      "question": "What is 'Red Teaming' in strategic decision-making?",
+      "options": [
+        { "id": "opt1", "text": "Assigning an independent group to actively challenge a plan, probe weaknesses, and simulate how it could fail before launch", "isCorrect": true },
+        { "id": "opt2", "text": "Banning all disagreement to look united", "isCorrect": false },
+        { "id": "opt3", "text": "Punishing anyone who spots a risk", "isCorrect": false },
+        { "id": "opt4", "text": "Choosing the fastest System 1 hunch", "isCorrect": false }
+      ],
+      "explanation": "Red teaming institutionalizes constructive dissent to catch blind spots early.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q12",
+      "type": "multiple_choice",
+      "question": "What is 'Noise' in Kahneman, Sibony & Sunstein's decision research?",
+      "options": [
+        { "id": "opt1", "text": "Unwanted random variability in judgments that should be consistent (e.g., two managers scoring the same pitch wildly differently depending on mood or time of day)", "isCorrect": true },
+        { "id": "opt2", "text": "Office air-conditioner volume", "isCorrect": false },
+        { "id": "opt3", "text": "Consistent, accurate rubric scoring", "isCorrect": false },
+        { "id": "opt4", "text": "Using a Decision Journal", "isCorrect": false }
+      ],
+      "explanation": "While bias pulls judgments consistently in one direction, noise scatters judgments unpredictably—reduced by structured rubrics and independent scoring.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch5_q13",
+      "type": "multiple_choice",
+      "question": "Which bias does a 'Decision Journal' (recording your reasoning and odds before an outcome occurs) directly prevent?",
+      "options": [
+        { "id": "opt1", "text": "Hindsight Bias ('I knew all along it would happen!')", "isCorrect": true },
+        { "id": "opt2", "text": "Psychological safety", "isCorrect": false },
+        { "id": "opt3", "text": "Active listening", "isCorrect": false },
+        { "id": "opt4", "text": "Transformational motivation", "isCorrect": false }
+      ],
+      "explanation": "Written pre-outcome records keep leaders honest about what they actually knew and predicted at the time.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q14",
+      "type": "true_false",
+      "question": "True or False: Simply learning the names of cognitive biases is enough to stop smart executives from falling for them under pressure.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False. Because of the 'bias blind spot,' leaders need structural Decision Hygiene—pre-mortems, kill criteria, and outside-view base rates.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q15",
+      "type": "multiple_choice",
+      "question": "Why is agreeing on 'Kill Criteria' BEFORE launching a pilot project so effective?",
+      "options": [
+        { "id": "opt1", "text": "It pre-commits the team to objective stop/pivot thresholds before emotional attachment and Sunk Cost bias set in", "isCorrect": true },
+        { "id": "opt2", "text": "It guarantees the pilot can never fail", "isCorrect": false },
+        { "id": "opt3", "text": "It eliminates the need for user feedback", "isCorrect": false },
+        { "id": "opt4", "text": "It encourages escalation of commitment", "isCorrect": false }
+      ],
+      "explanation": "Pre-committed thresholds make pivoting an objective discipline rather than an ego defeat.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q16",
+      "type": "multiple_choice",
+      "question": "In the Vroom-Yetton Decision Model, when is 'Decide' (leader decides alone) most appropriate?",
+      "options": [
+        { "id": "opt1", "text": "In an immediate safety emergency or routine call where the leader has all facts and speed is critical", "isCorrect": true },
+        { "id": "opt2", "text": "When redesigning a complex team workflow that requires strong frontline buy-in", "isCorrect": false },
+        { "id": "opt3", "text": "When the leader lacks critical technical information held by the team", "isCorrect": false },
+        { "id": "opt4", "text": "Whenever the leader wants to avoid listening", "isCorrect": false }
+      ],
+      "explanation": "Urgent crises and clear-cut situations with high acceptance call for decisive autocratic action.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q17",
+      "type": "multiple_choice",
+      "question": "What damages team trust fastest in participatory decision-making?",
+      "options": [
+        { "id": "opt1", "text": "Fake consultation—pretending to ask for input after the leader has already secretly decided", "isCorrect": true },
+        { "id": "opt2", "text": "Clarifying upfront whether the leader is consulting or seeking consensus", "isCorrect": false },
+        { "id": "opt3", "text": "Explaining why a suggested idea wasn't chosen", "isCorrect": false },
+        { "id": "opt4", "text": "Running a 15-minute pre-mortem", "isCorrect": false }
+      ],
+      "explanation": "Fake consultation breeds cynicism; clear decision rights ('I'm gathering input and deciding Friday') keep trust intact.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q18",
+      "type": "multiple_choice",
+      "question": "What does 'Disagree and Commit' mean in healthy leadership teams?",
+      "options": [
+        { "id": "opt1", "text": "Voicing candid dissent during debate, then fully supporting execution once a fair decision is made", "isCorrect": true },
+        { "id": "opt2", "text": "Staying silent during debate and sabotaging the rollout afterward", "isCorrect": false },
+        { "id": "opt3", "text": "Never disagreeing with anyone", "isCorrect": false },
+        { "id": "opt4", "text": "Re-litigating decided choices every week", "isCorrect": false }
+      ],
+      "explanation": "Healthy debate followed by unified execution combines intellectual honesty with operational speed.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q19",
+      "type": "multiple_choice",
+      "question": "A leader sees a competitor's viral feature and wants to copy it immediately, ignoring 3 engineers warning about security debt. Which two debiasing steps help most?",
+      "options": [
+        { "id": "opt1", "text": "Consult the engineers (Vroom-Yetton) and run a 15-minute Pre-Mortem to surface security and timeline risks", "isCorrect": true },
+        { "id": "opt2", "text": "Use System 1 haste and silence the engineers", "isCorrect": false },
+        { "id": "opt3", "text": "Rely on Survivorship Bias", "isCorrect": false },
+        { "id": "opt4", "text": "Double down regardless of user data", "isCorrect": false }
+      ],
+      "explanation": "Inviting expert consultation and running a pre-mortem catches hidden technical risks before committing resources.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q20",
+      "type": "multiple_choice",
+      "question": "Which combination represents high-hygiene strategic leadership?",
+      "options": [
+        { "id": "opt1", "text": "Match System 2 rigor to irreversible calls + Outside-view base rates + Pre-mortems & Kill Criteria + Clear Vroom-Yetton decision rights", "isCorrect": true },
+        { "id": "opt2", "text": "Trust gut vibes on everything + Escalate failing bets + Fake consultation", "isCorrect": false },
+        { "id": "opt3", "text": "Ignore past project data + Punish Red Teams", "isCorrect": false },
+        { "id": "opt4", "text": "Rely solely on Survivorship Bias", "isCorrect": false }
+      ],
+      "explanation": "Structured decision hygiene turns smart leaders into consistently accurate, trusted decision-makers.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

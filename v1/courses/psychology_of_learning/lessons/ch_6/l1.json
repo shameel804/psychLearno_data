@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_6",
+  "title": "The Spacing Effect & Optimal Lag Schedules",
+  "description": "Compare massed cramming with distributed practice and apply Cepeda et al.'s lag-to-retention-interval findings.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Spaced Repetition",
+  "slides": [
+    {
+      "id": "s_pl_ch6_l1_1",
+      "type": "text",
+      "title": "Same Hours, Dramatically Different Retention",
+      "content": "One of the oldest, most replicated findings in psychology is Ebbinghaus's Spacing Effect: distributing study across multiple sessions produces dramatically stronger long-term retention than massing the exact same total hours into one cramming block.\n\nWhy? Spacing forces repeated reactivation after partial forgetting, allows sleep consolidation between sessions, and binds memories to varied contextual cues."
+    },
+    {
+      "id": "s_pl_ch6_l1_2",
+      "type": "text",
+      "title": "Cepeda et al.'s Optimal Lag Rule",
+      "content": "How long should you wait between study sessions? Nicholas Cepeda, Harold Pashler, and colleagues tested over 1,300 participants across retention intervals up to a year. Their key finding: the optimal study gap (inter-study interval) scales with how long you want to remember the material!\n\n- Exam in 1 week -> space reviews by 1–2 days.\n- Exam in 1 month -> space reviews by ~4–7 days.\n- Lifelong retention (1 year+) -> space reviews by weeks to months.\n\nExpanding intervals (e.g., Day 1 -> Day 3 -> Day 7 -> Day 16 -> Day 35) combine early stabilization with efficient long-term maintenance."
+    },
+    {
+      "id": "s_pl_ch6_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Optimal Spacing Lag",
+      "content": "Match spacing intervals to retention goals.",
+      "quizData": {
+        "id": "q_pl_ch6_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "According to Cepeda et al.'s spacing research, if you want to remember medical terminology 6 months from now rather than just tomorrow, what should you do?",
+        "options": [
+          { "id": "opt1", "text": "Use wider inter-study gaps (weeks rather than minutes) across multiple spaced sessions", "isCorrect": true },
+          { "id": "opt2", "text": "Cram all reviews into a single 3-hour block tonight", "isCorrect": false },
+          { "id": "opt3", "text": "Review every card 10 times in the same 5-minute sitting", "isCorrect": false },
+          { "id": "opt4", "text": "Wait 5 months and 29 days before ever looking at it again", "isCorrect": false }
+        ],
+        "explanation": "Longer target retention intervals require wider spacing gaps so retrieval stays effortful and consolidation deepens."
+      }
+    },
+    {
+      "id": "s_pl_ch6_l1_4",
+      "type": "tip",
+      "title": "Space Before You Forget Completely",
+      "content": "Don't wait so long that retrieval fails completely—aim to review right as recall starts to feel slightly fuzzy, before total forgetting occurs."
+    }
+  ]
+}

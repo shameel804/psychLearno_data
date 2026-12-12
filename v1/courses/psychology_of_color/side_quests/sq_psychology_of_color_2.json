@@ -1,0 +1,193 @@
+{
+  "id": "sq_psychology_of_color_2",
+  "title": "Brand, UX & Retail Palette Audit",
+  "description": "Diagnose branding trust, crossmodal packaging expectations, and conversion-rate contrast failures in real consumer scenarios.",
+  "triggerChapterIndex": 4,
+  "xpReward": 140,
+  "estimatedMinutes": 10,
+  "metadata": {
+    "type": "case_study"
+  },
+  "questions": [
+    {
+      "id": "sq2_q1",
+      "type": "multiple_choice",
+      "question": "A new fintech bank chooses neon lime green and hot pink for its retirement-planning app, aiming to look 'fresh.' Based on Labrecque and Milne's (2012) brand personality framework, what risk does this palette create?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It signals excitement and youthfulness rather than competence and trustworthiness, which are expected for financial services",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Neon colors are invisible on smartphone OLED displays after sunset",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Hot pink automatically triggers regulatory penalties in banking apps",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Lime green makes interest rates appear numerically larger than they are",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Labrecque and Milne showed that brand colors map onto Aaker's brand personality dimensions: blue strongly conveys competence, whereas highly saturated neon hues convey excitement—creating a category-expectation mismatch for conservative finance.",
+      "xpReward": 25,
+      "difficulty": 1
+    },
+    {
+      "id": "sq2_q2",
+      "type": "multiple_choice",
+      "question": "A beverage company launches a lemon-lime soda in a bright pink can without changing the formula, and blind testers rate the flavor as sweeter and more berry-like. Which concept explains this?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Crossmodal correspondence: visual packaging color sets sensory expectations that bias taste perception",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Von Restorff isolation: pink aluminum absorbs carbonation faster than green aluminum",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Processing fluency: pink cans are physically lighter to hold",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Opponent-process adaptation inside the taste buds",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Charles Spence's crossmodal research demonstrates that packaging and liquid color strongly prime expectations of sweetness, tartness, and flavor identity before a sip is even taken.",
+      "xpReward": 25,
+      "difficulty": 1
+    },
+    {
+      "id": "sq2_q3",
+      "type": "multiple_choice",
+      "question": "An e-commerce team reads a blog claiming 'Orange buttons always convert better than green buttons' and switches their orange 'Buy Now' button on an orange-themed hero banner to a slightly darker orange. Clicks drop. Why?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The Von Restorff (isolation) effect depends on visual contrast against the surrounding background, not an inherent magic hue",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Orange suppresses dopamine release in desktop browser sessions",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Users interpret dark orange buttons as disabled error states",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Screen readers only announce green buttons to keyboard users",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Conversion lifts from button color changes come from figure-ground contrast and visual salience (the Von Restorff effect). A button that blends into an orange hero banner loses prominence regardless of whether orange is 'exciting'.",
+      "xpReward": 25,
+      "difficulty": 2
+    },
+    {
+      "id": "sq2_q4",
+      "type": "multiple_choice",
+      "question": "A healthcare dashboard indicates 'Critical Alert' solely by changing a small dot from green to red with no icon, label, or shape change. Which accessibility failure does this violate?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "WCAG's 'Use of Color' criterion, leaving roughly 8 percent of men with red-green color-vision deficiency unable to distinguish the alert",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Bottomley and Doyle's functional-sensory product congruency law",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The circadian melanopsin threshold for nighttime screen brightness",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The rule that medical software must use at least six distinct hues per card",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Relying on color alone to convey status excludes users with deuteranopia or protanopia (red-green CVD). Best practice pairs color with text labels, distinct icons, or patterns.",
+      "xpReward": 20,
+      "difficulty": 1
+    },
+    {
+      "id": "sq2_q5",
+      "type": "multiple_choice",
+      "question": "According to Reber and Schwarz's processing fluency research, why does light gray text on a white modal dialog hurt perceived trustworthiness?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Low contrast makes reading effortful (low perceptual fluency), and users misattribute that discomfort as skepticism toward the message",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Gray wavelengths activate the amygdala's threat detection circuit",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Users assume gray text is written by automated bots rather than humans",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Gray ink fades faster on LCD monitors than black ink",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "High figure-ground contrast increases processing fluency—information feels easier to read, which people subtly experience as greater truth, clarity, and trustworthiness.",
+      "xpReward": 25,
+      "difficulty": 2
+    },
+    {
+      "id": "sq2_q6",
+      "type": "multiple_choice",
+      "question": "Puccinelli et al. (2013) studied how consumers respond to red price tags in retail ads. Which group was especially likely to infer deeper savings when prices appeared in red?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Men, who often process heuristic cues like red price color rather than scrutinizing exact discount math",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Only luxury shoppers buying items priced above ten thousand dollars",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Only consumers shopping in physical stores with cool-blue fluorescent lighting",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Shoppers with achromatopsia who perceive red as bright yellow",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Puccinelli and colleagues found that red prices served as a heuristic savings signal—particularly for male shoppers in their studies—whereas female shoppers tended to scrutinize the actual deal details more closely.",
+      "xpReward": 20,
+      "difficulty": 2
+    }
+  ]
+}

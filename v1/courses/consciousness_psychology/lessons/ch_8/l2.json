@@ -1,0 +1,48 @@
+{
+  "id": "l2",
+  "chapterId": "ch_8",
+  "title": "Libet's Readiness Potential & Conscious Free Will",
+  "description": "What Benjamin Libet's famous timing experiment actually showed—and why modern neuroscience revisits 'free won't' and noisy accumulation.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Volition & Agency",
+  "slides": [
+    {
+      "id": "s_cp_ch8_l2_1",
+      "type": "text",
+      "title": "Benjamin Libet's 1983 Clock Experiment",
+      "content": "Do our conscious decisions initiate our actions, or does the brain decide first? In 1983, **Benjamin Libet** asked volunteers to flex their wrist whenever they felt the spontaneous urge, while noting the position of a fast-moving clock dot (**W-time**, conscious awareness of wanting to move).\n\nEEG recordings over motor areas revealed a slow buildup—the **Readiness Potential (RP)**—starting roughly **550 ms before** muscle movement, whereas conscious awareness (**W-time**) appeared only **~200 ms before** movement (~350 ms *after* the RP began!)."
+    },
+    {
+      "id": "s_cp_ch8_l2_2",
+      "type": "text",
+      "title": "'Free Won't' & Modern Reinterpretations (Schurger)",
+      "content": "Does Libet's finding kill free will? Not so fast—two major insights clarify what happened:\n1. **Libet's 'Free Won't' (Veto):** Between W-time (-200 ms) and muscle action (0 ms), participants could still **consciously veto** and cancel the movement—giving conscious awareness a supervisory braking role.\n2. **Aaron Schurger's Stochastic Accumulator Model (2012):** For trivial, arbitrary wrist flicks with no reason to move at one second vs. another, spontaneous **neural noise** drifts randomly until it crosses a movement threshold—so averaging backward creates an apparent RP ramp *without* proving an unconscious homunculus already made a meaningful life choice."
+    },
+    {
+      "id": "s_cp_ch8_l2_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Check what Libet's experiment and Schurger's critique actually show.",
+      "quizData": {
+        "id": "q_cp_ch8_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "In Benjamin Libet's 1983 experiment, what did the timing comparison between the Readiness Potential (RP) and conscious urge (W-time) show?",
+        "options": [
+          {"id": "opt1", "text": "The EEG Readiness Potential began ~350 ms before participants reported conscious awareness of the urge to flex", "isCorrect": true},
+          {"id": "opt2", "text": "Conscious awareness appeared 5 seconds before any brain activity", "isCorrect": false},
+          {"id": "opt3", "text": "Muscles moved 10 seconds before the brain fired", "isCorrect": false},
+          {"id": "opt4", "text": "Participants had zero ability to veto an action", "isCorrect": false}
+        ],
+        "explanation": "RP onset (~-550 ms) preceded W-time (~-200 ms), though Libet noted conscious veto ('free won't') remained possible and Schurger later showed RP partly reflects random threshold crossing."
+      }
+    },
+    {
+      "id": "s_cp_ch8_l2_4",
+      "type": "tip",
+      "title": "Deliberate Choices vs. Arbitrary Wrist Flicks",
+      "content": "Recent studies (**Maoz et al., 2019**) found that when people make **meaningful, value-laden choices** (like donating to charity) rather than arbitrary wrist flicks, the early Readiness Potential virtually disappears—showing deliberate reasoning operates differently from random motor triggers."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_3",
+  "title": "The Decoy Effect & Good-Better-Best Tiered Architecture",
+  "description": "Analyze Ariely's Economist study (asymmetric dominance) and Simonson's compromise effect in SaaS and retail.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Relative Comparison",
+  "slides": [
+    {
+      "id": "s_cp_ch3_l3_1",
+      "type": "text",
+      "title": "Ariely's Economist Experiment: Asymmetric Dominance",
+      "content": "How do you get shoppers to pick a pricier option? Add a third 'decoy' option! In Dan Ariely's famous test using The Economist subscription choices:\n- Option A: Web-Only ($59)\n- Option B: Print-Only ($125) — the Decoy!\n- Option C: Print + Web ($125) — the Target!\n\nWhen only Web ($59) and Print+Web ($125) were offered, 68% picked the cheap Web option. Once the dominated Print-Only ($125) decoy was added, NOBODY picked Print-Only, yet selection of Print+Web ($125) jumped from 32% to 84%! The decoy made the target look like an undeniable bargain."
+    },
+    {
+      "id": "s_cp_ch3_l3_2",
+      "type": "text",
+      "title": "The Compromise Effect & Good-Better-Best Tiers",
+      "content": "Itamar Simonson documented the Compromise Effect (extremeness aversion): when choosing among three ordered tiers (Good: $10, Better: $25, Best: $60), uncertain buyers avoid both the 'cheap/risky' bottom tier and the 'extravagant' top tier—gravitating comfortably to the middle option!\n\nThat is why almost every software pricing table uses 3 tiers with the middle 'Pro' plan highlighted."
+    },
+    {
+      "id": "s_cp_ch3_l3_3",
+      "type": "quiz",
+      "title": "Quick Check: Decoy & Compromise Effects",
+      "content": "Distinguish asymmetric dominance from extremeness aversion.",
+      "quizData": {
+        "id": "q_cp_ch3_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "A coffee shop introduces a tiny 'Short' ($3.50) and a huge 'Mega' ($7.50) alongside its 'Medium' ($5.00), and Medium sales surge. Which behavioral principle is at work?",
+        "options": [
+          { "id": "opt1", "text": "The Compromise Effect (extremeness aversion toward the middle option)", "isCorrect": true },
+          { "id": "opt2", "text": "Partitioned drip pricing", "isCorrect": false },
+          { "id": "opt3", "text": "Zero-price effect", "isCorrect": false },
+          { "id": "opt4", "text": "Post-purchase dissonance", "isCorrect": false }
+        ],
+        "explanation": "Adding a high-end anchor makes the middle option feel balanced, reasonable, and safe."
+      }
+    },
+    {
+      "id": "s_cp_ch3_l3_4",
+      "type": "tip",
+      "title": "Don't Make Decoys Deceptive",
+      "content": "In ethical tier design, every tier should genuinely serve a real customer segment (e.g., Starter for hobbyists, Pro for daily users, Enterprise for teams)—using the top tier as an authentic value anchor rather than a trick."
+    }
+  ]
+}

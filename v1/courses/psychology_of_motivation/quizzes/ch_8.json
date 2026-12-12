@@ -1,0 +1,550 @@
+{
+  "id": "quiz_ch_8",
+  "chapterId": "ch_8",
+  "title": "Chapter 8 Mastery Quiz: Flow, Grit, Work & Architecture",
+  "description": "Assess your understanding of flow state, grit and deliberate practice, workplace motivation, and building a sustainable personal motivation architecture.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch8_q1",
+      "type": "multiple_choice",
+      "question": "In Mihaly Csikszentmihalyi's Challenge-Skill model, what state are you most likely to experience when a task's challenge is far below your current skill level?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Anxiety",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Flow",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Boredom",
+          "isCorrect": true
+        },
+        {
+          "id": "opt4",
+          "text": "Autotelic focus",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "When skill is high and challenge is low, the task feels too easy and produces boredom. Flow occurs when high skill meets a slightly stretching, balanced challenge.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q2",
+      "type": "multiple_choice",
+      "question": "Which combination represents the three core conditions that reliably trigger a flow state?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "External cash rewards, multitasking, and zero deadlines",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Clear goals, immediate feedback, and a balance between challenge and skill",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Low effort, constant background notifications, and vague outcomes",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "High anxiety, public competition, and strict micromanagement",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Csikszentmihalyi identified three key structural conditions for flow: clear moment-to-moment goals, immediate feedback on how you are doing, and a challenge-skill match.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q3",
+      "type": "true_false",
+      "question": "True or False: An 'autotelic' activity or personality is driven primarily by the intrinsic enjoyment of doing the activity itself rather than by external rewards.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "True. From the Greek 'auto' (self) and 'telos' (goal), an autotelic experience is its own reward—you engage because the process itself is absorbing and fulfilling.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q4",
+      "type": "multiple_choice",
+      "question": "Why is fragmented attention (such as checking chat messages every few minutes) considered flow's biggest enemy?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It permanently lowers your skill level on the task",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Each interruption breaks deep absorption and forces your brain to pay an attention-residue switching cost before re-entering flow",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "It increases psychological safety too much, reducing urgency",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Flow can only happen when you are physically exhausted",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Entering flow requires sustained, undivided attention. Even brief interruptions leave attention residue and reset the ramp-up needed for full immersion.",
+      "xpReward": 15,
+      "difficulty": 3
+    },
+    {
+      "id": "ch8_q5",
+      "type": "multiple_choice",
+      "question": "A coder feels overwhelmed and anxious while trying to build an entire app feature at once. What adjustment best moves her into the flow channel?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Switch to a trivial tutorial she already mastered months ago",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Break the feature into a smaller, well-defined sub-problem with automated tests that give immediate feedback",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Keep checking social media every five minutes to lower her anxiety",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Remove all deadlines and avoid testing her code until the end of the week",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Breaking an overwhelming task into a clear sub-goal lowers excessive challenge to match skill, while automated tests provide the immediate feedback flow requires.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q6",
+      "type": "multiple_choice",
+      "question": "How does Angela Duckworth define 'grit'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Working 14 hours a day on a new hobby for two weeks before switching to another",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Sustained passion and perseverance for long-term goals over years, not just short bursts of intensity",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Natural talent combined with high IQ scores",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Never changing your methods even when they clearly fail",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Duckworth defines grit as consistency of interest (passion) and sustained effort (perseverance) toward a meaningful long-term goal—stamina over time rather than fleeting intensity.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q7",
+      "type": "multiple_choice",
+      "question": "According to Anders Ericsson, why do many people drive or type for 20 years without becoming measurably better?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Human brains cannot learn new motor skills after age 25",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Once they reach 'good enough,' they coast on autopilot rather than using deliberate practice targeting specific weaknesses with feedback",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "They lack enough extrinsic rewards to care about driving or typing",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Autopilot practice always produces faster improvement than effortful practice",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Ericsson showed that repetition alone plateaus once a skill becomes automatic. Deliberate practice requires pushing just beyond current ability on specific weak spots with immediate feedback.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q8",
+      "type": "true_false",
+      "question": "True or False: Research on grit suggests that passion usually arrives as a sudden lightning bolt before you start, rather than growing gradually after you explore and deepen a skill.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "False. Duckworth's research shows passion is typically developed over time—starting with low-pressure exploration and deepening through commitment, feedback, and purpose.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q9",
+      "type": "multiple_choice",
+      "question": "What distinguishes healthy grit from the 'dark side of blind grit'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Healthy grit means never quitting any tactic, even if it causes burnout",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Healthy grit stays committed to a top-level purpose while staying flexible enough to pivot or drop ineffective low-level tactics",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Healthy grit avoids all feedback so confidence stays high",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Healthy grit requires abandoning long-term goals every few months",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Wise perseverance means being stubborn on your overarching direction while remaining adaptable about low-level methods—knowing when to pivot tactics instead of banging your head against a dead end.",
+      "xpReward": 15,
+      "difficulty": 3
+    },
+    {
+      "id": "ch8_q10",
+      "type": "true_false",
+      "question": "True or False: Repeating a song you can already play effortlessly from start to finish is an example of deliberate practice.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "False. Playing what you already know effortlessly is autopilot maintenance. Deliberate practice isolates the tricky measures you stumble on, slows them down, and refines them with feedback.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q11",
+      "type": "multiple_choice",
+      "question": "In Teresa Amabile and Steven Kramer's study of nearly 12,000 daily work diaries, what was the single strongest driver of positive emotion and motivation at work?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Unexpected cash bonuses at the end of the quarter",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Making meaningful progress on meaningful work, even through small wins",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Upgraded office furniture and free snacks",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Publicly ranking employees on a leaderboard",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Amabile and Kramer's Progress Principle revealed that of all events in a workday, making tangible progress on work that feels meaningful—even a small win—most reliably boosts inner work life.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q12",
+      "type": "multiple_choice",
+      "question": "According to Frederick Herzberg's Two-Factor Theory, what happens when a company fixes 'hygiene factors' like base pay, software reliability, and office conditions?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Employees automatically achieve peak intrinsic motivation and flow",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Job dissatisfaction is prevented, but true motivation still requires motivator factors like growth, autonomy, and meaningful achievement",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Employees no longer need psychological safety or feedback",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Hygiene factors permanently replace the need for clear goals",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Herzberg showed that hygiene factors (pay, policies, working conditions) prevent misery and dissatisfaction, whereas motivators (achievement, recognition, growth, responsibility) actively create drive.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q13",
+      "type": "multiple_choice",
+      "question": "What does Amy Edmondson's concept of 'Psychological Safety' mean in a workplace team?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "A policy where no one is ever given critical feedback on their work",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "A shared belief that the team is safe for interpersonal risk-taking—such as asking questions, admitting mistakes, or proposing bold ideas without humiliation",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Guaranteed lifetime employment regardless of performance",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Working completely alone so teammates cannot judge your progress",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Psychological safety means team members can speak up, ask for help, admit errors, and test new ideas without fear of mockery or punishment, which fuels learning and smart risk-taking.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q14",
+      "type": "multiple_choice",
+      "question": "A manager constantly changes project priorities every Friday, micromanages every email, and criticizes anyone who asks 'basic' questions. Which set of motivation pillars is this manager undermining?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Only hygiene factors like base salary",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "Sense of progress, autonomy, and psychological safety",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "Affective forecasting and temptation bundling",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Only the Behavioral Inhibition System",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Moving goalposts erases the Progress Principle, micromanagement strips Autonomy, and punishing questions destroys Psychological Safety.",
+      "xpReward": 15,
+      "difficulty": 3
+    },
+    {
+      "id": "ch8_q15",
+      "type": "true_false",
+      "question": "True or False: Ending your workday by writing down 2–3 small wins on a 'Done List' helps your brain register progress and sustain momentum.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "True. Recording small wins at the end of the day makes progress visible—reinforcing the Progress Principle instead of letting your brain fixate only on unfinished tasks.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q16",
+      "type": "multiple_choice",
+      "question": "In the Five-Layer Motivation Stack, which framework serves as the foundational 'Fuel' layer asking whether you have choice, visible growth, and connection?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Self-Determination Theory (Autonomy, Competence, Relatedness)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Herzberg's Hygiene Factors",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Affective Forecasting",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Ego Depletion",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Self-Determination Theory (SDT) forms the foundational fuel layer of the motivation stack, checking whether a goal satisfies Autonomy, Competence, and Relatedness.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q17",
+      "type": "multiple_choice",
+      "question": "When running a Motivation Diagnostic, you notice you feel trapped and resentful toward a project. Which underlying need is most likely missing, and what is the best fix?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Low Autonomy—reconnect the task to your own values or reclaim choice over how and when you execute it",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Excessive Flow—add more distractions so the task feels less intense",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Too much Psychological Safety—ask your manager to enforce stricter penalties",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "High BAS sensitivity—stop setting any approach goals",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Feeling trapped and resentful is a classic signal of thwarted Autonomy. Restoring choice in your method, schedule, or personal 'why' revives intrinsic ownership.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q18",
+      "type": "true_false",
+      "question": "True or False: Top performers sustain high output by grinding 16 hours a day without breaks, because rest weakens grit and deliberate practice.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "False. Both Ericsson's deliberate practice research and Inzlicht's Process Model show that elite performers alternate intense, focused work blocks with genuine, guilt-free recovery.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q19",
+      "type": "multiple_choice",
+      "question": "After receiving tough feedback on a presentation, Devon thinks, 'I'm just not a natural speaker; I'll always be terrible at this.' Which reframe shifts his attribution to a controllable, growth-oriented view?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "'The audience was completely unfair, so there is nothing I can improve.'",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "'My opening lacked a clear story and I rushed the slides—next time I can practice the first two minutes with a timer.'",
+          "isCorrect": true
+        },
+        {
+          "id": "opt3",
+          "text": "'I should avoid all public speaking forever so I never feel anxious again.'",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "'Only people born with charisma succeed at presentations.'",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Reframing setbacks to specific, changeable strategies ('practice the first two minutes with a timer') rather than fixed traits restores Competence and fuels deliberate practice.",
+      "xpReward": 15,
+      "difficulty": 3
+    },
+    {
+      "id": "ch8_q20",
+      "type": "true_false",
+      "question": "True or False: A 5-minute Weekly Motivation Retrospective helps you treat your motivation system like a scientist—spotting what gave you energy, where friction derailed you, and testing one small tweak.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "True. Weekly retrospectives turn motivation into an iterative system: you observe patterns without self-judgment and adjust cues, friction, or recovery for the week ahead.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

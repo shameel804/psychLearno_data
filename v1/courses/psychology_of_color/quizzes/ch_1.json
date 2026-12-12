@@ -1,0 +1,284 @@
+{
+  "id": "quiz_ch_1",
+  "chapterId": "ch_1",
+  "title": "Chapter 1 Quiz: Foundations of Color Vision & Color-Emotion Science",
+  "description": "Assess your understanding of trichromatic and opponent-process vision, PAD color dimensions, Color-in-Context Theory, and scientific literacy in color research.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch1_q1",
+      "type": "multiple_choice",
+      "question": "Approximately what range of electromagnetic wavelengths is visible to the typical human eye?",
+      "options": [
+        { "id": "opt1", "text": "380 to 700 nanometers", "isCorrect": true },
+        { "id": "opt2", "text": "10 to 100 nanometers", "isCorrect": false },
+        { "id": "opt3", "text": "1,000 to 5,000 nanometers", "isCorrect": false },
+        { "id": "opt4", "text": "1 to 20 millimeters", "isCorrect": false }
+      ],
+      "explanation": "Human cone photoreceptors respond to electromagnetic wavelengths roughly between 380 nm (violet) and 700 nm (deep red).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q2",
+      "type": "multiple_choice",
+      "question": "According to Young-Helmholtz trichromatic theory, how does the retina initially encode millions of distinct hues?",
+      "options": [
+        { "id": "opt1", "text": "Through the relative ratio of activation across three cone types (S, M, and L)", "isCorrect": true },
+        { "id": "opt2", "text": "By dedicating a separate receptor cell to every single Pantone shade", "isCorrect": false },
+        { "id": "opt3", "text": "Through rod cells counting photons one by one in bright sunlight", "isCorrect": false },
+        { "id": "opt4", "text": "By measuring the temperature of light waves hitting the cornea", "isCorrect": false }
+      ],
+      "explanation": "S (short), M (medium), and L (long) cones have overlapping sensitivity curves, and their relative firing ratios allow the visual system to distinguish millions of colors.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q3",
+      "type": "multiple_choice",
+      "question": "Which three opponent pairs organize color signals in Hering's opponent-process theory?",
+      "options": [
+        { "id": "opt1", "text": "Red-green, blue-yellow, and black-white", "isCorrect": true },
+        { "id": "opt2", "text": "Red-blue, green-orange, and purple-gray", "isCorrect": false },
+        { "id": "opt3", "text": "Cyan-magenta, teal-brown, and silver-gold", "isCorrect": false },
+        { "id": "opt4", "text": "Pink-navy, lime-violet, and beige-charcoal", "isCorrect": false }
+      ],
+      "explanation": "Retinal ganglion cells and LGN neurons recombine cone signals into red-green, blue-yellow, and black-white (luminance) opponent channels.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q4",
+      "type": "multiple_choice",
+      "question": "If you stare at a bright yellow circle for 30 seconds and then look at a blank white wall, what color afterimage will you most likely see?",
+      "options": [
+        { "id": "opt1", "text": "Blue", "isCorrect": true },
+        { "id": "opt2", "text": "Brighter yellow", "isCorrect": false },
+        { "id": "opt3", "text": "Forest green", "isCorrect": false },
+        { "id": "opt4", "text": "Crimson red", "isCorrect": false }
+      ],
+      "explanation": "Because blue and yellow share an opponent channel, adapting to yellow causes the opposing blue pole to rebound when viewing neutral white light.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q5",
+      "type": "true_false",
+      "question": "Color constancy allows your brain to perceive a white sheet of paper as white under both warm indoor bulbs and cool outdoor shade.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Color constancy discounts the spectral tint of the ambient light source so object surfaces keep a stable perceived color.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q6",
+      "type": "multiple_choice",
+      "question": "Which three dimensions completely specify a perceived color in the Munsell / HSB color space?",
+      "options": [
+        { "id": "opt1", "text": "Hue, value (brightness), and chroma (saturation)", "isCorrect": true },
+        { "id": "opt2", "text": "Warmth, price, and texture", "isCorrect": false },
+        { "id": "opt3", "text": "Pixel density, contrast, and font size", "isCorrect": false },
+        { "id": "opt4", "text": "Hue, wavelength, and sound frequency", "isCorrect": false }
+      ],
+      "explanation": "Every perceived color varies along hue (color family), value/brightness (light to dark), and chroma/saturation (vivid to muted).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q7",
+      "type": "multiple_choice",
+      "question": "In Valdez and Mehrabian's (1994) emotional color research, which color dimension most strongly increased reported Pleasure?",
+      "options": [
+        { "id": "opt1", "text": "Brightness (lightness/value)", "isCorrect": true },
+        { "id": "opt2", "text": "Darkness", "isCorrect": false },
+        { "id": "opt3", "text": "Desaturation toward charcoal", "isCorrect": false },
+        { "id": "opt4", "text": "Hue name length", "isCorrect": false }
+      ],
+      "explanation": "Valdez and Mehrabian found that brighter colors reliably produced higher pleasure ratings across hues.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q8",
+      "type": "multiple_choice",
+      "question": "In Valdez and Mehrabian's PAD model, what effect did higher saturation (chroma) have across hues?",
+      "options": [
+        { "id": "opt1", "text": "It consistently increased emotional arousal", "isCorrect": true },
+        { "id": "opt2", "text": "It eliminated all emotional responses", "isCorrect": false },
+        { "id": "opt3", "text": "It always made viewers feel sleepy and subdued", "isCorrect": false },
+        { "id": "opt4", "text": "It only affected arousal for green hues", "isCorrect": false }
+      ],
+      "explanation": "Higher saturation increased physiological and self-reported arousal regardless of whether the hue was warm or cool.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q9",
+      "type": "multiple_choice",
+      "question": "Which combination in the PAD framework typically conveys the highest sense of Dominance or gravitas?",
+      "options": [
+        { "id": "opt1", "text": "Darker values paired with deeper saturation", "isCorrect": true },
+        { "id": "opt2", "text": "Very pale pastel tints with low saturation", "isCorrect": false },
+        { "id": "opt3", "text": "Transparent white backgrounds", "isCorrect": false },
+        { "id": "opt4", "text": "High-brightness baby yellow", "isCorrect": false }
+      ],
+      "explanation": "Darker and more saturated colors evoke greater perceived dominance and seriousness, whereas light pastels feel gentle and less dominant.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q10",
+      "type": "multiple_choice",
+      "question": "Why is comparing 'red vs. blue' without matching brightness and saturation a methodological flaw?",
+      "options": [
+        { "id": "opt1", "text": "Differences in lightness or vividness can explain the mood shift rather than the hue itself", "isCorrect": true },
+        { "id": "opt2", "text": "Blue has no measurable brightness level", "isCorrect": false },
+        { "id": "opt3", "text": "Human eyes cannot compare two colors in the same experiment", "isCorrect": false },
+        { "id": "opt4", "text": "Saturation only exists in digital RGB monitors and not in paint", "isCorrect": false }
+      ],
+      "explanation": "Because brightness and saturation strongly drive pleasure and arousal, failing to hold them constant confounds hue effects with lightness/chroma effects.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q11",
+      "type": "multiple_choice",
+      "question": "Who proposed Color-in-Context Theory, the leading modern scientific framework for color psychology?",
+      "options": [
+        { "id": "opt1", "text": "Andrew Elliot and Markus Maier", "isCorrect": true },
+        { "id": "opt2", "text": "Alexander Schauss and Max Lüscher", "isCorrect": false },
+        { "id": "opt3", "text": "Isaac Newton and Johann Wolfgang von Goethe", "isCorrect": false },
+        { "id": "opt4", "text": "Sigmund Freud and Carl Jung", "isCorrect": false }
+      ],
+      "explanation": "Andrew Elliot and Markus Maier formalized Color-in-Context Theory to explain how situational context shapes color's psychological meaning.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q12",
+      "type": "multiple_choice",
+      "question": "In Color-in-Context Theory, what two sources give colors their evaluative meanings?",
+      "options": [
+        { "id": "opt1", "text": "Social/cultural learning and biologically/evolutionarily rooted cues", "isCorrect": true },
+        { "id": "opt2", "text": "Astrological birth charts and dye manufacturing costs", "isCorrect": false },
+        { "id": "opt3", "text": "Only conscious aesthetic preferences taught in art school", "isCorrect": false },
+        { "id": "opt4", "text": "Random noise in the auditory cortex", "isCorrect": false }
+      ],
+      "explanation": "Color meanings emerge from both repeated social pairings (e.g., red grading pens, stop signs) and biological signals (e.g., skin flushing, ripe fruit).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q13",
+      "type": "multiple_choice",
+      "question": "When red appears on the cover of a difficult intellectual test, which motivational system does it typically prime according to Elliot and Maier?",
+      "options": [
+        { "id": "opt1", "text": "Avoidance motivation (vigilance and fear of failure)", "isCorrect": true },
+        { "id": "opt2", "text": "Romantic affiliation motivation", "isCorrect": false },
+        { "id": "opt3", "text": "Appetite for sweet desserts", "isCorrect": false },
+        { "id": "opt4", "text": "Complete relaxation and drowsiness", "isCorrect": false }
+      ],
+      "explanation": "In achievement settings, red is paired with errors, warnings, and failure, activating avoidance motivation.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q14",
+      "type": "true_false",
+      "question": "In Color-in-Context Theory, color cues can influence motivation and behavior automatically without the person consciously noticing or thinking about the color.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Implicit color cues operate largely outside conscious awareness, subtly nudging approach or avoidance tendencies.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q15",
+      "type": "multiple_choice",
+      "question": "Why did later controlled trials (such as Genschow et al., 2015) challenge Alexander Schauss's 1979 claims about Baker-Miller pink?",
+      "options": [
+        { "id": "opt1", "text": "Randomly assigned inmates in pink cells showed no reliable reduction in aggression compared with neutral cells", "isCorrect": true },
+        { "id": "opt2", "text": "Pink paint peeled off prison walls within 24 hours", "isCorrect": false },
+        { "id": "opt3", "text": "Inmates in pink cells doubled their weightlifting records", "isCorrect": false },
+        { "id": "opt4", "text": "The researchers tested neon green instead of pink", "isCorrect": false }
+      ],
+      "explanation": "Genschow et al. (2015) conducted a four-year controlled prison study and found no aggression-reducing benefit of Baker-Miller pink over neutral walls.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q16",
+      "type": "multiple_choice",
+      "question": "What is the main scientific criticism of projective color-personality systems like the Lüscher Color Test?",
+      "options": [
+        { "id": "opt1", "text": "Color preferences show weak, inconsistent validity for diagnosing stable personality traits or mental health", "isCorrect": true },
+        { "id": "opt2", "text": "The test uses too many gray cards instead of neon cards", "isCorrect": false },
+        { "id": "opt3", "text": "People never have favorite colors", "isCorrect": false },
+        { "id": "opt4", "text": "Personality traits change every time someone buys a new shirt", "isCorrect": false }
+      ],
+      "explanation": "Empirical evaluations consistently find that projective color-ranking tests lack the reliability and validity needed to diagnose personality or clinical states.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q17",
+      "type": "multiple_choice",
+      "question": "Why should scientists be cautious about observational reports claiming 'blue streetlights alone cut crime in half'?",
+      "options": [
+        { "id": "opt1", "text": "Confounding factors like increased police presence, visibility changes, and regression to the mean were not controlled", "isCorrect": true },
+        { "id": "opt2", "text": "Blue streetlights emit ultraviolet rays that erase criminal intent", "isCorrect": false },
+        { "id": "opt3", "text": "Criminals cannot see blue light at night", "isCorrect": false },
+        { "id": "opt4", "text": "Streetlights have no effect on human vision after dark", "isCorrect": false }
+      ],
+      "explanation": "Observational before-and-after street-lighting changes often coincide with other policing or lighting-intensity shifts, making causal attribution to hue alone unreliable.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q18",
+      "type": "true_false",
+      "question": "A person with red-green color-vision deficiency lacks any functional cone cells and sees the world strictly in black and white.",
+      "options": [
+        { "id": "opt1", "text": "False", "isCorrect": true },
+        { "id": "opt2", "text": "True", "isCorrect": false }
+      ],
+      "explanation": "False. Most people with red-green color-vision deficiency (deuteranomaly, protanomaly, etc.) still see many colors—especially blues and yellows—because their S-cones and at least one other cone type function.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q19",
+      "type": "multiple_choice",
+      "question": "A designer replaces a bright sky-blue background with a dark midnight-navy background (same hue, much lower brightness). According to Valdez and Mehrabian, what shift is most likely?",
+      "options": [
+        { "id": "opt1", "text": "Lower lightness tends to reduce airy pleasure and increase perceived dominance/seriousness", "isCorrect": true },
+        { "id": "opt2", "text": "The hue becomes invisible to L-cones", "isCorrect": false },
+        { "id": "opt3", "text": "Viewers automatically perceive the brand as childish and whimsical", "isCorrect": false },
+        { "id": "opt4", "text": "Pleasure and arousal both skyrocket to maximum", "isCorrect": false }
+      ],
+      "explanation": "Lowering brightness/value reduces airy pleasure while shifting the perceived tone toward dominance, weight, and formality.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q20",
+      "type": "multiple_choice",
+      "question": "Which question is MOST essential to ask before accepting a headline claiming 'Green rooms boost math scores by 40 percent'?",
+      "options": [
+        { "id": "opt1", "text": "Were brightness and saturation matched across rooms, and were students randomly assigned with a proper control group?", "isCorrect": true },
+        { "id": "opt2", "text": "Did the paint brand sponsor a sports team?", "isCorrect": false },
+        { "id": "opt3", "text": "Was the green paint named after an emerald or a forest?", "isCorrect": false },
+        { "id": "opt4", "text": "Did students wear green socks during the exam?", "isCorrect": false }
+      ],
+      "explanation": "Controlling brightness/saturation, randomization, and comparison groups is essential to separate genuine hue effects from lighting, novelty, or selection bias.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

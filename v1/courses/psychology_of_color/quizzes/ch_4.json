@@ -1,0 +1,286 @@
+{
+  "id": "quiz_ch_4",
+  "chapterId": "ch_4",
+  "title": "Chapter 4 Quiz: Color in Digital UX, Attention & Conversion",
+  "description": "Assess your understanding of the Von Restorff isolation effect, processing fluency, semantic UI systems, alarm fatigue, and WCAG/CVD accessibility.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch4_q1",
+      "type": "multiple_choice",
+      "question": "Why do A/B tests claiming 'orange buttons always beat blue buttons' usually mislead designers?",
+      "options": [
+        { "id": "opt1", "text": "The winning button almost always had stronger visual contrast against its specific background, not an inherent magic hue", "isCorrect": true },
+        { "id": "opt2", "text": "Blue buttons cannot be clicked on mobile touchscreens", "isCorrect": false },
+        { "id": "opt3", "text": "Orange light travels faster through fiber-optic cables", "isCorrect": false },
+        { "id": "opt4", "text": "Users are legally required to click orange buttons", "isCorrect": false }
+      ],
+      "explanation": "Conversion lifts come from figure-ground contrast and visual isolation (Von Restorff effect) relative to the surrounding page.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q2",
+      "type": "multiple_choice",
+      "question": "What does the Von Restorff (isolation) effect predict in interface design?",
+      "options": [
+        { "id": "opt1", "text": "An element that visually contrasts sharply with its surrounding background captures attention and is recalled better", "isCorrect": true },
+        { "id": "opt2", "text": "Putting ten identical bright-red banners on one screen makes each banner ten times more clickable", "isCorrect": false },
+        { "id": "opt3", "text": "Hiding buttons in low-contrast gray boosts conversion", "isCorrect": false },
+        { "id": "opt4", "text": "Users only look at the bottom-left footer", "isCorrect": false }
+      ],
+      "explanation": "Isolation requires scarcity: one distinct accent pops out only when surrounding elements remain visually calm.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q3",
+      "type": "multiple_choice",
+      "question": "In the 60-30-10 UI color rule, what should the 10% accent color be reserved for?",
+      "options": [
+        { "id": "opt1", "text": "Primary calls to action (CTAs) and key interactive highlights", "isCorrect": true },
+        { "id": "opt2", "text": "Full-screen background wallpapers", "isCorrect": false },
+        { "id": "opt3", "text": "Every paragraph of body copy", "isCorrect": false },
+        { "id": "opt4", "text": "Copyright footers and legal disclaimers", "isCorrect": false }
+      ],
+      "explanation": "Reserving the 10% high-contrast accent for primary CTAs preserves visual hierarchy and guides user action.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q4",
+      "type": "true_false",
+      "question": "Adding bright accent badges to five secondary links next to your primary 'Checkout' button strengthens the Von Restorff effect on 'Checkout.'",
+      "options": [
+        { "id": "opt1", "text": "False", "isCorrect": true },
+        { "id": "opt2", "text": "True", "isCorrect": false }
+      ],
+      "explanation": "False. Competing high-saturation elements dilute visual isolation and slow down visual search.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q5",
+      "type": "multiple_choice",
+      "question": "What did Reber and Schwarz (1999) find when trivia statements were printed in high-contrast versus low-contrast colors?",
+      "options": [
+        { "id": "opt1", "text": "High-contrast statements were rated as more truthful because they were easier to read (processing fluency)", "isCorrect": true },
+        { "id": "opt2", "text": "Low-contrast statements were rated as more trustworthy", "isCorrect": false },
+        { "id": "opt3", "text": "Color contrast had zero effect on truth judgments", "isCorrect": false },
+        { "id": "opt4", "text": "Yellow-on-white was the easiest to read", "isCorrect": false }
+      ],
+      "explanation": "High perceptual fluency feels effortless, and people misattribute that ease to greater truth and credibility.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q6",
+      "type": "multiple_choice",
+      "question": "Why can pure #FFFFFF white text on pure #000000 black backgrounds feel uncomfortable for some dark-mode readers?",
+      "options": [
+        { "id": "opt1", "text": "Extreme luminance contrast can cause halation (glowing blur around letters), especially for people with astigmatism", "isCorrect": true },
+        { "id": "opt2", "text": "Pure black absorbs mouse clicks", "isCorrect": false },
+        { "id": "opt3", "text": "OLED screens cannot display white text", "isCorrect": false },
+        { "id": "opt4", "text": "White text on black violates WCAG contrast minimums", "isCorrect": false }
+      ],
+      "explanation": "Using soft off-white (#EAEAEA) on deep charcoal (#121212) maintains high contrast while reducing harsh halation glare.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch4_q7",
+      "type": "multiple_choice",
+      "question": "What causes 'chromatic vibration' in digital typography?",
+      "options": [
+        { "id": "opt1", "text": "Placing two highly saturated complementary hues of similar lightness (e.g., bright red on bright green) directly next to each other", "isCorrect": true },
+        { "id": "opt2", "text": "Using dark charcoal text on a cream background", "isCorrect": false },
+        { "id": "opt3", "text": "Setting font size to 16 pixels", "isCorrect": false },
+        { "id": "opt4", "text": "Adding drop shadows to grayscale buttons", "isCorrect": false }
+      ],
+      "explanation": "Equal-luminance saturated complements create uncomfortable edge shimmering; strong lightness contrast prevents it.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch4_q8",
+      "type": "multiple_choice",
+      "question": "In semantic UI design, which color-meaning pairing is most standard in Western software interfaces?",
+      "options": [
+        { "id": "opt1", "text": "Red for critical errors/destructive actions, amber for warnings, green for success, blue for neutral info", "isCorrect": true },
+        { "id": "opt2", "text": "Green for account deletion, red for saved changes, yellow for logout", "isCorrect": false },
+        { "id": "opt3", "text": "Purple for all errors and gray for all primary actions", "isCorrect": false },
+        { "id": "opt4", "text": "Randomly rotating colors on every page load", "isCorrect": false }
+      ],
+      "explanation": "Consistent semantic mapping lowers cognitive load by leveraging familiar traffic/safety conventions.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q9",
+      "type": "multiple_choice",
+      "question": "What is 'alarm fatigue' in interface and dashboard design?",
+      "options": [
+        { "id": "opt1", "text": "Users become desensitized and ignore critical alerts because trivial notices overuse urgent red/amber styling", "isCorrect": true },
+        { "id": "opt2", "text": "Monitors overheat from displaying red pixels", "isCorrect": false },
+        { "id": "opt3", "text": "Users click every notification immediately within 100 milliseconds", "isCorrect": false },
+        { "id": "opt4", "text": "Blue links turn gray after being visited", "isCorrect": false }
+      ],
+      "explanation": "When non-critical badges borrow emergency red styling, users habituate and miss genuine failures.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q10",
+      "type": "multiple_choice",
+      "question": "If a brand's primary logo color is bright red, how should designers handle error states in its app?",
+      "options": [
+        { "id": "opt1", "text": "Distinguish error states with clear warning icons, tinted error containers, explicit error copy, and a distinct crimson shade", "isCorrect": true },
+        { "id": "opt2", "text": "Remove all error messages completely", "isCorrect": false },
+        { "id": "opt3", "text": "Use invisible white text for errors", "isCorrect": false },
+        { "id": "opt4", "text": "Make every brand button look identical to a crash alert", "isCorrect": false }
+      ],
+      "explanation": "Pairing semantic containers, distinct tonal values, and clear warning icons prevents users from confusing brand buttons with errors.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch4_q11",
+      "type": "multiple_choice",
+      "question": "Roughly what percentage of men experience some form of congenital color-vision deficiency (CVD), most commonly red-green?",
+      "options": [
+        { "id": "opt1", "text": "About 8 percent (1 in 12 men)", "isCorrect": true },
+        { "id": "opt2", "text": "About 0.01 percent (1 in 10,000 men)", "isCorrect": false },
+        { "id": "opt3", "text": "About 45 percent of men", "isCorrect": false },
+        { "id": "opt4", "text": "0 percent—CVD is purely a myth", "isCorrect": false }
+      ],
+      "explanation": "Red-green CVD affects roughly 8% of men and 0.5% of women worldwide.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q12",
+      "type": "multiple_choice",
+      "question": "For a user with deuteranopia (red-green CVD), why is a status dot that switches only between medium red and medium green problematic?",
+      "options": [
+        { "id": "opt1", "text": "Both dots can appear as nearly indistinguishable olive/brownish tones when luminance and shape are identical", "isCorrect": true },
+        { "id": "opt2", "text": "Red dots turn invisible while green dots flash brightly", "isCorrect": false },
+        { "id": "opt3", "text": "Deuteranopia only affects users reading printed books", "isCorrect": false },
+        { "id": "opt4", "text": "Green dots look bright purple", "isCorrect": false }
+      ],
+      "explanation": "Without M-cone separation, medium red and medium green collapse toward similar yellowish-brown/olive hues.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch4_q13",
+      "type": "multiple_choice",
+      "question": "What is the WCAG 2.1 Level AA minimum contrast ratio for normal body text?",
+      "options": [
+        { "id": "opt1", "text": "4.5:1", "isCorrect": true },
+        { "id": "opt2", "text": "1.5:1", "isCorrect": false },
+        { "id": "opt3", "text": "2.0:1", "isCorrect": false },
+        { "id": "opt4", "text": "21:1 only", "isCorrect": false }
+      ],
+      "explanation": "WCAG 2.1 AA specifies at least 4.5:1 for normal text and 3:1 for large text and UI components.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q14",
+      "type": "multiple_choice",
+      "question": "What is the WCAG 2.1 Level AA minimum contrast ratio for large text (18pt+ or 14pt+ bold) and active UI borders/icons?",
+      "options": [
+        { "id": "opt1", "text": "3:1", "isCorrect": true },
+        { "id": "opt2", "text": "1.1:1", "isCorrect": false },
+        { "id": "opt3", "text": "12:1", "isCorrect": false },
+        { "id": "opt4", "text": "0.5:1", "isCorrect": false }
+      ],
+      "explanation": "Large text and essential UI components/graphical objects require at least a 3:1 contrast ratio under WCAG 2.1 AA.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch4_q15",
+      "type": "multiple_choice",
+      "question": "Which two-color data visualization pair is safest for users with red-green color-vision deficiency?",
+      "options": [
+        { "id": "opt1", "text": "Blue and orange (with distinct lightness or line/marker styles)", "isCorrect": true },
+        { "id": "opt2", "text": "Crimson red and forest green of identical lightness", "isCorrect": false },
+        { "id": "opt3", "text": "Olive green and brown of identical lightness", "isCorrect": false },
+        { "id": "opt4", "text": "Pale pink and light gray", "isCorrect": false }
+      ],
+      "explanation": "Blue and orange fall along the blue-yellow axis, which remains clearly separable for most people with red-green CVD.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q16",
+      "type": "true_false",
+      "question": "Viewing your UI design in grayscale is a useful quick check for whether your visual hierarchy and contrast rely too heavily on hue alone.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Grayscale inspection strips away hue and immediately exposes weak luminance contrast or missing redundant cues.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q17",
+      "type": "multiple_choice",
+      "question": "Which redundant cues can replace color-only form validation ('red border around invalid email')?",
+      "options": [
+        { "id": "opt1", "text": "A clear inline error message, an exclamation icon, and high-contrast border styling", "isCorrect": true },
+        { "id": "opt2", "text": "Changing the border from 1px red to 1px green", "isCorrect": false },
+        { "id": "opt3", "text": "Removing the border completely without text", "isCorrect": false },
+        { "id": "opt4", "text": "Lowering text contrast to 1.5:1", "isCorrect": false }
+      ],
+      "explanation": "Combining explicit text, icons, and contrast ensures every user—including screen-reader and CVD users—knows what to fix.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q18",
+      "type": "multiple_choice",
+      "question": "Why should white headline text placed over a busy hero photograph always include a dark scrim or gradient overlay?",
+      "options": [
+        { "id": "opt1", "text": "To guarantee consistent 4.5:1+ contrast and high processing fluency across bright parts of the photo", "isCorrect": true },
+        { "id": "opt2", "text": "To shrink the image file size", "isCorrect": false },
+        { "id": "opt3", "text": "To hide the headline from search engines", "isCorrect": false },
+        { "id": "opt4", "text": "To turn the photo black and white", "isCorrect": false }
+      ],
+      "explanation": "A semi-opaque dark scrim stabilizes background luminance behind white text, preserving legibility and trust.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q19",
+      "type": "multiple_choice",
+      "question": "How does the 'squint test' help UX designers evaluate color hierarchy?",
+      "options": [
+        { "id": "opt1", "text": "Blurring details reveals whether the primary CTA still stands out via luminance and color isolation", "isCorrect": true },
+        { "id": "opt2", "text": "It measures exact Pantone ink density", "isCorrect": false },
+        { "id": "opt3", "text": "It checks server latency", "isCorrect": false },
+        { "id": "opt4", "text": "It tests whether animations run at 120 frames per second", "isCorrect": false }
+      ],
+      "explanation": "Squinting simulates peripheral/low-acuity scanning so you can verify immediately what grabs visual attention.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch4_q20",
+      "type": "multiple_choice",
+      "question": "When localizing a financial app for mainland China, what semantic color convention should designers respect or make configurable?",
+      "options": [
+        { "id": "opt1", "text": "Red traditionally indicates stock gains and green indicates losses—paired with explicit + / - signs and arrows", "isCorrect": true },
+        { "id": "opt2", "text": "Purple indicates gains and white indicates losses", "isCorrect": false },
+        { "id": "opt3", "text": "All numbers must be hidden behind gray boxes", "isCorrect": false },
+        { "id": "opt4", "text": "Financial color conventions are identical in every country", "isCorrect": false }
+      ],
+      "explanation": "East Asian stock markets traditionally invert Western red/green conventions, so localization plus explicit +/- icons prevent costly misreads.",
+      "xpReward": 10,
+      "difficulty": 2
+    }
+  ]
+}

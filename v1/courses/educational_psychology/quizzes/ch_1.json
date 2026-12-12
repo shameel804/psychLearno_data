@@ -1,0 +1,286 @@
+{
+  "id": "quiz_ch_1",
+  "chapterId": "ch_1",
+  "title": "Chapter 1 Quiz: Foundations of Educational Psychology & How People Learn",
+  "description": "Assess your understanding of educational research methods, cognitive load theory, VARK debunking, dual coding, metacognition, and desirable difficulties.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch1_q1",
+      "type": "multiple_choice",
+      "question": "Which research design is best suited to establish that an instructional method CAUSES higher student achievement?",
+      "options": [
+        { "id": "opt1", "text": "A randomized controlled trial (RCT)", "isCorrect": true },
+        { "id": "opt2", "text": "A single-classroom anecdote", "isCorrect": false },
+        { "id": "opt3", "text": "A correlational survey of study hours", "isCorrect": false },
+        { "id": "opt4", "text": "A retrospective student opinion poll", "isCorrect": false }
+      ],
+      "explanation": "Random assignment in an RCT isolates the causal effect of the instructional intervention from confounding variables.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q2",
+      "type": "multiple_choice",
+      "question": "In John Hattie's Visible Learning synthesis, what does an effect size (Cohen's d) around 0.40 represent?",
+      "options": [
+        { "id": "opt1", "text": "The average expected growth from one year of schooling—a hinge point for high-impact practices", "isCorrect": true },
+        { "id": "opt2", "text": "A harmful intervention that reverses learning", "isCorrect": false },
+        { "id": "opt3", "text": "A 40% dropout rate", "isCorrect": false },
+        { "id": "opt4", "text": "Perfect 100% mastery by every student", "isCorrect": false }
+      ],
+      "explanation": "Hattie uses d = 0.40 as the benchmark representing typical annual progress, above which practices yield above-average acceleration.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q3",
+      "type": "multiple_choice",
+      "question": "Which statement accurately contrasts working memory and long-term memory?",
+      "options": [
+        { "id": "opt1", "text": "Working memory holds only a few novel chunks briefly, whereas long-term memory has vast capacity organized into schemas", "isCorrect": true },
+        { "id": "opt2", "text": "Working memory has unlimited capacity, while long-term memory holds 4 items", "isCorrect": false },
+        { "id": "opt3", "text": "Long-term memory cannot store visual information", "isCorrect": false },
+        { "id": "opt4", "text": "Working memory operates only during sleep", "isCorrect": false }
+      ],
+      "explanation": "Working memory is severely capacity- and duration-limited, whereas long-term memory stores vast networks of schemas.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q4",
+      "type": "multiple_choice",
+      "question": "In Baddeley's model of working memory, which component temporarily processes spoken words and verbal rehearsal?",
+      "options": [
+        { "id": "opt1", "text": "The phonological loop", "isCorrect": true },
+        { "id": "opt2", "text": "The visuospatial sketchpad", "isCorrect": false },
+        { "id": "opt3", "text": "The semantic long-term store", "isCorrect": false },
+        { "id": "opt4", "text": "The sensory icon", "isCorrect": false }
+      ],
+      "explanation": "Baddeley's phonological loop handles verbal/auditory information, while the visuospatial sketchpad handles visual and spatial data.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q5",
+      "type": "multiple_choice",
+      "question": "According to Sweller's Cognitive Load Theory, what determines a topic's intrinsic load?",
+      "options": [
+        { "id": "opt1", "text": "The inherent complexity and element interactivity of the material relative to the learner's prior knowledge", "isCorrect": true },
+        { "id": "opt2", "text": "Decorative animations added to presentation slides", "isCorrect": false },
+        { "id": "opt3", "text": "Font size and background color choices", "isCorrect": false },
+        { "id": "opt4", "text": "The length of the school lunch break", "isCorrect": false }
+      ],
+      "explanation": "Intrinsic load reflects how many interacting elements a learner must hold together to understand a concept.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q6",
+      "type": "multiple_choice",
+      "question": "Adding unrelated funny GIFs and background music to a difficult calculus video primarily increases:",
+      "options": [
+        { "id": "opt1", "text": "Extraneous cognitive load", "isCorrect": true },
+        { "id": "opt2", "text": "Germane schema construction", "isCorrect": false },
+        { "id": "opt3", "text": "Long-term retrieval strength", "isCorrect": false },
+        { "id": "opt4", "text": "Metacognitive calibration", "isCorrect": false }
+      ],
+      "explanation": "Seductive details compete for limited working-memory resources, raising extraneous load without aiding schema building.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q7",
+      "type": "multiple_choice",
+      "question": "Why do experts solve problems in their domain more effortlessly than novices?",
+      "options": [
+        { "id": "opt1", "text": "They retrieve rich, chunked schemas from long-term memory that occupy very little working memory", "isCorrect": true },
+        { "id": "opt2", "text": "They possess double the working-memory slots for unfamiliar topics", "isCorrect": false },
+        { "id": "opt3", "text": "They avoid using prior knowledge", "isCorrect": false },
+        { "id": "opt4", "text": "They rely exclusively on kinesthetic learning styles", "isCorrect": false }
+      ],
+      "explanation": "Domain schemas let experts treat complex patterns as single chunks, conserving working memory.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q8",
+      "type": "multiple_choice",
+      "question": "What does the 'meshing hypothesis' in learning-styles (VARK) research claim?",
+      "options": [
+        { "id": "opt1", "text": "Students learn best when instruction is tailored to their self-reported preferred sensory style", "isCorrect": true },
+        { "id": "opt2", "text": "All students benefit from pairing diagrams with spoken explanations", "isCorrect": false },
+        { "id": "opt3", "text": "Spacing practice across weeks improves retention", "isCorrect": false },
+        { "id": "opt4", "text": "Quizzing is more effective than rereading", "isCorrect": false }
+      ],
+      "explanation": "The meshing hypothesis claims matching teaching mode to student style preference boosts outcomes—a claim repeatedly disproven in controlled trials.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q9",
+      "type": "true_false",
+      "question": "True or False: Rigorous reviews such as Pashler et al. (2008) found strong experimental proof that teaching 'visual learners' only with pictures and 'auditory learners' only with lectures improves test scores.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "Pashler et al. found virtually no credible experimental evidence supporting the VARK meshing hypothesis.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q10",
+      "type": "multiple_choice",
+      "question": "How does Allan Paivio's Dual Coding Theory differ from the VARK learning-styles myth?",
+      "options": [
+        { "id": "opt1", "text": "Dual coding uses both verbal and visual channels together to strengthen memory for ALL learners, rather than sorting students into separate boxes", "isCorrect": true },
+        { "id": "opt2", "text": "Dual coding forbids visual learners from reading text", "isCorrect": false },
+        { "id": "opt3", "text": "Dual coding is based on Myers-Briggs personality types", "isCorrect": false },
+        { "id": "opt4", "text": "Dual coding applies only to kindergarteners", "isCorrect": false }
+      ],
+      "explanation": "Dual coding leverages the brain's verbal and visuospatial subsystems simultaneously for every learner.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q11",
+      "type": "multiple_choice",
+      "question": "Why does rereading highlighted textbook chapters often mislead students about how ready they are for an exam?",
+      "options": [
+        { "id": "opt1", "text": "Processing fluency creates an 'illusion of competence' where familiarity is mistaken for ability to recall", "isCorrect": true },
+        { "id": "opt2", "text": "Highlighting erases long-term memory traces", "isCorrect": false },
+        { "id": "opt3", "text": "Reading engages too much retrieval practice", "isCorrect": false },
+        { "id": "opt4", "text": "Exams only test kinesthetic skills", "isCorrect": false }
+      ],
+      "explanation": "Recognizing familiar text feels easy, fooling learners into overestimating their ability to generate answers from memory.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q12",
+      "type": "multiple_choice",
+      "question": "In Roediger and Karpicke's classic studies on the 'testing effect,' which study method produced the highest retention one week later?",
+      "options": [
+        { "id": "opt1", "text": "Practicing active recall (retrieval practice) without looking at the passage", "isCorrect": true },
+        { "id": "opt2", "text": "Rereading the passage four times consecutively", "isCorrect": false },
+        { "id": "opt3", "text": "Underlining key sentences in neon ink", "isCorrect": false },
+        { "id": "opt4", "text": "Listening to background music while skimming", "isCorrect": false }
+      ],
+      "explanation": "Even though repeated reading felt better immediately, retrieval practice produced dramatically superior delayed recall.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q13",
+      "type": "multiple_choice",
+      "question": "Which study schedule best demonstrates 'spaced practice'?",
+      "options": [
+        { "id": "opt1", "text": "Studying biology for 45 minutes on Monday, Wednesday, Friday, and Sunday", "isCorrect": true },
+        { "id": "opt2", "text": "Studying biology for 3 hours straight on Sunday night before Monday's test", "isCorrect": false },
+        { "id": "opt3", "text": "Studying only the easiest chapter repeatedly", "isCorrect": false },
+        { "id": "opt4", "text": "Skipping review until finals week", "isCorrect": false }
+      ],
+      "explanation": "Distributing practice across multiple days allows slight forgetting and effortful re-retrieval, strengthening memory.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q14",
+      "type": "multiple_choice",
+      "question": "What is the key instructional advantage of 'interleaving' related problem types during homework?",
+      "options": [
+        { "id": "opt1", "text": "Learners practice identifying WHICH concept or formula applies to each problem", "isCorrect": true },
+        { "id": "opt2", "text": "Learners can copy the same procedure 20 times without thinking", "isCorrect": false },
+        { "id": "opt3", "text": "It eliminates all cognitive effort", "isCorrect": false },
+        { "id": "opt4", "text": "It prevents transfer to new exam questions", "isCorrect": false }
+      ],
+      "explanation": "Interleaving develops discriminative contrast—recognizing subtle cues that distinguish problem categories.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q15",
+      "type": "true_false",
+      "question": "True or False: According to Robert and Elizabeth Bjork, if a study technique feels harder in the moment (like self-quizzing), that automatically means you are learning less.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "Desirable difficulties slow immediate fluency precisely because they engage deeper retrieval and encoding processes that boost durable learning.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q16",
+      "type": "multiple_choice",
+      "question": "John Flavell coined the term 'metacognition' to describe:",
+      "options": [
+        { "id": "opt1", "text": "Awareness and regulation of one's own thinking and learning processes", "isCorrect": true },
+        { "id": "opt2", "text": "Automatic reflex conditioning in infants", "isCorrect": false },
+        { "id": "opt3", "text": "Memorizing dictionary definitions verbatim", "isCorrect": false },
+        { "id": "opt4", "text": "Brain imaging during sleep spindles", "isCorrect": false }
+      ],
+      "explanation": "Metacognition involves both metacognitive knowledge/monitoring and strategic self-regulation.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q17",
+      "type": "multiple_choice",
+      "question": "In Barry Zimmerman's Self-Regulated Learning (SRL) cycle, what occurs during the 'forethought' phase?",
+      "options": [
+        { "id": "opt1", "text": "Goal setting, strategic planning, and activating self-efficacy before beginning the task", "isCorrect": true },
+        { "id": "opt2", "text": "Grading the final exam after submission", "isCorrect": false },
+        { "id": "opt3", "text": "Ignoring feedback from peers", "isCorrect": false },
+        { "id": "opt4", "text": "Cramming passively at 2 a.m.", "isCorrect": false }
+      ],
+      "explanation": "Zimmerman's three phases are Forethought (planning), Performance (monitoring/control), and Self-Reflection (evaluation/adaptation).",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q18",
+      "type": "multiple_choice",
+      "question": "Which pioneer of educational psychology emphasized hands-on inquiry, democratic classrooms, and connecting learning to real social experience?",
+      "options": [
+        { "id": "opt1", "text": "John Dewey", "isCorrect": true },
+        { "id": "opt2", "text": "B.F. Skinner", "isCorrect": false },
+        { "id": "opt3", "text": "Ivan Pavlov", "isCorrect": false },
+        { "id": "opt4", "text": "Francis Galton", "isCorrect": false }
+      ],
+      "explanation": "John Dewey championed progressive, inquiry-driven education grounded in experience and social participation.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q19",
+      "type": "multiple_choice",
+      "question": "A teacher splits a dense 10-step chemistry derivation into three worked examples before asking students to solve one independently. Which type of cognitive load is the teacher managing?",
+      "options": [
+        { "id": "opt1", "text": "Intrinsic cognitive load", "isCorrect": true },
+        { "id": "opt2", "text": "Acoustic sensory decay", "isCorrect": false },
+        { "id": "opt3", "text": "Emotional exhaustion", "isCorrect": false },
+        { "id": "opt4", "text": "VARK auditory overload", "isCorrect": false }
+      ],
+      "explanation": "Segmenting complex material into manageable steps prevents intrinsic element interactivity from overwhelming novice working memory.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q20",
+      "type": "multiple_choice",
+      "question": "Which classroom habit best combines dual coding and retrieval practice?",
+      "options": [
+        { "id": "opt1", "text": "Having students close their notes and sketch a labeled diagram from memory alongside a brief written explanation", "isCorrect": true },
+        { "id": "opt2", "text": "Having students copy a textbook diagram while listening to unrelated music", "isCorrect": false },
+        { "id": "opt3", "text": "Sorting students into Visual and Auditory seating rows", "isCorrect": false },
+        { "id": "opt4", "text": "Reading a slide verbatim three times without pauses", "isCorrect": false }
+      ],
+      "explanation": "Generating both a visual diagram and a verbal explanation from memory engages both dual coding and active retrieval.",
+      "xpReward": 10,
+      "difficulty": 2
+    }
+  ]
+}

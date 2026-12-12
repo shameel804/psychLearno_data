@@ -1,0 +1,282 @@
+{
+  "id": "quiz_ch_2",
+  "chapterId": "ch_2",
+  "title": "Chapter 2 Mastery Quiz: Classical Conditioning",
+  "description": "Test your mastery of Pavlovian conditioning, acquisition, extinction, spontaneous recovery, generalization, discrimination, and taste aversion!",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch2_q1",
+      "type": "multiple_choice",
+      "question": "Who discovered classical conditioning while studying digestive reflexes in dogs?",
+      "options": [
+        { "id": "opt1", "text": "Ivan Pavlov", "isCorrect": true },
+        { "id": "opt2", "text": "B.F. Skinner", "isCorrect": false },
+        { "id": "opt3", "text": "Albert Bandura", "isCorrect": false },
+        { "id": "opt4", "text": "Edward Thorndike", "isCorrect": false }
+      ],
+      "explanation": "Russian physiologist Ivan Pavlov discovered conditioned reflexes during canine salivation experiments.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q2",
+      "type": "multiple_choice",
+      "question": "In Pavlov's classic experiment, what was the Unconditioned Stimulus (US)?",
+      "options": [
+        { "id": "opt1", "text": "The meat powder / food", "isCorrect": true },
+        { "id": "opt2", "text": "The bell", "isCorrect": false },
+        { "id": "opt3", "text": "Salivating to the bell", "isCorrect": false },
+        { "id": "opt4", "text": "The lab coat", "isCorrect": false }
+      ],
+      "explanation": "Food naturally triggered salivation with zero prior training, making it the Unconditioned Stimulus (US).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q3",
+      "type": "multiple_choice",
+      "question": "Before conditioning begins, what is the bell (which does not yet cause salivation) called?",
+      "options": [
+        { "id": "opt1", "text": "Neutral Stimulus (NS)", "isCorrect": true },
+        { "id": "opt2", "text": "Unconditioned Response (UR)", "isCorrect": false },
+        { "id": "opt3", "text": "Reinforcer", "isCorrect": false },
+        { "id": "opt4", "text": "Spontaneous recovery", "isCorrect": false }
+      ],
+      "explanation": "A stimulus that produces no relevant reflex prior to pairing is a Neutral Stimulus (NS).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q4",
+      "type": "multiple_choice",
+      "question": "After repeated bell-then-food pairings, the dog salivates to the bell alone. What is the salivation to the bell called?",
+      "options": [
+        { "id": "opt1", "text": "Conditioned Response (CR)", "isCorrect": true },
+        { "id": "opt2", "text": "Unconditioned Stimulus (US)", "isCorrect": false },
+        { "id": "opt3", "text": "Neutral Stimulus (NS)", "isCorrect": false },
+        { "id": "opt4", "text": "Operant shaping", "isCorrect": false }
+      ],
+      "explanation": "Salivating in response to the learned CS (bell) is the Conditioned Response (CR).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q5",
+      "type": "true_false",
+      "question": "Forward conditioning (presenting the CS just before the US) is generally much stronger than backward conditioning (presenting the US before the CS).",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Classical conditioning works best when the CS reliably predicts the upcoming US.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q6",
+      "type": "multiple_choice",
+      "question": "What is 'acquisition' in classical conditioning?",
+      "options": [
+        { "id": "opt1", "text": "The initial learning stage during which CS + US pairings establish the Conditioned Response", "isCorrect": true },
+        { "id": "opt2", "text": "Forgetting the association completely", "isCorrect": false },
+        { "id": "opt3", "text": "Punishing a dog for barking", "isCorrect": false },
+        { "id": "opt4", "text": "Distinguishing two similar tones", "isCorrect": false }
+      ],
+      "explanation": "Acquisition is the build-up of the learned CS-US link.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q7",
+      "type": "multiple_choice",
+      "question": "How is 'extinction' produced in classical conditioning?",
+      "options": [
+        { "id": "opt1", "text": "By repeatedly presenting the CS alone without the US until the CR weakens", "isCorrect": true },
+        { "id": "opt2", "text": "By presenting the US louder", "isCorrect": false },
+        { "id": "opt3", "text": "By pairing a second neutral cue with the CS", "isCorrect": false },
+        { "id": "opt4", "text": "By waiting 5 minutes without any stimuli", "isCorrect": false }
+      ],
+      "explanation": "Presenting the bell repeatedly without food breaks the predictive expectation and extinguishes the CR.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q8",
+      "type": "multiple_choice",
+      "question": "What is 'spontaneous recovery'?",
+      "options": [
+        { "id": "opt1", "text": "The temporary reappearance of an extinguished CR after a rest period", "isCorrect": true },
+        { "id": "opt2", "text": "Permanent erasure of a conditioned fear", "isCorrect": false },
+        { "id": "opt3", "text": "Learning a new maze without rewards", "isCorrect": false },
+        { "id": "opt4", "text": "Transferring fear to a completely different species", "isCorrect": false }
+      ],
+      "explanation": "Spontaneous recovery demonstrates that extinction suppresses rather than erases the original association.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q9",
+      "type": "multiple_choice",
+      "question": "A dog conditioned to salivate to a 500 Hz tone also salivates to a 540 Hz tone. This illustrates:",
+      "options": [
+        { "id": "opt1", "text": "Stimulus generalization", "isCorrect": true },
+        { "id": "opt2", "text": "Stimulus discrimination", "isCorrect": false },
+        { "id": "opt3", "text": "Extinction", "isCorrect": false },
+        { "id": "opt4", "text": "Negative reinforcement", "isCorrect": false }
+      ],
+      "explanation": "Generalization spreads the CR to stimuli similar to the original CS.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q10",
+      "type": "multiple_choice",
+      "question": "If the researcher gives food ONLY after the 500 Hz tone and NEVER after a 700 Hz tone, the dog eventually salivates only to 500 Hz. This is:",
+      "options": [
+        { "id": "opt1", "text": "Stimulus discrimination", "isCorrect": true },
+        { "id": "opt2", "text": "Stimulus generalization", "isCorrect": false },
+        { "id": "opt3", "text": "Higher-order conditioning", "isCorrect": false },
+        { "id": "opt4", "text": "Latent learning", "isCorrect": false }
+      ],
+      "explanation": "Discrimination is learning to respond selectively to the specific reinforced CS.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q11",
+      "type": "multiple_choice",
+      "question": "A flash of blue light is repeatedly paired with a bell (which already predicts food), until the blue light alone causes salivation. This is:",
+      "options": [
+        { "id": "opt1", "text": "Higher-order (second-order) conditioning", "isCorrect": true },
+        { "id": "opt2", "text": "Unconditioned reflex", "isCorrect": false },
+        { "id": "opt3", "text": "Spontaneous recovery", "isCorrect": false },
+        { "id": "opt4", "text": "Negative punishment", "isCorrect": false }
+      ],
+      "explanation": "Higher-order conditioning pairs a new NS with an existing CS.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q12",
+      "type": "multiple_choice",
+      "question": "Who discovered Conditioned Taste Aversion, showing that rats rapidly avoid a flavor paired with illness hours later?",
+      "options": [
+        { "id": "opt1", "text": "John Garcia", "isCorrect": true },
+        { "id": "opt2", "text": "John B. Watson", "isCorrect": false },
+        { "id": "opt3", "text": "B.F. Skinner", "isCorrect": false },
+        { "id": "opt4", "text": "Edward Tolman", "isCorrect": false }
+      ],
+      "explanation": "John Garcia demonstrated biological preparedness in taste-nausea conditioning (the Garcia Effect).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q13",
+      "type": "true_false",
+      "question": "In the Garcia Effect, a single pairing of a novel taste with nausea several hours later can create a long-lasting food aversion.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Evolution prepared organisms to link flavors with delayed digestive illness rapidly.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q14",
+      "type": "multiple_choice",
+      "question": "Advertisers pair a new soda brand (NS) with happy friends, upbeat music, and sunny beaches (US). After many ads, seeing the soda logo makes viewers feel upbeat (CR). What is the soda logo now?",
+      "options": [
+        { "id": "opt1", "text": "Conditioned Stimulus (CS)", "isCorrect": true },
+        { "id": "opt2", "text": "Unconditioned Stimulus (US)", "isCorrect": false },
+        { "id": "opt3", "text": "Unconditioned Response (UR)", "isCorrect": false },
+        { "id": "opt4", "text": "Negative Punisher", "isCorrect": false }
+      ],
+      "explanation": "The product/logo starts neutral and becomes a CS evoking pleasant feelings.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q15",
+      "type": "multiple_choice",
+      "question": "According to Shepard Siegel's research on conditioned drug tolerance, why is taking a usual drug dose in an UNFAMILIAR environment more dangerous?",
+      "options": [
+        { "id": "opt1", "text": "The body lacks the familiar environmental CS cues that normally trigger compensatory tolerance responses", "isCorrect": true },
+        { "id": "opt2", "text": "Unfamiliar rooms double the drug's chemical weight", "isCorrect": false },
+        { "id": "opt3", "text": "Classical conditioning stops working outside your house", "isCorrect": false },
+        { "id": "opt4", "text": "New rooms increase spontaneous recovery of sleep", "isCorrect": false }
+      ],
+      "explanation": "Conditioned environmental cues prepare the body to buffer a drug; without those cues, overdose risk spikes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q16",
+      "type": "true_false",
+      "question": "Classical conditioning typically involves involuntary, automatic, or reflexive responses (like salivation, startle, nausea, or heart-rate shifts) rather than voluntary goal-directed choices.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Classical conditioning links antecedents to elicited responses, whereas operant conditioning shapes voluntary behaviors via consequences.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q17",
+      "type": "multiple_choice",
+      "question": "Every time Sam's phone plays a specific Slack chime, an urgent stressful boss email follows. Soon Sam's heart drops at the chime alone. What is the UR?",
+      "options": [
+        { "id": "opt1", "text": "Stress reaction upon reading the urgent boss email", "isCorrect": true },
+        { "id": "opt2", "text": "The Slack chime", "isCorrect": false },
+        { "id": "opt3", "text": "Heart drop at the chime alone", "isCorrect": false },
+        { "id": "opt4", "text": "Buying a new phone", "isCorrect": false }
+      ],
+      "explanation": "The UR is the natural stress response to the urgent email (US); heart drop at the chime alone is the CR.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q18",
+      "type": "multiple_choice",
+      "question": "In Pavlov's lab, why did dogs start salivating when they heard footsteps *before* seeing any food?",
+      "options": [
+        { "id": "opt1", "text": "The footsteps reliably preceded food and became a Conditioned Stimulus", "isCorrect": true },
+        { "id": "opt2", "text": "Dogs naturally love shoe leather", "isCorrect": false },
+        { "id": "opt3", "text": "The dogs were given a Variable Ratio schedule", "isCorrect": false },
+        { "id": "opt4", "text": "Footsteps are an Unconditioned Stimulus for salivation", "isCorrect": false }
+      ],
+      "explanation": "Footsteps predicted food delivery, forming an accidental Pavlovian pairing.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q19",
+      "type": "true_false",
+      "question": "If you extinguish a conditioned fear in Room A, returning to Room B where the fear was originally learned can cause 'renewal' of the fear.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Context renewal further confirms that extinction is context-dependent inhibitory learning, not erasure.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q20",
+      "type": "multiple_choice",
+      "question": "Which sequence accurately summarizes classical conditioning?",
+      "options": [
+        { "id": "opt1", "text": "Pair NS + US repeatedly -> NS becomes CS -> CS elicits CR", "isCorrect": true },
+        { "id": "opt2", "text": "Wait for voluntary behavior -> deliver reward -> behavior increases", "isCorrect": false },
+        { "id": "opt3", "text": "Deliver CR -> create US -> erase NS", "isCorrect": false },
+        { "id": "opt4", "text": "Punish UR -> strengthen NS", "isCorrect": false }
+      ],
+      "explanation": "Repeated CS-US pairing transforms a neutral cue into a predictive CS that elicits a CR.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

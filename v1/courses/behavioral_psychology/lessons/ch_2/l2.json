@@ -1,0 +1,53 @@
+{
+  "id": "l2",
+  "chapterId": "ch_2",
+  "title": "Acquisition, Extinction & Spontaneous Recovery",
+  "description": "Trace how conditioned associations form, fade when unreinforced, and briefly bounce back after rest.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Dynamics",
+  "slides": [
+    {
+      "id": "s_bp_ch2_l2_1",
+      "type": "text",
+      "title": "How Associations Form—And Fade 📉",
+      "content": "# The Lifecycle of a Conditioned Response\n\n* **Acquisition**: The initial learning phase where pairing CS + US builds the conditioned response.\n* **Extinction**: Presenting the CS (bell) repeatedly *without* the US (food). Gradually, the dog stops salivating to the bell. **Important**: Extinction is *new inhibitory learning*, not erasing the old memory.\n* **Spontaneous Recovery**: After a rest period following extinction, presenting the CS again triggers a **brief, weaker rebound** of the CR—proving the original association was suppressed, not deleted!"
+    },
+    {
+      "id": "s_bp_ch2_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Extinction vs. Recovery 📈",
+      "content": "",
+      "quizData": {
+        "id": "q_bp_ch2_l2_1",
+        "type": "multiple_choice",
+        "question": "Why does 'spontaneous recovery' prove that extinction does NOT completely erase a conditioned memory?",
+        "options": [
+          { "id": "opt1", "text": "Because after a rest period without retraining, the extinguished conditioned response temporarily reappears when the CS is presented", "isCorrect": true },
+          { "id": "opt2", "text": "Because the US never existed", "isCorrect": false },
+          { "id": "opt3", "text": "Because acquisition takes 10 years", "isCorrect": false },
+          { "id": "opt4", "text": "Because dogs forget food tastes", "isCorrect": false }
+        ],
+        "explanation": "Spontaneous recovery shows extinction layers new inhibitory learning over the original association.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_bp_ch2_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Acquisition 🔄",
+      "content": "",
+      "quizData": {
+        "id": "q_bp_ch2_l2_2",
+        "type": "true_false",
+        "question": "During extinction in classical conditioning, you repeatedly present the Conditioned Stimulus (CS) WITHOUT the Unconditioned Stimulus (US).",
+        "options": [
+          { "id": "opt1", "text": "True", "isCorrect": true },
+          { "id": "opt2", "text": "False", "isCorrect": false }
+        ],
+        "explanation": "True. Breaking the predictive link between CS and US drives extinction.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

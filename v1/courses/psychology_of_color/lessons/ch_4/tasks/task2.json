@@ -1,0 +1,12 @@
+{
+  "id": "task2",
+  "chapterId": "ch_4",
+  "title": "CVD-Safe & WCAG-Compliant Status System",
+  "description": "Redesign a color-only dashboard alert system so deuteranopia, protanopia, and low-vision users can read every state effortlessly.",
+  "estimatedMinutes": 10,
+  "problemStatement": "Inspect a typical project-management or health dashboard that uses small red, yellow, and green dots alone to mark Blocked, At Risk, and On Track tasks, alongside pale pastel text labels. Redesign this status system so it meets WCAG 2.1 AA contrast standards (4.5:1 for normal text, 3:1 for UI components) and remains 100% unambiguous for users with red-green color-vision deficiency (deuteranopia/protanopia). List the exact redundant cues (icons, shapes, text labels, luminance differences) you would pair with color.",
+  "hints": [
+    "Never rely on hue alone: pair red/amber/green with distinct shapes (X/triangle/check), explicit text labels, and clear lightness contrast.",
+    "Remember that blue-orange pairs are far easier for most red-green CVD users to distinguish than pure red-green pairs."
+  ]
+}

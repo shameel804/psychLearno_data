@@ -1,0 +1,286 @@
+{
+  "id": "quiz_ch_6",
+  "chapterId": "ch_6",
+  "title": "Chapter 6 Quiz: Algorithms, Echo Chambers & Misinformation",
+  "description": "Assess your mastery of engagement ranking, echo chambers, affective polarization, illusory truth, Vosoughi's viral falsehood findings, prebunking, and lateral reading.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch6_q1",
+      "type": "multiple_choice",
+      "question": "How does an engagement-ranked social feed differ from a chronological feed?",
+      "options": [
+        { "id": "opt1", "text": "An engagement feed orders posts to maximize predicted watch time, clicks, and emotional replies rather than strict posting time", "isCorrect": true },
+        { "id": "opt2", "text": "Engagement feeds show only calm, verified academic papers", "isCorrect": false },
+        { "id": "opt3", "text": "Chronological feeds hide posts from people you follow", "isCorrect": false },
+        { "id": "opt4", "text": "Engagement feeds ignore dwell time", "isCorrect": false }
+      ],
+      "explanation": "Algorithmic curation prioritizes behavioral retention signals, often favoring high-arousal content.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q2",
+      "type": "multiple_choice",
+      "question": "Why does lingering on a video you despise or opening its comment section to argue actually train the algorithm to show you MORE similar content?",
+      "options": [
+        { "id": "opt1", "text": "Algorithms treat dwell time and comment interaction as positive engagement signals", "isCorrect": true },
+        { "id": "opt2", "text": "Algorithms automatically mute posts you stare at", "isCorrect": false },
+        { "id": "opt3", "text": "Comment sections reset recommendation profiles", "isCorrect": false },
+        { "id": "opt4", "text": "Hate-watching triggers chronological mode", "isCorrect": false }
+      ],
+      "explanation": "Engagement models measure attention capture rather than inner enjoyment.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q3",
+      "type": "multiple_choice",
+      "question": "What is 'selective exposure' in media psychology?",
+      "options": [
+        { "id": "opt1", "text": "Seeking out information and communities that confirm existing beliefs while avoiding dissonant viewpoints", "isCorrect": true },
+        { "id": "opt2", "text": "Reading three opposing newspapers every morning", "isCorrect": false },
+        { "id": "opt3", "text": "Using grayscale screens", "isCorrect": false },
+        { "id": "opt4", "text": "Lateral fact-checking", "isCorrect": false }
+      ],
+      "explanation": "Human confirmation bias combines with algorithmic filtering to reinforce existing views.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q4",
+      "type": "multiple_choice",
+      "question": "According to Cass Sunstein, what is 'group polarization' inside an online echo chamber?",
+      "options": [
+        { "id": "opt1", "text": "After deliberating exclusively with like-minded peers, group members shift toward a more extreme version of their initial view", "isCorrect": true },
+        { "id": "opt2", "text": "Group members become more moderate and undecided", "isCorrect": false },
+        { "id": "opt3", "text": "Echo chambers eliminate all tribalism", "isCorrect": false },
+        { "id": "opt4", "text": "Everyone agrees to log off", "isCorrect": false }
+      ],
+      "explanation": "One-sided arguments plus social comparison within homogeneous groups push attitudes outward.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q5",
+      "type": "multiple_choice",
+      "question": "What does 'affective polarization' refer to?",
+      "options": [
+        { "id": "opt1", "text": "Increasing emotional dislike, distrust, and hostility toward people in an opposing political or social group", "isCorrect": true },
+        { "id": "opt2", "text": "Calmly disagreeing over tax percentages while respecting neighbors", "isCorrect": false },
+        { "id": "opt3", "text": "Experiencing benign envy on LinkedIn", "isCorrect": false },
+        { "id": "opt4", "text": "Checking phone battery levels", "isCorrect": false }
+      ],
+      "explanation": "Social feeds often spotlight extreme out-group caricatures, worsening personal distrust.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q6",
+      "type": "true_false",
+      "question": "True or False: In Chris Bail's field study, exposing partisan users to angry, extreme opposing accounts automatically made them more moderate.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "Hostile out-group exposure triggered backlash and even stronger polarization; respectful, non-hostile dialogue works much better.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q7",
+      "type": "multiple_choice",
+      "question": "In Vosoughi, Roy, and Aral's (2018) MIT study of 126,000 viral Twitter stories, how did false news compare to true news?",
+      "options": [
+        { "id": "opt1", "text": "Falsehoods spread significantly faster, farther, and deeper—driven largely by human sharing of novel, surprising, or alarming claims", "isCorrect": true },
+        { "id": "opt2", "text": "True news traveled 10x faster than falsehoods", "isCorrect": false },
+        { "id": "opt3", "text": "Both spread at identical speeds", "isCorrect": false },
+        { "id": "opt4", "text": "Humans never shared false news", "isCorrect": false }
+      ],
+      "explanation": "Novelty and high-arousal emotions (surprise, fear, disgust) accelerated human retweeting of falsehoods.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q8",
+      "type": "multiple_choice",
+      "question": "What does the 'Illusory Truth Effect' (Hasher et al.; Pennycook et al.) demonstrate?",
+      "options": [
+        { "id": "opt1", "text": "Repeating a false claim makes it feel more familiar and fluent, increasing perceived truthfulness even after just one repetition", "isCorrect": true },
+        { "id": "opt2", "text": "People immediately reject any claim repeated twice", "isCorrect": false },
+        { "id": "opt3", "text": "Repetition affects only true scientific facts", "isCorrect": false },
+        { "id": "opt4", "text": "Processing fluency makes lies look obviously false", "isCorrect": false }
+      ],
+      "explanation": "System 1 confuses familiarity from repetition with factual accuracy.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q9",
+      "type": "multiple_choice",
+      "question": "According to Gordon Pennycook and David Rand, why do many ordinary users share false headlines online?",
+      "options": [
+        { "id": "opt1", "text": "Distracted scrolling keeps them in fast System 1 mode where accuracy isn't top-of-mind—not necessarily because they want to lie", "isCorrect": true },
+        { "id": "opt2", "text": "Because they always carefully fact-check every link first", "isCorrect": false },
+        { "id": "opt3", "text": "Because accuracy nudges increase false sharing", "isCorrect": false },
+        { "id": "opt4", "text": "Because they only use chronological feeds", "isCorrect": false }
+      ],
+      "explanation": "Simply nudging users to consider accuracy before sharing cuts misinformation sharing noticeably.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q10",
+      "type": "multiple_choice",
+      "question": "What is 'Prebunking' (psychological inoculation) developed by Roozenbeek and van der Linden?",
+      "options": [
+        { "id": "opt1", "text": "Exposing users to a weakened example of a manipulation tactic beforehand so they recognize and resist it before encountering viral falsehoods", "isCorrect": true },
+        { "id": "opt2", "text": "Fact-checking a rumor 6 months after it already went viral", "isCorrect": false },
+        { "id": "opt3", "text": "Banning all news articles", "isCorrect": false },
+        { "id": "opt4", "text": "Repeating a fake headline without warning", "isCorrect": false }
+      ],
+      "explanation": "Prebunking builds transferable 'cognitive antibodies' against manipulation techniques.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q11",
+      "type": "multiple_choice",
+      "question": "In Sam Wineburg's research, why do professional fact-checkers outperform college students when judging an unfamiliar website?",
+      "options": [
+        { "id": "opt1", "text": "Fact-checkers use Lateral Reading—opening new tabs to see what independent sources say ABOUT the site rather than trusting its own 'About' page", "isCorrect": true },
+        { "id": "opt2", "text": "Fact-checkers judge credibility by how pretty the logo looks", "isCorrect": false },
+        { "id": "opt3", "text": "Fact-checkers read vertically down the suspicious page for 20 minutes", "isCorrect": false },
+        { "id": "opt4", "text": "Fact-checkers trust '.org' domains automatically", "isCorrect": false }
+      ],
+      "explanation": "External verification beats surface visual polish every time.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q12",
+      "type": "multiple_choice",
+      "question": "Why is trusting a website solely because it ends in '.org' or has clean medical typography risky?",
+      "options": [
+        { "id": "opt1", "text": "Anyone can register a '.org' domain and use high-fluency design to disguise biased lobbying or misinformation", "isCorrect": true },
+        { "id": "opt2", "text": "'.org' domains are always government-verified", "isCorrect": false },
+        { "id": "opt3", "text": "Clean fonts prove peer-reviewed accuracy", "isCorrect": false },
+        { "id": "opt4", "text": "Lateral reading forbids checking domains", "isCorrect": false }
+      ],
+      "explanation": "Surface fluency and domain extensions are easily mimicked by bad-faith sites.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q13",
+      "type": "multiple_choice",
+      "question": "Which manipulation tactic does a prebunking lesson target when it warns against 'false dichotomies'?",
+      "options": [
+        { "id": "opt1", "text": "Forcing a complex issue into only two extreme, adversarial choices ('Either you agree 100% or you're the enemy')", "isCorrect": true },
+        { "id": "opt2", "text": "Checking two independent sources", "isCorrect": false },
+        { "id": "opt3", "text": "Using grayscale screens", "isCorrect": false },
+        { "id": "opt4", "text": "Presenting nuanced statistical uncertainty", "isCorrect": false }
+      ],
+      "explanation": "Polarizing framing erases middle ground to provoke tribal outrage.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q14",
+      "type": "multiple_choice",
+      "question": "What happens when a platform adds a gentle prompt asking 'Would you like to read the article before retweeting it?'",
+      "options": [
+        { "id": "opt1", "text": "Many users pause, actually open the link, or reconsider sharing misleading clickbait headlines", "isCorrect": true },
+        { "id": "opt2", "text": "Users share 50% more unread headlines", "isCorrect": false },
+        { "id": "opt3", "text": "It creates an echo chamber", "isCorrect": false },
+        { "id": "opt4", "text": "It deletes the user's account", "isCorrect": false }
+      ],
+      "explanation": "Small sharing friction disrupts headline-only System 1 forwarding.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q15",
+      "type": "true_false",
+      "question": "True or False: Simply scrolling past a false headline multiple times without reading carefully can still make it feel slightly more true later via the Illusory Truth Effect.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Repeated exposure increases familiarity fluency even when you barely noticed the first time.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q16",
+      "type": "multiple_choice",
+      "question": "What is the 'Perception Gap' in polarized social media?",
+      "options": [
+        { "id": "opt1", "text": "Assuming typical members of the opposing group hold far more extreme views than they actually do, because algorithms amplify the loudest fringes", "isCorrect": true },
+        { "id": "opt2", "text": "Noticing blue light at night", "isCorrect": false },
+        { "id": "opt3", "text": "Forgetting your password", "isCorrect": false },
+        { "id": "opt4", "text": "Comparing real bodies to AR filters", "isCorrect": false }
+      ],
+      "explanation": "Algorithmic amplification of extreme outliers distorts our mental model of ordinary people.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q17",
+      "type": "multiple_choice",
+      "question": "How should you verify a shocking quote or video clip of a public figure before sharing it (especially in the era of AI deepfakes)?",
+      "options": [
+        { "id": "opt1", "text": "Check multiple reputable independent news outlets and primary transcripts/archives laterally", "isCorrect": true },
+        { "id": "opt2", "text": "Share immediately with 'Big if true!'", "isCorrect": false },
+        { "id": "opt3", "text": "Check whether the caption uses ALL CAPS", "isCorrect": false },
+        { "id": "opt4", "text": "Trust anonymous reply accounts", "isCorrect": false }
+      ],
+      "explanation": "Corroborating against primary sources and established journalism catches out-of-context clips and synthetic media.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q18",
+      "type": "multiple_choice",
+      "question": "Which feed habit reduces algorithmic polarization without forcing you to follow hostile trolls?",
+      "options": [
+        { "id": "opt1", "text": "Follow calm, evidence-based experts and local journalists with diverse perspectives, and switch to 'Following' / chronological lists when available", "isCorrect": true },
+        { "id": "opt2", "text": "Argue in comment threads for 2 hours daily", "isCorrect": false },
+        { "id": "opt3", "text": "Watch only extreme partisan shorts", "isCorrect": false },
+        { "id": "opt4", "text": "Never read outside one group chat", "isCorrect": false }
+      ],
+      "explanation": "Curating thoughtful cross-cutting voices and chronological feeds restores informational balance.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q19",
+      "type": "multiple_choice",
+      "question": "Why does 'debunking' a viral rumor work better when it avoids repeating the myth as the main headline?",
+      "options": [
+        { "id": "opt1", "text": "Leading with the accurate truth ('Truth Sandwich') prevents accidentally boosting the myth's familiarity via the Illusory Truth Effect", "isCorrect": true },
+        { "id": "opt2", "text": "Because people never read headlines", "isCorrect": false },
+        { "id": "opt3", "text": "Because myths are always true", "isCorrect": false },
+        { "id": "opt4", "text": "To increase outrage virality", "isCorrect": false }
+      ],
+      "explanation": "Leading with truth -> briefly naming/refuting the false tactic -> reinforcing truth avoids reinforcing false familiarity.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q20",
+      "type": "multiple_choice",
+      "question": "What three habits form the strongest defense against algorithmic misinformation?",
+      "options": [
+        { "id": "opt1", "text": "Pause on high-arousal outrage + practice Lateral Reading + learn Prebunking manipulation tactics", "isCorrect": true },
+        { "id": "opt2", "text": "Trust sleek '.org' logos + share unread headlines + linger in angry comments", "isCorrect": false },
+        { "id": "opt3", "text": "Read vertically only + ignore independent sources + use variable-ratio refresh", "isCorrect": false },
+        { "id": "opt4", "text": "Assume every viral post with 100k likes is verified", "isCorrect": false }
+      ],
+      "explanation": "Emotional awareness, external lateral verification, and tactic inoculation protect truth online.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

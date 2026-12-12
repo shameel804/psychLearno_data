@@ -1,0 +1,64 @@
+{
+  "id": "l2",
+  "chapterId": "ch_4",
+  "title": "Processing Fluency & Trust: Contrast, Readability & Visual Hierarchy",
+  "description": "Apply Reber and Schwarz's processing fluency research to explain why legible, high-contrast interfaces feel more credible and effortless.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Cognitive Ergonomics",
+  "slides": [
+    {
+      "id": "s_pc_ch4_l2_1",
+      "type": "text",
+      "title": "When Easy-to-Read Feels True",
+      "content": "In a classic experiment, **Rolf Reber and Norbert Schwarz (1999)** showed participants trivia statements like \"Osorno is a city in Chile\" printed in either **high-contrast** dark blue/red against white or **low-contrast** yellow/light blue against white. Participants rated the **exact same statements** as **significantly more likely to be true** when displayed in high contrast!\n\nThis phenomenon is called **perceptual processing fluency**: when the brain decodes text or visuals effortlessly, we misattribute that pleasant ease to the **truth, quality, and trustworthiness** of the content itself."
+    },
+    {
+      "id": "s_pc_ch4_l2_2",
+      "type": "text",
+      "title": "Why Trendy Low-Contrast UI Hurts Conversion",
+      "content": "Minimalist websites often use whisper-light gray text (`#999999` or `#B0B0B0`) on pure white backgrounds, or saturated white text over bright photos without a dark scrim. Even if users *can* squint and read it, **disfluency creates subtle cognitive friction**:\n- Pricing terms look suspicious or hidden.\n- Form labels feel tedious, increasing checkout abandonment.\n- Dark mode requires equal care: **pure `#FFFFFF` text on pure `#000000`** can cause halation (glare) for readers with astigmatism; soft off-white (`#EAEAEA`) on deep charcoal (`#121212`) maximizes comfort and fluency."
+    },
+    {
+      "id": "s_pc_ch4_l2_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Connect perceptual fluency to user trust and conversion.",
+      "quizData": {
+        "id": "q_pc_ch4_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "What did Reber and Schwarz (1999) demonstrate about printing identical statements in high-contrast versus low-contrast colors?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "High-contrast statements were judged significantly more truthful because they were easier to process (higher perceptual fluency)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Low-contrast yellow-on-white statements were judged more scientific and accurate",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Contrast only affected reading speed and had zero impact on belief or judgment",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Participants memorized low-contrast statements twice as accurately",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reber and Schwarz showed that higher visual contrast boosts processing fluency, which people subtly experience as greater credibility and truth."
+      }
+    },
+    {
+      "id": "s_pc_ch4_l2_4",
+      "type": "warning",
+      "title": "Watch Out for Chromatic Vibration",
+      "content": "Pairing two **highly saturated complementary colors** of similar brightness—like bright red text on a bright green background, or neon cyan on hot pink—creates **chromatic vibration**, where edges appear to shimmer painfully. Always separate foreground and background in **luminance (brightness)**, not hue alone."
+    }
+  ]
+}

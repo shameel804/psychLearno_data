@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_3",
+  "title": "Synaptic Homeostasis Hypothesis (SHY)",
+  "description": "Tononi and Cirelli's theory explaining how slow-wave sleep downscales weak synapses to save energy and restore tomorrow's learning capacity.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Neural Plasticity",
+  "slides": [
+    {
+      "id": "s_ps_ch3_l3_1",
+      "type": "text",
+      "title": "The Saturation Problem of Waking Learning",
+      "content": "Learning during wakefulness relies predominantly on **Long-Term Potentiation (LTP)**—strengthening synaptic connections between neurons. If synapses only grew stronger all day long without a reset mechanism, the brain would quickly hit three walls:\n1. **Energy crisis:** Stronger synapses consume disproportionate ATP and oxygen.\n2. **Space exhaustion:** Physical dendritic spine volume would max out.\n3. **Signal-to-noise collapse:** When every synapse is loud, new learning cannot stand out against background noise."
+    },
+    {
+      "id": "s_ps_ch3_l3_2",
+      "type": "text",
+      "title": "Smart Downscaling During Slow-Wave Sleep",
+      "content": "Proposed by **Giulio Tononi and Chiara Cirelli**, the **Synaptic Homeostasis Hypothesis (SHY)** argues that the primary price of waking plasticity is paid during **N3 slow-wave sleep**.\n\nAs slow waves sweep across the cortex, synapses undergo global, proportional **downscaling** (weakening by roughly 15–20%):\n- **Weak, noisy synapses** formed by irrelevant daily clutter drop below threshold and are pruned.\n- **Strong, repeatedly activated synapses** (important memories) survive the downscaling with a much higher **signal-to-noise ratio**.\n- **Total synaptic energy and space** reset to baseline, restoring the brain's capacity to encode fresh memories the next morning."
+    },
+    {
+      "id": "s_ps_ch3_l3_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Test your knowledge of Tononi & Cirelli's SHY model.",
+      "quizData": {
+        "id": "q_ps_ch3_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "According to the Synaptic Homeostasis Hypothesis (SHY), how does slow-wave sleep improve memory and prepare the brain for tomorrow?",
+        "options": [
+          {"id": "opt1", "text": "It proportionally downscales synapses, pruning weak noise while preserving strong traces and saving energy", "isCorrect": true},
+          {"id": "opt2", "text": "It doubles the physical size of every synapse formed during the day", "isCorrect": false},
+          {"id": "opt3", "text": "It blocks all cortical neurons from firing for 8 hours", "isCorrect": false},
+          {"id": "opt4", "text": "It converts declarative memories into spinal reflexes", "isCorrect": false}
+        ],
+        "explanation": "SHY proposes that waking learning strengthens synapses toward saturation, and slow-wave sleep proportionally downscales them—pruning weak noise, boosting signal-to-noise, and freeing capacity."
+      }
+    },
+    {
+      "id": "s_ps_ch3_l3_4",
+      "type": "tip",
+      "title": "Two Complementary Theories, Not Enemies",
+      "content": "Active systems consolidation (replay) and SHY (downscaling) work together. Early-night replay tags and protects important memories, while slow-wave downscaling trims background synaptic clutter—leaving your morning brain lean, energy-efficient, and ready to learn."
+    }
+  ]
+}

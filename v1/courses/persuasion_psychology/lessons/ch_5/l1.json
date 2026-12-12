@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_5",
+  "title": "Prospect Theory Framing: Risky Choice & Health Messages",
+  "description": "Examine Tversky & Kahneman's Asian Disease framing and Rothman & Salovey's prevention-vs.-detection framing rules.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Gain & Loss Framing",
+  "slides": [
+    {
+      "id": "s_pp_ch5_l1_1",
+      "type": "text",
+      "title": "Identical Math, Opposite Choices",
+      "content": "In Tversky and Kahneman's famous Asian Disease problem (600 people at risk):\n- Gain Frame: 'Program A saves 200 lives for sure; Program B has a 1/3 chance of saving 600 and 2/3 chance of saving 0.' -> 72% chose the SAFE sure option (A)!\n- Loss Frame: 'Program C: 400 people will die for sure; Program D: 1/3 chance nobody dies, 2/3 chance 600 die.' -> 78% chose the RISKY gamble (D)!\n\nEven though A=C and B=D mathematically, shifting the reference point flipped people from risk-averse to risk-seeking."
+    },
+    {
+      "id": "s_pp_ch5_l1_2",
+      "type": "text",
+      "title": "Rothman & Salovey's Health Framing Rule",
+      "content": "Alexander Rothman and Peter Salovey applied Prospect Theory to real-world persuasion:\n- Prevention Behaviors (sunscreen, exercise, seatbelts): Low perceived risk -> GAIN frames ('Protect your glow and stay active!') work best.\n- Detection Behaviors (mammograms, STI/cancer screenings): Perceived as risky because you might get scary news -> LOSS frames ('Delaying screening risks missing early, treatable signs') motivate action better."
+    },
+    {
+      "id": "s_pp_ch5_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Gain vs. Loss Framing",
+      "content": "Apply Tversky & Kahneman and Rothman & Salovey.",
+      "quizData": {
+        "id": "q_pp_ch5_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "According to Rothman and Salovey's health-framing research, which message frame generally works better to encourage people to get a diagnostic medical screening?",
+        "options": [
+          { "id": "opt1", "text": "Loss framing (highlighting what may be lost by failing to screen, paired with clear efficacy)", "isCorrect": true },
+          { "id": "opt2", "text": "Hiding all medical facts completely", "isCorrect": false },
+          { "id": "opt3", "text": "Purely vague glittering generalities", "isCorrect": false },
+          { "id": "opt4", "text": "Screening never involves perceived risk", "isCorrect": false }
+        ],
+        "explanation": "Because detection tests carry emotional risk of bad news, loss framing motivates taking the test."
+      }
+    },
+    {
+      "id": "s_pp_ch5_l1_4",
+      "type": "tip",
+      "title": "Translate Frames Both Ways",
+      "content": "When someone pitches you a bold gain ('95% success rate!'), mentally flip it into its loss equivalent ('1 in 20 fails')—if your decision flips, you were reacting to framing rather than facts."
+    }
+  ]
+}

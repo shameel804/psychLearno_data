@@ -1,0 +1,94 @@
+{
+  "id": "sq_consciousness_psychology_1",
+  "title": "The Conscious Filter Challenge",
+  "description": "Apply theories of consciousness, qualia, and selective attention to real-world perception puzzles.",
+  "triggerChapterIndex": 2,
+  "xpReward": 120,
+  "metadata": {
+    "type": "scenario_analysis"
+  },
+  "questions": [
+    {
+      "id": "sq1_q1",
+      "type": "multiple_choice",
+      "question": "A neuroscientist knows every physical wavelength and cone-cell equation for the color red, yet has spent her entire life in a black-and-white room. When she finally sees a red rose, what philosophical concept does her new experience illustrate?",
+      "options": [
+        {"id": "opt1", "text": "Qualia (subjective 'what-it-is-like' phenomenal experience in Jackson's Mary's Room thought experiment)", "isCorrect": true},
+        {"id": "opt2", "text": "Inattentional blindness", "isCorrect": false},
+        {"id": "opt3", "text": "Automatic Stroop interference", "isCorrect": false},
+        {"id": "opt4", "text": "Subliminal motor priming", "isCorrect": false}
+      ],
+      "explanation": "Frank Jackson's Mary's Room highlights qualia—the first-person qualitative feel of experience that fuels Chalmers' Hard Problem.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q2",
+      "type": "multiple_choice",
+      "question": "According to Global Workspace Theory (Baars & Dehaene), when does a sensory stimulus become consciously reportable?",
+      "options": [
+        {"id": "opt1", "text": "When it crosses threshold and triggers widespread frontoparietal 'ignition,' broadcasting information across specialized brain modules", "isCorrect": true},
+        {"id": "opt2", "text": "The instant photons strike the retina, even if masked within 15 milliseconds", "isCorrect": false},
+        {"id": "opt3", "text": "Only when the Default Mode Network shuts down all sensory cortices", "isCorrect": false},
+        {"id": "opt4", "text": "Only during Stage N3 slow-wave sleep", "isCorrect": false}
+      ],
+      "explanation": "GWT proposes that non-conscious processors compete until a winning representation ignites a global frontoparietal broadcast.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq1_q3",
+      "type": "multiple_choice",
+      "question": "In Simons & Chabris's famous 'Invisible Gorilla' experiment, why did ~50% of viewers fail to notice a person in a gorilla suit walking across the basketball court?",
+      "options": [
+        {"id": "opt1", "text": "Inattentional blindness: focused attention on counting white-shirt passes filtered out unexpected objects", "isCorrect": true},
+        {"id": "opt2", "text": "Optical damage to the primary visual cortex", "isCorrect": false},
+        {"id": "opt3", "text": "Split-brain corpus callosum surgery", "isCorrect": false},
+        {"id": "opt4", "text": "Hypnotic post-suggestion", "isCorrect": false}
+      ],
+      "explanation": "Looking directly at an object does not guarantee conscious perception if top-down attention is tightly allocated elsewhere.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q4",
+      "type": "multiple_choice",
+      "question": "Why is it significantly harder to say 'GREEN' when the word RED is printed in green ink (the Stroop effect)?",
+      "options": [
+        {"id": "opt1", "text": "Reading words is a fast, automatic process that interferes with the slower, controlled task of naming ink color", "isCorrect": true},
+        {"id": "opt2", "text": "Humans cannot distinguish red from green under fluorescent light", "isCorrect": false},
+        {"id": "opt3", "text": "Color naming uses the spinal cord rather than the cortex", "isCorrect": false},
+        {"id": "opt4", "text": "Subliminal priming erases vocabulary", "isCorrect": false}
+      ],
+      "explanation": "Automatic word reading intrudes effortlessly, requiring prefrontal controlled attention to inhibit the automatic response.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q5",
+      "type": "true_false",
+      "question": "David Chalmers' 'Easy Problems' of consciousness (like explaining how the brain discriminates stimuli or integrates sensory signals) are called 'easy' because they are already 100% solved.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": false},
+        {"id": "opt2", "text": "False", "isCorrect": true}
+      ],
+      "explanation": "False. They are 'easy' in principle because standard functional and computational neuroscience methods can explain them—unlike the Hard Problem of why physical processing feels like anything at all.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq1_q6",
+      "type": "multiple_choice",
+      "question": "A driver glances away for 1 second, misses a sudden lane-closure sign, and swears it 'appeared out of nowhere.' Which attentional phenomenon best explains this?",
+      "options": [
+        {"id": "opt1", "text": "Change blindness (and attentional blink/overload) across a brief visual interruption", "isCorrect": true},
+        {"id": "opt2", "text": "Blindsight from V1 lesions", "isCorrect": false},
+        {"id": "opt3", "text": "Ego dissolution", "isCorrect": false},
+        {"id": "opt4", "text": "Locked-in syndrome", "isCorrect": false}
+      ],
+      "explanation": "Brief visual interruptions (saccades, blinks, glances away) frequently produce change blindness when attention isn't anchored to the changing feature.",
+      "xpReward": 15,
+      "difficulty": 1
+    }
+  ]
+}

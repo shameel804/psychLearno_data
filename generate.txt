@@ -1,6 +1,8 @@
+python3 generate_pipeline.py queue
+python3 generate_pipeline.py next --prompts
 python3 generate_pipeline.py prompts "course_id" "Course Name"
-python3 generate_pipeline.py validate "course-id"
+python3 generate_pipeline.py validate "course_id"
 python3 generate_pipeline.py validate --all
-python3 generate_pipeline.py validate-raw "course-id"
-
-python3 generate_pipeline.py process "course-id"
+python3 generate_pipeline.py validate-raw "course_id" --strict-missing
+python3 generate_pipeline.py process "course_id" --clean-staging
+python3 generate_pipeline.py clean

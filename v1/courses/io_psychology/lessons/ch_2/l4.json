@@ -1,0 +1,48 @@
+{
+  "id": "l4",
+  "chapterId": "ch_2",
+  "title": "Legal Fairness, Adverse Impact & The Four-Fifths Rule",
+  "description": "Distinguish disparate treatment from adverse impact and apply the 80% rule to build fair hiring systems.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Fairness & Law",
+  "slides": [
+    {
+      "id": "s_io_ch2_l4_1",
+      "type": "text",
+      "title": "Disparate Treatment vs. Adverse Impact ⚖️",
+      "content": "Employment law (such as Title VII of the U.S. Civil Rights Act and similar global equality laws) distinguishes two forms of discrimination:\n\n1. **Disparate Treatment (Intentional):** Treating applicants differently *because* of a protected characteristic (e.g., asking only women about childcare plans, or rejecting older applicants directly).\n2. **Adverse Impact / Disparate Impact (Unintentional):** Applying a *seemingly neutral* rule or test (like an arbitrary height requirement or unvalidated test) that screens out a protected group at a substantially higher rate without business necessity."
+    },
+    {
+      "id": "s_io_ch2_l4_2",
+      "type": "text",
+      "title": "The Four-Fifths (80%) Rule & BFOQs 🧮",
+      "content": "Under the **Uniform Guidelines on Employee Selection Procedures**, adverse impact is flagged using the **Four-Fifths (80%) Rule**:\n\n- Compare each group's **selection rate** (hired / applied) to the highest-selected group's rate.\n- If **(Group B Rate / Highest Group Rate) < 0.80**, adverse impact is indicated.\n\n**Example:** Group A = 50% hired; Group B = 35% hired. Ratio = 35 / 50 = **0.70** (< 0.80 -> adverse impact!).\n\nIf adverse impact occurs, the employer must prove **job-relatedness and business necessity** (strong validity evidence) or adopt an equally valid alternative with less impact. Protected traits are only allowed in rare **BFOQ** (Bona Fide Occupational Qualification) cases—never for customer preference."
+    },
+    {
+      "id": "s_io_ch2_l4_3",
+      "type": "quiz",
+      "title": "Quick Check: Adverse Impact Math ⚖️",
+      "content": "Apply the four-fifths rule.",
+      "quizData": {
+        "id": "q_io_ch2_l4_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "In a hiring screen, 40 out of 100 Group A applicants pass (40%), and 14 out of 50 Group B applicants pass (28%). What does the Four-Fifths Rule indicate?",
+        "options": [
+          { "id": "opt1", "text": "Adverse impact is signaled because 28% / 40% = 0.70, which is below 0.80", "isCorrect": true },
+          { "id": "opt2", "text": "No adverse impact because 0.70 is above 0.50", "isCorrect": false },
+          { "id": "opt3", "text": "Group A experienced adverse impact", "isCorrect": false },
+          { "id": "opt4", "text": "The rule cannot be applied to percentages", "isCorrect": false }
+        ],
+        "explanation": "28% divided by 40% equals 0.70 (70%), which falls below the 0.80 (80%) threshold—signaling adverse impact."
+      }
+    },
+    {
+      "id": "s_io_ch2_l4_4",
+      "type": "warning",
+      "title": "Algorithmic & AI Hiring Bias 🤖",
+      "content": "Automated resume screeners and video-AI tools can silently inherit historical biases from past hiring data. Always audit AI vendors for **validity**, **job relevance**, and **four-fifths adverse impact**!"
+    }
+  ]
+}

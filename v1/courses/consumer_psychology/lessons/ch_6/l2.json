@@ -1,0 +1,48 @@
+{
+  "id": "l2",
+  "chapterId": "ch_6",
+  "title": "Reward Circuitry, Dopamine & The Pain of Paying",
+  "description": "Examine Knutson et al.'s SHOP fMRI study (Nucleus Accumbens vs. Insula) and why brain data predicts market choice.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Neural Valuation",
+  "slides": [
+    {
+      "id": "s_cp_ch6_l2_1",
+      "type": "text",
+      "title": "Knutson's SHOP Study: Pleasure vs. Price Pain",
+      "content": "In a landmark Stanford fMRI study, Brian Knutson and colleagues scanned volunteers while they decided whether to buy real products with real money:\n1. Product Shown First: Desirable products activated the Nucleus Accumbens (NAcc)—a core hub of dopamine-driven anticipated reward.\n2. Price Shown Next: Excessive prices activated the Anterior Insula—a region associated with physical/emotional pain, disgust, and risk ('pain of paying')—while deactivating the medial prefrontal cortex (value integration).\n\nRemarkably, NAcc minus Insula activation predicted actual buying seconds before participants pressed the button!"
+    },
+    {
+      "id": "s_cp_ch6_l2_2",
+      "type": "text",
+      "title": "Neural Forecasting of Market Success",
+      "content": "Can small-sample brain scans predict population-level behavior ('neuroforecasting')? Genevsky, Yoon, and Knutson (2017) found that NAcc activity in 30 scanned participants predicted which crowdfunding projects succeeded on Kickstarter weeks later—even better than those participants' own conscious ratings!"
+    },
+    {
+      "id": "s_cp_ch6_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Knutson's Neural Valuation Model",
+      "content": "Identify the brain regions driving buy vs. pass decisions.",
+      "quizData": {
+        "id": "q_cp_ch6_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "In Knutson et al.'s SHOP fMRI experiment, what neural pattern preceded a shopper deciding NOT to buy an overpriced item?",
+        "options": [
+          { "id": "opt1", "text": "Strong Anterior Insula activation (pain of paying) coupled with reduced medial prefrontal value signaling", "isCorrect": true },
+          { "id": "opt2", "text": "Massive Nucleus Accumbens reward surge", "isCorrect": false },
+          { "id": "opt3", "text": "Increased primary auditory cortex activation", "isCorrect": false },
+          { "id": "opt4", "text": "Zero insula activity", "isCorrect": false }
+        ],
+        "explanation": "When price pain in the insula outweighs anticipated reward in the NAcc, shoppers walk away."
+      }
+    },
+    {
+      "id": "s_cp_ch6_l2_4",
+      "type": "tip",
+      "title": "Product Value First, Price Second",
+      "content": "Notice why luxury stores and product pages show vivid product benefits BEFORE revealing price: establishing NAcc desirability first softens the insula's price-pain response."
+    }
+  ]
+}

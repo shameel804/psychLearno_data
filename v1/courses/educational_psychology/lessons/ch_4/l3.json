@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_4",
+  "title": "Multimedia Learning, Dual Coding & Worked-Example Effect",
+  "description": "Apply Richard Mayer's multimedia principles (coherence, signaling, redundancy, contiguity) and avoid the expertise reversal effect.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Multimedia & Cognitive Design",
+  "slides": [
+    {
+      "id": "s_ep_ch4_l3_1",
+      "type": "text",
+      "title": "Mayer's Principles for Managing Multimedia Load",
+      "content": "Richard Mayer's Cognitive Theory of Multimedia Learning combines dual coding with Sweller's cognitive load theory to yield clear rules for slides, videos, and textbooks:\n- Coherence Principle: Cut extraneous words, decorative graphics, and background music.\n- Signaling Principle: Highlight key steps or labels with arrows, bolding, or color cues.\n- Spatial & Temporal Contiguity: Place labels directly next to diagram parts and sync narration with visuals.\n- Redundancy Principle: Avoid reading full on-screen paragraphs word-for-word while showing graphics; narration + concise visuals beats narration + graphics + verbatim text.\n- Segmenting Principle: Break long explanations into learner-paced bite-sized chunks."
+    },
+    {
+      "id": "s_ep_ch4_l3_2",
+      "type": "text",
+      "title": "Worked Examples & the Expertise Reversal Effect",
+      "content": "For novices, studying step-by-step worked examples (especially paired with completion problems where students finish the final step) produces faster, deeper learning than struggling through dozens of unguided problems—the Worked-Example Effect.\n\nHowever, Slava Kalyuga discovered the Expertise Reversal Effect: as learners gain expertise, heavy step-by-step worked examples become redundant and actually slow them down! Effective instruction fades from worked examples -> partial completion problems -> independent problem solving."
+    },
+    {
+      "id": "s_ep_ch4_l3_3",
+      "type": "quiz",
+      "title": "Quick Check: Mayer & Expertise Reversal",
+      "content": "Apply multimedia design and fading rules.",
+      "quizData": {
+        "id": "q_ep_ch4_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "An instructor creates a narrated animation of the heart while displaying the exact same 120-word script at the bottom of the screen. Which Mayer principle is violated?",
+        "options": [
+          { "id": "opt1", "text": "The Redundancy Principle", "isCorrect": true },
+          { "id": "opt2", "text": "The Expertise Reversal Effect", "isCorrect": false },
+          { "id": "opt3", "text": "The Testing Effect", "isCorrect": false },
+          { "id": "opt4", "text": "Piagetian Conservation", "isCorrect": false }
+        ],
+        "explanation": "Displaying full verbatim text alongside narration and graphics forces the visual channel to read text and inspect the animation simultaneously, causing redundancy overload."
+      }
+    },
+    {
+      "id": "s_ep_ch4_l3_4",
+      "type": "tip",
+      "title": "When Captions Help",
+      "content": "Note an important nuance to the Redundancy Principle: concise subtitles/captions DO help English language learners, deaf/hard-of-hearing students, or viewers in noisy environments. Accessibility needs and dense verbatim slide paragraphs are two very different things."
+    }
+  ]
+}

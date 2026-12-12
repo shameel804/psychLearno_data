@@ -1,0 +1,48 @@
+{
+  "id": "l4",
+  "chapterId": "ch_1",
+  "title": "Research Methods & Avoiding Bias in Gender Science",
+  "description": "Understand alpha vs. beta bias, effect sizes (Cohen's d), and why small average differences hide huge overlap.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Scientific Literacy",
+  "slides": [
+    {
+      "id": "s_pg_ch1_l4_1",
+      "type": "text",
+      "title": "Two Traps: Alpha Bias & Beta Bias",
+      "content": "Psychologist **Rachel Hare-Mustin** identified two classic errors in gender research:\n- **Alpha Bias:** Exaggerating gender differences and treating men and women as opposite species (ignoring huge overlap).\n- **Beta Bias:** Minimizing or ignoring real gender differences or gendered realities (e.g., testing heart-attack drugs only on male bodies and assuming women react identically)."
+    },
+    {
+      "id": "s_pg_ch1_l4_2",
+      "type": "text",
+      "title": "Reading Cohen's d: Why 'Significant' ≠ 'Large'",
+      "content": "With a large sample size (N = 5,000), a tiny difference easily reaches `p < 0.01`. That's why gender scientists rely on **Cohen's d** (standardized mean difference):\n- **d < 0.10:** Trivial / near zero (~96%+ overlap)\n- **d = 0.20 (Small):** ~85% overlap between distributions\n- **d = 0.50 (Medium):** ~67–80% overlap\n- **d = 0.80 (Large):** ~53% overlap\n\nAlso beware the **file-drawer problem**: journals publish studies finding gender differences far more readily than studies finding *no* difference!"
+    },
+    {
+      "id": "s_pg_ch1_l4_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Verify alpha/beta bias and Cohen's d interpretation.",
+      "quizData": {
+        "id": "q_pg_ch1_l4_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "What does 'beta bias' mean in medical or psychological research?",
+        "options": [
+          {"id": "opt1", "text": "Ignoring or minimizing genuine sex/gender differences (such as studying only male subjects and generalizing blindly to women)", "isCorrect": true},
+          {"id": "opt2", "text": "Exaggerating differences between men and women", "isCorrect": false},
+          {"id": "opt3", "text": "Using Cohen's d instead of p-values", "isCorrect": false},
+          {"id": "opt4", "text": "Publishing null results in open repositories", "isCorrect": false}
+        ],
+        "explanation": "Alpha bias exaggerates differences; beta bias overlooks real biological or social gender realities."
+      }
+    },
+    {
+      "id": "s_pg_ch1_l4_4",
+      "type": "tip",
+      "title": "Within-Group Variation > Between-Group Differences",
+      "content": "Even when a gender difference has a 'medium' effect size (d = 0.50), two randomly chosen women differ from each other far more than the average woman differs from the average man!"
+    }
+  ]
+}

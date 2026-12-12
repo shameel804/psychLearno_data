@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_2",
+  "title": "Prospect Theory, Loss Aversion & Framing Effects",
+  "description": "Examine Kahneman & Tversky's value function, why losses loom larger than gains, and how gain/loss framing flips choices.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Behavioral Economics",
+  "slides": [
+    {
+      "id": "s_cp_ch2_l1_1",
+      "type": "text",
+      "title": "Losses Loom Twice as Large as Gains",
+      "content": "Daniel Kahneman and Amos Tversky's Prospect Theory revealed three truths about how consumers evaluate money and outcomes:\n1. Reference Dependence: People judge value as gains or losses relative to a reference point—not absolute wealth.\n2. Diminishing Sensitivity: Saving $10 on a $20 mug feels huge, whereas saving $10 on a $1,500 laptop feels trivial!\n3. Loss Aversion: Losing $100 hurts roughly twice as much psychologically as gaining $100 feels good."
+    },
+    {
+      "id": "s_cp_ch2_l1_2",
+      "type": "text",
+      "title": "Framing Effects & Risk Reversals",
+      "content": "Because losses hurt more than gains feel good, identical facts framed differently flip consumer choices:\n- '90% fat-free' sounds far more appetizing than '10% fat' (Levin & Gaeth).\n- 'Avoid losing $240/year in wasted energy' often motivates home-insulation upgrades more than 'Save $240/year.'\n\nProspect Theory also shows people are risk-averse for sure gains, yet risk-seeking when facing a sure loss (often buying risky extended warranties or chasing bad investments)."
+    },
+    {
+      "id": "s_cp_ch2_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Prospect Theory",
+      "content": "Apply loss aversion and diminishing sensitivity.",
+      "quizData": {
+        "id": "q_cp_ch2_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why will many shoppers drive 15 minutes across town to save $15 on a $30 toaster, yet refuse the exact same 15-minute drive to save $15 on a $1,200 television?",
+        "options": [
+          { "id": "opt1", "text": "Diminishing sensitivity relative to reference price—$15 feels like a 50% gain on a $30 item but a negligible 1.25% gain on $1,200", "isCorrect": true },
+          { "id": "opt2", "text": "$15 has less purchasing power at a TV store", "isCorrect": false },
+          { "id": "opt3", "text": "Toasters require System 2 math while TVs use System 1", "isCorrect": false },
+          { "id": "opt4", "text": "The availability heuristic erases gas costs", "isCorrect": false }
+        ],
+        "explanation": "Even though $15 is objectively identical in both trips, consumers evaluate savings proportionally against each item's reference price."
+      }
+    },
+    {
+      "id": "s_cp_ch2_l1_4",
+      "type": "tip",
+      "title": "Segregate Gains, Integrate Losses",
+      "content": "Under Prospect Theory's value curve: two small separate bonuses feel better than one combined bonus (segregate gains), whereas one bundled bill hurts less than five separate small fees (integrate losses)."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "l3",
+  "chapterId": "ch_6",
+  "title": "Checklists, Pre-Mortems & Guarding Against Tunnel Vision",
+  "description": "Use Atul Gawande's critical checklists and Gary Klein's Pre-Mortem to catch blind spots when stakes are highest.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Error Prevention",
+  "slides": [
+    {
+      "id": "s_pp_ch6_l3_1",
+      "type": "text",
+      "title": "The Checklist Manifesto (Atul Gawande)",
+      "content": "In *The Checklist Manifesto*, surgeon **Atul Gawande** showed how a simple 19-item World Health Organization surgical safety checklist cut major surgical complications by **over 30%** across hospitals worldwide—not because surgeons didn't know medicine, but because **human memory is fallible under stress and distraction**.\n\n**What Makes a Checklist Work?**\n- **Short (5–9 killer items)** at a clear **pause point**.\n- Either **Do-Confirm** (work normally, then pause to verify items) or **Read-Do** (for rare emergencies).\n- **Includes a Team Voice Check:** Confirming everyone knows each other's names and has permission to speak up!"
+    },
+    {
+      "id": "s_pp_ch6_l3_2",
+      "type": "text",
+      "title": "Gary Klein's Pre-Mortem & Tunnel Vision",
+      "content": "When a group falls in love with a plan, **over-optimism and groupthink** hide obvious risks. **Gary Klein's Pre-Mortem** flips the script *before* launch:\n- Tell the team: *\"Imagine it's 6 months from now and this launch failed completely. Take 5 minutes to write down every reason why.\"*\n- **Prospective hindsight** legitimizes dissent and uncovers blind spots early.\n\nMeanwhile, during live crises, fight **tunnel vision** by pausing for a **10-second \"zoom-out\"**: *\"What else could explain these symptoms?\"*"
+    },
+    {
+      "id": "s_pp_ch6_l3_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Apply critical checklists and Pre-Mortems.",
+      "quizData": {
+        "id": "q_pp_ch6_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why did Atul Gawande's short surgical safety checklists reduce complications even among veteran, world-class surgical teams?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "They offload fallible routine memory under stress and establish explicit team communication before critical steps",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Because veteran surgeons never learned anatomy",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Because checklists were 150 pages long",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Because checklists replaced anesthesia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Even top experts skip routine steps under distraction or fatigue; short pause-point checklists protect memory and team alignment."
+      }
+    },
+    {
+      "id": "s_pp_ch6_l3_4",
+      "type": "tip",
+      "title": "Run a 10-Second 'Zoom-Out' in Crises",
+      "content": "When a software bug or clinical alarm refuses to budge after 5 minutes of trying your first fix, **step back 10 seconds** and ask: *\"Am I locked in tunnel vision? What assumption haven't I questioned?\"*"
+    }
+  ]
+}

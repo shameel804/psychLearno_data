@@ -1,0 +1,64 @@
+{
+  "id": "l3",
+  "chapterId": "ch_2",
+  "title": "The SCN Master Clock, Melatonin & Light Zeitgebers",
+  "description": "Trace how ipRGCs, the suprachiasmatic nucleus (SCN), and dim-light melatonin onset (DLMO) synchronize the body.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Circadian Biology",
+  "slides": [
+    {
+      "id": "s_ps_ch2_l3_1",
+      "type": "text",
+      "title": "The Master Pacemaker & Zeitgebers ('Time-Givers')",
+      "content": "Deep inside the hypothalamus sits a 20,000-neuron cluster called the **suprachiasmatic nucleus (SCN)**. Left in constant cave darkness (*free-running*), human SCN clocks drift slightly longer than 24 hours—averaging **~24.2 hours**! So every single day, the SCN must be reset by external **zeitgebers** (\"time-givers\"):\n- **#1 Zeitgeber: Light!** Blue-cyan ~480 nm light hits **melanopsin ipRGCs** in the retina and resets the SCN.\n- **Supporting Zeitgebers:** Meal timing, physical exercise, and social schedules."
+    },
+    {
+      "id": "s_ps_ch2_l3_2",
+      "type": "text",
+      "title": "Melatonin: The 'Opening Bell', Not a Knockout Pill",
+      "content": "As evening darkness falls, the SCN signals the **pineal gland** to release **melatonin** (**Dim-Light Melatonin Onset, DLMO**, typically ~2 hours before habitual sleep). Think of melatonin as the **starting-gate official**, not the race car—it signals *\"nighttime has begun\"* rather than knocking you out directly.\n\nMeanwhile, **core body temperature** drops ~1 degree Celsius overnight, hitting its lowest point (**CBTmin**) roughly **2 hours before natural wake-up**."
+    },
+    {
+      "id": "s_ps_ch2_l3_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Understand the SCN, zeitgebers, and melatonin's true role.",
+      "quizData": {
+        "id": "q_ps_ch2_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "What is melatonin's primary physiological role in human sleep regulation?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It signals biological night onset to the brain and body ('opening gate' timing cue), rather than acting as a strong direct anesthetic/knockout drug",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It forces N3 slow-wave sleep at any hour regardless of Process S",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It peaks at noon in bright sunlight",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It is produced by the stomach after dinner",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Melatonin encodes darkness timing (chronobiotic signal) rather than generating sleep pressure itself."
+      }
+    },
+    {
+      "id": "s_ps_ch2_l3_4",
+      "type": "tip",
+      "title": "Get 10–20 Minutes of Outdoor Morning Light",
+      "content": "Even an **overcast morning sky (10,000+ lux)** is 20x brighter than typical indoor office bulbs (~300–500 lux)—anchoring your SCN clock cleanly every morning."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "l2",
+  "chapterId": "ch_3",
+  "title": "Charm Pricing (.99), Left-Digit Bias & Visual Price Framing",
+  "description": "Apply Thomas & Morwitz's left-digit effect, round vs. precise numbers, and visual cues like currency-symbol removal.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Numeric Framing",
+  "slides": [
+    {
+      "id": "s_cp_ch3_l2_1",
+      "type": "text",
+      "title": "Why $4.99 Feels So Much Cheaper Than $5.00",
+      "content": "Manoj Thomas and Vicki Morwitz demonstrated the Left-Digit Effect: because we read numbers left-to-right, our brains anchor disproportionately on the leftmost digit before finishing the cents.\n\nMoving from $5.00 to $4.99 drops the leftmost digit from 5 to 4—creating a large perceived gap—whereas moving from $4.99 to $4.98 barely registers! However, .99 endings also signal 'discount/bargain.'"
+    },
+    {
+      "id": "s_cp_ch3_l2_2",
+      "type": "text",
+      "title": "Round vs. Precise Numbers & Menu Psychology",
+      "content": "When should a brand NOT use .99?\n- Round Prices ($100, $40): Wadhwa and Zhang showed round numbers feel fluency-friendly and 'right' for emotional, hedonic, and luxury purchases (fine dining, jewelry, art).\n- Precise Odd Numbers ($347,250 vs. $350,000): In B2B or real estate, precise numbers signal careful calculation and leave less room for haggling.\n- Visual Framing: Small font sizes, placing discounts to the right of original prices, and removing dollar signs ('24' vs. '$24.00' on upscale restaurant menus—Yang et al.) reduce payment salience."
+    },
+    {
+      "id": "s_cp_ch3_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Numeric & Visual Framing",
+      "content": "Choose the right price format for the brand context.",
+      "quizData": {
+        "id": "q_cp_ch3_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why do upscale fine-dining restaurants often print '38' instead of '$38.99' on their dinner menus?",
+        "options": [
+          { "id": "opt1", "text": "Removing currency symbols reduces pain-of-paying salience, and round whole numbers fit hedonic, prestige positioning better than bargain .99 endings", "isCorrect": true },
+          { "id": "opt2", "text": "Diners cannot read decimal points in dim lighting", "isCorrect": false },
+          { "id": "opt3", "text": "Round numbers trigger left-digit bargain hunting", "isCorrect": false },
+          { "id": "opt4", "text": "Currency signs increase experienced taste pleasure", "isCorrect": false }
+        ],
+        "explanation": "Round prices signal quality and emotional ease, while omitting '$' softens payment pain."
+      }
+    },
+    {
+      "id": "s_cp_ch3_l2_4",
+      "type": "tip",
+      "title": "Match Price Ending to Brand Story",
+      "content": "Use .99/.95 for value-focused, utilitarian, or promotional offers; use clean round numbers for premium, experiential, and trust-driven brands."
+    }
+  ]
+}

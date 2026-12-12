@@ -1,0 +1,64 @@
+{
+  "id": "l1",
+  "chapterId": "ch_4",
+  "title": "The Von Restorff Contrast Effect: Debunking the 'Magic CTA Color'",
+  "description": "Understand why visual isolation and figure-ground contrast—not a universally magic red or green button—drive clicks and attention.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Attention & Conversion",
+  "slides": [
+    {
+      "id": "s_pc_ch4_l1_1",
+      "type": "text",
+      "title": "The Myth of the 'Universal Best Button Color'",
+      "content": "Marketing blogs love sweeping headlines like \"Red buttons beat green buttons by 21%!\" In reality, when you examine those A/B tests, the winning button almost always had **stronger contrast against its surrounding page**.\n\nIn 1933, psychologist **Hedwig von Restorff** discovered the **isolation effect**: an item that stands out visually from a homogeneous background captures attention and is remembered far better than surrounding items. In digital UX, **visual salience comes from contrast with neighbors, not from a magic hue.**"
+    },
+    {
+      "id": "s_pc_ch4_l1_2",
+      "type": "text",
+      "title": "How to Engineer Isolation with the 60-30-10 Rule",
+      "content": "If a page is mostly **blue and white**, a **coral-orange** or **emerald-green** button pops immediately. If the page is already covered in **orange** banners, an orange button disappears! To preserve the Von Restorff effect:\n\n- **60% Dominant Neutral Surface:** Clean white, off-white, or dark-mode charcoal keeps visual clutter low.\n- **30% Secondary Brand Tone:** Headers, cards, and navigation establish brand identity.\n- **10% Isolated Accent Color:** Reserve your sharpest accent hue **strictly for primary calls to action (CTAs)**. Every decorative badge or secondary button that borrows that same accent dilutes attention."
+    },
+    {
+      "id": "s_pc_ch4_l1_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Diagnose why a button color change succeeded or failed.",
+      "quizData": {
+        "id": "q_pc_ch4_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "A charity website with a calm forest-green theme switches its 'Donate' button from forest green to bright orange, and donations rise 18 percent. Which mechanism best explains this?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The Von Restorff isolation effect: orange created high visual contrast against the green background, making the button easy to spot",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Orange wavelengths mechanically force mouse cursors toward the button",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Orange always beats green on every website in the world, even on orange backgrounds",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Forest green buttons are blocked by ad blockers",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Changing from green-on-green to orange-on-green isolated the CTA visually via figure-ground contrast (the Von Restorff effect)—not because orange is universally magical."
+      }
+    },
+    {
+      "id": "s_pc_ch4_l1_4",
+      "type": "tip",
+      "title": "The Squint Test for Visual Hierarchy",
+      "content": "Step back from your screen and **squint** until text blurs. Does your primary CTA still jump out as the clearest focal point? If five other banners, icons, and badges compete at equal brightness and saturation, your interface lacks isolation."
+    }
+  ]
+}

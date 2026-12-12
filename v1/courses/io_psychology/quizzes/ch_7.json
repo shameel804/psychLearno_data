@@ -1,0 +1,288 @@
+{
+  "id": "quiz_ch_7",
+  "chapterId": "ch_7",
+  "title": "Chapter 7 Quiz: Team Dynamics, Communication & Decision-Making",
+  "description": "Test your mastery of Tuckman's stages, shared mental models, psychological safety, groupthink, social loafing, and hybrid collaboration.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch7_q1",
+      "type": "multiple_choice",
+      "question": "What are the five stages in Bruce Tuckman's model of team development?",
+      "options": [
+        { "id": "opt1", "text": "Forming, Storming, Norming, Performing, Adjourning", "isCorrect": true },
+        { "id": "opt2", "text": "Hiring, Training, Rating, Paying, Retiring", "isCorrect": false },
+        { "id": "opt3", "text": "Variety, Identity, Significance, Autonomy, Feedback", "isCorrect": false },
+        { "id": "opt4", "text": "Compliance, Clarification, Culture, Connection, Closure", "isCorrect": false }
+      ],
+      "explanation": "Tuckman's sequence captures how teams orient (Forming), clash and clarify (Storming), align (Norming), execute (Performing), and wrap up (Adjourning).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q2",
+      "type": "multiple_choice",
+      "question": "Why should a team leader NOT panic when a new team enters the 'Storming' stage?",
+      "options": [
+        { "id": "opt1", "text": "Early friction over roles and working styles is normal; addressing it constructively moves the team into Norming", "isCorrect": true },
+        { "id": "opt2", "text": "Because Storming means the project is guaranteed to fail", "isCorrect": false },
+        { "id": "opt3", "text": "Because teams never need clear roles", "isCorrect": false },
+        { "id": "opt4", "text": "Because Storming only happens in Performing teams", "isCorrect": false }
+      ],
+      "explanation": "Surfacing and resolving early expectation differences is a healthy bridge toward shared norms and trust.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q3",
+      "type": "multiple_choice",
+      "question": "What is a 'Transactive Memory System' in a team?",
+      "options": [
+        { "id": "opt1", "text": "Shared awareness of 'who knows what' on the team so expertise is retrieved rapidly", "isCorrect": true },
+        { "id": "opt2", "text": "Forcing every member to memorize every database password", "isCorrect": false },
+        { "id": "opt3", "text": "Forgetting mistakes during post-mortems", "isCorrect": false },
+        { "id": "opt4", "text": "A software backup server", "isCorrect": false }
+      ],
+      "explanation": "Transactive memory lets teams coordinate specialized knowledge efficiently without everyone duplicating the same expertise.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q4",
+      "type": "multiple_choice",
+      "question": "How did Amy Edmondson define 'Psychological Safety'?",
+      "options": [
+        { "id": "opt1", "text": "A shared belief that the team is safe for interpersonal risk-taking—speaking up, asking questions, or admitting errors without humiliation", "isCorrect": true },
+        { "id": "opt2", "text": "Having zero performance standards or deadlines", "isCorrect": false },
+        { "id": "opt3", "text": "Agreeing with the boss in every meeting", "isCorrect": false },
+        { "id": "opt4", "text": "Working alone without teammates", "isCorrect": false }
+      ],
+      "explanation": "Psychological safety removes fear of ridicule or punishment when taking learning risks.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q5",
+      "type": "multiple_choice",
+      "question": "What did Google's Project Aristotle find was the single strongest predictor of high-performing teams?",
+      "options": [
+        { "id": "opt1", "text": "Psychological safety", "isCorrect": true },
+        { "id": "opt2", "text": "Having only Ivy League graduates", "isCorrect": false },
+        { "id": "opt3", "text": "Putting all extraverts on one team", "isCorrect": false },
+        { "id": "opt4", "text": "Holding 4 hours of status meetings daily", "isCorrect": false }
+      ],
+      "explanation": "Across 180+ Google teams, psychological safety—how teammates treated one another and shared airtime—outperformed individual credentials.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q6",
+      "type": "multiple_choice",
+      "question": "In Edmondson's 2x2 matrix, what happens when a team has High Accountability (high standards) but Low Psychological Safety?",
+      "options": [
+        { "id": "opt1", "text": "The Anxiety Zone—people hide mistakes, avoid risks, and burn out", "isCorrect": true },
+        { "id": "opt2", "text": "The Learning Zone", "isCorrect": false },
+        { "id": "opt3", "text": "The Comfort Zone", "isCorrect": false },
+        { "id": "opt4", "text": "Maximum innovation", "isCorrect": false }
+      ],
+      "explanation": "High pressure without safety breeds silence and cover-ups rather than learning.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q7",
+      "type": "multiple_choice",
+      "question": "What characterizes the 'Learning Zone' in Edmondson's framework?",
+      "options": [
+        { "id": "opt1", "text": "High Psychological Safety paired with High Accountability and high standards", "isCorrect": true },
+        { "id": "opt2", "text": "High Safety with zero accountability", "isCorrect": false },
+        { "id": "opt3", "text": "Low Safety with zero accountability", "isCorrect": false },
+        { "id": "opt4", "text": "Blaming individuals publicly during post-mortems", "isCorrect": false }
+      ],
+      "explanation": "Both high safety and high standards are needed for candid debate, fast error recovery, and peak performance.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q8",
+      "type": "multiple_choice",
+      "question": "Which question drives a 'Blameless Post-Mortem' after an outage or mistake?",
+      "options": [
+        { "id": "opt1", "text": "\"What in our system, tools, or handoffs allowed this error to happen, and how do we harden it?\"", "isCorrect": true },
+        { "id": "opt2", "text": "\"Who should we publicly scold so nobody forgets?\"", "isCorrect": false },
+        { "id": "opt3", "text": "\"How can we hide this from leadership?\"", "isCorrect": false },
+        { "id": "opt4", "text": "\"Why bother reviewing failures at all?\"", "isCorrect": false }
+      ],
+      "explanation": "Blameless post-mortems focus on systemic root causes so engineers and clinicians report near-misses honestly.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q9",
+      "type": "multiple_choice",
+      "question": "What is Irving Janis's 'Groupthink'?",
+      "options": [
+        { "id": "opt1", "text": "When a cohesive group's desire for harmony overrides realistic evaluation of alternatives and suppresses dissent", "isCorrect": true },
+        { "id": "opt2", "text": "When a team uses silent brainwriting before discussing", "isCorrect": false },
+        { "id": "opt3", "text": "When every member knows who holds which expertise", "isCorrect": false },
+        { "id": "opt4", "text": "When teams work asynchronously across time zones", "isCorrect": false }
+      ],
+      "explanation": "Groupthink creates an illusion of unanimity and invulnerability, leading to avoidable strategic blunders.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q10",
+      "type": "multiple_choice",
+      "question": "How does Gary Klein's 'Pre-Mortem' technique prevent Groupthink?",
+      "options": [
+        { "id": "opt1", "text": "Before finalizing a plan, everyone imagines it failed a year later and writes down why—making critique safe and expected", "isCorrect": true },
+        { "id": "opt2", "text": "The leader announces their favorite option first and asks for a show of hands", "isCorrect": false },
+        { "id": "opt3", "text": "The team skips risk analysis to move faster", "isCorrect": false },
+        { "id": "opt4", "text": "Only the most senior executive is allowed to speak", "isCorrect": false }
+      ],
+      "explanation": "A pre-mortem reframes skepticism as a team contribution rather than disloyalty.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q11",
+      "type": "multiple_choice",
+      "question": "Why should senior leaders speak LAST during critical decision meetings?",
+      "options": [
+        { "id": "opt1", "text": "To avoid anchoring the room and silencing candid ideas from junior or quieter teammates", "isCorrect": true },
+        { "id": "opt2", "text": "Because leaders shouldn't prepare for meetings", "isCorrect": false },
+        { "id": "opt3", "text": "To increase social loafing", "isCorrect": false },
+        { "id": "opt4", "text": "To encourage relationship conflict", "isCorrect": false }
+      ],
+      "explanation": "When the boss opens with 'Here's what I think,' conformity pressure suppresses independent information.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q12",
+      "type": "multiple_choice",
+      "question": "Why does 'silent brainwriting' (writing ideas individually before group discussion) outperform traditional verbal brainstorming?",
+      "options": [
+        { "id": "opt1", "text": "It eliminates production blocking (waiting to talk) and reduces fear of instant judgment, yielding more unique ideas", "isCorrect": true },
+        { "id": "opt2", "text": "Because talking out loud is forbidden in I/O psychology", "isCorrect": false },
+        { "id": "opt3", "text": "Because it forces everyone to agree on the first idea", "isCorrect": false },
+        { "id": "opt4", "text": "Because it doubles meeting length", "isCorrect": false }
+      ],
+      "explanation": "Brainwriting lets all minds generate simultaneously before group convergence begins.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q13",
+      "type": "multiple_choice",
+      "question": "What is 'Social Loafing' and what causes it?",
+      "options": [
+        { "id": "opt1", "text": "Exerting less effort in a group than when working alone, caused by diffused responsibility and unidentifiable individual output", "isCorrect": true },
+        { "id": "opt2", "text": "Working harder when teammates cheer you on", "isCorrect": false },
+        { "id": "opt3", "text": "Taking a scheduled lunch break", "isCorrect": false },
+        { "id": "opt4", "text": "Debating product strategy respectfully", "isCorrect": false }
+      ],
+      "explanation": "When individual contributions disappear into a group score, motivation drops—fixed by clear ownership and compact teams.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q14",
+      "type": "multiple_choice",
+      "question": "How does 'Task Conflict' differ from 'Relationship Conflict'?",
+      "options": [
+        { "id": "opt1", "text": "Task conflict debates ideas, data, and methods (often boosting innovation); relationship conflict involves personal animosity (harming performance)", "isCorrect": true },
+        { "id": "opt2", "text": "Relationship conflict improves team trust", "isCorrect": false },
+        { "id": "opt3", "text": "Task conflict is always illegal", "isCorrect": false },
+        { "id": "opt4", "text": "They are identical", "isCorrect": false }
+      ],
+      "explanation": "Psychologically safe teams welcome vigorous task conflict while keeping personal respect intact.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q15",
+      "type": "multiple_choice",
+      "question": "What is 'Proximity Bias' in hybrid workplaces?",
+      "options": [
+        { "id": "opt1", "text": "Unconsciously favoring physically present in-office employees over equally productive remote teammates for praise and promotions", "isCorrect": true },
+        { "id": "opt2", "text": "Evaluating employees strictly on BARS outcomes", "isCorrect": false },
+        { "id": "opt3", "text": "Sitting too close to a computer monitor", "isCorrect": false },
+        { "id": "opt4", "text": "Using async documentation for status updates", "isCorrect": false }
+      ],
+      "explanation": "Visibility in the office shouldn't substitute for actual results; structured metrics and equitable remote norms counter proximity bias.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q16",
+      "type": "multiple_choice",
+      "question": "Which practice best prevents remote teammates from becoming second-class citizens during hybrid meetings?",
+      "options": [
+        { "id": "opt1", "text": "Use 'One Remote, All Remote' (or call on remote participants first) and capture decisions in shared written notes", "isCorrect": true },
+        { "id": "opt2", "text": "Make major decisions in unrecorded hallway chats after the video call ends", "isCorrect": false },
+        { "id": "opt3", "text": "Mute remote participants for the entire meeting", "isCorrect": false },
+        { "id": "opt4", "text": "Never use shared documents", "isCorrect": false }
+      ],
+      "explanation": "Equalizing audio/visual footing and documenting decisions ensures everyone has the same voice and context.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q17",
+      "type": "true_false",
+      "question": "True or False: Replacing routine status-update meetings with asynchronous written updates frees synchronous time for high-value debate, problem-solving, and connection.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Async-first updates cut Zoom fatigue while preserving live time for complex collaboration.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q18",
+      "type": "multiple_choice",
+      "question": "In fast-forming virtual project teams, what builds 'Swift Trust' early on?",
+      "options": [
+        { "id": "opt1", "text": "Clear roles, reliable early communication, and following through on small initial commitments", "isCorrect": true },
+        { "id": "opt2", "text": "Waiting 6 months before clarifying who owns what", "isCorrect": false },
+        { "id": "opt3", "text": "Ignoring messages for days without explanation", "isCorrect": false },
+        { "id": "opt4", "text": "Mandatory 4-hour icebreakers every Monday", "isCorrect": false }
+      ],
+      "explanation": "Predictable, dependable action early in a project rapidly establishes trust across distance.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q19",
+      "type": "multiple_choice",
+      "question": "A 12-person group is assigned one shared grade with no individual deliverables, and half the group coasts. Which two fixes directly solve this?",
+      "options": [
+        { "id": "opt1", "text": "Split into smaller 4–5 person teams and assign clear individual ownership for sub-deliverables", "isCorrect": true },
+        { "id": "opt2", "text": "Expand the team to 25 people", "isCorrect": false },
+        { "id": "opt3", "text": "Remove all deadlines", "isCorrect": false },
+        { "id": "opt4", "text": "Hide everyone's names from the final report", "isCorrect": false }
+      ],
+      "explanation": "Smaller team size and identifiable individual contributions directly eliminate social loafing.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q20",
+      "type": "multiple_choice",
+      "question": "Which combination defines a high-performing modern team?",
+      "options": [
+        { "id": "opt1", "text": "Shared mental model + Psychological safety with high accountability + Pre-mortems/task debate + Fair hybrid norms", "isCorrect": true },
+        { "id": "opt2", "text": "Unanimous quick agreement + Proximity bias + Blame-focused post-mortems", "isCorrect": false },
+        { "id": "opt3", "text": "Giant 20-person groups + Zero individual ownership + Endless status calls", "isCorrect": false },
+        { "id": "opt4", "text": "Silent compliance + Personal relationship conflict", "isCorrect": false }
+      ],
+      "explanation": "High-performing teams pair clear shared goals and accountability with psychological safety, structured dissent, and equitable communication.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

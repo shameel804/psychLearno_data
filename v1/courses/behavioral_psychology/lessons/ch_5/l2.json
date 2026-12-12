@@ -1,0 +1,53 @@
+{
+  "id": "l2",
+  "chapterId": "ch_5",
+  "title": "Behavioral Chaining: Forward vs. Backward Chaining",
+  "description": "Break multi-step routines into task-analyzed links and see why backward chaining motivates beginners.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Chaining",
+  "slides": [
+    {
+      "id": "s_bp_ch5_l2_1",
+      "type": "text",
+      "title": "Linking Steps Together 🔗",
+      "content": "# Task Analysis & Behavioral Chaining\n\nA **behavior chain** is a sequence of individual steps linked together (like washing hands, tying shoes, or making coffee). First you do a **Task Analysis** (listing each step in order), then choose a chaining method:\n\n* **Forward Chaining**: Teach Step 1 first (the trainer helps with Steps 2–5), then Steps 1–2, moving forward.\n* **Backward Chaining**: The trainer completes Steps 1–4, and the learner completes the **final step (Step 5)** first—immediately experiencing the natural completion and reward! Next, the learner does Steps 4–5, working backward to Step 1."
+    },
+    {
+      "id": "s_bp_ch5_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Backward Chaining 🔗",
+      "content": "",
+      "quizData": {
+        "id": "q_bp_ch5_l2_1",
+        "type": "multiple_choice",
+        "question": "Why is 'backward chaining' especially motivating when teaching a child to tie shoelaces or make a sandwich?",
+        "options": [
+          { "id": "opt1", "text": "The learner completes the final step on day one and immediately experiences the natural reward of finishing the task", "isCorrect": true },
+          { "id": "opt2", "text": "It teaches the learner to walk backward", "isCorrect": false },
+          { "id": "opt3", "text": "It skips the task analysis completely", "isCorrect": false },
+          { "id": "opt4", "text": "It uses punishment on every step", "isCorrect": false }
+        ],
+        "explanation": "Finishing the final step delivers instant natural reinforcement right at the end of the chain.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_bp_ch5_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Task Analysis 📋",
+      "content": "",
+      "quizData": {
+        "id": "q_bp_ch5_l2_2",
+        "type": "true_false",
+        "question": "In a behavior chain, completing one step creates the cue (SD) that triggers the next step in the sequence.",
+        "options": [
+          { "id": "opt1", "text": "True", "isCorrect": true },
+          { "id": "opt2", "text": "False", "isCorrect": false }
+        ],
+        "explanation": "True. Each completed link acts as both a conditioned reinforcer for the previous step and a discriminative cue for the next.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

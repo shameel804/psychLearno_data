@@ -1,0 +1,48 @@
+{
+  "id": "l2",
+  "chapterId": "ch_1",
+  "title": "Cognitive Architecture: Working Memory & Cognitive Load Theory",
+  "description": "Understand Baddeley's working memory model, schema construction, and Sweller's intrinsic, extraneous, and germane cognitive load.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Cognitive Science of Learning",
+  "slides": [
+    {
+      "id": "s_ep_ch1_l2_1",
+      "type": "text",
+      "title": "The Bottleneck of Working Memory",
+      "content": "Human cognitive architecture has two sharply contrasting memory systems:\n- Working Memory: Our conscious mental workspace. As George Miller and Nelson Cowan showed, it holds only about 4 chunks of novel information at once and loses them within seconds without rehearsal. Alan Baddeley modeled it with a Central Executive, Phonological Loop (verbal), Visuospatial Sketchpad (visual/spatial), and Episodic Buffer.\n- Long-Term Memory: Virtually unlimited storage organized into interconnected knowledge networks called schemas.\n\nLearning happens when new information is processed in working memory and integrated into durable schemas in long-term memory."
+    },
+    {
+      "id": "s_ep_ch1_l2_2",
+      "type": "text",
+      "title": "Sweller's Three Types of Cognitive Load",
+      "content": "John Sweller's Cognitive Load Theory (CLT) divides the mental effort on working memory into three components:\n1. Intrinsic Load: The inherent complexity of the material based on how many elements must be understood simultaneously (element interactivity). Managed by breaking topics into sequenced steps.\n2. Extraneous Load: Wasted mental effort caused by poor instructional design—like split attention between text and a distant diagram, decorative 'seductive details,' or confusing directions.\n3. Germane Load (Processing): Productive mental effort devoted to organizing information and building schemas.\n\nBecause total working memory capacity is fixed, reducing extraneous load frees capacity for germane schema building."
+    },
+    {
+      "id": "s_ep_ch1_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Cognitive Load Types",
+      "content": "Distinguish extraneous load from intrinsic and germane load.",
+      "quizData": {
+        "id": "q_ep_ch1_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "A physics worksheet puts a complex circuit diagram on page 1 and its explanatory labels on page 3, forcing students to flip back and forth. Which type of cognitive load does this layout increase?",
+        "options": [
+          { "id": "opt1", "text": "Extraneous cognitive load (via the split-attention effect)", "isCorrect": true },
+          { "id": "opt2", "text": "Germane cognitive load", "isCorrect": false },
+          { "id": "opt3", "text": "Long-term schema capacity", "isCorrect": false },
+          { "id": "opt4", "text": "Phonological loop speed", "isCorrect": false }
+        ],
+        "explanation": "Separating related text and diagrams forces working memory to hold one piece while searching for the other—classic extraneous load from split attention."
+      }
+    },
+    {
+      "id": "s_ep_ch1_l2_4",
+      "type": "tip",
+      "title": "Why Experts Think Differently Than Novices",
+      "content": "Experts do not necessarily have larger working memories than novices; instead, their long-term memory holds rich schemas that act as single 'chunks.' For a novice, solving a quadratic equation involves dozens of separate steps; for an expert, the entire pattern is one familiar chunk, leaving ample working memory for deeper problem-solving."
+    }
+  ]
+}

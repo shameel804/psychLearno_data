@@ -1,0 +1,97 @@
+{
+  "id": "sq_cross_cultural_psychology_1",
+  "title": "WEIRD Bias & Value-System Diagnostics",
+  "description": "Diagnose WEIRD sampling errors, etic vs. emic blind spots, and Hofstede/Schwartz value misinterpretations.",
+  "triggerChapterIndex": 1,
+  "xpReward": 120,
+  "estimatedMinutes": 8,
+  "metadata": {
+    "type": "scenario_analysis"
+  },
+  "questions": [
+    {
+      "id": "sq1_q1",
+      "type": "multiple_choice",
+      "question": "Henrich, Heine, and Norenzayan (2010) coined the acronym WEIRD to warn psychologists about over-relying on which participant pool?",
+      "options": [
+        { "id": "opt1", "text": "Western, Educated, Industrialized, Rich, and Democratic samples—often university undergraduates", "isCorrect": true },
+        { "id": "opt2", "text": "Worldwide, Elderly, Indigenous, Rural, and Diverse samples", "isCorrect": false },
+        { "id": "opt3", "text": "Clinical patients recruited exclusively from psychiatric hospitals", "isCorrect": false },
+        { "id": "opt4", "text": "Multilingual translators working at the United Nations", "isCorrect": false }
+      ],
+      "explanation": "WEIRD populations make up a small fraction of humanity yet account for the vast majority of classic psychology samples, frequently representing outliers rather than human averages.",
+      "xpReward": 20,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q2",
+      "type": "multiple_choice",
+      "question": "A researcher takes a US self-esteem questionnaire, translates it literally word-for-word, and administers it in rural Indonesia without checking if local concepts of self-worth differ. Which error is this?",
+      "options": [
+        { "id": "opt1", "text": "Imposed etic: assuming a construct and measure from one culture apply identically everywhere without emic validation", "isCorrect": true },
+        { "id": "opt2", "text": "Ecological fallacy in reverse", "isCorrect": false },
+        { "id": "opt3", "text": "Cultural frame switching", "isCorrect": false },
+        { "id": "opt4", "text": "Tight-norm hyper-adaptation", "isCorrect": false }
+      ],
+      "explanation": "An imposed etic treats a locally developed instrument as universal without testing conceptual and linguistic equivalence or local emic meanings.",
+      "xpReward": 20,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q3",
+      "type": "multiple_choice",
+      "question": "A manager reads that Country A scores higher than Country B on Hofstede's Individualism index and immediately assumes every employee born in Country A dislikes teamwork. What statistical error is the manager committing?",
+      "options": [
+        { "id": "opt1", "text": "The ecological fallacy: applying a country-level average score directly to predict an individual's personality", "isCorrect": true },
+        { "id": "opt2", "text": "Acquiescence response bias", "isCorrect": false },
+        { "id": "opt3", "text": "Back-translation drift", "isCorrect": false },
+        { "id": "opt4", "text": "Somatization bias", "isCorrect": false }
+      ],
+      "explanation": "Hofstede's dimensions describe aggregate national-level tendencies with wide within-country variation; stereotyping individuals from national averages is the ecological fallacy.",
+      "xpReward": 20,
+      "difficulty": 2
+    },
+    {
+      "id": "sq1_q4",
+      "type": "multiple_choice",
+      "question": "According to Thomas Talhelm's 'Rice Theory' of culture, why do historically rice-farming regions of southern China show more interdependent/holistic norms than wheat-farming northern regions?",
+      "options": [
+        { "id": "opt1", "text": "Paddy rice cultivation required shared irrigation networks and roughly twice the labor coordination of wheat farming", "isCorrect": true },
+        { "id": "opt2", "text": "Rice contains a nutrient that alters human DNA every generation", "isCorrect": false },
+        { "id": "opt3", "text": "Northern China banned all group work in 1950", "isCorrect": false },
+        { "id": "opt4", "text": "Wheat farmers live exclusively on islands", "isCorrect": false }
+      ],
+      "explanation": "Talhelm et al. (2014) showed that ecological subsistence demands—specifically cooperative irrigation and labor exchange in paddy rice—shaped lasting collectivist norms.",
+      "xpReward": 20,
+      "difficulty": 2
+    },
+    {
+      "id": "sq1_q5",
+      "type": "multiple_choice",
+      "question": "In Shalom Schwartz's circular model of basic human values, which value pair sits in direct motivational conflict on opposite sides of the circumplex?",
+      "options": [
+        { "id": "opt1", "text": "Self-Direction/Stimulation (Openness to Change) vs. Tradition/Conformity/Security (Conservation)", "isCorrect": true },
+        { "id": "opt2", "text": "Benevolence vs. Universalism", "isCorrect": false },
+        { "id": "opt3", "text": "Power vs. Achievement", "isCorrect": false },
+        { "id": "opt4", "text": "Hedonism vs. Stimulation", "isCorrect": false }
+      ],
+      "explanation": "Schwartz's circumplex places compatible values adjacent (e.g., Benevolence & Universalism) and conflicting motivations opposite (e.g., Openness to Change vs. Conservation).",
+      "xpReward": 20,
+      "difficulty": 2
+    },
+    {
+      "id": "sq1_q6",
+      "type": "multiple_choice",
+      "question": "Why does 'back-translation' alone (translating A to B, then B back to A) sometimes fail to guarantee a good cross-cultural survey?",
+      "options": [
+        { "id": "opt1", "text": "A skilled bilingual can reconstruct awkward, unnatural phrasing back into the original English even though local respondents find the translation stiff or confusing", "isCorrect": true },
+        { "id": "opt2", "text": "Back-translation erases all numbers from Likert scales", "isCorrect": false },
+        { "id": "opt3", "text": "Only computers can perform back-translation", "isCorrect": false },
+        { "id": "opt4", "text": "Back-translation works only for European languages", "isCorrect": false }
+      ],
+      "explanation": "That is why modern guidelines pair back-translation with committee review, decentering, and cognitive interviewing with everyday local speakers.",
+      "xpReward": 20,
+      "difficulty": 2
+    }
+  ]
+}

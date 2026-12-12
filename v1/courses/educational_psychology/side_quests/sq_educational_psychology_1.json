@@ -1,0 +1,97 @@
+{
+  "id": "sq_educational_psychology_1",
+  "title": "Cumulative Review: Cognition & Development",
+  "description": "Synthesize cognitive load, retrieval practice, VARK debunking, and Piagetian/Vygotskian development across Chapters 1–2.",
+  "triggerChapterIndex": 1,
+  "xpReward": 100,
+  "estimatedMinutes": 5,
+  "metadata": {
+    "type": "scenario_analysis"
+  },
+  "questions": [
+    {
+      "id": "sq1_q1",
+      "type": "multiple_choice",
+      "question": "In Sweller's Cognitive Load Theory, which type of load should instructional designers actively minimize?",
+      "options": [
+        { "id": "opt1", "text": "Extraneous load caused by confusing layouts or decorative clutter", "isCorrect": true },
+        { "id": "opt2", "text": "Germane processing dedicated to schema construction", "isCorrect": false },
+        { "id": "opt3", "text": "Long-term memory consolidation during sleep", "isCorrect": false },
+        { "id": "opt4", "text": "Intrinsic complexity inherent to the target concept", "isCorrect": false }
+      ],
+      "explanation": "Extraneous load wastes limited working memory on poor presentation rather than schema building.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q2",
+      "type": "multiple_choice",
+      "question": "What did Pashler et al.'s review conclude about matching instruction to a student's preferred VARK 'learning style'?",
+      "options": [
+        { "id": "opt1", "text": "There is no credible experimental evidence that meshing instruction to VARK styles improves learning", "isCorrect": true },
+        { "id": "opt2", "text": "Visual learners fail completely if given spoken explanations", "isCorrect": false },
+        { "id": "opt3", "text": "Kinesthetic matching doubles standardized math scores", "isCorrect": false },
+        { "id": "opt4", "text": "VARK styles are genetically fixed at birth", "isCorrect": false }
+      ],
+      "explanation": "The meshing hypothesis lacks empirical support; effective teaching matches modality to the content (e.g., dual coding) rather than student preference.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q3",
+      "type": "multiple_choice",
+      "question": "Why are retrieval practice and spaced repetition considered 'desirable difficulties'?",
+      "options": [
+        { "id": "opt1", "text": "They feel harder in the short term than rereading but produce stronger long-term retention and transfer", "isCorrect": true },
+        { "id": "opt2", "text": "They intentionally overload working memory until students quit", "isCorrect": false },
+        { "id": "opt3", "text": "They eliminate the need for prior knowledge", "isCorrect": false },
+        { "id": "opt4", "text": "They guarantee higher scores on immediate cramming tests only", "isCorrect": false }
+      ],
+      "explanation": "Robert Bjork showed that effortful retrieval and spacing slow apparent immediate fluency while strengthening durable memory traces.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq1_q4",
+      "type": "multiple_choice",
+      "question": "In Piaget's theory, what happens during 'accommodation'?",
+      "options": [
+        { "id": "opt1", "text": "An existing schema is modified or a new schema is created to fit novel information", "isCorrect": true },
+        { "id": "opt2", "text": "New information is forced unchanged into an old schema", "isCorrect": false },
+        { "id": "opt3", "text": "A teacher completes the task for the learner", "isCorrect": false },
+        { "id": "opt4", "text": "Working memory capacity expands permanently", "isCorrect": false }
+      ],
+      "explanation": "Accommodation restructures existing schemas when assimilation alone cannot resolve cognitive disequilibrium.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q5",
+      "type": "multiple_choice",
+      "question": "Which instructional practice best operationalizes Vygotsky's Zone of Proximal Development (ZPD)?",
+      "options": [
+        { "id": "opt1", "text": "Providing temporary scaffolding on tasks just beyond independent mastery and fading support as competence grows", "isCorrect": true },
+        { "id": "opt2", "text": "Assigning only tasks the student can already solve effortlessly alone", "isCorrect": false },
+        { "id": "opt3", "text": "Waiting passively for biological maturation before introducing challenging concepts", "isCorrect": false },
+        { "id": "opt4", "text": "Forbidding students from talking aloud while solving hard problems", "isCorrect": false }
+      ],
+      "explanation": "The ZPD is the gap between independent performance and assisted performance; scaffolding bridges that gap temporarily.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q6",
+      "type": "multiple_choice",
+      "question": "In Bronfenbrenner's bioecological model, a parent-teacher conference connecting home and school belongs to which system?",
+      "options": [
+        { "id": "opt1", "text": "Mesosystem", "isCorrect": true },
+        { "id": "opt2", "text": "Macrosystem", "isCorrect": false },
+        { "id": "opt3", "text": "Chronosystem", "isCorrect": false },
+        { "id": "opt4", "text": "Exosystem", "isCorrect": false }
+      ],
+      "explanation": "The mesosystem consists of interactions between two or more microsystems, such as family and school.",
+      "xpReward": 15,
+      "difficulty": 2
+    }
+  ]
+}

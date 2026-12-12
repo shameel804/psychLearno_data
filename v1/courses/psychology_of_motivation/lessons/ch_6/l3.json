@@ -1,0 +1,117 @@
+{
+  "id": "l3",
+  "chapterId": "ch_6",
+  "title": "Loss Aversion, Framing & Prospect Theory",
+  "description": "Explore Kahneman and Tversky's Prospect Theory, why losses loom roughly twice as large as gains, and how commitment contracts harness loss aversion.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Behavioral Economics",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "Why Losing 100 Hurts More Than Winning 100 Feels Good 📉",
+      "content": "# Kahneman & Tversky's Prospect Theory\n\nClassical economics assumed humans evaluate outcomes objectively by final wealth. In 1979, psychologists **Daniel Kahneman and Amos Tversky** proved otherwise with **Prospect Theory**.\n\nTheir central discovery is **loss aversion**: psychologically, **losses loom roughly twice as large as equivalent gains**.\n\n### Everyday Analogy: The Found vs. Lost Bill\n* If you find a **20-dollar bill** on the sidewalk, you feel a nice little boost of happiness.\n* If you reach into your pocket and realize you **lost a 20-dollar bill**, the sting of frustration feels roughly **twice as intense** as the joy of finding it!\n\nBecause our brains evaluate everything relative to a **reference point** (what we currently have), giving something up feels far more painful than never gaining it in the first place."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "quiz",
+      "title": "Quick Check: Loss Aversion in Action 🎯",
+      "content": "",
+      "quizData": {
+        "id": "q_ch6_l3_1",
+        "type": "multiple_choice",
+        "question": "A coffee shop offers two identical promotions: Option A gives a '50-cent discount for bringing a reusable cup,' while Option B charges a '50-cent surcharge for disposable cups.' Option B changes customer behavior far more strongly. Why?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Customers are bad at basic subtraction",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Loss aversion makes avoiding a 50-cent loss feel roughly twice as motivating as gaining a 50-cent discount",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Option B uses a variable ratio schedule",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Option A creates learned helplessness",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Even though both options create the exact same 50-cent price difference, framing it as a surcharge triggers loss aversion, which motivates action much more strongly than a framed gain.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_3",
+      "type": "text",
+      "title": "Framing Effects & Risk-Taking 🔄",
+      "content": "## Same Math, Opposite Choices\n\nProspect Theory also revealed the **framing effect**: the exact same objective choice leads to opposite decisions depending on whether it's framed as a **gain** or a **loss**.\n\n| Scenario Framing | Typical Human Choice | Why It Happens |\n| :--- | :--- | :--- |\n| **Gain Frame** (*\"Save 200 lives for sure\"* vs. *\"1/3 chance to save 600\"*) | **Risk-averse**: People lock in the sure gain | We hate risking a guaranteed win |\n| **Loss Frame** (*\"400 people die for sure\"* vs. *\"2/3 chance 600 die\"*) | **Risk-seeking**: People gamble to avoid a sure loss | A guaranteed loss hurts so much we'll roll the dice |\n\n### The Endowment Effect\nOnce you own something—a mug, a concert ticket, or a streak—your **reference point** shifts. Giving it up now counts as a **loss**, which is why people demand far more money to *sell* an item they own than they would pay to *buy* the exact same item."
+    },
+    {
+      "id": "s_l3_4",
+      "type": "text",
+      "title": "Harnessing Loss Aversion: Commitment Contracts 🤝",
+      "content": "## Turning Bias Into a Superpower\n\nIf losses motivate us twice as strongly as gains, we can use **commitment contracts** (sometimes called **deposit contracts**) to defeat procrastination and follow through on tough goals.\n\n### How a Commitment Contract Works\nYou voluntarily put something valuable at stake *now*—money, a chore, or social reputation—that you **lose** if you fail to hit your goal:\n* **Monetary Stakes**: Deposit 50 dollars with a trusted friend or platform like StickK; if you skip your 3 weekly workouts, the money goes to a cause or charity you *dislike* (an \"anti-charity\").\n* **Clawback Bonuses**: In workplace studies, teachers who received a bonus *up front* and had to **return** it if student scores didn't improve outperformed teachers offered the exact same bonus as a *future gain*!"
+    },
+    {
+      "id": "s_l3_5",
+      "type": "quiz",
+      "title": "Check: Framing & Commitment Contracts 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_ch6_l3_2",
+        "type": "multiple_choice",
+        "question": "Why did teachers in a behavioral economics study show stronger performance gains under a 'clawback' bonus (paid upfront, returned if targets are missed) than under a traditional 'end-of-year' bonus of the exact same dollar amount?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The clawback bonus shifted their reference point, making failure feel like losing money they already owned",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The clawback bonus eliminated all external locus of control",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Traditional bonuses suffer from variable interval fatigue",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Clawback bonuses remove all stress from teaching",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Receiving the bonus upfront shifted the teachers' reference point. Having to give it back triggered loss aversion, which packs roughly twice the motivational punch of a future gain.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_6",
+      "type": "warning",
+      "title": "Beware the 'What-the-Hell Effect' ⚠️",
+      "content": "## When Loss Aversion Backfires\n\nLoss aversion can backfire if a goal feels **all-or-nothing**. Imagine breaking a 45-day app streak or eating one cookie on a strict diet:\n* Because you already \"lost\" your perfect streak, your brain feels the pain of loss and says, *\"Well, the day is ruined anyway—what the hell, I'll eat the whole box!\"*\n\n**Fix**: Build **flexible guardrails** (e.g., *\"Never miss twice\"* or 1–2 planned grace days per month) so one slip doesn't trigger total abandonment."
+    },
+    {
+      "id": "s_l3_7",
+      "type": "tip",
+      "title": "Use Reframing to Protect Motivation 💡",
+      "content": "## Flip the Frame Strategically\n\nNotice how framing changes your own energy:\n* **To prevent slipping**: Frame skipping a workout as *losing* your hard-earned momentum.\n* **To encourage bold action**: Frame a rejection not as *losing* status, but as *gaining* free diagnostic feedback you didn't have yesterday."
+    },
+    {
+      "id": "s_l3_8",
+      "type": "exercise",
+      "title": "Practice: Draft a Micro-Commitment Contract ✍️",
+      "content": "## Design a Safe, High-Follow-Through Stake\n\nPick one concrete action you want to complete this week (e.g., *\"Publish my portfolio draft by Friday at 5 PM\"*):\n\n1. **Exact Observable Rule**: Define what counts as done (yes/no, no gray area).\n2. **Referee**: Name one friend or colleague who will verify completion.\n3. **Meaningful Stake**: Choose a small, safe consequence if you miss (e.g., buying your friend lunch or donating 20 dollars to a rival sports team's fan club).\n\nNotice how putting a real stake on the calendar immediately shrinks procrastination!"
+    }
+  ]
+}

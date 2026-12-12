@@ -1,0 +1,53 @@
+{
+  "id": "l2",
+  "chapterId": "ch_8",
+  "title": "Choice Architecture, Defaults & Friction Nudges",
+  "description": "Use Thaler and Sunstein's nudge principles to make healthy habits the easiest default choice.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Nudges",
+  "slides": [
+    {
+      "id": "s_bp_ch8_l2_1",
+      "type": "text",
+      "title": "Designing Environments That Help You Win 🏗️",
+      "content": "# Choice Architecture & Nudges (Thaler & Sunstein)\n\nBehavioral economists **Richard Thaler** and **Cass Sunstein** showed that small changes in how options are arranged—**choice architecture**—dramatically shift behavior without banning anything:\n* **Defaults**: Organ donation and 401(k) retirement participation skyrocket when enrollment is **opt-out** instead of **opt-in**.\n* **Salience & Placement**: Putting fruit at eye level and chips on a high shelf increases fruit intake.\n* **Friction**: Adding 20 seconds of effort to bad habits (charging your phone across the room) and removing 20 seconds from good habits (pre-packed gym bag) turns desired behavior into the default."
+    },
+    {
+      "id": "s_bp_ch8_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Choice Architecture 🏗️",
+      "content": "",
+      "quizData": {
+        "id": "q_bp_ch8_l2_1",
+        "type": "multiple_choice",
+        "question": "When a company switches its retirement savings plan from 'opt-in' (fill out a form to join) to 'opt-out' (automatically enrolled unless you cancel), participation jumps from 40% to 90%. Which behavioral principle explains this?",
+        "options": [
+          { "id": "opt1", "text": "Default effect in choice architecture", "isCorrect": true },
+          { "id": "opt2", "text": "Positive punishment", "isCorrect": false },
+          { "id": "opt3", "text": "Instinctive drift", "isCorrect": false },
+          { "id": "opt4", "text": "Classical extinction", "isCorrect": false }
+        ],
+        "explanation": "Making the beneficial option the effortless default leverages status-quo inertia for good.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_bp_ch8_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Friction Design 🔧",
+      "content": "",
+      "quizData": {
+        "id": "q_bp_ch8_l2_2",
+        "type": "true_false",
+        "question": "Charging your phone in the kitchen overnight instead of beside your pillow reduces late-night scrolling by adding physical friction.",
+        "options": [
+          { "id": "opt1", "text": "True", "isCorrect": true },
+          { "id": "opt2", "text": "False", "isCorrect": false }
+        ],
+        "explanation": "True. Small friction barriers weaken impulsive antecedents far more reliably than willpower.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

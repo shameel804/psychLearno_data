@@ -1,0 +1,284 @@
+{
+  "id": "quiz_ch_2",
+  "chapterId": "ch_2",
+  "title": "Chapter 2 Quiz: The Two-Process Model: Circadian Clocks & Sleep Pressure",
+  "description": "Assess your understanding of Process S, Process C, adenosine, caffeine pharmacology, the SCN, melatonin, and chronotypes.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch2_q1",
+      "type": "multiple_choice",
+      "question": "Who formulated the Two-Process Model of sleep regulation?",
+      "options": [
+        {"id": "opt1", "text": "Alexander Borbély", "isCorrect": true},
+        {"id": "opt2", "text": "Nathaniel Kleitman", "isCorrect": false},
+        {"id": "opt3", "text": "William Dement", "isCorrect": false},
+        {"id": "opt4", "text": "Giulio Tononi", "isCorrect": false}
+      ],
+      "explanation": "Alexander Borbély proposed the Two-Process Model in 1982, describing how homeostatic sleep pressure (Process S) interacts with the circadian rhythm (Process C).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q2",
+      "type": "multiple_choice",
+      "question": "In the Two-Process Model, what does Process S represent?",
+      "options": [
+        {"id": "opt1", "text": "Homeostatic sleep pressure that builds during wakefulness and dissipates during sleep", "isCorrect": true},
+        {"id": "opt2", "text": "The 24-hour light-driven alertness signal from the brain's master clock", "isCorrect": false},
+        {"id": "opt3", "text": "Sympathetic nervous system arousal during REM sleep", "isCorrect": false},
+        {"id": "opt4", "text": "Seasonal changes in photoperiod length", "isCorrect": false}
+      ],
+      "explanation": "Process S (sleep homeostasis) tracks time awake: the longer you stay awake, the higher sleep pressure climbs, and sleep clears it.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q3",
+      "type": "multiple_choice",
+      "question": "Why does pulling an all-nighter often produce a paradoxical burst of alertness around 9:00 AM the next morning?",
+      "options": [
+        {"id": "opt1", "text": "Process C (the circadian alerting signal) rises sharply in the morning, temporarily masking high Process S", "isCorrect": true},
+        {"id": "opt2", "text": "Process S automatically resets to zero at sunrise even without sleep", "isCorrect": false},
+        {"id": "opt3", "text": "Melatonin reaches peak concentration at 9:00 AM", "isCorrect": false},
+        {"id": "opt4", "text": "Adenosine receptors permanently shut down after 24 hours awake", "isCorrect": false}
+      ],
+      "explanation": "Process C runs independently of sleep duration. Its morning rise temporarily offsets high homeostatic sleep pressure, creating a 'second wind' even though sleep debt remains.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q4",
+      "type": "multiple_choice",
+      "question": "Which brain chemical accumulates in the basal forebrain and cortex during wakefulness to drive homeostatic sleep pressure?",
+      "options": [
+        {"id": "opt1", "text": "Adenosine", "isCorrect": true},
+        {"id": "opt2", "text": "Orexin", "isCorrect": false},
+        {"id": "opt3", "text": "Norepinephrine", "isCorrect": false},
+        {"id": "opt4", "text": "Dopamine", "isCorrect": false}
+      ],
+      "explanation": "Adenosine is a byproduct of cellular ATP metabolism that accumulates across wakefulness, inhibits wake-promoting neurons, and signals sleep pressure.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q5",
+      "type": "multiple_choice",
+      "question": "How does caffeine reduce feelings of sleepiness?",
+      "options": [
+        {"id": "opt1", "text": "It acts as an antagonist that blocks adenosine receptors without destroying accumulated adenosine", "isCorrect": true},
+        {"id": "opt2", "text": "It chemically breaks down adenosine molecules in the bloodstream", "isCorrect": false},
+        {"id": "opt3", "text": "It permanently reduces the brain's ATP consumption", "isCorrect": false},
+        {"id": "opt4", "text": "It increases deep slow-wave sleep during the afternoon", "isCorrect": false}
+      ],
+      "explanation": "Caffeine occupies A1 and A2A adenosine receptors, preventing adenosine from binding. Adenosine continues building up, causing a 'caffeine crash' when caffeine wears off.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q6",
+      "type": "multiple_choice",
+      "question": "What is the typical biological half-life of caffeine in a healthy adult?",
+      "options": [
+        {"id": "opt1", "text": "About 5 to 6 hours", "isCorrect": true},
+        {"id": "opt2", "text": "About 30 to 45 minutes", "isCorrect": false},
+        {"id": "opt3", "text": "About 24 hours", "isCorrect": false},
+        {"id": "opt4", "text": "About 12 to 15 minutes", "isCorrect": false}
+      ],
+      "explanation": "With a 5–6 hour half-life, half of an afternoon 200 mg coffee at 3:00 PM is still circulating at 8:30–9:00 PM, reducing deep sleep even if you fall asleep.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q7",
+      "type": "true_false",
+      "question": "If you fall asleep easily after drinking evening espresso, your sleep architecture is completely unaffected by the caffeine.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": false},
+        {"id": "opt2", "text": "False", "isCorrect": true}
+      ],
+      "explanation": "False. Even when people fall asleep on time, evening caffeine measurably reduces slow-wave (N3) sleep depth and fragments sleep.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q8",
+      "type": "multiple_choice",
+      "question": "Which structure in the anterior hypothalamus serves as the body's master circadian pacemaker?",
+      "options": [
+        {"id": "opt1", "text": "Suprachiasmatic nucleus (SCN)", "isCorrect": true},
+        {"id": "opt2", "text": "Amygdala", "isCorrect": false},
+        {"id": "opt3", "text": "Hippocampus", "isCorrect": false},
+        {"id": "opt4", "text": "Cerebellar vermis", "isCorrect": false}
+      ],
+      "explanation": "The suprachiasmatic nucleus (SCN) contains roughly 20,000 pacemaker neurons that synchronize peripheral clocks across the body.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q9",
+      "type": "multiple_choice",
+      "question": "Which specialized retinal cells detect blue-wavelength light and signal directly to the SCN via the retinohypothalamic tract?",
+      "options": [
+        {"id": "opt1", "text": "Intrinsically photosensitive retinal ganglion cells (ipRGCs) containing melanopsin", "isCorrect": true},
+        {"id": "opt2", "text": "Foveal red cones", "isCorrect": false},
+        {"id": "opt3", "text": "Peripheral rods only", "isCorrect": false},
+        {"id": "opt4", "text": "Bipolar amacrine cells", "isCorrect": false}
+      ],
+      "explanation": "ipRGCs express the photopigment melanopsin, peaking around 480 nm (blue light), allowing circadian entrainment even in some blind individuals without conscious vision.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q10",
+      "type": "multiple_choice",
+      "question": "What is the primary physiological role of melatonin?",
+      "options": [
+        {"id": "opt1", "text": "It signals biological darkness and opens the sleep gate, rather than acting as a strong sedative", "isCorrect": true},
+        {"id": "opt2", "text": "It directly induces N3 slow-wave delta oscillations like an anesthetic", "isCorrect": false},
+        {"id": "opt3", "text": "It clears adenosine from the synaptic cleft", "isCorrect": false},
+        {"id": "opt4", "text": "It triggers REM muscle atonia in the brainstem", "isCorrect": false}
+      ],
+      "explanation": "Melatonin is the 'hormone of darkness' secreted by the pineal gland when the SCN detects dim light. It cues timing rather than forcing unconsciousness.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q11",
+      "type": "multiple_choice",
+      "question": "What does the German term 'zeitgeber' mean in circadian biology?",
+      "options": [
+        {"id": "opt1", "text": "An external environmental cue (like morning sunlight) that entrains the internal clock", "isCorrect": true},
+        {"id": "opt2", "text": "A genetic mutation that shortens total sleep need", "isCorrect": false},
+        {"id": "opt3", "text": "The buildup of sleep debt across a workweek", "isCorrect": false},
+        {"id": "opt4", "text": "A brief period of sleep inertia upon waking", "isCorrect": false}
+      ],
+      "explanation": "Zeitgeber literally means 'time giver.' Light is the strongest zeitgeber, supported by meal timing, exercise, and temperature.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q12",
+      "type": "multiple_choice",
+      "question": "In constant darkness without external zeitgebers, what is the average intrinsic period (tau) of the human circadian clock?",
+      "options": [
+        {"id": "opt1", "text": "Slightly longer than 24 hours (around 24.2 hours)", "isCorrect": true},
+        {"id": "opt2", "text": "Exactly 20.0 hours", "isCorrect": false},
+        {"id": "opt3", "text": "Exactly 22.5 hours", "isCorrect": false},
+        {"id": "opt4", "text": "Around 28.0 hours", "isCorrect": false}
+      ],
+      "explanation": "Classic bunker and forced-desynchrony studies show human intrinsic circadian period averages ~24.2 hours, requiring daily morning light to reset to 24.0 hours.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q13",
+      "type": "multiple_choice",
+      "question": "When is core body temperature typically at its lowest point (nadir) in a person with a normal daytime schedule?",
+      "options": [
+        {"id": "opt1", "text": "About 2 hours before habitual wake time (around 4:00–5:00 AM)", "isCorrect": true},
+        {"id": "opt2", "text": "Immediately after lunch (around 1:00 PM)", "isCorrect": false},
+        {"id": "opt3", "text": "Right at bedtime (around 10:30 PM)", "isCorrect": false},
+        {"id": "opt4", "text": "Mid-afternoon (around 4:00 PM)", "isCorrect": false}
+      ],
+      "explanation": "Core body temperature drops during the night to a nadir ~2 hours before waking, then rises sharply to promote morning alertness.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q14",
+      "type": "multiple_choice",
+      "question": "What does 'social jet lag' refer to?",
+      "options": [
+        {"id": "opt1", "text": "The mismatch between a person's biological chronotype and their workweek vs. weekend sleep schedule", "isCorrect": true},
+        {"id": "opt2", "text": "Fatigue caused specifically by flying across three or more time zones", "isCorrect": false},
+        {"id": "opt3", "text": "Anxiety triggered by using social media before bed", "isCorrect": false},
+        {"id": "opt4", "text": "Oversleeping after an intense workout", "isCorrect": false}
+      ],
+      "explanation": "Coined by Till Roenneberg, social jet lag measures the shift in midpoint of sleep between workdays and free days, common in evening chronotypes forced into early schedules.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q15",
+      "type": "true_false",
+      "question": "Morning light exposure right after waking shifts the circadian clock earlier (phase advance), whereas bright light late at night shifts it later (phase delay).",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": true},
+        {"id": "opt2", "text": "False", "isCorrect": false}
+      ],
+      "explanation": "True. According to the human phase-response curve to light, light after the temperature nadir advances the clock, while light before the nadir delays it.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q16",
+      "type": "multiple_choice",
+      "question": "Which term describes the brief late-afternoon/early-evening window (roughly 2–3 hours before habitual bedtime) when falling asleep is paradoxically difficult despite high sleep pressure?",
+      "options": [
+        {"id": "opt1", "text": "Wake maintenance zone (forbidden zone for sleep)", "isCorrect": true},
+        {"id": "opt2", "text": "Post-lunch dip", "isCorrect": false},
+        {"id": "opt3", "text": "Sleep inertia window", "isCorrect": false},
+        {"id": "opt4", "text": "Dim light melatonin onset", "isCorrect": false}
+      ],
+      "explanation": "The circadian alerting signal peaks in the early evening (the wake maintenance zone) to keep us awake until nighttime, then drops sharply once melatonin rises.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q17",
+      "type": "multiple_choice",
+      "question": "What happens to the homeostatic sleep drive (Process S) during a 90-minute afternoon nap?",
+      "options": [
+        {"id": "opt1", "text": "Process S drops significantly, which can reduce sleep pressure at bedtime and delay sleep onset", "isCorrect": true},
+        {"id": "opt2", "text": "Process S doubles in magnitude by evening", "isCorrect": false},
+        {"id": "opt3", "text": "Process C stops oscillating for 24 hours", "isCorrect": false},
+        {"id": "opt4", "text": "Adenosine synthesis halts permanently", "isCorrect": false}
+      ],
+      "explanation": "Long or late naps discharge Process S, leaving insufficient sleep pressure at night—one reason napping is discouraged in insomnia treatment.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q18",
+      "type": "multiple_choice",
+      "question": "Which genetic/biological factor primarily determines whether someone is a morning lark, intermediate, or evening owl chronotype?",
+      "options": [
+        {"id": "opt1", "text": "Variations in clock genes (such as PER3 and CLOCK) affecting intrinsic circadian period and phase", "isCorrect": true},
+        {"id": "opt2", "text": "Willpower and childhood discipline habits alone", "isCorrect": false},
+        {"id": "opt3", "text": "Total daily calorie intake", "isCorrect": false},
+        {"id": "opt4", "text": "Eye color and pupil diameter", "isCorrect": false}
+      ],
+      "explanation": "Chronotype is roughly 50% heritable, driven by clock-gene polymorphisms (e.g., PER2, PER3, CRY1) and age-related biological shifts.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q19",
+      "type": "multiple_choice",
+      "question": "Why does Dim Light Melatonin Onset (DLMO) serve as the gold-standard biomarker of internal circadian phase?",
+      "options": [
+        {"id": "opt1", "text": "It marks the exact biological start of the circadian night without being masked by bright light", "isCorrect": true},
+        {"id": "opt2", "text": "It measures total REM sleep percentage from the previous night", "isCorrect": false},
+        {"id": "opt3", "text": "It directly quantifies blood caffeine concentration", "isCorrect": false},
+        {"id": "opt4", "text": "It only occurs during N3 slow-wave sleep", "isCorrect": false}
+      ],
+      "explanation": "Measuring salivary or plasma melatonin under dim light (<10 lux) reveals when the SCN initiates pineal melatonin secretion, typically ~2 hours before habitual sleep.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch2_q20",
+      "type": "true_false",
+      "question": "Taking a strategic 20-minute nap before 2:00 PM takes advantage of the natural circadian post-lunch dip without severely depleting nighttime sleep pressure.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": true},
+        {"id": "opt2", "text": "False", "isCorrect": false}
+      ],
+      "explanation": "True. A brief early-afternoon power nap restores alertness during the mid-afternoon dip while leaving enough waking hours to rebuild Process S for bedtime.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

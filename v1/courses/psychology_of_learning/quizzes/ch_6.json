@@ -1,0 +1,286 @@
+{
+  "id": "quiz_ch_6",
+  "chapterId": "ch_6",
+  "title": "Chapter 6 Quiz: Spaced Repetition, Interleaving & Desirable Difficulties",
+  "description": "Assess your mastery of the spacing effect, Cepeda's optimal lag, Leitner/SM-2/FSRS systems, interleaving, contextual interference, and desirable difficulties.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch6_q1",
+      "type": "multiple_choice",
+      "question": "What does the 'spacing effect' demonstrate?",
+      "options": [
+        { "id": "opt1", "text": "Distributing the same total study time across multiple sessions yields far better long-term retention than massing it in one block", "isCorrect": true },
+        { "id": "opt2", "text": "Massed cramming beats distributed study on 30-day delayed tests", "isCorrect": false },
+        { "id": "opt3", "text": "Spacing works only if you triple total study hours", "isCorrect": false },
+        { "id": "opt4", "text": "Taking breaks erases hippocampal synapses", "isCorrect": false }
+      ],
+      "explanation": "Distributed practice consistently outperforms massed practice even when total study minutes are identical.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q2",
+      "type": "multiple_choice",
+      "question": "In Cepeda et al.'s large-scale spacing experiments, what determines the optimal gap between study sessions?",
+      "options": [
+        { "id": "opt1", "text": "The desired retention interval—longer target retention requires wider spacing gaps", "isCorrect": true },
+        { "id": "opt2", "text": "Always waiting exactly 10 minutes regardless of exam date", "isCorrect": false },
+        { "id": "opt3", "text": "A student's VARK preference", "isCorrect": false },
+        { "id": "opt4", "text": "Only reviewing items at 100% fluency", "isCorrect": false }
+      ],
+      "explanation": "Optimal inter-study interval scales with how far in the future the test or real-world use occurs.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q3",
+      "type": "multiple_choice",
+      "question": "Why does an expanding spacing schedule (e.g., Day 1 -> Day 3 -> Day 7 -> Day 16) work so well?",
+      "options": [
+        { "id": "opt1", "text": "Short early gaps prevent total forgetting while wider later gaps keep retrieval effortful and time-efficient", "isCorrect": true },
+        { "id": "opt2", "text": "It eliminates all active recall", "isCorrect": false },
+        { "id": "opt3", "text": "It forces cramming right before sleep", "isCorrect": false },
+        { "id": "opt4", "text": "It shrinks storage strength", "isCorrect": false }
+      ],
+      "explanation": "Expanding intervals match rising memory stability, maximizing storage gains per minute spent.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q4",
+      "type": "multiple_choice",
+      "question": "In a physical Leitner flashcard system, what happens when you successfully recall a card in Box 1?",
+      "options": [
+        { "id": "opt1", "text": "It advances to Box 2 to be reviewed at a longer interval", "isCorrect": true },
+        { "id": "opt2", "text": "It is permanently discarded", "isCorrect": false },
+        { "id": "opt3", "text": "It stays in Box 1 forever", "isCorrect": false },
+        { "id": "opt4", "text": "You copy it ten times immediately", "isCorrect": false }
+      ],
+      "explanation": "Correctly recalled cards graduate to longer-interval boxes, focusing daily reviews on harder cards.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q5",
+      "type": "multiple_choice",
+      "question": "In the FSRS spaced-repetition model, what does 'Stability' measure?",
+      "options": [
+        { "id": "opt1", "text": "How slowly a memory decays (roughly the interval until recall probability drops to 90%)", "isCorrect": true },
+        { "id": "opt2", "text": "How colorful the flashcard font is", "isCorrect": false },
+        { "id": "opt3", "text": "The speed of typing on a laptop", "isCorrect": false },
+        { "id": "opt4", "text": "Whether the student prefers auditory study", "isCorrect": false }
+      ],
+      "explanation": "FSRS models Difficulty, Stability, and Retrievability to schedule reviews right before forgetting crosses target thresholds.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q6",
+      "type": "multiple_choice",
+      "question": "What does Piotr Wozniak's 'Minimum Information Principle' advise for flashcard design?",
+      "options": [
+        { "id": "opt1", "text": "Keep each card simple and atomic (one focused concept or relationship per card) after understanding the big picture", "isCorrect": true },
+        { "id": "opt2", "text": "Paste entire 300-word textbook pages onto one card", "isCorrect": false },
+        { "id": "opt3", "text": "Memorize cards before understanding what the words mean", "isCorrect": false },
+        { "id": "opt4", "text": "Never use images or diagrams on cards", "isCorrect": false }
+      ],
+      "explanation": "Atomic cards make recall unambiguous, fast, and cleanly schedulable.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q7",
+      "type": "multiple_choice",
+      "question": "What distinguishes 'interleaved practice' from 'blocked practice'?",
+      "options": [
+        { "id": "opt1", "text": "Interleaving mixes related problem types (ABC BCA), whereas blocking groups identical problem types together (AAA BBB CCC)", "isCorrect": true },
+        { "id": "opt2", "text": "Interleaving means studying only one topic per month", "isCorrect": false },
+        { "id": "opt3", "text": "Blocking always produces better far transfer", "isCorrect": false },
+        { "id": "opt4", "text": "Interleaving forbids checking answers", "isCorrect": false }
+      ],
+      "explanation": "Interleaving forces learners to switch strategies and discriminate between problem categories.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q8",
+      "type": "multiple_choice",
+      "question": "In Rohrer and Taylor's geometry experiments, how did interleaved students perform on the delayed test compared to blocked students?",
+      "options": [
+        { "id": "opt1", "text": "Interleaved students scored more than twice as high (63% vs. 20%), despite scoring lower during initial practice", "isCorrect": true },
+        { "id": "opt2", "text": "Blocked students doubled interleaved students on the delayed test", "isCorrect": false },
+        { "id": "opt3", "text": "Both groups scored identically", "isCorrect": false },
+        { "id": "opt4", "text": "Interleaved students forgot all formulas", "isCorrect": false }
+      ],
+      "explanation": "Blocked practice inflated immediate performance, while interleaving built durable strategy selection.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q9",
+      "type": "multiple_choice",
+      "question": "What is 'discriminative contrast' in interleaved learning?",
+      "options": [
+        { "id": "opt1", "text": "Juxtaposing different categories or problem types side-by-side so learners notice the subtle cues that tell them apart", "isCorrect": true },
+        { "id": "opt2", "text": "Repeating one formula 30 times without looking at cues", "isCorrect": false },
+        { "id": "opt3", "text": "Highlighting headings in contrasting colors", "isCorrect": false },
+        { "id": "opt4", "text": "Ignoring differences between concepts", "isCorrect": false }
+      ],
+      "explanation": "Mixing examples highlights distinguishing features that blocked repetition obscures.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q10",
+      "type": "true_false",
+      "question": "True or False: In Kornell and Bjork's painter-style study, most participants accurately recognized that interleaving helped them learn better than blocking.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "78% wrongly judged blocking as better because blocked practice felt smoother—even though interleaving beat blocking on the test.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q11",
+      "type": "multiple_choice",
+      "question": "When starting a brand-new, complex topic as a complete novice, what is the smartest way to combine blocking and interleaving?",
+      "options": [
+        { "id": "opt1", "text": "Begin with 2–3 brief blocked worked examples to build basic procedural footing, then transition quickly to interleaved practice", "isCorrect": true },
+        { "id": "opt2", "text": "Stay strictly blocked for the entire semester", "isCorrect": false },
+        { "id": "opt3", "text": "Never use worked examples", "isCorrect": false },
+        { "id": "opt4", "text": "Cram all topics on the final night", "isCorrect": false }
+      ],
+      "explanation": "Brief initial blocking prevents working-memory overload before interleaving trains discrimination.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q12",
+      "type": "multiple_choice",
+      "question": "What did Shea and Morgan's 'contextual interference' research demonstrate?",
+      "options": [
+        { "id": "opt1", "text": "Practicing under varied, unpredictable conditions slows initial acquisition slightly but boosts long-term retention and novel transfer", "isCorrect": true },
+        { "id": "opt2", "text": "Constant identical drills always produce the best transfer to new situations", "isCorrect": false },
+        { "id": "opt3", "text": "Varied practice destroys motor memory", "isCorrect": false },
+        { "id": "opt4", "text": "Interference during practice is always harmful", "isCorrect": false }
+      ],
+      "explanation": "Contextual interference forces repeated action-plan reconstruction, strengthening flexible skill schemas.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q13",
+      "type": "multiple_choice",
+      "question": "According to Robert Bjork, when is a learning difficulty 'desirable' rather than undesirable?",
+      "options": [
+        { "id": "opt1", "text": "When the learner has the prerequisite knowledge to overcome it through effortful retrieval, spacing, or discrimination", "isCorrect": true },
+        { "id": "opt2", "text": "Whenever slides are blurry and poorly organized", "isCorrect": false },
+        { "id": "opt3", "text": "When a novice lacks all foundational vocabulary and gets 0% right", "isCorrect": false },
+        { "id": "opt4", "text": "When distractions like social media interrupt study", "isCorrect": false }
+      ],
+      "explanation": "Desirable difficulties trigger productive encoding/retrieval; extraneous confusion or impossible tasks are undesirable.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q14",
+      "type": "multiple_choice",
+      "question": "Why does studying in two different quiet locations (e.g., library and café) sometimes improve recall on a later exam?",
+      "options": [
+        { "id": "opt1", "text": "Varied environmental cues decouple memories from a single room, building more flexible retrieval routes", "isCorrect": true },
+        { "id": "opt2", "text": "Noise erases working memory", "isCorrect": false },
+        { "id": "opt3", "text": "Context variation eliminates sleep consolidation", "isCorrect": false },
+        { "id": "opt4", "text": "It relies on VARK kinesthetic styles", "isCorrect": false }
+      ],
+      "explanation": "Smith, Glenberg, and Bjork showed varying study contexts reduces context-dependency and strengthens recall.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q15",
+      "type": "true_false",
+      "question": "True or False: Interleaving completely unrelated subjects (like practicing French verbs and calculus integrals in rapid 2-minute alternation) has the same discriminative benefit as interleaving closely related categories.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "Interleaving shines brightest when mixing related concepts that could be confused (e.g., z-tests vs. t-tests, or similar paintings), training discriminative contrast.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q16",
+      "type": "multiple_choice",
+      "question": "A language learner reviews 30 vocabulary cards every day for 7 days, then skips them for 3 weeks until the final. What flaw does this violate?",
+      "options": [
+        { "id": "opt1", "text": "Spacing across the whole retention window—adaptive expanding gaps would maintain stability without a 3-week dead zone", "isCorrect": true },
+        { "id": "opt2", "text": "The Minimum Information Principle", "isCorrect": false },
+        { "id": "opt3", "text": "Habituation", "isCorrect": false },
+        { "id": "opt4", "text": "Positive punishment", "isCorrect": false }
+      ],
+      "explanation": "Clustered daily repetition followed by a long gap underperforms evenly or expandingly distributed reviews.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q17",
+      "type": "multiple_choice",
+      "question": "Which study practice introduces 'varied practice' for mastering statistical inference?",
+      "options": [
+        { "id": "opt1", "text": "Solving problems drawn from medicine, economics, sports, and ecology with mixed wording and missing clues", "isCorrect": true },
+        { "id": "opt2", "text": "Solving 25 identical coin-flip problems with the exact same phrasing", "isCorrect": false },
+        { "id": "opt3", "text": "Rereading the formula sheet five times", "isCorrect": false },
+        { "id": "opt4", "text": "Memorizing only the chapter title", "isCorrect": false }
+      ],
+      "explanation": "Varied cover stories force learners to extract deep statistical structure rather than surface templates.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q18",
+      "type": "multiple_choice",
+      "question": "Why does combining spacing WITH active recall (spaced retrieval) outperform spaced rereading?",
+      "options": [
+        { "id": "opt1", "text": "Each spaced session forces effortful memory reconstruction rather than passive recognition", "isCorrect": true },
+        { "id": "opt2", "text": "Rereading takes too little paper", "isCorrect": false },
+        { "id": "opt3", "text": "Active recall lowers storage strength", "isCorrect": false },
+        { "id": "opt4", "text": "Spacing removes the need for attention", "isCorrect": false }
+      ],
+      "explanation": "Spaced retrieval marries the two highest-utility strategies identified in cognitive psychology.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q19",
+      "type": "multiple_choice",
+      "question": "In Anki/SM-2, if you click 'Again' (lapse) on a card whose interval had grown to 30 days, what happens?",
+      "options": [
+        { "id": "opt1", "text": "The interval resets to a short relearning step so stability can be rebuilt before expanding again", "isCorrect": true },
+        { "id": "opt2", "text": "The interval automatically jumps to 180 days", "isCorrect": false },
+        { "id": "opt3", "text": "The card is deleted from the deck", "isCorrect": false },
+        { "id": "opt4", "text": "The app disables active recall", "isCorrect": false }
+      ],
+      "explanation": "Lapses reset intervals to repair fragile traces promptly.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q20",
+      "type": "multiple_choice",
+      "question": "A medical student feels frustrated because mixed diagnostic case practice feels much harder than studying one disease per day. What should she know?",
+      "options": [
+        { "id": "opt1", "text": "That extra effort during interleaved cases is a desirable difficulty building real-world diagnostic discrimination", "isCorrect": true },
+        { "id": "opt2", "text": "She should switch back to blocked rereading immediately", "isCorrect": false },
+        { "id": "opt3", "text": "Difficulty during practice always lowers board-exam scores", "isCorrect": false },
+        { "id": "opt4", "text": "Interleaving only works for art history", "isCorrect": false }
+      ],
+      "explanation": "Real clinical diagnosis is inherently interleaved; practicing discrimination prepares for actual performance.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_1",
+  "title": "Attention, Sensory Memory & the Working-Memory Bottleneck",
+  "description": "Understand selective attention, Baddeley's working memory, chunking, and how cognitive load governs encoding.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Cognitive Architecture",
+  "slides": [
+    {
+      "id": "s_pl_ch1_l3_1",
+      "type": "text",
+      "title": "Attention Is the Gatekeeper of Memory",
+      "content": "Sensory memory captures sights (iconic, <0.5 sec) and sounds (echoic, ~3–4 sec) briefly, but almost everything vanishes unless selective attention moves it into working memory. As Simons and Chabris's 'invisible gorilla' study proved, we miss glaring events when attention is elsewhere.\n\nIf you check notifications while listening to a lecture, divided attention prevents deep encoding—meaning the information never enters long-term memory in the first place."
+    },
+    {
+      "id": "s_pl_ch1_l3_2",
+      "type": "text",
+      "title": "Working Memory Limits & Chunking",
+      "content": "Nelson Cowan's research shows working memory holds roughly 4 meaningful chunks of novel information at once. Alan Baddeley modeled this active workspace with a Central Executive coordinating a Phonological Loop (verbal), Visuospatial Sketchpad (visual/spatial), and Episodic Buffer.\n\nHow do we beat this ~4-slot bottleneck? Chunking: grouping isolated items into meaningful patterns stored in long-term memory (e.g., turning 9 digits 1-9-9-1-2-0-0-1-9 into meaningful years or dates)."
+    },
+    {
+      "id": "s_pl_ch1_l3_3",
+      "type": "quiz",
+      "title": "Quick Check: Working Memory & Chunking",
+      "content": "Apply working-memory limits to study design.",
+      "quizData": {
+        "id": "q_pl_ch1_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why can an experienced programmer hold an entire 15-line sorting function in mind easily, whereas a beginner struggles after 3 lines?",
+        "options": [
+          { "id": "opt1", "text": "The expert groups familiar syntax patterns into compact long-term memory 'chunks,' conserving working memory slots", "isCorrect": true },
+          { "id": "opt2", "text": "Experts have 20 times more raw working-memory slots for random nonsense syllables", "isCorrect": false },
+          { "id": "opt3", "text": "Beginners lack sensory memory", "isCorrect": false },
+          { "id": "opt4", "text": "Experts disable their prefrontal cortex", "isCorrect": false }
+        ],
+        "explanation": "Chunking via domain schemas lets experts process complex patterns as single units."
+      }
+    },
+    {
+      "id": "s_pl_ch1_l3_4",
+      "type": "tip",
+      "title": "Build Chunks Before Speed",
+      "content": "When tackling a complex new subject, group terms into 3–4 logical categories or conceptual pairs first. Meaningful organization shrinks working-memory strain immediately."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_2",
+  "title": "Reliability, Validity & Predictors vs. Criteria",
+  "description": "Learn how I/O psychologists measure whether a hiring test actually predicts future job performance.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Psychometrics",
+  "slides": [
+    {
+      "id": "s_io_ch2_l1_1",
+      "type": "text",
+      "title": "Predictors vs. Criteria 🎯",
+      "content": "Every hiring system connects two things:\n- **Predictor:** Information gathered *before* hiring (structured interview score, work sample, cognitive test, Big Five personality score).\n- **Criterion:** Actual on-the-job outcome *after* hiring (supervisor performance rating, sales accuracy, customer retention, 1-year tenure).\n\nA great selection tool has strong **criterion-related validity**: higher predictor scores genuinely translate into better criterion performance."
+    },
+    {
+      "id": "s_io_ch2_l1_2",
+      "type": "text",
+      "title": "Reliability vs. Validity 📏",
+      "content": "Two psychometric pillars govern every workplace assessment:\n\n| Concept | Question It Answers | Workplace Example |\n|---|---|---|\n| **Reliability** | Is the measurement **consistent**? | Two trained interviewers give the same candidate nearly the same score (inter-rater reliability) |\n| **Content Validity** | Does the test **sample actual job tasks**? | Testing a paralegal by having them proofread a real legal brief |\n| **Criterion Validity** | Does the test score **correlate with job success**? | Higher work-sample scores predict fewer coding bugs 6 months later |\n\n**Golden Rule:** A test can be reliable without being valid (e.g., measuring shoe size consistently), but an **unreliable** test can *never* be valid."
+    },
+    {
+      "id": "s_io_ch2_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Reliability vs. Validity 🔍",
+      "content": "Test your psychometric intuition.",
+      "quizData": {
+        "id": "q_io_ch2_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "A company uses a typing-speed test to hire graphic designers. Two retakes give each applicant the exact same WPM score, yet typing speed has zero connection to design quality. This test has:",
+        "options": [
+          { "id": "opt1", "text": "High reliability, but low criterion-related validity", "isCorrect": true },
+          { "id": "opt2", "text": "High validity, but low reliability", "isCorrect": false },
+          { "id": "opt3", "text": "High content validity for visual design", "isCorrect": false },
+          { "id": "opt4", "text": "Zero reliability and high predictive power", "isCorrect": false }
+        ],
+        "explanation": "Consistent scores across retakes show high test-retest reliability, but because typing speed does not predict design performance, criterion validity is low."
+      }
+    },
+    {
+      "id": "s_io_ch2_l1_4",
+      "type": "tip",
+      "title": "Why Utility Analysis Matters 💰",
+      "content": "Even a modest jump in selection validity pays huge dividends across 50 hires—boosting productivity, lowering training failures, and cutting costly turnover."
+    }
+  ]
+}

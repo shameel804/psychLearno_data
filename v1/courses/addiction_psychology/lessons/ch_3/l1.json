@@ -1,0 +1,53 @@
+{
+  "id": "l1",
+  "chapterId": "ch_3",
+  "title": "Three Types of Tolerance: Metabolic, Cellular & Behavioral",
+  "description": "Learn how the liver, brain receptors, and environmental cues adapt so higher doses are needed.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Tolerance",
+  "slides": [
+    {
+      "id": "s_ad_ch3_l1_1",
+      "type": "text",
+      "title": "Why the Same Dose Stops Working ⚖️",
+      "content": "# Three Mechanisms of Tolerance\n\n**Tolerance** means needing a higher dose to achieve the original effect—or getting a weaker effect from the same dose. It operates at three levels:\n\n| Type | Mechanism | Example |\n| :--- | :--- | :--- |\n| **Metabolic Tolerance** | Liver produces more enzymes to break down the drug faster | Alcohol clearance speeds up in heavy drinkers |\n| **Cellular / Pharmacodynamic Tolerance** | Brain neurons **down-regulate** (reduce or desensitize) receptors to protect homeostasis | Fewer opioid or dopamine receptors available |\n| **Behavioral / Conditioned Tolerance** | Familiar environmental cues trigger compensatory body prep | Taking a usual dose in an *unfamiliar* room removes prep and raises overdose risk |"
+    },
+    {
+      "id": "s_ad_ch3_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Three Tolerance Types ⚖️",
+      "content": "",
+      "quizData": {
+        "id": "q_ad_ch3_l1_1",
+        "type": "multiple_choice",
+        "question": "When brain neurons reduce the number or sensitivity of receptors after repeated drug exposure, which type of tolerance is occurring?",
+        "options": [
+          { "id": "opt1", "text": "Cellular (pharmacodynamic) tolerance", "isCorrect": true },
+          { "id": "opt2", "text": "Metabolic liver tolerance", "isCorrect": false },
+          { "id": "opt3", "text": "PAWS", "isCorrect": false },
+          { "id": "opt4", "text": "Harm reduction", "isCorrect": false }
+        ],
+        "explanation": "Receptor down-regulation inside the brain is cellular/pharmacodynamic tolerance.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ad_ch3_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Tolerance Loss After Detox ⚠️",
+      "content": "",
+      "quizData": {
+        "id": "q_ad_ch3_l1_2",
+        "type": "true_false",
+        "question": "After weeks of abstinence or detox, tolerance drops sharply—so returning to the old pre-detox dose carries a dangerously high overdose risk.",
+        "options": [
+          { "id": "opt1", "text": "True", "isCorrect": true },
+          { "id": "opt2", "text": "False", "isCorrect": false }
+        ],
+        "explanation": "True. Loss of tolerance after abstinence or incarceration is a leading cause of fatal opioid overdose.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

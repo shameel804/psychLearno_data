@@ -1,0 +1,64 @@
+{
+  "id": "l3",
+  "chapterId": "ch_4",
+  "title": "Semantic UI Colors: Alerts, Confirmations & Alarm Fatigue",
+  "description": "Design clear semantic color systems (error, warning, success, info) that guide action without desensitizing users through visual noise.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Interface Semantics",
+  "slides": [
+    {
+      "id": "s_pc_ch4_l3_1",
+      "type": "text",
+      "title": "Four Core Semantic Roles in Software",
+      "content": "In product interfaces, color isn't just branding—it acts as a **shared language** that communicates system state in a split second:\n- **Red (Error / Destructive):** Critical failures, invalid form fields, irreversible actions (\"Delete Account\").\n- **Amber / Yellow (Warning / Caution):** Potential risk, expiring trial, or attention needed soon without blocking progress.\n- **Green (Success / Validated):** Completed payment, saved changes, healthy system status.\n- **Blue (Informational / Neutral Action):** Helpful tips, active selection, or non-destructive links."
+    },
+    {
+      "id": "s_pc_ch4_l3_2",
+      "type": "text",
+      "title": "Alarm Fatigue: When Everything Is Red, Nothing Is Urgent",
+      "content": "Hospital monitors, cockpit displays, and busy SaaS dashboards all suffer from **alarm fatigue** when designers overuse red and amber for minor notices:\n\n- **Habituation:** Users learn to ignore red badges when 15 non-urgent notifications scream in crimson at once.\n- **Brand vs. Semantic Clash:** If your brand's primary color is red (like a food or streaming app), **separate your brand red from your error red** or use clear iconography and containers so normal buttons don't look like error states.\n- **Tonal Softness:** Full-bleed neon red banners overwhelm reading; tinted backgrounds (soft rose `#FDECEC`) with dark crimson text and a crisp icon preserve contrast while feeling calm and readable."
+    },
+    {
+      "id": "s_pc_ch4_l3_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Solve a real semantic-color conflict in product design.",
+      "quizData": {
+        "id": "q_pc_ch4_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "A dashboard uses bright red badges for both 'Server Offline (Critical)' and 'New Optional Tip Available.' Over time, users ignore server outages. What psychological problem is occurring?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Alarm fatigue: overusing high-salience red for trivial notices desensitizes users to true emergencies",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Trichromatic cone burnout from viewing digital red",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The green eco-halo effect",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Color constancy failure",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reserving red strictly for critical errors and destructive actions prevents alarm fatigue and keeps true warnings immediately salient."
+      }
+    },
+    {
+      "id": "s_pc_ch4_l3_4",
+      "type": "tip",
+      "title": "Check Regional Financial Semantics",
+      "content": "Before shipping green-for-up and red-for-down stock charts globally, remember that **mainland China, Taiwan, and Japan** traditionally show **red for market gains** and **green for losses**. Always offer a regional toggle or pair color with explicit `+` / `-` signs and directional arrows."
+    }
+  ]
+}

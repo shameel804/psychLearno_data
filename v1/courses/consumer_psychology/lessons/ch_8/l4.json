@@ -1,0 +1,48 @@
+{
+  "id": "l4",
+  "chapterId": "ch_8",
+  "title": "Applied Consumer Research: A/B Testing & Conjoint Analysis",
+  "description": "Design valid A/B experiments and conjoint trade-off studies to test consumer psychology ethically in the field.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Applied Research",
+  "slides": [
+    {
+      "id": "s_cp_ch8_l4_1",
+      "type": "text",
+      "title": "Randomized A/B Testing & Guardrail Metrics",
+      "content": "Intuition about what consumers will do is often wrong—real behavioral experimentation settles debates.\n\nIn a clean A/B Test, users are randomly assigned to Control (A) or Variant (B) to isolate causal impact. Crucially, mature teams track BOTH:\n- Primary Success Metric (e.g., checkout conversion or subscription activation)\n- Guardrail Metrics (e.g., 60-day retention, refund rate, support tickets, NPS)—so you don't accidentally celebrate a manipulative change that boosts Day-1 clicks while wrecking long-term loyalty!"
+    },
+    {
+      "id": "s_cp_ch8_l4_2",
+      "type": "text",
+      "title": "Conjoint Analysis: Measuring Real Trade-Offs",
+      "content": "If you ask shoppers in a survey 'Do you want faster shipping, lower price, and 5-year warranty?', everyone says 'Yes to everything!' That tells you nothing.\n\nConjoint Analysis (Choice-Based Conjoint) presents realistic multi-attribute bundles and forces participants to choose (e.g., '$120 + 2-day shipping + 1-yr warranty' vs. '$99 + 5-day shipping + 3-yr warranty')—quantifying true willingness-to-pay for each feature."
+    },
+    {
+      "id": "s_cp_ch8_l4_3",
+      "type": "quiz",
+      "title": "Quick Check: Conjoint & A/B Testing",
+      "content": "Apply rigorous experimentation to consumer strategy.",
+      "quizData": {
+        "id": "q_cp_ch8_l4_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why do consumer researchers use Choice-Based Conjoint Analysis instead of simply asking shoppers to rate every feature from 1 to 10?",
+        "options": [
+          { "id": "opt1", "text": "Conjoint forces realistic trade-offs between price and features, revealing true relative preferences and willingness-to-pay", "isCorrect": true },
+          { "id": "opt2", "text": "Conjoint lets respondents say every feature is 'extremely important' at $0", "isCorrect": false },
+          { "id": "opt3", "text": "Conjoint replaces all ethics oversight", "isCorrect": false },
+          { "id": "opt4", "text": "Conjoint measures only EEG alpha waves", "isCorrect": false }
+        ],
+        "explanation": "Forced trade-offs mimic real marketplace constraints, exposing what buyers genuinely value enough to pay for."
+      }
+    },
+    {
+      "id": "s_cp_ch8_l4_4",
+      "type": "tip",
+      "title": "Putting Consumer Psychology Together",
+      "content": "Whether you are designing products, evaluating ads, or protecting your own wallet, the best consumer psychology pairs scientific rigor (experiments, behavioral economics, neuroscience) with human respect and long-term well-being."
+    }
+  ]
+}

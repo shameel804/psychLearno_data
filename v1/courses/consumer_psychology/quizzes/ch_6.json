@@ -1,0 +1,286 @@
+{
+  "id": "quiz_ch_6",
+  "chapterId": "ch_6",
+  "title": "Chapter 6 Quiz: Neuromarketing & Consumer Neuroscience",
+  "description": "Assess your mastery of fMRI, EEG, eye-tracking, GSR, reverse inference, Knutson's SHOP study, gaze cueing, and neuro-ethics.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch6_q1",
+      "type": "multiple_choice",
+      "question": "Why do consumer neuroscientists pair brain/biometric tools with behavioral experiments rather than relying solely on focus groups?",
+      "options": [
+        { "id": "opt1", "text": "Surveys suffer from social desirability bias and poor introspective access to rapid, automatic reactions", "isCorrect": true },
+        { "id": "opt2", "text": "Focus groups are illegal", "isCorrect": false },
+        { "id": "opt3", "text": "Brain scans never require statistical analysis", "isCorrect": false },
+        { "id": "opt4", "text": "Biometrics eliminate the need to measure actual sales", "isCorrect": false }
+      ],
+      "explanation": "Implicit measures capture rapid attentional and affective responses that consumers often cannot articulate verbally.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q2",
+      "type": "multiple_choice",
+      "question": "Comparing fMRI and EEG in neuromarketing:",
+      "options": [
+        { "id": "opt1", "text": "fMRI offers superior spatial precision deep in the brain, whereas EEG offers millisecond temporal precision at the scalp", "isCorrect": true },
+        { "id": "opt2", "text": "EEG sees deep subcortical structures better than fMRI", "isCorrect": false },
+        { "id": "opt3", "text": "fMRI tracks millisecond-by-millisecond video frame reactions faster than EEG", "isCorrect": false },
+        { "id": "opt4", "text": "Both tools measure sweat gland conductance", "isCorrect": false }
+      ],
+      "explanation": "fMRI's BOLD signal lags by seconds but maps deep structures (NAcc, insula); EEG tracks fast electrical timing.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q3",
+      "type": "multiple_choice",
+      "question": "What does Galvanic Skin Response (GSR / electrodermal activity) measure?",
+      "options": [
+        { "id": "opt1", "text": "Autonomic physiological arousal (sweat gland changes), without telling you alone whether the arousal is positive excitement or negative anxiety", "isCorrect": true },
+        { "id": "opt2", "text": "Exact brand recall accuracy", "isCorrect": false },
+        { "id": "opt3", "text": "Whether a consumer loves or hates a price", "isCorrect": false },
+        { "id": "opt4", "text": "Eye saccade coordinates", "isCorrect": false }
+      ],
+      "explanation": "GSR captures arousal intensity, so researchers pair it with valence measures (facial coding, self-report, or choice).",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q4",
+      "type": "multiple_choice",
+      "question": "What is the 'Reverse Inference Fallacy' in neuroimaging?",
+      "options": [
+        { "id": "opt1", "text": "Assuming that activation in one brain region proves a single specific emotion (e.g., 'amygdala = desire'), ignoring that brain regions serve many different functions", "isCorrect": true },
+        { "id": "opt2", "text": "Measuring eye fixations from right to left", "isCorrect": false },
+        { "id": "opt3", "text": "Testing ads before launching them", "isCorrect": false },
+        { "id": "opt4", "text": "Using large sample sizes in experiments", "isCorrect": false }
+      ],
+      "explanation": "Because brain regions are multi-functional, one-to-one backward inference without strong controls is invalid.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q5",
+      "type": "multiple_choice",
+      "question": "In Brian Knutson et al.'s SHOP fMRI experiment, which brain region activated strongly when participants saw an appealing product?",
+      "options": [
+        { "id": "opt1", "text": "The Nucleus Accumbens (NAcc), tied to dopamine-mediated anticipated reward", "isCorrect": true },
+        { "id": "opt2", "text": "The Anterior Insula alone", "isCorrect": false },
+        { "id": "opt3", "text": "The brain stem reflex center", "isCorrect": false },
+        { "id": "opt4", "text": "The primary motor cortex", "isCorrect": false }
+      ],
+      "explanation": "Product desirability drove NAcc activation before price was even revealed.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q6",
+      "type": "multiple_choice",
+      "question": "In Knutson's SHOP study, what happened in the brain when an excessive price appeared?",
+      "options": [
+        { "id": "opt1", "text": "The Anterior Insula activated (signaling price pain/aversion) while medial prefrontal valuation dropped, predicting refusal to buy", "isCorrect": true },
+        { "id": "opt2", "text": "The Nucleus Accumbens doubled its reward signal", "isCorrect": false },
+        { "id": "opt3", "text": "Visual cortex shut down", "isCorrect": false },
+        { "id": "opt4", "text": "Participants bought twice as fast", "isCorrect": false }
+      ],
+      "explanation": "Insula activation reflects the aversive 'pain of paying' when prices exceed perceived value.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q7",
+      "type": "true_false",
+      "question": "True or False: Genevsky, Yoon, and Knutson (2017) found that Nucleus Accumbens activity in a small scanned sample helped forecast real-world Kickstarter crowdfunding success.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Aggregate neural valuation signals can predict out-of-sample market outcomes ('neuroforecasting').",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q8",
+      "type": "multiple_choice",
+      "question": "Why do luxury showrooms and e-commerce product pages highlight product benefits and craftsmanship BEFORE displaying the price?",
+      "options": [
+        { "id": "opt1", "text": "Building anticipated reward (NAcc) first raises perceived value and softens the insula's price-pain response", "isCorrect": true },
+        { "id": "opt2", "text": "To trigger banner blindness", "isCorrect": false },
+        { "id": "opt3", "text": "Because shoppers cannot read prices until page 2", "isCorrect": false },
+        { "id": "opt4", "text": "To increase reverse inference", "isCorrect": false }
+      ],
+      "explanation": "Establishing desirability prior to price anchors valuation higher.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q9",
+      "type": "multiple_choice",
+      "question": "In eye-tracking, what are 'fixations' and 'saccades'?",
+      "options": [
+        { "id": "opt1", "text": "Fixations are brief pauses where visual information is processed; saccades are rapid eye jumps between fixation points", "isCorrect": true },
+        { "id": "opt2", "text": "Fixations are sweat gland spikes; saccades are EEG waves", "isCorrect": false },
+        { "id": "opt3", "text": "Fixations are brand loyalties; saccades are coupons", "isCorrect": false },
+        { "id": "opt4", "text": "Both terms refer to fMRI blood flow", "isCorrect": false }
+      ],
+      "explanation": "Visual attention alternates between rapid ballistic saccades and steady fixations.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q10",
+      "type": "multiple_choice",
+      "question": "What does 'F-pattern' scanning on text-heavy web pages tell UX designers?",
+      "options": [
+        { "id": "opt1", "text": "Users scan across the top, sweep partway down the left side, and skim less toward the bottom-right—so key value props belong at top-left", "isCorrect": true },
+        { "id": "opt2", "text": "Users always start reading at the bottom-right corner", "isCorrect": false },
+        { "id": "opt3", "text": "Users read every single word in dense paragraphs", "isCorrect": false },
+        { "id": "opt4", "text": "Left-side headings are invisible", "isCorrect": false }
+      ],
+      "explanation": "Front-loading scannable headlines and key bullets aligns with natural F-pattern reading.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q11",
+      "type": "multiple_choice",
+      "question": "How does 'gaze cueing' improve ad effectiveness?",
+      "options": [
+        { "id": "opt1", "text": "When a model in an ad looks toward the product or headline rather than straight at the viewer, viewers' eyes automatically follow the model's gaze to the product", "isCorrect": true },
+        { "id": "opt2", "text": "Models wearing dark sunglasses eliminate face fixations", "isCorrect": false },
+        { "id": "opt3", "text": "Staring straight at the camera guarantees viewers ignore the model's face", "isCorrect": false },
+        { "id": "opt4", "text": "Gaze cueing works only in radio ads", "isCorrect": false }
+      ],
+      "explanation": "Joint visual attention redirects automatic face-tracking onto key brand elements.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q12",
+      "type": "multiple_choice",
+      "question": "Why does 'eye level is buy level' hold true on supermarket shelves?",
+      "options": [
+        { "id": "opt1", "text": "Center-shelf products receive far more early visual fixations and lower physical/attentional search effort", "isCorrect": true },
+        { "id": "opt2", "text": "Bottom-shelf products are legally prohibited from sale", "isCorrect": false },
+        { "id": "opt3", "text": "Shoppers only look at ceiling lights", "isCorrect": false },
+        { "id": "opt4", "text": "Eye-level items are always free", "isCorrect": false }
+      ],
+      "explanation": "Visual salience at natural eye height strongly boosts inclusion in System 1 consideration sets.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q13",
+      "type": "true_false",
+      "question": "True or False: Neuroscientists have discovered a single localized 'Buy Button' in the prefrontal cortex that marketers can trigger to force involuntary purchases.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "The 'buy button' is pure pop-science myth; consumer choice arises from distributed valuation and self-control networks.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q14",
+      "type": "multiple_choice",
+      "question": "Which ethical principle is required by professional neuromarketing codes (such as NMSBA)?",
+      "options": [
+        { "id": "opt1", "text": "Explicit informed consent, strict biometric data privacy, and never exploiting neural insights on vulnerable groups like children", "isCorrect": true },
+        { "id": "opt2", "text": "Secretly scanning shoppers without disclosure", "isCorrect": false },
+        { "id": "opt3", "text": "Selling individual brainwave profiles to third-party ad brokers", "isCorrect": false },
+        { "id": "opt4", "text": "Targeting addicted gamblers with peak dopamine triggers", "isCorrect": false }
+      ],
+      "explanation": "Neuro-ethics demands transparency, consent, anonymization, and safeguarding vulnerable populations.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q15",
+      "type": "multiple_choice",
+      "question": "A mobile-app UX team wants to test which checkout button placement shoppers spot fastest in a realistic setting without spending $50,000 on fMRI. Which tool fits best?",
+      "options": [
+        { "id": "opt1", "text": "Screen-based eye-tracking paired with task-completion A/B testing", "isCorrect": true },
+        { "id": "opt2", "text": "Single-subject fMRI scanning", "isCorrect": false },
+        { "id": "opt3", "text": "Asking 3 executives which color they prefer", "isCorrect": false },
+        { "id": "opt4", "text": "Reverse inference from amygdala volume", "isCorrect": false }
+      ],
+      "explanation": "Eye-tracking + behavioral A/B metrics directly measure visual findability and conversion.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q16",
+      "type": "multiple_choice",
+      "question": "In EEG consumer research, what does 'frontal alpha asymmetry' (greater left vs. right frontal activity) typically index?",
+      "options": [
+        { "id": "opt1", "text": "Approach motivation (left) versus withdrawal/avoidance motivation (right) when carefully controlled", "isCorrect": true },
+        { "id": "opt2", "text": "Exact dollar amount a consumer will pay", "isCorrect": false },
+        { "id": "opt3", "text": "Visual acuity of the retina", "isCorrect": false },
+        { "id": "opt4", "text": "Left-brain vs. right-brain VARK styles", "isCorrect": false }
+      ],
+      "explanation": "Frontal asymmetry is a well-studied EEG marker of approach-withdrawal motivational direction.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q17",
+      "type": "multiple_choice",
+      "question": "Why does crowding a package front with 12 competing badges ('New!,' 'Organic!,' '20% Free!,' 'Award Winner!') often reduce eye-tracking comprehension?",
+      "options": [
+        { "id": "opt1", "text": "Visual clutter fragments fixations and raises extraneous cognitive load during brief 2-second shelf scans", "isCorrect": true },
+        { "id": "opt2", "text": "More badges increase processing fluency", "isCorrect": false },
+        { "id": "opt3", "text": "Shoppers read every badge for 3 minutes", "isCorrect": false },
+        { "id": "opt4", "text": "Clutter activates the Nucleus Accumbens", "isCorrect": false }
+      ],
+      "explanation": "High visual salience comes from contrast and hierarchy—not cramming every inch with noise.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q18",
+      "type": "multiple_choice",
+      "question": "When Venkatraman et al. compared traditional surveys, eye-tracking, biometrics, and fMRI for predicting real-world TV ad elasticity, what did they find?",
+      "options": [
+        { "id": "opt1", "text": "Combining behavioral measures with targeted neuro/eye-tracking metrics explained variance beyond self-report alone, especially for subconscious attention and valuation", "isCorrect": true },
+        { "id": "opt2", "text": "fMRI replaced all need for sales tracking", "isCorrect": false },
+        { "id": "opt3", "text": "Eye-tracking could not measure where people looked", "isCorrect": false },
+        { "id": "opt4", "text": "Only GSR predicted 100% of sales", "isCorrect": false }
+      ],
+      "explanation": "Multi-method triangulation outperforms any single metric in isolation.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch6_q19",
+      "type": "multiple_choice",
+      "question": "If an ad uses 'Subliminal Messaging' (flashing a soda logo for 15 milliseconds below conscious awareness), what does scientific research show?",
+      "options": [
+        { "id": "opt1", "text": "Subliminal flashes produce at most tiny, fleeting priming effects under artificial lab conditions—they cannot override goals or force purchases", "isCorrect": true },
+        { "id": "opt2", "text": "Subliminal flashes control consumer minds effortlessly", "isCorrect": false },
+        { "id": "opt3", "text": "Subliminal ads are the #1 driver of global retail sales", "isCorrect": false },
+        { "id": "opt4", "text": "They permanently rewire the insula", "isCorrect": false }
+      ],
+      "explanation": "Supraliminal (consciously visible) branding, fluency, and clear value propositions vastly outweigh weak subliminal flashes.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch6_q20",
+      "type": "multiple_choice",
+      "question": "Which takeaway best summarizes responsible neuromarketing?",
+      "options": [
+        { "id": "opt1", "text": "Use eye-tracking, EEG/fMRI, and biometrics ethically to reduce visual friction, respect privacy, and validate honest value—never fall for 'buy button' hype", "isCorrect": true },
+        { "id": "opt2", "text": "Treat every amygdala blip as proof of unstoppable desire", "isCorrect": false },
+        { "id": "opt3", "text": "Record customer biometrics secretly in fitting rooms", "isCorrect": false },
+        { "id": "opt4", "text": "Abandon behavioral A/B testing completely", "isCorrect": false }
+      ],
+      "explanation": "Rigor, multi-method validation, and strong neuro-ethics separate real science from pseudoscience.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

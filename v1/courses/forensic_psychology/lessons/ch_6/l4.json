@@ -1,0 +1,48 @@
+{
+  "id": "l4",
+  "chapterId": "ch_6",
+  "title": "Communicating Risk & Auditing Pretrial Algorithms",
+  "description": "Avoid misleading 'high/low' labels, respect base rates, and check risk tools for racial/SES proxy bias.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Ethics & Equity",
+  "slides": [
+    {
+      "id": "s_fp_ch6_l4_1",
+      "type": "text",
+      "title": "How Risk Numbers Can Mislead Judges ⚖️",
+      "content": "Suppose an expert testifies, *\"Defendant X has a 20% probability of reoffending in 5 years\"* vs. *\"Out of 100 people with similar scores, 80 did NOT reoffend and 20 did.\"* Research shows **frequency framing** (*20 out of 100*) helps judges and juries reason far more accurately than vague labels like *'High Risk'* alone!\n\nAlways specify **what** risk (violent vs. technical parole violation), **over what timeframe**, and **under what support conditions**."
+    },
+    {
+      "id": "s_fp_ch6_l4_2",
+      "type": "text",
+      "title": "Algorithmic Bias in Pretrial Risk Tools (e.g., COMPAS) 🤖",
+      "content": "Courts increasingly use automated pretrial bail/sentencing algorithms. Yet **ProPublica** and academic audits revealed a critical fairness challenge: even when race is excluded, variables like **zip code, prior arrest count, and unemployment** act as **proxies** for systemic racial and socioeconomic disparities—producing **higher false-positive 'high risk' flags** for Black defendants than white defendants.\n\n**Safeguard:** Transparently audit algorithms, never let an algorithm override judicial/clinical judgment blindly, and prioritize **supportive pretrial services** over wealth-based detention."
+    },
+    {
+      "id": "s_fp_ch6_l4_3",
+      "type": "quiz",
+      "title": "Quick Check: Risk Communication & Algorithms 💡",
+      "content": "Spot the fairness risk in algorithmic tools.",
+      "quizData": {
+        "id": "q_fp_ch6_l4_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why can an automated pretrial risk algorithm still produce racial disparities even if 'race' is removed from the spreadsheet?",
+        "options": [
+          { "id": "opt1", "text": "Because inputs like prior arrest counts, zip code, and employment act as proxies for historical policing and socioeconomic disparities", "isCorrect": true },
+          { "id": "opt2", "text": "Because computers randomly pick names", "isCorrect": false },
+          { "id": "opt3", "text": "Because removing race makes accuracy 100%", "isCorrect": false },
+          { "id": "opt4", "text": "Because frequency framing causes bias", "isCorrect": false }
+        ],
+        "explanation": "Historical arrest data reflects policing patterns as well as behavior, requiring ongoing fairness audits and human oversight."
+      }
+    },
+    {
+      "id": "s_fp_ch6_l4_4",
+      "type": "tip",
+      "title": "Pair Risk With Needs & Support 🌱",
+      "content": "The goal of risk assessment isn't just locking people up—it is **matching supervision and treatment intensity** to actual risk so people succeed safely in the community!"
+    }
+  ]
+}

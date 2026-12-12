@@ -1,0 +1,64 @@
+{
+  "id": "l2",
+  "chapterId": "ch_8",
+  "title": "Testing Color Scientifically: A/B Tests, Eye-Tracking & Bias Traps",
+  "description": "Design valid color experiments by controlling brightness, saturation, novelty effects, and statistical power.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Research Methods",
+  "slides": [
+    {
+      "id": "s_pc_ch8_l2_1",
+      "type": "text",
+      "title": "Four Traps That Ruin Color A/B Tests",
+      "content": "When teams test a new button, ad, or package color, four methodological traps routinely produce fake winners:\n\n1. **Contrast Confounding:** Changing a button from pale blue to dark orange changes **luminance contrast** as well as hue. Always match WCAG contrast ratios if you want to isolate hue!\n2. **The Novelty Effect:** Returning users often click a redesigned banner simply because it looks *different* for the first few days—then metrics drift back to baseline.\n3. **Peeking & Tiny Samples:** Stopping an A/B test after 80 clicks because \"Red is ahead by 20%!\" yields false positives.\n4. **Ignoring Guardrail Metrics:** A garish neon banner might raise initial clicks while simultaneously increasing bounce rates or lowering brand trust."
+    },
+    {
+      "id": "s_pc_ch8_l2_2",
+      "type": "text",
+      "title": "Tools Beyond Clicks: Eye-Tracking & 5-Second Tests",
+      "content": "Before running a full live A/B test, researchers combine quick qualitative and quantitative checks:\n- **5-Second Impression Tests:** Show a page or package for 5 seconds and ask viewers what the brand sells and what mood it conveys (e.g., \"trustworthy\" vs. \"cheap\").\n- **Eye-Tracking & Visual Heatmaps:** Verify whether viewers spot your primary CTA or nutritional claim first, or get distracted by decorative color clutter.\n- **Pre-Registered Sample Size:** Decide your sample target and test duration (at least 1–2 full business cycles) *before* checking results."
+    },
+    {
+      "id": "s_pc_ch8_l2_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Spot the methodological flaw in a real product A/B test.",
+      "quizData": {
+        "id": "q_pc_ch8_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "A product team changes their 'Upgrade' button from low-contrast light blue on white to high-contrast dark crimson on white, runs the test for 48 hours on returning users, and declares 'Red always beats blue!' What two flaws invalidate that conclusion?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Luminance contrast was confounded with hue, and a short 48-hour window on returning users is vulnerable to the novelty effect and low power",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Light blue is invisible on Tuesdays and returning users never click buttons",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "A/B tests must always last 10 years before any button can be compared",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Crimson buttons cannot be tracked by analytics software",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Failing to match contrast ratios confounds salience with hue, and a brief 48-hour test on returning users captures temporary novelty rather than durable behavior."
+      }
+    },
+    {
+      "id": "s_pc_ch8_l2_4",
+      "type": "tip",
+      "title": "Always Track Downstream Conversion, Not Just Clicks",
+      "content": "A high-arousal flashing red button might earn extra curiosity clicks—yet fail to convert at checkout. Always measure **end-to-end completion and customer satisfaction** alongside click-through rate."
+    }
+  ]
+}

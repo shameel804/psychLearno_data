@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_5",
+  "title": "Debiasing Toolkit: Outside View, Red Teams & Pre-Mortems",
+  "description": "Build decision hygiene with Reference Class Forecasting, independent scoring, and structured dissent.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Debiasing",
+  "slides": [
+    {
+      "id": "s_lp_ch5_l3_1",
+      "type": "text",
+      "title": "Why Knowing About Biases Isn't Enough 🛠️",
+      "content": "Knowing a bias exists rarely stops it in the moment (**'bias blind spot'**). Effective leaders build **Decision Hygiene**—process guardrails that catch errors automatically:\n\n1. **Reference Class Forecasting (Outside View):** Check real timelines/budgets of 10 similar past projects before approving estimates.\n2. **Pre-Mortems:** Imagine failure 12 months from now and list reasons *before* launch.\n3. **Red Teaming:** Assign a respected subgroup to stress-test a strategy's weakest assumptions."
+    },
+    {
+      "id": "s_lp_ch5_l3_2",
+      "type": "text",
+      "title": "Decision Journals & Separating 'Noise' From Signal 📓",
+      "content": "Kahneman, Sibony & Sunstein showed that human judgment suffers from **Noise** (unwanted variability—e.g., judges giving harsher sentences before lunch!).\n\nKeeping a **Decision Journal** (recording your reasoning, probabilities, and expected risks *before* the outcome is known) prevents **Hindsight Bias** (*\"I knew all along it would fail!\"*) and trains sharper strategic calibration over time."
+    },
+    {
+      "id": "s_lp_ch5_l3_3",
+      "type": "quiz",
+      "title": "Quick Check: Decision Hygiene 🎯",
+      "content": "Match the debiasing tool to the problem.",
+      "quizData": {
+        "id": "q_lp_ch5_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why does keeping a Decision Journal (writing down your reasoning and odds BEFORE seeing results) improve leadership learning?",
+        "options": [
+          { "id": "opt1", "text": "It prevents Hindsight Bias ('I knew it all along!') and lets you calibrate how accurate your assumptions actually were", "isCorrect": true },
+          { "id": "opt2", "text": "It guarantees every bet succeeds 100% of the time", "isCorrect": false },
+          { "id": "opt3", "text": "It replaces the need for Reference Class Forecasting", "isCorrect": false },
+          { "id": "opt4", "text": "It hides mistakes from the board", "isCorrect": false }
+        ],
+        "explanation": "Outcome quality isn't always equal to decision quality; a journal preserves your true pre-outcome reasoning for honest learning."
+      }
+    },
+    {
+      "id": "s_lp_ch5_l3_4",
+      "type": "tip",
+      "title": "Set 'Kill Criteria' Before Launching 🚦",
+      "content": "Before starting a risky pilot, agree in writing: *\"If user retention is under 15% by Month 3, we will sunset or pivot.\"* Pre-set kill criteria defeat Sunk Cost traps effortlessly!"
+    }
+  ]
+}

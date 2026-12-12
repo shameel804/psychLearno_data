@@ -1,0 +1,282 @@
+{
+  "id": "quiz_ch_5",
+  "chapterId": "ch_5",
+  "title": "Chapter 5 Quiz: Hypnosis, Suggestibility & Dissociation",
+  "description": "Assess your understanding of hypnotic suggestibility, Spiegel & Rainville neuroimaging, Hilgard's Hidden Observer, sociocognitive models, and clinical hypnotherapy.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch5_q1",
+      "type": "multiple_choice",
+      "question": "How does the American Psychological Association define hypnosis?",
+      "options": [
+        {"id": "opt1", "text": "A state of focused attention, reduced peripheral awareness, and enhanced capacity to respond to suggestion", "isCorrect": true},
+        {"id": "opt2", "text": "A form of Stage N3 slow-wave sleep", "isCorrect": false},
+        {"id": "opt3", "text": "Total unconsciousness like propofol anesthesia", "isCorrect": false},
+        {"id": "opt4", "text": "Involuntary mind control by another person", "isCorrect": false}
+      ],
+      "explanation": "Hypnosis is an alert, narrowed-attention waking state characterized by heightened responsiveness to suggestion.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q2",
+      "type": "true_false",
+      "question": "During hypnosis, brainwave recordings (EEG) show classic N3 slow-wave sleep delta patterns.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": false},
+        {"id": "opt2", "text": "False", "isCorrect": true}
+      ],
+      "explanation": "False. Hypnotized individuals show waking EEG patterns, not physiological sleep.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q3",
+      "type": "multiple_choice",
+      "question": "Roughly what percentage of the adult population scores in the 'high hypnotic suggestibility' range?",
+      "options": [
+        {"id": "opt1", "text": "About 10–15%", "isCorrect": true},
+        {"id": "opt2", "text": "About 95%", "isCorrect": false},
+        {"id": "opt3", "text": "0%", "isCorrect": false},
+        {"id": "opt4", "text": "About 60%", "isCorrect": false}
+      ],
+      "explanation": "Suggestibility follows a roughly bell-shaped distribution: ~10–15% high, ~70% medium, and ~10–15% low.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q4",
+      "type": "multiple_choice",
+      "question": "Which personality trait correlates most consistently with high hypnotic suggestibility?",
+      "options": [
+        {"id": "opt1", "text": "Absorption (tendency to become deeply immersed in books, films, music, or imagination)", "isCorrect": true},
+        {"id": "opt2", "text": "Low intelligence", "isCorrect": false},
+        {"id": "opt3", "text": "Gullibility in financial scams", "isCorrect": false},
+        {"id": "opt4", "text": "Extreme sleep deprivation", "isCorrect": false}
+      ],
+      "explanation": "High suggestibility reflects imaginative absorption and flexible top-down attention, not gullibility or low IQ.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch5_q5",
+      "type": "multiple_choice",
+      "question": "In Spiegel et al.'s (2016) fMRI study of hypnosis, what happened to dorsal ACC (Salience Network) activity?",
+      "options": [
+        {"id": "opt1", "text": "It decreased, reflecting reduced conflict monitoring and distraction worry", "isCorrect": true},
+        {"id": "opt2", "text": "It spiked to seizure levels", "isCorrect": false},
+        {"id": "opt3", "text": "It shifted into the cerebellum", "isCorrect": false},
+        {"id": "opt4", "text": "It stayed identical to resting wakefulness", "isCorrect": false}
+      ],
+      "explanation": "Reduced dorsal ACC activity aligns with narrowed, less self-distracted hypnotic absorption.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch5_q6",
+      "type": "multiple_choice",
+      "question": "In Spiegel et al. (2016), increased connectivity between which two regions helps hypnotic suggestions alter bodily perception?",
+      "options": [
+        {"id": "opt1", "text": "Dorsolateral prefrontal cortex (dlPFC) and the insula", "isCorrect": true},
+        {"id": "opt2", "text": "Retina and spinal cord", "isCorrect": false},
+        {"id": "opt3", "text": "Pineal gland and amygdala", "isCorrect": false},
+        {"id": "opt4", "text": "Medulla and cochlea", "isCorrect": false}
+      ],
+      "explanation": "Stronger dlPFC-insula coupling links executive suggestion to somatic/interoceptive body processing.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch5_q7",
+      "type": "multiple_choice",
+      "question": "Why do hypnotized actions often feel effortless or 'happening by themselves'?",
+      "options": [
+        {"id": "opt1", "text": "Decreased connectivity between dlPFC and the Default Mode Network (PCC) reduces self-reflective agency monitoring", "isCorrect": true},
+        {"id": "opt2", "text": "The hypnotist physically pulls invisible strings", "isCorrect": false},
+        {"id": "opt3", "text": "REM atonia paralyzes the prefrontal cortex", "isCorrect": false},
+        {"id": "opt4", "text": "Motor cortex is completely inactive", "isCorrect": false}
+      ],
+      "explanation": "Partial decoupling between dlPFC and DMN reduces ordinary self-monitoring of intention.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch5_q8",
+      "type": "multiple_choice",
+      "question": "In Rainville et al.'s (1997) hot-water PET study, hypnotic suggestions reducing pain *unpleasantness* selectively lowered activity in the:",
+      "options": [
+        {"id": "opt1", "text": "Anterior cingulate cortex (ACC)", "isCorrect": true},
+        {"id": "opt2", "text": "Primary visual cortex (V1)", "isCorrect": false},
+        {"id": "opt3", "text": "Cochlear nucleus", "isCorrect": false},
+        {"id": "opt4", "text": "Hippocampus", "isCorrect": false}
+      ],
+      "explanation": "Suggestions targeting affective pain unpleasantness selectively modulated ACC while somatosensory cortex S1 still tracked heat intensity.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch5_q9",
+      "type": "multiple_choice",
+      "question": "What did Amir Raz et al. (2005) demonstrate using hypnotic suggestion during the Stroop task?",
+      "options": [
+        {"id": "opt1", "text": "Suggesting that words were meaningless foreign symbols sharply reduced Stroop interference in high-suggestible subjects", "isCorrect": true},
+        {"id": "opt2", "text": "Hypnosis made participants completely illiterate for life", "isCorrect": false},
+        {"id": "opt3", "text": "Hypnosis had zero effect on Stroop reaction time", "isCorrect": false},
+        {"id": "opt4", "text": "Low-suggestible subjects showed stronger illusions than highs", "isCorrect": false}
+      ],
+      "explanation": "Top-down hypnotic suggestion modulated even deeply automatic word reading and ACC conflict signals.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch5_q10",
+      "type": "multiple_choice",
+      "question": "Who proposed the Neodissociation Theory of hypnosis and the 'Hidden Observer'?",
+      "options": [
+        {"id": "opt1", "text": "Ernest Hilgard", "isCorrect": true},
+        {"id": "opt2", "text": "Nicholas Spanos", "isCorrect": false},
+        {"id": "opt3", "text": "Jon Kabat-Zinn", "isCorrect": false},
+        {"id": "opt4", "text": "David Chalmers", "isCorrect": false}
+      ],
+      "explanation": "Ernest Hilgard proposed that hypnosis divides executive control behind an amnesic barrier, leaving a 'hidden observer' aware of sensory input.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q11",
+      "type": "multiple_choice",
+      "question": "How do Sociocognitive theorists (like Spanos and Kirsch) explain hypnotic phenomena?",
+      "options": [
+        {"id": "opt1", "text": "Through expectancy, imaginative involvement, social context, and cognitive strategies rather than a special altered trance state", "isCorrect": true},
+        {"id": "opt2", "text": "Through magnetic fluid flowing from the hypnotist's hands", "isCorrect": false},
+        {"id": "opt3", "text": "Through Stage N3 sleepwalking", "isCorrect": false},
+        {"id": "opt4", "text": "Through 5-HT2A receptor activation", "isCorrect": false}
+      ],
+      "explanation": "Sociocognitive models emphasize belief, expectation, and active imaginative enactment within the hypnotic context.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q12",
+      "type": "true_false",
+      "question": "Hypnosis is a reliable 'truth serum' for recovering accurate, forgotten eyewitness or childhood memories in court.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": false},
+        {"id": "opt2", "text": "False", "isCorrect": true}
+      ],
+      "explanation": "False. Hypnosis increases confidence and imaginative elaboration without improving accuracy, creating high risk of false memories.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q13",
+      "type": "true_false",
+      "question": "A skilled stage hypnotist can force a person to commit a crime or violate their deepest moral values against their will.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": false},
+        {"id": "opt2", "text": "False", "isCorrect": true}
+      ],
+      "explanation": "False. Hypnotized individuals retain moral agency and reject suggestions that conflict with their core values or safety.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q14",
+      "type": "multiple_choice",
+      "question": "Which medical condition has strong randomized-trial support for 'gut-directed hypnotherapy' (Whorwell protocol)?",
+      "options": [
+        {"id": "opt1", "text": "Irritable Bowel Syndrome (IBS)", "isCorrect": true},
+        {"id": "opt2", "text": "Type 1 diabetes", "isCorrect": false},
+        {"id": "opt3", "text": "Bacterial pneumonia", "isCorrect": false},
+        {"id": "opt4", "text": "Kidney stones", "isCorrect": false}
+      ],
+      "explanation": "Gut-directed hypnotherapy improves refractory IBS symptoms in ~70% of patients by modulating brain-gut signaling.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q15",
+      "type": "multiple_choice",
+      "question": "What benefit does clinical hypnosis provide when used before or during painful medical/surgical procedures?",
+      "options": [
+        {"id": "opt1", "text": "Reduced pain ratings, lower procedural anxiety, and decreased need for analgesic/sedative medications", "isCorrect": true},
+        {"id": "opt2", "text": "Complete replacement of surgical sterilization", "isCorrect": false},
+        {"id": "opt3", "text": "Doubled bleeding time", "isCorrect": false},
+        {"id": "opt4", "text": "Permanent loss of sensation for life", "isCorrect": false}
+      ],
+      "explanation": "Meta-analyses confirm adjunctive medical hypnosis reduces procedural pain, anxiety, and medication consumption.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q16",
+      "type": "multiple_choice",
+      "question": "How stable is an individual's hypnotic suggestibility score across adulthood?",
+      "options": [
+        {"id": "opt1", "text": "Highly stable across decades (comparable to IQ stability)", "isCorrect": true},
+        {"id": "opt2", "text": "It changes randomly every morning", "isCorrect": false},
+        {"id": "opt3", "text": "It disappears completely at age 25", "isCorrect": false},
+        {"id": "opt4", "text": "It depends solely on eye color", "isCorrect": false}
+      ],
+      "explanation": "Longitudinal studies show hypnotic suggestibility is a remarkably stable individual-difference trait.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch5_q17",
+      "type": "multiple_choice",
+      "question": "Why do stage hypnotists appear to make volunteers do silly things effortlessly?",
+      "options": [
+        {"id": "opt1", "text": "They pre-screen for high-suggestible, extroverted volunteers who want to play along in front of a cheering audience", "isCorrect": true},
+        {"id": "opt2", "text": "They use secret ultrasonic mind-control beams", "isCorrect": false},
+        {"id": "opt3", "text": "They put the entire audience into Stage N3 sleep", "isCorrect": false},
+        {"id": "opt4", "text": "Stage lights paralyze the prefrontal cortex", "isCorrect": false}
+      ],
+      "explanation": "Stage hypnosis relies on rapid pre-screening for high suggestibility plus strong social compliance and performance excitement.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q18",
+      "type": "multiple_choice",
+      "question": "In Hilgard's ice-water analgesia experiment, how did the 'Hidden Observer' communicate?",
+      "options": [
+        {"id": "opt1", "text": "Through automatic key-pressing or writing with the other hand while the speaking stream reported comfort", "isCorrect": true},
+        {"id": "opt2", "text": "Through telepathic brain-to-brain transfer", "isCorrect": false},
+        {"id": "opt3", "text": "Through REM eye movements", "isCorrect": false},
+        {"id": "opt4", "text": "It never communicated in any experiment", "isCorrect": false}
+      ],
+      "explanation": "Hilgard elicited written or key-press reports of cold/pain from a parallel cognitive stream while verbal reports stayed calm.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch5_q19",
+      "type": "multiple_choice",
+      "question": "How is clinical hypnosis best used for smoking cessation or habit change?",
+      "options": [
+        {"id": "opt1", "text": "As a focused imagery adjunct alongside Cognitive Behavioral Therapy (CBT) and motivational strategies", "isCorrect": true},
+        {"id": "opt2", "text": "As a magic instant cure requiring zero personal effort", "isCorrect": false},
+        {"id": "opt3", "text": "Only while sleeping in Stage N3", "isCorrect": false},
+        {"id": "opt4", "text": "By forcing people to smoke 50 cigarettes under trance", "isCorrect": false}
+      ],
+      "explanation": "Combining CBT with hypnotic imagery strengthens craving management and coping self-efficacy.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q20",
+      "type": "true_false",
+      "question": "Because hypnosis requires cooperation and attention, all hypnosis is ultimately a form of guided self-hypnosis.",
+      "options": [
+        {"id": "opt1", "text": "True", "isCorrect": true},
+        {"id": "opt2", "text": "False", "isCorrect": false}
+      ],
+      "explanation": "True. The clinician guides suggestions, while the participant's own brain generates the attentional and perceptual shift.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

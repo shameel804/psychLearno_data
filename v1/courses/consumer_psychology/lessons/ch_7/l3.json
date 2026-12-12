@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_7",
+  "title": "Dark Patterns & Manipulative UX Design",
+  "description": "Identify Harry Brignull's dark patterns—Roach Motel, Confirmshaming, Sneak Into Basket, and Disguised Ads.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Dark Patterns",
+  "slides": [
+    {
+      "id": "s_cp_ch7_l3_1",
+      "type": "text",
+      "title": "What Are Dark Patterns?",
+      "content": "UX researcher Harry Brignull coined 'Dark Patterns' (deceptive design patterns) for user interfaces intentionally crafted to trick people into buying, subscribing, or sharing data they didn't intend to.\n\nUnlike ethical nudges (which help people achieve their own goals), dark patterns exploit System 1 biases—status quo inertia, guilt, confusion, and asymmetric friction—against the user's interest."
+    },
+    {
+      "id": "s_cp_ch7_l3_2",
+      "type": "text",
+      "title": "Common Dark Patterns in E-Commerce",
+      "content": "Know Brignull's classic dark-pattern playbook:\n- Roach Motel: Easy 1-click sign-up, agonizing maze or phone call required to cancel.\n- Confirmshaming: Guilt-tripping opt-out wording ('No thanks, I prefer paying full price').\n- Sneak Into Basket / Pre-Selection: Pre-checking paid add-ons or donation boxes.\n- Forced Continuity: Silently charging full price after a free trial ends with zero reminder.\n- Misdirection / Disguised Ads: Styling an ad like a 'Download' button or hiding 'Reject All Cookies' in tiny low-contrast grey text."
+    },
+    {
+      "id": "s_cp_ch7_l3_3",
+      "type": "quiz",
+      "title": "Quick Check: Dark Pattern Taxonomy",
+      "content": "Classify deceptive UX patterns accurately.",
+      "quizData": {
+        "id": "q_cp_ch7_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "A cookie-consent banner shows a bright green 'Accept All' button while hiding 'Manage Preferences' as a tiny light-grey link buried in paragraph text. Which dark pattern is this?",
+        "options": [
+          { "id": "opt1", "text": "Visual Misdirection / Asymmetric Interface Interference", "isCorrect": true },
+          { "id": "opt2", "text": "Roach Motel", "isCorrect": false },
+          { "id": "opt3", "text": "Confirmshaming", "isCorrect": false },
+          { "id": "opt4", "text": "Social Proof", "isCorrect": false }
+        ],
+        "explanation": "Making consent effortless and refusal visually obscure manipulates attention and effort asymmetrically."
+      }
+    },
+    {
+      "id": "s_cp_ch7_l3_4",
+      "type": "tip",
+      "title": "Dark Patterns Hurt Long-Term Lifetime Value",
+      "content": "Even when dark patterns juice short-term quarterly revenue, they trigger chargebacks, angry reviews, churn, and regulatory fines—destroying brand equity."
+    }
+  ]
+}

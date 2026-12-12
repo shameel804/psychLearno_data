@@ -1,0 +1,64 @@
+{
+  "id": "l1",
+  "chapterId": "ch_1",
+  "title": "From Photons to Perception: Trichromatic & Opponent Processing",
+  "description": "How light wavelengths, S/M/L cones, and opponent-process neural channels construct the color experience inside your brain.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Visual Neuroscience",
+  "slides": [
+    {
+      "id": "s_pc_ch1_l1_1",
+      "type": "text",
+      "title": "Color Is Constructed, Not Physically Painted on Objects",
+      "content": "Before color can influence mood or buying behavior, your visual system has to build it. Physically, light consists of electromagnetic wavelengths (roughly 380 to 700 nanometers for human vision), and objects simply reflect some wavelengths while absorbing others. Color itself does not exist out in the world—your retina and visual cortex actively construct it.\n\n**Stage 1: Trichromatic Theory (Young-Helmholtz)**\nYour retina contains three types of cone photoreceptors tuned to overlapping bands of wavelengths:\n- **S-cones (Short):** Peak sensitivity near blue-violet wavelengths.\n- **M-cones (Medium):** Peak sensitivity near green wavelengths.\n- **L-cones (Long):** Peak sensitivity near yellow-red wavelengths.\n\nEvery hue you see begins as a **ratio of activation** across these three cone types. Because no single cone can tell hue apart from brightness on its own, your brain compares their relative firing rates."
+    },
+    {
+      "id": "s_pc_ch1_l1_2",
+      "type": "text",
+      "title": "Stage 2: Opponent-Process Theory & Afterimages",
+      "content": "Once cones fire, signals pass to retinal ganglion cells and the lateral geniculate nucleus (LGN), which reorganize cone outputs into **three opponent channels** (proposed by Ewald Hering):\n- **Red vs. Green** (L-cone vs. M-cone comparison)\n- **Blue vs. Yellow** (S-cone vs. combined L+M comparison)\n- **Black vs. White** (overall luminance)\n\nBecause each channel fires in one direction for one pole and inhibits for the opposite pole, you can imagine a yellowish-red (orange) or bluish-green (teal), but never a \"reddish-green\" or \"bluish-yellow.\" Opponent wiring also explains **negative afterimages**: staring at bright green fatigues green-signaling cells, so when you look at a blank white wall, the un-fatigued red pole rebounds and paints a ghostly magenta square."
+    },
+    {
+      "id": "s_pc_ch1_l1_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Test how trichromatic and opponent-process stages work together.",
+      "quizData": {
+        "id": "q_pc_ch1_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why can humans perceive a 'bluish-green' (teal) but cannot perceive a 'reddish-green'?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Red and green are wired as opposing poles of the same neural channel, so one inhibits the other",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Humans lack L-cones and M-cones in the central fovea",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Green wavelengths cancel out red wavelengths in the air before reaching the eye",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Teal is detected exclusively by rod photoreceptors during daylight",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "In Hering's opponent-process stage, red and green share a single opponent channel (one excites, the other inhibits), making simultaneous 'reddish-green' impossible under normal viewing. Blue and green belong to separate channels, so they combine freely into teal."
+      }
+    },
+    {
+      "id": "s_pc_ch1_l1_4",
+      "type": "tip",
+      "title": "Why Color Constancy Matters in Psychology",
+      "content": "Your brain also performs **color constancy**—automatically discounting the color of ambient lighting (warm sunset vs. cool office LED) so a white sheet of paper still looks white. That means color psychology never operates on raw wavelengths in isolation; it operates on **perceived color relative to surrounding illumination and contrast**, a principle that explains famous illusions like \"The Dress\" (white/gold vs. blue/black) and why identical brand colors look wildly different on matte paper versus glowing OLED screens."
+    }
+  ]
+}

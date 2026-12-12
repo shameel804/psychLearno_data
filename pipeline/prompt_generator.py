@@ -1,63 +1,92 @@
-import os
 from pathlib import Path
+from typing import Optional
+
+from .course_catalog import REPO_ROOT, get_course_by_id
+
 
 def generate_prompts_for_course(course_id: str, course_name: str, staging_dir: str) -> int:
-    """Generates the prompt instructions for the AI agent."""
+    """Generate prompt instruction files for the AI agent."""
     prompts_dir = Path(staging_dir) / course_id / "prompts"
     prompts_dir.mkdir(parents=True, exist_ok=True)
-    
-    # Read the base template
+
     base_template_path = Path("course_generation_prompt.txt")
+    if not base_template_path.exists():
+        base_template_path = REPO_ROOT / "course_generation_prompt.txt"
     if not base_template_path.exists():
         print(f"Error: {base_template_path} not found.")
         return 0
-        
-    with open(base_template_path, "r", encoding="utf-8") as f:
-        template_content = f.read()
-        
-    # Replace placeholders
+
+    template_content = base_template_path.read_text(encoding="utf-8")
+
     prompt_content = template_content.replace("COURSE_NAME", course_name)
     prompt_content = prompt_content.replace("Course id:", f"Course id: {course_id}")
     prompt_content = prompt_content.replace("[course_id]", course_id)
     prompt_content = prompt_content.replace("[course_name]", course_name)
-    
-    # Write the main prompt
+
     main_prompt_path = prompts_dir / "01_course_generation.txt"
-    with open(main_prompt_path, "w", encoding="utf-8") as f:
-        f.write(prompt_content)
-        
+    main_prompt_path.write_text(prompt_content, encoding="utf-8")
+
     return 1
 
-def generate_master_instructions(course_id: str, course_name: str, staging_dir: str) -> str:
-    """Generates the master instruction file for the agent."""
+
+def generate_master_instructions(
+    course_id: str,
+    course_name: str,
+    staging_dir: str,
+    course_meta: Optional[dict] = None,
+) -> str:
+    """Generate the master instruction file for the AI agent."""
     base_dir = Path(staging_dir) / course_id
     raw_dir = base_dir / "raw"
     raw_dir.mkdir(parents=True, exist_ok=True)
-    
+
+    if course_meta is None:
+        try:
+            course_meta = get_course_by_id(course_id)
+        except Exception:
+            course_meta = None
+
+    meta_block = ""
+    if course_meta:
+        category = course_meta.get("category", "")
+        description = course_meta.get("description", "")
+        hours = course_meta.get("estimatedHours", "")
+        meta_block = f"""
+## Course Metadata (from `constants.dart`)
+- **Category:** {category}
+- **Estimated Hours:** {hours}
+- **Target Description:** {description}
+"""
+
     instructions_path = base_dir / "INSTRUCTIONS.md"
-    
-    content = f"""# Course Generation: {course_name} ({course_id})
+    content = f"""# Course Generation: {course_name} (`{course_id}`)
 
-You are tasked with generating the full course '{course_name}'.
-
+You are tasked with generating the full course **{course_name}** (`{course_id}`).
+{meta_block}
 ## Agent Workflow
-To ensure accuracy, you must track your own progress and constantly validate your generated files.
-1. **Initialize Task Tracker:** Create a `task.md` file in root folder with a checklist of all components to generate (e.g. Chapters, Lessons, Quizzes, Tasks, Side Quests, Projects).
-2. **Update Progress:** As you complete each chunk of work, mark it as `[x]` in your `task.md`.
-3. **Validate Your Work:** After generating each logical group of files (e.g. after generating all quizzes, or all side quests), you MUST run the validation script from the terminal to catch errors immediately:
-   `./generate_pipeline.py validate-raw "{course_id}"`
-4. **Fix Errors:** If the validation command returns errors, fix the JSON schemas before moving to the next item on your checklist.
+To ensure accuracy, track your progress and strictly validate every file:
+1. **Initialize Task Tracker:** Maintain a checklist inside `staging/{course_id}/task.md` covering Chapters, Lessons & Tasks per chapter, Quizzes, Side Quests, Projects, and Final Validation/Processing.
+2. **Update Progress:** Mark each completed chunk `[x]` as you go.
+3. **Validate Incrementally & Strictly:** After each logical group of files, run:
+   `python3 generate_pipeline.py validate-raw "{course_id}"`
+   Before running `process`, run full strict validation:
+   `python3 generate_pipeline.py validate-raw "{course_id}" --strict-missing`
+4. **Rectify & Report Errors:** If validation returns ANY error:
+   - Fix the broken JSON file(s) immediately.
+   - Explicitly display in your log/output **(a) what exact error occurred** and **(b) what the AI did to solve it**, then re-run validation until 0 errors remain.
+5. **Finalize, Process & Clean Staging:**
+   - Run: `python3 generate_pipeline.py process "{course_id}" --clean-staging`
+   - Verify final output: `python3 generate_pipeline.py validate "{course_id}"`
 
 ## Generation Steps
-1. **Read Prompt:** Read the exact formatting requirements in `prompts/01_course_generation.txt`.
-2. **Generate Continuously:** Follow the rules to generate the entire course.
-3. **Save Files:** Save the generated JSON files into the `raw/` directory (e.g. `raw/chapters.json`, `raw/quizzes/ch_1.json`, `raw/projects/project1.json`).
+1. **Read Prompt:** Read every schema and pedagogical rule in `staging/{course_id}/prompts/01_course_generation.txt`.
+2. **Generate Continuously:** Follow the rules to generate the entire course without shortcuts or placeholders.
+3. **Save Files:** Save all generated JSON files inside `staging/{course_id}/raw/` (e.g. `raw/chapters.json`, `raw/lessons/ch_1/index.json`, `raw/lessons/ch_1/l1.json`, `raw/lessons/ch_1/tasks.json`, `raw/lessons/ch_1/tasks/task1.json`, `raw/quizzes/ch_1.json`, `raw/side_quests.json`, `raw/side_quests/sq_{course_id}_1.json`, `raw/projects.json`, `raw/projects/project1.json`).
 
 **Important Requirements:**
-- Make sure all generated files are valid JSON without any markdown code blocks wrapped around them when you save them to disk.
-- For content inside the JSON, NEVER wrap tabular data in code blocks. Use standard Markdown tables (e.g. | Column | Column |).
+- Every file on disk must be raw valid JSON (never wrap JSON files in markdown code fences).
+- Never use LaTeX math formatting (`$$`, `\\frac`, `\\mathbf`, `\\mathbb`, `$x$`, etc.). Use plain Unicode and Markdown.
+- Never wrap Markdown tables inside triple-backtick code blocks. Use standard Markdown tables (`| Col | Col |`).
 """
-    with open(instructions_path, "w", encoding="utf-8") as f:
-        f.write(content)
-        
+    instructions_path.write_text(content, encoding="utf-8")
     return str(instructions_path)

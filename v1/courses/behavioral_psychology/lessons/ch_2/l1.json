@@ -1,0 +1,53 @@
+{
+  "id": "l1",
+  "chapterId": "ch_2",
+  "title": "Pavlov's Discovery: NS, US, UR, CS & CR",
+  "description": "Decode the five building blocks of classical conditioning and see how reflexes link to neutral cues.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Core Mechanics",
+  "slides": [
+    {
+      "id": "s_bp_ch2_l1_1",
+      "type": "text",
+      "title": "The Bell That Made Dogs Hungry 🔔",
+      "content": "# Ivan Pavlov's Classical Conditioning\n\nRussian physiologist **Ivan Pavlov** was studying digestion in dogs when he noticed something surprising: the dogs started salivating *before* food touched their tongues—as soon as they heard the lab assistant's footsteps!\n\nPavlov mapped **classical conditioning** (learning by **association** between two stimuli) into five exact terms:\n\n| Term | Meaning | Pavlov's Dog Example |\n| :--- | :--- | :--- |\n| **NS (Neutral Stimulus)** | Initially triggers no reflex | A bell/tone before training |\n| **US (Unconditioned Stimulus)** | Naturally triggers a reflex with zero learning | Meat powder / food |\n| **UR (Unconditioned Response)** | Natural, unlearned reflex | Salivating to food |\n| **CS (Conditioned Stimulus)** | Formerly neutral cue, now learned predictor | The bell after repeated pairing with food |\n| **CR (Conditioned Response)** | Learned response to the CS | Salivating to the bell alone |"
+    },
+    {
+      "id": "s_bp_ch2_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Pavlov's Terms 🔔",
+      "content": "",
+      "quizData": {
+        "id": "q_bp_ch2_l1_1",
+        "type": "multiple_choice",
+        "question": "A cat runs to the kitchen whenever it hears the electric can opener whirring, because the whirring always happens right before canned food arrives. What is the Conditioned Stimulus (CS)?",
+        "options": [
+          { "id": "opt1", "text": "The sound of the electric can opener", "isCorrect": true },
+          { "id": "opt2", "text": "The canned food itself", "isCorrect": false },
+          { "id": "opt3", "text": "Salivating while chewing the food", "isCorrect": false },
+          { "id": "opt4", "text": "Feeling hungry after fasting", "isCorrect": false }
+        ],
+        "explanation": "The can-opener sound started neutral and became a learned predictor (CS) of food (US).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_bp_ch2_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Forward Conditioning ⏱️",
+      "content": "",
+      "quizData": {
+        "id": "q_bp_ch2_l1_2",
+        "type": "true_false",
+        "question": "Classical conditioning works best when the Neutral Stimulus (like a bell) is presented just BEFORE the Unconditioned Stimulus (food), so it acts as a reliable predictive signal.",
+        "options": [
+          { "id": "opt1", "text": "True", "isCorrect": true },
+          { "id": "opt2", "text": "False", "isCorrect": false }
+        ],
+        "explanation": "True. Forward (delayed) conditioning is strongest because the CS predicts the upcoming US.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

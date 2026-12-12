@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_6",
+  "title": "Neuromarketing Tools: fMRI, EEG, Eye-Tracking & GSR",
+  "description": "Compare neuroimaging and biometric tools—spatial vs. temporal resolution—and spot reverse-inference hype.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Neuroscience Methods",
+  "slides": [
+    {
+      "id": "s_cp_ch6_l1_1",
+      "type": "text",
+      "title": "Why Measure Beyond Surveys?",
+      "content": "Traditional focus groups and surveys suffer from social desirability bias and poor self-insight—people often cannot articulate why an ad grabbed them in 300 milliseconds.\n\nConsumer neuroscience supplements behavioral data with four core tools:\n- fMRI: Measures blood-oxygen changes (BOLD) deep in the brain. High spatial resolution (millimeters), slow temporal resolution (seconds), expensive.\n- EEG: Measures electrical scalp waves. Millisecond temporal speed (great for second-by-second video ads), low deep-brain spatial precision.\n- Eye-Tracking: Tracks gaze fixations and saccades on shelves/screens.\n- GSR / Facial Coding: Tracks physiological arousal (sweat conductance) and micro-expressions."
+    },
+    {
+      "id": "s_cp_ch6_l1_2",
+      "type": "warning",
+      "title": "The Reverse Inference Fallacy",
+      "content": "Be deeply skeptical of vendors claiming 'Brain Region X lit up, therefore the customer felt Love/Trust/Desire!'\n\nThat is Reverse Inference (Russell Poldrack): most brain regions—like the amygdala, insula, or prefrontal cortex—participate in MANY different mental states (arousal, disgust, fear, excitement, surprise). Neuroimaging works best alongside tight experimental controls and real behavioral choices."
+    },
+    {
+      "id": "s_cp_ch6_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Neuroimaging Trade-Offs",
+      "content": "Match the right neuroscience tool to the research question.",
+      "quizData": {
+        "id": "q_cp_ch6_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "A creative team wants to know at which exact millisecond of a 30-second video commercial viewers experience an attention spike, and which part of the frame they look at. Which pairing fits best?",
+        "options": [
+          { "id": "opt1", "text": "EEG (millisecond temporal resolution) + Eye-Tracking (gaze fixations)", "isCorrect": true },
+          { "id": "opt2", "text": "fMRI alone (5-second hemodynamic lag and no gaze map)", "isCorrect": false },
+          { "id": "opt3", "text": "Post-campaign paper survey 3 weeks later", "isCorrect": false },
+          { "id": "opt4", "text": "Wait-to-fail focus groups", "isCorrect": false }
+        ],
+        "explanation": "EEG tracks millisecond-level neural engagement across video frames, while eye-tracking pinpoints exact visual targets."
+      }
+    },
+    {
+      "id": "s_cp_ch6_l1_4",
+      "type": "tip",
+      "title": "Neuro + Behavior Beats Neuro Alone",
+      "content": "The best consumer neuroscience studies (e.g., Berns & Moore; Venkatraman et al.) combine neural measures with real purchase decisions or out-of-sample market sales—never treating brain scans as magic standalone crystal balls."
+    }
+  ]
+}

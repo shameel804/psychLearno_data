@@ -1,0 +1,146 @@
+{
+  "id": "l1",
+  "chapterId": "ch_2",
+  "title": "The Brain's Reward Circuitry & Dopamine",
+  "description": "Map the mesolimbic dopamine pathway—VTA, nucleus accumbens, and prefrontal cortex—and discover how reward prediction error drives learning and anticipation.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Reward Neuroscience",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "The Brain's Motivation Highway 🧠",
+      "content": "# Inside the Mesolimbic Dopamine Pathway\n\nIn the 1950s, **James Olds and Peter Milner** accidentally discovered that rats would press a lever thousands of times an hour—even ignoring food—just to deliver tiny electrical pulses to a specific brain circuit. They had stumbled onto the brain's **reward pathway**.\n\nToday, we know this system is powered by the **mesolimbic dopamine pathway**, which acts like a **scout and spotlight** telling the brain: *\"Pay attention! Something valuable is ahead—go get it!\"*\n\n| Brain Region | Role in the Circuit | Everyday Analogy |\n| :--- | :--- | :--- |\n| **Ventral Tegmental Area (VTA)** | Midbrain factory that manufactures and fires **dopamine** | The power plant sending out voltage |\n| **Nucleus Accumbens (NAc)** | Key hub in the ventral striatum that translates dopamine into energized action | The accelerator pedal driving approach behavior |\n| **Prefrontal Cortex (PFC)** | Weighs long-term consequences, plans steps, and applies top-down brakes | The wise navigator checking the map before turning |"
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Reward Circuitry 🔌",
+      "content": "",
+      "quizData": {
+        "id": "q_ch2_l1_1",
+        "type": "multiple_choice",
+        "question": "In the mesolimbic pathway, which structure produces dopamine and projects it to the nucleus accumbens to energize goal-directed behavior?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The Ventral Tegmental Area (VTA)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "The Ventromedial Hypothalamus (VMH)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The Primary Visual Cortex",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The Cerebellum",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The Ventral Tegmental Area (VTA) in the midbrain synthesizes dopamine and sends projections to the nucleus accumbens (NAc) and prefrontal cortex (PFC).",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "Reward Prediction Error: Surprise Is the Teacher ⚡",
+      "content": "## Dopamine Tracks Surprise, Not Just Pleasure\n\nNeuroscientist **Wolfram Schultz** recorded single dopamine neurons in the VTA and uncovered a surprising rule: **dopamine does not simply fire when you get a reward—it fires when a reward is *better than expected*.**\n\nThis learning signal is called **Reward Prediction Error (RPE)**:\n\n* **Positive RPE (Better than expected)**: You expect a plain Tuesday and find a surprise 20-dollar bill in your coat. Dopamine **spikes**, stamping in *\"Remember what led to this!\"*\n* **Zero RPE (Exactly as expected)**: You expect your regular morning coffee and get it. Dopamine **stays flat**—the cue (smelling coffee) now triggers the spike instead of the sip itself.\n* **Negative RPE (Worse than expected)**: You expect a bonus and get nothing. Dopamine **dips below baseline**, creating a sting of disappointment that updates your expectations.\n\nOver time, the dopamine spike **shifts backward in time** from the reward itself to the earliest **cue** that predicts it (like the chime of a notification or the smell of fresh pizza)."
+    },
+    {
+      "id": "s_l1_4",
+      "type": "quiz",
+      "title": "Quick Check: Reward Prediction Error 🎯",
+      "content": "",
+      "quizData": {
+        "id": "q_ch2_l1_2",
+        "type": "multiple_choice",
+        "question": "You open your favorite bakery expecting your usual croissant, only to find they are completely sold out. What happens to dopamine firing in your VTA?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It dips below baseline, signaling a negative reward prediction error",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It spikes sharply because you smelled the bakery",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It stays permanently elevated until you eat something else",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "The prefrontal cortex shuts down the VTA permanently",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "When an expected reward fails to arrive, the brain registers a negative reward prediction error—a transient dip in dopamine below baseline that helps recalibrate future predictions.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_5",
+      "type": "warning",
+      "title": "The 'Dopamine = Happiness' Myth ⚠️",
+      "content": "## Dopamine Is About Pursuit, Not Satisfaction\n\nPop science often calls dopamine \"the pleasure molecule.\" That is inaccurate—and misleading!\n\n* Dopamine peaks **before** you get the reward, while you are **chasing, anticipating, or scrolling**.\n* Variable, unpredictable rewards (slot machines, social media feeds, mystery loot boxes) keep **Reward Prediction Error** firing again and again because you never know when the next surprise hit will land.\n* Meanwhile, your **prefrontal cortex (PFC)** can steer or inhibit these impulses—but stress, sleep deprivation, and exhaustion weaken PFC brakes, letting VTA-to-NAc urges take the wheel."
+    },
+    {
+      "id": "s_l1_6",
+      "type": "tip",
+      "title": "Pro Tip: Use Cues & Small Wins to Work With Your VTA 💡",
+      "content": "### Hacking Prediction Error for Good Habits\n\nSince dopamine responds to **cues** and **unexpected progress**, you can align your biology with long-term goals:\n\n* **Pair a clear cue** (same desk, same playlist) with a tiny, achievable first step so your brain learns to anticipate momentum.\n* **Celebrate micro-milestones**: Checking off a small step gives a mini positive RPE that keeps the nucleus accumbens engaged on multi-week projects."
+    },
+    {
+      "id": "s_l1_7",
+      "type": "exercise",
+      "title": "Practice: Spot the Cue Shift 🔍",
+      "content": "### Trace Your Own Anticipation Spike\n\nThink of one daily treat or habit (morning coffee, checking messages, gaming):\n1. Notice the **earliest cue** (hearing the kettle boil, seeing a red badge).\n2. Compare how energized you feel **right before** vs. **5 minutes after**.\n\nThat pre-reward surge is your VTA-to-nucleus-accumbens circuit in action—energizing pursuit long before the reward arrives."
+    },
+    {
+      "id": "s_l1_8",
+      "type": "quiz",
+      "title": "Mastery Check: Dopamine & Learning 🏆",
+      "content": "",
+      "quizData": {
+        "id": "q_ch2_l1_3",
+        "type": "multiple_choice",
+        "question": "Why do unpredictable, intermittent rewards (like refreshing a social feed) keep dopamine signaling active longer than predictable rewards?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Uncertainty prevents the brain from fully predicting the outcome, repeatedly generating positive reward prediction errors",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Predictable rewards destroy nucleus accumbens neurons",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Unpredictable rewards bypass the VTA completely",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Social feeds directly release leptin into the bloodstream",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "When rewards are predictable, prediction error drops to zero. Uncertainty keeps prediction error alive, triggering repeated dopamine bursts during anticipation.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

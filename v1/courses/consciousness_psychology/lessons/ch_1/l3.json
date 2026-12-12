@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_1",
+  "title": "Neural Correlates of Consciousness (NCC)",
+  "description": "How neuroscientists use binocular rivalry and masking to isolate the minimal brain activity sufficient for conscious perception.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Brain Mechanisms",
+  "slides": [
+    {
+      "id": "s_cp_ch1_l3_1",
+      "type": "text",
+      "title": "Defining the Neural Correlates of Consciousness (NCC)",
+      "content": "Coined and championed by **Francis Crick and Christof Koch**, the **Neural Correlates of Consciousness (NCC)** are the *minimal set of neuronal events and mechanisms jointly sufficient for a specific conscious percept*.\n\nNotice the word **minimal**: your heartbeat and brainstem breathing centers are *necessary* prerequisites (background enabling conditions) for you to stay alive and conscious, yet they don't encode whether you are seeing a face or a house. Scientists want to pinpoint the exact cortical/thalamic circuits whose firing changes *whenever* your conscious experience changes."
+    },
+    {
+      "id": "s_cp_ch1_l3_2",
+      "type": "text",
+      "title": "How Do We Isolate NCC? Binocular Rivalry & Masking",
+      "content": "To separate unconscious sensory input from conscious awareness, researchers keep the **physical stimulus constant** while **conscious perception flips**:\n- **Binocular Rivalry:** Present a house to the left eye and a face to the right eye simultaneously. Instead of seeing a blended monster, your conscious awareness alternates every few seconds between *only* the house and *only* the face! Neurons in early V1 track both images, whereas higher temporal/frontoparietal neurons flip in lockstep with what you *consciously see*.\n- **Backward Masking:** Flash a word for 30 milliseconds followed immediately by a scrambled pattern ('mask'). Unmasked, you see the word; masked, the retina and V1 still process it, yet conscious awareness vanishes."
+    },
+    {
+      "id": "s_cp_ch1_l3_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Verify how binocular rivalry isolates Neural Correlates of Consciousness.",
+      "quizData": {
+        "id": "q_cp_ch1_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why is binocular rivalry such a powerful experimental tool for finding the Neural Correlates of Consciousness (NCC)?",
+        "options": [
+          {"id": "opt1", "text": "The physical images entering the eyes stay constant while conscious perception flips, isolating brain activity tied to awareness", "isCorrect": true},
+          {"id": "opt2", "text": "It blinds one eye permanently to test pain reflexes", "isCorrect": false},
+          {"id": "opt3", "text": "It eliminates all brainstem activity", "isCorrect": false},
+          {"id": "opt4", "text": "It forces both eyes to see identical blank screens", "isCorrect": false}
+        ],
+        "explanation": "By holding physical input constant while subjective perception alternates between face and house, researchers can see which neurons track conscious awareness rather than mere retinal stimulation."
+      }
+    },
+    {
+      "id": "s_cp_ch1_l3_4",
+      "type": "tip",
+      "title": "Not All Brain Tissue Contributes Equally",
+      "content": "The **cerebellum** contains roughly 4x more neurons than the entire cerebral cortex (~69 billion vs. ~16 billion), yet people born without a cerebellum—or who lose much of it—remain **fully conscious**! Pure neuron count isn't enough; specific recurrent cortical-thalamic architecture matters."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "sq_psychology_of_sleep_1",
+  "title": "Sleep Architecture & Two-Process Diagnostics",
+  "description": "Diagnose NREM/REM waveforms, Process S adenosine dynamics, and Process C circadian phase shifts.",
+  "triggerChapterIndex": 1,
+  "xpReward": 120,
+  "estimatedMinutes": 8,
+  "metadata": {
+    "type": "scenario_analysis"
+  },
+  "questions": [
+    {
+      "id": "sq1_q1",
+      "type": "multiple_choice",
+      "question": "During a polysomnography (PSG) lab study, a sleeping volunteer shows high-amplitude slow delta waves (0.5–4 Hz), slow heart rate, and deep unresponsiveness. Which sleep stage are they in?",
+      "options": [
+        { "id": "opt1", "text": "NREM Stage 3 (N3 / Slow-Wave Sleep)", "isCorrect": true },
+        { "id": "opt2", "text": "REM Sleep", "isCorrect": false },
+        { "id": "opt3", "text": "NREM Stage 1 (N1 drowsiness)", "isCorrect": false },
+        { "id": "opt4", "text": "Alert beta wakefulness", "isCorrect": false }
+      ],
+      "explanation": "N3 slow-wave sleep is characterized by large slow delta EEG waves and dominates the first third of the night.",
+      "xpReward": 20,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q2",
+      "type": "multiple_choice",
+      "question": "Why is REM sleep often called 'paradoxical sleep'?",
+      "options": [
+        { "id": "opt1", "text": "Cortical EEG activity looks fast and active—almost like waking—yet voluntary skeletal muscles are paralyzed (muscle atonia)", "isCorrect": true },
+        { "id": "opt2", "text": "Because people never dream during REM sleep", "isCorrect": false },
+        { "id": "opt3", "text": "Because heart rate stops completely during REM", "isCorrect": false },
+        { "id": "opt4", "text": "Because REM occurs only in the first 5 minutes of sleep", "isCorrect": false }
+      ],
+      "explanation": "REM combines a highly active dreaming brain with brainstem-enforced motor atonia so you don't act out dreams.",
+      "xpReward": 20,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q3",
+      "type": "multiple_choice",
+      "question": "If someone normally sleeps 11 PM to 7 AM (8 hours) but sets an early 4:30 AM alarm for a flight, which sleep stage gets cut MOST disproportionately?",
+      "options": [
+        { "id": "opt1", "text": "REM sleep, because REM episodes lengthen dramatically in the final third of the night while N3 dominates early night", "isCorrect": true },
+        { "id": "opt2", "text": "N1 sleep", "isCorrect": false },
+        { "id": "opt3", "text": "N3 slow-wave sleep only", "isCorrect": false },
+        { "id": "opt4", "text": "All stages are cut in equal 100% proportions", "isCorrect": false }
+      ],
+      "explanation": "Sleep architecture shifts across the night: deep N3 is front-loaded in early cycles, whereas long REM periods cluster in the early morning hours.",
+      "xpReward": 20,
+      "difficulty": 2
+    },
+    {
+      "id": "sq1_q4",
+      "type": "multiple_choice",
+      "question": "In Alexander Borbély's Two-Process Model, how does caffeine keep you feeling temporarily alert after 18 hours awake?",
+      "options": [
+        { "id": "opt1", "text": "Caffeine acts as an adenosine receptor antagonist—blocking Process S sleep-pressure signals without actually clearing adenosine", "isCorrect": true },
+        { "id": "opt2", "text": "Caffeine permanently destroys adenosine in the bloodstream", "isCorrect": false },
+        { "id": "opt3", "text": "Caffeine resets the SCN clock to noon instantly", "isCorrect": false },
+        { "id": "opt4", "text": "Caffeine replaces slow-wave sleep", "isCorrect": false }
+      ],
+      "explanation": "Once caffeine wears off, accumulated adenosine floods receptors—causing the classic 'caffeine crash.'",
+      "xpReward": 20,
+      "difficulty": 1
+    },
+    {
+      "id": "sq1_q5",
+      "type": "multiple_choice",
+      "question": "Why does an all-nighter student often feel a surprising 'second wind' of alertness around 9:00 AM despite high Process S sleep pressure?",
+      "options": [
+        { "id": "opt1", "text": "Process C (the circadian pacemaker in the SCN) sends a strong daytime alerting signal that temporarily opposes Process S", "isCorrect": true },
+        { "id": "opt2", "text": "Because all-nighters erase sleep debt automatically", "isCorrect": false },
+        { "id": "opt3", "text": "Because adenosine drops to zero at 9:00 AM without sleeping", "isCorrect": false },
+        { "id": "opt4", "text": "Because melatonin peaks at 9:00 AM", "isCorrect": false }
+      ],
+      "explanation": "Process C and Process S operate independently; morning circadian drive briefly masks mounting sleep pressure.",
+      "xpReward": 20,
+      "difficulty": 2
+    },
+    {
+      "id": "sq1_q6",
+      "type": "multiple_choice",
+      "question": "What does 'Social Jet Lag' refer to in modern sleep chronobiology?",
+      "options": [
+        { "id": "opt1", "text": "The weekly mismatch between early weekday alarm schedules and late weekend sleep-ins, mimicking flying across time zones every Monday", "isCorrect": true },
+        { "id": "opt2", "text": "Feeling tired after attending a birthday party", "isCorrect": false },
+        { "id": "opt3", "text": "Flying first-class across the Atlantic", "isCorrect": false },
+        { "id": "opt4", "text": "Sleeping 8 hours at the exact same time daily", "isCorrect": false }
+      ],
+      "explanation": "Till Roenneberg showed that 2–3 hour weekend schedule swings chronically misalign Process C.",
+      "xpReward": 20,
+      "difficulty": 1
+    }
+  ]
+}

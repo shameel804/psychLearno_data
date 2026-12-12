@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_1",
+  "title": "Persuasive Design: Nir Eyal's Hook Model & Fogg Behavior Model",
+  "description": "Analyze Trigger -> Action -> Variable Reward -> Investment and BJ Fogg's B = MAP framework.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Persuasive Design",
+  "slides": [
+    {
+      "id": "s_sm_ch1_l3_1",
+      "type": "text",
+      "title": "BJ Fogg's Behavior Model (B = MAP)",
+      "content": "Stanford researcher BJ Fogg modeled behavior as happening when three elements converge simultaneously: Motivation, Ability (ease/simplicity), and a Prompt (trigger).\n\nTech designers make the target action ridiculously EASY (high Ability—one thumb tap, instant face-unlock, pre-loaded video) so even tiny flickers of boredom or curiosity (low Motivation) are enough to trigger a 30-minute session."
+    },
+    {
+      "id": "s_sm_ch1_l3_2",
+      "type": "text",
+      "title": "Nir Eyal's Hook Model",
+      "content": "Nir Eyal mapped habit-forming apps into a four-step loop:\n1. Trigger: Starts External (red badge, chime), then becomes Internal (boredom, awkward silence in an elevator, loneliness).\n2. Action: Simplest tap/swipe for a reward.\n3. Variable Reward: Social validation ('Tribe'), novel info/videos ('Hunt'), or streak completion ('Self').\n4. Investment: Following accounts, saving posts, building playlists—storing value so the algorithm hooks you even better tomorrow."
+    },
+    {
+      "id": "s_sm_ch1_l3_3",
+      "type": "quiz",
+      "title": "Quick Check: Hook Model & Fogg",
+      "content": "Identify the stages of habit-forming app design.",
+      "quizData": {
+        "id": "q_sm_ch1_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Every time a user feels 5 seconds of boredom in a grocery line, she reaches for her phone automatically without any notification ringing. In Nir Eyal's Hook Model, boredom has become an:",
+        "options": [
+          { "id": "opt1", "text": "Internal Trigger", "isCorrect": true },
+          { "id": "opt2", "text": "External Badge", "isCorrect": false },
+          { "id": "opt3", "text": "Stopping Cue", "isCorrect": false },
+          { "id": "opt4", "text": "Lateral Reading Check", "isCorrect": false }
+        ],
+        "explanation": "Once an app pairs repeatedly with boredom, stress, or loneliness, those emotions automatically trigger checking."
+      }
+    },
+    {
+      "id": "s_sm_ch1_l3_4",
+      "type": "tip",
+      "title": "Reverse Fogg's Equation for Self-Control",
+      "content": "To break an unwanted app habit, attack Ability (ease): log out, move the icon off your home screen, or require a screen-time passcode—making mindless taps take effort."
+    }
+  ]
+}

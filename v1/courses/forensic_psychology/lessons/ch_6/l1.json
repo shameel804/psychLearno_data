@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_6",
+  "title": "From Gut Guesses to Actuarial & Structured Risk Assessment",
+  "description": "See why unstructured clinical 'dangerousness' predictions fail—and how actuarial and SPJ models beat them.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Risk Science",
+  "slides": [
+    {
+      "id": "s_fp_ch6_l1_1",
+      "type": "text",
+      "title": "Why Unstructured Clinical Prediction Fails ⚠️",
+      "content": "In 1981, **John Monahan** reviewed early psychiatric predictions of 'dangerousness' and found an alarming truth: **unstructured clinical judgment was wrong roughly 2 out of 3 times** (huge false-positive rates!).\n\nWhy? Humans over-weight vivid anecdotes, ignore **base rates**, and let biases color gut instincts—just as **Paul Meehl** showed in his classic comparison of clinical vs. statistical prediction."
+    },
+    {
+      "id": "s_fp_ch6_l1_2",
+      "type": "text",
+      "title": "Three Generations of Violence Risk Assessment 📊",
+      "content": "| Generation | Approach | Strengths & Limits |\n|---|---|---|\n| **1st: Unstructured Clinical** | Interview + gut impression | Poor reliability, high bias (rarely defensible alone) |\n| **2nd: Actuarial** (e.g., *Static-99R*, *VRAG*) | Weighted statistical formula of validated risk factors | High consistency, yet relies heavily on unchangeable past history |\n| **3rd: Structured Professional Judgment (SPJ)** (e.g., *HCR-20*) | Standardized checklist of empirical factors + individualized **risk-management plan** | Combines scientific rigor with actionable treatment flexibility |"
+    },
+    {
+      "id": "s_fp_ch6_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Risk Assessment Models 🔍",
+      "content": "Compare the three generations of risk tools.",
+      "quizData": {
+        "id": "q_fp_ch6_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why is Structured Professional Judgment (like the HCR-20) widely preferred over purely unstructured clinical judgment?",
+        "options": [
+          { "id": "opt1", "text": "It grounds evaluation in empirically validated risk factors while guiding individualized treatment and risk-management planning", "isCorrect": true },
+          { "id": "opt2", "text": "Because unstructured clinical guesses are 99% accurate", "isCorrect": false },
+          { "id": "opt3", "text": "Because HCR-20 ignores past violence completely", "isCorrect": false },
+          { "id": "opt4", "text": "Because SPJ guarantees zero future error", "isCorrect": false }
+        ],
+        "explanation": "SPJ pairs empirical checklist consistency with clinical risk-management planning."
+      }
+    },
+    {
+      "id": "s_fp_ch6_l1_4",
+      "type": "tip",
+      "title": "Predict Risk, Not Certainty 🎯",
+      "content": "Forensic psychologists never say *\"He will definitely reoffend\"* or *\"Zero risk.\"* Good risk assessment estimates **probability, conditions, and what interventions lower risk**!"
+    }
+  ]
+}

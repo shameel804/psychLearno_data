@@ -1,0 +1,53 @@
+{
+  "id": "l1",
+  "chapterId": "ch_4",
+  "title": "Continuous vs. Partial Reinforcement",
+  "description": "See why rewarding every single rep builds habits fast, while unpredictable rewards make habits last.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Schedules",
+  "slides": [
+    {
+      "id": "s_bp_ch4_l1_1",
+      "type": "text",
+      "title": "Every Time vs. Sometimes 🎰",
+      "content": "# Continuous vs. Partial Reinforcement\n\n* **Continuous Reinforcement (CRF)**: Rewarding **every single** correct response (e.g., giving a puppy a treat every time it sits). Best for **fast initial learning**, because the link between action and reward is crystal clear.\n* **Partial (Intermittent) Reinforcement**: Rewarding only **some** responses. Slower to start, yet produces the **Partial Reinforcement Extinction Effect (PREE)**—habits become far **more resistant to extinction** when rewards stop!\n\n### The Vending Machine vs. Slot Machine Analogy\nIf a vending machine fails to drop a soda once, you stop putting coins in (**CRF extinguishes fast**). If a slot machine pays nothing 15 times in a row, you keep pulling because \"maybe the next one wins\" (**partial reinforcement resists extinction**)."
+    },
+    {
+      "id": "s_bp_ch4_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: CRF vs. Partial 🎰",
+      "content": "",
+      "quizData": {
+        "id": "q_bp_ch4_l1_1",
+        "type": "multiple_choice",
+        "question": "Why should you use Continuous Reinforcement (CRF) when first teaching a dog a brand-new trick, then switch to Partial Reinforcement later?",
+        "options": [
+          { "id": "opt1", "text": "CRF builds the new behavior fastest, while switching to partial reinforcement makes the habit last even without constant treats", "isCorrect": true },
+          { "id": "opt2", "text": "CRF makes dogs forget the trick immediately", "isCorrect": false },
+          { "id": "opt3", "text": "Partial reinforcement cannot maintain learned behaviors", "isCorrect": false },
+          { "id": "opt4", "text": "Dogs prefer vending machines", "isCorrect": false }
+        ],
+        "explanation": "CRF accelerates acquisition; intermittent reinforcement protects against extinction.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_bp_ch4_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: PREE 📉",
+      "content": "",
+      "quizData": {
+        "id": "q_bp_ch4_l1_2",
+        "type": "true_false",
+        "question": "A behavior maintained on a partial (intermittent) reinforcement schedule is MUCH harder to extinguish than one maintained on continuous reinforcement.",
+        "options": [
+          { "id": "opt1", "text": "True", "isCorrect": true },
+          { "id": "opt2", "text": "False", "isCorrect": false }
+        ],
+        "explanation": "True. That is the Partial Reinforcement Extinction Effect (PREE).",
+        "xpReward": 10
+      }
+    }
+  ]
+}

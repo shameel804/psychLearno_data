@@ -1,0 +1,282 @@
+{
+  "id": "quiz_ch_3",
+  "chapterId": "ch_3",
+  "title": "Chapter 3 Mastery Quiz: Neuroscience & Physiology of Feelings",
+  "description": "Test your understanding of the limbic system, LeDoux's pathways, prefrontal regulation, autonomic arousal, and interoception!",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch3_q1",
+      "type": "multiple_choice",
+      "question": "Which brain structure serves as the rapid threat and salience detector in the limbic system?",
+      "options": [
+        { "id": "opt1", "text": "Amygdala", "isCorrect": true },
+        { "id": "opt2", "text": "Occipital lobe", "isCorrect": false },
+        { "id": "opt3", "text": "Cerebellum", "isCorrect": false },
+        { "id": "opt4", "text": "Broca's area", "isCorrect": false }
+      ],
+      "explanation": "The amygdala detects emotionally salient stimuli, especially threats, and initiates rapid alarm responses.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q2",
+      "type": "multiple_choice",
+      "question": "How do the amygdala and hippocampus work together during emotional experiences?",
+      "options": [
+        { "id": "opt1", "text": "The amygdala flags emotional significance, strengthening hippocampal consolidation of contextual memory", "isCorrect": true },
+        { "id": "opt2", "text": "The hippocampus erases all emotional memories within minutes", "isCorrect": false },
+        { "id": "opt3", "text": "The amygdala only processes motor balance while the hippocampus regulates heart rate", "isCorrect": false },
+        { "id": "opt4", "text": "They never communicate with each other", "isCorrect": false }
+      ],
+      "explanation": "Emotional arousal in the amygdala enhances memory consolidation in the adjacent hippocampus, making emotional events more memorable.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q3",
+      "type": "multiple_choice",
+      "question": "Which limbic structure acts as the master switchboard for autonomic arousal and stress hormones?",
+      "options": [
+        { "id": "opt1", "text": "Hypothalamus", "isCorrect": true },
+        { "id": "opt2", "text": "Primary motor cortex", "isCorrect": false },
+        { "id": "opt3", "text": "Fusiform gyrus", "isCorrect": false },
+        { "id": "opt4", "text": "Wernicke's area", "isCorrect": false }
+      ],
+      "explanation": "The hypothalamus coordinates hormonal release (via the pituitary) and autonomic nervous system shifts.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q4",
+      "type": "multiple_choice",
+      "question": "In Joseph LeDoux's dual-pathway model, what is the route of the 'low road'?",
+      "options": [
+        { "id": "opt1", "text": "Thalamus directly to the amygdala", "isCorrect": true },
+        { "id": "opt2", "text": "Thalamus to sensory cortex to hippocampus to amygdala", "isCorrect": false },
+        { "id": "opt3", "text": "Prefrontal cortex to spinal cord", "isCorrect": false },
+        { "id": "opt4", "text": "Insula to cerebellum", "isCorrect": false }
+      ],
+      "explanation": "The low road sends coarse sensory signals straight from the thalamus to the amygdala for ultra-fast reaction.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q5",
+      "type": "multiple_choice",
+      "question": "What is the primary advantage of LeDoux's 'high road' (thalamus -> sensory cortex -> amygdala)?",
+      "options": [
+        { "id": "opt1", "text": "Accurate, detailed perception that can distinguish a real snake from a harmless stick", "isCorrect": true },
+        { "id": "opt2", "text": "It is 20 times faster than the low road", "isCorrect": false },
+        { "id": "opt3", "text": "It bypasses all conscious awareness", "isCorrect": false },
+        { "id": "opt4", "text": "It prevents any memory formation", "isCorrect": false }
+      ],
+      "explanation": "The high road takes longer (~300+ ms) because it routes through the sensory cortex for fine-grained analysis and context.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q6",
+      "type": "true_false",
+      "question": "LeDoux's low road prioritizes speed over accuracy because missing a real threat is more costly than reacting to a false alarm.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Evolution favors rapid, cautious 'better safe than sorry' alarms in the low road.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q7",
+      "type": "multiple_choice",
+      "question": "Which brain region provides top-down inhibitory brakes on the amygdala during fear extinction?",
+      "options": [
+        { "id": "opt1", "text": "Ventromedial prefrontal cortex (vmPFC)", "isCorrect": true },
+        { "id": "opt2", "text": "Primary visual cortex (V1)", "isCorrect": false },
+        { "id": "opt3", "text": "Brainstem pons", "isCorrect": false },
+        { "id": "opt4", "text": "Olfactory tract", "isCorrect": false }
+      ],
+      "explanation": "The vmPFC inhibits amygdala firing once a stimulus is learned to be safe.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q8",
+      "type": "multiple_choice",
+      "question": "Which prefrontal subregion is most involved in deliberate cognitive reappraisal and working memory?",
+      "options": [
+        { "id": "opt1", "text": "Dorsolateral prefrontal cortex (dlPFC)", "isCorrect": true },
+        { "id": "opt2", "text": "Medulla oblongata", "isCorrect": false },
+        { "id": "opt3", "text": "Cochlear nucleus", "isCorrect": false },
+        { "id": "opt4", "text": "Optic chiasm", "isCorrect": false }
+      ],
+      "explanation": "The dlPFC supports executive control, working memory, and reframing emotional situations.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q9",
+      "type": "true_false",
+      "question": "Severe, chronic stress can temporarily weaken prefrontal cortex control, making emotional impulses harder to regulate.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. High stress neurochemistry impairs prefrontal executive circuits while amplifying amygdala reactivity.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q10",
+      "type": "multiple_choice",
+      "question": "What happens in the brain during 'affect labeling' (putting a feeling into words like 'I feel angry')?",
+      "options": [
+        { "id": "opt1", "text": "Right ventrolateral PFC activity increases while amygdala reactivity decreases", "isCorrect": true },
+        { "id": "opt2", "text": "Amygdala reactivity doubles and the PFC shuts down", "isCorrect": false },
+        { "id": "opt3", "text": "Interoception ceases completely", "isCorrect": false },
+        { "id": "opt4", "text": "Heart rate immediately stops", "isCorrect": false }
+      ],
+      "explanation": "Matthew Lieberman's fMRI studies showed that naming emotions engages prefrontal regulation and dampens amygdala activity.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q11",
+      "type": "multiple_choice",
+      "question": "Which bodily response is driven by the SYMPATHETIC nervous system?",
+      "options": [
+        { "id": "opt1", "text": "Dilated pupils, faster heart rate, and suppressed digestion", "isCorrect": true },
+        { "id": "opt2", "text": "Slowed heart rate and active digestion", "isCorrect": false },
+        { "id": "opt3", "text": "Deepened sleep spindles", "isCorrect": false },
+        { "id": "opt4", "text": "Constricted pupils during rest", "isCorrect": false }
+      ],
+      "explanation": "The sympathetic branch mobilizes energy for fight-or-flight by raising heart rate, dilating pupils and airways, and pausing digestion.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q12",
+      "type": "multiple_choice",
+      "question": "Which nerve is the primary pathway of the parasympathetic 'brake' that slows heart rate?",
+      "options": [
+        { "id": "opt1", "text": "The vagus nerve", "isCorrect": true },
+        { "id": "opt2", "text": "The optic nerve", "isCorrect": false },
+        { "id": "opt3", "text": "The olfactory nerve", "isCorrect": false },
+        { "id": "opt4", "text": "The sciatic nerve", "isCorrect": false }
+      ],
+      "explanation": "The vagus nerve carries parasympathetic signals to the heart and digestive organs, supporting recovery and calm.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q13",
+      "type": "multiple_choice",
+      "question": "What does higher resting Heart Rate Variability (HRV) generally indicate?",
+      "options": [
+        { "id": "opt1", "text": "Stronger vagal tone and more flexible recovery from emotional stress", "isCorrect": true },
+        { "id": "opt2", "text": "Chronic heart failure", "isCorrect": false },
+        { "id": "opt3", "text": "Complete absence of emotional responses", "isCorrect": false },
+        { "id": "opt4", "text": "Damage to the insular cortex", "isCorrect": false }
+      ],
+      "explanation": "Higher HRV reflects adaptable parasympathetic regulation and is associated with better emotional resilience.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q14",
+      "type": "multiple_choice",
+      "question": "Which brain structure is the primary hub for interoception (sensing heartbeat, breath, and gut sensations)?",
+      "options": [
+        { "id": "opt1", "text": "The insular cortex (insula)", "isCorrect": true },
+        { "id": "opt2", "text": "The primary visual cortex", "isCorrect": false },
+        { "id": "opt3", "text": "The corpus callosum", "isCorrect": false },
+        { "id": "opt4", "text": "The pineal gland", "isCorrect": false }
+      ],
+      "explanation": "The insula integrates internal bodily sensations into conscious awareness and is central to disgust, pain, and empathy.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q15",
+      "type": "true_false",
+      "question": "The insular cortex activates both when you experience disgust yourself and when you watch someone else make a disgusted face.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. The insula is involved in both personal interoceptive disgust and empathetic mirroring of others' disgust and pain.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q16",
+      "type": "multiple_choice",
+      "question": "Which sensory relay station splits incoming signals onto LeDoux's low road and high road?",
+      "options": [
+        { "id": "opt1", "text": "The thalamus", "isCorrect": true },
+        { "id": "opt2", "text": "The cerebellum", "isCorrect": false },
+        { "id": "opt3", "text": "The basal ganglia", "isCorrect": false },
+        { "id": "opt4", "text": "The hippocampus", "isCorrect": false }
+      ],
+      "explanation": "Sensory signals (except smell) pass through the thalamus, which sends a fast projection to the amygdala and a slower one to the cortex.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q17",
+      "type": "multiple_choice",
+      "question": "Why does LeDoux's dual-pathway model help resolve the debate between Robert Zajonc and Richard Lazarus?",
+      "options": [
+        { "id": "opt1", "text": "The low road supports Zajonc's fast pre-conscious reactions, while the high road supports Lazarus's cortical appraisal", "isCorrect": true },
+        { "id": "opt2", "text": "It proves neither the cortex nor the amygdala plays any role in emotion", "isCorrect": false },
+        { "id": "opt3", "text": "It shows emotions only happen in the stomach", "isCorrect": false },
+        { "id": "opt4", "text": "It demonstrates that thoughts always take 10 seconds before any feeling", "isCorrect": false }
+      ],
+      "explanation": "Both fast subcortical processing (low road) and slower cortical appraisal (high road) operate in the human brain.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q18",
+      "type": "true_false",
+      "question": "The amygdala responds exclusively to fear and plays zero role in positive emotional salience.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False. While strongly linked to threat and fear, the amygdala responds to positive salience, reward cues, and social relevance as well.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q19",
+      "type": "multiple_choice",
+      "question": "During an intense presentation, your palms sweat and your heart pounds, then 10 minutes afterward your breathing deepens and your stomach rumbles. Which transition occurred?",
+      "options": [
+        { "id": "opt1", "text": "Shift from sympathetic dominance to parasympathetic recovery", "isCorrect": true },
+        { "id": "opt2", "text": "Shift from parasympathetic dominance to sympathetic panic", "isCorrect": false },
+        { "id": "opt3", "text": "Activation of LeDoux's low road", "isCorrect": false },
+        { "id": "opt4", "text": "Loss of insular interoception", "isCorrect": false }
+      ],
+      "explanation": "Sweaty palms and racing heart reflect sympathetic arousal; deepened breathing and resumed digestion reflect parasympathetic recovery.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q20",
+      "type": "multiple_choice",
+      "question": "What does 'interoceptive awareness' mean in everyday emotional life?",
+      "options": [
+        { "id": "opt1", "text": "Noticing subtle internal signals like a tight chest or fluttering stomach that cue you in to what you are feeling", "isCorrect": true },
+        { "id": "opt2", "text": "Reading microexpressions on another person's forehead", "isCorrect": false },
+        { "id": "opt3", "text": "Memorizing textbook definitions of neurotransmitters", "isCorrect": false },
+        { "id": "opt4", "text": "Suppressing all bodily sensations during conflict", "isCorrect": false }
+      ],
+      "explanation": "Interoceptive awareness is attunement to internal bodily cues, which helps people recognize emotions early.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

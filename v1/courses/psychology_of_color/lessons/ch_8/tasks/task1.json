@@ -1,0 +1,12 @@
+{
+  "id": "task1",
+  "chapterId": "ch_8",
+  "title": "Controlled Color A/B Test Protocol",
+  "description": "Design a clean experiment testing two landing-page or packaging palettes while avoiding brightness, novelty, and sample-size traps.",
+  "estimatedMinutes": 10,
+  "problemStatement": "A product manager wants to test whether a 'calm forest green' checkout theme converts better than the current 'trustworthy navy blue' theme. Write a concise 1-page A/B test protocol specifying: (1) how you will match WCAG contrast and button isolation (Von Restorff) across both variants so hue isn't confounded with brightness, (2) primary and guardrail metrics (conversion rate, time-on-checkout, error rate), and (3) how you will prevent the 'novelty effect' from fooling the team in Week 1.",
+  "hints": [
+    "Keep the CTA button's contrast ratio against its container identical in both variants.",
+    "Segment new users vs. returning users to separate genuine preference from temporary surprise at a new look."
+  ]
+}

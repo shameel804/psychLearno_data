@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_5",
+  "title": "Forgetting Curves, Storage Strength vs. Retrieval Strength",
+  "description": "Explore Ebbinghaus's forgetting curve and Bjork's New Theory of Disuse to understand why effortful retrieval works.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Memory Dynamics",
+  "slides": [
+    {
+      "id": "s_pl_ch5_l3_1",
+      "type": "text",
+      "title": "Ebbinghaus's Forgetting Curve",
+      "content": "In 1885, Hermann Ebbinghaus tested himself on nonsense syllables and discovered that forgetting is steepest right after learning—dropping rapidly within hours and days before leveling off.\n\nCrucially, Ebbinghaus also discovered 'savings in relearning': even when you cannot consciously recall an item, relearning it takes fewer repetitions, proving the trace isn't completely gone."
+    },
+    {
+      "id": "s_pl_ch5_l3_2",
+      "type": "text",
+      "title": "Bjork's New Theory of Disuse: Storage vs. Retrieval Strength",
+      "content": "Robert and Elizabeth Bjork proposed two distinct dimensions of any memory:\n- Storage Strength: How deeply entrenched and interconnected a memory is in long-term memory (grows with study/retrieval and essentially never decays).\n- Retrieval Strength: How easily accessible that memory is right now (decays rapidly without use).\n\nHere is the magic rule: the LOWER your current retrieval strength (as long as you still succeed in recalling it), the BIGGER the gain in storage strength when you successfully retrieve it! Slight forgetting actually makes subsequent recall practice far more potent."
+    },
+    {
+      "id": "s_pl_ch5_l3_3",
+      "type": "quiz",
+      "title": "Quick Check: Storage vs. Retrieval Strength",
+      "content": "Use Bjork's New Theory of Disuse to explain why spacing beats cramming.",
+      "quizData": {
+        "id": "q_pl_ch5_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "According to Bjork's New Theory of Disuse, why does reviewing a concept right away at 100% retrieval strength add very little long-term storage strength?",
+        "options": [
+          { "id": "opt1", "text": "Because effortless retrieval when retrieval strength is already maximal triggers minimal storage-strength growth", "isCorrect": true },
+          { "id": "opt2", "text": "Because storage strength decays in 10 minutes", "isCorrect": false },
+          { "id": "opt3", "text": "Because forgetting permanently destroys all cortical synapses", "isCorrect": false },
+          { "id": "opt4", "text": "Because retrieval strength never changes", "isCorrect": false }
+        ],
+        "explanation": "Waiting until retrieval strength drops slightly makes recall effortful—delivering a much larger boost to durable storage strength."
+      }
+    },
+    {
+      "id": "s_pl_ch5_l3_4",
+      "type": "tip",
+      "title": "Don't Panic When Recall Feels Rusty",
+      "content": "Struggling for 5–10 seconds to pull a fact back from memory after a few days is NOT a sign of failure—that effortful 'desirable difficulty' is the exact biological trigger that strengthens storage."
+    }
+  ]
+}

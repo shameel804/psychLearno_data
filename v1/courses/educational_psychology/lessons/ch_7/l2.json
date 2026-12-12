@@ -1,0 +1,48 @@
+{
+  "id": "l2",
+  "chapterId": "ch_7",
+  "title": "Psychometrics for Educators: Reliability, Validity & Fairness",
+  "description": "Understand test reliability, content/construct/predictive validity, measurement bias, and equitable grading practices.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Measurement Science",
+  "slides": [
+    {
+      "id": "s_ep_ch7_l2_1",
+      "type": "text",
+      "title": "Reliability: Consistency of Measurement",
+      "content": "Reliability asks: 'Does this assessment produce consistent, repeatable scores?'\n- Test-Retest Reliability: Stability across two administrations.\n- Internal Consistency (e.g., Cronbach's alpha): Whether items measuring the same skill hang together coherently.\n- Inter-Rater Reliability: Whether two independent graders give similar scores to the same essay or lab report (boosted by clear rubrics and calibration).\n\nNote: Reliability is necessary for validity, but NOT sufficient—a broken scale that always reads 10 pounds heavy is reliable yet invalid!"
+    },
+    {
+      "id": "s_ep_ch7_l2_2",
+      "type": "text",
+      "title": "Validity, Construct-Irrelevant Variance & Grading Equity",
+      "content": "Validity is the degree to which evidence and theory support the interpretation of test scores for a specific use (Content Validity, Construct Validity, Predictive Validity).\n\nBeware Construct-Irrelevant Variance—when a test measures something unrelated to the target skill (e.g., a math word problem written in obscure vocabulary that trips up English learners, or timed speed pressure when fluency isn't the construct). Similarly, 'hodgepodge grading' (mixing academic mastery with zeroes for late homework or extra credit for bringing tissues) muddies what a grade actually communicates."
+    },
+    {
+      "id": "s_ep_ch7_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Validity & Reliability",
+      "content": "Diagnose psychometric flaws in classroom tests.",
+      "quizData": {
+        "id": "q_ep_ch7_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "A physics exam uses dense, idioms-heavy paragraphs in every word problem, causing fluent physics students who are English language learners to score poorly. Which psychometric threat is occurring?",
+        "options": [
+          { "id": "opt1", "text": "Construct-irrelevant variance threatening the validity of physics score interpretations", "isCorrect": true },
+          { "id": "opt2", "text": "High inter-rater reliability", "isCorrect": false },
+          { "id": "opt3", "text": "Excessive formative hinge questioning", "isCorrect": false },
+          { "id": "opt4", "text": "Criterion-referenced mastery alignment", "isCorrect": false }
+        ],
+        "explanation": "Unnecessary linguistic complexity introduces construct-irrelevant variance, making the test measure reading idioms instead of physics mastery."
+      }
+    },
+    {
+      "id": "s_ep_ch7_l2_4",
+      "type": "tip",
+      "title": "Separate Mastery From Behavior in Gradebooks",
+      "content": "Standards-based / equitable grading keeps academic grades focused on current mastery of learning standards, while reporting work habits (timeliness, participation) separately—and avoiding punitive 'zeroes' on a 0–100 scale that mathematically crush recovery."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "l4",
+  "chapterId": "ch_7",
+  "title": "Habit Loops, Cue Design & Temptation Bundling 🔁",
+  "description": "Master the cue-craving-response-reward loop, implementation cues, Milkman's temptation bundling, and friction-based environment design.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Habit Architecture",
+  "slides": [
+    {
+      "id": "s_ch7_l4_1",
+      "type": "text",
+      "title": "The Four-Stage Habit Loop 🔁",
+      "content": "# How Your Brain Automates Behavior\n\nRoughly 40–45% of your daily actions aren't conscious decisions—they are **habits** stored in the basal ganglia to save brain energy. Every habit runs on a four-stage loop:\n\n1. **Cue:** A trigger (time, place, preceding action, emotion, or people) that tells your brain a reward might be available.\n2. **Craving:** The motivational pull—the anticipation of a change in how you'll feel (relief, curiosity, stimulation).\n3. **Response:** The actual thought or behavior you perform.\n4. **Reward:** The payoff that satisfies the craving and teaches your brain, *\"Remember this loop for next time!\"*\n\n**Example:** Phone buzzes (**Cue**) -> curiosity spikes (**Craving**) -> unlock phone and check feed (**Response**) -> brief distraction/novelty (**Reward**)."
+    },
+    {
+      "id": "s_ch7_l4_2",
+      "type": "quiz",
+      "title": "Quick Check: Habit Loop Anatomy 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_ch7_l4_1",
+        "type": "multiple_choice",
+        "question": "Every afternoon at 3:00 PM, Leo feels sluggish (trigger), wants a burst of energy (anticipation), walks to the café for an iced latte (action), and feels alert afterward (payoff). Which stage is 'walking to the café for an iced latte'?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "The Cue",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "The Craving",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The Response",
+            "isCorrect": true
+          },
+          {
+            "id": "opt4",
+            "text": "The Reward",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Correct! Feeling sluggish at 3:00 PM is the cue, wanting energy is the craving, walking for the latte is the response, and feeling alert is the reward.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch7_l4_3",
+      "type": "text",
+      "title": "Implementation Cues & Habit Stacking 🧱",
+      "content": "# Anchor New Habits to Old Ones\n\nVague goals (*\"I'll meditate more\"*) fail because they lack a reliable **cue**. Two evidence-based tools solve this:\n\n* **Implementation Intentions (Peter Gollwitzer):** Pre-decide the exact *when* and *where* using an **If-Then** plan: *\"If it is 7:30 AM and I sit at my kitchen table, then I will review flashcards for 10 minutes.\"*\n* **Habit Stacking (BJ Fogg's Tiny Habits):** Attach a new behavior directly onto an existing, rock-solid habit:\n  * *\"After I pour my morning coffee, I will write down my top priority for the day.\"*\n  * *\"After I brush my teeth at night, I will floss one tooth.\"*\n\nBy borrowing the neural wiring of an established cue, you remove the friction of remembering *when* to start."
+    },
+    {
+      "id": "s_ch7_l4_4",
+      "type": "text",
+      "title": "Katy Milkman's Temptation Bundling 🎧",
+      "content": "# Pair What You 'Should' Do With What You 'Want' To Do\n\nWharton behavioral scientist **Katy Milkman** invented **Temptation Bundling**: linking an immediately gratifying treat (*want-to*) with a beneficial, effortful behavior (*should-do*) whose payoff is delayed.\n\nIn her classic study, gym-goers were given iPods loaded with addictive audiobooks (*The Hunger Games*) that they were **only allowed to listen to while exercising at the gym**. Compared to a control group, the temptation-bundling group visited the gym **51% more often**!\n\n| Effortful 'Should-Do' Habit | Paired 'Want-To' Treat |\n| :--- | :--- |\n| Running on a treadmill or walking | Listen to a gripping true-crime podcast |\n| Folding laundry or washing dishes | Watch a favorite comfort show |\n| Reviewing class notes | Enjoy a specialty iced matcha only at your study desk |"
+    },
+    {
+      "id": "s_ch7_l4_5",
+      "type": "quiz",
+      "title": "Quick Check: Temptation Bundling 🎯",
+      "content": "",
+      "quizData": {
+        "id": "q_ch7_l4_2",
+        "type": "multiple_choice",
+        "question": "Which scenario is a true example of Katy Milkman's Temptation Bundling?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Promising yourself a vacation next summer if you finish your degree",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Only allowing yourself to listen to your favorite comedy podcast while cleaning your apartment",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Deleting all entertainment apps permanently from your phone",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Setting an alarm for 6:00 AM every weekday",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Spot on! Temptation bundling pairs an instant 'want-to' indulgence exclusively with an effortful 'should-do' habit so the habit becomes something you actually look forward to.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch7_l4_6",
+      "type": "tip",
+      "title": "Environment Design & Friction Engineering 🛠️",
+      "content": "# Make the Right Choice the Easy Choice\n\nYour physical and digital environment silently shapes your habits. Use the **20-Second Rule** (popularized by Shawn Achor):\n\n* **Decrease Friction for Good Habits:** Keep your guitar on a stand in the living room (not zipped in a closet), place a water bottle on your desk, and leave your book on your pillow.\n* **Increase Friction for Bad Habits:** Charge your phone in another room overnight, log out of distracting websites after each session, and keep snacks on a high shelf.\n\nSmall 20-second barriers feel trivial—yet in behavioral research, they dramatically shift what you actually do on autopilot."
+    },
+    {
+      "id": "s_ch7_l4_7",
+      "type": "exercise",
+      "title": "Design Your Next Habit Stack 🧩",
+      "content": "## Build One Loop Right Now\n\nFill in these three blanks for a habit you want to lock in this week:\n\n1. **Habit Stack Cue:** *\"After I [existing daily habit], I will [tiny 2-minute version of new habit].\"*\n2. **Temptation Bundle:** *\"While doing it, I get to enjoy [small immediate treat].\"*\n3. **Friction Tweak:** *\"Tonight, I will set up [physical item] so starting takes under 20 seconds.\"* \n\nKeep the first version ridiculously small—consistency builds the neural groove before intensity does."
+    }
+  ]
+}

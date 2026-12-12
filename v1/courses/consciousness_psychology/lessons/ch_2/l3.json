@@ -1,0 +1,48 @@
+{
+  "id": "l3",
+  "chapterId": "ch_2",
+  "title": "Automatic vs. Controlled Processing & The Stroop Effect",
+  "description": "Contrast fast, effortless habit loops with slow, capacity-limited executive control.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Dual-Process Control",
+  "slides": [
+    {
+      "id": "s_cp_ch2_l3_1",
+      "type": "text",
+      "title": "Two Modes of Mental Action",
+      "content": "Cognitive psychologists (**Schneider & Shiffrin**, **Daniel Kahneman**) distinguish two broad processing modes:\n- **Automatic Processing (System 1):** Fast, parallel, effortless, and triggered involuntarily by familiar cues (reading a billboard, braking at a red light, unlocking your phone out of habit). Once learned, automatic routines barely require conscious attention.\n- **Controlled Processing (System 2):** Slow, serial, effortful, and dependent on **prefrontal executive attention** (solving long division, parallel parking for the first time, overriding an impulse)."
+    },
+    {
+      "id": "s_cp_ch2_l3_2",
+      "type": "text",
+      "title": "The Stroop Effect: When Automaticity Collides With Intention",
+      "content": "Try naming the **ink color** of the word `BLUE` printed in **red ink**. Your brain stumbles and slows down—that classic delay is the **Stroop Effect** (John Ridley Stroop, 1935).\n\nWhy? Because reading words has become so deeply **automatic** that your brain extracts the meaning `BLUE` whether you want it to or not. To say `red`, your **anterior cingulate cortex (ACC)** must detect the conflict and your **dorsolateral prefrontal cortex** must actively inhibit the automatic reading response."
+    },
+    {
+      "id": "s_cp_ch2_l3_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Verify why Stroop interference occurs.",
+      "quizData": {
+        "id": "q_cp_ch2_l3_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "What does the Stroop Effect reveal about conscious control?",
+        "options": [
+          {"id": "opt1", "text": "Overlearned automatic processes (like reading) fire involuntarily and require effortful prefrontal inhibition to override", "isCorrect": true},
+          {"id": "opt2", "text": "Color perception is faster and more automatic than reading", "isCorrect": false},
+          {"id": "opt3", "text": "Conscious intention effortlessly silences all automatic habits with zero delay", "isCorrect": false},
+          {"id": "opt4", "text": "The occipital lobe cannot see red ink", "isCorrect": false}
+        ],
+        "explanation": "Automatic word reading intrudes faster than controlled color naming, creating conflict that requires ACC detection and prefrontal inhibition."
+      }
+    },
+    {
+      "id": "s_cp_ch2_l3_4",
+      "type": "tip",
+      "title": "Designing Friction Against Bad Habits",
+      "content": "Because automatic habits fire in milliseconds when triggered by familiar cues, willpower alone often arrives too late. Moving distraction apps off your home screen or placing a book on your pillow inserts a 3-second pause so **controlled processing** can step in."
+    }
+  ]
+}

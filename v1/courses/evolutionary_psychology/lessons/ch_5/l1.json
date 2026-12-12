@@ -1,0 +1,64 @@
+{
+  "id": "l1",
+  "chapterId": "ch_5",
+  "title": "Hamilton's Rule & Inclusive Fitness: Why Kin Care Evolves",
+  "description": "Master W. D. Hamilton's genetic relatedness rule (rB > C) and how kin recognition cues guide helping across families.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Kin Selection",
+  "slides": [
+    {
+      "id": "s_ep_ch5_l1_1",
+      "type": "text",
+      "title": "The Gene's-Eye View: Inclusive Fitness (Hamilton, 1964)",
+      "content": "Why would a squirrel give a loud alarm call that attracts a hawk to itself, or a human risk their life to pull a sibling from a fire? If fitness meant *only* your own survival, self-sacrifice would vanish. Biologist **W. D. Hamilton (1964)** solved the puzzle with **Inclusive Fitness Theory**: you can pass copies of your genes into the next generation **either** directly through your own offspring **or** indirectly by helping **genetic relatives** survive and reproduce.\n\n**Hamilton's Rule: rB > C**\nCostly helping evolves when:\n- **r** = Genetic relatedness (0.5 for parents/offspring/full siblings; 0.25 for grandparents/aunts/uncles/half-siblings; 0.125 for first cousins)\n- **B** = Reproductive benefit to the recipient\n- **C** = Reproductive cost to the helper."
+    },
+    {
+      "id": "s_ep_ch5_l1_2",
+      "type": "text",
+      "title": "Testing Hamilton's Rule in Humans (Burnstein et al., 1994)",
+      "content": "In a classic test, **Eugene Burnstein, Christian Crandall, and Shinobu Kitayama (1994)** asked US and Japanese participants whom they would rescue from a **burning building** (high cost C) versus help with an **everyday favor** (low cost C):\n- In **life-or-death emergencies**, rescue priority tracked **genetic relatedness (r)** sharply (parents/children/siblings > aunts/uncles > cousins > acquaintances) and favored **younger, healthier kin** with higher future reproductive potential.\n- In **low-cost everyday favors**, relatedness mattered far less—friends and neighbors received generous help too!"
+    },
+    {
+      "id": "s_ep_ch5_l1_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Apply Hamilton's Rule (rB > C) to kin helping.",
+      "quizData": {
+        "id": "q_ep_ch5_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "In Hamilton's Rule (rB > C), what is the average genetic relatedness (r) between full siblings versus first cousins?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "r = 0.50 (50%) for full siblings and r = 0.125 (12.5%) for first cousins",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "r = 1.00 for full siblings and r = 0.50 for first cousins",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "r = 0.25 for full siblings and r = 0.01 for first cousins",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Relatedness is 0.00 for all non-twin relatives",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Full siblings share 50% of segregating alleles on average (r = 0.50), half-siblings/grandparents share 25% (r = 0.25), and first cousins share 12.5% (r = 0.125)."
+      }
+    },
+    {
+      "id": "s_ep_ch5_l1_4",
+      "type": "tip",
+      "title": "Animals Don't Calculate Algebra!",
+      "content": "Neither squirrels nor humans consciously multiply `r × B`! Instead, selection builds **proximate kin-recognition cues**—like **growing up in the same household, maternal care, and facial/odor similarity**—that trigger automatic warmth and loyalty."
+    }
+  ]
+}

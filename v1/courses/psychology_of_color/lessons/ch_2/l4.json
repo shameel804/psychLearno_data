@@ -1,0 +1,64 @@
+{
+  "id": "l4",
+  "chapterId": "ch_2",
+  "title": "Circadian Blue Light: Melanopsin, Alertness & Sleep",
+  "description": "Understand how short-wavelength light hits ipRGCs and melanopsin to suppress melatonin, boost daytime alertness, and disrupt sleep at night.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Photobiology",
+  "slides": [
+    {
+      "id": "s_pc_ch2_l4_1",
+      "type": "text",
+      "title": "The Third Photoreceptor: ipRGCs & Melanopsin",
+      "content": "For over a century, scientists thought rods and cones were the only light sensors in the human eye. In the early 2000s, researchers confirmed a third pathway: **intrinsically photosensitive retinal ganglion cells (ipRGCs)** containing a photopigment called **melanopsin**.\n\nUnlike cones that build visual images, ipRGCs project directly to the brain's master circadian clock—the **suprachiasmatic nucleus (SCN)**—and arousal centers. Melanopsin is maximally sensitive to **short-wavelength blue-cyan light around 480 nanometers** (characteristic of midday sky)."
+    },
+    {
+      "id": "s_pc_ch2_l4_2",
+      "type": "text",
+      "title": "Daytime Ally, Nighttime Saboteur",
+      "content": "Because ipRGCs treat 480 nm light as a \"sun is up\" signal, blue-enriched light has opposite effects depending on timing:\n\n- **Morning & Midday:** Exposure to bright, blue-rich daylight suppresses residual **melatonin**, raises **alertness and reaction speed**, and anchors your circadian rhythm—improving mood and nighttime sleep quality.\n- **Late Evening & Night:** Bright cool-white LEDs and glowing phone/laptop screens before bed trick the SCN into delaying melatonin onset, shifting sleep timing later and reducing REM/deep sleep architecture.\n\nImportantly, **total brightness (lux) and timing** work alongside spectrum: dim amber light is far gentler at 10:00 PM than a blazing warm screen."
+    },
+    {
+      "id": "s_pc_ch2_l4_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Identify the biological mechanism behind blue light's circadian impact.",
+      "quizData": {
+        "id": "q_pc_ch2_l4_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Which retinal photopigment peaks near 480 nm (blue-cyan) and signals the brain's suprachiasmatic nucleus to suppress melatonin?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Melanopsin inside ipRGCs (intrinsically photosensitive retinal ganglion cells)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Rhodopsin inside long-wavelength red cones",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Hemoglobin in the optic nerve",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Keratin in the cornea",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Melanopsin in ipRGCs is tuned to ~480 nm blue-cyan light and relays non-visual irradiance signals directly to the suprachiasmatic nucleus to regulate circadian phase and melatonin suppression."
+      }
+    },
+    {
+      "id": "s_pc_ch2_l4_4",
+      "type": "tip",
+      "title": "Night Shift Mode Is Helpful—Dimming Is Essential",
+      "content": "Warm-shifting screen modes (like Night Shift or f.lux) reduce short-wavelength blue emission, which helps—but a **bright orange screen held 10 inches from your eyes** can still stimulate ipRGCs and keep your brain engaged. For the best sleep hygiene, pair warm 2200K–2700K evening lighting with **lower overall brightness** and screen-free wind-down time."
+    }
+  ]
+}

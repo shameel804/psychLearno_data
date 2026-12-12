@@ -1,0 +1,64 @@
+{
+  "id": "l2",
+  "chapterId": "ch_6",
+  "title": "Evolutionary Game Theory: Prisoner's Dilemma & Tit-for-Tat",
+  "description": "Analyze Robert Axelrod's tournaments showing why nice, retaliatory, forgiving Tit-for-Tat outperforms pure selfishness.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Game Theory",
+  "slides": [
+    {
+      "id": "s_ep_ch6_l2_1",
+      "type": "text",
+      "title": "The Prisoner's Dilemma: Why Cooperation Is Tricky",
+      "content": "In the classic **Prisoner's Dilemma**, two players must independently choose **Cooperate (C)** or **Defect (D)**:\n- If both **Cooperate**, both earn a solid Reward (**3 pts each**).\n- If one **Defects** while the other **Cooperates**, the defector gets the Temptation payoff (**5 pts**) and the cooperator gets the Sucker's payoff (**0 pts**).\n- If both **Defect**, both get only **1 pt**.\n\nIn a **one-shot game**, Defect always pays more individually—leading both to mutual loss! Yet in an **Iterated Prisoner's Dilemma** (playing repeatedly), cooperation can thrive."
+    },
+    {
+      "id": "s_ep_ch6_l2_2",
+      "type": "text",
+      "title": "Axelrod's Tournament Winner: Tit-for-Tat",
+      "content": "Political scientist **Robert Axelrod (1984)** invited game theorists to submit computer strategies for an Iterated Prisoner's Dilemma tournament. The simplest program—**Tit-for-Tat** (submitted by Anatol Rapoport)—won!\n- **Rule:** Cooperate on Move 1; thereafter, mirror whatever the other player did on the previous move.\n- **Four Winning Properties:**\n  1. **Nice:** Never defects first.\n  2. **Retaliatory:** Immediately punishes defection so bullies can't exploit it.\n  3. **Forgiving:** Returns to cooperation the moment the partner cooperates again.\n  4. **Clear:** Predictable and easy to read.\n\nIn noisy real life (where honest mistakes happen), **Generous Tit-for-Tat**—which occasionally forgives a single defection—prevents endless retaliation spirals."
+    },
+    {
+      "id": "s_ep_ch6_l2_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Evaluate Prisoner's Dilemma strategies.",
+      "quizData": {
+        "id": "q_ep_ch6_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why did 'Tit-for-Tat' outperform cutthroat 'Always Defect' strategies across Robert Axelrod's iterated tournaments?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "By being nice first, retaliating against cheaters, and forgiving promptly, it earned high mutual-cooperation payoffs with other nice strategies while refusing to be exploited",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Because Tit-for-Tat cheated on every single round",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Because Always Defect earned 5 points against itself",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Because the game lasted only 1 round",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "In repeated interactions, mutual cooperation (3+3) outscores mutual defection (1+1), and Tit-for-Tat protects that cooperation without being a pushover."
+      }
+    },
+    {
+      "id": "s_ep_ch6_l2_4",
+      "type": "tip",
+      "title": "The 'Shadow of the Future'",
+      "content": "Axelrod called repeated future interaction **the shadow of the future**: when people expect to cross paths again, cooperation surges; when interactions feel one-off and anonymous, defection rises."
+    }
+  ]
+}

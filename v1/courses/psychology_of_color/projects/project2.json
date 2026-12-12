@@ -1,0 +1,29 @@
+{
+  "id": "project2",
+  "title": "Accessible High-Conversion UI Palette & A/B Plan",
+  "description": "Audit a low-contrast web app for WCAG accessibility and Von Restorff CTA salience, then design an empirical A/B test.",
+  "difficulty": "Intermediate",
+  "estimatedHours": "2-3",
+  "xpReward": 350,
+  "skills": [
+    "Von Restorff Isolation",
+    "WCAG Accessibility",
+    "Semantic UI Color",
+    "A/B Experimentation"
+  ],
+  "problemStatement": "An e-commerce checkout page uses pale grey text on white backgrounds, relies solely on red/green dots (with no icons or labels) to show inventory status, and has five competing bright-orange buttons on the same screen. Audit every flaw and design an accessible, high-clarity UI color system + A/B test.",
+  "requirements": [
+    "Fix text legibility to meet WCAG AA contrast ratios (4.5:1+ for normal text) and pair red/green status dots with icons/text for deuteranopia/protanopia users.",
+    "Apply the Von Restorff Isolation Effect so ONE primary Call-to-Action button stands out cleanly against a calm palette—debunking the 'magic green button' myth.",
+    "Design a randomized A/B test comparing the redesigned checkout against Control on conversion rate and error-completion speed."
+  ],
+  "hints": [
+    "There is no universal magic CTA color—what wins is high visual contrast against the surrounding page.",
+    "Roughly 8% of men have red-green color-vision deficiency, so color must never be the sole carrier of meaning."
+  ],
+  "deliverables": [
+    "WCAG contrast & color-blindness audit",
+    "Semantic UI & CTA hierarchy specification",
+    "A/B test hypothesis & metrics plan"
+  ]
+}

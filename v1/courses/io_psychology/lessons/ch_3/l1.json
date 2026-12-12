@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_3",
+  "title": "Training Needs Analysis: Organization, Task & Person",
+  "description": "Diagnose whether a workplace problem is actually a skill gap—or a system, tool, or motivation issue.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Needs Analysis",
+  "slides": [
+    {
+      "id": "s_io_ch3_l1_1",
+      "type": "text",
+      "title": "Don't Train When the System Is Broken 🔍",
+      "content": "Organizations waste billions every year throwing generic training at problems that are *not* skill gaps. Before designing a single slide, I/O psychologists run a **Training Needs Analysis (TNA)** across three levels:\n\n1. **Organization Analysis:** Where does training fit our strategy? Do managers and budgets support applying new skills (**transfer climate**)?\n2. **Task Analysis:** What specific tasks and KSAOs does the role require? (Built directly from Job Analysis!)\n3. **Person Analysis:** *Who* specifically needs training, and is their gap due to **lack of skill ('can't do')** or **system/motivation barriers ('won't do' / 'blocked')**?"
+    },
+    {
+      "id": "s_io_ch3_l1_2",
+      "type": "text",
+      "title": "Can't Do vs. Won't Do vs. Blocked 🛠️",
+      "content": "| Root Cause | Symptom | Right Solution |\n|---|---|---|\n| **Skill / Knowledge Gap ('Can't Do')** | Employee tries hard yet lacks know-how | Targeted training, coaching, job aids |\n| **System Friction ('Blocked')** | Slow tools, unclear SOPs, contradictory rules | Fix the workflow, software, or authority |\n| **Motivation / Incentives ('Won't Do')** | Knows how, but effort isn't valued or rewarded | Align goals, feedback, and fair recognition |\n\nTraining is only the right prescription for **'Can't Do'** gaps!"
+    },
+    {
+      "id": "s_io_ch3_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Needs Analysis 🎯",
+      "content": "Pick the right level of analysis.",
+      "quizData": {
+        "id": "q_io_ch3_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "A sales team knows how to use the new CRM perfectly in tests, but skips logging calls because the form takes 8 minutes per call and managers only reward raw call volume. What is the real issue?",
+        "options": [
+          { "id": "opt1", "text": "System friction and misaligned incentives—not a training gap", "isCorrect": true },
+          { "id": "opt2", "text": "They need 10 more hours of CRM lecture training", "isCorrect": false },
+          { "id": "opt3", "text": "Person-level memory loss", "isCorrect": false },
+          { "id": "opt4", "text": "Lack of smile sheets", "isCorrect": false }
+        ],
+        "explanation": "If employees already know how to do the task ('can do') but the workflow is painful and unrewarded, more training won't fix it—redesign the form and incentives."
+      }
+    },
+    {
+      "id": "s_io_ch3_l1_4",
+      "type": "tip",
+      "title": "Use Job Aids Over Memorization 📄",
+      "content": "If a task is complex but performed rarely (like an annual compliance filing), don't force employees to memorize a 2-hour course. A **1-page checklist or job aid** often beats formal training!"
+    }
+  ]
+}

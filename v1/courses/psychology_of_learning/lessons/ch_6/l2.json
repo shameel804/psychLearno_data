@@ -1,0 +1,48 @@
+{
+  "id": "l2",
+  "chapterId": "ch_6",
+  "title": "Adaptive Spaced Repetition Systems: Leitner, SM-2 & FSRS",
+  "description": "Understand how physical Leitner boxes and modern SRS algorithms (SM-2, FSRS stability/retrievability) schedule reviews.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Spaced Repetition Systems",
+  "slides": [
+    {
+      "id": "s_pl_ch6_l2_1",
+      "type": "text",
+      "title": "The Leitner Box System: Low-Tech Mastery",
+      "content": "In the 1970s, Sebastian Leitner popularized a simple physical flashcard system using numbered boxes:\n- Box 1: Review every day (new or missed cards).\n- Box 2: Review every 3 days.\n- Box 3: Review every 7 days.\n- Box 4: Review every 14–21 days.\n\nIf you recall a card accurately, it promotes to the next box (longer interval). If you miss it, it drops back to Box 1! That way, easy items stop wasting your time while tough items get frequent practice."
+    },
+    {
+      "id": "s_pl_ch6_l2_2",
+      "type": "text",
+      "title": "Digital Algorithms: SM-2 and FSRS",
+      "content": "Modern flashcard apps (like Anki) automate spacing using memory algorithms:\n- SuperMemo SM-2 (Piotr Wozniak): Tracks an item's 'ease factor' and multiplies intervals after successful recalls, resetting on lapses.\n- FSRS (Free Spaced Repetition Scheduler): Uses a modern Three-Component Model of Memory—Difficulty (inherent complexity), Stability (how slowly the memory decays, i.e., interval until 90% retrievability), and Retrievability (current recall probability)—adapting intervals to your personal forgetting curve."
+    },
+    {
+      "id": "s_pl_ch6_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: SRS Mechanics",
+      "content": "Understand how adaptive spaced repetition saves time.",
+      "quizData": {
+        "id": "q_pl_ch6_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Why is an adaptive spaced-repetition system (like Leitner or FSRS) more efficient than reviewing an entire 500-card deck from start to finish every day?",
+        "options": [
+          { "id": "opt1", "text": "It expands intervals for mastered cards while concentrating daily effort on difficult or newly learned items", "isCorrect": true },
+          { "id": "opt2", "text": "It deletes difficult cards after one mistake", "isCorrect": false },
+          { "id": "opt3", "text": "It eliminates the need for active recall", "isCorrect": false },
+          { "id": "opt4", "text": "It keeps every card at a fixed 5-minute interval forever", "isCorrect": false }
+        ],
+        "explanation": "Adaptive SRS matches review frequency to each item's current stability, preventing wasted time on overlearned cards."
+      }
+    },
+    {
+      "id": "s_pl_ch6_l2_4",
+      "type": "tip",
+      "title": "Keep Cards Atomic & Conceptual",
+      "content": "Don't put a 200-word paragraph on one flashcard! Follow Wozniak's Minimum Information Principle: keep cards focused, test 'why/how' relationships, and learn concepts BEFORE memorizing cards."
+    }
+  ]
+}

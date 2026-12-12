@@ -1,0 +1,59 @@
+{
+  "id": "l1",
+  "chapterId": "ch_4",
+  "title": "Duchenne Smiles, FACS & Microexpressions",
+  "description": "Learn how Ekman's Facial Action Coding System distinguishes genuine smiles from polite masks and fleeting leaks.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Facial Signals",
+  "slides": [
+    {
+      "id": "s_ch4_l1_1",
+      "type": "text",
+      "title": "The Science of Reading Faces 😊",
+      "content": "# FACS & The Duchenne Smile\n\nHuman faces have over 40 muscles capable of thousands of combinations. To measure them objectively without guessing feelings, **Paul Ekman and Wallace Friesen** created the **Facial Action Coding System (FACS)**, which breaks facial movements into numbered **Action Units (AUs)**.\n\n### Genuine Joy vs. Polite Smile\nFrench neurologist **Guillaume Duchenne** discovered a classic distinction in the 1860s:\n* **Non-Duchenne (Polite) Smile**: Uses only the **zygomatic major** (lifting the mouth corners). Easy to fake voluntarily.\n* **Duchenne (Genuine) Smile**: Uses *both* the **zygomatic major** and the **orbicularis oculi** (tightening the outer eye corners to create crow's feet and raising the cheeks). Much harder to fake on command."
+    },
+    {
+      "id": "s_ch4_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Duchenne Smile 👀",
+      "content": "",
+      "quizData": {
+        "id": "q_ch4_l1_1",
+        "type": "multiple_choice",
+        "question": "Which muscle action distinguishes a genuine Duchenne smile from a polite social smile?",
+        "options": [
+          { "id": "opt1", "text": "Orbicularis oculi contraction around the eyes (creating crow's feet)", "isCorrect": true },
+          { "id": "opt2", "text": "Wide opening of the jaw", "isCorrect": false },
+          { "id": "opt3", "text": "Flaring of the nostrils", "isCorrect": false },
+          { "id": "opt4", "text": "Raising the chin downward", "isCorrect": false }
+        ],
+        "explanation": "A genuine Duchenne smile recruits the orbicularis oculi around the eyes in addition to the zygomatic major lifting the mouth corners.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ch4_l1_3",
+      "type": "text",
+      "title": "Microexpressions: Fleeting Emotional Leaks ⚡",
+      "content": "## What Happens When People Hide Feelings?\n\nWhen someone tries to suppress or mask a strong emotion, a **microexpression** can flash across the face for just **1/25th to 1/5th of a second** before voluntary control restores the mask.\n\n* **Not a lie detector**: A microexpression of fear or anger does *not* prove someone is lying—only that they felt a brief surge of emotion they didn't want to display (for example, an innocent suspect feeling terrified of not being believed)."
+    },
+    {
+      "id": "s_ch4_l1_4",
+      "type": "quiz",
+      "title": "Quick Check: Microexpressions ⏱️",
+      "content": "",
+      "quizData": {
+        "id": "q_ch4_l1_2",
+        "type": "true_false",
+        "question": "Spotting a microexpression of fear reliably proves that a person is telling a lie.",
+        "options": [
+          { "id": "opt1", "text": "True", "isCorrect": false },
+          { "id": "opt2", "text": "False", "isCorrect": true }
+        ],
+        "explanation": "False. Microexpressions reveal a concealed or fleeting emotion, not deception itself—innocent people under interrogation also experience intense fear.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+You are automating PsychLearno course generation for every course defined in `allCourses` inside `/Users/shameelabid/MyWork/PsychLearno/psychLearno_data/constants.dart`.
+
+Follow this exact automated workflow strictly, processing ONE course at a time in order:
+
+1. **Discover Queue & Skip Existing Courses**
+   - Run `python3 generate_pipeline.py queue` (or parse `constants.dart`'s `allCourses`) to get the full ordered list of courses (`course_id`, `course_name`, `category`, `description`, `estimatedHours`).
+   - For every course where `v1/courses/<course_id>/` already exists, **skip the entire process** for that course and log: `⏭️ Skipped <course_id> (already exists in v1/courses/)`.
+
+2. **Clean Start Check**
+   - Before starting the first pending course, if an old `staging/` folder exists from a course that is already in `v1/courses/`, remove it (`rm -rf staging`).
+
+3. **Per-Course Pipeline Loop (repeat for each pending course)**
+   For the next pending course `<course_id>` (`<Course Name>`):
+
+   - **Step A — Generate Prompts:**
+     Run:
+     `python3 generate_pipeline.py prompts "<course_id>" "<Course Name>"`
+     Read `staging/<course_id>/INSTRUCTIONS.md` and `staging/<course_id>/prompts/01_course_generation.txt`.
+
+   - **Step B — Generate Complete Course Content:**
+     Generate all production-ready JSON files under `staging/<course_id>/raw/` following every pedagogical, depth, and schema requirement in `01_course_generation.txt` (matching the quality and JSON structure of existing courses like `v1/courses/psychology_of_motivation/`):
+     - `raw/chapters.json` (8–15 chapters, `languageId == "<course_id>"`, accurate `lessonsCount` and `quizQuestionsCount`)
+     - `raw/lessons/ch_N/index.json` and `l1.json..lK.json` (deep explanations, interleaved `quiz` slides, no LaTeX, no tables inside ``` code blocks, no placeholders)
+     - `raw/lessons/ch_N/tasks.json` and `tasks/task1.json..` (2+ tasks per chapter)
+     - `raw/quizzes/ch_N.json` (20+ questions per chapter matching `quizQuestionsCount`)
+     - `raw/side_quests.json` and `side_quests/sq_<course_id>_*.json` (cumulative reviews every 2–3 chapters, 5–8 questions each)
+     - `raw/projects.json` and `projects/project*.json` (2–3 capstone projects)
+
+   - **Step C — Validate, Self-Rectify & Report Errors:**
+     Run incremental validation during generation:
+     `python3 generate_pipeline.py validate-raw "<course_id>"`
+     Once all files for the course are written, run strict validation:
+     `python3 generate_pipeline.py validate-raw "<course_id>" --strict-missing`
+     - If ANY error occurs during `validate-raw`, `process`, or `validate`, fix the exact offending JSON file(s) immediately, re-run validation until **0 errors** remain, and output a clear **Validation & Rectification Log** for this course listing:
+       1. **Error Found:** exact file path, context, and error message
+       2. **AI Action Taken:** exact fix applied to solve it
+       3. **Re-validation Result:** confirmation that validation passed with 0 errors
+     - If no errors occurred, state: `Validation passed on first check with 0 errors.`
+
+   - **Step D — Process & Verify Output in `v1/courses/`:**
+     Run:
+     `python3 generate_pipeline.py process "<course_id>"`
+     Then verify the stored output:
+     `python3 generate_pipeline.py validate "<course_id>"`
+
+   - **Step E — Delete `staging` Folder:**
+     Only after `process` and `validate` succeed with 0 errors, delete the entire `staging` folder:
+     `rm -rf staging`
+
+   - **Step F — Course Summary & Next Course:**
+     Report a concise completion summary for `<course_id>` (counts of chapters, lessons, quizzes, side quests, projects, and the Validation & Rectification Log), then immediately continue to the next pending course in `constants.dart` until all courses in `allCourses` are completed.

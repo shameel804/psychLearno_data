@@ -1,0 +1,64 @@
+{
+  "id": "l2",
+  "chapterId": "ch_1",
+  "title": "Measuring Sleep: Polysomnography (EEG, EOG & EMG)",
+  "description": "Learn how sleep labs record brain waves, rapid eye movements, and muscle tone to map sleep stages objectively.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Sleep Measurement",
+  "slides": [
+    {
+      "id": "s_ps_ch1_l2_1",
+      "type": "text",
+      "title": "Three Gold-Standard Signals in Polysomnography (PSG)",
+      "content": "In 1953, **Eugene Aserinsky and Nathaniel Kleitman** used eye-movement and brain-wave recordings to discover REM sleep, launching modern **Polysomnography (PSG)**—the gold standard for measuring sleep stages using three core sensors:\n1. **EEG (Electroencephalogram):** Measures cortical **brain wave frequency and amplitude** (alert beta -> relaxed alpha -> theta -> slow delta).\n2. **EOG (Electrooculogram):** Tracks **eye movements** (slow rolling eyes in N1 vs. bursts of rapid eye movements in REM).\n3. **EMG (Electromyogram):** Measures **chin/muscle tone** (gradual relaxation in NREM vs. near-total muscle paralysis/atonia in REM)."
+    },
+    {
+      "id": "s_ps_ch1_l2_2",
+      "type": "text",
+      "title": "Consumer Wearables & 'Orthosomnia'",
+      "content": "Smartwatches and rings don't measure EEG brain waves—they **infer** sleep stages indirectly from **wrist movement (actigraphy) and heart rate**. They track **total sleep duration and schedule consistency** fairly well, yet can misclassify quiet reading as light sleep or miss brief stage shifts. Obsessing anxiously over tracker scores—a pattern clinicians call **orthosomnia**—can ironically trigger insomnia!"
+    },
+    {
+      "id": "s_ps_ch1_l2_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Identify the three core signals of polysomnography.",
+      "quizData": {
+        "id": "q_ps_ch1_l2_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Which three physiological recordings form the core of clinical Polysomnography (PSG) for staging sleep?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "EEG (brain waves), EOG (eye movements), and EMG (muscle tone)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Wrist step count, room humidity, and phone screen time",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Blood glucose, stomach acid, and grip strength",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "EEG only—eye movement and muscle tone are never recorded",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Together, EEG, EOG, and EMG cleanly distinguish wakefulness, NREM stages N1–N3, and REM sleep."
+      }
+    },
+    {
+      "id": "s_ps_ch1_l2_4",
+      "type": "tip",
+      "title": "Trust Daytime Energy Over Algorithm Scores",
+      "content": "Use wearables to spot **bedtime/wake consistency** trends over weeks—not to stress over a single morning's \"REM %\" number."
+    }
+  ]
+}

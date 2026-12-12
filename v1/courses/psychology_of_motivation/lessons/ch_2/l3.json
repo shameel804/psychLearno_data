@@ -1,0 +1,152 @@
+{
+  "id": "l3",
+  "chapterId": "ch_2",
+  "title": "Hunger, Thirst & Circadian Drives",
+  "description": "Examine hypothalamic hunger centers (LH vs. VMH), ghrelin vs. leptin signaling, set-point vs. settling-point weight models, and the two-process sleep model.",
+  "xpReward": 25,
+  "estimatedMinutes": 8,
+  "section": "Homeostatic Regulation",
+  "slides": [
+    {
+      "id": "s_l3_1",
+      "type": "text",
+      "title": "The Hypothalamus: Gas & Brake for Hunger 🍽️",
+      "content": "# How the Brain Monitors Energy & Hydration\n\nDeep inside the brain sits the **hypothalamus**—your master homeostatic control center. Classic lesion studies revealed two opposing hunger regions (now understood as parts of wider hypothalamic circuits):\n\n* **Lateral Hypothalamus (LH) — The Accelerator**: Signals hunger and initiates eating. Stimulating the LH makes a well-fed animal eat; damaging it causes animals to stop eating altogether.\n* **Ventromedial Hypothalamus (VMH) — The Brake**: Signals fullness (satiety) and stops eating. Damaging the VMH removes the brake, leading to overeating and rapid weight gain.\n\nMeanwhile, **thirst** is tracked by specialized **osmoreceptors** in the hypothalamus and kidneys—when blood salt concentration rises or blood volume drops, they trigger dry mouth and water-seeking."
+    },
+    {
+      "id": "s_l3_2",
+      "type": "text",
+      "title": "Ghrelin vs. Leptin: The Hunger Messengers 📡",
+      "content": "## Short-Term Craving vs. Long-Term Energy Stores\n\nYour gut and fat cells send chemical text messages to the hypothalamus to coordinate eating:\n\n| Hormone | Source | Message to Brain | Analogy |\n| :--- | :--- | :--- | :--- |\n| **Ghrelin** | Empty **stomach** | *\"Eat now!\"* (rises before meals, drops after eating) | The growling fuel-gauge warning light |\n| **Leptin** | **Fat (adipose) tissue** | *\"Energy stores are full—burn more, eat less!\"* | The long-term pantry inventory report |\n\n*Note*: Sleep deprivation **raises ghrelin** and **lowers leptin**, which is why a poor night of sleep makes sugary, high-calorie snacks look almost irresistible the next day."
+    },
+    {
+      "id": "s_l3_3",
+      "type": "quiz",
+      "title": "Quick Check: Hypothalamus & Hormones 🧬",
+      "content": "",
+      "quizData": {
+        "id": "q_ch2_l3_1",
+        "type": "multiple_choice",
+        "question": "Before lunch, your stomach is empty and releasing a hormone that signals the lateral hypothalamus to initiate eating. Which hormone is rising?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Ghrelin",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Leptin",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Melatonin",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Endogenous opioid",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ghrelin is secreted by an empty stomach and rises sharply before meals to stimulate hunger; leptin is secreted by fat cells to signal long-term satiety.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_4",
+      "type": "text",
+      "title": "Set-Point vs. Settling-Point Weight Models ⚖️",
+      "content": "## Why Body Weight Resists Quick Diets\n\nWhy does weight often rebound after a crash diet? Psychologists compare two models:\n\n* **Set-Point Theory**: Views body weight like a **rigid thermostat** defended by biology. When you slash calories, metabolism slows down and hunger hormones surge to pull you back to your defended range.\n* **Settling-Point Model**: Views body weight like the **water level in a lake**—it settles wherever **energy intake** (food environment, portion sizes, stress eating) balances **energy expenditure** (activity, metabolism).\n\nIf the environment floods you with cheap, ultra-processed snacks, your weight *settles* at a higher equilibrium even without a broken thermostat."
+    },
+    {
+      "id": "s_l3_5",
+      "type": "text",
+      "title": "The Two-Process Model of Sleep 🌙",
+      "content": "## Why You Can Feel Wired at Midnight—or Exhausted at 3 PM\n\nSleep scientist **Alexander Borbély** showed that your sleep drive is governed by **two independent clocks** working together:\n\n1. **Process S (Homeostatic Sleep Pressure)**: Builds steadily from the moment you wake up, driven by **adenosine** accumulating in the brain. Think of it like an hourglass filling with sand—only sleep empties it (caffeine temporarily blocks adenosine receptors without emptying the hourglass!).\n2. **Process C (Circadian Rhythm)**: An internal ~24-hour biological clock in the **suprachiasmatic nucleus (SCN)** synced to morning sunlight. It sends alerting waves during the day and releases **melatonin** in dim evening light.\n\n**Peak alertness** happens when Process S is low and Process C is high; **deep sleep** happens when high sleep pressure meets the nighttime circadian dip."
+    },
+    {
+      "id": "s_l3_6",
+      "type": "quiz",
+      "title": "Quick Check: Two-Process Sleep Model ⏰",
+      "content": "",
+      "quizData": {
+        "id": "q_ch2_l3_2",
+        "type": "multiple_choice",
+        "question": "If you pull an all-nighter, why do you often get a surprising 'second wind' of alertness around 9:00 AM even though you have not slept?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Process C (your circadian clock) sends a morning alerting signal that temporarily offsets high Process S sleep pressure",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Adenosine disappears completely from the brain at sunrise",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The ventromedial hypothalamus shuts down sleep pressure",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Leptin converts directly into dopamine at 9:00 AM",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Even when Process S (adenosine sleep pressure) is very high after an all-nighter, Process C (the circadian rhythm) rises in the morning and temporarily counterbalances that drowsiness.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l3_7",
+      "type": "tip",
+      "title": "Pro Tip: Anchor Light, Food & Sleep Timing 💡",
+      "content": "### Work With Your Biology Instead of Fighting It\n\n* **Morning Sunlight (10–15 min)**: Anchors Process C (your SCN clock) so melatonin arrives reliably at night.\n* **Caffeine Cutoff (8–10 hours before bed)**: Prevents hidden adenosine rebound from wrecking deep sleep.\n* **Consistent Meal Windows**: Keeps ghrelin spikes predictable instead of triggering random late-night cravings."
+    },
+    {
+      "id": "s_l3_8",
+      "type": "warning",
+      "title": "The Late-Night Scroll Trap ⚠️",
+      "content": "### Blue Light + Dopamine = Double Disruption\n\nBright screens at midnight fool the SCN into thinking it is still daytime (delaying **Process C** melatonin), while variable social feeds stimulate **dopamine**—masking **Process S** sleep pressure until you are severely sleep-deprived."
+    },
+    {
+      "id": "s_l3_9",
+      "type": "quiz",
+      "title": "Mastery Check: Biological Regulation 🏆",
+      "content": "",
+      "quizData": {
+        "id": "q_ch2_l3_3",
+        "type": "multiple_choice",
+        "question": "How does the settling-point model explain rising obesity rates better than a strict genetic set-point model alone?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Weight settles at an equilibrium shaped by both biology and persistent environmental factors like abundant high-calorie food",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Human genetics mutated across the entire population within the last 30 years",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "The lateral hypothalamus stops responding to ghrelin after age 18",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Process S sleep pressure directly converts into body fat",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "The settling-point model shows that body weight stabilizes where biological regulation meets environmental inputs (calorie availability, palatability, and activity), explaining population shifts without requiring rapid genetic change.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "l1",
+  "chapterId": "ch_2",
+  "title": "Borbély's Two-Process Model: Process S vs. Process C",
+  "description": "See how homeostatic sleep pressure (adenosine) and the circadian alerting signal interact to govern sleepiness.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Sleep Regulation",
+  "slides": [
+    {
+      "id": "s_ps_ch2_l1_1",
+      "type": "text",
+      "title": "Two Independent Engines Running Your Sleepiness",
+      "content": "In 1982, Swiss sleep researcher **Alexander Borbély** unified sleep science with the **Two-Process Model**:\n1. **Process S (Homeostatic Sleep Pressure):** Builds steadily every minute you stay awake (driven largely by **adenosine** buildup in the brain) and drains rapidly during sleep—especially N3 slow-wave sleep.\n2. **Process C (Circadian Alerting Rhythm):** An internal ~24.2-hour biological clock in the **suprachiasmatic nucleus (SCN)** that sends alerting signals during the day and drops sharply at night, independent of how long you've been awake!"
+    },
+    {
+      "id": "s_ps_ch2_l1_2",
+      "type": "text",
+      "title": "The 'Second Wind' & The 'Forbidden Zone'",
+      "content": "Because Process S and Process C are independent, their interaction creates two famous daily experiences:\n- **The Morning 'Second Wind':** After pulling an all-nighter, Process S is sky-high—yet around **8:00–10:00 AM**, Process C's rising daytime alerting wave temporarily masks your fatigue!\n- **The 'Wake Maintenance Zone' (~7:00–9:00 PM):** Right before normal bedtime, Process C peaks briefly—making it surprisingly hard to fall asleep 2 hours earlier than usual even when tired."
+    },
+    {
+      "id": "s_ps_ch2_l1_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Distinguish Process S and Process C in Borbély's model.",
+      "quizData": {
+        "id": "q_ps_ch2_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "In Borbély's Two-Process Model, why does someone pulling an all-nighter often feel a sudden burst of alertness around 9:00 AM?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Process C (the circadian clock) sends a rising daytime alerting signal that temporarily opposes high Process S sleep pressure",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Because staying awake overnight clears all adenosine automatically",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Because melatonin peaks at 9:00 AM",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Because Process S stops rising after 12 hours awake",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Process C rises in the morning regardless of prior sleep, briefly masking mounting Process S debt."
+      }
+    },
+    {
+      "id": "s_ps_ch2_l1_4",
+      "type": "tip",
+      "title": "Why Long Afternoon Naps Ruin Nighttime Sleep",
+      "content": "Taking a 90-minute nap at 5:00 PM **drains Process S sleep pressure** right before bedtime—leaving too little homeostatic drive at 11:00 PM."
+    }
+  ]
+}

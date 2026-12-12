@@ -1,0 +1,53 @@
+{
+  "id": "l2",
+  "chapterId": "ch_2",
+  "title": "Dopamine, Reward Prediction Error & Hijacked Learning",
+  "description": "Learn why dopamine isn't just 'pleasure'—it's a teaching signal shouting 'Pay attention and repeat this!'",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Learning Signal",
+  "slides": [
+    {
+      "id": "s_ad_ch2_l2_1",
+      "type": "text",
+      "title": "Dopamine Is a Teacher, Not Just Pleasure ⚡",
+      "content": "# Reward Prediction Error (Wolfram Schultz)\n\nPopular media calls dopamine the \"pleasure molecule,\" but neuroscientist **Wolfram Schultz** showed dopamine actually encodes **Reward Prediction Error (RPE)**—the gap between what you *expected* and what you *got*:\n* **Better than expected**: Dopamine spikes (*\"Whoa! Remember what just caused this!\"*).\n* **Exactly as expected**: Dopamine stays flat (which is why routine rewards lose excitement).\n* **Worse than expected**: Dopamine dips below baseline (*\"Disappointing—update predictions\"*).\n\n### Why Drugs Cheat RPE\nWith natural food, once you know what a cookie tastes like, RPE fades. Addictive drugs **pharmacologically force** a dopamine spike every single time—tricking your brain into thinking *\"This is ALWAYS better than expected—prioritize it above survival!\"*"
+    },
+    {
+      "id": "s_ad_ch2_l2_2",
+      "type": "quiz",
+      "title": "Quick Check: Reward Prediction Error ⚡",
+      "content": "",
+      "quizData": {
+        "id": "q_ad_ch2_l2_1",
+        "type": "multiple_choice",
+        "question": "According to Wolfram Schultz's Reward Prediction Error research, when does dopamine spike most strongly for natural rewards?",
+        "options": [
+          { "id": "opt1", "text": "When an outcome is unexpectedly better than predicted (positive prediction error)", "isCorrect": true },
+          { "id": "opt2", "text": "When an outcome is boring and completely predictable", "isCorrect": false },
+          { "id": "opt3", "text": "When an outcome is worse than expected", "isCorrect": false },
+          { "id": "opt4", "text": "Only during deep sleep", "isCorrect": false }
+        ],
+        "explanation": "Dopamine teaches the brain by signaling unexpected positive surprises and predictive cues.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_ad_ch2_l2_3",
+      "type": "quiz",
+      "title": "Quick Check: Speed of Delivery 🚀",
+      "content": "",
+      "quizData": {
+        "id": "q_ad_ch2_l2_2",
+        "type": "true_false",
+        "question": "Faster routes of administration (like smoking or IV injection reaching the brain in seconds) have much higher addiction potential than slow-release oral forms.",
+        "options": [
+          { "id": "opt1", "text": "True", "isCorrect": true },
+          { "id": "opt2", "text": "False", "isCorrect": false }
+        ],
+        "explanation": "True. Rapid onset creates a sharp dopamine spike and tight temporal pairing with drug cues.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

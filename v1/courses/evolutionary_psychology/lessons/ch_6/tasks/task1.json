@@ -1,0 +1,12 @@
+{
+  "id": "task1",
+  "chapterId": "ch_6",
+  "title": "Iterated Prisoner's Dilemma Strategy Comparison",
+  "description": "Compare Always Defect, Always Cooperate, Tit-for-Tat, and Generous Tit-for-Tat in a noisy environment with occasional misunderstandings.",
+  "estimatedMinutes": 10,
+  "problemStatement": "Imagine two neighbors playing a repeated cooperation game (e.g., watering plants while the other travels). In a 'noisy' world where someone occasionally forgets by honest mistake, compare four strategies from Axelrod's Iterated Prisoner's Dilemma research: (1) Always Defect, (2) Always Cooperate, (3) Strict Tit-for-Tat, and (4) Generous Tit-for-Tat (forgiving occasional defections). Explain why strict Tit-for-Tat can get trapped in an endless retaliation death-spiral after one mistake, and how Generous Tit-for-Tat solves it.",
+  "hints": [
+    "Always Cooperate gets exploited by defectors; Always Defect misses all mutual cooperation gains.",
+    "Generous Tit-for-Tat breaks echo-retaliation loops by occasionally responding to a defection with cooperation."
+  ]
+}

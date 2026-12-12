@@ -1,0 +1,48 @@
+{
+  "id": "l1",
+  "chapterId": "ch_4",
+  "title": "Criterion Contamination, Deficiency & Rating Biases",
+  "description": "Spot why performance reviews go wrong—from halo, horn, and recency errors to unfair metrics.",
+  "xpReward": 25,
+  "estimatedMinutes": 6,
+  "section": "Measurement",
+  "slides": [
+    {
+      "id": "s_io_ch4_l1_1",
+      "type": "text",
+      "title": "Criterion Contamination vs. Criterion Deficiency 🎯",
+      "content": "Even 'objective' numbers can mislead if we ignore two measurement traps:\n\n- **Criterion Contamination:** When a performance score is distorted by factors **outside the employee's control** (e.g., judging a salesperson solely on raw revenue when one territory hit a recession, or judging a nurse on wait times caused by hospital understaffing).\n- **Criterion Deficiency:** When an appraisal **misses critical parts of the job** (e.g., grading support agents *only* on call speed, ignoring resolution quality and customer empathy—which leads agents to hang up fast!)."
+    },
+    {
+      "id": "s_io_ch4_l1_2",
+      "type": "text",
+      "title": "Common Rater Biases in Performance Reviews 🔍",
+      "content": "Because humans observe imperfectly, subjective ratings frequently suffer from:\n\n| Rater Bias | What Happens |\n|---|---|\n| **Halo / Horn Error** | One standout strength (Halo) or flaw (Horn) colors *every* unrelated rating |\n| **Recency Error** | Weighting the last 3 weeks far more heavily than the prior 11 months |\n| **Leniency / Severity Error** | One manager gives everyone 5s; another never gives above 3 |\n| **Central Tendency Error** | Avoiding conflict by rating every single employee 'average' (3/5) |"
+    },
+    {
+      "id": "s_io_ch4_l1_3",
+      "type": "quiz",
+      "title": "Quick Check: Criterion & Rater Errors 📊",
+      "content": "Spot the exact measurement flaw.",
+      "quizData": {
+        "id": "q_io_ch4_l1_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "A restaurant evaluates servers solely on 'number of tables turned per hour,' ignoring food accuracy, customer friendliness, and helping teammates. What criterion flaw is this?",
+        "options": [
+          { "id": "opt1", "text": "Criterion Deficiency", "isCorrect": true },
+          { "id": "opt2", "text": "Halo Error", "isCorrect": false },
+          { "id": "opt3", "text": "Central Tendency", "isCorrect": false },
+          { "id": "opt4", "text": "BFOQ", "isCorrect": false }
+        ],
+        "explanation": "Measuring only speed omits vital dimensions of the job (accuracy, service quality, teamwork)—classic criterion deficiency."
+      }
+    },
+    {
+      "id": "s_io_ch4_l1_4",
+      "type": "tip",
+      "title": "Keep a Brief Running Log 📝",
+      "content": "The simplest cure for **Recency Error**? A 2-minute monthly behavioral note per direct report. Reviewing 12 brief notes in December beats relying on fragile memory!"
+    }
+  ]
+}

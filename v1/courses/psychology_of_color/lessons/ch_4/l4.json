@@ -1,0 +1,64 @@
+{
+  "id": "l4",
+  "chapterId": "ch_4",
+  "title": "Color-Vision Deficiency & WCAG Contrast Accessibility",
+  "description": "Design inclusive interfaces for the roughly 8% of men with red-green CVD using WCAG contrast ratios and redundant non-color cues.",
+  "xpReward": 25,
+  "estimatedMinutes": 7,
+  "section": "Inclusive Design",
+  "slides": [
+    {
+      "id": "s_pc_ch4_l4_1",
+      "type": "text",
+      "title": "Understanding Color-Vision Deficiency (CVD)",
+      "content": "Roughly **1 in 12 men (~8%)** and **1 in 200 women (~0.5%)** have congenital **color-vision deficiency (CVD)**—most commonly **red-green CVD** (deuteranomaly/deuteranopia affecting M-cones, or protanomaly/protanopia affecting L-cones). Far fewer people have blue-yellow tritanopia or complete achromatopsia.\n\nFor someone with deuteranopia, a **green \"Success\" dot** and a **red \"Error\" dot** of similar brightness can look nearly identical—both appearing as muddy olive/brownish tones. Relying on hue alone locks millions of users out of critical information."
+    },
+    {
+      "id": "s_pc_ch4_l4_2",
+      "type": "text",
+      "title": "WCAG Contrast Ratios & Redundant Encoding",
+      "content": "Two practical rules make any interface or chart universally readable:\n\n1. **Meet WCAG 2.1 Luminance Contrast:**\n   - **4.5:1 minimum** for normal body text against its background (7:1 for AAA).\n   - **3:1 minimum** for large text (18pt+ or 14pt+ bold), icons, and active UI borders/buttons.\n2. **Never Use Color Alone (Redundant Coding):**\n   - Pair status colors with **distinct icons** (checkmark vs. warning triangle vs. X), **text labels**, or **line patterns/textures** in charts.\n   - When choosing two-tone data visualizations, **blue vs. orange** remains clearly distinguishable across almost all forms of red-green CVD."
+    },
+    {
+      "id": "s_pc_ch4_l4_3",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Verify WCAG contrast and CVD-safe design rules.",
+      "quizData": {
+        "id": "q_pc_ch4_l4_1",
+        "type": "multiple_choice",
+        "xpReward": 10,
+        "question": "Under WCAG 2.1 Level AA guidelines, what is the minimum luminance contrast ratio required for normal-sized body text, and why must status indicators avoid relying on hue alone?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "4.5:1 minimum contrast for normal text, and redundant cues (icons/labels) ensure ~8% of men with red-green CVD can distinguish states",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "1.2:1 minimum contrast, and red-green CVD affects 90% of women",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "10:1 minimum for all icons, and blue-orange pairs are invisible to everyone",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "WCAG only applies to printed newspapers, not digital interfaces",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "WCAG AA requires 4.5:1 for normal text (3:1 for large text/UI components), and pairing color with icons, labels, or patterns ensures accessibility for users with red-green CVD."
+      }
+    },
+    {
+      "id": "s_pc_ch4_l4_4",
+      "type": "tip",
+      "title": "Test in Grayscale + CVD Simulators",
+      "content": "Before finalizing any UI screen or slide deck, view it in **grayscale** and run a **deuteranopia/protanopia simulator** (built into Chrome DevTools, Figma, and macOS Accessibility). If a chart or form still makes total sense in black-and-white, your luminance hierarchy and redundant cues are rock-solid."
+    }
+  ]
+}

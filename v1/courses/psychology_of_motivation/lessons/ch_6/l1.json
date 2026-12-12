@@ -1,0 +1,117 @@
+{
+  "id": "l1",
+  "chapterId": "ch_6",
+  "title": "Operant Conditioning & Schedules of Reinforcement",
+  "description": "Master Skinner's four reinforcement and punishment quadrants, compare FR, VR, FI, and VI schedules, and see why variable ratio resists extinction.",
+  "xpReward": 25,
+  "estimatedMinutes": 8,
+  "section": "Reinforcement Dynamics",
+  "slides": [
+    {
+      "id": "s_l1_1",
+      "type": "text",
+      "title": "Consequences Shape Future Behavior ⚙️",
+      "content": "# B.F. Skinner's Operant Conditioning\n\nWhile classical conditioning pairs involuntary reflexes with cues, **operant conditioning** explains how voluntary, goal-directed behaviors are strengthened or weakened by their **consequences**.\n\n### Decoding the Four Quadrants\nIn Skinner's terminology, **\"Positive\"** and **\"Negative\"** do *not* mean good and bad—they mean **adding** (+) or **removing** (-) a stimulus:\n\n| Consequence Type | Action Taken | Effect on Behavior | Everyday Example |\n| :--- | :--- | :--- | :--- |\n| **Positive Reinforcement** | **Add** a pleasant stimulus | **Increases** behavior | Getting a bonus for hitting a sales target |\n| **Negative Reinforcement** | **Remove** an aversive stimulus | **Increases** behavior | Taking ibuprofen to remove a headache; fastening a seatbelt to stop the car alarm |\n| **Positive Punishment** | **Add** an aversive stimulus | **Decreases** behavior | Receiving a speeding ticket for driving too fast |\n| **Negative Punishment** | **Remove** a pleasant stimulus | **Decreases** behavior | Losing phone privileges after missing curfew |\n\n**Key Distinction**: Both forms of **reinforcement** *increase* behavior; both forms of **punishment** *decrease* behavior."
+    },
+    {
+      "id": "s_l1_2",
+      "type": "quiz",
+      "title": "Quick Check: Negative Reinforcement vs. Punishment 🎯",
+      "content": "",
+      "quizData": {
+        "id": "q_ch6_l1_1",
+        "type": "multiple_choice",
+        "question": "Every morning, Priya's loud alarm clock blares until she gets out of bed and walks to the bathroom to turn it off. Getting out of bed is strengthened because it stops the annoying sound. What is this?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Positive punishment",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Negative reinforcement",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "Negative punishment",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Extinction",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Getting out of bed is *strengthened* (increased) because it *removes* an aversive stimulus (the blaring alarm). Removing something unpleasant to increase behavior is negative reinforcement.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_3",
+      "type": "text",
+      "title": "The Four Partial Reinforcement Schedules 🎰",
+      "content": "## Timing & Counting Matter\n\nIn the real world, behaviors aren't rewarded every single time (**continuous reinforcement**). Instead, they run on **partial (intermittent) reinforcement schedules**, defined by two rules:\n* **Ratio** = based on the **number of responses** (actions).\n* **Interval** = based on **elapsed time**.\n* **Fixed** = predictable.\n* **Variable** = unpredictable.\n\n| Schedule | Rule | Response Pattern | Everyday Analogy |\n| :--- | :--- | :--- | :--- |\n| **Fixed Ratio (FR)** | Reward after *exact* number of actions | High rate with brief pause after reward | Coffee punch card (buy 10, get 1 free); piecework pay |\n| **Variable Ratio (VR)** | Reward after *unpredictable* number of actions | **Very high, steady rate**; minimal pausing | Slot machines, sales cold-calling, loot boxes |\n| **Fixed Interval (FI)** | Reward for first action after *set* time | **Scalloped** pattern (slump early, rush near deadline) | Studying right before scheduled Friday quizzes |\n| **Variable Interval (VI)** | Reward for first action after *random* time | Moderate, steady checking rate | Refreshing email or social media for new messages |"
+    },
+    {
+      "id": "s_l1_4",
+      "type": "text",
+      "title": "Why Variable Ratio Resists Extinction 🔥",
+      "content": "## The 'Maybe the Next Pull Will Win!' Effect\n\nIf you stop giving rewards completely, a learned behavior eventually fades—a process called **extinction**.\n\n* **Continuous or Fixed Ratio** habits extinguish **fast**: if a vending machine takes your money twice and gives nothing, you immediately realize it's broken and walk away.\n* **Variable Ratio (VR)** habits are **fiercely resistant to extinction**: because rewards were always unpredictable, a dry spell of 10 or 20 non-wins feels *normal*! Your brain thinks, *\"The next try could be the jackpot!\"*\n\nThis is why **VR schedules** power slot machines, gacha games, and endless-scroll feeds—and why they can also keep people persisting through long streaks of rejection in sales or creative work."
+    },
+    {
+      "id": "s_l1_5",
+      "type": "quiz",
+      "title": "Check: Schedules in Action 🧠",
+      "content": "",
+      "quizData": {
+        "id": "q_ch6_l1_2",
+        "type": "multiple_choice",
+        "question": "A university professor gives unannounced pop quizzes at random intervals throughout the semester. Students study steadily every evening rather than cramming only on Thursdays. Which schedule is the professor using?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Fixed Ratio (FR)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "Fixed Interval (FI)",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Variable Interval (VI)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt4",
+            "text": "Continuous Reinforcement (CRF)",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Pop quizzes occur after unpredictable amounts of elapsed time (Variable Interval), which eliminates last-minute 'scalloped' cramming and produces steady, consistent studying.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s_l1_6",
+      "type": "warning",
+      "title": "Why Punishment Alone Is a Weak Teacher ⚠️",
+      "content": "## What Punishment Actually Teaches\n\nSkinner warned that punishment is often far less effective than reinforcement for building lasting habits:\n* It tells you **what NOT to do**, without teaching **what TO do instead**.\n* It often teaches **avoidance of the punisher** (hiding mistakes from a harsh boss) rather than genuine skill.\n* Pairing **extinction** of unwanted habits with **positive reinforcement** of replacement behaviors builds far stronger change."
+    },
+    {
+      "id": "s_l1_7",
+      "type": "tip",
+      "title": "Use Continuous Early, Partial Later 💡",
+      "content": "## Building a New Habit? Start Continuous!\n\nWhen starting a brand-new habit (like flossing or 10 minutes of coding), reward yourself **every single time** (continuous reinforcement) for the first 2 weeks so the cue-behavior link locks in fast.\n\nOnce the habit feels automatic, transition to **occasional milestone rewards** (partial reinforcement) so the behavior stays resilient even when life gets busy."
+    },
+    {
+      "id": "s_l1_8",
+      "type": "exercise",
+      "title": "Practice: Spot Your Personal Schedules 🔍",
+      "content": "## 2-Minute Schedule Audit\n\nLook at two habits in your daily life—one **helpful** and one **distracting**:\n\n1. For the **distracting habit** (e.g., checking your phone), identify which schedule drives it (usually **VI** or **VR**).\n2. For the **helpful habit** you want to grow, design an **immediate positive reinforcer** you can pair with it right after completion (e.g., a favorite tea, ticking a visual streak box, or 5 minutes of music)."
+    }
+  ]
+}
