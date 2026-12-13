@@ -1,0 +1,70 @@
+{
+  "id": "l4",
+  "chapterId": "ch_4",
+  "title": "Algorithmic Amplification, Demand vs. Supply & Stochastic Harm",
+  "description": "Weigh what research actually says about recommendation algorithms vs. user demand and stochastic terrorism.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Platform Dynamics",
+  "slides": [
+    {
+      "id": "s1",
+      "type": "text",
+      "title": "Do Algorithms Alone Radicalize People?",
+      "content": "A popular headline claims algorithms force innocent users down extremist rabbit holes against their will. Careful empirical research (Bail; Ribeiro et al.; Nyhan et al., 2023) paints a more nuanced **demand-and-supply picture**:\n\n- **User Demand Matters:** Most people who encounter extreme videos don't watch them—those who actively seek grievance, outrage, or conspiracy content drive most extreme watch-time.\n- **Algorithmic Supply Amplifies:** Once a user lingers on grievance or anger, engagement-optimizing feeds **serve more intense, emotional variations** to maximize watch-time—accelerating rabbit-hole immersion for vulnerable seekers."
+    },
+    {
+      "id": "s2",
+      "type": "text",
+      "title": "Stochastic Terrorism & Broadcast Demonization",
+      "content": "When influential commentators or online networks repeatedly label a target group as an existential threat—without ever issuing a direct command—they create **stochastic terrorism**:\n\n- Statistically, saturating millions of viewers with dehumanizing fear raises the probability that **an unstable, isolated individual** acts violently.\n- Meanwhile, the broadcaster retains plausible deniability (*\"I never told anyone to attack\"*)."
+    },
+    {
+      "id": "s3",
+      "type": "quiz",
+      "title": "Quick Check",
+      "content": "",
+      "quizData": {
+        "id": "q_l4_1",
+        "type": "multiple_choice",
+        "question": "What does recent empirical research conclude about recommendation algorithms and online extremism?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "User demand drives who seeks extreme content, while engagement algorithms amplify and accelerate immersion once a vulnerable user clicks.",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Algorithms force 100% of users into extremist cells regardless of clicks.",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Algorithms never recommend sensational or emotional content.",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "User preferences play zero role in watch-time.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Both personal grievance-seeking (demand) and engagement-maximizing feeds (supply) interact.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s4",
+      "type": "tip",
+      "title": "Break Algorithmic Drift Intentionally",
+      "content": "Resetting watch history, turning off auto-play, and keeping **offline hobbies and face-to-face friendships** active prevent late-night algorithmic spirals."
+    },
+    {
+      "id": "s5",
+      "type": "exercise",
+      "title": "Spot Your Own Feed's Reward Signal",
+      "content": "Notice what your video or social feed serves you after you linger for 30 seconds on an angry political clip. Practice clicking *'Not interested'* or closing the app to retrain your attention."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "l3",
+  "chapterId": "ch_4",
+  "title": "Variable Ratio Reinforcement & The Slot-Machine Feed",
+  "description": "Understand B.F. Skinner's intermittent reward schedules in pull-to-refresh, infinite scroll, and autoplay.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Feeds & Self-Esteem",
+  "slides": [
+    {
+      "id": "s1",
+      "type": "text",
+      "title": "Skinner Boxes in Your Pocket",
+      "content": "In the 1950s, behaviorist **B.F. Skinner** discovered a powerful rule of learning: if you reward a pigeon with food *every single time* it pecks a lever (continuous reinforcement), it pecks only when hungry. If you reward it on a **variable ratio schedule**—unpredictably after 3, 17, or 9 pecks—the pigeon pecks relentlessly.\n\nModern social feeds translate variable ratio reinforcement directly into software. Every time you swipe down to **pull-to-refresh**, you do not know whether you will get nothing, an annoying ad, or a thrilling notification, funny clip, or validating like."
+    },
+    {
+      "id": "s2",
+      "type": "text",
+      "title": "Dopamine Loves Anticipation, Not Satisfaction",
+      "content": "Neuroscience clarifies why variable rewards feel so sticky: **dopamine** surges strongest during *unpredictable anticipation* ('Maybe the next swipe will be amazing!'), not during quiet fulfillment.\n\nThree design patterns supercharge this loop:\n\n1. **Pull-to-Refresh:** Mimics the tactile lever of a slot machine.\n2. **Infinite Scroll:** Eliminates natural 'stopping cues' like turning the last page of a newspaper.\n3. **Autoplay:** Starts the next video before your brain decides whether it actually wanted to keep watching."
+    },
+    {
+      "id": "s3",
+      "type": "quiz",
+      "title": "Quick Check: Variable Ratio Schedules",
+      "content": "",
+      "quizData": {
+        "id": "q_ch4_l3_1",
+        "type": "multiple_choice",
+        "question": "Why do variable ratio reward schedules (like pull-to-refresh feeds) keep users checking far longer than predictable schedules?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Unpredictable rewards trigger sustained dopamine-driven anticipation and resist extinction",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Users receive a cash payout after every tenth swipe",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Predictable schedules violate smartphone operating system rules",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Variable schedules remove all novelty from the feed",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Unpredictability maximizes anticipatory dopamine and makes the checking habit highly resistant to stopping.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s4",
+      "type": "text",
+      "title": "Stopping Cues and the Bottomless Bowl",
+      "content": "In a famous food psychology experiment by Brian Wansink, diners eating from a **self-refilling 'bottomless' soup bowl** ate 73% more soup than diners using normal bowls—without realizing they were fuller. Human brains rely heavily on **external stopping cues** (an empty plate, the end of a chapter, credits rolling).\n\nInfinite scroll and autoplay deliberately erase stopping cues, turning a 5-minute break into a 50-minute trance."
+    },
+    {
+      "id": "s5",
+      "type": "warning",
+      "title": "Willpower vs. Engineered Environments",
+      "content": "Blaming yourself for 'lack of discipline' ignores that thousands of engineers A/B-test every color, delay, and swipe animation to keep you scrolling. Changing defaults—like turning off autoplay—beats relying on raw willpower."
+    },
+    {
+      "id": "s6",
+      "type": "quiz",
+      "title": "Quick Check: Stopping Cues",
+      "content": "",
+      "quizData": {
+        "id": "q_ch4_l3_2",
+        "type": "multiple_choice",
+        "question": "How does infinite scroll affect natural human stopping cues?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It removes clear endpoints, making it much harder for users to notice how much time has passed",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It forces users to read a 2-page summary after every post",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It automatically closes the app after 10 minutes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It converts videos into static PDFs",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Without a clear end-of-page boundary, users lose the natural pause point that prompts them to put the phone down.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s7",
+      "type": "exercise",
+      "title": "Disable Autoplay Today",
+      "content": "Open your primary video or social app settings right now and turn **Autoplay** off. Notice how adding one deliberate tap between clips immediately restores your ability to stop when you actually want to."
+    }
+  ]
+}

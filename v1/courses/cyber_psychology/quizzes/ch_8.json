@@ -1,0 +1,580 @@
+{
+  "id": "quiz_ch_8",
+  "chapterId": "ch_8",
+  "title": "Chapter 8 Mastery Quiz",
+  "description": "Test your mastery of dark patterns, positive friction, notification hygiene, digital minimalism, and intentional tech design.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch8_q1",
+      "type": "multiple_choice",
+      "question": "Who coined the term 'dark patterns' (deceptive design) for interfaces that trick users into unintended choices?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Harry Brignull",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "B.F. Skinner",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Leon Festinger",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Joseph Weizenbaum",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "UX researcher Harry Brignull coined 'dark patterns' to describe manipulative interface design.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q2",
+      "type": "multiple_choice",
+      "question": "Which is an example of 'asymmetric friction' in deceptive design?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Signing up takes one tap, while canceling requires navigating six hidden menus",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Turning dark mode on and off with one switch",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Using a chronological feed with a clear end",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Offering an alarm clock widget",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Asymmetric friction makes profitable actions effortless while burying user-protective exits.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q3",
+      "type": "multiple_choice",
+      "question": "How does 'positive friction' help users curb compulsive app checking?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "A brief 3-to-10-second delay interrupts automatic muscle memory and invites conscious choice",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "It heats up the phone battery",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "It permanently deletes Wi-Fi drivers",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "It forces users to pay per tap",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Small speed bumps break autopilot habits and give reflective thinking a chance to intervene.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q4",
+      "type": "multiple_choice",
+      "question": "Why are notification badges almost universally bright red?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Red triggers visual salience and urgency, creating an itch to clear unfinished loops",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Smartphones cannot display blue or green dots",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Red reduces eye strain at night",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Red saves 90% battery power",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "High-contrast red dots exploit visual urgency and Zeigarnik tension to pull attention back to the app.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q5",
+      "type": "multiple_choice",
+      "question": "What did Kushlev, Proulx, and Dunn's notification-batching research demonstrate?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Delivering notifications in scheduled batches (e.g., 3 times daily) lowered stress and improved focus",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Batching caused severe panic attacks in all users",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Continuous pings improved deep reading",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Notifications have no effect on attention",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Batching preserves access to updates while eliminating constant micro-interruptions.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q6",
+      "type": "true_false",
+      "question": "True or False: Switching your smartphone to Grayscale Mode reduces visual reward cues and makes mindless scrolling less tempting.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "True. Grayscale removes bright color-contrast hooks that attract impulsive taps.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q7",
+      "type": "multiple_choice",
+      "question": "What are the TWO distinct ways late-night scrolling disrupts sleep?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Screen light suppresses melatonin AND stimulating/stressful content elevates emotional arousal",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Phones weigh down mattresses AND cool the room",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Dark mode erases REM sleep AND disables alarms",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Wi-Fi signals freeze pillows AND lower body temperature",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Both circadian light suppression and cognitive/emotional arousal delay restful sleep.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q8",
+      "type": "multiple_choice",
+      "question": "Why does Cal Newport criticize the 'Any Benefit' mindset for adopting digital tools?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It ignores the large attention, mood, and time costs an app extracts in exchange for minor perks",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "It means refusing to use electricity",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "It forces people to delete useful navigation maps",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "It requires buying five smartphones",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Digital Minimalism evaluates net value rather than keeping any tool with a trivial upside.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q9",
+      "type": "multiple_choice",
+      "question": "Why do short weekend 'digital detoxes' often fail to produce lasting change?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Users return on Monday to the exact same default settings, home screens, and leisure habits",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Detoxes erase all phone contacts",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Human brains cannot function offline for 48 hours",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Platforms ban accounts that take breaks",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Without redesigning defaults and offline leisure, old cue-reward loops quickly snap back.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q10",
+      "type": "multiple_choice",
+      "question": "What is a 'leisure vacuum' in digital habits?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Unstructured downtime with no appealing offline plan ready, causing passive phone scrolling to win by default",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Cleaning your desk with a handheld vacuum",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Having zero apps installed on a phone",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Reading printed books for two hours",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Preparing appealing, low-friction offline hobbies fills the leisure vacuum constructively.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q11",
+      "type": "multiple_choice",
+      "question": "Which feature reflects 'humane technology' design?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Chronological feeds with clear stopping cues and user-controlled notification batching",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Infinite scroll paired with forced autoplay",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Guilt-tripping pop-ups when users try to log out",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Hiding privacy controls inside developer menus",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Humane design respects user autonomy, stopping cues, and intentional time use.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q12",
+      "type": "multiple_choice",
+      "question": "What is the practical benefit of buying a simple bedside alarm clock?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It removes the main excuse for keeping a smartphone next to your pillow at night",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "It charges your laptop faster",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "It blocks daytime phone calls",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "It replaces all calendar apps",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A dedicated alarm clock lets you charge your phone outside the bedroom, protecting sleep and calm mornings.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q13",
+      "type": "true_false",
+      "question": "True or False: In notification hygiene, keeping alerts for direct human messages while muting promotional and algorithmic alerts preserves important relationships without constant distraction.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "True. Distinguishing human-to-human alerts from automated engagement bait cuts noise while keeping you reachable to loved ones.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q14",
+      "type": "multiple_choice",
+      "question": "What is 'confirmshaming' as a dark pattern?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Wording an opt-out button to make the user feel foolish or guilty (e.g., 'No thanks, I prefer staying broke')",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Asking users to confirm their email address",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Displaying a clear privacy policy",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Offering two-factor authentication",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Confirmshaming uses emotional manipulation to steer users away from declining an offer.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch8_q15",
+      "type": "multiple_choice",
+      "question": "Why should you put restorative apps (like notes or reading) on your first home screen and move feeds several swipes away?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It lowers friction for intentional habits while raising friction for impulsive scrolling",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "It increases cellular signal strength",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "It doubles storage capacity",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "It prevents software updates",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Friction engineering aligns your easiest default actions with your long-term goals.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q16",
+      "type": "multiple_choice",
+      "question": "Which organization is widely known for advocating humane technology and exposing attention-economy harms?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The Center for Humane Technology",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The International Slot Machine Guild",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The Dark Pattern Alliance",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The Infinite Scroll Foundation",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Tristan Harris and the Center for Humane Technology advocate for design aligned with human well-being.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q17",
+      "type": "multiple_choice",
+      "question": "Why are environmental defaults more dependable than raw willpower?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Defaults continue protecting your attention even when you are tired, stressed, or distracted",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Humans have zero ability to make conscious choices",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Defaults permanently uninstall operating systems",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Willpower only works on Tuesdays",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Smart defaults reduce reliance on depleted evening self-control.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q18",
+      "type": "true_false",
+      "question": "True or False: Digital Minimalism means rejecting all modern technology and refusing to use smartphones or AI.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "False. Digital Minimalism embraces high-value technology intentionally while trimming low-value clutter.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q19",
+      "type": "multiple_choice",
+      "question": "Which diagnostic question checks whether your screen time is serving your social health?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Did today's screen time leave me feeling closer to real people, or more envious and isolated?",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Did I hit 10 hours of daily watch time?",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Did I clear every red badge within 3 seconds?",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Did I argue with at least three strangers?",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Tracking post-session connection versus isolation keeps tech use grounded in real human well-being.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q20",
+      "type": "multiple_choice",
+      "question": "What is the ultimate goal of applying cyberpsychology to your daily life?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Reclaiming agency over your identity, attention, relationships, and AI tools so technology serves human flourishing",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Becoming completely invisible to friends and family",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Maximizing passive feed consumption every night",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Treating chatbots as replacements for human community",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Cyberpsychology empowers you to design intentional digital habits that support calm focus, empathy, and genuine connection.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

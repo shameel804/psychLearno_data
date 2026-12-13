@@ -1,0 +1,111 @@
+{
+  "id": "l2",
+  "chapterId": "ch_2",
+  "title": "Dynamic Difficulty & The 'Goldilocks' Zone",
+  "description": "Explore adaptive difficulty, pacing waves, and why games oscillate between tension and relief.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Flow & Game Feel",
+  "slides": [
+    {
+      "id": "s1",
+      "type": "text",
+      "title": "Designing for Millions of Different Skill Levels",
+      "content": "A static difficulty curve faces an impossible math problem: a level that feels exhilarating to a 10-year veteran feels impossible to a newcomer—and vice versa. Game designers solve this by guiding players into the **Goldilocks Zone** (not too hard, not too easy) using **skill-based matchmaking (SBMM)**, **accessibility sliders**, and **Dynamic Difficulty Adjustment (DDA)**."
+    },
+    {
+      "id": "s2",
+      "type": "text",
+      "title": "How Hidden DDA Works (and When It Backfires)",
+      "content": "Famous games use subtle **Dynamic Difficulty Adjustment**:\n\n- In *Resident Evil 4*, an invisible 'director' slightly tunes enemy aggression and ammo drops based on how well you are surviving.\n- In *Mario Kart*, trailing racers receive stronger catch-up items while front-runners face tougher hazards.\n\n**The Psychological Catch:** If DDA becomes *too* obvious (*'The boss let me win!'*), it undermines **Competence**—players want to feel they earned victory through genuine skill."
+    },
+    {
+      "id": "s3",
+      "type": "quiz",
+      "title": "Quick Check: Dynamic Difficulty",
+      "content": "",
+      "quizData": {
+        "id": "q_gp_ch2_l2_1",
+        "type": "multiple_choice",
+        "question": "Why can overly obvious Dynamic Difficulty Adjustment (DDA) hurt player satisfaction?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "If players notice the game 'taking it easy' on them, their sense of earned Competence drops",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "DDA permanently deletes saved files",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Players always prefer impossible, unwinnable levels",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "DDA disables all sound effects",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Competence feels rewarding only when success feels genuinely earned; overt pity-tuning feels patronizing.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s4",
+      "type": "text",
+      "title": "Pacing Waves: Tension Needs Breathers",
+      "content": "Human nervous systems cannot stay at 100% adrenaline for two hours straight—that leads to **exhaustion, not flow**. Great pacing follows **sawtooth waves**: intense combat or puzzle tension followed by a calm campfire, scenic walk, or shop upgrade where the brain consolidates learning and savors progress."
+    },
+    {
+      "id": "s5",
+      "type": "tip",
+      "title": "Respectful Difficulty Options",
+      "content": "Games like *Celeste* offer granular Assist Mode toggles without mocking the player—preserving **Autonomy** while letting everyone find their personal Goldilocks Zone."
+    },
+    {
+      "id": "s6",
+      "type": "quiz",
+      "title": "Quick Check: Pacing Waves",
+      "content": "",
+      "quizData": {
+        "id": "q_gp_ch2_l2_2",
+        "type": "multiple_choice",
+        "question": "Why do well-paced games alternate intense boss fights with calm exploration or upgrade hubs?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Breather valleys prevent nervous-system burnout and let players savor mastery before the next peak",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Computers overheat during combat scenes",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Players forget the controls unless they stop fighting",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Calm hubs remove all sense of progression",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Oscillating tension and release sustains emotional engagement without exhausting cognitive resources.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s7",
+      "type": "exercise",
+      "title": "Find Your Goldilocks Setting",
+      "content": "Notice how you pick difficulty modes. Do you ever force yourself onto 'Nightmare' out of pride until you quit, or stay on 'Story' until you get bored? Practice tuning difficulty purely for **your personal flow zone**."
+    }
+  ]
+}

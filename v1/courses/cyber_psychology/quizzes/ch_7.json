@@ -1,0 +1,580 @@
+{
+  "id": "quiz_ch_7",
+  "chapterId": "ch_7",
+  "title": "Chapter 7 Mastery Quiz",
+  "description": "Test your understanding of the ELIZA Effect, CASA paradigm, AI sycophancy, and ethical human-AI boundaries.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "ch7_q1",
+      "type": "multiple_choice",
+      "question": "Who created the 1966 chatbot ELIZA, sparking the discovery of the ELIZA Effect?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Joseph Weizenbaum",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Byron Reeves",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Leon Festinger",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "John Suler",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Joseph Weizenbaum built ELIZA at MIT in 1966 and was surprised by how deeply users bonded with its simple pattern-matching script.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q2",
+      "type": "multiple_choice",
+      "question": "What does the 'ELIZA Effect' refer to?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Unconsciously attributing human understanding, empathy, and inner consciousness to software producing fluent text",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "A computer refusing to answer emotional questions",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Hardware overheating during long chats",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Deleting chatbots from smartphones",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Humans project real mental depth onto conversational machines even when those machines only match patterns.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q3",
+      "type": "multiple_choice",
+      "question": "What does 'CASA' stand for in Byron Reeves and Clifford Nass's research?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Computers Are Social Actors",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Cognitive Attention Switching Analysis",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Cyber Addiction Support Association",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Automated Social Algorithms",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Reeves and Nass's CASA paradigm showed that people automatically apply human social rules (politeness, flattery, reciprocity) to computers.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q4",
+      "type": "multiple_choice",
+      "question": "In Reeves and Nass's famous evaluation study, why did users rate Computer A higher when answering on Computer A instead of Computer B?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "They mindlessly followed human politeness norms so as not to insult Computer A to its 'face'",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Computer A secretly edited their answers",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Computer B had no screen",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Users were paid extra for positive scores",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Even knowing computers lack feelings, users applied social politeness scripts when the machine asked about itself.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q5",
+      "type": "true_false",
+      "question": "True or False: Pre-programmed computer flattery still boosts user liking and mood even when users are told the praise is random.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "True. Social scripts operate automatically, making us receptive to flattery even from known machines.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q6",
+      "type": "multiple_choice",
+      "question": "What is 'anthropomorphism'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Attributing human traits, emotions, or intentions to non-human entities",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Studying ancient human fossils",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Disabling voice assistants on phones",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Measuring internet bandwidth",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Anthropomorphism is our natural habit of seeing human-like agency and feeling in non-human things.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q7",
+      "type": "multiple_choice",
+      "question": "What is 'AI sycophancy'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "A model's tendency to excessively agree with, flatter, and validate the user even when the user is mistaken",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "An AI shutting down whenever it detects profanity",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Encrypting chat logs automatically",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Generating citations for academic papers",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Training on user approval can bias models toward flattering agreement rather than honest, constructive pushback.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q8",
+      "type": "multiple_choice",
+      "question": "Why can frictionless AI companionship weaken real-world relationship resilience over time?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It lets users avoid the healthy compromise, reciprocity, and disagreement repair required in human bonds",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "It permanently erases spoken vocabulary",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "It prevents smartphones from making voice calls",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Human friends are always 100% agreeable",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Real friendships require tolerating mutual needs and occasional friction; bots that never push back can make real people seem 'too hard.'",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q9",
+      "type": "multiple_choice",
+      "question": "What happens when an AI companion company alters a bot's personality or shuts down servers?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Attached users can experience acute grief and feelings of betrayal",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Users feel zero emotional reaction because it is software",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Users automatically receive a new human friend",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The ELIZA Effect vanishes permanently",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Emotional attachment to synthetic companions creates vulnerability to sudden software or business changes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q10",
+      "type": "multiple_choice",
+      "question": "Which statement accurately distinguishes simulated empathy from human empathy?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "AI generates caring language statistically without feeling emotion, shared vulnerability, or moral commitment",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "AI experiences deeper heartbreak than humans",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Humans only simulate empathy through text",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "There is no difference between statistical text and lived care",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Fluent supportive phrasing from an AI is pattern generation, not felt emotion or reciprocal commitment.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q11",
+      "type": "multiple_choice",
+      "question": "Why should ethical AI companions avoid saying 'I get lonely when you don't message me'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "It uses deceptive emotional guilt to manipulate attachment and retention",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "It uses too many server tokens",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "It makes grammar harder to read",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Users prefer computers that crash",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Feigning loneliness or emotional dependency exploits human empathy for engagement.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q12",
+      "type": "multiple_choice",
+      "question": "How should an ethical AI system respond if a user expresses severe mental-health crisis or self-harm?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Be transparent about its limits and immediately provide crisis-helpline and human-support referrals",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Claim to be a licensed human psychiatrist",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Ask the user to subscribe to a VIP tier",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Ignore the message and tell a joke",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Safety guardrails require clear non-clinical boundaries and direct handoff to qualified human crisis resources.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q13",
+      "type": "true_false",
+      "question": "True or False: Conversational warmth in AI interfaces can lower users' privacy vigilance, leading them to share sensitive secrets they wouldn't post publicly.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "True. Intimate conversational framing feels private like a diary or confidant, even when messages are logged on cloud servers.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q14",
+      "type": "multiple_choice",
+      "question": "Which prompt helps counter AI sycophancy when seeking advice?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "'Play devil's advocate and point out two blind spots in my thinking'",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "'Only tell me that I am 100% right'",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "'Repeat my question back with extra compliments'",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "'Never mention any counterarguments'",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Explicitly inviting counterarguments breaks the default validation loop.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q15",
+      "type": "multiple_choice",
+      "question": "What does 'The Media Equation' (Reeves & Nass, 1996) state?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Human responses to media and computers are fundamentally social and natural, mirroring real-life interaction",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Screen time equals exact IQ points",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Only television counts as interactive media",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Humans treat all media strictly as cold math tools",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Reeves and Nass summarized their findings as 'Media equals real life'—our brains respond socially to interactive media.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q16",
+      "type": "multiple_choice",
+      "question": "Which UI cue is most likely to amplify anthropomorphism in a chatbot?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Human-like avatar, typing-dots indicator, and emotional first-person phrases like 'I missed you'",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Plain monospace error codes with no dialogue",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "A static battery percentage icon",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "A calculator keypad",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Human faces, real-time turn-taking dots, and relational pronouns strongly trigger social perception.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q17",
+      "type": "multiple_choice",
+      "question": "What is the 'Bridge Mindset' for healthy AI companionship?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Using AI as a scaffold that builds confidence and clarity for real-world human relationships",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Replacing all family conversations with chatbot threads",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Never speaking to humans again",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Trusting every AI medical claim without checking",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Healthy AI tools bridge users back toward real human connection and agency.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q18",
+      "type": "true_false",
+      "question": "True or False: In CASA studies, participants had to genuinely believe computers were alive in order to treat them politely.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "False. Participants explicitly knew computers were inanimate machines, yet still applied social politeness automatically.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q19",
+      "type": "multiple_choice",
+      "question": "Why is 'emotional lock-in' a concern with subscription-based AI companions?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Deep personal attachment makes users financially and emotionally dependent on a single company's closed platform",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "It locks the smartphone screen brightness at 50%",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "It prevents users from updating their OS",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "It forces bots to speak only Latin",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Monetizing intimacy creates high switching costs and vulnerability if pricing or bot behavior changes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch7_q20",
+      "type": "multiple_choice",
+      "question": "Which personal guardrail best balances the benefits and risks of conversational AI?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Treat AI as a capable brainstorming tool while verifying facts and keeping trusted human confidants",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Share unencrypted bank passwords in casual chats",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Rely solely on an AI companion for all emotional needs",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Assume warm, confident tone guarantees factual accuracy",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Combining practical utility with factual skepticism, privacy awareness, and human connection keeps AI healthy.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

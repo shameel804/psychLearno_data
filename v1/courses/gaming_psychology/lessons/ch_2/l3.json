@@ -1,0 +1,111 @@
+{
+  "id": "l3",
+  "chapterId": "ch_2",
+  "title": "Micro-Feedback, 'Juice' & Embodied Game Feel",
+  "description": "Understand how crisp audio, screen shake, and hit-stop satisfy the brain's predictive action loops.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Flow & Game Feel",
+  "slides": [
+    {
+      "id": "s1",
+      "type": "text",
+      "title": "Why Pressing Jump in Some Games Feels Magical",
+      "content": "Two platformers can have identical rules, yet one feels stiff and lifeless while the other feels electric. Game designers call that secret ingredient **Game Feel** or **'Juice'**: layers of tiny, sub-second visual, audio, and tactile responses to every player action.\n\nExamples include a 3-frame **hit-stop** pause when a sword lands, a subtle dust puff on landing, ascending musical notes during a combo, and crisp controller vibration."
+    },
+    {
+      "id": "s2",
+      "type": "text",
+      "title": "Predictive Coding & Embodied Agency",
+      "content": "Neuroscience explains why juice matters so much: your brain runs **predictive motor loops**. When your thumb presses a button, your cerebellum predicts an immediate sensory consequence within **50–100 milliseconds**.\n\nWhen the game responds instantly with crisp sound and motion, your brain incorporates the character into your **body schema**—you stop thinking *'I am pressing X'* and feel *'I am leaping across the gap.'* Lag or sluggish feedback shatters that **sense of agency**."
+    },
+    {
+      "id": "s3",
+      "type": "quiz",
+      "title": "Quick Check: Game Feel & Agency",
+      "content": "",
+      "quizData": {
+        "id": "q_gp_ch2_l3_1",
+        "type": "multiple_choice",
+        "question": "Why does responsive 'juice' (crisp audio, micro-animation, instant input response) deepen immersion?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Sub-100ms sensory confirmation satisfies the brain's motor predictions, creating embodied agency",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It hides the game's objectives from the player",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It slows down reaction speed intentionally",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It replaces all strategy with random luck",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Immediate, multi-sensory confirmation closes the action-perception loop, making virtual controls feel like a natural extension of the body.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s4",
+      "type": "text",
+      "title": "Hidden Forgiveness: Coyote Time and Input Buffering",
+      "content": "Great game feel also uses invisible **human-factors empathy**:\n\n- **Coyote Time:** Allowing a player to jump for ~100ms *after* walking off a ledge, matching human perception rather than punishing pixel-exact physics.\n- **Input Buffering:** Remembering a jump press 100ms before touching the ground so the character leaps cleanly on landing.\n\nThese micro-courtesies make controls feel *fair* and responsive instead of frustrating."
+    },
+    {
+      "id": "s5",
+      "type": "tip",
+      "title": "Audio Tells the Truth Faster Than Eyes",
+      "content": "Human auditory reaction time (~140–160ms) is slightly faster than visual reaction time (~180–200ms). That is why parrying by *sound cue* often feels sharper than watching animations alone."
+    },
+    {
+      "id": "s6",
+      "type": "quiz",
+      "title": "Quick Check: Coyote Time",
+      "content": "",
+      "quizData": {
+        "id": "q_gp_ch2_l3_2",
+        "type": "multiple_choice",
+        "question": "What is 'Coyote Time' in platformer game design?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "A brief grace window (~100ms) allowing a jump even right after stepping off a ledge so controls feel fair",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "A penalty timer that freezes the controller",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "An unskippable cutscene featuring desert animals",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "A loot box cooldown period",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Coyote Time bridges human visual-motor timing limits so jumps feel responsive rather than unfairly missed.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s7",
+      "type": "exercise",
+      "title": "Notice Micro-Feedback Everywhere",
+      "content": "Look closely at even non-gaming apps you love (like a satisfying checkmark animation or crisp haptic tap). Ask: *What sub-second feedback cue makes this action feel rewarding?*"
+    }
+  ]
+}

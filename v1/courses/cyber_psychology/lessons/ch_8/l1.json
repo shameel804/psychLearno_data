@@ -1,0 +1,111 @@
+{
+  "id": "l1",
+  "chapterId": "ch_8",
+  "title": "Dark Patterns vs. Humane Friction Design",
+  "description": "Recognize manipulative interface tricks and learn how adding tiny friction restores conscious choice.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Intentional Digital Living",
+  "slides": [
+    {
+      "id": "s1",
+      "type": "text",
+      "title": "The Hidden Psychology of Interface Design",
+      "content": "Every button size, color badge, and pop-up timing on your screen reflects deliberate psychological engineering. UX researcher Harry Brignull coined the term **dark patterns** (now often called **deceptive design**) for interfaces crafted to trick or pressure users into choices they did not intend—like hiding the 'Cancel Subscription' button behind six confusing screens or phrasing opt-outs as *'No thanks, I hate saving money.'*"
+    },
+    {
+      "id": "s2",
+      "type": "text",
+      "title": "Using Positive Friction to Protect Your Attention",
+      "content": "Notice how deceptive apps remove all **friction** from things that serve *their* metrics (one-tap autoplay, one-swipe infinite scroll) while adding heavy friction to things that serve *your* autonomy (deleting an account, turning off tracking).\n\nYou can flip that principle in your favor using **positive friction**: tiny 3-to-10-second speed bumps that interrupt automatic muscle memory and wake up conscious choice:\n\n- Moving addictive apps off your home screen so you must type their name to open them.\n- Logging out of feeds on your laptop so opening them requires entering a password.\n- Using screen-time delay prompts (*'Take one deep breath before opening this app'*)."
+    },
+    {
+      "id": "s3",
+      "type": "quiz",
+      "title": "Quick Check: Friction Design",
+      "content": "",
+      "quizData": {
+        "id": "q_ch8_l1_1",
+        "type": "multiple_choice",
+        "question": "Why does adding even 5 seconds of 'positive friction' (like hiding an app off the home screen) dramatically cut mindless checking?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "It interrupts automatic muscle-memory habits long enough for conscious intention to decide",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "It permanently deletes your account from the server",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "It slows down your home Wi-Fi router",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "It makes the smartphone screen unreadable",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Most phone pickups happen via automatic habit loops; a tiny delay gives reflective thinking time to ask, 'Do I actually want this right now?'",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s4",
+      "type": "text",
+      "title": "What Humane Technology Looks Like",
+      "content": "Advocates of **humane technology** (such as Tristan Harris and the Center for Humane Technology) champion design that respects human limits: **chronological feeds** with a clear end, **batched notifications**, **default privacy**, and metrics centered on **time well spent** rather than raw minutes captured."
+    },
+    {
+      "id": "s5",
+      "type": "tip",
+      "title": "Make Good Habits Frictionless, Distractions Slightly Effortful",
+      "content": "Put your e-reader, language app, or notes app right on your first home screen, while tucking infinite feeds three swipes away or in a browser-only bookmark."
+    },
+    {
+      "id": "s6",
+      "type": "quiz",
+      "title": "Quick Check: Dark Patterns",
+      "content": "",
+      "quizData": {
+        "id": "q_ch8_l1_2",
+        "type": "multiple_choice",
+        "question": "Which interface example is a classic 'dark pattern' (deceptive design)?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Making it one click to subscribe but burying 'Cancel' across five hidden menus with guilt-tripping text",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Showing a clear chronological 'You're all caught up' marker",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Allowing users to turn off autoplay in one tap",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Displaying accurate battery percentage",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Asymmetric friction and guilt-framing ('confirmshaming') manipulate users against their own preferences.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s7",
+      "type": "exercise",
+      "title": "Rearrange Two Icons Right Now",
+      "content": "Move your most distracting feed app off your phone's main dock or first home screen, and place one genuinely useful or restorative app (calendar, notes, reading) in its spot."
+    }
+  ]
+}

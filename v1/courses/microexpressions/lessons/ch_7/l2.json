@@ -1,0 +1,70 @@
+{
+  "id": "l2",
+  "chapterId": "ch_7",
+  "title": "Polygraphs, AI 'Emotion Readers' & Scientific Limits",
+  "description": "Examine why physiological polygraphs and automated webcam 'lie-detecting' AI fail high-stakes scrutiny.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Tech & Polygraphs",
+  "slides": [
+    {
+      "id": "s1",
+      "type": "text",
+      "title": "The Polygraph Myth: Arousal Is Not Lying",
+      "content": "The classic **polygraph** measures heart rate, blood pressure, breathing, and palm sweat (galvanic skin response). Despite its nickname—'lie detector'—the **National Academy of Sciences (2003)** concluded that polygraphs **cannot reliably detect lies** as standalone scientific proof.\n\nWhy? Because **there is no unique physiological signature of deception**: fear of false accusation, trauma memories, or anger spike the exact same heart rate and sweat curves in innocent people—while calm psychopaths or trained countermeasures can pass easily."
+    },
+    {
+      "id": "s2",
+      "type": "text",
+      "title": "Why Automated 'Emotion AI' Raises Red Flags",
+      "content": "In recent years, some tech vendors have marketed **AI webcam tools** claiming to score job candidates' 'sincerity' or travelers' 'deception' from micro-twitches. Major scientific reviews (Barrett et al., 2019) warn that **automated facial-to-emotion AI fails badly**:\n\n- Training datasets often reflect **posed actors**, not real-world natural feelings.\n- Algorithms penalize **non-dominant cultures, dark skin lighting artifacts, facial paralysis, and neurodivergent expressions**."
+    },
+    {
+      "id": "s3",
+      "type": "quiz",
+      "title": "Quick Check",
+      "content": "",
+      "quizData": {
+        "id": "q_l2_1",
+        "type": "multiple_choice",
+        "question": "Why did the National Academy of Sciences warn against relying on polygraphs as standalone truth/lie proof?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Polygraphs measure non-specific autonomic arousal (stress, fear, embarrassment), which occurs in innocent people too—not a unique 'lie reflex.'",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Because polygraphs measure brainwaves telepathically.",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Because heart rate never changes when people are stressed.",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Because polygraphs are 100% accurate.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Autonomic arousal cannot distinguish fear of being disbelieved from guilt of lying.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s4",
+      "type": "warning",
+      "title": "Be Skeptical of 'Black-Box' Credibility Software",
+      "content": "Any tool promising instant automated lie scores from a webcam or voice pitch alone lacks scientific validity—always insist on transparent, verifiable evidence."
+    },
+    {
+      "id": "s5",
+      "type": "exercise",
+      "title": "Ask the Counter-Question",
+      "content": "Whenever you hear about a new 'AI lie detector' or polygraph result, ask: *\"Does this measure actual factual contradiction—or just stress and facial movement?\"*"
+    }
+  ]
+}
