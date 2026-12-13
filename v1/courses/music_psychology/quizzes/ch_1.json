@@ -1,0 +1,580 @@
+{
+  "id": "quiz_ch_1",
+  "chapterId": "ch_1",
+  "title": "Chapter 1 Mastery Quiz",
+  "description": "Test your mastery of auditory neuroscience, musical building blocks, consonance vs. culture, and music's evolutionary roots.",
+  "passingScore": 70,
+  "xpReward": 50,
+  "questions": [
+    {
+      "id": "mp_ch1_q1",
+      "type": "multiple_choice",
+      "question": "Which inner-ear structure translates air pressure waves into frequency-mapped neural signals?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The cochlea",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The cerebellum",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The hippocampus",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The optic nerve",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Hair cells along the cochlea convert mechanical vibrations into tonotopically organized electrical signals.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q2",
+      "type": "multiple_choice",
+      "question": "Why does Daniel Levitin describe music as engaging a 'whole-brain orchestra'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Music recruits auditory, motor, timing, memory, expectation, and emotional reward networks simultaneously",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Music activates only one tiny neuron in the left ear",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Music shuts down the hippocampus",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Only musicians use their motor cortex while listening",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Parsing sound, tracking beat, recalling associations, and feeling emotion span the entire brain.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q3",
+      "type": "multiple_choice",
+      "question": "What does Jessica Grahn's fMRI research show about listening to a steady musical beat while sitting completely still?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Motor regions (basal ganglia, cerebellum, premotor cortex) still activate to predict beat timing",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Motor areas go completely silent unless you stand up",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Visual cortex handles all rhythm timing",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "People cannot hear beats while seated",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Beat perception relies on motor-system predictive timing.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "mp_ch1_q4",
+      "type": "multiple_choice",
+      "question": "What is 'congenital amusia'?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True tone-deafness affecting ~2–4% of people due to pitch-tracking connectivity differences",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Shyness about singing karaoke",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Complete physical deafness to all loud sounds",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Having absolute pitch",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Congenital amusics struggle to perceive pitch changes even in familiar tunes, unlike untrained shy singers.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "mp_ch1_q5",
+      "type": "multiple_choice",
+      "question": "Which two acoustic properties give an instrument its unique *Timbre* ('tone color')?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Its overtone (harmonic) recipe and its initial attack transient",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Its price tag and paint color",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Only its fundamental frequency",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Lyrics and album cover",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Overtones and attack shape distinguish a flute from a guitar on the exact same pitch.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q6",
+      "type": "multiple_choice",
+      "question": "In Maria Witek's groove research, what kind of rhythm creates the strongest urge to move?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Moderate syncopation (playful off-beat accents balanced against a clear steady pulse)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Total random noise with no beat",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "A rigid, robotic metronome",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Zero percussion",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Moderate syncopation invites the body to physically supply the missing pulse.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q7",
+      "type": "multiple_choice",
+      "question": "How does *Relative Pitch* differ from *Absolute ('Perfect') Pitch*?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Relative pitch recognizes interval ratios between notes in any key; absolute pitch names an isolated note without a reference",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Absolute pitch is far more common (~99% of people)",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Relative pitch cannot recognize melodies",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "They mean the exact same thing",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Relative pitch is the practical foundation of melody and harmony recognition for nearly all listeners.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q8",
+      "type": "multiple_choice",
+      "question": "What did Josh McDermott et al. (2016) find when testing the isolated Tsimane' people of Bolivia on Western consonant vs. dissonant chords?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "They heard acoustic roughness yet rated dissonant and consonant chords equally pleasant—showing chord preference is largely learned",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "They immediately preferred Western major triads over everything else",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "They could not hear octaves",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "They only liked electronic pop",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Cultural exposure shapes how our brains judge harmony as pleasant or tense.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "mp_ch1_q9",
+      "type": "true_false",
+      "question": "True or False: Dissonance is essential in musical storytelling because it builds emotional tension that makes consonant resolution deeply rewarding.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "True. Without tension, musical resolution feels flat and predictable.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q10",
+      "type": "multiple_choice",
+      "question": "Approximately how old are the earliest known musical instruments (bone flutes) found by archaeologists?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Around 40,000 years old",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Around 500 years old",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Around 150 years old",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Zero prehistoric instruments exist",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Prehistoric bone flutes date back roughly 40,000 years, showing music's deep human roots.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "mp_ch1_q11",
+      "type": "multiple_choice",
+      "question": "What does Steven Pinker's 'Auditory Cheesecake' hypothesis argue?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Music is an evolutionary byproduct that stimulates circuits evolved for language, emotion, and sound analysis",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Music is the single biological cause of human walking",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Music has zero connection to pleasure centers",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Only modern humans since 1900 enjoy music",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Pinker viewed music as non-adaptive pleasure hijacking—an idea countered by social-bonding and infant-care theorists.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "mp_ch1_q12",
+      "type": "multiple_choice",
+      "question": "What did Sandra Trehub's infant studies reveal about babies and music?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Six-month-old infants already perceive melodic contour and rhythm, and respond calmly to universal lullaby features",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Babies cannot hear music until age 5",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Lullabies increase infant stress",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Infants prefer 180 BPM heavy metal for sleep",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Infant musicality suggests deep biological readiness for vocal soothing and rhythm.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q13",
+      "type": "multiple_choice",
+      "question": "What did Samuel Mehr et al. (2019) prove across 315 societies?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Lullabies, dance, healing, and love songs share cross-cultural acoustic patterns recognizable by strangers worldwide",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Every society has completely random unidentifiable music",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Only Europe invented dance music",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Humans never sing when healing or grieving",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Shared social functions shape universal musical signatures.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "mp_ch1_q14",
+      "type": "true_false",
+      "question": "True or False: Even listeners with zero formal instrument training possess implicit musical grammar that lets them notice wrong notes instantly.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "True. Everyday exposure teaches statistical expectations of your culture's scales and rhythms.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q15",
+      "type": "multiple_choice",
+      "question": "Which frequency ratio corresponds to a pure musical octave?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "2:1",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "17:13",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "100:1",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "0:0",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Doubling a frequency (2:1, like 220 Hz to 440 Hz) produces an octave.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "mp_ch1_q16",
+      "type": "multiple_choice",
+      "question": "Which brain region links a heard song to vivid personal memories?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "The hippocampus",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The cochlea",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "The eardrum",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "The spinal cord",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Hippocampal memory circuits bind music tightly to autobiographical context.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q17",
+      "type": "multiple_choice",
+      "question": "Why does an unfamiliar foreign musical scale often sound warmer on your *second or third* listen?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Your auditory brain rapidly learns its statistical patterns, reducing prediction friction",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "The recording literally changes notes",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Your eardrums stop vibrating",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Because exposure makes songs sound worse",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Exposure builds familiarity and predictive fluency.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q18",
+      "type": "true_false",
+      "question": "True or False: Only ~1 in 10,000 people possesses true Absolute ('Perfect') Pitch.",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "True. Absolute pitch is rare, whereas relative pitch is universal and highly trainable.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q19",
+      "type": "multiple_choice",
+      "question": "Which adaptive hypothesis argues music evolved directly to bond large human groups and coordinate cooperation?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Social Bonding / Synchrony theories (e.g., Robin Dunbar)",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Auditory Cheesecake byproduct hypothesis",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Congenital amusia",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Pure silence theory",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Group singing and rhythmic synchrony scale social bonding far beyond one-on-one grooming.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "mp_ch1_q20",
+      "type": "multiple_choice",
+      "question": "What is Chapter 1's core takeaway?",
+      "options": [
+        {
+          "id": "opt1",
+          "text": "Music transforms physical air waves into whole-brain auditory, motor, emotional, and cultural meaning",
+          "isCorrect": true
+        },
+        {
+          "id": "opt2",
+          "text": "Music only uses a tiny isolated ear muscle",
+          "isCorrect": false
+        },
+        {
+          "id": "opt3",
+          "text": "Western chord preferences are 100% genetic",
+          "isCorrect": false
+        },
+        {
+          "id": "opt4",
+          "text": "Only trained musicians can perceive beat or melody",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Every human brain is wired as a predictive, social musical instrument.",
+      "xpReward": 10,
+      "difficulty": 1
+    }
+  ]
+}

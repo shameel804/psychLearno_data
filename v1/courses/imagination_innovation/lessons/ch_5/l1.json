@@ -1,0 +1,111 @@
+{
+  "id": "l1",
+  "chapterId": "ch_5",
+  "title": "TRIZ: Resolving Contradictions Without Lazy Compromise",
+  "description": "Explore Genrich Altshuller's discovery across 200,000 patents—separating conflicting demands in space, time, or scale.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Structured Problem-Solving",
+  "slides": [
+    {
+      "id": "s1",
+      "type": "text",
+      "title": "What 200,000 Patents Taught One Inventor",
+      "content": "In the 1940s, Soviet engineer **Genrich Altshuller** analyzed over **200,000 patents** looking for the secret behind breakthrough inventions. His discovery? Most ordinary improvements make a lazy **compromise** (*'Make the car slightly lighter, even if it gets slightly less safe'*).\n\nTrue breakthroughs—which Altshuller systematized into **TRIZ** (*Theory of Inventive Problem Solving*)—**refuse the trade-off** and resolve the underlying **contradiction** so you get *both* A and B!"
+    },
+    {
+      "id": "s2",
+      "type": "text",
+      "title": "Three Ways to Smash a Contradiction",
+      "content": "1. **Separation in Time:** Have property A *now*, and property B *later*! Example: A landing gear needs to be **down** for landing and **tucked away** for low-drag flight → **retractable wheels**.\n2. **Separation in Space:** Put property A *here*, and property B *there*! Example: Bifocal glasses put near-focus at the bottom and far-focus at the top.\n3. **Segmentation / Nesting:** Break a rigid solid into flexible segments (like a folding tape measure or modular sofa)."
+    },
+    {
+      "id": "s3",
+      "type": "quiz",
+      "title": "Quick Check: TRIZ Contradictions",
+      "content": "",
+      "quizData": {
+        "id": "q_ii_ch5_l1_1",
+        "type": "multiple_choice",
+        "question": "In Altshuller's TRIZ methodology, what separates a true breakthrough invention from a routine compromise?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Resolving the core contradiction so both conflicting requirements are satisfied (e.g., via separation in time or space)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Picking a mediocre middle-ground that partially breaks both goals",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Ignoring physical constraints completely",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Copying one patent word-for-word",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "TRIZ hunts for inventive ways to satisfy both sides of a seeming 'either/or' trade-off.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s4",
+      "type": "text",
+      "title": "The 'Ideal Final Result' (IFR)",
+      "content": "TRIZ also asks a magical question: **What is the Ideal Final Result?** (*The system delivers its benefit all by itself, with zero cost, weight, or harm.*) Example: *Self-cleaning glass* uses UV sunlight and rain to break down dirt automatically without ladders or soap!"
+    },
+    {
+      "id": "s5",
+      "type": "tip",
+      "title": "Spot 'Either/Or' Traps in Daily Work",
+      "content": "Whenever someone says *'We have to choose between high quality OR fast delivery,'* pause and ask: *How could we separate these in time, space, or modularity to get BOTH?*"
+    },
+    {
+      "id": "s6",
+      "type": "quiz",
+      "title": "Quick Check: Separation in Time",
+      "content": "",
+      "quizData": {
+        "id": "q_ii_ch5_l1_2",
+        "type": "multiple_choice",
+        "question": "Car airbags stay compactly hidden during normal driving and inflate only during a 30-millisecond crash. Which TRIZ principle is this?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "Separation in Time (delivering a property only when needed)",
+            "isCorrect": true
+          },
+          {
+            "id": "opt2",
+            "text": "Lazy compromise",
+            "isCorrect": false
+          },
+          {
+            "id": "opt3",
+            "text": "Functional fixedness",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "Groupthink",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Deploying protection strictly during the crash moment resolves 'unobtrusive vs. protective' in time.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s7",
+      "type": "exercise",
+      "title": "Apply IFR to a Hassle",
+      "content": "Think of a tedious chore (like sorting laundry or cleaning gutters). Describe the **Ideal Final Result** (*'Clean clothes sort themselves...'*)—then list one practical step closer to that ideal (like two labeled hampers)."
+    }
+  ]
+}

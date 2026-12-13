@@ -1,0 +1,97 @@
+{
+  "id": "sq_talking_with_friends_1",
+  "title": "Depth & Trust Cumulative Quest",
+  "description": "Review Chapters 1–3 on Dunbar layers, moving beyond small talk, and balanced vulnerability.",
+  "triggerChapterIndex": 2,
+  "xpReward": 120,
+  "estimatedMinutes": 10,
+  "metadata": {
+    "type": "scenario_analysis",
+    "chaptersCovered": ["ch_1", "ch_2", "ch_3"],
+    "questionCount": 6
+  },
+  "questions": [
+    {
+      "id": "sq_tf_1_q1",
+      "type": "multiple_choice",
+      "question": "According to Robin Dunbar's research on social circles, roughly how many people typically belong to our innermost support clique?",
+      "options": [
+        { "id": "opt1", "text": "About 5 people", "isCorrect": true },
+        { "id": "opt2", "text": "About 50 people", "isCorrect": false },
+        { "id": "opt3", "text": "About 150 people", "isCorrect": false },
+        { "id": "opt4", "text": "Over 500 people", "isCorrect": false }
+      ],
+      "explanation": "Dunbar's innermost circle holds roughly 5 close confidants who require the highest investment of time and emotional energy.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_tf_1_q2",
+      "type": "multiple_choice",
+      "question": "What does sociologist Marisa Franco mean by the 'liking gap' in friendships?",
+      "options": [
+        { "id": "opt1", "text": "People consistently underestimate how much new or existing friends enjoy their company", "isCorrect": true },
+        { "id": "opt2", "text": "Friends always like you less than they pretend", "isCorrect": false },
+        { "id": "opt3", "text": "Only extroverts are liked in group settings", "isCorrect": false },
+        { "id": "opt4", "text": "Friendships automatically fail if you don't text daily", "isCorrect": false }
+      ],
+      "explanation": "Research shows we routinely underestimate how positively others view us after conversations, which holds us back from initiating.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_tf_1_q3",
+      "type": "multiple_choice",
+      "question": "How does Social Penetration Theory describe moving from small talk to closeness?",
+      "options": [
+        { "id": "opt1", "text": "Gradually peeling back layers in both breadth (topics) and depth (emotional vulnerability) with mutual reciprocity", "isCorrect": true },
+        { "id": "opt2", "text": "Sharing your deepest trauma within the first ten minutes of meeting", "isCorrect": false },
+        { "id": "opt3", "text": "Avoiding personal questions for the first five years", "isCorrect": false },
+        { "id": "opt4", "text": "Only talking about work and weather", "isCorrect": false }
+      ],
+      "explanation": "Healthy closeness builds layer by layer as both friends reciprocate openness.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_tf_1_q4",
+      "type": "multiple_choice",
+      "question": "Which follow-up question best deepens a friend's surface update ('Work has been crazy this week')?",
+      "options": [
+        { "id": "opt1", "text": "'Yeah, mine too. Did you see the game?'", "isCorrect": false },
+        { "id": "opt2", "text": "'What's been weighing on you the most about it?'", "isCorrect": true },
+        { "id": "opt3", "text": "'Why don't you just quit?'", "isCorrect": false },
+        { "id": "opt4", "text": "'At least you have a job!'", "isCorrect": false }
+      ],
+      "explanation": "Open-ended curiosity about their emotional experience invites real depth without hijacking the spotlight.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_tf_1_q5",
+      "type": "multiple_choice",
+      "question": "What distinguishes healthy vulnerability from 'trauma-dumping' in a friendship?",
+      "options": [
+        { "id": "opt1", "text": "Healthy vulnerability checks the friend's bandwidth, respects reciprocity, and shares with awareness rather than unloading without consent", "isCorrect": true },
+        { "id": "opt2", "text": "Healthy vulnerability only shares positive news", "isCorrect": false },
+        { "id": "opt3", "text": "Trauma-dumping is shorter and quieter", "isCorrect": false },
+        { "id": "opt4", "text": "There is no difference; friends must absorb everything anytime", "isCorrect": false }
+      ],
+      "explanation": "Checking capacity ('Do you have space to hear something heavy right now?') protects mutual trust and prevents emotional burnout.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_tf_1_q6",
+      "type": "true_false",
+      "question": "According to Charles Derber's research on 'shift responses' vs. 'support responses', immediately pivoting a friend's story to a similar story about yourself is a support response.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "Pivoting attention back to yourself is a shift response; a support response keeps the spotlight on your friend's experience first.",
+      "xpReward": 15,
+      "difficulty": 2
+    }
+  ]
+}

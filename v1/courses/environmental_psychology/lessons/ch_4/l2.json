@@ -1,0 +1,67 @@
+{
+  "id": "l2",
+  "chapterId": "ch_4",
+  "title": "Circadian Lighting, Daylight & Melatonin Protection",
+  "description": "Explore how ipRGC photoreceptors, color temperature, and glare shape alertness, mood, and sleep quality.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Light & Circadian Rhythm",
+  "slides": [
+    {
+      "id": "s1",
+      "type": "text",
+      "title": "Light Feeds Your Brain Clock, Not Just Your Eyes",
+      "content": "Beyond rods and cones for vision, the human retina contains **intrinsically photosensitive retinal ganglion cells (ipRGCs)** containing melanopsin, which are maximally sensitive to **short-wavelength blue-cyan light (~480 nm)**.\n\nThese sensors project directly to the **suprachiasmatic nucleus (SCN)**—your master circadian clock—telling your brain whether it is biological noon or midnight."
+    },
+    {
+      "id": "s2",
+      "type": "text",
+      "title": "Daytime Brightness vs. Evening Melatonin",
+      "content": "Modern indoor life often flips natural light cues upside down: dim indoor mornings followed by bright blue-white screens and overhead LEDs at 11 PM.\n\n- **Morning/Daytime:** Bright natural daylight (10,000+ lux outdoors vs. ~300 lux indoors) boosts alertness, mood, and nighttime sleep drive.\n- **Evening (2 hours pre-sleep):** Shifting to **dim, warm-amber lighting (<2700 K)** protects **melatonin** onset.\n- **Glare & Flicker:** Positioning monitors perpendicular to windows prevents harsh screen glare and eye strain."
+    },
+    {
+      "id": "s3",
+      "type": "quiz",
+      "title": "Quick Check: Circadian Photoreceptors",
+      "content": "",
+      "quizData": {
+        "id": "q_ep_ch4_l2_1",
+        "type": "multiple_choice",
+        "question": "Which retinal cells detect blue-wavelength light to synchronize the brain's master circadian clock (SCN) and regulate melatonin?",
+        "options": [
+          { "id": "opt1", "text": "Intrinsically photosensitive retinal ganglion cells (ipRGCs)", "isCorrect": true },
+          { "id": "opt2", "text": "Cochlear inner hair cells", "isCorrect": false },
+          { "id": "opt3", "text": "Olfactory receptor neurons", "isCorrect": false },
+          { "id": "opt4", "text": "Pacinian touch corpuscles", "isCorrect": false }
+        ],
+        "explanation": "Melanopsin-expressing ipRGCs signal environmental light-dark timing to the suprachiasmatic nucleus.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s4",
+      "type": "tip",
+      "title": "Perpendicular Windows Beat Direct Glare",
+      "content": "Sitting with a bright window directly behind your monitor silhouettes the screen; sitting with the window directly behind your back creates harsh mirror glare. Placing your desk **perpendicular** to the window gives you daylight and nature views without eyestrain."
+    },
+    {
+      "id": "s5",
+      "type": "quiz",
+      "title": "Quick Check: Evening Light Hygiene",
+      "content": "",
+      "quizData": {
+        "id": "q_ep_ch4_l2_2",
+        "type": "multiple_choice",
+        "question": "Why does bright cool-white overhead lighting at 11:00 PM make falling asleep harder?",
+        "options": [
+          { "id": "opt1", "text": "Blue-enriched light suppresses melatonin secretion and signals daytime alertness to the circadian clock", "isCorrect": true },
+          { "id": "opt2", "text": "Overhead bulbs consume all bedroom oxygen", "isCorrect": false },
+          { "id": "opt3", "text": "Warm dim light suppresses melatonin more than bright blue light", "isCorrect": false },
+          { "id": "opt4", "text": "Melatonin is only produced under noon sunlight", "isCorrect": false }
+        ],
+        "explanation": "Dimming and warming lights in the evening allows natural melatonin rise.",
+        "xpReward": 10
+      }
+    }
+  ]
+}
