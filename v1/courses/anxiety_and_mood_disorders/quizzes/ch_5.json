@@ -1,670 +1,286 @@
 {
   "id": "quiz_ch_5",
   "chapterId": "ch_5",
-  "title": "Chapter 5 Mastery Quiz: Major Depressive Disorder & Dysthymia",
-  "description": "Evaluate your understanding of MDD criteria, melancholic vs atypical features, PDD duration, monoamine hypothesis limits, and Beck's triad.",
+  "title": "Chapter 5 Mastery Quiz",
+  "description": "Assess your mastery of Mania, Hypomania, Bipolar I & II, Cyclothymia, Differential Diagnosis, and Circadian Models.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch5_q1",
+      "id": "q1",
       "type": "multiple_choice",
-      "question": "What is the minimum duration required by DSM-5-TR to meet criteria for a Major Depressive Episode?",
+      "question": "What two elements are co-required in Criterion A for both Manic and Hypomanic Episodes in DSM-5?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "At least 2 consecutive weeks",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "At least 6 consecutive months",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "At least 3 days following an argument",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "At least 1 year",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Abnormally elevated, expansive, or irritable mood AND abnormally increased goal-directed activity or energy", "isCorrect": true },
+        { "id": "b", "text": "Depressed mood AND weight loss", "isCorrect": false },
+        { "id": "c", "text": "Auditory hallucinations AND catatonia", "isCorrect": false },
+        { "id": "d", "text": "Panic attacks AND agoraphobia", "isCorrect": false }
       ],
-      "explanation": "Criterion A requires at least 5 of 9 symptoms present during the same 2-week period.",
+      "explanation": "DSM-5 added persistently increased energy/activity alongside elevated/expansive/irritable mood to improve diagnostic specificity.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q2",
+      "id": "q2",
       "type": "multiple_choice",
-      "question": "Under DSM-5-TR guidelines, which of the following is one of the two mandatory cardinal symptoms of a Major Depressive Episode?",
+      "question": "What is the minimum duration for a Hypomanic Episode vs. a Manic Episode (without hospitalization) in DSM-5?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Depressed mood OR loss of interest/pleasure (anhedonia)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Severe panic attacks OR agoraphobia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Visual hallucinations OR motor agitation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Hypersomnia OR weight gain exclusively",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Hypomania ≥ 4 consecutive days; Mania ≥ 7 consecutive days", "isCorrect": true },
+        { "id": "b", "text": "Hypomania ≥ 2 weeks; Mania ≥ 4 days", "isCorrect": false },
+        { "id": "c", "text": "Hypomania ≥ 1 day; Mania ≥ 3 days", "isCorrect": false },
+        { "id": "d", "text": "Both require at least 1 month", "isCorrect": false }
       ],
-      "explanation": "At least one of the 5 symptoms must be depressed mood or anhedonia (loss of interest or pleasure).",
+      "explanation": "Hypomania requires ≥ 4 days; Mania requires ≥ 7 days (or any duration if hospitalization is necessary).",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q3",
-      "type": "multiple_choice",
-      "question": "What clinical mnemonic is widely utilized to remember the 9 diagnostic symptom criteria for Major Depressive Disorder?",
+      "id": "q3",
+      "type": "true_false",
+      "question": "True or False: A person who experiences a single Manic Episode with no history of Major Depressive Episodes still meets criteria for Bipolar I Disorder.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "SIGECAPS (Sleep, Interest, Guilt, Energy, Concentration, Appetite, Psychomotor, Suicidal ideation)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "DIG FAST",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "FAST HUG",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "ABC DEF",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "True", "isCorrect": true },
+        { "id": "b", "text": "False", "isCorrect": false }
       ],
-      "explanation": "SIGECAPS represents the 9 clinical diagnostic criteria for a major depressive episode.",
+      "explanation": "Bipolar I Disorder requires at least one lifetime manic episode; depressive episodes are common but not required.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q4",
+      "id": "q4",
       "type": "multiple_choice",
-      "question": "What clinical presentation characterizes Major Depressive Disorder With Melancholic Features?",
+      "question": "What distinguishes 'decreased need for sleep' in mania/hypomania from typical insomnia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Near-complete absence of pleasure, lack of mood reactivity, depression worse in the morning, and early morning awakening",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Mood reactivity, hypersomnia, weight gain, and leaden paralysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Delusional grandeur and decreased need for sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Depression occurring exclusively during summer months",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The person feels fully energized and rested after only 2–3 hours of sleep", "isCorrect": true },
+        { "id": "b", "text": "The person desperately wants to sleep and feels exhausted all day", "isCorrect": false },
+        { "id": "c", "text": "The person sleeps 14 hours per day", "isCorrect": false },
+        { "id": "d", "text": "The person wakes up with REM nightmares only", "isCorrect": false }
       ],
-      "explanation": "Melancholic features include profound unreactive anhedonia, diurnal morning worsening, and terminal early-morning awakening.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q5",
-      "type": "multiple_choice",
-      "question": "A patient with depression reports that their mood temporarily brightens when visited by friends, but they sleep 12 hours a day and feel heavy 'leaden paralysis' in their limbs. Which specifier applies?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "With Atypical Features",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "With Melancholic Features",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "With Catatonic Features",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "With Mixed Features",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Atypical depression is defined by preserved mood reactivity, hypersomnia, hyperphagia, and leaden paralysis.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q6",
-      "type": "multiple_choice",
-      "question": "What is the minimum duration required to establish a diagnosis of Persistent Depressive Disorder (Dysthymia) in adults?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Depressed mood for most of the day, for more days than not, for at least 2 years",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "At least 6 weeks of continuous sadness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "At least 10 consecutive years without smiling",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "At least 1 month following a divorce",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "PDD requires chronic low-grade depressed mood for at least 2 years in adults (1 year in children/adolescents).",
+      "explanation": "Insomnia involves wanting sleep and feeling fatigued; decreased need for sleep means feeling wired and rested on minimal sleep.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q7",
+      "id": "q5",
       "type": "multiple_choice",
-      "question": "During the 2-year qualifying period for Persistent Depressive Disorder, what is the maximum permissible symptom-free interval?",
+      "question": "In DSM-5, if a patient has 3 days of grandiosity, pressured speech, and persecutory delusions requiring inpatient psychiatric hospitalization, how is the episode classified?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "No more than 2 consecutive months without symptoms",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Up to 6 months of complete euthymia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Zero days; symptoms cannot fluctuate",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Up to 1 full year",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Manic Episode (Bipolar I Disorder)", "isCorrect": true },
+        { "id": "b", "text": "Hypomanic Episode (Bipolar II Disorder)", "isCorrect": false },
+        { "id": "c", "text": "Cyclothymic Disorder", "isCorrect": false },
+        { "id": "d", "text": "Persistent Depressive Disorder", "isCorrect": false }
       ],
-      "explanation": "Criterion C stipulates that the patient has never been without symptoms for more than 2 months at a time during the 2-year span.",
+      "explanation": "Both hospitalization and psychotic features override the 7-day duration threshold and automatically define Mania.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q8",
+      "id": "q6",
       "type": "multiple_choice",
-      "question": "What clinical term describes a Major Depressive Episode developing in an individual who already suffers from pre-existing Persistent Depressive Disorder?",
+      "question": "Which statement accurately describes Bipolar II Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Double Depression",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bipolar I Rapid Cycling",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cyclothymic Shock",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Catatonic Dysthymia",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Requires ≥ 1 Major Depressive Episode and ≥ 1 Hypomanic Episode, with no lifetime Manic Episode, and carries severe depressive/suicide burden", "isCorrect": true },
+        { "id": "b", "text": "Is a mild form of moodiness that never involves Major Depressive Episodes", "isCorrect": false },
+        { "id": "c", "text": "Requires at least two manic hospitalizations", "isCorrect": false },
+        { "id": "d", "text": "Is safely treated long-term with SSRI monotherapy alone", "isCorrect": false }
       ],
-      "explanation": "Double depression is the superposition of an acute major depressive episode onto chronic baseline dysthymia.",
+      "explanation": "Bipolar II patients spend extensive time in severe depression and face high suicide risk.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "question": "What defines Cyclothymic Disorder in adults?",
+      "options": [
+        { "id": "a", "text": "≥ 2 years of chronic fluctuating subthreshold hypomanic and depressive symptoms without meeting full episode criteria", "isCorrect": true },
+        { "id": "b", "text": "≥ 4 full manic episodes in 12 months", "isCorrect": false },
+        { "id": "c", "text": "2 weeks of severe depression only", "isCorrect": false },
+        { "id": "d", "text": "6 months of panic attacks", "isCorrect": false }
+      ],
+      "explanation": "Cyclothymia is a chronic (≥ 2 years in adults, ≥ 1 year in youth) oscillation of subthreshold hypomanic and depressive periods.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q9",
+      "id": "q8",
       "type": "multiple_choice",
-      "question": "Why did the historical 'Monoamine Deficiency Hypothesis' fail to fully explain the biological etiology of depression?",
+      "question": "What is the 'With Rapid Cycling' specifier in Bipolar I or II Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "SSRIs increase synaptic monoamines within hours, but clinical antidepressant symptom relief requires 3 to 6 weeks (therapeutic lag)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Monoamines are completely absent in the human central nervous system",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Serotonin has no biological receptors in the brain",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Depressed patients have ten times more dopamine than healthy individuals",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "At least 4 distinct mood episodes within a 12-month period", "isCorrect": true },
+        { "id": "b", "text": "Mood changing every 30 minutes", "isCorrect": false },
+        { "id": "c", "text": "Two depressive episodes in 10 years", "isCorrect": false },
+        { "id": "d", "text": "Alternating between panic and OCD weekly", "isCorrect": false }
       ],
-      "explanation": "The therapeutic lag paradox proved that depression is not a simple chemical shortage; downstream neuroplastic changes are required.",
+      "explanation": "Rapid cycling requires ≥ 4 full mood episodes within 1 year.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q10",
+      "id": "q9",
       "type": "multiple_choice",
-      "question": "According to the Neurogenic Hypothesis of Depression, what structural change occurs in the hippocampus during chronic unmedicated depression?",
+      "question": "Which feature most reliably distinguishes Borderline Personality Disorder (BPD) affective instability from Bipolar Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Downregulation of Brain-Derived Neurotrophic Factor (BDNF), dendritic atrophy, and suppressed adult neurogenesis in the dentate gyrus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Massive hyperplasia and three-fold enlargement of hippocampal volume",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Transformation of pyramidal neurons into bone cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Loss of all blood flow to the temporal lobes",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "BPD mood shifts are brief (hours), reactive to interpersonal slights/abandonment, and lack sustained ≥ 4-day decreased need for sleep", "isCorrect": true },
+        { "id": "b", "text": "BPD mood shifts last 6 months at a time", "isCorrect": false },
+        { "id": "c", "text": "Bipolar disorder never affects sleep", "isCorrect": false },
+        { "id": "d", "text": "BPD always includes ≥ 7-day manic psychosis", "isCorrect": false }
       ],
-      "explanation": "Chronic stress and hypercortisolemia reduce BDNF, triggering dendritic shrinkage and loss of hippocampal volume.",
+      "explanation": "Interpersonal reactivity and hour-to-hour shifts point to BPD rather than episodic bipolar mood states.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q11",
+      "id": "q10",
       "type": "multiple_choice",
-      "question": "Which three targets constitute Aaron T. Beck's famous Negative Cognitive Triad in depression?",
+      "question": "How is ADHD differentiated from Bipolar Mania/Hypomania in clinical assessment?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Negative views of the Self, the World (experiences), and the Future",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Negative views of the Past, Present, and Unconscious",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Negative views of Parents, Teachers, and Friends",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Negative views of Food, Shelter, and Clothing",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "ADHD is chronic and non-episodic with onset before age 12, whereas mania/hypomania is a discrete episodic departure from baseline with grandiosity and decreased sleep need", "isCorrect": true },
+        { "id": "b", "text": "ADHD only begins after age 40", "isCorrect": false },
+        { "id": "c", "text": "Bipolar mania never causes distractibility or talkativeness", "isCorrect": false },
+        { "id": "d", "text": "ADHD includes flight of ideas with psychotic delusions", "isCorrect": false }
       ],
-      "explanation": "Beck's Cognitive Triad comprises negative automated schemas about the Self ('I am worthless'), the World ('Everything is hostile'), and the Future ('Hopeless').",
+      "explanation": "Because both involve talkativeness and distractibility, clinicians look for episodic onset, grandiosity, and decreased sleep need to identify mania.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "question": "What does 'flight of ideas' look like in a manic patient's speech?",
+      "options": [
+        { "id": "a", "text": "Rapid, pressured speech jumping quickly from topic to topic via loose or rhyming associations", "isCorrect": true },
+        { "id": "b", "text": "Complete mutism for 3 months", "isCorrect": false },
+        { "id": "c", "text": "Slow, monosyllabic whispered responses", "isCorrect": false },
+        { "id": "d", "text": "Inability to recall one's own name", "isCorrect": false }
+      ],
+      "explanation": "Flight of ideas reflects accelerated thought velocity with rapid topic shifts.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q12",
+      "id": "q12",
       "type": "multiple_choice",
-      "question": "A depressed patient gets a single piece of critical feedback on an otherwise flawless 20-page report and concludes: 'My entire career is ruined; I do everything wrong.' What cognitive distortion is this?",
+      "question": "In the Behavioral Activation System (BAS) / Reward Hypersensitivity model of Bipolar Disorder, what unexpected trigger can precipitate mania?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Overgeneralization and Selective Abstraction (Mental Filter)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Mind Reading",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Somatic Personalization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Delusional Grandiosity",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Major goal-attainment or positive life events (e.g., promotion, falling in love, winning)", "isCorrect": true },
+        { "id": "b", "text": "Strict 8-hour regular sleep schedules", "isCorrect": false },
+        { "id": "c", "text": "Moderate aerobic walking", "isCorrect": false },
+        { "id": "d", "text": "Taking lithium consistently", "isCorrect": false }
       ],
-      "explanation": "Filtering out 19 positive pages to dwell on one criticism and generalizing it to one's entire career is overgeneralization and mental filtering.",
+      "explanation": "Reward hypersensitivity causes excessive goal striving and reduced sleep following exciting successes, spiraling into hypomania/mania.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "question": "What is the primary focus of Interpersonal and Social Rhythm Therapy (IPSRT) for Bipolar Disorder?",
+      "options": [
+        { "id": "a", "text": "Stabilizing daily routines (wake time, bedtime, meals, social cues) alongside managing interpersonal stressors", "isCorrect": true },
+        { "id": "b", "text": "Inducing sleep deprivation to boost creativity", "isCorrect": false },
+        { "id": "c", "text": "Discontinuing all mood-stabilizing medications", "isCorrect": false },
+        { "id": "d", "text": "Free-associating about childhood dreams only", "isCorrect": false }
+      ],
+      "explanation": "IPSRT protects circadian stability via the Social Rhythm Metric to prevent mood episode relapse.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q14",
+      "type": "true_false",
+      "question": "True or False: Bipolar I Disorder has roughly equal lifetime prevalence (~1%) across males and females, unlike unipolar MDD's 2:1 female predominance.",
+      "options": [
+        { "id": "a", "text": "True", "isCorrect": true },
+        { "id": "b", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Bipolar I affects men and women at roughly equal rates (~1%), though rapid cycling and Bipolar II depressive episodes are somewhat more common in women.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "question": "What happens if an antidepressant (like an SSRI) is prescribed as monotherapy without a mood stabilizer to a patient with unrecognized Bipolar Disorder?",
+      "options": [
+        { "id": "a", "text": "Increased risk of triggering a manic/hypomanic switch or inducing rapid cycling", "isCorrect": true },
+        { "id": "b", "text": "Permanent cure of bipolar vulnerability", "isCorrect": false },
+        { "id": "c", "text": "Immediate normalization of circadian rhythms", "isCorrect": false },
+        { "id": "d", "text": "Zero effect on mood polarity", "isCorrect": false }
+      ],
+      "explanation": "Unopposed antidepressants can destabilize bipolar illness, precipitating treatment-emergent mania or rapid cycling.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q16",
+      "type": "multiple_choice",
+      "question": "Which specifier applies when a patient meets full criteria for a Manic Episode while simultaneously experiencing prominent depressed mood, guilt, and suicidal ideation for most of the episode?",
+      "options": [
+        { "id": "a", "text": "With Mixed Features", "isCorrect": true },
+        { "id": "b", "text": "With Melancholic Features", "isCorrect": false },
+        { "id": "c", "text": "With Seasonal Pattern", "isCorrect": false },
+        { "id": "d", "text": "In Full Remission", "isCorrect": false }
+      ],
+      "explanation": "Full mania/hypomania with ≥ 3 depressive symptoms (or MDE with ≥ 3 manic symptoms) receives the 'With Mixed Features' specifier.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q17",
+      "type": "multiple_choice",
+      "question": "If a patient's manic symptoms emerge solely during cocaine intoxication and resolve completely within days of abstinence, what is the diagnosis?",
+      "options": [
+        { "id": "a", "text": "Substance/Medication-Induced Bipolar and Related Disorder (not Bipolar I)", "isCorrect": true },
+        { "id": "b", "text": "Bipolar I Disorder", "isCorrect": false },
+        { "id": "c", "text": "Cyclothymic Disorder", "isCorrect": false },
+        { "id": "d", "text": "Schizoaffective Disorder", "isCorrect": false }
+      ],
+      "explanation": "Mood symptoms directly attributable to the physiological effects of a substance are diagnosed as substance-induced unless they persist independently.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q18",
+      "type": "multiple_choice",
+      "question": "Which brain pacemaker entrained by light and social zeitgebers is central to circadian models of Bipolar Disorder?",
+      "options": [
+        { "id": "a", "text": "Suprachiasmatic nucleus (SCN) of the hypothalamus", "isCorrect": true },
+        { "id": "b", "text": "Substantia nigra pars compacta", "isCorrect": false },
+        { "id": "c", "text": "Dentate gyrus exclusively", "isCorrect": false },
+        { "id": "d", "text": "Inferior olive", "isCorrect": false }
+      ],
+      "explanation": "The hypothalamic SCN regulates circadian rhythms of sleep, cortisol, melatonin, and temperature.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "question": "Among psychiatric disorders, which condition has one of the highest heritability estimates (~75–85% in twin studies)?",
+      "options": [
+        { "id": "a", "text": "Bipolar Disorder", "isCorrect": true },
+        { "id": "b", "text": "Specific Phobia of spiders", "isCorrect": false },
+        { "id": "c", "text": "Acute Stress Disorder", "isCorrect": false },
+        { "id": "d", "text": "Adjustment Disorder", "isCorrect": false }
+      ],
+      "explanation": "Bipolar Disorder is among the most heritable psychiatric conditions, with twin heritability estimates around 75–85%.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q20",
+      "type": "multiple_choice",
+      "question": "A 22-year-old has had 3 years of alternating 1–2 week periods of mild elevated energy/talkativeness (only 2 DIGFAST symptoms) and 2–3 week periods of mild sadness/fatigue (only 3 MDE symptoms), never meeting full criteria for hypomania, mania, or MDE. What is the diagnosis?",
+      "options": [
+        { "id": "a", "text": "Cyclothymic Disorder", "isCorrect": true },
+        { "id": "b", "text": "Bipolar I Disorder", "isCorrect": false },
+        { "id": "c", "text": "Bipolar II Disorder", "isCorrect": false },
+        { "id": "d", "text": "Major Depressive Disorder", "isCorrect": false }
+      ],
+      "explanation": "≥ 2 years of subthreshold hypomanic and depressive fluctuations without full episodes defines Cyclothymic Disorder.",
       "xpReward": 10,
       "difficulty": 1
-    },
-    {
-      "id": "ch5_q13",
-      "type": "multiple_choice",
-      "question": "In Martin Seligman's learned helplessness research, how did dogs behave when exposed to inescapable electric shocks and subsequently placed in a shuttle box with an easy escape route?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They made no escape attempts, lying down passively and whimpering due to learned helplessness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They attacked the experimenters aggressively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They easily jumped the low hurdle within 2 seconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They immediately fell into deep REM sleep",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Learned helplessness occurs when exposure to uncontrollable aversive events teaches an organism that outcomes are independent of its actions.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q14",
-      "type": "multiple_choice",
-      "question": "In Lyn Abramson's Reformulated Learned Helplessness (Hopelessness Theory), what attributional style predisposes individuals to depression following failure?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Internal, Stable, and Global attributions for negative events",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "External, Unstable, and Specific attributions for negative events",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Self-serving externalizing attributions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Optimistic problem-focused attributions",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Attributing failure to internal flaws ('My fault'), stable traits ('Always be this way'), and global scope ('Ruins everything') causes hopelessness.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q15",
-      "type": "multiple_choice",
-      "question": "Which depressive specifier indicates that the patient experiences delusions or hallucinations that directly reflect depressive themes of guilt, disease, or death?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "With Mood-Congruent Psychotic Features",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "With Mood-Incongruent Psychotic Features",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "With Melancholic Features",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "With Peripartum Onset",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mood-congruent psychotic features feature delusions of guilt, poverty, terminal illness, or deserving punishment consistent with depressive affect.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q16",
-      "type": "multiple_choice",
-      "question": "What is the clinical definition of 'Anhedonia'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Markedly diminished interest or pleasure in all, or almost all, activities most of the day",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "An inability to fall asleep before 4 AM",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A complete loss of physical sensation in the hands",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An inability to speak complete sentences",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Anhedonia is the inability to experience pleasure or interest in activities previously enjoyed.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q17",
-      "type": "multiple_choice",
-      "question": "How does terminal insomnia (early morning awakening) in melancholic depression differ from initial insomnia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Terminal insomnia involves waking at least 2 hours before normal with inability to fall back asleep, whereas initial insomnia involves difficulty falling asleep",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Terminal insomnia only occurs on airplanes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Initial insomnia only occurs in elderly patients",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Terminal insomnia has zero relationship with depression",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Terminal insomnia (awakening in early dawn hours with profound dread) is a biological hallmark of melancholic depression.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q18",
-      "type": "multiple_choice",
-      "question": "What biochemical growth factor is upregulated in the hippocampus by chronic antidepressant treatment, ketamine, and aerobic exercise?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Brain-Derived Neurotrophic Factor (BDNF)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Corticotropin-Releasing Hormone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pro-inflammatory Interleukin-6",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Thyroid Peroxidase",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "BDNF promotes neurogenesis, synaptic connectivity, and dendritic branching, reversing stress-induced neural atrophy.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q19",
-      "type": "multiple_choice",
-      "question": "Which behavioral intervention, identified in Neil Jacobson's component analysis, was shown to be as clinically effective as full Cognitive Behavioral Therapy for depression?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Behavioral Activation (BA)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dream Analysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Expressive Hypnotherapy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Free Association",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Jacobson demonstrated that the behavioral activation component alone drove the majority of clinical improvements in CBT.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q20",
-      "type": "multiple_choice",
-      "question": "What clinical term describes psychomotor changes in severe depression where speech, bodily movements, and thought processing become visibly slowed?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Psychomotor retardation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Psychomotor agitation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cataplexy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Chorea",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Psychomotor retardation manifests as slowed speech, prolonged pauses, slowed gait, and decreased facial expressiveness.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q21",
-      "type": "multiple_choice",
-      "question": "Why is the Peripartum Onset specifier applied to Major Depressive Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "When the depressive episode begins during pregnancy or within the 4 weeks following delivery",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "When depression begins during menopause exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "When depression occurs after retirement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "When depression is caused by seasonal sunlight changes",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Peripartum onset designates depressive episodes with onset during gestation or within 4 weeks postpartum.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q22",
-      "type": "multiple_choice",
-      "question": "What is the primary difference between normal bereavement (grief) and a Major Depressive Episode under DSM-5-TR guidelines?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "In grief, feelings of emptiness and loss come in waves and self-esteem is preserved, whereas MDD involves persistent depressed mood and pervasive worthlessness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Normal grief never involves crying or sadness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Bereavement lasts exactly 48 hours in all cultures",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "MDD can only occur if no one has died",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Grief comes in waves with pangs of loss and intact self-worth; MDD involves pervasive unremitting gloom, self-loathing, and anhedonia.",
-      "xpReward": 10,
-      "difficulty": 2
     }
   ]
 }

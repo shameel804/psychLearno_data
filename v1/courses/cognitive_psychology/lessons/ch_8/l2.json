@@ -1,99 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_8",
-  "title": "Heuristic Problem-Solving & The Nature of Expertise",
-  "description": "Master Newell and Simon's problem space, means-ends analysis in the Tower of Hanoi, and Chase and Simon's chess grandmaster chunking.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Search & Expertise",
+  "title": "Fixation, Analogical Transfer & Expertise",
+  "description": "Overcome functional fixedness and mental set through structural analogy and deliberate practice.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Transfer & Creativity",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Newell & Simon's Problem Space Architecture \ud83d\uddfa\ufe0f",
-      "content": "# The Information-Processing Approach to Problem Solving\n\nIn 1972, AI pioneers **Allen Newell and Herbert Simon** established the computational foundation of human problem solving in their landmark book *Human Problem Solving*.\n\n### The Anatomy of the Problem Space:\n* **Initial State**: The conditions at the start of the problem.\n* **Goal State**: The desired objective condition.\n* **Operators**: Permissible actions or transformations that transition the problem from one state to another.\n* **Intermediate States**: All configurations created by applying operators.\n* **Path Constraints**: Rules forbidding certain operations (e.g., in chess, you cannot move through your own pieces).\n\n### Search Heuristics:\nBecause real-world problem spaces are too vast for exhaustive combinatorial search (e.g., chess has $10^{120}$ possible games), humans rely on heuristics:\n1. **Hill Climbing**: Selecting the operator that moves closest to the goal state at each immediate step. (Danger: Gets trapped on \"local maxima\" when solving requires taking a step backward!).\n2. **Means-Ends Analysis**: Comparing current state with goal state, identifying the largest difference, and setting a **subgoal** to reduce that difference (illustrated in the **Tower of Hanoi** puzzle)."
+      "title": "When Past Knowledge Traps Us: Fixation",
+      "content": "Two classic barriers block creative solutions:\n\n- **Functional Fixedness:** Seeing objects only in their habitual function (Duncker's candle problem; Maier's two-string pendulum).\n- **Mental Set (Einstellung):** Persisting with a familiar multi-step strategy (like Luchins's water-jug formula) even when a simple shortcut exists."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Check: Means-Ends Analysis \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "What is the defining strategy of Means-Ends Analysis in Newell and Simon's problem-solving model?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Subgoaling: breaking a large problem into smaller subproblems that incrementally eliminate differences between the current and goal state",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Guessing random answers until the correct one is hit",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Memorizing all possible permutations in an external dictionary",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Always choosing whichever option requires the most physical energy",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Means-ends analysis focuses on identifying differences between the current state and goal, creating subgoals to bridge intermediate gaps step-by-step.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Nature of Expertise: Chase & Simon's Chess Study \u265f\ufe0f",
-      "content": "## What Makes an Expert Mind?\n\nDo world-class experts possess larger working memories, superior raw intelligence, or faster sensory reflexes? William Chase and Herbert Simon (1973) tested chess grandmasters, intermediate players, and novices.\n\n### The Landmark Chess Experiment:\nParticipants were shown chessboards with 25 pieces for only 5 seconds, and then attempted to reconstruct the board:\n* **Real Game Positions**: Grandmasters reconstructed over **90% of pieces correctly**, while novices managed only 15\u201320%!\n* **Randomly Scrambled Board Positions**: When pieces were arranged randomly without legal chess logic, **the grandmasters' advantage completely vanished**\u2014they performed identically to novices!\n\n### Why Experts Excel:\n1. **Massive Chunking**: Grandmasters do not remember 25 isolated pieces; they store an estimated **50,000 domain-specific visual chunks** (patterns of attacking formations, pawn structures).\n2. **Forward Reasoning**: Experts categorize problems based on deep underlying structural principles and reason forward from given facts, whereas novices categorize by superficial surface features and search backward."
+      "title": "Analogical Problem Solving",
+      "content": "**Analogical transfer** solves a new target problem by importing the deep structural solution from a familiar source domain (Gick & Holyoak). Novices often get distracted by **surface features** (story topic), whereas experts notice **structural similarities** across domains."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Check: Chase & Simon's Chess Findings \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "Why did chess grandmasters perform no better than novices when asked to reconstruct chessboards with randomly placed pieces?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Their expertise relies on domain-specific pattern chunks acquired through extensive practice, which do not exist in random configurations",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Grandmasters lose their vision when pieces are randomized",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Novices cheated by taking photographs of the board",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Random pieces cause temporary Broca's aphasia",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Expert advantage is constrained to domain-specific structured schemas. Without meaningful patterns, expert performance collapses back to normal 4\u20137 chunk limits.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: The 10,000-Hour Deliberate Practice \ud83d\ude80",
-      "content": "## Deliberate Practice (K. Anders Ericsson)\n\nElite expertise is not innate genius; it is built through **deliberate practice**\u2014focused effort designed to target specific weaknesses with immediate feedback and active self-monitoring outside of one's comfort zone."
+      "title": "How Experts Solve Problems Differently",
+      "content": "Across physics, chess, and medicine, experts possess richly chunked **schemas** organized by deep principles rather than surface appearances—letting them recognize patterns rapidly and free working memory for evaluation."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Apply fixation and analogical transfer.",
+      "quizData": {
+        "id": "l2_q1",
+        "type": "multiple_choice",
+        "question": "In Abraham Luchins's water-jug experiment, participants who solved five problems using formula 'B − A − 2C' continued using that complex formula on Problem 6 even though 'A − C' worked directly. What barrier is this?",
+        "options": [
+          { "id": "opt1", "text": "Mental set (Einstellung)", "isCorrect": true },
+          { "id": "opt2", "text": "Analogical transfer", "isCorrect": false },
+          { "id": "opt3", "text": "Incubation", "isCorrect": false },
+          { "id": "opt4", "text": "Belief bias", "isCorrect": false }
+        ],
+        "explanation": "Mental set blinds solvers to simpler alternatives after repeated practice with a rigid rule.",
+        "xpReward": 10
+      }
     }
   ]
 }

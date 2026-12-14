@@ -1,12 +1,12 @@
 {
   "id": "task1",
   "chapterId": "ch_3",
-  "title": "Eyetracking & Chronometric Garden-Path Sentence Disambiguation",
-  "description": "Analyze raw millimeter gaze tracks, first-pass fixations, and regressive saccades to evaluate modular vs. constraint-based sentence processing models.",
+  "title": "Dual-Route Reading Diagnosis",
+  "description": "Use regular words, irregular exception words ('yacht'), and pseudowords ('blint') to distinguish phonological vs. surface dyslexia.",
   "estimatedMinutes": 15,
-  "problemStatement": "In an eye-tracking reading experiment, 50 fluent adult readers read four versions of a sentence displayed on a monitor while an infrared camera sampled pupil gaze coordinates at 1,000 Hz:\n\n* **Condition A (Garden-Path, Inanimate Subject)**: *'The evidence examined by the attorney proved to be fraudulent.'*\n* **Condition B (Garden-Path, Animate Subject)**: *'The defendant examined by the attorney proved to be fraudulent.'*\n* **Condition C (Unambiguous Control)**: *'The evidence that was examined by the attorney proved to be fraudulent.'*\n\n### Your Analytical Mission:\n1. **Gaze Metrics Prediction**: Predict and contrast the expected First-Pass Gaze Duration and Regressive Saccade Percentage at the critical disambiguating region (*'by the attorney'*) for Condition A vs. Condition B.\n2. **Theoretical Model Showdown**: Explain why Frazier's modular Garden-Path Model predicts equal garden-path difficulty for both Condition A and Condition B (relying on Minimal Attachment), whereas MacDonald & Trueswell's Constraint-Based Model predicts that Condition A will eliminate the garden path because an inanimate object ('evidence') cannot perform the act of examining.\n3. **Chronometric Graphing**: Formulate an expected millisecond fixation duration table comparing all three conditions across the Subject, Verb, Disambiguating Prepositional Phrase, and Main Predicate.",
+  "problemStatement": "In the Dual-Route Cascaded model of reading, Patient 1 reads real words like 'yacht' and 'mint' smoothly yet cannot read pronounceable pseudowords like 'blint'. Patient 2 reads 'blint' and 'mint' accurately yet misreads 'yacht' as 'yatched' (regularization). Identify each patient's dyslexia subtype and which reading route is impaired.",
   "hints": [
-    "Hint 1: Inanimate subjects like 'evidence' cannot semantically function as agents of the verb 'examined', providing a strong semantic cue against active transitive parsing.",
-    "Hint 2: Frazier's model asserts that the initial parse is strictly syntactic and blind to animacy constraints."
+    "Sublexical grapheme-to-phoneme decoding handles new pseudowords like 'blint'.",
+    "Direct lexical whole-word lookup handles irregular exception spellings like 'yacht' or 'colonel'."
   ]
 }

@@ -1,99 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_2",
-  "title": "Sensory Deprivation & Motor Declines",
-  "description": "Master the psychological impacts of presbyopia, presbycusis, vestibular degradation, sarcopenia, and the sensory-cognitive deprivation link.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Sensory & Motor Systems",
+  "title": "Sleep Architecture & Circadian Shifts",
+  "description": "Trace changes in slow-wave sleep, circadian phase advance, and treatable sleep disorders.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Sleep & Chronobiology",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Visual & Auditory Sensory Aging 👁️👂",
-      "content": "# The Gateways of Perception\n\nSensory decrements in late adulthood are not minor physical inconveniences; they directly reshape psychological well-being, cognitive resource allocation, and social connectedness.\n\n### 1. Vision: Presbyopia & Senile Myosis\n* **Presbyopia**: Universal age-related stiffening of the crystalline lens and atrophy of ciliary muscles, making accommodation to near objects difficult.\n* **Senile Miosis & Glare**: The pupil becomes smaller and less responsive, allowing only one-third of the light into a 70-year-old eye compared to a 20-year-old eye. Older adults require higher illumination but suffer heightened vulnerability to sharp glare.\n* **Pathologies**: Cataracts (clouding of lens), age-related macular degeneration (loss of central visual acuity), and glaucoma (optic nerve pressure).\n\n### 2. Hearing: Presbycusis & The High-Frequency Cliff\n* **Presbycusis**: Progressive bilateral sensorineural hearing loss resulting from the atrophy of cochlear hair cells, stria vascularis degeneration, and stiffening of the basilar membrane.\n* **Acoustic Profile**: Affects **high-frequency sounds** first (4,000–8,000 Hz). In speech, high frequencies carry voiceless consonants (`s`, `f`, `th`, `k`, `p`), which give words their distinct meaning.\n* **Consequence**: Older adults can hear that someone is speaking (vowel sounds are low-frequency and preserved), but cannot decipher the specific words, especially amidst background noise."
+      "title": "How Sleep Changes—and What It Doesn't Mean",
+      "content": "Contrary to the myth that older adults need only 4 hours of sleep, sleep need stays roughly 7–8 hours across adulthood! What changes is sleep architecture: older adults spend less time in deep slow-wave sleep (N3), experience more brief nocturnal awakenings, and shift earlier in circadian timing (phase advance)—feeling sleepy at 8:30–9:00 PM and waking at 5:00 AM."
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Why Deep Sleep & Glymphatic Clearance Matter",
+      "content": "Slow-wave sleep supports memory consolidation (hippocampal-neocortical dialogue) and activates the brain's glymphatic system, which flushes metabolic waste products—including beta-amyloid—from brain tissue. Chronic fragmented sleep or untreated sleep apnea therefore undermines daytime mood, attention, and long-term brain health."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "CBT-I Beats Chronic Sleeping Pills",
+      "content": "Chronic insomnia in older adults is best treated with Cognitive Behavioral Therapy for Insomnia (CBT-I)—stimulus control, sleep restriction, and circadian light hygiene—rather than long-term benzodiazepines or sedative-hypnotics, which increase daytime grogginess, confusion, and fall risk."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Presbycusis & Consonant Deciphering 🧠",
-      "content": "",
+      "title": "Quick Check: Circadian Phase Advance",
+      "content": "Distinguish normal circadian shifts from insomnia disorder.",
       "quizData": {
-        "id": "q_l3_1",
+        "id": "q_ap_ch2_l3_1",
         "type": "multiple_choice",
-        "question": "Why do older adults experiencing presbycusis frequently report 'I can hear you talking, but I can't understand what you are saying'?",
+        "question": "A healthy 72-year-old feels drowsy at 8:45 PM, sleeps soundly until 4:45 AM, and feels refreshed all day. What does this pattern represent?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Because presbycusis disproportionately degrades high-frequency auditory perception, which carries distinguishing consonants like 's', 'f', and 'th'",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Because presbycusis causes language centers in Wernicke's area to completely dissolve",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Because low-frequency vowels are deleted from the ear canal",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Because older adults lose the ability to speak their native language",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Normative age-related circadian phase advance", "isCorrect": true },
+          { "id": "b", "text": "Severe clinical insomnia requiring sedatives", "isCorrect": false },
+          { "id": "c", "text": "REM sleep behavior disorder", "isCorrect": false },
+          { "id": "d", "text": "Complete loss of sleep need", "isCorrect": false }
         ],
-        "explanation": "High-frequency hearing loss strips away the soft, high-pitch consonant sounds that differentiate words, turning clear speech into muffled murmur.",
+        "explanation": "Getting ~8 hours of refreshing sleep shifted earlier in the evening/morning reflects normal circadian phase advance, not insomnia.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l3_3",
+      "id": "s5",
       "type": "text",
-      "title": "Balance, Vestibular Changes & Sarcopenia 🚶",
-      "content": "## Motor Systems & The Fall Cascade\n\nFalls are the leading cause of accidental injury, loss of independence, and institutionalization in older adults. Balance in humans depends on a triad: **vision**, **proprioception** (somatosensory joint receptors), and the **vestibular system**.\n\n### The Anatomy of Instability:\n1. **Vestibular Loss**: By age 70, humans lose up to 40% of sensory hair cells in the vestibular labyrinth and semicircular canals, impairing spatial orientation during head movements.\n2. **Proprioceptive Blunting**: Vibratory sensation and joint position sense in the feet and ankles decrease, slowing corrective postural reflexes.\n3. **Sarcopenia**: The progressive age-related loss of skeletal muscle mass and muscular quality. Crucially, there is selective atrophy of **Type II fast-twitch muscle fibers**—the exact fibers required to rapidly shoot a foot forward to catch oneself during a stumble.\n\n### The Post-Fall Psychological Syndrome\nWhen an older adult experiences a fall—even without physical fracture—many develop severe **fear of falling (fallophobia)**:\n* They self-impose mobility restrictions, avoiding walks, shopping, and social gatherings.\n* This immobility triggers rapid muscle deconditioning, worsening sarcopenia.\n* Paradoxically, their objective risk of falling skyrockets due to muscle weakness and heightened anxiety!"
+      "title": "Obstructive Sleep Apnea & Daytime Fatigue",
+      "content": "Obstructive sleep apnea (repeated upper-airway pauses during sleep) rises sharply with age and is frequently underdiagnosed. Treating sleep apnea with CPAP improves daytime alertness, blood pressure, and executive functioning."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Sarcopenia & Type II Fast-Twitch Fibers 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "How does the selective loss of Type II fast-twitch muscle fibers in sarcopenia increase fall severity in late adulthood?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "It deprives the motor system of explosive speed needed to execute rapid corrective balance steps when tripped",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "It prevents the individual from seeing obstacles on the floor",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "It converts skeletal bones into connective cartilage",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It destroys the autonomic nervous system's control of heart rate",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Type II fibers generate fast, forceful contractions. Their loss impairs the split-second reactive stepping needed to recover balance after a minor trip.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s6",
       "type": "warning",
-      "title": "Clinical Warning: The Hearing Loss & Dementia Connection ⚠️",
-      "content": "## Frank Lin's Landmark Discoveries\n\nEpidemiological research led by Dr. Frank Lin at Johns Hopkins reveals that **mild hearing loss doubles the risk of dementia**, moderate loss triples it, and severe loss increases risk **five-fold**!\n\n### The Three Mechanisms:\n1. **Cognitive Load Hypothesis**: The brain must divert tremendous executive and prefrontal processing power just to decode degraded acoustic signals, leaving fewer cognitive resources for memory encoding.\n2. **Brain Atrophy**: Auditory sensory deprivation accelerates cortical gray matter volume loss in temporal lobes.\n3. **Social Isolation**: Frustration in noisy group conversations causes older adults to withdraw from social life, removing protective cognitive stimulation.\n* **Takeaway**: Prompt treatment with hearing aids is one of the single most cost-effective dementia prevention strategies available!"
+      "title": "Evening Light & Napping Traps",
+      "content": "Late-afternoon naps (>30 minutes) and dim indoor daytime lighting weaken homeostatic sleep drive and circadian amplitude. Bright morning outdoor light plus brief early-afternoon naps preserve nighttime sleep consolidation."
     }
   ]
 }

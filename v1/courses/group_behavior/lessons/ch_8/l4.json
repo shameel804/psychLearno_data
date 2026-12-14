@@ -1,105 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_8",
-  "title": "Negotiation, GRIT & High-Performing Collaboration",
-  "description": "Analyze integrative bargaining, Osgood's Cold War GRIT strategy, and Amy Edmondson's psychological safety in high-performing teams.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Cooperation & Conflict Resolution",
+  "title": "Wisdom of Crowds vs. Collective Blindness",
+  "description": "Examine Surowiecki's four crowd-wisdom conditions and Woolley's collective intelligence factor.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Collective Intelligence",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Distributive vs. Integrative Negotiation 🥧",
-      "content": "# Expanding the Pie\n\nIn social conflict, how parties frame negotiation dictates whether they reach stalemate or breakthrough:\n\n### 1. Distributive Bargaining (Fixed Pie / Zero-Sum):\n* Parties view the negotiation as dividing a fixed quantity of resources.\n* Every dollar or concession gained by Party A is an equivalent loss for Party B. Characterized by aggressive posturing, deception, and adversarial friction.\n\n### 2. Integrative Bargaining (Expanding the Pie / Win-Win):\n* Pioneered by Fisher, Ury, and Patton (*Getting to Yes*).\n* Focuses on underlying **interests and needs** rather than rigid surface positions.\n* **The Classic Orange Parable**: Two sisters fight over the single remaining orange. In distributive bargaining, they slice it in half. In integrative negotiation, they ask *why* each wants it: Sister 1 needs the juice for a beverage; Sister 2 needs the peel to bake a cake! By sharing information on underlying interests, **both receive 100% of what they need**!"
+      "title": "Galton's Ox & Surowiecki's Four Conditions",
+      "content": "In 1906, statistician Francis Galton watched 787 villagers guess the weight of a butchered ox: individual guesses varied wildly, yet the crowd's median guess (1,207 lbs) missed the true weight (1,198 lbs) by under 1%! James Surowiecki identified four conditions required for 'wisdom of crowds':\n1. Diversity of opinion and private information\n2. Independence (people aren't swayed by others' guesses)\n3. Decentralization (local, specialized knowledge)\n4. Aggregation (a mathematical or structural mechanism—mean, median, prediction market—to combine judgments)."
     },
     {
-      "id": "s_l4_2",
+      "id": "s2",
+      "type": "text",
+      "title": "How Social Influence Shrinks Crowd Wisdom",
+      "content": "In 2011, Jan Lorenz and colleagues ran an experiment: when participants made guesses INDEPENDENTLY, the crowd average was accurate. Once they saw peers' estimates across rounds, their guesses converged tightly—errors became correlated, crowd accuracy DROPPED, yet individual confidence SURGED! Without independence, crowds turn into herding bubbles."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Woolley's Collective Intelligence ('c-factor')",
+      "content": "Anita Woolley, Thomas Malone, and colleagues tested interactive problem-solving teams across diverse tasks and found a general collective intelligence factor ('c'). What predicted smart teams? NOT the highest average or max individual IQ—instead: (1) higher social perceptiveness (Reading the Mind in the Eyes), (2) balanced conversational turn-taking, and (3) cognitive/gender diversity!"
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Integrative Negotiation 🧠",
-      "content": "",
+      "title": "Quick Check: Wisdom of Crowds",
+      "content": "Diagnose why premature sharing harms numerical crowd estimates.",
       "quizData": {
-        "id": "q_l4_1",
+        "id": "q_gb_ch8_l4_1",
         "type": "multiple_choice",
-        "question": "What is the defining objective of Integrative Bargaining in conflict resolution?",
+        "question": "In Jan Lorenz et al.'s (2011) estimation experiment, what happened when participants saw each other's estimates before revising their answers?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Discovering complementary underlying interests to create creative trade-offs that expand the total value for both parties",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Intimidating the other party until they surrender all resources",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Splitting every physical object in half with mechanical precision",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Walking away from the table without speaking",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Diversity shrank, crowd accuracy worsened, yet participants felt MORE confident in their narrowed consensus", "isCorrect": true },
+          { "id": "b", "text": "Crowd accuracy improved by 90% in every round", "isCorrect": false },
+          { "id": "c", "text": "Participants became less confident and more diverse", "isCorrect": false },
+          { "id": "d", "text": "Nobody changed their estimate", "isCorrect": false }
         ],
-        "explanation": "Integrative bargaining seeks win-win solutions by aligning complementary underlying interests rather than arguing over rigid positions.",
+        "explanation": "Losing independence correlates errors and creates false confidence—which is why independent private polling before discussion is essential.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l4_3",
+      "id": "s5",
       "type": "text",
-      "title": "Charles Osgood's GRIT Strategy (1962) 🕊️",
-      "content": "## De-escalating Nuclear Deadlocks\n\nDuring the height of the Cold War, psychologist **Charles Osgood** proposed a systematic protocol to de-escalate deadlocked conflicts: **GRIT** (**G**raduated and **R**eciprocated **I**nitiatives in **T**ension-Reduction):\n\n### The 4 Steps of the GRIT Protocol:\n1. **Public Announcement**: One party publicly announces their intention to reduce tensions and names a specific, small, verifiable concession they will make unilaterally.\n2. **Execute Concession**: The party executes the concession as promised, regardless of the rival's immediate cynicism.\n3. **Invite Reciprocation**: The party invites the opponent to make a concession of their own choosing, but applies zero coercive threats.\n4. **Maintain Retaliatory Defense**: If the opponent attempts to exploit the concession by attacking, the initiator retaliates swiftly and decisively to restore parity, but immediately resets to de-escalation the moment aggression ceases.\n\nPresident John F. Kennedy utilized GRIT in his famous June 1963 American University speech, announcing a unilateral halt to atmospheric nuclear tests. Soviet Premier Nikita Khrushchev responded in kind, culminating in the historic Nuclear Test Ban Treaty!"
+      "title": "Bringing the Course Together",
+      "content": "Across this course, you saw the dual nature of human groups: groups can trap us in conformity, loafing, groupthink, deindividuation, and conflict—OR lift us through transactive memory, psychological safety, minority innovation, upstander courage, superordinate cooperation, and collective wisdom. Understanding these mechanisms empowers you to design wiser teams and communities."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: Osgood's GRIT 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "What is the primary psychological purpose of making a unilateral, verifiable concession under Charles Osgood's GRIT strategy?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "To dismantle mutual paranoia, demonstrate sincere de-escalation, and establish a reciprocal cycle of trust without sacrificing defense capability",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "To surrender completely to the enemy",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "To bankrupt the rival nation through financial bribery",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "To violate international law secretly",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "GRIT breaks the cycle of escalating retaliation by initiating small, verifiable concessions that compel reciprocal trust.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
-      "type": "text",
-      "title": "Amy Edmondson & Psychological Safety 🛡️",
-      "content": "# The Secret of High-Performing Teams\n\nIn 1999, Harvard Business School professor **Amy Edmondson** introduced the concept that defines modern organizational psychology: **Psychological Safety**:\n\n> *A shared belief held by members of a team that the team is safe for interpersonal risk-taking.*\n\n### Google's Project Aristotle (2012–2015):\nGoogle spent millions studying 180 corporate teams to find what drove elite performance. They tested whether it was individual coding IQ, executive experience, extroversion, or PhD density. None of these mattered!\n\nThe **#1 factor by far was Psychological Safety**:\n* On psychologically safe teams, members admit errors openly without fear of punishment, ask 'dumb' questions, propose bold unvetted hypotheses, and challenge leadership directly.\n* On low-safety teams, members hoard errors, hide mistakes, self-censor, and conform to avoid humiliation.\n\nPsychological safety transforms groups from conformity traps into engines of collective genius!"
-    },
-    {
-      "id": "s_l4_6",
-      "type": "exercise",
-      "title": "Final Course Synthesis Checklist 🎓",
-      "content": "## Your Group Mastery Blueprint\n\nCongratulations on completing all 8 chapters of **Group Behavior & Influence**!\n\n| Domain | Core Insight | Master Principle |\n| :--- | :--- | :--- |\n| **Facilitation & Loafing** | Zajonc & Ringelmann | Match simple tasks to social co-action; make individual contributions identifiable. |\n| **Deindividuation & Crowds** | Zimbardo, SIDE, Le Bon | Individualize members; guide crowds by keynoting positive emergent norms. |\n| **Conformity & Obedience** | Asch & Milgram | Appoint designated dissenters; reclaim personal autonomy against destructive authority. |\n| **Decisions & Groupthink** | Janis, Stasser, Klein | Surface unshared hidden profiles; run mandatory Pre-Mortems before launching plans. |\n| **Power & Minority Change** | French & Raven, Moscovici | Build referent/expert power; maintain consistent, flexible dissent to stimulate conversion. |\n| **Cooperation & Conflict** | Hardin, Sherif, Edmondson | Align tribes around superordinate goals; cultivate psychological safety for collaborative mastery! |"
+      "id": "s6",
+      "type": "warning",
+      "title": "Estimate Independently First, Discuss Second",
+      "content": "Whether forecasting budgets, grading projects, or diagnosing patients, always record independent individual judgments BEFORE opening group debate."
     }
   ]
 }

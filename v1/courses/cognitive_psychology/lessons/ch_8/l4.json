@@ -1,99 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_8",
-  "title": "Judgment, Decision Heuristics & Dual-Process Theory",
-  "description": "Examine Kahneman and Tversky's heuristics (availability, representativeness, anchoring), Prospect Theory framing, and System 1 versus System 2 cognition.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
+  "title": "Judgment Heuristics, Prospect Theory & Dual-Process Mind",
+  "description": "Integrate Kahneman & Tversky's heuristics, framing, loss aversion, and Type 1 vs. Type 2 reasoning.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
   "section": "Decision Making",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Kahneman & Tversky: The Heuristics and Biases Program \ud83c\udfb2",
-      "content": "# Predictably Irrational\n\nClassical economics assumed humans were rational calculating machines who maximize expected utility. In the 1970s, **Daniel Kahneman and Amos Tversky** proved that human judgments rely on fast, intuitive mental shortcuts (**heuristics**) that produce predictable cognitive biases:\n\n### 1. The Availability Heuristic:\n* Judging the probability or frequency of an event based on **how easily examples come to mind**.\n* *Example*: People fear commercial airline crashes and shark attacks far more than automobile accidents or diabetes, because aviation crashes receive sensational media coverage, making them cognitively available!\n\n### 2. The Representativeness Heuristic:\n* Judging the likelihood that an entity belongs to a category based on how closely it resembles the category prototype, while ignoring mathematical **base rates**.\n* *The Linda Problem (Conjunction Fallacy)*: Linda is 31, outspoken, and deeply concerned with social justice. Which is more probable?\n  1. Linda is a bank teller.\n  2. Linda is a bank teller AND active in the feminist movement.\n* Over **85% of people choose #2**! But mathematically, the probability of two independent events ($A \\cap B$) can *never* exceed the probability of a single event ($A$)!"
+      "title": "Heuristics & the Conjunction Fallacy",
+      "content": "Under uncertainty, we rely on fast shortcuts: **availability** (ease of recall), **representativeness** (similarity to stereotype), and **anchoring**. In Kahneman and Tversky's famous **Linda problem**, people judge 'Linda is a bank teller AND active in the feminist movement' more probable than 'Linda is a bank teller'—violating basic probability (**conjunction fallacy**)."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Check: The Conjunction Fallacy \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "Why is choosing 'Linda is a bank teller AND active in the feminist movement' over 'Linda is a bank teller' a mathematical violation known as the Conjunction Fallacy?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The conjunction of two events can never be more probable than either individual constituent event alone: P(A and B) <= P(A)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Feminism has zero statistical correlation with banking",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Bank tellers are not allowed to join social movements",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The representativeness heuristic only applies to animals",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because all feminist bank tellers are members of the larger set of bank tellers, the conjunction can never have a higher mathematical probability than the broader category alone.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Prospect Theory, Framing & Dual-Process Systems \ud83d\udcc8",
-      "content": "## Prospect Theory: Losses Loom Larger Than Gains\n\nIn 2002, Daniel Kahneman was awarded the Nobel Memorial Prize in Economic Sciences for **Prospect Theory**:\n\n* **Loss Aversion**: The psychological pain of losing $100 is roughly **twice as intense** as the pleasure of gaining $100!\n* **Framing Effects**: Decisions change based on whether choices are presented as gains or losses:\n  * *The Asian Disease Problem*: When choosing between treatments for 600 infected patients:\n    * **Gain Frame**: Save 200 people for sure vs. 1/3 chance to save all 600. -> **72% choose the risk-averse certainty (save 200)**.\n    * **Loss Frame**: 400 people will die for sure vs. 2/3 chance all 600 die. -> **78% choose the risk-seeking gamble**!\n    * The math is identical, but changing the framing flips human risk preference from conservative to reckless!\n\n### Dual-Process Theory (System 1 vs. System 2):\n* **System 1 (Fast Thinking)**: Automatic, unconscious, emotional, rapid, associative, low-effort. Operates on heuristics.\n* **System 2 (Slow Thinking)**: Deliberate, conscious, effortful, analytical, rule-governed, capacity-limited. Monitors and overrides System 1 when necessary."
+      "title": "Prospect Theory, Loss Aversion & Framing",
+      "content": "**Prospect Theory** explains how we evaluate outcomes relative to a reference point: **losses hurt roughly twice as much as equivalent gains feel good** (**loss aversion**). Consequently, people are risk-averse when options are framed as gains, yet risk-seeking to avoid sure losses."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Check: System 1 vs. System 2 \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "Which of the following cognitive operations is driven primarily by System 2 in Kahneman's Dual-Process framework?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Calculating 17 x 24 in your head while walking",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Ducking when a baseball flies toward your head",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Detecting hostility in a person's voice tone",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Reading 2+2=4 automatically on a billboard",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Mental multiplication of non-trivial two-digit numbers requires deliberate, serial, effortful executive control that demands System 2 working memory allocation.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: The Anchoring Effect in Negotiation \ud83d\ude80",
-      "content": "## The Power of the First Number\n\nIn salary or house price negotiations, the first number placed on the table serves as an **anchor**. Even when people know the anchor is absurd or arbitrary, subsequent adjustments are mathematically insufficient, biasing the final agreed value toward the anchor!"
+      "title": "Dual-Process Theory (Type 1 & Type 2)",
+      "content": "Fast, automatic **Type 1** intuition generates rapid default impressions; slow, working-memory-demanding **Type 2** reflection can check and override errors when we pause, use natural frequencies, and seek base rates."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Review heuristics and prospect theory.",
+      "quizData": {
+        "id": "l4_q1",
+        "type": "multiple_choice",
+        "question": "Judging that 'A and B are both true' is MORE probable than 'A alone is true' because 'A and B' fits a vivid stereotype is called:",
+        "options": [
+          { "id": "opt1", "text": "The conjunction fallacy", "isCorrect": true },
+          { "id": "opt2", "text": "Loss aversion", "isCorrect": false },
+          { "id": "opt3", "text": "Means-ends analysis", "isCorrect": false },
+          { "id": "opt4", "text": "Belief bias", "isCorrect": false }
+        ],
+        "explanation": "The probability of two events co-occurring can never exceed the probability of either single event alone.",
+        "xpReward": 10
+      }
     }
   ]
 }

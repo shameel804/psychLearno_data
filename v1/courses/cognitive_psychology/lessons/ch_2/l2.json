@@ -1,99 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_2",
-  "title": "Theories of Pattern Recognition & Object Perception",
-  "description": "Compare template matching, Selfridge's Pandemonium feature model, Biederman's recognition-by-components geon theory, and the dual visual pathways.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
+  "title": "Object Recognition: Geons, Features & Templates",
+  "description": "Compare template matching, feature detectors, and Biederman's Recognition-by-Components.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
   "section": "Pattern Recognition",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "From Templates to Features: The Pandemonium Model \ud83d\udcd0",
-      "content": "# How Does the Brain Recognize Patterns?\n\nHow do you instantly recognize the letter \"A\" across thousands of different fonts, sizes, and orientations?\n\n* **Template Matching Theory**: Proposed that the mind stores exact pixel-for-pixel templates. This model failed because human vision recognizes rotated, scaled, distorted, and novel fonts without storing billions of individual rigid templates.\n* **Feature Analysis & Oliver Selfridge's Pandemonium Model (1959)**:\n  * Selfridge proposed a multi-tiered hierarchy of metaphorical \"demons\":\n    1. **Image Demons**: Capture the raw sensory image.\n    2. **Feature Demons**: Look for basic visual primitives (horizontal lines, acute angles, curves).\n    3. **Cognitive Demons**: Each represents a specific letter (e.g., 'A', 'R') and \"shouts\" in proportion to how many of its constituent features are detected.\n    4. **Decision Demon**: Listens to the loudest shouting cognitive demon and selects the recognized pattern.\n\nDavid Hubel and Torsten Wiesel's Nobel Prize-winning electrophysiology confirmed this architecture, discovering **simple cells** (sensitive to specific line orientations) and **complex cells** in primary visual cortex (V1)."
+      "title": "Why Simple Template Matching Fails",
+      "content": "**Template matching** proposes comparing an input directly against stored 2D cutouts—like fitting a key into a lock. While fast for rigid printed characters (like bank check digits), it breaks down when objects rotate, shrink, change font, or sit partly occluded."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Check: Feature Detection & Pandemonium \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "What biological discovery in primary visual cortex (V1) provided direct neurophysiological support for feature detection models like Pandemonium?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Grandmother cells in the amygdala",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Hubel and Wiesel's discovery of orientation-selective simple and complex cells",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Dopamine transporter reuptake pumps",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Hippocampal place cells in rats",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Hubel and Wiesel discovered that individual V1 neurons fire selectively to specific visual primitives such as bars of light, edges, and line orientations, validating feature analytic models.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Recognition-by-Components & Dual Visual Pathways \ud83d\udce6",
-      "content": "## Biederman's Geons & The Two Visual Streams\n\nIn 1987, Irving Biederman proposed the **Recognition-by-Components (RBC)** theory for 3D object perception:\n\n* **Geons (Geometric Ions)**: A fundamental alphabet of roughly 36 three-dimensional geometric primitives (cylinders, blocks, wedges, cones).\n* **Non-Accidental Properties**: Invariants in the 2D retinal image that reflect true 3D properties (parallel lines, cotermination where edges meet, curvilinearity) regardless of viewpoint.\n* **Viewpoint Invariance**: Objects are recognized effortlessly from almost any perspective because the arrangement of constituent geons remains identifiable.\n\n### The Dual Visual Processing Streams:\nLeslie Ungerleider, Mortimer Mishkin, Melvyn Goodale, and David Milner mapped two major cortico-cortical visual streams exiting V1:\n\n1. **Ventral Stream (\"What\" / Perception Pathway)**: Flows from V1 to the inferior temporal lobe; mediates conscious object recognition, color, and form. Damage causes **visual object agnosia** (inability to name objects despite intact visual acuity).\n2. **Dorsal Stream (\"Where\" / \"How\" / Action Pathway)**: Flows from V1 to the posterior parietal cortex; mediates spatial localization and visually guided motor actions (grasping, reaching). Damage causes **optic ataxia**."
+      "title": "Feature Models & Biederman's Geons",
+      "content": "**Feature-analysis models** (like Oliver Selfridge's Pandemonium and Hubel & Wiesel's V1 edge detectors) decompose shapes into lines, curves, and angles. Extending this to 3D, **Irving Biederman's Recognition-by-Components (RBC)** proposed ~36 basic 3D volumetric building blocks called **geons** (cylinders, cones, wedges) whose spatial relations remain recognizable across viewpoints."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Check: Dual Visual Pathways \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "A patient with bilateral inferior temporal lobe damage cannot name a pencil or recognize a coffee cup, but can reach out and grip them with flawless hand posture. Which visual pathway is impaired?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Dorsal stream ('where/how' action pathway)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Ventral stream ('what' perception pathway)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Spinothalamic pathway",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Primary auditory cortex",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The ventral ('what') pathway in inferior temporal cortex is responsible for conscious object identification. When impaired while the dorsal pathway is intact, visual object agnosia occurs with preserved visually guided motor action.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: Visual Agnosias \ud83d\ude80",
-      "content": "## Apperceptive vs. Associative Agnosia\n\n* **Apperceptive Agnosia**: Patients cannot perceive shape or copy drawings (failure of early perceptual integration).\n* **Associative Agnosia**: Patients can copy a drawing accurately but cannot name it or state what it is used for (perceptual representation intact, but disconnected from semantic memory)."
+      "title": "View-Invariant vs. View-Dependent",
+      "content": "While Biederman's geons explain rapid basic-level recognition across angles, Michael Tarr showed that recognizing *specific* individual objects (like your own car from an upside-down angle) still incurs viewpoint-rotation time costs."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Compare object-recognition theories.",
+      "quizData": {
+        "id": "l2_q1",
+        "type": "multiple_choice",
+        "question": "What are 'geons' in Irving Biederman's Recognition-by-Components theory?",
+        "options": [
+          { "id": "opt1", "text": "A finite alphabet of ~36 basic 3D geometric shapes (cylinders, bricks, cones) combined to recognize objects", "isCorrect": true },
+          { "id": "opt2", "text": "Exact pixel-for-pixel 2D photographic templates", "isCorrect": false },
+          { "id": "opt3", "text": "Auditory phonemes in speech", "isCorrect": false },
+          { "id": "opt4", "text": "Short-term memory chunks", "isCorrect": false }
+        ],
+        "explanation": "Geons combine structurally using viewpoint-invariant edge properties to represent 3D objects.",
+        "xpReward": 10
+      }
     }
   ]
 }

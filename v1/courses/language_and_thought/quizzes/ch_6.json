@@ -1,608 +1,280 @@
 {
   "id": "quiz_ch_6",
   "chapterId": "ch_6",
-  "title": "Chapter 6 Mastery Quiz: Pragmatics, Discourse & Social Communication",
-  "description": "Assess your mastery of speech act theory, Austin & Searle, Grice's Cooperative Principle and maxims, conversational implicature, figurative processing, and situation models.",
+  "title": "Chapter 6 Mastery Quiz",
+  "description": "Evaluate Sapir-Whorf, color categories, spatial frames, number words, grammatical framing, and Mentalese.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch6_q1",
+      "id": "q_ch6_1",
       "type": "multiple_choice",
-      "question": "What is the primary focus of pragmatics in linguistic science?",
+      "question": "What is the key difference between strong linguistic determinism and weak linguistic relativity?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The study of how context, social conventions, and speaker intentions shape linguistic meaning",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The physical anatomy of vocal cord vibration",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The rules governing prefix attachment in Latin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The mathematical calculation of acoustic formant frequencies",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Determinism claims language strictly limits what thoughts are possible; relativity claims language habits bias attention, memory, and perception", "isCorrect": true },
+        { "id": "b", "text": "Determinism applies only to written language; relativity applies only to sign language", "isCorrect": false },
+        { "id": "c", "text": "Determinism was proposed by Chomsky; relativity was proposed by Skinner", "isCorrect": false },
+        { "id": "d", "text": "They are identical terms for the same claim", "isCorrect": false }
       ],
-      "explanation": "Pragmatics investigates meaning in context: how listeners infer what speakers intend beyond literal semantics.",
+      "explanation": "Strong determinism ('language imprisons thought') is rejected by modern data, whereas weak linguistic relativity ('language nudges habitual cognition') has robust empirical support.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q2",
+      "id": "q_ch6_2",
       "type": "multiple_choice",
-      "question": "In J.L. Austin's Speech Act Theory, what is a 'performative utterance'?",
+      "question": "What did Berlin and Kay (1969) conclude from surveying basic color terms across diverse languages?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "An utterance that accomplishes an action and alters institutional reality rather than merely describing a state of affairs (e.g., 'I declare this bridge open')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A speech delivered exclusively by stage actors in theaters",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A statement that is mathematically proven to be false",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Singing a song at high volume",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Color naming follows universal evolutionary constraints rather than arbitrary cultural divisions", "isCorrect": true },
+        { "id": "b", "text": "Languages with fewer than five color words cannot see red", "isCorrect": false },
+        { "id": "c", "text": "Every language has at least eleven basic color terms", "isCorrect": false },
+        { "id": "d", "text": "Focal colors vary completely at random across cultures", "isCorrect": false }
       ],
-      "explanation": "Performative utterances perform real-world actions (e.g., marrying, christening, betting, promising) rather than reporting truth-values.",
+      "explanation": "Berlin and Kay found a predictable implicational hierarchy in basic color terms anchored around universal focal colors.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q3",
+      "id": "q_ch6_3",
       "type": "multiple_choice",
-      "question": "What are the three structural levels of a speech act defined by J.L. Austin?",
+      "question": "Why did Eleanor Rosch's studies with the Dani people (who have only two basic color terms) challenge strong determinism?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Locutionary act (literal words), Illocutionary force (speaker intention), and Perlocutionary effect (listener outcome)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Phoneme, morpheme, and grapheme",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Ventral stream, dorsal stream, and Area Spt",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Noun phrase, verb phrase, and prepositional phrase",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Dani speakers still remembered focal colors better than non-focal colors just like English speakers", "isCorrect": true },
+        { "id": "b", "text": "Dani speakers could only match black and white shapes", "isCorrect": false },
+        { "id": "c", "text": "Dani speakers refused to participate in visual tasks", "isCorrect": false },
+        { "id": "d", "text": "Dani speakers invented 20 new words during the experiment", "isCorrect": false }
       ],
-      "explanation": "Austin decomposed speech acts into locution (the physical utterance), illocution (the communicative intention), and perlocution (the effect on the listener).",
+      "explanation": "Despite lacking separate color names for focal red or blue, Dani speakers showed the same perceptual salience advantage for focal colors.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q4",
+      "id": "q_ch6_4",
       "type": "multiple_choice",
-      "question": "A judge in a courtroom strikes the gavel and announces: 'The court is now adjourned.' Under John Searle's taxonomy, which speech act category does this represent?",
+      "question": "In Winawer et al.'s (2007) study of Russian ('goluboy'/'siniy') vs. English ('blue'), what proved the category-boundary effect depended on online language processing?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Declaration",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Commissive",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Expressive",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Assertive",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Concurrent verbal interference eliminated Russian speakers' cross-boundary speed advantage, whereas spatial interference did not", "isCorrect": true },
+        { "id": "b", "text": "English speakers outperformed Russian speakers on all blue shades", "isCorrect": false },
+        { "id": "c", "text": "Russian speakers had different cone photoreceptors in the retina", "isCorrect": false },
+        { "id": "d", "text": "The effect occurred only when participants closed their eyes", "isCorrect": false }
       ],
-      "explanation": "Declarations immediately alter institutional status and external social reality through the authority of the speaker.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch6_q5",
-      "type": "multiple_choice",
-      "question": "What is an indirect speech act?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "An utterance whose underlying communicative intention (illocutionary force) differs from its literal syntactic form",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A whispered conversation overheard through a door",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Speaking to a third party through an interpreter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A sentence spoken with an artificial synthesized voice",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Indirect speech acts convey communicative intentions indirectly (e.g., formulating a request as a question: 'Could you pass the salt?').",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch6_q6",
-      "type": "multiple_choice",
-      "question": "What is the overarching premise of H. Paul Grice's Cooperative Principle?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Conversational participants mutually assume that each party is cooperating to advance the agreed communicative purpose of the exchange",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "All human conversation is secretly a hostile competition for dominance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Speakers must always agree with each other's political opinions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Conversations must never last longer than fifteen minutes",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Cooperative Principle assumes that speakers collaborate to communicate efficiently and effectively toward common communicative goals.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch6_q7",
-      "type": "multiple_choice",
-      "question": "Which Gricean maxim dictates: 'Do not say that which you believe to be false or for which you lack adequate evidence'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Maxim of Quality",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Maxim of Quantity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Maxim of Relation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Maxim of Manner",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Maxim of Quality requires honesty and evidential justification in conversational contributions.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch6_q8",
-      "type": "multiple_choice",
-      "question": "If a travel agent is asked 'What is the flight time to London?' and responds with a 30-minute monologue detailing the entire maintenance history of Boeing jet engines, which maxim is violated?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Maxim of Quantity (providing far more information than required)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Maxim of Quality",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Maxim of Phonology",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Maxim of Invariance",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Maxim of Quantity requires providing neither more nor less information than the conversational goal demands.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch6_q9",
-      "type": "multiple_choice",
-      "question": "In Gricean pragmatics, what does it mean to 'flout' a maxim?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "To blatantly and conspicuously fail to fulfill a maxim so that the listener is intended to infer an unstated implicature",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "To secretly tell a lie without being detected",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "To forget how to pronounce a word",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "To fall asleep during a speech",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Flouting involves visibly breaching a maxim to prompt the listener to derive a conversational implicature bridging the gap.",
+      "explanation": "Because tying up verbal working memory abolished the boundary effect, the advantage reflects online lexical feedback rather than permanent sensory alteration.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q10",
-      "type": "multiple_choice",
-      "question": "When Person A says 'I am out of gas' and Person B replies 'There is a garage around the corner', what Gricean implicature connects these utterances?",
+      "id": "q_ch6_5",
+      "type": "true_false",
+      "question": "Linguistic color-category effects tend to be stronger in the right visual field (left hemisphere) than in the left visual field.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The garage is currently open and likely sells gasoline, preserving the Maxim of Relation (Relevance)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The garage is closed and abandoned",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Person B wants to buy a bicycle",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Person A should push their car to another city",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The listener assumes Person B is obeying Relation; mentioning the garage is relevant only if it can solve Person A's gasoline emergency.",
+      "explanation": "True. Visual input from the right visual field projects first to the language-dominant left hemisphere, amplifying lexical category effects.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch6_6",
+      "type": "multiple_choice",
+      "question": "How do Guugu Yimithirr speakers typically describe spatial locations?",
+      "options": [
+        { "id": "a", "text": "Using geocentric (absolute) cardinal directions such as north, south, east, and west", "isCorrect": true },
+        { "id": "b", "text": "Strictly using egocentric terms like 'my left' and 'my right'", "isCorrect": false },
+        { "id": "c", "text": "Without any spatial prepositions or directional terms", "isCorrect": false },
+        { "id": "d", "text": "Only using vertical height metaphors", "isCorrect": false }
+      ],
+      "explanation": "Guugu Yimithirr relies heavily on absolute cardinal directions even for small-scale tabletop or body-part locations.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q11",
+      "id": "q_ch6_7",
       "type": "multiple_choice",
-      "question": "What is a 'scalar implicature'?",
+      "question": "In Levinson's 180-degree rotation task, how did Tzeltal/Guugu Yimithirr speakers reconstruct a row of toy animals compared with Dutch speakers?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "An implicature generated by choosing a weaker informational term on a linguistic scale (e.g., using 'some' implies 'not all')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A musical term for singing an octave higher",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The mathematical scale of map coordinates",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A speech defect occurring at high altitudes",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "They preserved absolute cardinal/landmark direction rather than egocentric left-to-right order", "isCorrect": true },
+        { "id": "b", "text": "They always placed the animals in a circle", "isCorrect": false },
+        { "id": "c", "text": "They reconstructed the row identically to Dutch speakers", "isCorrect": false },
+        { "id": "d", "text": "They forgot all three animals immediately after turning", "isCorrect": false }
       ],
-      "explanation": "Scalar implicatures occur when using a weaker value on a quantified scale implies that stronger values on that scale are false.",
+      "explanation": "Absolute-frame speakers encoded the array in geocentric coordinates, whereas Dutch speakers encoded it egocentrically.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q12",
+      "id": "q_ch6_8",
       "type": "multiple_choice",
-      "question": "What is the core prediction of the Standard Pragmatic Model regarding figurative language comprehension?",
+      "question": "How do Kuuk Thaayorre speakers (an Australian Aboriginal community using cardinal directions) typically arrange sequential time cards (e.g., aging photos)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Literal meaning must always be fully computed and found contextually defective before figurative meaning can be processed, making figurative processing slower",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Figurative meaning is always processed before literal meaning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Literal and figurative meanings use completely different ears",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Figurative language cannot be understood by adults",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "From east to west, regardless of which cardinal direction their body faces", "isCorrect": true },
+        { "id": "b", "text": "Always from bottom to top", "isCorrect": false },
+        { "id": "c", "text": "Strictly from left to right relative to their own body", "isCorrect": false },
+        { "id": "d", "text": "Randomly without any spatial order", "isCorrect": false }
       ],
-      "explanation": "The Standard Pragmatic Model posits a serial three-stage check: compute literal meaning -> test against context -> derive figurative meaning if anomalous.",
+      "explanation": "Boroditsky and Gaby found Kuuk Thaayorre speakers consistently laid out time from east to west—switching left-to-right vs. right-to-left depending on which way they faced!",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q13",
-      "type": "multiple_choice",
-      "question": "How does Raymond Gibbs' Direct Access Hypothesis challenge the Standard Pragmatic Model?",
+      "id": "q_ch6_9",
+      "type": "true_false",
+      "question": "Speakers of languages without exact count words (such as Pirahã) completely lack any ability to estimate approximate quantities.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It demonstrates that in supportive conversational contexts, readers access figurative meaning directly without computing and rejecting a prior literal interpretation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It argues that literal meaning never exists in human communication",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It claims that metaphors can only be understood through computerized brain chips",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It claims sarcasm is impossible to perceive in spoken dialogue",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Gibbs proved that with appropriate contextual scaffolding, figurative expressions are processed just as rapidly as literal statements.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q14",
-      "type": "multiple_choice",
-      "question": "Why do individuals with ventromedial prefrontal cortex (vmPFC) lesions or Autism Spectrum Disorder frequently struggle with sarcasm?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Sarcasm comprehension requires Theory of Mind (mentalizing) to deduce that the speaker's true mental attitude contradicts their literal statement",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They have lost the ability to hear acoustic pitch",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sarcasm requires physical hand gestures to be decoded",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Their primary auditory cortex is completely destroyed",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Sarcasm requires inferring second-order mental states and speaker intention (Theory of Mind), mediated by vmPFC and mentalizing circuits.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q15",
-      "type": "multiple_choice",
-      "question": "In Walter Kintsch's Construction-Integration Model of discourse, what constitutes the 'Textbase'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The structured network of semantic propositions explicitly stated in the text, independent of exact wording",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The physical paper on which the text is printed",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The exact verbatim grammatical syntax and font style",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The reader's emotional childhood memories",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The textbase represents the explicit propositional semantic content of the text (predicate-argument structures).",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q16",
-      "type": "multiple_choice",
-      "question": "What is a 'Situation Model' (Mental Model) in reading psychology?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "An integrated, multidimensional mental simulation of the situation, events, characters, and world described by the text",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A photograph of the author on the back cover of a book",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A dictionary list of uncommon vocabulary words",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An automated computer spell-checking algorithm",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "A situation model is a mental simulation of the microworld depicted in discourse, combining text information with background world knowledge.",
+      "explanation": "False. They retain the Approximate Number System (ratio-based estimation) and exact tracking of 1–3 items, but lack exact cardinality for larger sets without counting words.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q17",
+      "id": "q_ch6_10",
       "type": "multiple_choice",
-      "question": "According to Zwaan and Radvansky's Event-Indexing Model, what are the five core dimensions monitored during discourse reading?",
+      "question": "What does Dan Slobin mean by 'thinking for speaking'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Time, Space, Protagonist, Causality, and Intentionality (Goals)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Nouns, Verbs, Adjectives, Adverbs, and Prepositions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pitch, Amplitude, Frequency, Timbre, and Resonance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Font size, Line spacing, Margin width, Ink color, and Page number",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Preparing thought to fit the obligatory grammatical categories a language requires when you speak", "isCorrect": true },
+        { "id": "b", "text": "Silently rehearsing a speech word-for-word before every conversation", "isCorrect": false },
+        { "id": "c", "text": "The inability to think about any concept not named in one's native dictionary", "isCorrect": false },
+        { "id": "d", "text": "Speaking aloud to solve simple visual puzzles", "isCorrect": false }
       ],
-      "explanation": "Readers continuously index situations across five fundamental situational dimensions: time, space, protagonist, causality, and intentionality.",
+      "explanation": "Thinking for speaking refers to online conceptual packaging shaped by the distinctions a language's grammar makes obligatory.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q18",
+      "id": "q_ch6_11",
       "type": "multiple_choice",
-      "question": "What is a 'bridging inference' in reading comprehension?",
+      "question": "In Boroditsky's grammatical gender studies, when tested in English, how did German vs. Spanish speakers describe objects whose grammatical genders differed in their native languages (e.g., 'key' or 'bridge')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A necessary backward-looking inference that establishes causal or referential coherence between adjacent sentences",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A random fantasy daydream unrelated to the story",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Skipping every third word to read faster",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Predicting the final plot twist of a 500-page novel on page one",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Their adjective choices aligned with stereotypes matching the object's grammatical gender in their native language", "isCorrect": true },
+        { "id": "b", "text": "Both groups refused to use adjectives for inanimate objects", "isCorrect": false },
+        { "id": "c", "text": "German speakers used only Spanish adjectives", "isCorrect": false },
+        { "id": "d", "text": "Grammatical gender had zero measurable correlation in any study", "isCorrect": false }
       ],
-      "explanation": "Bridging inferences are necessary connections that link incoming sentences to preceding text to preserve narrative coherence.",
+      "explanation": "Even when tested in genderless English, participants' descriptive associations reflected the masculine or feminine grammatical gender of the noun in their native tongue.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch6_12",
+      "type": "multiple_choice",
+      "question": "According to Talmy's typology, why do English speakers mention and recall manner of motion ('tiptoed,' 'stumbled,' 'sprinted') more often than Spanish speakers?",
+      "options": [
+        { "id": "a", "text": "English is satellite-framed, packing manner naturally into the main verb", "isCorrect": true },
+        { "id": "b", "text": "Spanish has no words for walking or running", "isCorrect": false },
+        { "id": "c", "text": "English lacks prepositions for path", "isCorrect": false },
+        { "id": "d", "text": "Spanish speakers cannot visually perceive manner of walking", "isCorrect": false }
+      ],
+      "explanation": "In satellite-framed languages like English, manner sits effortlessly in the main verb while path goes in a satellite ('out,' 'across'), making manner habitual to encode.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch6_13",
+      "type": "multiple_choice",
+      "question": "Why did English speakers remember accidental agents better than Spanish or Japanese speakers in Fausey and Boroditsky's experiments?",
+      "options": [
+        { "id": "a", "text": "English routinely uses agentive transitive sentences ('He broke the vase') even for accidents, whereas Spanish/Japanese prefer non-agentive phrasing", "isCorrect": true },
+        { "id": "b", "text": "English speakers have superior general visual memory for all faces", "isCorrect": false },
+        { "id": "c", "text": "Spanish and Japanese lack pronouns for people", "isCorrect": false },
+        { "id": "d", "text": "English speakers were paid more for correct answers", "isCorrect": false }
+      ],
+      "explanation": "Habitual agentive framing in English focuses attention on who caused even unintentional events, boosting memory for the accidental agent.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch6_14",
+      "type": "multiple_choice",
+      "question": "What does 'Mentalese' refer to in cognitive science?",
+      "options": [
+        { "id": "a", "text": "An internal, non-spoken language of thought in which concepts and propositions are represented", "isCorrect": true },
+        { "id": "b", "text": "An artificial international auxiliary language like Esperanto", "isCorrect": false },
+        { "id": "c", "text": "The dialect spoken by bilingual children", "isCorrect": false },
+        { "id": "d", "text": "Silent lip-reading during noisy conversations", "isCorrect": false }
+      ],
+      "explanation": "Fodor and Pinker used 'Mentalese' to describe the abstract conceptual code underlying thought prior to and independent of natural language.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q19",
-      "type": "multiple_choice",
-      "question": "Consider the sentences: 'The actress fell from the fourteenth-floor window. The ambulance arrived ten minutes later.' What bridging inference must the reader make?",
+      "id": "q_ch6_15",
+      "type": "true_false",
+      "question": "Patients with severe aphasia who lose nearly all grammatical language still often retain intact arithmetic, spatial navigation, and nonlinguistic theory of mind.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The actress sustained severe physical injury or trauma requiring emergency medical care",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The actress transformed into a flying bird",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The ambulance driver was attending an acting audition",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The window was located inside a submarine",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The reader automatically bridges the fall to an injury explaining the arrival of the emergency ambulance.",
+      "explanation": "True. Studies by Varley and Fedorenko show a strong dissociation between grammatical language capacity and nonlinguistic reasoning.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q20",
+      "id": "q_ch6_16",
       "type": "multiple_choice",
-      "question": "In the landmark US Supreme Court case Bronston v. United States, Samuel Bronston was asked under oath if he had any Swiss bank accounts. He replied: 'The company had an account there for about six months.' In reality, Bronston previously held personal Swiss accounts. Why did the Supreme Court overturn his perjury conviction?",
+      "question": "Which brain network is primarily recruited for nonlinguistic logic, math, and complex problem solving—remaining distinct from the frontotemporal language network?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "His statement was literally true (preserving the Maxim of Quality), and the law places the burden on cross-examiners to pin down evasive pragmatic implicatures",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Swiss bank accounts were fictitious",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Bronston could not speak English",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Perjury is legal in federal court proceedings",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The domain-general multiple-demand (MD) network", "isCorrect": true },
+        { "id": "b", "text": "The primary auditory brainstem", "isCorrect": false },
+        { "id": "c", "text": "The arcuate fasciculus exclusively", "isCorrect": false },
+        { "id": "d", "text": "Wernicke's area alone", "isCorrect": false }
       ],
-      "explanation": "The Bronston ruling establishes that literal truth protects against perjury; lawyers must actively challenge non-responsive implicatures.",
+      "explanation": "Fedorenko's neuroimaging work demonstrates that frontoparietal multiple-demand regions—not core language regions—drive nonlinguistic reasoning.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch6_17",
+      "type": "multiple_choice",
+      "question": "What does Gary Lupyan's label-feedback hypothesis propose?",
+      "options": [
+        { "id": "a", "text": "Verbal labels send rapid top-down signals that sharpen and bias perceptual categorization online", "isCorrect": true },
+        { "id": "b", "text": "Labels have no effect on perception after age five", "isCorrect": false },
+        { "id": "c", "text": "Visual perception is completely impossible without naming every object aloud", "isCorrect": false },
+        { "id": "d", "text": "Thought consists exclusively of subvocal tongue movements", "isCorrect": false }
+      ],
+      "explanation": "Label feedback describes dynamic, bidirectional interaction in which active words temporarily warp perceptual and conceptual processing toward category prototypes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch6_18",
+      "type": "multiple_choice",
+      "question": "Why is the ability to experience the 'tip-of-the-tongue' state or say 'That's not quite what I meant' cited as evidence against strong linguistic determinism?",
+      "options": [
+        { "id": "a", "text": "It shows you already possess a clear nonlinguistic thought before finding the words to express it", "isCorrect": true },
+        { "id": "b", "text": "It proves that all languages share identical vocabulary", "isCorrect": false },
+        { "id": "c", "text": "It demonstrates that adults lose their first language easily", "isCorrect": false },
+        { "id": "d", "text": "It shows words are stored alphabetically in the cortex", "isCorrect": false }
+      ],
+      "explanation": "If thought were literally identical to spoken words, you could never know a word fails to match your intended meaning.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch6_19",
+      "type": "true_false",
+      "question": "Preverbal human infants can track object permanence and simple small-number additions/subtractions before producing words.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Violation-of-expectation studies (such as Wynn's 1 + 1 = 2 infant tasks) show core numerical and physical reasoning before spoken language.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ch6_20",
+      "type": "multiple_choice",
+      "question": "Which balanced conclusion best reflects current cognitive science on language and thought?",
+      "options": [
+        { "id": "a", "text": "Thought is not prisoned by language, but language acts as an attentional lens and cognitive tool that shapes memory, framing, and exact abstraction", "isCorrect": true },
+        { "id": "b", "text": "All speakers of different languages think identically in every task", "isCorrect": false },
+        { "id": "c", "text": "People cannot imagine any concept that lacks a single-word translation in their native language", "isCorrect": false },
+        { "id": "d", "text": "Thought disappears completely whenever a person stops talking", "isCorrect": false }
+      ],
+      "explanation": "Current evidence rejects strong determinism while demonstrating measurable linguistic relativity effects alongside core nonlinguistic cognition.",
       "xpReward": 10,
       "difficulty": 2
     }

@@ -1,99 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_3",
-  "title": "Tolman's Latent Learning & Cognitive Maps",
-  "description": "Examine Edward Tolman's classic maze experiments proving that internal cognitive representations form without immediate behavioral reinforcement.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Cognitive Learning",
+  "title": "Bandura's Observational Learning & Four Processes",
+  "description": "Explore the Bobo doll studies, vicarious reinforcement, and attention-retention-reproduction-motivation.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Social Learning",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Ghost in the Maze: Edward Tolman 🐀",
-      "content": "# Challenging Radical Behaviorism\n\nIn the 1930s, behaviorists claimed that learning consists strictly of blind stimulus-response habits stamped in by direct physical reinforcement. If there is no reward, they argued, zero learning can occur.\n\nUC Berkeley psychologist **Edward C. Tolman** disagreed. He championed **Purposive Behaviorism**, arguing that animals do not simply emit mechanical reflexes; they learn *expectancies* and construct mental models of their environment.\n\n### The Landmark 1930 Latent Learning Experiment:\nTolman and Honzik placed three groups of hungry rats into a complex 14-unit T-maze:\n* **Group 1 (Always Reinforced)**: Found food at the maze exit every single day. Their errors steadily decreased.\n* **Group 2 (Never Reinforced)**: Wandered the maze daily but never received food. Their errors dropped only slightly.\n* **Group 3 (Delayed Reinforcement)**: Wandered the maze with NO food for Days 1 through 10. On Day 11, food was introduced at the exit for the first time!\n\n### The Astonishing Result:\nOn Day 12, Group 3's errors did not decrease gradually. They **plunged instantly**, outperforming Group 1!\n* The rats had been learning the maze architecture all along without any rewards!\n* **Latent Learning**: Learning that occurs in the absence of reinforcement and remains hidden until an incentive motivates its behavioral expression."
+      "title": "Learning Without Direct Trial-and-Error",
+      "content": "If humans only learned through direct trial-and-error, driving, surgery, and language would be fatal or impossibly slow. **Albert Bandura's** classic **Bobo doll** experiments (1961, 1965) proved children acquire novel behaviors simply by watching models—and distinguished **learning** (what they observed) from **performance** (whether **vicarious reinforcement** or punishment motivated them to enact it)."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Check: Latent Learning 🗺️",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "What critical distinction did Edward Tolman's latent learning experiments establish in psychology?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The distinction between learning (internal cognitive competence) and performance (outward behavioral execution driven by motivation)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The distinction between primary and secondary reinforcers",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The difference between classical and operant extinction",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "That rats can only navigate using olfactory cues",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Tolman proved that learning (mental knowledge of the maze) occurred on Days 1-10, but performance was not expressed until Day 11 when food provided the motivational incentive.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Cognitive Maps: Mental Navigation 🧭",
-      "content": "## Do Animals Learn Motor Habits or Cognitive Maps?\n\nStrict behaviorists claimed rats learned a sequence of motor reflexes: \"Turn left, run 3 paces, turn right.\" Tolman conducted his famous **Sunburst Maze Experiment** to test this:\n\n1. Rats were trained on an indirect, winding pathway to reach food at an elevated goal location.\n2. Tolman then blocked the trained path and opened 18 radiating pathways pointing in different compass directions.\n3. If behaviorists were right, rats should pick paths immediately adjacent to the old entrance.\n4. Instead, the rats overwhelmingly chose **Path 6**—the direct radial path pointing straight toward the spatial location of the food!\n\n### The Cognitive Map Concept:\n* An internal, mental spatial layout of the physical environment.\n* Today, neuroscientists know that cognitive maps are physically encoded in the **hippocampus** by specialized **place cells** (O'Keefe) and **grid cells** (Moser & Moser), earning them the 2014 Nobel Prize!"
+      "title": "Bandura's Four Necessary Processes",
+      "content": "Effective observational learning requires four steps:\n\n1. **Attention:** Noticing a model who is salient, respected, or similar to oneself.\n2. **Retention:** Encoding the observed sequence symbolically in memory.\n3. **Motor Reproduction:** Having the physical capability and practice to translate memory into action.\n4. **Motivation:** Expecting positive outcomes (direct or vicarious)."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Check: Cognitive Maps 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "When a commuter finds their usual highway closed due to construction and effortlessly navigates through unfamiliar side streets to reach their office, they are utilizing:",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "A cognitive map of their city's spatial geography",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A fixed-ratio operant response chain",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Classical respondent conditioning",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Non-associative sensitization",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "A cognitive map is an internal mental representation of environmental layouts that allows flexible spatial problem solving and detour navigation.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Latent Learning in Everyday Life 💡",
-      "content": "## You Are Learning Right Now Without Knowing It!\n\nThink about being a passenger in a friend's car as they drive through a new neighborhood. You aren't being tested or rewarded for paying attention.\n\nYet, if your friend suddenly falls ill and you have to take the steering wheel, you can drive the car home. You acquired latent spatial knowledge without any explicit reinforcement!"
+      "title": "Prosocial Modeling Works Too",
+      "content": "Observational learning is not limited to aggression—watching calm, helpful, or courageous models boosts prosocial sharing and lowers phobias (**participant modeling**)."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Apply Bandura's observational learning model.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "In Bandura's 1965 Bobo doll study, children who watched a model get PUNISHED imitated less spontaneously—yet imitated just as accurately when offered stickers afterward. What did this prove?",
+        "options": [
+          { "id": "opt1", "text": "Observationally learned knowledge (acquisition) can remain latent until incentives motivate performance", "isCorrect": true },
+          { "id": "opt2", "text": "Punished models are invisible to children", "isCorrect": false },
+          { "id": "opt3", "text": "Children cannot learn without physical food pellets", "isCorrect": false },
+          { "id": "opt4", "text": "Stickers erase memory", "isCorrect": false }
+        ],
+        "explanation": "Vicarious punishment suppressed performance, not latent acquisition.",
+        "xpReward": 10
+      }
     }
   ]
 }

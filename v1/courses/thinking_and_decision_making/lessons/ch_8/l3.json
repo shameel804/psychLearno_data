@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_8",
-  "title": "Lateral Thinking, Six Thinking Hats & Conceptual Blending",
-  "description": "Master Edward de Bono's lateral thinking paradigms, the Six Thinking Hats parallel thinking system, and Fauconnier & Turner's conceptual blending.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Lateral Ideation",
+  "title": "Checklists, Algorithms & Decision Hygiene",
+  "description": "Apply Paul Meehl's actuarial insights, Atul Gawande's checklists, and Kahneman's noise audits.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Decision Hygiene",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Digging a New Hole: Edward de Bono's Lateral Thinking 🕳️",
-      "content": "# Vertical vs. Lateral Thinking\n\nIn 1967, Maltese physician and cognitive theorist **Edward de Bono** coined the term **Lateral Thinking** to distinguish traditional logical analysis from creative perceptual restructuring:\n\n* **Vertical (Traditional) Thinking**: Concerned with proving or developing a concept sequentially. It starts with an existing premise and moves forward in logical steps. Each step must be correct. *Analogy: Digging the same hole deeper.*\n* **Lateral Thinking**: Concerned with generating new perceptions and exploring alternative frameworks. It deliberately moves sideways to reframe the problem space. It embraces provocative, seemingly illogical intermediate steps. *Analogy: Deciding to dig a hole somewhere else entirely!*\n\n### Provocation & Movement (The 'PO' Technique):\nDe Bono introduced the mental operator **PO** (Provocative Operation) to deliberately introduce absurd, impossible statements to jolt the brain out of established cognitive ruts:\n* *Provocation*: *'Cars should have square wheels.'*\n* *The Lateral Movement*: How could square wheels work? Maybe the road itself should be curved! This lateral leap led to the design of advanced active vehicular suspension systems that continuously adapt wheel height to terrain contours!"
+      "title": "Paul Meehl: Clinical Intuition vs. Simple Formulas",
+      "content": "In 1954, **Paul Meehl** shocked clinical psychology by showing simple mechanical scoring rules (adding a few valid predictors consistently) matched or beat experienced clinicians' holistic gut judgments across ~200 studies—because humans suffer mood noise and overweight rare vivid exceptions."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Vertical vs Lateral 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "What is the primary difference between Vertical Thinking and Lateral Thinking according to Edward de Bono?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Vertical thinking is used only in architecture, while lateral thinking is used in art",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Vertical thinking proceeds through sequential, logically sound steps to deepen an existing path; lateral thinking moves sideways to restructure perception and explore alternative starting points",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Vertical thinking produces more emotional stress than lateral thinking",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Lateral thinking relies strictly on deductive syllogisms",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "De Bono distinguished vertical thinking (digging an existing hole deeper using logic) from lateral thinking (shifting perspectives to start digging a fresh hole elsewhere).",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Parallel Thinking: The Six Thinking Hats 🎩",
-      "content": "## Edward de Bono's Six Thinking Hats (1985)\n\nIn traditional meetings, participants engage in adversarial debate: one person argues for an idea while another attacks it, creating ego clashes. De Bono replaced this with **Parallel Thinking**, where all participants mentally wear the same 'Hat' simultaneously:\n\n* ⚪ **White Hat (Information)**: Cold, neutral facts, data, statistics, and missing information needs.\n* 🔴 **Red Hat (Emotions)**: Immediate gut feelings, intuition, and visceral hunches without justification or apology.\n* ⚫ **Black Hat (Caution / Risk)**: Critical judgment, devil's advocate, identifying flaws, legal barriers, and fatal risks.\n* 🟡 **Yellow Hat (Optimism)**: Value, benefits, feasibility, and exploring best-case possibilities.\n* 🟢 **Green Hat (Creativity)**: Lateral alternatives, novel concepts, provocations, and out-of-the-box possibilities.\n* 🔵 **Blue Hat (Metacognition / Process)**: Organizing the session, setting the agenda, and synthesizing conclusions."
+      "title": "Checklists & Mediating Assessments",
+      "content": "Surgeon **Atul Gawande** showed brief surgical checklists cut deaths and infections dramatically by catching routine omissions under stress. Similarly, Kahneman recommends **mediating assessments**: score independent dimensions silently first, *before* forming an overall holistic gut verdict."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: The Six Hats Roles 🎩",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "During a corporate strategy session using De Bono's Six Thinking Hats, the team facilitator says: 'Let's put on the Black Hat for the next 10 minutes.' What should the team do?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Brainstorm wild, unstructured marketing slogans",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Rigorously identify potential risks, regulatory flaws, cost vulnerabilities, and realistic failure points of the proposal",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Share unfiltered emotional feelings without logical justification",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Review balance sheets and historical sales spreadsheets",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The Black Hat represents critical judgment, risk assessment, and caution, tasking the entire group to audit vulnerabilities and reasons why a plan might fail.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Synthesis: Conceptual Blending 🧬",
-      "content": "## Fauconnier & Turner's Conceptual Integration\n\nHow did Steve Jobs and Apple engineers conceive the personal computer interface in 1984? They applied **Conceptual Blending**:\n* **Input Space 1**: Physical office desks (folders, paper documents, trash cans).\n* **Input Space 2**: Computer operating systems (memory blocks, binary files, code directories).\n* **The Blended Space (The Desktop)**: Documents sit on a visual 'desktop', can be dragged into a 'trash can', and reside in 'folders'!\n\nTo innovate: project two completely unrelated mental spaces into a blended hybrid to create emergent cognitive architectures!"
+      "title": "Noise Audits",
+      "content": "Just as organizations audit financial accuracy, **noise audits** have multiple professionals independently evaluate the same sample cases to spot and fix hidden inconsistency."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Review decision hygiene and actuarial rules.",
+      "quizData": {
+        "id": "l3_q1",
+        "type": "multiple_choice",
+        "question": "Why do simple linear scoring rules or checklists frequently outperform unstructured expert gut intuition across repeated predictions?",
+        "options": [
+          { "id": "opt1", "text": "They eliminate random occasion/level noise and weight valid cues consistently every time", "isCorrect": true },
+          { "id": "opt2", "text": "Checklists ignore all valid predictors", "isCorrect": false },
+          { "id": "opt3", "text": "Experts never notice any valid cues", "isCorrect": false },
+          { "id": "opt4", "text": "Formulas rely on the availability heuristic", "isCorrect": false }
+        ],
+        "explanation": "Even when experts pick the cues, applying them consistently via a rule beats noisy intuitive weighting.",
+        "xpReward": 10
+      }
     }
   ]
 }

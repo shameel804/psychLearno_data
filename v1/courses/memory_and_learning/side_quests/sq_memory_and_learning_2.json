@@ -1,220 +1,78 @@
 {
   "id": "sq_memory_and_learning_2",
-  "title": "The Air Traffic Controller Crisis: Working Memory Overload, Interference & Stress Retrieval",
-  "triggerChapterIndex": 5,
+  "title": "Memory Systems & Retrieval Clinic",
+  "triggerChapterIndex": 4,
   "metadata": {
     "type": "scenario_analysis"
   },
   "questions": [
     {
-      "id": "sq2_q1",
+      "id": "sq_memory_and_learning_2_q1",
       "type": "multiple_choice",
-      "question": "An air traffic controller is monitoring 8 aircraft flight paths on a radar display while simultaneously holding 4 altitude clearance instructions in subvocal rehearsal. When a pilot speaks a rapid, garbled radio message, the controller loses track of two flight vectors. Which component of Baddeley's model was overwhelmed?",
+      "question": "In a 10-minute motor-skill study, a patient with bilateral hippocampal damage improves steadily at mirror-tracing stars day after day despite claiming they have never seen the task. Which system is intact?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Central Executive and Phonological Loop capacity bottleneck",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Autonomic Spinal Arc",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Cerebellar Interpositus Nucleus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Non-Declarative Procedural Strip",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Implicit procedural memory (basal ganglia/cerebellum)", "isCorrect": true },
+        { "id": "opt2", "text": "Explicit episodic memory", "isCorrect": false },
+        { "id": "opt3", "text": "Working memory phonological loop only", "isCorrect": false },
+        { "id": "opt4", "text": "Iconic sensory register", "isCorrect": false }
       ],
-      "explanation": "Concurrent verbal tracking and auditory comprehension exceed the temporal capacity of the phonological loop and central executive attentional bandwidth.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q2",
-      "type": "multiple_choice",
-      "question": "Earlier in the morning shift, the controller managed Flight 412 at 18,000 feet. In the afternoon, when managing Flight 418, the controller mistakenly tells the pilot: 'Flight 418, descend to 18,000 feet.' This retrieval error is caused by:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Proactive interference from earlier flight numbers",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Retroactive interference from future shifts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sensory iconic decay within 250 milliseconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The partial reinforcement extinction effect",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Proactive interference occurs when previously processed call-signs move forward in time to disrupt accurate retrieval of new flight parameters.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q3",
-      "type": "multiple_choice",
-      "question": "A flight controller uses the phrase 'C-A-V-U' (Ceiling And Visibility Unlimited) to remember four weather variables as one mental item. This cognitive operation exemplifies:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Chunking",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Classical respondent generalization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The spacing lag effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Non-associative habituation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Chunking recodes discrete informational elements into a single meaningful unit based on long-term semantic knowledge.",
-      "xpReward": 20,
+      "explanation": "Procedural skill learning operates independently of hippocampal declarative memory.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq2_q4",
+      "id": "sq_memory_and_learning_2_q2",
       "type": "multiple_choice",
-      "question": "During a simulated radar tracking task, controllers who must continuously repeat 'one-two-three' out loud (articulatory suppression) exhibit what deficit?",
+      "question": "A student studies biology in a quiet library and takes the exam in a noisy lecture hall, struggling until they mentally picture the library desk. What principle explains why picturing the desk helps?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Severe impairment in memorizing sequences of flight call-signs, because the subvocal rehearsal loop is blocked",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete inability to see the radar screen",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A 50% improvement in digit span",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total loss of long-term episodic memories from childhood",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Context reinstatement / encoding specificity", "isCorrect": true },
+        { "id": "opt2", "text": "Retroactive interference", "isCorrect": false },
+        { "id": "opt3", "text": "Articulatory suppression", "isCorrect": false },
+        { "id": "opt4", "text": "Blocking", "isCorrect": false }
       ],
-      "explanation": "Articulatory suppression monopolizes the articulatory rehearsal loop, preventing phonological refreshing of verbal items in working memory.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q5",
-      "type": "multiple_choice",
-      "question": "A trainee pilot practices emergency engine-failure procedures in a high-fidelity cockpit simulator under acute stress and high adrenaline. When evaluated during a real in-flight engine flameout, the pilot executes the sequence flawlessly. According to Tulving, this high retrieval success reflects:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Encoding Specificity Principle and state-dependent retrieval",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Misinformation Effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Spontaneous recovery after extinction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Von Restorff isolation effect",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Matching both the physical cockpit environment and the physiological arousal state between training and real-life emergency maximizes retrieval via encoding specificity.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q6",
-      "type": "multiple_choice",
-      "question": "A controller recites a checklist of 12 pre-flight safety items to a maintenance crew. Immediately after, the crew perfectly recalls Item 1, Item 2, and Item 12, but fails to recall Items 6 and 7. What cognitive phenomenon explains this recall profile?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Serial Position Effect (Primacy and Recency peaks with a middle asymptote)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Anterograde diencephalic amnesia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Release from proactive interference",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Garcia taste aversion effect",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Items at the beginning (primacy/LTM) and end (recency/STM) of the checklist are recalled with high probability, while middle items suffer dual-direction interference.",
-      "xpReward": 20,
+      "explanation": "Mentally reinstating encoding context provides matching retrieval cues.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq2_q7",
+      "id": "sq_memory_and_learning_2_q3",
       "type": "multiple_choice",
-      "question": "Neuroimaging studies of controllers managing high-load radar conflicts reveal intense metabolic activity in the Dorsolateral Prefrontal Cortex (DLPFC). In cognitive psychology, the DLPFC corresponds to which functional construct?",
+      "question": "When you recall 10 out of 15 items from a category ('fruits') and leave 5 out, practicing retrieval of those 10 can temporarily make the unpracticed 5 harder to recall. This is:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Baddeley's Central Executive governing top-down executive attentional control",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The passive phonological store",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The sensory iconic register",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The autonomic reflex arc of the medulla",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Retrieval-induced forgetting", "isCorrect": true },
+        { "id": "opt2", "text": "Savings score", "isCorrect": false },
+        { "id": "opt3", "text": "Method of loci", "isCorrect": false },
+        { "id": "opt4", "text": "Chunking", "isCorrect": false }
       ],
-      "explanation": "The DLPFC is the primary neuroanatomical seat of executive function, task-switching, and active goal maintenance in working memory.",
-      "xpReward": 25,
+      "explanation": "Retrieving selected items from a category suppresses competing unretrieved items from the same cue.",
+      "xpReward": 15,
       "difficulty": 3
+    },
+    {
+      "id": "sq_memory_and_learning_2_q4",
+      "type": "multiple_choice",
+      "question": "Which cellular process strengthens hippocampal synapses after high-frequency co-activation and is a leading model of memory storage?",
+      "options": [
+        { "id": "opt1", "text": "Long-term potentiation (LTP)", "isCorrect": true },
+        { "id": "opt2", "text": "Extinction", "isCorrect": false },
+        { "id": "opt3", "text": "Instinctive drift", "isCorrect": false },
+        { "id": "opt4", "text": "Iconic decay", "isCorrect": false }
+      ],
+      "explanation": "LTP produces persistent increases in synaptic strength via NMDA/AMPA receptor plasticity.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_memory_and_learning_2_q5",
+      "type": "true_false",
+      "question": "Sleeping soon after learning new declarative facts helps protect them from interference and supports hippocampal-neocortical consolidation.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Slow-wave sleep spindles and sharp-wave ripples replay newly encoded traces into cortex.",
+      "xpReward": 15,
+      "difficulty": 1
     }
   ]
 }

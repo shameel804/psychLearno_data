@@ -1,134 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_8",
-  "title": "Neurorehabilitation: Melodic Intonation Therapy & Neural Repair",
-  "description": "Examine contemporary neuroplastic recovery, recruiting the right hemisphere through Melodic Intonation Therapy (MIT), and Constraint-Induced Language Therapy (CILT).",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Neurorehabilitation",
+  "title": "Large Language Models vs. Human Cognition",
+  "description": "Evaluate what transformer-based AI reveals about syntax, meaning, grounding, and human thought.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Language & AI",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Mechanisms of Language Recovery \ud83e\udde0\ud83c\udf31",
-      "content": "# Rebuilding the Broken Circuit\n\nFollowing a focal left-hemisphere stroke, what biological mechanisms drive language recovery?\n\n1. **Early Phase (Days to Weeks)**: Spontaneous recovery driven by the resolution of cerebral edema and **diaschisis** (the sudden loss of function in distant, structurally intact brain areas connected to the injured zone).\n2. **Subacute & Chronic Phase (Months to Years)**: True neuroplastic reorganization, operating through two mechanisms:\n   * **Peri-lesional Recruitment**: Intact tissue surrounding the left hemisphere lesion reorganizes to take over lost functions (associated with the highest quality functional recovery).\n   * **Right-Hemisphere Homologue Recruitment**: When left perisylvian destruction is extensive, homologous regions in the right hemisphere (e.g., right IFG and STG) are recruited to support communication."
+      "title": "From Distributional Semantics to Transformers",
+      "content": "Psycholinguists long noticed that 'you shall know a word by the company it keeps' (J. R. Firth): words appearing in similar contexts share similar meanings. Modern Large Language Models (LLMs) scale this distributional principle using transformer self-attention across trillions of tokens, learning to predict the next token in context—and surprisingly acquiring fluent grammar, discourse coherence, and broad factual associations without hand-coded grammar rules."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: Diaschisis \u26a1",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "In stroke neurology, what is 'diaschisis'?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Transient functional shock and depressed neural activity in structurally intact, distant brain regions connected to the injured tissue",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The surgical removal of the frontal lobe",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Permanent cellular death of the spinal cord",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The spontaneous birth of a new language",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Diaschisis describes how a focal lesion disrupts distant interconnected neural circuits; recovery begins when diaschisis resolves.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Melodic Intonation Therapy (MIT): Singing Your Words \ud83c\udfb5\ud83d\udde3\ufe0f",
-      "content": "## Albert, Sparks, & Helm (1973)\n\nOne of the most famous clinical observations in neurology is that severe Broca's aphasics\u2014who cannot speak even a two-word sentence\u2014**can often sing familiar songs (like 'Happy Birthday') with flawless fluency and clear articulation!**\n\nIn 1973, Martin Albert, Robert Sparks, and Nancy Helm developed **Melodic Intonation Therapy (MIT)** for severe chronic non-fluent aphasia:\n\n### The Three Core Elements of MIT:\n1. **Melodic Intonation**: Spoken phrases are translated into sung phrases using simple two-pitch melodic contours based on natural speech prosody.\n2. **Rhythmic Hand Tapping**: The patient's left hand is tapped rhythmically at one beat per syllable (engaging the right sensorimotor cortex).\n3. **Gradual Fading**: The therapist begins unison singing with the patient, then gradually fades out, eventually dropping the melody until the patient produces spoken verbal speech.\n\n### Neuroplastic Mechanism (Gottfried Schlaug et al.):\nDTI tractography and fMRI prove that MIT successfully stimulates and enlarges the **right arcuate fasciculus**, recruiting the musical and prosodic networks of the right hemisphere to bypass destroyed left-hemisphere motor speech circuits!"
+      "title": "Where LLMs Resemble Human Processing",
+      "content": "Surprisingly, next-token probability ('surprisal') from transformer models strongly predicts human reading times and N400 amplitudes! Moreover, internal activations of LLMs align significantly with fMRI patterns in the human frontotemporal language network during story listening—suggesting predictive coding over linguistic statistics plays a genuine role in human comprehension."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: Melodic Intonation Therapy \ud83c\udfb6",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "How does Melodic Intonation Therapy (MIT) successfully restore speech production in severe Broca's aphasia patients?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "It recruits intact right-hemisphere melodic, rhythmic, and prosodic pathways (and the right arcuate fasciculus) to bypass damaged left frontal speech circuits",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "It regrows destroyed neurons in the left hemisphere within 24 hours",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "It permanently paralyzes the vocal cords to reduce stuttering",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It replaces English with sign language",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "MIT uses song, melody, and left-hand rhythm to tap into right-hemisphere frontotemporal circuits, functionally rewiring speech output.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Constraint-Induced Language Therapy (CILT) \ud83d\udeab\ud83e\udd32",
-      "content": "## Overcoming Learned Non-Use: Pulverm\u00fcller et al. (2001)\n\nFollowing stroke, patients naturally rely on compensatory non-verbal strategies: pointing, gesturing, or having family members speak for them. This causes **learned non-use** of residual language pathways.\n\nModeled after motor constraint therapy, **Constraint-Induced Language Therapy (CILT)** forces neural reorganization:\n* Patients participate in intensive daily communication games behind physical barrier screens.\n* **Crucial Rule**: Gestures, pointing, drawing, and writing are strictly forbidden! The patient is constrained to communicate **only through spoken verbal language**.\n* Randomized controlled trials show that 30-40 hours of intensive CILT produces dramatic, lasting improvements in functional verbal communication, even in patients who suffered strokes years prior."
+      "title": "The Symbol Grounding & Communicative Intent Gap",
+      "content": "Yet crucial differences remain between LLMs and human minds:\n1. Data efficiency: Human toddlers master grammar from roughly 10–30 million words of child-directed speech embedded in rich physical and social interaction, whereas LLMs train on trillions of words.\n2. Sensorimotor grounding: Without multimodal grounding or action in the world, pure text models lack lived perceptual/embodied experience (Harnad's symbol grounding problem).\n3. Functional dissociation: Recall that humans separate linguistic fluency from nonlinguistic reasoning (language network vs. multiple-demand network)—fluent prose does not guarantee sound causal or mathematical reasoning."
     },
     {
-      "id": "s_l4_6",
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: CILT \ud83d\udde3\ufe0f",
-      "content": "",
+      "title": "Quick Check: Language vs. Thought in AI",
+      "content": "Connect Fedorenko's neural dissociation to evaluating LLMs.",
       "quizData": {
-        "id": "q_l4_3",
+        "id": "q_ch8_l4_1",
         "type": "multiple_choice",
-        "question": "What is the core therapeutic principle of Constraint-Induced Language Therapy (CILT)?",
+        "question": "Cognitive neuroscientists (such as Mahowald, Fedorenko, and colleagues) distinguish 'formal linguistic competence' from 'functional linguistic competence' in LLMs. What does this distinction highlight?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Forbidding compensatory non-verbal gestures and forcing intensive verbal speech communication to overcome learned non-use",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Sedating the patient to allow brain rest",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Restricting reading to comic books only",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Allowing patients to communicate only through computerized text messages",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "LLMs excel at formal grammar and fluent phrasing, but struggle more with real-world reasoning, grounding, and truth-tracking", "isCorrect": true },
+          { "id": "b", "text": "LLMs cannot generate grammatically valid English sentences", "isCorrect": false },
+          { "id": "c", "text": "Human toddlers require trillions of written web pages to learn verbs", "isCorrect": false },
+          { "id": "d", "text": "Formal grammar and logical truth are identical capacities", "isCorrect": false }
         ],
-        "explanation": "CILT forces patients to practice spoken verbal communication by constraining non-verbal compensation, driving active neuroplastic recovery.",
+        "explanation": "Distinguishing formal competence (knowing linguistic rules and patterns) from functional competence (using language to reason about the world, track truth, and act socially) clarifies both why LLMs sound so human and where they still fall short.",
         "xpReward": 10
       }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Revisiting the Core Question of the Course",
+      "content": "Across this course, you traced language from speech waves and phonemes to words, syntax, pragmatics, bilingual control, and neural networks. Again and again, one theme emerged: language and thought are deeply intertwined partners—not identical twins. Human thought runs on rich nonlinguistic representations, while language gives those thoughts precision, social reach, and cumulative power."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Don't Confuse Fluency with Understanding",
+      "content": "Just as human Broca's patients can think clearly without fluent grammar, an AI system can produce fluent grammar without human-like understanding or lived intent. Evaluating both form and grounding is essential for cognitive science and AI alike."
     }
   ]
 }

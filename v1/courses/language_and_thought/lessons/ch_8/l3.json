@@ -1,134 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_8",
-  "title": "Reading Pathology: Dual-Route Models & Dyslexia Subtypes",
-  "description": "Analyze Coltheart's Dual-Route Cascaded reading model, establishing double dissociations between phonological dyslexia, surface dyslexia, and deep dyslexia.",
-  "xpReward": 25,
-  "estimatedMinutes": 8,
-  "section": "Reading Impairments",
+  "title": "Evolution of Language & Animal Communication",
+  "description": "Compare Hockett's design features, animal signaling, ape language studies, and biological adaptations.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Evolutionary Origins",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Dual-Route Cascaded (DRC) Model of Reading \ud83d\udee3\ufe0f\ud83d\udcd6",
-      "content": "# How the Brain Reads Words\n\nReading is not an evolutionary instinct; it is an invented cultural technology mapped onto spoken language networks. In 1993 and 2001, **Max Coltheart and colleagues** established the **Dual-Route Cascaded (DRC) Model of Reading**:\n\nWhen you see a written word, visual signals travel through two distinct, parallel cognitive highways:\n\n### 1. The Sublexical (Non-Lexical / Phonological) Route:\n* **Mechanism**: Converts letters (graphemes) to sounds (phonemes) using explicit **Grapheme-to-Phoneme Correspondence (GPC) rules**.\n* **Essential For**: Reading completely unfamiliar words and novel non-words (e.g., *'slint'*, *'fribble'*, *'chur'*).\n* **Cannot Read**: Irregular exception words (it would misread *'pint'* as rhyming with *'mint'*, or *'yacht'* as *'yatched'*).\n\n### 2. The Lexical (Direct / Orthographic) Route:\n* **Mechanism**: The visual word form acts as a holistic key looking up a stored entry in the **Orthographic Input Lexicon** -> retrieving meaning in the Semantic System -> activating the Phonological Output Lexicon.\n* **Essential For**: Reading irregular exception words (*'colonel'*, *'yacht'*, *'island'*, *'choir'*).\n* **Cannot Read**: Novel non-words that do not exist in the dictionary."
+      "title": "Hockett's Design Features of Language",
+      "content": "Linguist Charles Hockett listed key properties separating human language from typical animal calls, including:\n- Arbitrariness: no physical resemblance between a word's sound and its meaning.\n- Displacement: talking about things distant in space, past, future, or purely imaginary.\n- Productivity (openness): combining finite units into infinitely many novel messages.\n- Duality of patterning: combining meaningless phonemes into meaningful morphemes and words."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: The Two Reading Routes \ud83d\udee4\ufe0f",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "Which route in Coltheart's Dual-Route Cascaded model is strictly required to read novel non-words like 'flirb' aloud?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The sublexical (non-lexical) phonological route applying grapheme-to-phoneme correspondence rules",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The direct lexical orthographic route",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The episodic memory hippocampus route",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The vestibular balance route",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because 'flirb' does not exist in any mental dictionary, it cannot be recognized by the lexical route; it must be assembled sound-by-sound via the sublexical GPC route.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Classic Double Dissociation: Phonological vs. Surface Dyslexia \u2696\ufe0f",
-      "content": "## Dissociating the Routes in Pathology\n\nLesions to the reading network reveal an elegant **double dissociation** proving the physical existence of both routes:\n\n### 1. Phonological Dyslexia (Damaged Sublexical Route):\n* **The Symptom**: Patient reads familiar regular words (*'table'*) and familiar irregular words (*'yacht'*) with 95%+ accuracy!\n* **The Catastrophe**: Completely unable to read novel non-words (*'wug'*, *'slint'*, *'gop'*). When shown *'slint'*, they may read it as the real word *'silent'* or guess helplessly.\n\n### 2. Surface Dyslexia (Damaged Lexical Route):\n* **The Symptom**: Patient reads regular words (*'hand'*, *'jump'*) and novel non-words (*'slint'*) flawlessly by sounding them out phonetically!\n* **The Catastrophe**: Makes rampant **regularization errors** on irregular exception words! They read *'pint'* as rhyming with *'hint'*, *'broad'* as *'brode'*, and *'sew'* as *'soo'*.\n\n| Dyslexia Subtype | Damaged Route | Novel Non-Words ('slint') | Regular Words ('cat') | Irregular Words ('yacht') |\n| :--- | :--- | :--- | :--- | :--- |\n| **Phonological** | Sublexical (GPC) | **Impaired** | Intact | Intact |\n| **Surface** | Lexical (Direct) | Intact | Intact | **Impaired (Regularization)** |"
+      "title": "Vervet Monkeys, Bees & Songbirds",
+      "content": "Animal communication is remarkably sophisticated in specific domains: vervet monkeys emit distinct alarm calls for leopards, eagles, and snakes, prompting troopmates to climb trees, look up, or scan the grass. Honeybees perform a waggle dance that encodes distance and direction to nectar (a rare form of spatial displacement!). Songbirds exhibit vocal learning with critical periods and FOXP2-regulated neural circuits analogous to human speech."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Surface Dyslexia \ud83d\udcd6",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "A patient following a left temporal lobe stroke pronounces 'yacht' as 'yatched', 'colonel' as 'col-o-nel', but reads novel non-words like 'blonk' effortlessly. What condition do they have?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Surface dyslexia, caused by disruption of the direct lexical orthographic route",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Phonological dyslexia, caused by disruption of grapheme-to-phoneme rules",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Global aphasia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Pure word deafness",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Surface dyslexia forces the patient to rely exclusively on sounding out words via the sublexical route, producing regularization errors on irregular exception words.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Deep Dyslexia & Semantic Paralexias \ud83d\udc31\ud83d\udc36",
-      "content": "## Deep Dyslexia: Semantic Reading Errors\n\nThe most dramatic reading disorder is **Deep Dyslexia**:\n* Patients completely fail to read non-words.\n* When reading aloud, they produce **semantic paralexias**: reading a printed word as an entirely different word sharing semantic features!\n  * Sees the word: `'CAT'` -> Reads aloud: *'Dog'*\n  * Sees the word: `'DAUGHTER'` -> Reads aloud: *'Sister'*\n  * Sees the word: `'PRAY'` -> Reads aloud: *'Church'*\n\nDeep dyslexia occurs when both the sublexical phonological route and the direct lexical route are damaged, forcing reading through a damaged, fuzzy semantic associative network (often relying on the right hemisphere)."
+      "title": "Ape Language Studies: Kanzi & Beyond",
+      "content": "Early attempts to teach chimpanzees spoken words failed because apes lack human vocal-tract control. Later projects taught Washoe (ASL signs) and Kanzi (a bonobo using a visual lexigram board). Kanzi learned hundreds of symbols, understood novel spoken English requests ('Put the soap in the refrigerator'), and used symbols intentionally—yet rarely combined more than two or three symbols and showed little recursive syntax."
     },
     {
-      "id": "s_l3_6",
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Semantic Paralexias \ud83d\udc15",
-      "content": "",
+      "title": "Quick Check: What Sets Human Language Apart?",
+      "content": "Compare ape lexigram use with human language.",
       "quizData": {
-        "id": "q_l3_3",
+        "id": "q_ch8_l3_1",
         "type": "multiple_choice",
-        "question": "When a brain-damaged patient is presented with the written word 'APPLE' and reads it aloud as 'ORANGE', what clinical symptom are they exhibiting?",
+        "question": "Which combination of features most clearly distinguishes human language from wild vervet monkey alarm calls and Kanzi's lexigram combinations?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "A semantic paralexia characteristic of deep dyslexia",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A regularization error of surface dyslexia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Acoustic coarticulation bleed",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Childhood apraxia of speech",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Open-ended hierarchical syntax (productivity) combined with broad displacement across time and counterfactuals", "isCorrect": true },
+          { "id": "b", "text": "The ability to make loud sounds when startled by predators", "isCorrect": false },
+          { "id": "c", "text": "Using visual gestures rather than vocal sounds", "isCorrect": false },
+          { "id": "d", "text": "Communicating only about immediate food desires", "isCorrect": false }
         ],
-        "explanation": "Semantic paralexias (substituting a semantically related concept for the target word) are the hallmark diagnostic feature of deep dyslexia.",
+        "explanation": "While animals show referential calls, vocal learning, and limited displacement (bees), no known nonhuman system combines open-ended hierarchical syntax with arbitrary displacement across any topic.",
         "xpReward": 10
       }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Genetics, Vocal Anatomy & Social Cognition",
+      "content": "Human language did not evolve from a single 'language gene.' Mutations in the FOXP2 gene (studied in the KE family) cause severe orofacial dyspraxia and grammatical impairment, pointing to a conserved role in fine motor sequencing. Coupled with a descended larynx, enhanced vocal learning, and uniquely cooperative shared intentionality (Michael Tomasello), biology and culture co-evolved to make language possible."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Avoid 'All-or-Nothing' Evolutionary Myths",
+      "content": "Language evolution is not a magic leap from zero to Shakespeare; comparative research shows shared building blocks (vocal learning in birds/cetaceans, intentional gesture in great apes, conceptual categories in mammals) assembled uniquely in Homo sapiens."
     }
   ]
 }

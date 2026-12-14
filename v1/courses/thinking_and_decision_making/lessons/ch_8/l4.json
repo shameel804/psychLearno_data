@@ -1,99 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_8",
-  "title": "The Architecture of Expertise: Chunking & Deliberate Practice",
-  "description": "Analyze Chase & Simon's chess perception studies, cognitive chunking schemas, K. Anders Ericsson's deliberate practice, and metacognitive monitoring.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Expertise Mastery",
+  "title": "Premortems, Red Teams & Personal Decision Playbook",
+  "description": "Build a repeatable high-stakes decision workflow from base rates to post-decision review.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Applied Playbook",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Master's Eye: Chase & Simon's Chess Studies (1973) ♟️",
-      "content": "# What Makes an Expert?\n\nDoes a chess Grandmaster or master radiologist possess a superhuman brain with photographic memory and infinite working memory capacity? In 1973, cognitive scientists **William Chase and Herbert Simon** conducted a landmark experiment to find out:\n\n* **The Task**: Chess Grandmasters, Class-A players, and absolute beginners viewed a chessboard for **just 5 seconds**, and then attempted to reconstruct the positions of all pieces on an empty board.\n* **Condition 1 (Real Game Positions)**:\n  * **Grandmasters**: Reconstructed the board with near-perfect **95% accuracy** (recalling ~16 pieces after one glance).\n  * **Novices**: Recalled only **4 to 5 pieces**.\n* **Condition 2 (Randomly Scrambled Positions)**:\n  * When pieces were placed randomly on the board in ways that could never occur in a legal game, the Grandmasters' advantage **COMPLETELY VANISHED**!\n  * Grandmasters performed no better than novices, remembering only 3 to 4 pieces!\n\n### The Discovery: Cognitive Chunking\nGrandmasters do not possess superior general memory. Instead, through decades of play, they have stored an estimated **50,000+ domain-specific visual 'chunks'** (meaningful constellations of interacting pieces) in long-term memory. When they glance at a board, they do not see 16 individual pieces; they see 3 or 4 meaningful chunks, fitting comfortably within working memory's $7 \\pm 2$ chunk capacity!"
+      "title": "Premortems & Red Teaming",
+      "content": "Gary Klein's **premortem** gathers the team *before* launch and says: *'Imagine a crystal ball shows this plan failed horribly in a year. Take 5 minutes silently to write why it failed.'* That simple framing flips social pressure—rewarding people for spotting flaws early. High-stakes teams also use **red teams** (dedicated devil's advocates) to stress-test plans."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: Chase & Simon's Findings 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "What critical empirical finding proved that chess Grandmasters rely on domain-specific cognitive chunking rather than superior general visual memory?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Grandmasters could remember random strings of numbers better than words",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "When pieces were arranged randomly on the board, Grandmaster recall dropped to the exact same low level as novices",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Grandmasters had faster physical reflexes when moving pieces",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Novices could reconstruct real games after consuming caffeine",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because random boards lacked meaningful strategic patterns, Grandmasters could not match them to stored long-term memory chunks, exposing that their superiority is domain-specific.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Engineering Mastery: K. Anders Ericsson's Deliberate Practice 🎯",
-      "content": "# The Science of Deliberate Practice\n\nFlorida State University psychologist **K. Anders Ericsson** spent three decades studying world-class violinists, surgeons, athletes, and memory champions. He proved that expertise is not an innate genetic gift, nor is it the result of mindless repetition (the popular myth of the '10,000-Hour Rule').\n\n* **Mindless Repetition (Arrested Development)**: Driving a car for 20 years does not make you a Formula 1 driver; once an activity becomes automatic, cognitive growth plateaus.\n* **Deliberate Practice**: Highly structured activity explicitly designed to improve performance by targeting specific weaknesses.\n\n### The Four Core Pillars of Deliberate Practice:\n1. **Well-Defined Specific Goals**: Targeting a precise technical sub-skill (e.g., executing a backhand slice under spin pressure, not 'playing tennis').\n2. **Operating at the Edge of Competence**: Practicing in the *Zone of Proximal Development*—just beyond your current capabilities where errors occur frequently.\n3. **Immediate Informative Feedback**: Having a coach, recording, or measurement system that flags errors the exact millisecond they happen.\n4. **Mental Representations & Metacognitive Monitoring**: Actively constructing complex internal mental models to evaluate and self-correct your own performance in real time."
+      "title": "Outcome Bias vs. Good Process",
+      "content": "Beware **outcome bias** (Baron & Hershey): judging a decision solely by how lucky or unlucky it turned out afterward. A reckless drunk drive home that arrives safely was still a terrible decision; a well-researched medical choice with an unlucky 5% side effect was still a sound decision! Judge **decision quality by process**, not luck alone."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Check: Deliberate Practice vs Experience 🎻",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "According to K. Anders Ericsson, why does 10 years of routine professional job experience rarely lead to elite expert performance?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Brain plasticity permanently ceases after age 25",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Routine work fosters automated habits that halt cognitive development; deliberate practice requires continuous effortful training targeted at the edge of competence with immediate corrective feedback",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Deliberate practice can only be performed by individuals with perfect genetic pitch",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Working memory expands automatically with each passing year",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Ericsson showed that routine practice leads to automaticity and arrested development; elite mastery requires ongoing deliberate practice at the boundaries of skill with rigorous corrective feedback.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Mastery Protocol: Deep Problem Representation 🧩",
-      "content": "## How Experts Approach Problems\n\nCognitive studies by Michelene Chi reveal that when novices and physics professors are given complex problems:\n* **Novices** immediately jump into writing equations based on surface features (e.g., *'This problem has an inclined plane, so use formula 4'*).\n* **Experts** spend significantly **more time initially representing the problem**, categorizing it by underlying deep physical laws (e.g., *Conservation of Energy*).\n* Slow down at the beginning to map the deep structural principles before writing code or calculating numbers!"
+      "title": "Your 5-Step Decision Playbook",
+      "content": "1. **Frame broadly & widen options** (escape narrow 'whether or not' traps).\n2. **Anchor on outside-view base rates**.\n3. **Score independent criteria silently** before gut verdicts.\n4. **Run a premortem / consider the opposite**.\n5. **Log assumptions & set precommitted kill-criteria** against sunk costs."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Distinguish outcome bias from sound decision hygiene.",
+      "quizData": {
+        "id": "l4_q1",
+        "type": "multiple_choice",
+        "question": "A surgeon follows every evidence-based guideline for a surgery with a 95% success rate, yet the patient suffers a rare 5% complication. A reviewer blames the surgeon solely because the outcome was bad. Which bias is the reviewer showing?",
+        "options": [
+          { "id": "opt1", "text": "Outcome bias", "isCorrect": true },
+          { "id": "opt2", "text": "Sunk cost fallacy", "isCorrect": false },
+          { "id": "opt3", "text": "Choice overload", "isCorrect": false },
+          { "id": "opt4", "text": "Gambler's fallacy", "isCorrect": false }
+        ],
+        "explanation": "Outcome bias evaluates decision quality retrospectively by lucky/unlucky outcomes rather than the information and process available at decision time.",
+        "xpReward": 10
+      }
     }
   ]
 }

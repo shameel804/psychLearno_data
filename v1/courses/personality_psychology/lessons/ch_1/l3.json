@@ -1,99 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_1",
-  "title": "Nomothetic vs. Idiographic Approaches & Allport's Trait Hierarchy",
-  "description": "Contrast universal trait dimensions with individual uniqueness, and master Allport's distinction among cardinal, central, and secondary traits.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Structural Theories",
+  "title": "LOTS Data Sources & Self-Other Asymmetry",
+  "description": "Evaluate Life, Observer, Test, and Self-report data using Simine Vazire's SOKA model.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Data & Measurement",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Dual Lenses: Nomothetic vs. Idiographic \ud83d\udd2d",
-      "content": "# How Should We Study Humans?\n\nPersonality psychology balances two competing philosophical imperatives:\n1. Finding universal rules that apply to all humans.\n2. Honoring the profound, irreproducible uniqueness of a single person.\n\n### The Two Paradigms:\n* **Nomothetic Approach** (from Greek *nomos*, meaning 'law'):\n  - Focuses on identifying universal laws and standardized dimensions across large populations.\n  - Every person is scored on the same shared dimensions (e.g., everyone has a score from 1 to 100 on Extraversion).\n  - Best for large-scale research, statistical prediction, and psychometrics.\n* **Idiographic Approach** (from Greek *idios*, meaning 'own' or 'private'):\n  - Focuses on the unique, in-depth configuration of traits within a single individual.\n  - Recognizes that a trait might have an idiosyncratic meaning in one person's life that has no equivalent in another's.\n  - Best for clinical case formulations, biographies, and deep therapy."
+      "title": "Funder's LOTS Data Sources",
+      "content": "How do scientists peek inside personality? David Funder organized four complementary data types—LOTS:\n- L-data (Life outcomes): archival records—GPA, speeding tickets, job tenure, social-media footprints, bedroom tidiness.\n- O-data (Observer/informant reports): ratings from friends, spouses, or coworkers.\n- T-data (Test data): standardized lab tasks, reaction times, physiological sensors, or EAR (Electronically Activated Recorder) audio snippets.\n- S-data (Self-reports): questionnaires and interviews."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Nomothetic vs. Idiographic \ud83c\udfaf",
-      "content": "",
-      "quizData": {
-        "id": "q_ch1_l3_1",
-        "type": "multiple_choice",
-        "question": "Which approach is being used when a psychologist administers a standardized 100-item questionnaire to compare trait percentiles across 10,000 university students?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The Idiographic Approach",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "The Nomothetic Approach",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The Projective Dream Analysis Approach",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The Psychosexual Regression Approach",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Comparing individuals against shared, standardized population dimensions is the hallmark of the nomothetic approach.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Gordon Allport's Trait Hierarchy \ud83c\udfdb\ufe0f",
-      "content": "## Allport's Structural Trait Levels\n\nGordon Allport, widely regarded as the father of modern trait psychology, proposed that an individual's traits are organized hierarchically based on how deeply they permeate behavior:\n\n### The Three Trait Tiers:\n1. **Cardinal Traits**:\n   - Traits so pervasive, dominant, and all-consuming that almost every action in the person's life can be traced back to them.\n   - Extremely rare; historically named after people who personified them (e.g., *Machiavellian*, *Sadistic*, *Quixotic*, *Christ-like*).\n2. **Central Traits**:\n   - The 5 to 10 core building blocks that reliably characterize an individual across many situations.\n   - These are the prominent traits you would mention in a heartfelt letter of recommendation (e.g., honest, diligent, witty, anxious).\n3. **Secondary Traits**:\n   - Peripheral, situational dispositions, personal preferences, or specific quirks.\n   - Only emerge under narrow conditions (e.g., 'He is calm except when boarding an airplane,' or 'She only eats green apples')."
+      "title": "Strengths & Blind Spots of Each Source",
+      "content": "Every data source has trade-offs! S-data gives direct access to private thoughts and feelings, yet suffers from self-deception and social desirability ('faking good'). O-data captures observable habits without self-flattery, yet observers miss hidden internal anxiety. T-data is objective, yet artificial lab tasks can miss real-world context. Combining multiple LOTS sources—triangulation—yields the truest picture."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Allport's Trait Tiers \ud83c\udfc6",
-      "content": "",
-      "quizData": {
-        "id": "q_ch1_l3_2",
-        "type": "multiple_choice",
-        "question": "If an individual is so overwhelmingly driven by the pursuit of absolute political power that every personal relationship and daily choice is subordinated to it, what kind of trait is this?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "A Secondary Trait",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "A Cardinal Trait",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "A Nomothetic Norm",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "An Operant Reflex",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "A cardinal trait is an exceptional, all-pervasive master disposition that completely dominates and organizes an individual's entire life.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Clinical Pearl: Central Traits \ud83d\udc8e",
-      "content": "### The 5-to-10 Rule\nWhen assessing a client or colleague, resist listing 40 separate adjectives. If you focus on their **5 to 7 central traits**, you will capture roughly 80% of their predictable behavioral tendencies across social, romantic, and professional environments."
+      "title": "Vazire's SOKA Model (Self-Other Knowledge Asymmetry)",
+      "content": "Simine Vazire asked: Who knows you better—you or your close friends? Her SOKA model proved IT DEPENDS ON THE TRAIT!\n- Low-observability / internal traits (Neuroticism, private worry, self-esteem): YOU know yourself better than friends do.\n- High-evaluative / observable traits (intelligence, arrogance, likability, leadership): CLOSE FRIENDS often predict your real-world behavior BETTER than you do because ego defenses cloud self-ratings!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Vazire's SOKA Model",
+      "content": "Predict when self-reports beat informant reports and vice versa.",
+      "quizData": {
+        "id": "q_pp_ch1_l3_1",
+        "type": "multiple_choice",
+        "question": "According to Simine Vazire's Self-Other Knowledge Asymmetry (SOKA) model, for which trait do close friends' ratings often beat self-ratings in accuracy?",
+        "options": [
+          { "id": "a", "text": "Highly evaluative, observable traits like arrogance, intelligence, or creativity—where ego bias distorts self-reports", "isCorrect": true },
+          { "id": "b", "text": "Hidden internal anxiety and private worry (Neuroticism)", "isCorrect": false },
+          { "id": "c", "text": "Private unspoken dreams", "isCorrect": false },
+          { "id": "d", "text": "Friends are never accurate about any trait", "isCorrect": false }
+        ],
+        "explanation": "SOKA shows self-reports excel for private inner states (Neuroticism), while observers excel for ego-sensitive observable traits.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Zero-Acquaintance 'Thin Slices'",
+      "content": "Nalini Ambady and Samuel Gosling showed that even strangers glancing at a 30-second video clip or a messy/organized dorm room ('behavioral residue' L-data) judge Extraversion and Conscientiousness above chance!"
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Never Rely on S-Data Alone for High-Stakes Decisions",
+      "content": "In hiring or clinical forensics, combining S-data with O-data, L-data, or structured T-data prevents impression management from skewing results."
     }
   ]
 }

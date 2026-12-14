@@ -1,134 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_5",
-  "title": "Cross-Linguistic Perception: Color, Space & Time",
-  "description": "Evaluate empirical cross-linguistic experiments on Russian blues, Guugu Yimithirr absolute spatial coordinates, and temporal orientations across cultures.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Perceptual Relativity",
+  "title": "Grice's Cooperative Principle & Implicature",
+  "description": "Explore the four conversational maxims, maxim flouting, and how listeners infer unstated speaker meaning.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Conversational Logic",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Color Cognition & Universal Hierarchies \ud83c\udfa8",
-      "content": "# The Battleground of Color\n\nColor perception is a continuous electromagnetic spectrum of light wavelengths (400-700 nm). Yet languages slice this continuum into distinct basic color terms.\n\nIn 1969, anthropologists **Brent Berlin and Paul Kay** studied 98 languages and discovered a universal evolutionary hierarchy for basic color terms:\n1. If a language has only **2 terms**: they are Black/Dark and White/Bright (e.g., Dani of New Guinea).\n2. If it has **3 terms**: Red is added.\n3. If it has **4 or 5 terms**: Green and Yellow are added.\n4. If it has **6 terms**: Blue is added.\n5. If it has **7 terms**: Brown is added.\n\nBerlin & Kay proved that color categorization is not completely arbitrary\u2014it is anchored in universal human retinal physiology (cone photoreceptors and opponent-process channels)."
+      "title": "The Cooperative Principle",
+      "content": "How do listeners bridge the gap between what a sentence literally says and what a speaker actually means? Philosopher H. P. Grice proposed that conversation is governed by the Cooperative Principle: speakers and listeners tacitly assume each contribution fits the accepted purpose and direction of the talk exchange. Even when people disagree, they cooperate communicatively so that their intentions can be recognized."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Quick Check: Berlin & Kay's Hierarchy \ud83c\udf08",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "According to Berlin and Kay's (1969) universal color hierarchy, what color term is universally added immediately after Black and White?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Red",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Blue",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Purple",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Pink",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Across all human languages, if a language contains three basic color terms, the third term is universally Red.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Russian Blues Experiment: Winawer et al. (2007) \ud83d\udfe6",
-      "content": "## Empirical Proof of Linguistic Relativity\n\nWhile English has a single basic term for 'blue', Russian has two mandatory, non-overlapping color terms:\n* **Goluboy** (light blue)\n* **Siniy** (dark blue)\n\nIn 2007, **Jonathan Winawer and colleagues** presented Russian and English speakers with color-discrimination tasks:\n* Participants saw a target color square and had to match it to one of two test squares as fast as possible.\n* **The Finding**: Russian speakers were significantly faster at discriminating colors when the two options crossed their linguistic boundary (one *goluboy*, one *siniy*) than when they were within the same category (both *siniy*), even when physical wavelength differences were identical!\n* **The Smoking Gun**: When participants performed a simultaneous **verbal interference task** (rehearsing 8-digit numbers in working memory), this Russian advantage vanished! When performing a spatial interference task (remembering a geometric pattern), the advantage remained.\n\nThis proved that online linguistic representations in the left hemisphere actively assist real-time visual color discrimination."
+      "title": "Grice's Four Maxims",
+      "content": "Grice broke cooperation down into four maxims:\n1. Quantity: Make your contribution as informative as required—neither too little nor too much.\n2. Quality: Do not say what you believe to be false or lack adequate evidence for.\n3. Relation (Relevance): Be relevant to the current topic.\n4. Manner: Be clear—avoid obscurity, ambiguity, unnecessary wordiness, and disorder."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Russian Blues \ud83e\uddea",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "What happened to Russian speakers' discrimination advantage for light vs. dark blue when they were forced to perform a simultaneous verbal interference task?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The advantage completely vanished, proving that online language access directly facilitates the perceptual discrimination",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The advantage doubled in speed",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "They became permanently colorblind to blue",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Their performance was unaffected because language has no role in perception",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Verbal interference tied up linguistic working memory, eliminating the categorical perception advantage and proving language actively modulates the visual decision.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Space & Time: Guugu Yimithirr & Beyond \ud83e\udded\u23f3",
-      "content": "## Egocentric vs. Absolute Spatial Coordinates\n\nIn English, space is **relative (egocentric)**: 'The cup is to my left; move three steps forward'. If you turn around 180 degrees, the cup is now to your right.\n\nHowever, linguist **Stephen Levinson** studied the **Guugu Yimithirr** Aboriginal community in Queensland, Australia:\n* Guugu Yimithirr does not possess words for 'left', 'right', 'front', or 'behind'!\n* They describe all spatial relations using **absolute cardinal directions**: 'There is an ant on your southwest leg', or 'Move the cup a little to the north-northwest'.\n* If a Guugu Yimithirr speaker turns around 180 degrees, the cup remains strictly north. As a consequence, Guugu Yimithirr speakers possess an uncanny, flawless internal compass, maintaining constant spatial orientation at all times!\n\n### Temporal Orientations Across Cultures:\n* **English**: Time moves left-to-right (matching reading direction).\n* **Hebrew/Arabic**: Time moves right-to-left.\n* **Mandarin**: Time is often conceived vertically (*sh\u00e0ng* = up/past; *xi\u00e0* = down/future).\n* **Aymara (Andes)**: The past is **in front** of you (you can 'see' what has already happened), while the future is **behind** you (unseen and unknown)!"
+      "title": "Flouting vs. Violating a Maxim",
+      "content": "Quietly violating a maxim (such as lying to deceive under Quality) is meant to go unnoticed. Flouting a maxim, by contrast, is blatantly and conspicuously breaking a maxim on the surface so the listener realizes the speaker must mean something extra! For example, writing in a reference letter for a philosophy job only that 'the candidate has neat handwriting and is always punctual' blatantly flouts Quantity, implicating that the candidate lacks philosophical talent."
     },
     {
-      "id": "s_l2_6",
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Guugu Yimithirr Space \ud83e\udded",
-      "content": "",
+      "title": "Quick Check: Identifying Maxim Flouting",
+      "content": "Determine which Gricean maxim generates the implicature.",
       "quizData": {
-        "id": "q_l2_3",
+        "id": "q_ch5_l2_1",
         "type": "multiple_choice",
-        "question": "How do speakers of Guugu Yimithirr describe spatial locations in everyday life?",
+        "question": "Sam asks, 'Did you like the movie?' Pat replies, 'The popcorn was fresh.' Assuming Pat is still being cooperative, which maxim is Pat most clearly flouting to imply the movie was bad?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Using absolute cardinal directions (North, South, East, West) rather than egocentric terms like left and right",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "By calculating distances in light-years",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Exclusively using the position of the North Star at night",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They have no way to describe where objects are located",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Relation (Relevance)", "isCorrect": true },
+          { "id": "b", "text": "Quality (Truthfulness)", "isCorrect": false },
+          { "id": "c", "text": "Manner (Orderliness)", "isCorrect": false },
+          { "id": "d", "text": "Scalar presupposition", "isCorrect": false }
         ],
-        "explanation": "Guugu Yimithirr relies exclusively on absolute cardinal coordinates, which trains speakers to maintain continuous cognitive awareness of geographic direction.",
+        "explanation": "Pat's comment about popcorn does not directly answer the question about the movie, blatantly flouting Relation (and Quantity) to avoid saying something harsh while implying the movie had little to praise.",
         "xpReward": 10
       }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Scalar Implicatures",
+      "content": "Many implicatures arise automatically from ordered scales of strength, such as <some, many, all> or <warm, hot, boiling>. If a speaker says 'Some of the students passed the exam,' the sentence is logically compatible with all of them passing. Yet by the Maxim of Quantity, a cooperative speaker who knew all students passed would have used the stronger word 'all'. Therefore, 'some' conversationally implicates 'not all'—a classic scalar implicature."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Implicatures Are Cancelable",
+      "content": "Unlike logical entailments, conversational implicatures can be explicitly canceled without contradiction. You can say, 'Some of the students passed—in fact, all of them did!' without being illogical, whereas 'All of the students passed, though none did' is a contradiction. Developmental studies find that young children often accept logical 'some' when 'all' is true before mastering adult-like scalar implicatures."
     }
   ]
 }

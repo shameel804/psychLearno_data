@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_2",
   "chapterId": "ch_2",
-  "title": "Chapter 2 Mastery Quiz: Social Loafing & Deindividuation",
-  "description": "Demonstrate mastery of the Ringelmann effect, Ingham's pseudo-groups, Latané's loafing experiments, deindividuation theory, the SIDE model, and online disinhibition.",
+  "title": "Chapter 2 Mastery Quiz",
+  "description": "Test your knowledge of social facilitation, social loafing, Steiner's task types, brainstorming, transactive memory, and psychological safety.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch2_q1",
+      "id": "q_gb_ch2_1",
       "type": "multiple_choice",
-      "question": "In Maximilien Ringelmann's 1913 rope-pulling study, what happened to individual pulling force as group size increased?",
+      "question": "According to Robert Zajonc's Drive Theory of social facilitation, when does the presence of an audience IMPROVE performance?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Individual pulling force decreased steadily as more people joined the rope",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Individual pulling force increased exponentially",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Individual pulling force remained completely unchanged",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pullers ceased pulling entirely in groups larger than two",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "On simple or well-learned tasks where the correct response is already the dominant response", "isCorrect": true },
+        { "id": "b", "text": "On brand-new, highly complex tasks where errors are dominant", "isCorrect": false },
+        { "id": "c", "text": "Only when the audience is asleep", "isCorrect": false },
+        { "id": "d", "text": "Never—audiences always hurt performance", "isCorrect": false }
       ],
-      "explanation": "Ringelmann documented an inverse relationship between group size and individual mechanical force exertion.",
+      "explanation": "Audience-induced arousal energizes the dominant response, helping mastered habits and hurting unmastered complex skills.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q2",
+      "id": "q_gb_ch2_2",
       "type": "multiple_choice",
-      "question": "What two distinct explanations account for the Ringelmann effect?",
+      "question": "What did Nickolas Cottrell's blindfolded-audience experiment demonstrate about social facilitation?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Coordination loss (physical mistiming) and motivation loss (reduced psychological effort)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Nutritional deficiencies and atmospheric air pressure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cognitive dissonance and semantic memory decay",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Auditory fatigue and optical illusions",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Evaluation apprehension (knowing others can judge your performance) drives much of the human social facilitation effect", "isCorrect": true },
+        { "id": "b", "text": "Blindfolded observers double arousal", "isCorrect": false },
+        { "id": "c", "text": "Humans never care about being evaluated", "isCorrect": false },
+        { "id": "d", "text": "Cockroaches experience evaluation apprehension", "isCorrect": false }
       ],
-      "explanation": "The drop in collective output is driven by both physical coordination friction and psychological motivation decline.",
+      "explanation": "When observers were blindfolded and could not judge performance, facilitation dropped noticeably.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch2_3",
+      "type": "multiple_choice",
+      "question": "How does Robert Baron's Distraction-Conflict Theory explain audience effects?",
+      "options": [
+        { "id": "a", "text": "Dividing attention between the task and the audience creates attentional conflict/arousal, narrowing focus on simple tasks but overloading complex ones", "isCorrect": true },
+        { "id": "b", "text": "Audiences make people fall asleep", "isCorrect": false },
+        { "id": "c", "text": "Audiences eliminate all cognitive load", "isCorrect": false },
+        { "id": "d", "text": "Distraction only occurs in dark rooms", "isCorrect": false }
+      ],
+      "explanation": "Attentional conflict raises drive and strains working memory on complex tasks.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch2_4",
+      "type": "true_false",
+      "question": "A novice learning a complex new surgical knot should practice alone until it becomes automatic before demonstrating it in front of evaluative peers.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Practicing alone prevents audience-induced arousal from reinforcing error-prone dominant responses.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q3",
+      "id": "q_gb_ch2_5",
       "type": "multiple_choice",
-      "question": "How did Alan Ingham and colleagues (1974) prove that motivation loss independently causes social loafing?",
+      "question": "What is 'social loafing'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They blindfolded participants and used confederate 'pseudo-groups' where only the participant pulled the rope",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They gave participants amphetamines to enhance pulling drive",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They replaced the rope with a digital joystick",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They tested wild chimpanzees pulling sleds",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Exerting less individual effort when working collectively on a pooled task than when working alone", "isCorrect": true },
+        { "id": "b", "text": "Working twice as hard when others watch", "isCorrect": false },
+        { "id": "c", "text": "Baking bread with friends", "isCorrect": false },
+        { "id": "d", "text": "Forgetting group norms after leaving a team", "isCorrect": false }
       ],
-      "explanation": "Ingham eliminated coordination loss by having blindfolded subjects pull alone while falsely believing others pulled behind them.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q4",
-      "type": "multiple_choice",
-      "question": "Who coined the term 'Social Loafing' in their 1979 study of clapping and cheering?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Bibb Latané, Kipling Williams, and Stephen Harkins",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Kurt Lewin and Muzafer Sherif",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Carl Jung and Alfred Adler",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Stanley Milgram and Philip Zimbardo",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Latané, Williams, and Harkins formally defined and documented social loafing in 1979.",
+      "explanation": "Social loafing reflects reduced motivation when individual contributions are unidentifiable in a group pool.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q5",
+      "id": "q_gb_ch2_6",
       "type": "multiple_choice",
-      "question": "According to Stephen Harkins (1987), what is the key variable that eliminates social loafing?",
+      "question": "According to Karau and Williams's Collective Effort Model, when does social loafing DECREASE or disappear?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Individual identifiability (the ability to track and evaluate an individual's specific output)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Maximizing the number of people in the room",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Playing loud classical music in the background",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Paying workers only in non-monetary compliments",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "When individual outputs are identifiable, the task is meaningful, and members value the group outcome", "isCorrect": true },
+        { "id": "b", "text": "When group size expands from 4 to 40 on a boring pooled chore", "isCorrect": false },
+        { "id": "c", "text": "When nobody can tell who did what", "isCorrect": false },
+        { "id": "d", "text": "When every member has identical redundant skills and low interest", "isCorrect": false }
       ],
-      "explanation": "Harkins established that when individual efforts can be identified and evaluated, social loafing drops to zero.",
+      "explanation": "Identifiability, personal meaning, and unique indispensability restore individual motivation.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q6",
+      "id": "q_gb_ch2_7",
       "type": "multiple_choice",
-      "question": "What is the Free-Rider Effect as defined by Norbert Kerr (1983)?",
+      "question": "What is 'social compensation'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Withholding effort when one perceives their individual contribution to be non-essential or dispensable to group success",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Riding on a public bus without buying a transit ticket",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Working twice as hard as teammates to earn extra pay",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Experiencing motion sickness during team sports",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Exerting EXTRA effort on a valued collective task to make up for expected low performance by teammates", "isCorrect": true },
+        { "id": "b", "text": "Paying teammates with gift cards", "isCorrect": false },
+        { "id": "c", "text": "Refusing to contribute until teammates apologize", "isCorrect": false },
+        { "id": "d", "text": "Letting the weakest member fail on purpose", "isCorrect": false }
       ],
-      "explanation": "Free-riding occurs when group members recognize that collective success is achievable without their personal expenditure of effort.",
+      "explanation": "When the outcome matters deeply, conscientious members often step up to cover weaker peers.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q7",
+      "id": "q_gb_ch2_8",
       "type": "multiple_choice",
-      "question": "What is the Sucker Effect (Kerr, 1983)?",
+      "question": "In Ivan Steiner's model, Actual Group Productivity equals:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Productive members reducing their effort to avoid being taken advantage of by free-riding peers",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Being tricked by false advertising claims",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Uncontrollable laughing caused by crowd contagion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Overestimating one's personal stamina during a race",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Potential Productivity minus Process Loss", "isCorrect": true },
+        { "id": "b", "text": "Potential Productivity times Group Size", "isCorrect": false },
+        { "id": "c", "text": "Social Loafing plus Arousal", "isCorrect": false },
+        { "id": "d", "text": "Individual IQ divided by Cohesion", "isCorrect": false }
       ],
-      "explanation": "The sucker effect is an active reduction in effort driven by the desire to avoid being exploited by slackers.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q8",
-      "type": "multiple_choice",
-      "question": "What is Social Compensation (Karau & Williams, 1993)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Increasing personal effort in a group to compensate for the expected poor performance or inability of other members",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Financial payouts awarded to injured workers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Apologizing publicly for making a mistake in a speech",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Conforming blindly to majority opinion",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Social compensation occurs when dedicated members work harder than normal to ensure collective success when teammates are unable or unwilling to contribute.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q9",
-      "type": "multiple_choice",
-      "question": "What did P. Christopher Earley (1989) discover when comparing American and Chinese managers in group vs. individual task conditions?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "American managers loafed in groups, whereas Chinese managers worked harder in groups than when working alone",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Chinese managers showed twice as much loafing as American managers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Both cultural groups loafed at exactly 50% rates",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Neither cultural group exhibited any performance variation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Earley demonstrated that collectivistic cultural socialization buffers against social loafing, encouraging group-oriented effort.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q10",
-      "type": "multiple_choice",
-      "question": "According to Karau and Williams' (1993) meta-analysis, how do gender differences relate to social loafing?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Women generally exhibit significantly less social loafing than men due to higher relational and communal orientations",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Men never loaf under any experimental condition",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Women loaf four times more than men on all cognitive tasks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Gender has zero statistical relationship with social loafing",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Meta-analyses demonstrate that women display less social loafing than men, largely attributed to higher relational interdependence.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q11",
-      "type": "multiple_choice",
-      "question": "Who authored the 1895 classic book 'The Crowd: A Study of the Popular Mind' analyzing mob behavior and mental contagion?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Gustave Le Bon",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Max Weber",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Émile Durkheim",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Henri Tajfel",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Gustave Le Bon wrote the foundational work depicting crowds as irrational entities governed by contagion and hypnotic suggestion.",
+      "explanation": "Coordination bottlenecks and motivational loafing create process loss that reduces actual output below theoretical potential.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q12",
+      "id": "q_gb_ch2_9",
       "type": "multiple_choice",
-      "question": "Which psychologists coined the formal term 'Deindividuation' in 1952?",
+      "question": "In Steiner's task taxonomy, a relay race or tug-of-war where total performance depends on the SUM of everyone's contributions is:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Leon Festinger, Albert Pepitone, and Theodore Newcomb",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Solomon Asch and Stanley Milgram",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "John Watson and Rosalie Rayner",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Edward Thorndike and Clark Hull",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "An additive task", "isCorrect": true },
+        { "id": "b", "text": "A disjunctive task", "isCorrect": false },
+        { "id": "c", "text": "A conjunctive task", "isCorrect": false },
+        { "id": "d", "text": "An autokinetic task", "isCorrect": false }
       ],
-      "explanation": "Festinger, Pepitone, and Newcomb introduced 'deindividuation' to describe a psychological state of reduced self-restraint in groups.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q13",
-      "type": "multiple_choice",
-      "question": "In Philip Zimbardo's (1969) input-output model, which environmental factors trigger the internal state of deindividuation?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Anonymity, diffusion of responsibility, and high physiological arousal/sensory overload",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bright spotlights and isolated quiet rooms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Personalized name badges and public eye contact",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "High monetary rewards and written contracts",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Zimbardo specified that anonymity, shared responsibility, and arousal inputs dismantle self-regulation.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q14",
-      "type": "multiple_choice",
-      "question": "What happened in Edward Diener and colleagues' (1976) classic Halloween field study when trick-or-treaters arrived at a home with candy and coins?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Children who were both anonymous and in groups stole significantly more candy and coins than identifiable, solo children",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Children refused to take any candy unless paid in cash",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Identifiable children took more candy than anonymous children",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Costume type had zero effect on candy taking",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Diener found that the combination of anonymity (unasked name) and group presence resulted in the highest transgression rates.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q15",
-      "type": "multiple_choice",
-      "question": "In the 1971 Stanford Prison Experiment, what visual apparatus did guards wear to eliminate eye contact and enhance deindividuation?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Reflective silver mirrored sunglasses",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Black silk masquerade masks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Welding helmets",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Oversized plastic goggles",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mirrored sunglasses prevented prisoners from seeing the guards' eyes, concealing emotional cues and enhancing power asymmetry.",
+      "explanation": "Additive tasks sum individual contributions across members.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q16",
+      "id": "q_gb_ch2_10",
       "type": "multiple_choice",
-      "question": "Why was the Stanford Prison Experiment terminated after only six days instead of the scheduled two weeks?",
+      "question": "A trivia team wins if ANY single member knows the capital of Bhutan and convinces the team. What Steiner task type is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Severe escalation of guard cruelty and emotional breakdowns among prisoners observed by Christina Maslach",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The research university ran out of grant funding",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "All participants escaped through the ventilation shafts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Guards and prisoners unanimously voted to end the study",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Disjunctive task", "isCorrect": true },
+        { "id": "b", "text": "Conjunctive task", "isCorrect": false },
+        { "id": "c", "text": "Additive task", "isCorrect": false },
+        { "id": "d", "text": "Coercive task", "isCorrect": false }
       ],
-      "explanation": "Zimbardo terminated the experiment early due to dangerous psychological abuse and severe prisoner distress.",
+      "explanation": "Disjunctive tasks depend on the group's strongest/most accurate member—provided the group recognizes and adopts their answer!",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch2_11",
+      "type": "multiple_choice",
+      "question": "What did Diehl and Stroebe's experiments reveal when comparing live spoken brainstorming groups against equal-sized nominal groups (working alone then pooling)?",
+      "options": [
+        { "id": "a", "text": "Nominal groups generated significantly more ideas and higher-quality ideas than live talking groups", "isCorrect": true },
+        { "id": "b", "text": "Live talking groups produced 3× more ideas", "isCorrect": false },
+        { "id": "c", "text": "Both produced identical numbers of ideas", "isCorrect": false },
+        { "id": "d", "text": "Nominal groups suffered severe production blocking", "isCorrect": false }
+      ],
+      "explanation": "Live spoken brainstorming suffers from turn-taking bottlenecks (production blocking), evaluation fear, and loafing.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch2_12",
+      "type": "multiple_choice",
+      "question": "What is 'production blocking' in spoken group brainstorming?",
+      "options": [
+        { "id": "a", "text": "Having to wait silently while someone else talks, causing you to forget ideas or stop generating new ones", "isCorrect": true },
+        { "id": "b", "text": "Locking the conference room door", "isCorrect": false },
+        { "id": "c", "text": "Writing ideas down silently on index cards", "isCorrect": false },
+        { "id": "d", "text": "Having too many creative ideas at once", "isCorrect": false }
+      ],
+      "explanation": "Because only one person speaks at a time, parallel ideation is blocked in spoken meetings.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q17",
-      "type": "multiple_choice",
-      "question": "What did Robert Johnson and Leslie Downing (1979) discover when participants wore nurse uniforms in an electric shock paradigm?",
+      "id": "q_gb_ch2_13",
+      "type": "true_false",
+      "question": "Silent brainwriting or electronic brainstorming followed by group discussion captures the best of both worlds—avoiding production blocking while enabling collaborative building.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They delivered significantly lower shocks, especially when anonymous, proving deindividuation facilitates pro-social roles",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They delivered maximum shocks because medical training breeds cruelty",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Their shock levels were identical to participants wearing KKK robes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They immediately disconnected the electrical wiring",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Johnson & Downing proved that deindividuation conforms to the social role cued by the uniform, showing that anonymity can amplify kindness.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q18",
-      "type": "multiple_choice",
-      "question": "What does the acronym SIDE stand for in modern social psychology (Reicher, Spears, & Postmes)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Social Identity Model of Deindividuation Effects",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Systemic Investigation of Deviant Escalations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Standardized Index of Defensive Egoism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Social Inhibition During Evaluation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "SIDE stands for Social Identity Model of Deindividuation Effects.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q19",
-      "type": "multiple_choice",
-      "question": "According to the SIDE model, why does anonymity in an online forum make users adhere more strongly to group norms?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Lack of personal cues shifts attention to shared social identity, making collective in-group norms dominant",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Computer monitors emit electromagnetic waves that stimulate conformity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Anonymous users lose all cognitive faculties",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Users are terrified of network administrators",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The SIDE model shows that reducing personal identity cues makes group-level social identity and its specific norms much more salient.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q20",
-      "type": "multiple_choice",
-      "question": "In John Suler's (2004) framework, what is the difference between benign disinhibition and toxic disinhibition?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Benign disinhibition involves expressing authentic emotions, vulnerability, and prosocial support; toxic disinhibition involves cyberbullying, cruelty, and hatred",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Benign disinhibition is strictly legal; toxic disinhibition is punishable by life imprisonment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Benign disinhibition occurs only on mobile phones; toxic disinhibition occurs on laptops",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no difference between them in Suler's theory",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Suler showed that online disinhibition has two faces: open self-disclosure/kindness (benign) and vitriolic abuse/aggression (toxic).",
+      "explanation": "True. Hybrid nominal-then-interactive workflows consistently outperform pure spoken brainstorming.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q21",
+      "id": "q_gb_ch2_14",
       "type": "multiple_choice",
-      "question": "Which of Suler's online disinhibition dimensions describes the illusion that online interactions are purely an internal mental fantasy occurring inside one's own head?",
+      "question": "Why do people in live spoken brainstorming groups often BELIEVE their group was more productive than working alone, even when data shows the opposite?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Solipsistic Introjection",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Evaluation Apprehension",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Coordination Friction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Task Cohesion",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The illusion of group productivity—lively conversation and hearing others' ideas feels energizing and masks ideas lost to blocking", "isCorrect": true },
+        { "id": "b", "text": "Because live groups actually generate twice as many ideas", "isCorrect": false },
+        { "id": "c", "text": "Because working alone causes amnesia", "isCorrect": false },
+        { "id": "d", "text": "Because managers pay extra for live meetings", "isCorrect": false }
       ],
-      "explanation": "Solipsistic introjection occurs when users read written text and mentally integrate the author as an internal voice or fantasy construct.",
+      "explanation": "Social enjoyment and shared credit create a compelling illusion of productivity.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q22",
+      "id": "q_gb_ch2_15",
       "type": "multiple_choice",
-      "question": "What is the primary psychological reason that asynchronicity fuels toxic online communication?",
+      "question": "What is a Transactive Memory System (Daniel Wegner)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Delayed communication allows users to post harmful remarks and immediately disconnect without witnessing or enduring the target's immediate emotional reaction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Asynchronous networks cause hardware latency in the mouse",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Users forget what language they are typing in",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Asynchronicity forces all participants to use formal legal vocabulary",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "A shared group system for dividing cognitive expertise and knowing 'who knows what' within the team", "isCorrect": true },
+        { "id": "b", "text": "A software backup drive for meeting minutes", "isCorrect": false },
+        { "id": "c", "text": "Forgetting teammates' names after a project ends", "isCorrect": false },
+        { "id": "d", "text": "Every team member memorizing identical trivia", "isCorrect": false }
       ],
-      "explanation": "Asynchronicity allows users to 'fire and forget' offensive statements, escaping real-time emotional feedback that normally regulates empathy.",
+      "explanation": "Transactive memory lets teams store far more specialized knowledge collectively than any single person holds alone.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch2_16",
+      "type": "multiple_choice",
+      "question": "Why did Amy Edmondson find that higher-performing hospital nursing units actually reported MORE medication errors initially?",
+      "options": [
+        { "id": "a", "text": "High psychological safety made nurses comfortable reporting and learning from errors instead of hiding them", "isCorrect": true },
+        { "id": "b", "text": "High-performing units were far more careless", "isCorrect": false },
+        { "id": "c", "text": "Low-performing units never made any mistakes", "isCorrect": false },
+        { "id": "d", "text": "Psychological safety causes medication mix-ups", "isCorrect": false }
+      ],
+      "explanation": "Psychological safety fosters candor, error reporting, and rapid organizational learning.",
       "xpReward": 10,
       "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch2_17",
+      "type": "true_false",
+      "question": "Psychological safety means avoiding all tough feedback or accountability so nobody ever feels uncomfortable.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False. Psychological safety enables candid, respectful disagreement and accountability without fear of personal humiliation.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch2_18",
+      "type": "multiple_choice",
+      "question": "In Google's Project Aristotle study of 180+ teams, which two norms best predicted high team effectiveness?",
+      "options": [
+        { "id": "a", "text": "Psychological safety and roughly equal conversational turn-taking", "isCorrect": true },
+        { "id": "b", "text": "Having all team members share identical hobbies and lunch orders", "isCorrect": false },
+        { "id": "c", "text": "Letting the highest-paid member talk 90% of the time", "isCorrect": false },
+        { "id": "d", "text": "Eliminating all disagreement in meetings", "isCorrect": false }
+      ],
+      "explanation": "Psychological safety and balanced participation mattered far more than individual résumé prestige alone.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch2_19",
+      "type": "multiple_choice",
+      "question": "According to J. Richard Hackman, why do huge teams (e.g., 15–20 people) often underperform smaller teams (4–6 people)?",
+      "options": [
+        { "id": "a", "text": "Coordination links grow exponentially with size, multiplying scheduling friction and social loafing", "isCorrect": true },
+        { "id": "b", "text": "Four people cannot form a transactive memory system", "isCorrect": false },
+        { "id": "c", "text": "Large teams never have enough ideas", "isCorrect": false },
+        { "id": "d", "text": "Small teams always suffer from groupthink", "isCorrect": false }
+      ],
+      "explanation": "Keeping teams lean (around 4–6 members) maximizes accountability, cohesion, and coordination efficiency.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch2_20",
+      "type": "multiple_choice",
+      "question": "If an instructor wants to prevent social loafing in a 4-person student group project, which grading tweak helps MOST?",
+      "options": [
+        { "id": "a", "text": "Make each member's specific section identifiable alongside peer-effort evaluations", "isCorrect": true },
+        { "id": "b", "text": "Merge all 4 students into a 20-person mega-group with one anonymous grade", "isCorrect": false },
+        { "id": "c", "text": "Hide all individual responsibilities", "isCorrect": false },
+        { "id": "d", "text": "Assign a boring, redundant copy-paste chore", "isCorrect": false }
+      ],
+      "explanation": "Identifiability and clear role ownership directly counter diffusion of effort.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

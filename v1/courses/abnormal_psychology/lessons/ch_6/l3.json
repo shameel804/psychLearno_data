@@ -1,140 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_6",
-  "title": "Cluster C: The Anxious & Fearful Disorders",
-  "description": "Contrast Avoidant, Dependent, and Obsessive-Compulsive Personality Disorders, and sharply demarcate OCD from OCPD.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Cluster C Anxious",
+  "title": "Antisocial, Narcissistic & Histrionic Patterns",
+  "description": "Distinguish ASPD from psychopathy, examine narcissistic fragility, and spot gender bias in Cluster B.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Cluster B Spectrum",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Avoidant Personality Disorder (AvPD): The Wall of Shame 🧱",
-      "content": "# The Agony of Inferiority\n\n**Avoidant Personality Disorder** is a pervasive pattern of social inhibition, feelings of inadequacy, and hypersensitivity to negative evaluation.\n\n### Core DSM-5-TR Criteria:\n* Avoids occupational activities that involve significant interpersonal contact because of fears of criticism, disapproval, or rejection.\n* Unwilling to get involved with people unless certain of being liked.\n* Shows restraint within intimate relationships because of the fear of being shamed or ridiculed.\n* Preoccupied with being criticized or rejected in social situations; inhibited in new interpersonal situations.\n* Views self as **socially inept, personally unappealing, or inferior to others**; unusually reluctant to take personal risks or engage in new activities.\n\n*Diagnostic Continuum*: AvPD shares massive overlap with Generalized Social Anxiety Disorder (SAD). Many researchers view AvPD as a more severe, pervasive, characterological variant on a shared dimensional spectrum of social anxiety."
+      "title": "Antisocial Personality Disorder (ASPD) vs. Psychopathy",
+      "content": "Cluster B (dramatic/erratic) also includes ASPD: a pervasive pattern of disregarding and violating others' rights (deceit, impulsivity, aggression, irresponsibility, lack of remorse) since age 15, requiring Conduct Disorder evidence before age 15 and age >=18. Robert Hare noted ASPD emphasizes observable criminal/rule-breaking acts, whereas 'psychopathy' (PCL-R) emphasizes callous lack of empathy, shallow charm, and fearless boldness—not every person with ASPD is psychopathic!"
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Avoidant Personality Disorder 🛡️",
-      "content": "",
-      "quizData": {
-        "id": "q_ch6_l3_1",
-        "type": "multiple_choice",
-        "question": "What is the primary cognitive schema that maintains avoidance in Avoidant Personality Disorder?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Deep conviction that one is fundamentally defective, unappealing, and destined to be rejected if truly seen",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Belief that one is a divine spiritual emperor sent to save the solar system",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Complete indifference to the presence or opinions of human beings",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Intense craving to commit corporate fraud",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "AvPD is anchored in profound self-deficiency beliefs and the agonizing conviction that exposure will bring intolerable humiliation.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Dependent Personality Disorder (DPD): The Clinging Self ⚓",
-      "content": "## The Surrender of Autonomy\n\n**Dependent Personality Disorder** is a pervasive and excessive need to be taken care of that leads to submissive and clinging behavior and fears of separation.\n\n### Clinical Features:\n* Has difficulty making everyday decisions (e.g., what shirt to wear) without an excessive amount of advice and reassurance from others.\n* Needs others to assume responsibility for most major areas of his or her life (finances, housing, career).\n* Has difficulty expressing disagreement with others because of fear of loss of support or approval.\n* Has difficulty initiating projects or doing things on his or her own (due to lack of self-confidence in judgment, not lack of motivation or energy).\n* Goes to excessive lengths to obtain nurturance and support from others, to the point of volunteering for unpleasant tasks.\n* Feels uncomfortable or helpless when alone because of exaggerated fears of being unable to care for himself or herself.\n* Urgently seeks another relationship as a source of care and support when a close relationship ends."
+      "title": "Narcissistic & Histrionic Personality Disorders",
+      "content": "- Narcissistic PD: pervasive grandiosity (or fragile vulnerable defensiveness), intense need for admiration, entitlement, and impaired empathy—often masking brittle self-worth.\n- Histrionic PD: pervasive excessive emotionality and attention-seeking (dramatic speech, theatricality). Critics note Histrionic PD has historically been over-applied to expressive women while identical traits in men get overlooked or labeled differently."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Dependent Personality Disorder 🤝",
-      "content": "",
-      "quizData": {
-        "id": "q_ch6_l3_2",
-        "type": "multiple_choice",
-        "question": "Why does an individual with Dependent Personality Disorder avoid expressing disagreement with their spouse or supervisor?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Intense dread of losing support, care, or approval from the caregiver figure",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A severe organic speech vocal cord paralysis",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Because they secretly despise all other humans",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Because they possess superior knowledge and choose to remain silent",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Submissive compliance in DPD is driven by the catastrophic fear that asserting oneself will provoke abandonment.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "text",
-      "title": "OCPD vs. OCD: The Crucial Demarcation ⚖️",
-      "content": "# Demarcating OCPD from OCD\n\nFew diagnostic confusions are more pervasive than mixing up **Obsessive-Compulsive Disorder (OCD)** with **Obsessive-Compulsive Personality Disorder (OCPD)**:\n\n### Obsessive-Compulsive Personality Disorder (OCPD):\nA pervasive preoccupation with **orderliness, perfectionism, and mental and interpersonal control**, at the expense of flexibility, openness, and efficiency.\n* Preoccupied with details, rules, lists, order, organization, or schedules to the extent that the major point of the activity is lost.\n* Perfectionism interferes with task completion (*'I cannot submit this report because it is not 100% flawless'*).\n* Excessively devoted to work and productivity to the exclusion of leisure activities and friendships.\n* Overconscientious, scrupulous, and inflexible about matters of morality, ethics, or values.\n* Unable to discard worn-out or worthless objects even when they have no sentimental value.\n* Reluctant to delegate tasks unless others submit to exactly his or her way of doing things.\n\n| Clinical Metric | Obsessive-Compulsive Disorder (OCD) | Obsessive-Compulsive Personality Disorder (OCPD) |\n| :--- | :--- | :--- |\n| **Diagnostic Category** | Anxiety / Obsessive-Compulsive Related Disorder | Cluster C Personality Disorder |\n| **Core Features** | Intrusive, unwanted **Obsessions** and ritualistic **Compulsions** | Pervasive, rigid style of **Perfectionism, Control, and Orderliness** |\n| **Insight Profile** | **Ego-Dystonic**: Patient hates the rituals; recognizes they are irrational | **Ego-Syntonic**: Patient views their rigid standards as superior, moral, and correct |\n| **Clinical Conflict** | Severe distress from internal intrusive thoughts | Interpersonal friction caused by imposing rigid rules onto coworkers/spouses |"
-    },
-    {
-      "id": "s_l3_6",
-      "type": "quiz",
-      "title": "Quick Check: OCD vs. OCPD 🧼",
-      "content": "",
-      "quizData": {
-        "id": "q_ch6_l3_3",
-        "type": "multiple_choice",
-        "question": "A senior engineer insists that every junior employee format spreadsheets according to his rigid 42-step font rules, works 90 hours a week, and believes his perfectionism is the only moral way to operate. He has no intrusive contamination fears or checking rituals. What is the diagnosis?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Obsessive-Compulsive Personality Disorder (OCPD)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Ego-dystonic Obsessive-Compulsive Disorder (OCD)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Bipolar I Disorder with rapid cycling",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Schizophrenia, catatonic subtype",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Pervasive perfectionism, rigidity, control, and ego-syntonic moralizing without intrusive obsessions and compulsions defines OCPD.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_7",
+      "id": "s3",
       "type": "tip",
-      "title": "Pro Tip: Flexibility Over Perfection 🧭",
-      "content": "## Treating OCPD in Practice\n\n* In CBT for OCPD, the therapeutic target is **Psychological Flexibility**.\n* Clinicians assign behavioral experiments that violate the patient's rigid rules: e.g., intentionally submitting an internal memo with 1 deliberate minor typo, or leaving a desk drawer slightly disorganized for 24 hours, helping the patient discover that the world does not collapse."
+      "title": "Biological & Environmental Roots of ASPD",
+      "content": "Caspi and Moffitt's Dunedin study found an interaction in antisocial behavior: severe childhood maltreatment interacted with low-activity MAOA gene variants to elevate antisocial risk, while low resting heart rate and blunted amygdala fear conditioning appear in callous-unemotional youth—yet warm, consistent parenting buffers risk!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: ASPD Diagnostic Rule",
+      "content": "Recall the developmental prerequisite for diagnosing ASPD.",
+      "quizData": {
+        "id": "q_ab_ch6_l3_1",
+        "type": "multiple_choice",
+        "question": "To diagnose Antisocial Personality Disorder (ASPD) in DSM-5-TR, what developmental history MUST be present?",
+        "options": [
+          { "id": "a", "text": "The person must be at least 18 AND show evidence of Conduct Disorder before age 15", "isCorrect": true },
+          { "id": "b", "text": "The person must have had no behavioral issues until age 35", "isCorrect": false },
+          { "id": "c", "text": "The person must also have OCD", "isCorrect": false },
+          { "id": "d", "text": "Any 10-year-old can be diagnosed with ASPD", "isCorrect": false }
+        ],
+        "explanation": "ASPD reflects a long-standing developmental trajectory beginning with childhood/adolescent Conduct Disorder.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Can Youth with Callous-Unemotional Traits Improve?",
+      "content": "Yes! Paul Frick and Eva Kimonis showed reward-oriented, warm parent training (focusing on positive reinforcement rather than harsh punishment, which callous youth ignore) meaningfully improves behavior."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Don't Confuse 'Antisocial' with 'Introverted'",
+      "content": "Preferring quiet solitude is 'asocial' or introverted; 'antisocial' in psychology means violating others' rights and rules."
     }
   ]
 }

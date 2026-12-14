@@ -1,56 +1,46 @@
 {
   "id": "l2",
   "chapterId": "ch_6",
-  "title": "Biological Clocks: The Suprachiasmatic Nucleus & Circadian Rhythms",
-  "description": "Explore circadian master pacemaking: SCN molecular clocks, retinohypothalamic blue light cues, and pineal melatonin synthesis.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Circadian Biology",
+  "title": "Auditory & Vestibular Processing",
+  "description": "Explore cochlear hair cells, place vs. frequency coding, and balance organs.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Hearing & Balance",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Master Clock: Suprachiasmatic Nucleus (SCN) \u23f0",
-      "content": "# The Internal 24-Hour Conductor\n\nNearly every physiological process in our bodies\u2014body temperature, hormone release, blood pressure, alertness\u2014oscillates in a roughly **24-hour cycle** known as a **circadian rhythm** (Latin: *circa* = about, *dies* = a day).\n\n* **The Master Biological Pacemaker**: A tiny cluster of ~20,000 neurons located in the **Suprachiasmatic Nucleus (SCN)** of the anterior hypothalamus, perched directly above the optic chiasm.\n* **Autonomous Molecular Oscillators**: Even when isolated in a culture dish, individual SCN neurons maintain a self-sustaining autonomous firing rhythm driven by transcription-translation feedback loops of clock genes (**CLOCK, BMAL1, PER, CRY**) cycling over approximately 24.2 hours!"
+      "title": "From Sound Waves to Hair Cells",
+      "content": "Sound waves vibrate the eardrum and three middle-ear ossicles (malleus, incus, stapes), creating pressure waves in the fluid-filled **cochlea**. Bending of **hair cells** along the **basilar membrane** opens mechanically gated ion channels, triggering auditory nerve impulses."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
       "type": "text",
-      "title": "Zeitgebers & The Retinohypothalamic Tract \u2600\ufe0f",
-      "content": "## Entraining to Solar Time\n\nBecause the human endogenous clock runs slightly longer than 24 hours (~24.2 hrs), it must be reset (entrained) daily by environmental time cues called **Zeitgebers** ('time-givers'), the most powerful of which is sunlight.\n\n### The Blue Light Pathway:\n1. A specialized subset of retinal cells called **Intrinsically Photosensitive Retinal Ganglion Cells (ipRGCs)** express the photopigment **melanopsin**.\n2. ipRGCs do not process images; they detect diffuse ambient irradiance, responding maximally to **short-wavelength blue light (460-480 nm)**.\n3. ipRGC axons travel along the **Retinohypothalamic Tract (RHT)** directly to the SCN, releasing glutamate to synchronize the internal clock.\n4. **Pineal Gland & Melatonin**: The SCN projects multi-synaptic inhibitory signals to the pineal gland during daylight. When darkness falls, SCN inhibition ceases, allowing the pineal gland to synthesize and surge **Melatonin** into circulation, opening the 'sleep gate'!"
+      "title": "How the Brain Codes Pitch & Location",
+      "content": "- **Place Theory:** High frequencies peak near the stiff base of the basilar membrane; low frequencies travel toward the flexible apex.\n- **Frequency/Volley Coding:** Low-to-mid frequencies are also coded by synchronized nerve firing rates.\n- **Sound Localization:** Comparing interaural time and loudness differences across both ears."
     },
     {
-      "id": "s_l2_3",
+      "id": "s3",
+      "type": "tip",
+      "title": "The Vestibular System: Head Motion & Gravity",
+      "content": "Adjacent to the cochlea, the **semicircular canals** (detecting head rotation) and **otolith organs** (detecting linear acceleration and gravity) keep gaze steady and posture balanced."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check: Circadian Entrainment \ud83c\udf05",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test auditory and vestibular transduction.",
       "quizData": {
-        "id": "q_l2_1",
+        "id": "l2_q1",
         "type": "multiple_choice",
-        "question": "Which photopigment in retinal ganglion cells mediates circadian entrainment by detecting ambient blue light?",
+        "question": "Which inner-ear structures detect rotational head movements (such as nodding or turning your head) to maintain balance?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Melanopsin",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Rhodopsin",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Hemoglobin",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Myoglobin",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Semicircular canals", "isCorrect": true },
+          { "id": "opt2", "text": "Optic chiasm", "isCorrect": false },
+          { "id": "opt3", "text": "Fovea cones", "isCorrect": false },
+          { "id": "opt4", "text": "Basal ganglia", "isCorrect": false }
         ],
-        "explanation": "Melanopsin is expressed in intrinsically photosensitive retinal ganglion cells (ipRGCs) and responds directly to blue light to entrain the SCN master clock.",
+        "explanation": "Fluid inertia inside the three orthogonal semicircular canals bends hair cells during head rotation.",
         "xpReward": 10
       }
     }

@@ -1,670 +1,286 @@
 {
   "id": "quiz_ch_3",
   "chapterId": "ch_3",
-  "title": "Chapter 3 Mastery Quiz: Trauma & Dissociative Disorders",
-  "description": "Test your mastery of PTSD criterion clusters, neurocircuitry, C-PTSD DSO criteria, dissociative amnesia, and DID controversies.",
+  "title": "Chapter 3 Mastery Quiz",
+  "description": "Test your knowledge of phobias, social anxiety, panic disorder, GAD, inhibitory learning, OCD/ERP, and PTSD.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch3_q1",
+      "id": "q_ab_ch3_1",
       "type": "multiple_choice",
-      "question": "Under DSM-5-TR, which event fulfills Criterion A for Post-Traumatic Stress Disorder (PTSD)?",
+      "question": "In O. Hobart Mowrer's Two-Factor Theory, how are specific phobias acquired and maintained?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Directly experiencing or witnessing actual or threatened death, serious injury, or sexual violence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Failing a high-stakes university final examination",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Going through a difficult corporate divorce after 20 years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Losing 50 percent of retirement funds in a stock market crash",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Acquired via classical conditioning and maintained via negative reinforcement (anxiety drops when avoiding the trigger)", "isCorrect": true },
+        { "id": "b", "text": "Acquired via positive reinforcement and maintained by exposure", "isCorrect": false },
+        { "id": "c", "text": "Acquired genetically with zero learning involvement", "isCorrect": false },
+        { "id": "d", "text": "Maintained by confronting the trigger daily", "isCorrect": false }
       ],
-      "explanation": "Criterion A strictly defines trauma as exposure to actual or threatened death, severe injury, or sexual violation.",
+      "explanation": "Avoidance relieves immediate fear, preventing corrective safety learning.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q2",
+      "id": "q_ab_ch3_2",
       "type": "multiple_choice",
-      "question": "A patient exhibits intrusive flashbacks, avoidance, and hyperarousal 12 days after surviving an industrial explosion. What is the diagnosis?",
+      "question": "How does Panic Disorder differ from a single isolated panic attack?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Acute Stress Disorder (ASD)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Chronic Post-Traumatic Stress Disorder (PTSD)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Adjustment Disorder with depressed mood",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Dissociative Fugue",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Panic Disorder involves recurrent unexpected panic attacks PLUS persistent worry about future attacks or maladaptive avoidance", "isCorrect": true },
+        { "id": "b", "text": "Panic Disorder means having only one mild anxious thought in a lifetime", "isCorrect": false },
+        { "id": "c", "text": "Panic attacks never involve physical symptoms", "isCorrect": false },
+        { "id": "d", "text": "Panic Disorder only occurs during sleep", "isCorrect": false }
       ],
-      "explanation": "Symptoms occurring between 3 days and 1 month following trauma qualify as Acute Stress Disorder.",
+      "explanation": "Many healthy people experience one isolated panic attack; Panic Disorder centers on fear of fear itself.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q3",
+      "id": "q_ab_ch3_3",
       "type": "multiple_choice",
-      "question": "Which hippocampal impairment explains why traumatic memories in PTSD are experienced as present-moment flashbacks rather than past events?",
+      "question": "What does David Clark's cognitive model identify as the central trigger escalating a panic attack?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Failure of temporal-spatial contextualization and memory time-stamping",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete physical destruction of all glial cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Excessive hyper-myelination of auditory tracts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Over-production of growth hormone during waking hours",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Catastrophic misinterpretation of benign bodily sensations (e.g., interpreting dizziness or palpitations as imminent death or insanity)", "isCorrect": true },
+        { "id": "b", "text": "Thought-action fusion about harming someone", "isCorrect": false },
+        { "id": "c", "text": "Trauma flashbacks from combat", "isCorrect": false },
+        { "id": "d", "text": "Low cortical arousal", "isCorrect": false }
       ],
-      "explanation": "Hippocampal disruption prevents the memory from receiving a chronological time-stamp, leaving it as raw sensory fragments.",
+      "explanation": "Catastrophic thoughts trigger more sympathetic arousal, creating a rapid feedback loop.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q4",
+      "id": "q_ab_ch3_4",
       "type": "multiple_choice",
-      "question": "In the neurocircuitry of PTSD, what functional connectivity pattern is observed between the amygdala and the ventromedial prefrontal cortex (vmPFC)?",
+      "question": "Why are 'interoceptive exposures' (such as spinning in a chair or breathing through a narrow straw) effective in Panic Disorder CBT?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hyperactive amygdala (alarm overdrive) coupled with hypoactive vmPFC (impaired top-down inhibition)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hypoactive amygdala coupled with hyperactive prefrontal cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total surgical disconnection of both cerebral hemispheres",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Uniform suppression of all limbic structures",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "They safely reproduce feared physical sensations so the client learns dizziness and breathlessness are harmless", "isCorrect": true },
+        { "id": "b", "text": "They distract the client forever from bodily cues", "isCorrect": false },
+        { "id": "c", "text": "They act as a sedative medication", "isCorrect": false },
+        { "id": "d", "text": "They induce unconscious repression", "isCorrect": false }
       ],
-      "explanation": "In PTSD, the emotional amygdala is hyper-reactive, while the prefrontal cortical brake is underactive.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q5",
-      "type": "multiple_choice",
-      "question": "In Cognitive Processing Therapy (CPT), what is a 'stuck point'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A rigid, distorted cognitive belief regarding safety, trust, or self-blame that halts emotional recovery from trauma",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A physical surgical staple left in the body",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "An involuntary muscle spasm of the vocal cords",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A legal restraining order that prevents talking to family",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Stuck points are trauma-related cognitive distortions that perpetuate guilt, fear, and functional impairment.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q6",
-      "type": "multiple_choice",
-      "question": "Why does Critical Incident Stress Debriefing (CISD) administered within 48 hours of a disaster often worsen clinical trauma outcomes?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It forces premature trauma reliving and interrupts natural coping mechanisms in individuals who would have recovered naturally",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It causes bacterial brain infections in emergency shelters",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It permanently paralyzes the autonomic nervous system",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It requires patients to stay awake for 96 hours",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Forced debriefing immediately post-trauma can re-traumatize victims and impede natural resilience.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q7",
-      "type": "multiple_choice",
-      "question": "Which diagnostic manual officially introduced 'Complex PTSD' (C-PTSD) as a distinct clinical entity from classic PTSD?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "ICD-11 (World Health Organization)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "DSM-I (1952)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "DSM-III (1980)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Nuremberg Code",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "ICD-11 officially incorporated Complex PTSD, delineating core PTSD plus Disturbances in Self-Organization (DSO).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q8",
-      "type": "multiple_choice",
-      "question": "What three domains comprise the 'Disturbances in Self-Organization' (DSO) required for a diagnosis of Complex PTSD in ICD-11?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Affect dysregulation, persistent negative self-concept, and chronic interpersonal difficulties",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Auditory hallucinations, visual hallucinations, and olfactory delusions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Binge eating, purging, and excessive exercise",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Motor tics, echolalia, and waxy catalepsy",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "DSO includes severe affect dysregulation, deep-seated shame/worthlessness, and chronic relational impairment.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q9",
-      "type": "multiple_choice",
-      "question": "According to Stephen Porges' Polyvagal Theory, which autonomic system activates when fight or flight is impossible, producing a freeze/collapse state?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Dorsal vagal complex",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Ventral vagal social engagement system",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sympathetic chain ganglia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Somatic motor cranial nerves",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Dorsal vagal activation triggers profound immobilization, metabolic depression, and analgesia during inescapable trauma.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q10",
-      "type": "multiple_choice",
-      "question": "What is the mandatory temporal rule for Adjustment Disorder once the identifiable stressor and its consequences have terminated?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Symptoms must resolve within 6 months",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Symptoms must endure for at least 10 years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Symptoms must disappear within 60 seconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The condition must transition into bipolar mania",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Adjustment disorder is transient; symptoms must not persist for more than 6 months after the stressor ends.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q11",
-      "type": "multiple_choice",
-      "question": "Experiences of unreality or detachment with respect to one's surroundings (the world feels dreamlike, foggy, or artificial) is termed:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Derealization",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Depersonalization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Abreaction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Delusion of reference",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Derealization refers to feeling detached from one's surroundings, experiencing the environment as unreal or dreamlike.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q12",
-      "type": "multiple_choice",
-      "question": "What critical clinical feature distinguishes Depersonalization/Derealization Disorder from a psychotic condition?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Intact reality testing (the patient recognizes that their sensations are subjective distortions)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Presence of command auditory hallucinations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete loss of physical vision",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Failure of the cardiovascular system",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "In depersonalization/derealization disorder, the patient remains fully aware that their perceptual estrangement is subjective.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q13",
-      "type": "multiple_choice",
-      "question": "An individual who experiences sudden, purposeful travel away from home accompanied by amnesia for their identity presents with:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Dissociative Amnesia with Dissociative Fugue",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Schizoid Personality Disorder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Catatonic Stupor",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Transient Ischemic Attack",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Purposeful travel or bewildered wandering coupled with autobiographical memory loss defines Dissociative Fugue.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q14",
-      "type": "multiple_choice",
-      "question": "Which memory pattern distinguishes psychogenic dissociative amnesia from organic neurological concussion/dementia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Selective retrograde autobiographical amnesia with intact procedural and semantic memory",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete anterograde amnesia with loss of all motor skills",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Loss of ability to speak one's native language",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total destruction of all long-term factual knowledge",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Psychogenic amnesia selectively impacts personal autobiographical memory while preserving procedural motor skills and semantic facts.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q15",
-      "type": "multiple_choice",
-      "question": "What is the primary diagnostic criterion for Dissociative Identity Disorder (DID) under DSM-5-TR?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Disruption of identity characterized by two or more distinct personality states and recurrent autobiographical amnesia",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The presence of manic episodes lasting 3 continuous months",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Visual hallucinations occurring during alcohol withdrawal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Refusal to eat solid foods due to fear of vomiting",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "DID requires the presence of two or more distinct identity states coupled with recurrent gaps in everyday recall.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q16",
-      "type": "multiple_choice",
-      "question": "According to the Post-Traumatic Model of DID, why does structural dissociation of the personality develop in early childhood?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "As an adaptive survival defense to compartmentalize overwhelming chronic physical/sexual abuse before unified identity consolidates",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Due to an accidental fall that damages the occipital lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Because of poor nutrition during high school",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Through excessive exposure to computer video games",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The post-traumatic model posits that severe early trauma prompts the young child to compartmentalize intolerable memories into separate states.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q17",
-      "type": "multiple_choice",
-      "question": "What is the core argument of the Socio-Cognitive (Iatrogenic) model of Dissociative Identity Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "DID is primarily created through suggestive psychotherapy, leading questions, hypnosis, and media reinforcement",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "DID is caused by a chromosomal deletion on chromosome 22",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "DID represents demonic possession that requires spiritual exorcism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "DID occurs only in individuals with superior mathematics skills",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The socio-cognitive model argues that suggestible patients adopt alter personas that are elicited and reinforced by therapists and media.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q18",
-      "type": "multiple_choice",
-      "question": "In the ISSTD phase-oriented treatment protocol for DID, what must be accomplished in Phase 1 before trauma memory processing begins?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Establishing emotional safety, symptom stabilization, and internal communication between parts",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Forcing all alters to immediately merge during deep hypnosis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Administering high-dose typical antipsychotics until voices cease",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Hospitalizing the patient in solitary confinement",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Phase 1 stabilization is paramount; diving into trauma processing without distress tolerance skills precipitates crisis.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q19",
-      "type": "multiple_choice",
-      "question": "Why is the use of hypnosis for 'recovering repressed memories' heavily cautioned in clinical trauma science?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Hypnosis significantly increases suggestibility and false memory creation while falsely inflating subjective confidence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hypnosis emits dangerous gamma radiation to the brain",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Hypnosis causes permanent paralysis of the vocal cords",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Hypnosis is illegal under federal criminal law in all 50 states",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Research by Elizabeth Loftus shows hypnosis heightens suggestibility and creates fabricated pseudo-memories.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q20",
-      "type": "multiple_choice",
-      "question": "What bilateral sensory stimulation mechanism is utilized in Eye Movement Desensitization and Reprocessing (EMDR)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Taxing working memory capacity while holding the trauma image in mind to facilitate reconsolidation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hypnotizing the occipital nerve into permanent anesthesia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Eliminating all electrical activity in the cerebral cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Stimulating the cochlear auditory canal with ultrasonic tones",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Bilateral eye movements tax working memory, reducing the emotional vividness of traumatic memories during recall.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q21",
-      "type": "multiple_choice",
-      "question": "What physiological dynamic characterizes the HPA axis in chronic Post-Traumatic Stress Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Enhanced negative feedback sensitivity with low baseline resting cortisol levels and elevated CRF",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Total absence of all pituitary gland hormones",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Massive sustained hyper-cortisolemia 24 hours a day",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Complete shutdown of the adrenal medulla",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "PTSD uniquely exhibits hypersensitive glucocorticoid negative feedback, yielding blunted resting cortisol with elevated CRF.",
+      "explanation": "Experiencing rapid heartbeat or lightheadedness without catastrophe breaks fear of bodily sensations.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q22",
+      "id": "q_ab_ch3_5",
       "type": "multiple_choice",
-      "question": "What is 'Structural Dissociation of the Personality' in contemporary trauma theory (van der Hart)?",
+      "question": "What maintains Social Anxiety Disorder during conversations according to cognitive-behavioral models?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Division between an Apparently Normal Part (ANP) managing daily life and Emotional Parts (EP) holding trauma responses",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Surgical separation of the corpus callosum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete destruction of the left parietal cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A fracture of the temporal bone following head injury",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Self-focused attention ('I look ridiculous') paired with subtle safety behaviors (avoiding eye contact, rehearsing scripts) that block positive social feedback", "isCorrect": true },
+        { "id": "b", "text": "Complete indifference to what others think", "isCorrect": false },
+        { "id": "c", "text": "Manic grandiosity", "isCorrect": false },
+        { "id": "d", "text": "Flat affect and alogia", "isCorrect": false }
       ],
-      "explanation": "Structural dissociation conceptualizes trauma as a split between an ANP (avoiding trauma cues) and EPs (stuck in trauma responses).",
+      "explanation": "Dropping safety behaviors and shifting attention outward lets clients discover conversations go much better than feared.",
       "xpReward": 10,
       "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch3_6",
+      "type": "multiple_choice",
+      "question": "What is the minimum symptom duration required in DSM-5-TR to diagnose Generalized Anxiety Disorder (GAD)?",
+      "options": [
+        { "id": "a", "text": "At least 6 months of excessive, hard-to-control worry across multiple domains", "isCorrect": true },
+        { "id": "b", "text": "48 hours", "isCorrect": false },
+        { "id": "c", "text": "2 weeks", "isCorrect": false },
+        { "id": "d", "text": "10 years", "isCorrect": false }
+      ],
+      "explanation": "GAD is characterized by chronic pervasive worry (>=6 months) accompanied by physical tension/fatigue/sleep symptoms.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch3_7",
+      "type": "multiple_choice",
+      "question": "According to Thomas Borkovec, why do people with GAD keep worrying even though it feels unpleasant?",
+      "options": [
+        { "id": "a", "text": "Abstract verbal worry briefly dampens vivid emotional imagery and acute autonomic spikes, negatively reinforcing worry as a cognitive avoidance habit", "isCorrect": true },
+        { "id": "b", "text": "Worry magically prevents 100% of bad events", "isCorrect": false },
+        { "id": "c", "text": "GAD patients enjoy feeling muscle tension", "isCorrect": false },
+        { "id": "d", "text": "Worry erases working memory completely", "isCorrect": false }
+      ],
+      "explanation": "Worry keeps people stuck in 'what-if' planning without emotionally processing uncertainty.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch3_8",
+      "type": "multiple_choice",
+      "question": "In Michelle Craske's Inhibitory Learning Model of exposure, what happens neurocognitively during successful exposure?",
+      "options": [
+        { "id": "a", "text": "New competing safety memories ('trigger → safe outcome') are formed to inhibit old fear associations", "isCorrect": true },
+        { "id": "b", "text": "The amygdala is surgically removed", "isCorrect": false },
+        { "id": "c", "text": "Old fear memories are permanently deleted in 5 minutes", "isCorrect": false },
+        { "id": "d", "text": "Safety behaviors are strengthened", "isCorrect": false }
+      ],
+      "explanation": "Varying contexts and violating catastrophic expectations builds robust inhibitory safety retrieval.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch3_9",
+      "type": "multiple_choice",
+      "question": "In OCD, what distinguishes an 'obsession' from a 'compulsion'?",
+      "options": [
+        { "id": "a", "text": "Obsessions are intrusive, unwanted, anxiety-provoking thoughts/images; compulsions are repetitive behavioral or mental rituals performed to neutralize that anxiety", "isCorrect": true },
+        { "id": "b", "text": "Obsessions are enjoyable hobbies; compulsions are physical tics only", "isCorrect": false },
+        { "id": "c", "text": "Compulsions always involve visible handwashing and never mental counting", "isCorrect": false },
+        { "id": "d", "text": "They are identical terms", "isCorrect": false }
+      ],
+      "explanation": "Compulsions can be overt (checking locks) or covert mental acts (repeating 'safe' phrases silently).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch3_10",
+      "type": "multiple_choice",
+      "question": "What is 'thought-action fusion' in cognitive models of OCD?",
+      "options": [
+        { "id": "a", "text": "Believing that merely having an intrusive thought is morally equivalent to doing the act or increases the chance it will happen", "isCorrect": true },
+        { "id": "b", "text": "Combining two different compulsions", "isCorrect": false },
+        { "id": "c", "text": "Practicing Exposure and Response Prevention", "isCorrect": false },
+        { "id": "d", "text": "Normal daydreaming", "isCorrect": false }
+      ],
+      "explanation": "Inflated responsibility and thought-action fusion turn normal stray thoughts into terrifying emergencies.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch3_11",
+      "type": "multiple_choice",
+      "question": "Which brain network shows hyperactive error-monitoring loops in OCD neuroimaging studies?",
+      "options": [
+        { "id": "a", "text": "Cortico-Striato-Thalamo-Cortical (CSTC) circuitry (orbitofrontal cortex, anterior cingulate, caudate)", "isCorrect": true },
+        { "id": "b", "text": "Primary visual cortex V1 alone", "isCorrect": false },
+        { "id": "c", "text": "Cochlear auditory brainstem", "isCorrect": false },
+        { "id": "d", "text": "Spinal reflex arcs", "isCorrect": false }
+      ],
+      "explanation": "CSTC hyperactivity acts like a stuck 'something isn't right!' signal, which ERP helps recalibrate.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch3_12",
+      "type": "multiple_choice",
+      "question": "How does Exposure and Response Prevention (ERP) treat contamination OCD?",
+      "options": [
+        { "id": "a", "text": "Having the client touch a feared surface (exposure) AND refrain from washing or neutralizing (response prevention) until anxiety drops naturally", "isCorrect": true },
+        { "id": "b", "text": "Providing endless verbal reassurance that doorknobs are sterile", "isCorrect": false },
+        { "id": "c", "text": "Encouraging double-washing with bleach", "isCorrect": false },
+        { "id": "d", "text": "Analyzing childhood dreams for 5 years", "isCorrect": false }
+      ],
+      "explanation": "Blocking the ritual breaks negative reinforcement and teaches the nervous system the threat is false.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch3_13",
+      "type": "true_false",
+      "question": "Body Dysmorphic Disorder (preoccupation with perceived slight or nonexistent appearance flaws) and Hoarding Disorder are grouped in the DSM-5-TR Obsessive-Compulsive and Related Disorders chapter.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. They share repetitive preoccupations and compulsive behaviors (mirror checking, saving) alongside distinct features.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch3_14",
+      "type": "multiple_choice",
+      "question": "What distinguishes Acute Stress Disorder from Posttraumatic Stress Disorder (PTSD) in DSM-5-TR?",
+      "options": [
+        { "id": "a", "text": "Symptom duration: 3 days to 1 month for Acute Stress Disorder vs. persisting >1 month for PTSD", "isCorrect": true },
+        { "id": "b", "text": "Acute Stress Disorder never follows trauma", "isCorrect": false },
+        { "id": "c", "text": "PTSD lasts less than 24 hours", "isCorrect": false },
+        { "id": "d", "text": "They have completely unrelated symptoms", "isCorrect": false }
+      ],
+      "explanation": "Many trauma survivors experience acute symptoms in the first weeks that resolve naturally; persistence beyond 1 month defines PTSD.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch3_15",
+      "type": "multiple_choice",
+      "question": "Which four symptom clusters define PTSD in DSM-5-TR?",
+      "options": [
+        { "id": "a", "text": "Intrusion, avoidance, negative alterations in cognition/mood, and marked alterations in arousal/reactivity", "isCorrect": true },
+        { "id": "b", "text": "Mania, hallucinations, flat affect, and catatonia", "isCorrect": false },
+        { "id": "c", "text": "Obsessions, compulsions, hoarding, and tics", "isCorrect": false },
+        { "id": "d", "text": "Bingeing, purging, fasting, and fainting", "isCorrect": false }
+      ],
+      "explanation": "All four clusters must persist >1 month following Criterion A trauma exposure.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch3_16",
+      "type": "multiple_choice",
+      "question": "Which brain-circuitry pattern is commonly observed in PTSD neuroimaging?",
+      "options": [
+        { "id": "a", "text": "Hyperactive amygdala threat responding paired with reduced ventromedial prefrontal (vmPFC) inhibitory regulation and hippocampal context deficits", "isCorrect": true },
+        { "id": "b", "text": "Underactive amygdala with zero startle response", "isCorrect": false },
+        { "id": "c", "text": "Enlarged ventricles with flat affect", "isCorrect": false },
+        { "id": "d", "text": "Loss of primary visual cortex", "isCorrect": false }
+      ],
+      "explanation": "Weakened top-down vmPFC braking leaves the amygdala firing as if the past trauma is happening right now.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch3_17",
+      "type": "true_false",
+      "question": "Mandatory single-session Critical Incident Stress Debriefing (CISD) immediately after a disaster has been shown to reliably prevent PTSD.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False! Controlled trials showed CISD did not prevent PTSD and sometimes interfered with natural recovery—whereas Psychological First Aid + targeted PE/CPT for persistent symptoms work well.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch3_18",
+      "type": "multiple_choice",
+      "question": "How does Cognitive Processing Therapy (CPT, Patricia Resick) treat PTSD?",
+      "options": [
+        { "id": "a", "text": "By helping survivors identify and revise distorted trauma 'stuck points' (such as unfair self-blame or 'nobody can ever be trusted')", "isCorrect": true },
+        { "id": "b", "text": "By prescribing nightly benzodiazepines", "isCorrect": false },
+        { "id": "c", "text": "By forbidding any discussion of the trauma ever", "isCorrect": false },
+        { "id": "d", "text": "By using Rorschach inkblots", "isCorrect": false }
+      ],
+      "explanation": "CPT targets maladaptive post-trauma appraisals alongside Prolonged Exposure's memory-processing route.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch3_19",
+      "type": "multiple_choice",
+      "question": "Why are benzodiazepines generally discouraged as a long-term treatment for PTSD or panic exposure therapy?",
+      "options": [
+        { "id": "a", "text": "They carry dependence/tolerance risks and can blunt the emotional learning needed for durable fear extinction during exposure", "isCorrect": true },
+        { "id": "b", "text": "They are stimulants that cause mania", "isCorrect": false },
+        { "id": "c", "text": "They trigger OCD handwashing", "isCorrect": false },
+        { "id": "d", "text": "They have zero sedative effect", "isCorrect": false }
+      ],
+      "explanation": "Evidence-based guidelines favor CBT/exposure and SSRIs/SNRIs over chronic benzodiazepines.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch3_20",
+      "type": "multiple_choice",
+      "question": "If a person with Agoraphobia avoids bridges and grocery stores because they fear having a panic attack with no easy exit, what is the most effective psychological treatment?",
+      "options": [
+        { "id": "a", "text": "Graduated in-vivo and interoceptive exposure without safety behaviors, paired with cognitive restructuring", "isCorrect": true },
+        { "id": "b", "text": "Moving to an isolated cabin forever", "isCorrect": false },
+        { "id": "c", "text": "Checking blood pressure 40 times a day", "isCorrect": false },
+        { "id": "d", "text": "Mandatory CISD debriefing", "isCorrect": false }
+      ],
+      "explanation": "Facing feared places and sensations directly rebuilds confidence and shrinks agoraphobic restriction.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

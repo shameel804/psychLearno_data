@@ -1,91 +1,40 @@
 {
   "id": "l2",
   "chapterId": "ch_7",
-  "title": "Neurobiology of Trauma & Memory Consolidation",
-  "description": "Examine amygdala hyper-reactivity, prefrontal hypoactivity, hippocampal volume reduction, and the failure of contextual fear extinction.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Trauma Neurobiology",
+  "title": "TCAs, MAOIs & Neuromodulation (ECT, TMS, Ketamine)",
+  "description": "Examine older antidepressant safety risks (anticholinergic toxicity, tyramine crisis) and treatment-resistant depression options.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Second-Line & Neuromodulation",
   "slides": [
     {
-      "id": "s_ch7_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Cortical-Subcortical Fear Circuit in PTSD 🧠",
-      "content": "# The Neurobiology of Traumatic Stress\n\nNeuroimaging studies reveal that PTSD is characterized by an imbalance between primitive threat-detection centers and higher-order cortical control regions:\n\n```text\n                  [Trauma-Related Cue (Sound of backfire)]\n                                      │\n                                      ▼\n                      [Hyperactive Amygdala]\n                (Fires violent autonomic alarm, panic,\n                       and emergency fight/flight)\n                                      ▲\n                                      │  Failure of Top-Down Inhibition!\n                                      │\n                [Hypoactive Prefrontal Cortex (vmPFC / ACC)]\n         (Fails to appraise safety; unable to brake the amygdala)\n```\n\n### The Failure of Fear Extinction:\n* In healthy brains, repeated exposure to a harmless conditioned reminder leads the **vmPFC** to recruit intercalated GABAergic neurons in the amygdala, forming an **inhibitory extinction memory** (*'The backfire sound is safe'*).\n* In PTSD, vmPFC hypoactivity prevents the consolidation and retrieval of safety memories. The trauma cue triggers terror indefinitely."
+      "title": "Tricyclic Antidepressants (TCAs) & MAOIs",
+      "content": "• TCAs (e.g., amitriptyline, imipramine, nortriptyline, clomipramine): Inhibit 5-HT and NE reuptake, but also block muscarinic, histamine H1, and alpha-1 receptors, causing dry mouth, constipation, blurred vision, orthostatic hypotension, and sedation. Crucially, TCAs are LETHAL in overdose (cardiac sodium-channel blockade causing QRS widening and fatal arrhythmias).\n• MAOIs (e.g., phenelzine, tranylcypromine, selegiline): Inhibit monoamine oxidase enzymes. Highly effective for atypical and treatment-resistant depression, but require a strict low-tyramine diet (avoiding aged cheese, cured meats, soy sauce, tap beer) to prevent a hypertensive crisis ('cheese effect'), plus a 2-week washout (5 weeks after fluoxetine) before/after SSRIs."
     },
     {
-      "id": "s_ch7_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Treatment-Resistant Depression & Neuromodulation",
+      "content": "When patients fail ≥ 2 adequate antidepressant trials (Treatment-Resistant Depression), evidence-based options include:\n• Electroconvulsive Therapy (ECT): Gold standard for severe psychotic depression, catatonia, or acute high suicide risk (~70–85% remission rate). Delivered under general anesthesia and muscle relaxation; main side effect is transient retrograde/anterograde memory disturbance.\n• Repetitive Transcranial Magnetic Stimulation (rTMS): Non-invasive magnetic pulses targeting the left dorsolateral prefrontal cortex (dlPFC); no anesthesia or cognitive memory loss.\n• Intravenous Ketamine / Intranasal Esketamine: Rapidly reduces severe depression and suicidality within hours via NMDA antagonism and BDNF-mTOR synaptogenesis."
+    },
+    {
+      "id": "s3",
       "type": "quiz",
-      "title": "Quick Check: Neurocircuitry of Fear Extinction ⚡",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of TCAs, MAOIs, and neuromodulation.",
       "quizData": {
         "id": "q_ch7_l2_1",
         "type": "multiple_choice",
-        "question": "What neurobiological abnormality explains why individuals with PTSD fail to extinguish fear responses to harmless reminders of their trauma?",
+        "question": "Which intervention has the highest rapid remission rate (~70–85%) for severe Major Depressive Disorder with psychotic features or catatonia?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Hypoactivity in the ventromedial prefrontal cortex (vmPFC) fails to generate top-down inhibitory signals to extinguish amygdala activation",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The patient's auditory nerves become 100 times larger",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Complete absence of acetylcholine in motor neurons",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Irreversible destruction of the cerebellum",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Electroconvulsive Therapy (ECT)", "isCorrect": true },
+          { "id": "b", "text": "Buspirone monotherapy", "isCorrect": false },
+          { "id": "c", "text": "Propranolol", "isCorrect": false },
+          { "id": "d", "text": "Low-dose hydroxyzine", "isCorrect": false }
         ],
-        "explanation": "Extinction is not erasing memory; it is new learning mediated by the vmPFC inhibiting the amygdala. In PTSD, vmPFC hypofunction causes fear extinction recall to fail.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch7_l2_3",
-      "type": "text",
-      "title": "Hippocampal Volume & Fragmented Trauma Encoding 🧬",
-      "content": "## Why Flashbacks Feel Like the Present Moment\n\nWhy does a veteran re-experiencing combat dive behind a sofa, genuinely believing they are under mortar fire right now?\n\n### 1. Hippocampal Role in Memory Contextualization\n* The **hippocampus** binds sensory details into an integrated narrative memory tagged with a **temporal timestamp** (*'This happened 5 years ago in another country; it is now over'*).\n\n### 2. Glucocorticoid Toxicity & Structural Deficits\n* Neurotoxic surges of catecholamines and cortisol during acute trauma disrupt hippocampal encoding.\n* Structural MRI consistently demonstrates **reduced hippocampal volume** in patients with chronic PTSD.\n\n### 3. Decontextualized Flashback Retrieval\n* Because hippocampal integration was aborted during the trauma, memory fragments (burning smells, engine roars, screeching tires) are stored as raw sensory data.\n* When triggered, these fragments bypass autobiographical narrative memory and erupt as vivid **dissociative flashbacks**—the brain registers the trauma as occurring **in the present moment**."
-    },
-    {
-      "id": "s_ch7_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Hippocampal Impairment in Trauma 🔬",
-      "content": "",
-      "quizData": {
-        "id": "q_ch7_l2_2",
-        "type": "multiple_choice",
-        "question": "Why do trauma memories in PTSD erupt as vivid flashbacks experienced in the present tense rather than normal retrospective memories?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Impaired hippocampal function during encoding fails to bind sensory fragments into a contextualized, time-stamped narrative memory",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The sensory cortex shuts down completely during trauma",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Flashbacks are voluntary dramatic performances intended to deceive clinicians",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The brain converts all memories into motor reflexes",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The hippocampus normally tags memories with time and space. When trauma neurochemistry disrupts hippocampal binding, sensory cues intrude as uncontextualized, present-tense reliving experiences.",
+        "explanation": "ECT remains the most effective acute intervention for severe, psychotic, catatonic, or life-threatening refractory depression.",
         "xpReward": 10
       }
     }

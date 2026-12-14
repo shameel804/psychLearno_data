@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_2",
   "chapterId": "ch_2",
-  "title": "Chapter 2 Mastery Quiz: Evolutionary & Biological Bases of Attraction",
-  "description": "Test your mastery of sexual strategies theory, symmetry, MHC olfaction, and Helen Fisher's love neurochemistry.",
+  "title": "Chapter 2 Mastery Quiz",
+  "description": "Test your knowledge of passionate vs. companionate love, Sternberg's Triangular Theory, Lee's love styles, excitation transfer, and love neurobiology.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch2_q1",
+      "id": "q_ar_ch2_1",
       "type": "multiple_choice",
-      "question": "What does Robert Trivers' Parental Investment Theory predict regarding which sex is more discriminating in mate choice?",
+      "question": "Which best defines 'passionate love' in Hatfield and Berscheid's framework?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The sex with lower body mass",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The sex with greater obligatory biological investment in offspring",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The sex with higher testosterone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Both sexes are always identically selective",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "A state of intense longing for union with another, marked by physiological arousal and emotional highs and lows", "isCorrect": true },
+        { "id": "b", "text": "Calm, non-sexual affection between coworkers", "isCorrect": false },
+        { "id": "c", "text": "Staying together strictly for tax benefits", "isCorrect": false },
+        { "id": "d", "text": "Avoiding emotional closeness completely", "isCorrect": false }
       ],
-      "explanation": "The sex with higher obligatory parental investment (gestation, lactation) bears greater costs from poor mate choices and evolves greater selectivity.",
+      "explanation": "Passionate love captures intense early romantic longing and arousal.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q2",
-      "type": "multiple_choice",
-      "question": "In David Buss's (1989) 37-culture study, what attribute was ranked #1 by both men and women globally?",
+      "id": "q_ar_ch2_2",
+      "type": "true_false",
+      "question": "Bianca Acevedo and Arthur Aron's neuroimaging and survey studies show that some couples married 20+ years continue to experience intense romantic passion alongside deep companionate love.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Mutual love, kindness, and dependable character",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Financial earning capacity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Facial symmetry",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Social dominance",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Across all 37 cultures, both sexes prioritized mutual love, dependability, and kindness above wealth or looks.",
+      "explanation": "True. While obsessive anxiety calms, VTA reward activation and genuine romantic spark can endure for decades.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q3",
+      "id": "q_ar_ch2_3",
       "type": "multiple_choice",
-      "question": "What sex difference did David Buss observe regarding partner age preferences across cultures?",
+      "question": "What did H. Colleen Sinclair's research find about the supposed 'Romeo and Juliet effect' (parental opposition increasing romance)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Men preferred older women; women preferred younger men",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Men preferred slightly younger women; women preferred slightly older men",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Both sexes preferred partners of the exact same age in months",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Age preferences varied randomly without pattern",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "In real life, social network approval generally strengthens couples, whereas chronic disapproval predicts greater instability", "isCorrect": true },
+        { "id": "b", "text": "Parental hatred always makes marriages last twice as long", "isCorrect": false },
+        { "id": "c", "text": "Friends' opinions never affect dating", "isCorrect": false },
+        { "id": "d", "text": "Every couple breaks up if parents approve", "isCorrect": false }
       ],
-      "explanation": "Men consistently preferred younger women (fertility cue), while women preferred slightly older men (resource stability cue).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q4",
-      "type": "multiple_choice",
-      "question": "What biological signal is provided by high bilateral facial symmetry?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "High physical running stamina",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Developmental stability, robust immune competence, and low parasite burden",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "High probability of twin births",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "High intelligence in mathematics",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Fluctuating asymmetry reflects developmental stress; symmetry is an honest signal of genetic fitness and health.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q5",
-      "type": "multiple_choice",
-      "question": "What did Langlois and Roggman (1990) find when they digitally averaged multiple individual faces into a composite?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The composite face was rated as grotesque",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The 32-face composite was rated as significantly more attractive than individual faces",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Averaging faces destroyed all perceived health cues",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Composite faces were rated as deceitful",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Koinophilia (preference for average features): composite faces eliminate idiosyncratic defects and match the brain's cognitive facial prototype.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q6",
-      "type": "multiple_choice",
-      "question": "What female waist-to-hip ratio (WHR) was identified by Devendra Singh (1993) as cross-culturally most attractive?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "0.50",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "0.70",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "0.90",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "1.10",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "A WHR around 0.70 signals optimal estrogen distribution, youth, and low cardiovascular risk.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q7",
-      "type": "multiple_choice",
-      "question": "What male physique proportion signals high testosterone and physical prowess across cultures?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Waist wider than shoulders",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Broad shoulders and chest tapering to a narrower waist (V-shaped torso, WSR ~0.9)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Completely rectangular torso",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Narrow shoulders with high abdominal adiposity",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "A V-shaped torso with broad shoulders tapering to a narrower waist reflects testosterone-mediated upper body musculature.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q8",
-      "type": "multiple_choice",
-      "question": "What does the Major Histocompatibility Complex (MHC) regulate in the human body?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Cell-surface proteins that allow the immune system to recognize foreign pathogens",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Melanin synthesis in skin cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Auditory nerve conduction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Blood glucose storage",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "MHC genes are central to adaptive immune recognition of foreign pathogens.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q9",
-      "type": "multiple_choice",
-      "question": "In Claus Wedekind's (1995) sweaty T-shirt experiment, which men's shirts did naturally ovulating women prefer?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Men who wore expensive aftershave",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Men with MHC immune genes dissimilar from their own",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Men with identical MHC genes to their fathers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Men who bathed three times daily",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "MHC-dissimilar scent preferences promote inbreeding avoidance and maximize the immune diversity of future offspring.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q10",
-      "type": "multiple_choice",
-      "question": "How did hormonal oral contraceptives affect women's scent preferences in Wedekind's study?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It had zero effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "It flipped their preference to favor men with similar MHC genes (matching kin)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It destroyed their sense of smell completely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It made them prefer synthetic perfumes",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Birth control pills mimic pregnancy, biologically shifting preferences toward kin-like scents for social support.",
+      "explanation": "Support from family and friends is one of the strongest social buffers for relationship longevity.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q11",
+      "id": "q_ar_ch2_4",
       "type": "multiple_choice",
-      "question": "According to Helen Fisher, which neurochemical system governs raw physical libido (Lust)?",
+      "question": "What are the three components of Robert Sternberg's Triangular Theory of Love?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Androgens (Testosterone) and estrogens",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dopamine and norepinephrine",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Oxytocin and vasopressin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Melatonin and GABA",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Intimacy, Passion, and Commitment", "isCorrect": true },
+        { "id": "b", "text": "Proximity, Similarity, and Money", "isCorrect": false },
+        { "id": "c", "text": "Criticism, Contempt, and Stonewalling", "isCorrect": false },
+        { "id": "d", "text": "Dopamine, Serotonin, and Cortisol", "isCorrect": false }
       ],
-      "explanation": "Fisher's first system—Lust—is mediated by steroid hormones (testosterone in both men and women) to seek sexual mating.",
+      "explanation": "Intimacy (emotional), Passion (motivational), and Commitment (cognitive) combine into eight distinct love types.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q12",
+      "id": "q_ar_ch2_5",
       "type": "multiple_choice",
-      "question": "Which brain area lights up in fMRI scans of passionately infatuated lovers, representing dopamine reward circuitry?",
+      "question": "In Sternberg's Triangular Theory, what is 'companionate love'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Ventral Tegmental Area (VTA) and Caudate Nucleus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Occipital Visual Cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Medulla Oblongata",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Broca's Area",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Intimacy + Commitment (deep closeness and dedication, with lower physical passion)", "isCorrect": true },
+        { "id": "b", "text": "Passion alone", "isCorrect": false },
+        { "id": "c", "text": "Passion + Commitment without Intimacy", "isCorrect": false },
+        { "id": "d", "text": "Commitment alone with zero closeness", "isCorrect": false }
       ],
-      "explanation": "The VTA is the primary origin of dopamine projection pathways, driving craving and romantic obsession.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q13",
-      "type": "multiple_choice",
-      "question": "What surprising neurochemical finding did Donatella Marazziti (1999) discover in people during early infatuation?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Their dopamine levels were at zero",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Their platelet serotonin levels were depleted by 40%, matching patients with unmedicated OCD",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Their endorphin levels vanished permanently",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Their cortisol dropped to zero",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Low serotonin explains the intrusive, obsessive, involuntary thoughts lovers experience regarding their partner.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q14",
-      "type": "multiple_choice",
-      "question": "Which neuropeptide, released during skin touch and orgasm, promotes long-term bonding and calms amygdala fear reactivity?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Oxytocin",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cortisol",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Adrenaline",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Thyroxine",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Oxytocin (the bonding hormone) facilitates trust, emotional soothing, and maternal/pair-bond attachment.",
+      "explanation": "Companionate love characterizes many enduring marriages and lifelong best friendships.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q15",
+      "id": "q_ar_ch2_6",
       "type": "multiple_choice",
-      "question": "Studies on monogamous prairie voles by Thomas Insel demonstrated that pair bonding is regulated by receptors for which neuropeptide?",
+      "question": "In Sternberg's model, a stagnant couple with zero emotional closeness and zero physical spark who stay together purely out of obligation exemplifies:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Vasopressin",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Insulin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Ghrelin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Leptin",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Empty love (Commitment only)", "isCorrect": true },
+        { "id": "b", "text": "Romantic love", "isCorrect": false },
+        { "id": "c", "text": "Consummate love", "isCorrect": false },
+        { "id": "d", "text": "Infatuation", "isCorrect": false }
       ],
-      "explanation": "Vasopressin V1a receptor density in the ventral forebrain drives monogamous pair bonding and paternal defense in prairie voles.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q16",
-      "type": "multiple_choice",
-      "question": "What is the 'What is Beautiful is Good' halo effect documented by Dion, Berscheid, and Walster (1972)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Attractive people are judged to be morally evil",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Attractive individuals are systematically assumed by strangers to be warmer, smarter, and more socially skilled",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Beauty is immediately ignored in employment decisions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Unattractive people receive shorter criminal sentences",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The physical attractiveness halo effect leads observers to ascribe positive social and intellectual virtues to good-looking people.",
+      "explanation": "Commitment stripped of intimacy and passion is termed empty love.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q17",
+      "id": "q_ar_ch2_7",
       "type": "multiple_choice",
-      "question": "From an evolutionary perspective, why is acute infatuation (passionate love) limited to roughly 12 to 24 months?",
+      "question": "In John Alan Lee's love styles, which style describes a playful, non-committal 'game-playing' approach to romance?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The human brain permanently runs out of neurons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The high metabolic stress and obsessive hyper-arousal are biologically unsustainable, needing transition to stable companionate rearing",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Humans are genetically programmed to divorce at month 12",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Dopamine receptors become permanently destroyed",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Ludus", "isCorrect": true },
+        { "id": "b", "text": "Storge", "isCorrect": false },
+        { "id": "c", "text": "Agape", "isCorrect": false },
+        { "id": "d", "text": "Eros", "isCorrect": false }
       ],
-      "explanation": "Acute dopamine-fueled obsession is metabolically exhausting and incompatible with stable child-rearing, transitioning to oxytocin-mediated attachment.",
+      "explanation": "Ludus views love as a casual, low-attachment game, often clashing with high-commitment partners.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q18",
+      "id": "q_ar_ch2_8",
       "type": "multiple_choice",
-      "question": "In societies with high gender economic equality, what happens to women's preference for partner earning capacity?",
+      "question": "In John Alan Lee's taxonomy, which love style grows slowly out of deep, steady friendship without sudden fireworks?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It increases tenfold",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "It significantly narrows, although a modest preference often persists",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It drops to absolute zero in 100% of cases",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Women refuse to marry working men",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Storge", "isCorrect": true },
+        { "id": "b", "text": "Mania", "isCorrect": false },
+        { "id": "c", "text": "Ludus", "isCorrect": false },
+        { "id": "d", "text": "Fatuous love", "isCorrect": false }
       ],
-      "explanation": "Empirical cross-cultural studies show that economic gender equality reduces the magnitude of sex differences in resource preference.",
+      "explanation": "Storge is calm, friendship-rooted affection.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q19",
+      "id": "q_ar_ch2_9",
       "type": "multiple_choice",
-      "question": "Which facial feature in women acts as a 'neotenous' (baby-faced) cue that cross-culturally elicits protective warmth?",
+      "question": "Which love style in Lee's model combines Eros and Ludus into an obsessive, jealous, anxious emotional rollercoaster?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Large eyes and small nose/chin",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Heavy brow ridge and square jaw",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sunken cheeks and thin lips",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Asymmetrical eyebrows",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Mania", "isCorrect": true },
+        { "id": "b", "text": "Agape", "isCorrect": false },
+        { "id": "c", "text": "Pragma", "isCorrect": false },
+        { "id": "d", "text": "Storge", "isCorrect": false }
       ],
-      "explanation": "Neotenous features (large eyes, small nose, smooth skin) trigger innate caregiving and youth/fertility appraisals.",
+      "explanation": "Manic lovers crave intense closeness yet fear rejection constantly.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ar_ch2_10",
+      "type": "multiple_choice",
+      "question": "How does Schachter and Singer's two-factor theory of emotion explain Dutton and Aron's suspension bridge effect?",
+      "options": [
+        { "id": "a", "text": "Physiological arousal from crossing the swaying bridge was partially mislabeled/transferred into romantic attraction toward the attractive interviewer", "isCorrect": true },
+        { "id": "b", "text": "High altitudes eliminate all human emotions", "isCorrect": false },
+        { "id": "c", "text": "Men only felt calm on the swaying bridge", "isCorrect": false },
+        { "id": "d", "text": "Cognition plays no role in emotion", "isCorrect": false }
+      ],
+      "explanation": "Excitation transfer occurs when residual sympathetic arousal amplifies romantic appraisal.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q20",
+      "id": "q_ar_ch2_11",
       "type": "multiple_choice",
-      "question": "What did Gangestad and Thornhill discover regarding women's scent preferences during the peak fertile phase of their ovulatory cycle?",
+      "question": "What did Gregory White's exercise-arousal follow-up show when aroused participants met an UNATTRACTIVE target rather than an attractive one?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They preferred the scent of men with high fluctuating asymmetry",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "They preferred the scent of men with high bilateral symmetry",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Their sense of smell shut off completely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They preferred men who smelled like tobacco",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Arousal made the unattractive target seem even LESS appealing—showing arousal amplifies existing valence rather than creating attraction from scratch", "isCorrect": true },
+        { "id": "b", "text": "Arousal made everyone look equally gorgeous", "isCorrect": false },
+        { "id": "c", "text": "Exercise erased visual perception", "isCorrect": false },
+        { "id": "d", "text": "Only negative evaluations disappeared", "isCorrect": false }
       ],
-      "explanation": "During peak ovulation, women display heightened olfactory preference for the scent of symmetrical, genetically robust men.",
+      "explanation": "Arousal acts like a volume knob on your baseline impression.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q21",
-      "type": "multiple_choice",
-      "question": "Why do evolutionary psychologists classify romantic love as a 'drive' rather than a basic emotion?",
+      "id": "q_ar_ch2_12",
+      "type": "true_false",
+      "question": "Chronic emotional drama and breakup-makeup cycles can mimic 'passion' through adrenaline spikes, tricking people into confusing instability with deep love.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Because it cannot be felt consciously",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Because it is focused on a specific motivational goal (mating acquisition) and activates motor reward pathways",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Because it only lasts 3 seconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because it does not alter heart rate",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Like hunger or thirst, romantic love is a hardwired motivational drive aimed at securing an essential survival/reproductive reward.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q22",
-      "type": "multiple_choice",
-      "question": "Which famous evolutionary psychologist published the seminal 37-culture study on human mating strategies in 1989?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "David Buss",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "John Bowlby",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "B.F. Skinner",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Stanley Milgram",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "David Buss authored the landmark 1989 investigation of mate preferences across 37 cultures.",
+      "explanation": "True. Sympathetic arousal from anxiety and uncertainty can masquerade as romantic chemistry.",
       "xpReward": 10,
       "difficulty": 1
+    },
+    {
+      "id": "q_ar_ch2_13",
+      "type": "multiple_choice",
+      "question": "In Helen Fisher and Arthur Aron's fMRI studies of people newly in love, which dopamine-rich reward region lit up strongly when viewing a partner's photo?",
+      "options": [
+        { "id": "a", "text": "The ventral tegmental area (VTA) and caudate nucleus", "isCorrect": true },
+        { "id": "b", "text": "Only the primary auditory brainstem", "isCorrect": false },
+        { "id": "c", "text": "Only the cerebellum", "isCorrect": false },
+        { "id": "d", "text": "No brain region showed increased activity", "isCorrect": false }
+      ],
+      "explanation": "Early romance activates dopaminergic motivation/reward circuitry akin to intense goal pursuit.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ar_ch2_14",
+      "type": "multiple_choice",
+      "question": "Which neurochemical system has been famously linked to long-term pair-bonding in monogamous prairie voles (Carter & Young) and social attachment in humans?",
+      "options": [
+        { "id": "a", "text": "Oxytocin and vasopressin", "isCorrect": true },
+        { "id": "b", "text": "Insulin and glucagon", "isCorrect": false },
+        { "id": "c", "text": "Melatonin only", "isCorrect": false },
+        { "id": "d", "text": "Histamine exclusively", "isCorrect": false }
+      ],
+      "explanation": "Oxytocin and vasopressin receptors in reward/attachment circuits support enduring pair bonds.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ar_ch2_15",
+      "type": "true_false",
+      "question": "Oxytocin is a simple 'universal love hormone' that guarantees kindness toward everyone, including outgroup strangers.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False. Oxytocin increases social salience and ingroup bonding, yet can sometimes heighten defensive wariness toward threatening outgroups.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ar_ch2_16",
+      "type": "multiple_choice",
+      "question": "What did Donatella Marazziti's biochemical study find in people experiencing early obsessive infatuation?",
+      "options": [
+        { "id": "a", "text": "Temporarily lowered platelet serotonin transporter levels resembling mild obsessive-compulsive focus", "isCorrect": true },
+        { "id": "b", "text": "Complete disappearance of dopamine", "isCorrect": false },
+        { "id": "c", "text": "Doubled blood sugar levels", "isCorrect": false },
+        { "id": "d", "text": "Identical brain chemistry to 40-year boredom", "isCorrect": false }
+      ],
+      "explanation": "Early limerence involves temporary serotonin shifts linked to intrusive, preoccupied thinking about the beloved.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "q_ar_ch2_17",
+      "type": "multiple_choice",
+      "question": "What does empirical research (such as Impett et al., 2024) show about matching partners' 'primary love language'?",
+      "options": [
+        { "id": "a", "text": "Strict matching to one quiz label shows weak evidence; showing responsive care across ALL five expressions best predicts relationship satisfaction", "isCorrect": true },
+        { "id": "b", "text": "People hate receiving any affection outside their single quiz language", "isCorrect": false },
+        { "id": "c", "text": "Matching love languages guarantees zero conflict forever", "isCorrect": false },
+        { "id": "d", "text": "Physical touch is disliked by 90% of couples", "isCorrect": false }
+      ],
+      "explanation": "All five expressions act like a balanced relational diet rather than mutually exclusive types.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ar_ch2_18",
+      "type": "multiple_choice",
+      "question": "In Sternberg's Triangular Theory, what happens when two partners have vastly mismatched 'triangle shapes' (e.g., one wants high intimacy + commitment, the other wants only casual passion)?",
+      "options": [
+        { "id": "a", "text": "Relationship dissatisfaction rises sharply due to misaligned expectations", "isCorrect": true },
+        { "id": "b", "text": "They automatically form consummate love", "isCorrect": false },
+        { "id": "c", "text": "Triangle mismatch never affects happiness", "isCorrect": false },
+        { "id": "d", "text": "Both partners immediately become Storge friends", "isCorrect": false }
+      ],
+      "explanation": "Both absolute levels and alignment between partners' triangles predict satisfaction.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ar_ch2_19",
+      "type": "multiple_choice",
+      "question": "Which date idea best harnesses excitation transfer constructively without causing fear?",
+      "options": [
+        { "id": "a", "text": "Going kayaking, dancing, or trying an exciting live concert together", "isCorrect": true },
+        { "id": "b", "text": "Sitting silently in separate waiting rooms", "isCorrect": false },
+        { "id": "c", "text": "Starting a bitter argument to raise heart rate", "isCorrect": false },
+        { "id": "d", "text": "Watching paint dry in a dim room", "isCorrect": false }
+      ],
+      "explanation": "Novel, energetic shared activities create positive physiological arousal.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ar_ch2_20",
+      "type": "multiple_choice",
+      "question": "In Robert Levine's cross-cultural survey on love and marriage, what trend has emerged globally?",
+      "options": [
+        { "id": "a", "text": "Individualist cultures have long treated romantic love as essential for marriage, and love-based choice has grown worldwide, though family harmony remains valued in many collectivist traditions", "isCorrect": true },
+        { "id": "b", "text": "Romantic love exists only in North America", "isCorrect": false },
+        { "id": "c", "text": "100% of cultures forbid marrying for love", "isCorrect": false },
+        { "id": "d", "text": "Passionate love never occurs outside Europe", "isCorrect": false }
+      ],
+      "explanation": "Romantic love is culturally universal, while its weight in marriage decisions varies across social structures.",
+      "xpReward": 10,
+      "difficulty": 2
     }
   ]
 }

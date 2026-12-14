@@ -1,12 +1,13 @@
 {
   "id": "task1",
   "chapterId": "ch_4",
-  "title": "Deconstructing Patient H.M.: Dissociating Declarative and Non-Declarative Memory Profiles",
-  "description": "Analyze clinical neuropsychological test data of medial temporal lobe amnesic patients across episodic recall, semantic cued association, and procedural motor tasks.",
-  "estimatedMinutes": 12,
-  "problemStatement": "A neuropsychological research clinic presents diagnostic evaluation scores for Patient D.K., a 34-year-old who suffered bilateral hippocampal ischemia following cardiac arrest:\n\n* **Wechsler Memory Scale (WMS-IV) Auditory Delayed Memory**: 52 (Bottom 0.1 percentile).\n* **Rey-Osterrieth Complex Figure 30-Minute Delayed Recall**: 2/36 points (Severely impaired).\n* **Mirror-Tracing Skill Acquisition**: Day 1: 34 errors; Day 2: 8 errors; Day 3: 1 error (Normal learning curve).\n* **Stem-Completion Priming (e.g., DEF_ _ _ -> DEFEND)**: Accuracy identical to healthy controls.\n\n### Your Clinical Mission:\n1. **Taxonomic Classification**: Map each of Patient D.K.'s four test outcomes to Tulving and Squire's memory taxonomy (Episodic, Semantic, Procedural, Priming).\n2. **Double Dissociation Analysis**: Contrast Patient D.K.'s profile with a Huntington's disease patient suffering basal ganglia striatal degeneration. Explain how the two clinical profiles constitute a double dissociation.\n3. **Rehabilitation Guidance**: Recommend two procedural cognitive strategies that Patient D.K.'s family can implement to help him learn everyday household routines without relying on hippocampal episodic encoding.",
+  "title": "Sperling Partial-Report Explanation",
+  "description": "Explain why cuing one row immediately after a flash triples estimated visual sensory capacity.",
+  "estimatedMinutes": 15,
+  "problemStatement": "George Sperling flashed a 3×4 grid of 12 letters for 50 ms. In whole-report trials, people recalled ~4.5 letters. In partial-report trials (a tone right after the flash signaled which row to report), people recalled ~3 of the 4 letters in any cued row (~75% = ~9/12 available). Explain what happens when the tone is delayed by 1 second.",
   "hints": [
-    "Hint 1: Recall that the hippocampus is required for conscious declarative recollection, while procedural motor learning relies on the basal ganglia and cerebellum.",
-    "Hint 2: Huntington's disease patients show impaired motor skill learning (procedural) with preserved episodic memory in early stages."
+    "Iconic memory holds almost the entire visual array briefly (~300–500 ms) before rapid decay.",
+    "During whole report, letters fade faster than the participant can speak all 12.",
+    "Delaying the tone by 1 second lets the icon fade, dropping partial-report performance to whole-report levels."
   ]
 }

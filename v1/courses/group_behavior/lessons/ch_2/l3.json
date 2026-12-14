@@ -1,105 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_2",
-  "title": "Deindividuation: Anonymity, Groups & The Loss of Self",
-  "description": "Explore Le Bon's crowd psychology, Festinger's coining of deindividuation, Zimbardo's hooded shock studies, and the Stanford Prison Experiment.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Loafing & Deindividuation",
+  "title": "Steiner's Process Loss & the Brainstorming Paradox",
+  "description": "Classify additive, conjunctive, and disjunctive tasks and see why brainwriting beats spoken brainstorming.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Task Coordination",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Disappearing Self in Crowds 👤",
-      "content": "# The Origins of Deindividuation\n\nIn 1895, French sociologist **Gustave Le Bon** wrote *The Crowd: A Study of the Popular Mind*. He observed that when individuals immerse themselves in a dense crowd, their rational intellect and moral compass seem to dissolve into a primitive 'collective soul' driven by hypnotic contagion.\n\nIn 1952, **Leon Festinger, Albert Pepitone, and Theodore Newcomb** formalized this concept into experimental psychology, coining the term **Deindividuation**:\n\n> *A psychological state characterized by a loss of individual self-awareness, reduced self-restraint, and weakened apprehension of social evaluation, leading to uninhibited, anti-normative behavior.*\n\nWhen people feel deindividuated, they no longer ask: *'Who am I, and what are my personal moral values?'* Instead, they become submerged within the collective mass."
+      "title": "Steiner's Group Productivity Formula",
+      "content": "Ivan Steiner proposed a classic formula: Actual Group Productivity = Potential Productivity − Process Loss (coordination problems + motivation loss). Even smart, motivated people lose output when turn-taking bottlenecks, miscommunication, or loafing creep in—though occasionally groups achieve 'process gain' when members spark insights no single person could reach alone."
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Steiner's Task Types",
+      "content": "How a team's talent translates into output depends on the task structure:\n- Additive tasks: total output equals the SUM of individual efforts (tug-of-war, shoveling snow).\n- Conjunctive tasks: the group moves only as fast as its WEAKEST/slowest link (roped mountain-climbing team).\n- Disjunctive tasks: the group succeeds if ANY single member solves the problem (a trivia question or eureka math puzzle—if the group listens to that member!)."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Why Spoken Brainstorming Underperforms Nominal Groups",
+      "content": "Alex Osborn popularized group brainstorming in 1953, assuming groups generate far more ideas together. Yet decades of experiments by Michael Diehl and Wolfgang Stroebe proved the opposite: nominal groups (the same number of people brainstorming ALONE and pooling non-overlapping ideas afterward) generate MORE ideas and HIGHER-QUALITY ideas than interactive talking groups!"
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Deindividuation Defined 🧠",
-      "content": "",
+      "title": "Quick Check: Steiner's Task Types",
+      "content": "Match real-world team scenarios to additive, conjunctive, or disjunctive tasks.",
       "quizData": {
-        "id": "q_l3_1",
+        "id": "q_gb_ch2_l3_1",
         "type": "multiple_choice",
-        "question": "What is the defining psychological feature of deindividuation as described by Festinger, Pepitone, and Newcomb (1952)?",
+        "question": "A search-and-rescue team roped together on a glacier can advance only as fast as its slowest climber. In Steiner's taxonomy, what kind of task is this?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Reduced self-awareness, diminished evaluation apprehension, and loss of individual accountability within a group",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "An obsessive hyper-fixation on one's personal moral conscience",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "An intense fear of physical isolation from family members",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "A biological inability to perceive social cues in lighting",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Conjunctive task", "isCorrect": true },
+          { "id": "b", "text": "Additive task", "isCorrect": false },
+          { "id": "c", "text": "Disjunctive task", "isCorrect": false },
+          { "id": "d", "text": "Compensatory task", "isCorrect": false }
         ],
-        "explanation": "Deindividuation involves the submersion of personal identity and self-awareness within a larger collective.",
+        "explanation": "In a conjunctive task, every member must succeed, so performance is constrained by the least capable or slowest member.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l3_3",
+      "id": "s5",
       "type": "text",
-      "title": "Philip Zimbardo's Deindividuation Model 🎭",
-      "content": "## Zimbardo's Input-Output Framework (1969)\n\nStanford psychologist **Philip Zimbardo** formulated a comprehensive model of deindividuation comprising specific environmental inputs, internal psychological states, and behavioral outputs:\n\n```\nEnvironmental Inputs:\n* Anonymity (masks, darkness, uniforms)\n* Diffusion of Responsibility (large group)\n* Sensory Overload & High Physiological Arousal\n           ↓\nInternal State of Deindividuation:\n* Loss of Self-Awareness & Self-Monitoring\n* Weakened Moral Inhibitions & Guilt\n           ↓\nBehavioral Outputs:\n* Impulsive, Irrational, Anti-Normative Actions\n* Hyper-Responsiveness to Immediate Situational Cues\n```\n\n### The Hooded Shock Experiment (1969):\nZimbardo tested female college students delivering electric shocks to a learner:\n* **Identifiable Condition**: Students wore normal clothes, large name tags, and were greeted by name.\n* **Deindividuated Condition**: Students wore identical baggy lab coats, oversized hoods covering their faces, and sat in dim lighting.\n* **Results**: Deindividuated participants delivered shocks that were **twice as long and twice as intense** as those delivered by identifiable participants!"
+      "title": "Production Blocking & How to Fix It",
+      "content": "Why does spoken brainstorming fail? Mainly production blocking: only one person can speak at a time, so others forget ideas while waiting or tune out while rehearsing their own thought (plus evaluation apprehension and social loafing). Solution: silent Brainwriting or Electronic Brainstorming first, then interactive group discussion to build on the best ideas!"
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Zimbardo's Shock Study 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "In Zimbardo's 1969 study, how did disguising participants in baggy lab coats and oversized hoods affect their shock-administering behavior?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They delivered electric shocks that were twice as long and intense compared to identifiable participants",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "They completely refused to shock the learner out of compassion",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Their behavior was identical to participants wearing name badges",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They immediately fell asleep inside the hoods",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Anonymity provided by hoods and coats dismantled social inhibition, leading to significantly harsher shock delivery.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "text",
-      "title": "The Stanford Prison Experiment (1971) ⛓️",
-      "content": "## The Ultimate Deindividuation Laboratory\n\nIn August 1971, Zimbardo, Craig Haney, and Curtis Banks converted the basement of Stanford's psychology building into a mock county jail. They recruited 24 psychologically healthy, stable male college students, randomly assigning them to be **Guards** or **Prisoners**.\n\n### Systematic Deindividuation Mechanics:\n* **Guards**: Wore identical khaki military-style uniforms, carried wooden batons, and wore **mirrored silver sunglasses** to eliminate eye contact.\n* **Prisoners**: Were arrested at their homes by real Palo Alto police, fingerprinted, stripped naked, sprayed with delousing spray, dressed in loose smocks with **ID numbers stamped on front and back**, fitted with an ankle chain, and forced to wear nylon stocking caps to simulate shaven heads. Names were forbidden—only ID numbers were used.\n\n### Rapid Psychological Escalation:\nWithin 36 hours, guard brutality escalated from routine commands to degrading abuse: forcing prisoners to clean toilet bowls with bare hands, sleep on bare concrete, and endure solitary confinement in dark closets. Prisoner #8612 suffered an acute emotional breakdown, screaming uncontrollably.\n\nThe scheduled two-week simulation had to be aborted after just **six days** when outside psychologist Christina Maslach visited and confronted the researchers about the experiment's ethical horror."
-    },
-    {
-      "id": "s_l3_6",
+      "id": "s6",
       "type": "warning",
-      "title": "Psychology Warning: Deindividuation in Institutions ⚠️",
-      "content": "## The Toxic Power of Uniforms and Numbers\n\nWhenever an institution strips individuals of personal names, forces identical dress, and conceals supervisors behind mirrored eyewear or anonymous titles, **empathy collapses**.\n\nTo prevent institutional cruelty:\n1. Maintain personal names and individual accountability at all times.\n2. Ban total facial concealment among authority figures during citizen encounters.\n3. Implement independent third-party oversight unclouded by the group's internal culture!"
+      "title": "The Illusion of Group Productivity",
+      "content": "Interactive brainstormers FEEL more productive and satisfied than solo writers even while producing fewer ideas—because hearing others talk feels lively and sparks an illusion of shared genius."
     }
   ]
 }

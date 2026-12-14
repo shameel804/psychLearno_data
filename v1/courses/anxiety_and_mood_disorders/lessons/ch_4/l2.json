@@ -1,91 +1,46 @@
 {
   "id": "l2",
   "chapterId": "ch_4",
-  "title": "Neurocircuitry & Cognitive Models: The CSTC Loop",
-  "description": "Examine Cortico-Striato-Thalamo-Cortical (CSTC) circuit hyperactivity ('brain lock'), Salkovskis' cognitive model, and Thought-Action Fusion.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Neurobiology & Cognition",
+  "title": "Persistent Depressive Disorder, PMDD & DMDD",
+  "description": "Differentiate chronic PDD (2-year rule), premenstrual dysphoric disorder, and pediatric disruptive mood dysregulation.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Chronic & Hormonal Mood",
   "slides": [
     {
-      "id": "s_ch4_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The CSTC Loop: The 'Brain Lock' Circuit 🧠",
-      "content": "# The Cortico-Striato-Thalamo-Cortical (CSTC) Circuit\n\nFunctional neuroimaging (fMRI, PET) reveals that OCD is rooted in hyperactivity within a dedicated fronto-striatal neural network known as the **CSTC Loop**:\n\n```text\n      [Orbitofrontal Cortex (OFC)]  <── Hyperactive 'Error Detector' (Something is wrong!)\n                   │\n                   ▼\n   [Anterior Cingulate Cortex (ACC)] <── Drives Emotional Distress & Visceral Urgency\n                   │\n                   ▼\n        [Striatum (Caudate Nucleus)] <── 'Gating Deficit': Fails to filter/inhibit signals\n                   │\n                   ▼\n               [Thalamus]            <── Relays uncontrolled excitation back to Cortex!\n```\n\n### The Neurobiological Gating Failure:\n* In healthy brains, the **caudate nucleus** filters out minor intrusive or irrelevant sensory-motor thoughts.\n* In OCD, striatal gating fails. The hyperactive direct excitatory pathway overpowers the indirect inhibitory pathway, locking the brain into an unrelenting error signal that will not clear until a compulsion is executed."
+      "title": "Persistent Depressive Disorder (PDD / Dysthymia)",
+      "content": "DSM-5 merged chronic Major Depressive Disorder and Dysthymia into Persistent Depressive Disorder (PDD). It requires depressed mood for most of the day, for more days than not, for at least 2 YEARS in adults (≥ 1 year of depressed or irritable mood in children/adolescents), with no symptom-free interval exceeding 2 months.\n\nAlongside depressed mood, ≥ 2 of 6 symptoms are required: poor appetite/overeating, insomnia/hypersomnia, low energy/fatigue, low self-esteem, poor concentration/indecisiveness, and feelings of hopelessness.\n\nWhen a patient has chronic PDD plus intermittent full Major Depressive Episodes ('double depression'), outcomes are often more chronic and require combined pharmacotherapy and psychotherapy."
     },
     {
-      "id": "s_ch4_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Premenstrual Dysphoric Disorder (PMDD)",
+      "content": "PMDD is a severe, cyclical mood disorder affecting ~2–5% of menstruating individuals. It requires ≥ 5 symptoms (including at least one core affective symptom: marked affective lability, irritability/anger, depressed mood/hopelessness, or anxiety/tension) emerging in the final week before menses, improving within a few days after menses onset, and becoming minimal/absent in the postmenstrual week.\n\nProspective daily symptom ratings across at least 2 symptomatic cycles are required to confirm the diagnosis and distinguish it from premenstrual exacerbation of MDD or GAD."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Disruptive Mood Dysregulation Disorder (DMDD)",
+      "content": "Added in DSM-5 to curb overdiagnosis of pediatric bipolar disorder, DMDD applies to youth ages 6–18 (onset before age 10) who exhibit severe, recurrent temper outbursts (≥ 3/week) out of proportion to the situation PLUS persistently irritable or angry mood between outbursts most of the day, nearly every day, for ≥ 12 months across ≥ 2 settings. Longitudinal studies show children with DMDD typically develop unipolar depression or anxiety in adulthood rather than Bipolar Disorder."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: CSTC Neurocircuitry 🔬",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of PDD, PMDD, and DMDD.",
       "quizData": {
         "id": "q_ch4_l2_1",
         "type": "multiple_choice",
-        "question": "Which brain structure within the CSTC circuit exhibits a structural or functional 'gating deficit', failing to filter out intrusive signals and leading to the 'brain lock' of OCD?",
+        "question": "What is the minimum duration of depressed mood required to diagnose Persistent Depressive Disorder (PDD) in an adult?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "The Caudate Nucleus (Striatum)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The Occipital Visual Cortex",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The Cervical Spinal Ganglion",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The Pituitary Anterior Lobe",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "At least 2 years (with no symptom-free gap > 2 months)", "isCorrect": true },
+          { "id": "b", "text": "At least 2 weeks", "isCorrect": false },
+          { "id": "c", "text": "At least 6 months", "isCorrect": false },
+          { "id": "d", "text": "At least 5 years", "isCorrect": false }
         ],
-        "explanation": "The caudate nucleus in the basal ganglia normally acts as a gating filter; in OCD, striatal dysfunction allows unchecked primitive distress signals from the OFC to circulate indefinitely.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch4_l2_3",
-      "type": "text",
-      "title": "Cognitive Models: Thought-Action Fusion & Responsibility ⚖️",
-      "content": "## Salkovskis' Cognitive Appraisal Model\n\nPsychologist Paul Salkovskis demonstrated that over 90% of non-clinical human populations experience occasional intrusive, violent, or bizarre thoughts. Why do only some people develop OCD?\n* The disorder develops because the OCD patient makes a catastrophic appraisal: **Inflated Responsibility** (*'Because I thought this, I am personally responsible for preventing catastrophe'*).\n\n### Thought-Action Fusion (TAF)\nCoined by Stanley Rachman, TAF is a cognitive distortion where the boundary between mental thoughts and external physical reality dissolves:\n\n1. **Moral TAF**: Believing that having an unacceptable intrusive thought is morally equivalent to performing the actual behavior (*'Thinking about harming my brother makes me just as evil as a murderer'*).\n2. **Likelihood TAF**: Believing that having an intrusive thought increases the real-world statistical probability that the catastrophic event will occur (*'If I think about a car crash, I make it more likely to happen'*)."
-    },
-    {
-      "id": "s_ch4_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Thought-Action Fusion 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_ch4_l2_2",
-        "type": "multiple_choice",
-        "question": "A patient believes that having an intrusive mental image of a plane crashing makes it statistically more likely that their spouse's flight will crash. Which cognitive bias is operating?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Likelihood Thought-Action Fusion",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Moral Thought-Action Fusion",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Interoceptive Classical Conditioning",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Dichotomous Categorical Reasoning",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Likelihood Thought-Action Fusion is the specific cognitive distortion where having an internal mental thought is believed to directly alter external statistical probabilities.",
+        "explanation": "PDD requires ≥ 2 years in adults (≥ 1 year in youth) without > 2 consecutive symptom-free months.",
         "xpReward": 10
       }
     }

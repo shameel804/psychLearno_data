@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_4",
-  "title": "Retrieval Cues, Encoding Specificity & Context Effects",
-  "description": "Analyze Tulving's encoding specificity principle, Godden and Baddeley's underwater divers, and transfer-appropriate processing.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Retrieval Mechanisms",
+  "title": "Baddeley's Working Memory Model",
+  "description": "Examine the central executive, phonological loop, visuospatial sketchpad, and episodic buffer.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Working Memory",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Encoding Specificity Principle \ud83d\udd11",
-      "content": "# Memory Depends on the Match\n\nHave you ever walked into the kitchen to grab something, completely forgotten what you went for, walked back to your desk, and instantly remembered? This is the power of **retrieval cues**.\n\n### Endel Tulving's Encoding Specificity Principle (1973):\nMemory recall is most successful when the cognitive, environmental, and physiological context present during retrieval matches the context that was present during initial encoding. A retrieval cue is effective only to the extent that its properties were encoded along with the original event.\n\n### Godden & Baddeley's Scuba Diving Experiment (1975):\nDivers learned word lists either 20 feet underwater or on dry land, and were then tested either underwater or on dry land:\n\n| Study Environment | Test Environment | Recall Performance |\n| :--- | :--- | :--- |\n| **On Land** | **On Land (Match)** | **High (13.5 words)** |\n| **On Land** | Underwater (Mismatch) | Low (8.5 words) |\n| **Underwater** | **Underwater (Match)** | **High (11.4 words)** |\n| **Underwater** | On Land (Mismatch) | Low (8.4 words) |\n\nReplicating the exact environmental context increased memory recall by **over 50%**!"
+      "title": "From Passive Box to Active Workspace",
+      "content": "Alan Baddeley and Graham Hitch (1974) replaced the idea of a single passive short-term box with **working memory**—an active mental workbench that manipulates information during reasoning, comprehension, and problem solving."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Check: Encoding Specificity \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "What did Godden and Baddeley's 1975 scuba diving experiment definitively demonstrate about human retrieval?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Water pressure destroys working memory capacity",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Memory retrieval is significantly enhanced when the external physical testing environment matches the encoding environment",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Learning is impossible in aquatic settings",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Visual cues are superior to acoustic cues across all conditions",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Context-dependent memory demonstrates that incidental environmental cues (e.g., being underwater) become bound into the memory trace during encoding, facilitating retrieval when reinstated.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "State-Dependent Memory & Transfer-Appropriate Processing \ud83c\udf0a",
-      "content": "## Internal State & Cognitive Matching\n\nContext effects extend beyond physical rooms to internal neurochemical and cognitive states:\n\n* **State-Dependent Learning**: Memory retrieval is enhanced when an individual's internal physiological state matches between encoding and testing (e.g., aerobic exertion, caffeine arousal).\n* **Mood-Congruent Memory**: People selectively recall positive memories when happy, and negative memories when depressed or anxious.\n\n### Transfer-Appropriate Processing (TAP):\nIn 1977, Morris, Bransford, and Franks challenged the dogma that semantic processing is always superior. They had subjects encode words using either a semantic task (\"Does it fit the sentence?\") or a rhyming task (\"Does it rhyme with legal?\").\n* When tested via standard semantic recognition: Semantic encoding won.\n* **When tested via a rhyming test**: The rhyming encoding group vastly outperformed the semantic group!\n\n*The Core Rule*: Memory performance is not determined by whether encoding was \"deep\", but by whether the cognitive processes engaged during encoding match the cognitive demands of the test."
+      "title": "Four Components of Working Memory",
+      "content": "- **Central Executive:** Attentional supervisor that focuses, divides, and switches attention and coordinates the other systems.\n- **Phonological Loop:** Temporarily stores and subvocally rehearses speech/sound (shows phonological similarity & word-length effects).\n- **Visuospatial Sketchpad:** Holds and manipulates visual images and spatial maps (mental rotation).\n- **Episodic Buffer (added 2000):** Integrates verbal, visual, and chronological info with long-term memory into coherent episodes."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: Transfer-Appropriate Processing \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "What does Transfer-Appropriate Processing (TAP) predict will happen if a student studies for an exam using rhyming acoustic cues and is tested with a rhyming recognition test?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They will outperform students who studied the material using deep semantic sentences",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "They will score 0% because rhyming is shallow",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Their performance will be identical to blind guessing",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Their hippocampus will reject the acoustic traces",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "TAP proves that 'shallow' processing is superior to 'deep' processing if the retrieval task specifically assesses the exact type of processing engaged during encoding.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: Exam Prep Strategy \ud83d\ude80",
-      "content": "## Match Your Study Format to Your Exam Format\n\nIf your final exam consists of multiple-choice recognition questions, practice answering multiple-choice questions. If your exam requires handwritten essay synthesis, practice writing handwritten timed essays. Transfer-appropriate processing guarantees maximum retrieval efficiency!"
+      "title": "Word-Length Effect",
+      "content": "Because the phonological loop holds roughly ~2 seconds of spoken-rate rehearsal, people remember more short 1-syllable words (*cat, bus, pen*) in order than long 5-syllable words (*university, refrigerator, hippopotamus*)."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Match Baddeley's components to tasks.",
+      "quizData": {
+        "id": "l3_q1",
+        "type": "multiple_choice",
+        "question": "Which component of Baddeley's working memory model binds visual, verbal, and temporal information together with long-term memory into unified scenes?",
+        "options": [
+          { "id": "opt1", "text": "Episodic buffer", "isCorrect": true },
+          { "id": "opt2", "text": "Phonological loop", "isCorrect": false },
+          { "id": "opt3", "text": "Iconic register", "isCorrect": false },
+          { "id": "opt4", "text": "Echoic store", "isCorrect": false }
+        ],
+        "explanation": "Baddeley added the episodic buffer to explain multimodal integration and chunking with LTM.",
+        "xpReward": 10
+      }
     }
   ]
 }

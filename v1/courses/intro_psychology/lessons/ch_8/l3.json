@@ -1,105 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_8",
-  "title": "Depressive, Bipolar & Schizophrenia Spectrum Disorders",
-  "description": "Master Major Depressive Disorder, Beck's cognitive triad, Bipolar I/II mania, and schizophrenia symptoms.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Mood & Psychotic Disorders",
+  "title": "Understanding Psychological Disorders",
+  "description": "Apply the biopsychosocial model and survey anxiety, depressive, and psychotic disorders.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Clinical Foundations",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Major Depressive Disorder (MDD) \ud83c\udf27\ufe0f",
-      "content": "# The Common Cold of Psychopathology?\n\nMDD requires experiencing at least 5 symptoms for **at least 2 consecutive weeks**, causing significant distress/dysfunction, with at least one symptom being **depressed mood** or **anhedonia** (loss of interest in pleasurable activities).\n\n* **Symptoms**: Severe fatigue, appetite/weight changes, insomnia or hypersomnia, feelings of worthlessness, psychomotor agitation/retardation, recurrent suicidal ideation.\n* **Cognitive Perspectives**:\n  * **Aaron Beck's Cognitive Triad**: Automatic negative schema regarding **the Self** ('I am unlovable'), **the World** ('Everyone is cruel'), and **the Future** ('Nothing will ever improve').\n  * **Learned Helplessness** (Martin Seligman): Passive resignation when organisms learn they cannot control aversive events."
+      "title": "Defining Disorder: Deviance, Distress & Dysfunction",
+      "content": "Clinicians define a psychological disorder as a syndrome marked by clinically significant disturbance in cognition, emotion regulation, or behavior—typically involving distress or impairment in daily functioning. Diagnostic manuals like the **DSM-5-TR** provide standardized criteria so clinicians and researchers share a common language, while recognizing that labels must never reduce a person to a diagnosis."
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "The Biopsychosocial & Diathesis-Stress Models",
+      "content": "Mental health conditions arise from interacting **biological** (genetics, brain chemistry), **psychological** (trauma, rumination, coping habits), and **social-cultural** (poverty, stigma, social support) factors. Under the **diathesis-stress model**, genetic or early vulnerabilities interact with life stressors to trigger symptoms."
+    },
+    {
+      "id": "s3",
+      "type": "text",
+      "title": "Major Diagnostic Clusters Overview",
+      "content": "Key clusters studied in introductory clinical psychology include:\n\n- **Anxiety & Related Disorders:** Generalized anxiety, panic disorder, specific phobias, and OCD (intrusive obsessions + repetitive compulsions).\n- **Depressive & Bipolar Disorders:** Persistent sadness, anhedonia, and hopelessness (major depression), or alternating depressive lows and manic highs (bipolar).\n- **Schizophrenia Spectrum:** Disturbances in reality testing such as hallucinations, delusions, and disorganized speech."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Depression Cognition Check \ud83e\udde0",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Review clinical models and diagnostic concepts.",
       "quizData": {
-        "id": "q_l3_1",
+        "id": "l3_q1",
         "type": "multiple_choice",
-        "question": "According to Aaron Beck, what three negative cognitive domains constitute the 'Cognitive Triad' found in clinical depression?",
+        "question": "Which model explains that an inherited vulnerability may remain dormant until triggered by severe environmental stress?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "The Self, the World, and the Future",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The Past, the Present, and the Unconscious",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Id, Ego, and Superego",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Parents, Teachers, and Peers",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Diathesis-stress model", "isCorrect": true },
+          { "id": "opt2", "text": "Central-route model", "isCorrect": false },
+          { "id": "opt3", "text": "Overjustification model", "isCorrect": false },
+          { "id": "opt4", "text": "Social-loafing model", "isCorrect": false }
         ],
-        "explanation": "Beck identified pervasive cognitive distortions directed toward the Self, the World, and the Future.",
+        "explanation": "The diathesis-stress model integrates biological predisposition (diathesis) with environmental stress.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l3_3",
-      "type": "text",
-      "title": "Bipolar Disorders: Depressive & Manic Poles \u26a1",
-      "content": "## Extreme Mood Oscillations\n\n* **Bipolar I Disorder**: Characterized by at least one full-blown **Manic Episode** (often alternating with depressive episodes).\n* **Bipolar II Disorder**: Characterized by major depressive episodes alternating with **Hypomania** (a milder, non-psychotic elevated mood).\n\n### Clinical Presentation of Mania\n* Abnormally elevated, expansive, or irritable mood lasting at least one week.\n* Drastically decreased need for sleep (feeling energized on 2 hours).\n* Grandiosity, racing thoughts (**flight of ideas**), pressured speech, and reckless involvement in high-risk ventures (reckless shopping sprees, hazardous investments)."
-    },
-    {
-      "id": "s_l3_4",
-      "type": "text",
-      "title": "Schizophrenia Spectrum Disorders \ud83c\udf0c",
-      "content": "# Psychosis and Loss of Contact with Reality\n\nSchizophrenia affects roughly 1% of the global population, typically emerging in late adolescence or early adulthood.\n\n### Positive Symptoms (Excesses & Distortions)\n* **Hallucinations**: Sensory perceptions without external physical stimulation (most commonly **auditory voices**).\n* **Delusions**: False, fixed beliefs resistant to contradictory evidence (e.g., persecutory delusions, delusions of grandeur).\n* **Disorganized Thinking/Speech**: Word salad, loose associations.\n\n### Negative Symptoms (Deficits & Absences)\n* **Flat Affect**: Emotionally blunted facial expression and monotone voice.\n* **Avolition**: Total lack of motivation or ability to initiate tasks.\n* **Alogia**: Severe poverty of speech."
-    },
-    {
-      "id": "s_l3_5",
-      "type": "quiz",
-      "title": "Schizophrenia Symptom Classification Check \ud83c\udfad",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "Hearing commanding auditory voices that no one else can hear is classified as which type of schizophrenia symptom?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Positive Symptom (Hallucination)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Negative Symptom (Avolition)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Cognitive Deficit (Alogia)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Delusion of Grandeur",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Hallucinations represent perceptual additions or distortions, making them positive symptoms.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_6",
-      "type": "tip",
-      "title": "Neurobiological Mechanisms of Schizophrenia \ud83d\udd2c",
-      "content": "## Dopamine & Brain Ventricles\n\nThe **Dopamine Hypothesis** suggests schizophrenia involves overactivity of dopamine D2 receptors in subcortical pathways (producing positive symptoms like hallucinations). Neuroimaging also reliably demonstrates **enlarged lateral cerebral ventricles** and corresponding loss of gray matter volume in schizophrenia."
     }
   ]
 }

@@ -1,140 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_3",
-  "title": "Dissociative Identity Disorder & Trauma Controversies",
-  "description": "Explore the structural dissociation of the personality, alter dynamics, the post-traumatic vs sociocognitive debate, and phase-oriented therapy.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "DID & Integration",
+  "title": "PTSD, Trauma Neurobiology & Evidence-Based Care",
+  "description": "Master the four PTSD symptom clusters, vmPFC-amygdala circuitry, and Prolonged Exposure vs. CPT.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Trauma & Recovery",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Dissociative Identity Disorder (DID): Architecture 🎭",
-      "content": "# The Fragmented Self\n\nFormerly known as Multiple Personality Disorder, **Dissociative Identity Disorder (DID)** is the most profound condition on the dissociative spectrum.\n\n### DSM-5-TR Diagnostic Criteria:\n1. Disruption of identity characterized by **two or more distinct personality states** (often termed *alters*, identity states, or parts). Involves marked discontinuity in sense of self and agency.\n2. Recurrent gaps in the recall of everyday events, important personal information, and/or traumatic events that are inconsistent with ordinary forgetfulness.\n3. The symptoms cause clinically significant distress or impairment.\n4. The disturbance is not a normal part of a broadly accepted cultural or religious practice (e.g., spiritual trance in certain cultures).\n5. Symptoms are not attributable to the physiological effects of a substance (e.g., blackouts during alcohol intoxication) or a medical condition.\n\n### Clinical Alter Profiles:\n* **Host Identity**: The personality state that most frequently carries the individual's legal name and manages everyday reality; often exhausted and unaware of other alters.\n* **Child / Vulnerable Alters**: Harbor memories of the original horrific trauma, crying and experiencing terror.\n* **Persecutor / Protector Alters**: Hostile parts that act aggressively to punish the host or protect the system by mimicking abusers."
+      "title": "What Defines PTSD?",
+      "content": "Following exposure to actual or threatened death, serious injury, or sexual violence (directly, witnessed, or learned of a close loved one), Posttraumatic Stress Disorder (PTSD) persists >1 month across four clusters:\n1. Intrusion: flashbacks, nightmares, distressing reminders.\n2. Avoidance: steering clear of thoughts, places, or conversations.\n3. Negative alterations in cognition & mood: self-blame ('It was my fault'), emotional numbing, detachment.\n4. Hyperarousal & reactivity: hypervigilance, exaggerated startle, insomnia, irritability."
     },
     {
-      "id": "s_l4_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Most Trauma Survivors Recover—Why Do Some Develop PTSD?",
+      "content": "Encouragingly, George Bonanno's resilience data show most people exposed to trauma recover naturally! Risk rises with interpersonal/intentional trauma severity, prior adversity, peritraumatic dissociation, and—critically—lack of supportive social response afterward. Neurobiologically, PTSD shows heightened amygdala threat firing paired with weaker ventromedial prefrontal cortex (vmPFC) braking and hippocampal context-gating."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "What Works—and What Failed—in Trauma Care",
+      "content": "Top evidence-based trauma psychotherapies include:\n- Prolonged Exposure (PE, Edna Foa): imaginal recounting of the trauma memory + in-vivo safe confrontation of avoided reminders.\n- Cognitive Processing Therapy (CPT, Patricia Resick): challenging distorted 'stuck points' of self-blame and global distrust.\n- EMDR (Eye Movement Desensitization and Reprocessing): exposure-based memory processing paired with bilateral stimulation.\nBy contrast, single-session mandatory Critical Incident Stress Debriefing (CISD) right after trauma proved ineffective or occasionally worsened symptoms!"
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: DID Criteria 👥",
-      "content": "",
+      "title": "Quick Check: PTSD Neurobiology & Treatment",
+      "content": "Identify the brain circuit pattern and proven therapies for PTSD.",
       "quizData": {
-        "id": "q_ch3_l4_1",
+        "id": "q_ab_ch3_l4_1",
         "type": "multiple_choice",
-        "question": "What is the defining structural criterion of Dissociative Identity Disorder under DSM-5-TR?",
+        "question": "Which combination best reflects evidence-based psychological treatment for PTSD?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "The presence of two or more distinct personality states accompanied by recurrent amnesia for daily events",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Auditory hallucinations occurring exclusively during bipolar mania",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A deliberate legal conspiracy to avoid paying federal income taxes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Permanent paralysis of all facial cranial nerves",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Trauma-focused therapies such as Prolonged Exposure (PE), Cognitive Processing Therapy (CPT), or EMDR", "isCorrect": true },
+          { "id": "b", "text": "Mandatory single-session emotional debriefing (CISD) immediately for all survivors", "isCorrect": false },
+          { "id": "c", "text": "Encouraging permanent avoidance of all trauma reminders", "isCorrect": false },
+          { "id": "d", "text": "Long-term benzodiazepines as first-line monotherapy", "isCorrect": false }
         ],
-        "explanation": "DID requires the presence of two or more distinct identity states coupled with recurrent gaps in daily autobiographical recall.",
+        "explanation": "PE, CPT, and EMDR help reprocess fragmented trauma memories and update distorted self-blame; benzodiazepines actually interfere with fear extinction.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l4_3",
+      "id": "s5",
       "type": "text",
-      "title": "The Great Debate: Post-Traumatic vs. Socio-Cognitive Models ⚔️",
-      "content": "## The Scientific Schism in Dissociation\n\nFor decades, psychopathology researchers have debated the fundamental etiology of DID:\n\n### 1. The Post-Traumatic Model (Putnam, Spiegel, Kluft)\n* DID is an authentic, severe post-traumatic developmental adaptation.\n* Before ages 7–9, children do not possess a fully unified autobiographical identity. When subjected to chronic, horrific physical or sexual abuse by primary caregivers, the child partitions intolerable trauma memories into compartmentalized ego states (*'This isn't happening to me, it is happening to the angry boy who can take pain'*).\n\n### 2. The Socio-Cognitive (Iatrogenic) Model (Spanos, Lilienfeld, Loftus)\n* DID is primarily a socially constructed artifact created through **iatrogenic suggestion** (overzealous therapists using hypnosis, leading questions, and promptings like *'Can I speak to the angry part inside you?'*).\n* Points out that DID diagnoses were exceptionally rare until media releases (e.g., the 1976 television movie *Sybil*), after which reported alter counts skyrocketed from 2–3 to dozens per patient."
+      "title": "Acute Stress Disorder vs. PTSD",
+      "content": "Similar trauma symptoms lasting 3 days to 1 month are classified as Acute Stress Disorder; if they persist beyond 1 month, the diagnosis shifts to PTSD."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: Post-Traumatic vs. Socio-Cognitive ⚖️",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l4_2",
-        "type": "multiple_choice",
-        "question": "What is the core argument of the Socio-Cognitive (Iatrogenic) model of Dissociative Identity Disorder?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "DID symptoms and alter identities are largely created through suggestive psychotherapy, hypnosis, and media portrayals",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "DID is caused by a chromosomal deletion on chromosome 21",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "DID is an ancient demonic possession that cannot be treated scientifically",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Alters represent multiple reincarnated human souls living in one skull",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The socio-cognitive model argues that suggestible, distressed patients adopt alter personas rewarded and reinforced by fascinated therapists and media.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
-      "type": "text",
-      "title": "Phase-Oriented Treatment & Integration 🕊️",
-      "content": "## The Long Road to Cohesion\n\nContemporary treatment guidelines established by the **International Society for the Study of Trauma and Dissociation (ISSTD)** reject aggressive interrogation of alters in favor of a structured **Three-Phase Model**:\n\n### Phase 1: Safety, Stabilization & Symptom Reduction\n* Establish emotional safety, develop distress tolerance skills, cease self-harm, and build internal communication between parts without forcing confrontation.\n\n### Phase 2: Processing of Traumatic Memories\n* Slowly and carefully unpack compartmentalized trauma memories held by specific alters, neutralizing the overwhelming affect and sharing the narrative across the internal system.\n\n### Phase 3: Integration & Rehabilitation\n* **Integration**: Fusing distinct alter identities into a unified, singular personality structure with continuous autobiographical memory and cohesive agency.\n* If total fusion is unacceptable to the patient, achieving **collaborative internal cooperation** and harmony is the functional clinical goal."
-    },
-    {
-      "id": "s_l4_6",
-      "type": "quiz",
-      "title": "Quick Check: Phase-Oriented Trauma Therapy 🛡️",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l4_3",
-        "type": "multiple_choice",
-        "question": "In the ISSTD phase-oriented treatment protocol for DID, what must be accomplished in Phase 1 before any deep processing of traumatic memories begins?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Establishing physical safety, emotion regulation, symptom stabilization, and internal communication",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Forcibly eliminating all alters through general anesthesia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Conducting deep hypnosis to interrogate alter personalities on video",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Administering high-dose lithium carbonate until all memories vanish",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Phase 1 stabilization is paramount; diving prematurely into trauma processing without robust coping skills precipitates acute suicidality and crisis.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_7",
+      "id": "s6",
       "type": "warning",
-      "title": "Clinical Warning: Memory Suggestibility & Hypnosis ⚠️",
-      "content": "## Preventing Iatrogenic Contamination\n\n* **The Fragility of Memory**: Research by Elizabeth Loftus proves that human autobiographical memory is constructive and easily contaminated by suggestive questions.\n* Clinicians treating dissociative conditions must strictly avoid leading prompts, hypnotic age-regression, or validating uncorroborated sensational narratives without objective historical evidence."
+      "title": "Social Support Buffers Trauma Strongly",
+      "content": "Listening without victim-blaming and restoring practical safety after trauma are among the strongest natural protectors against chronic PTSD."
     }
   ]
 }

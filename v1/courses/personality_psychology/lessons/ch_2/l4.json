@@ -1,99 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_2",
-  "title": "Real-World Life Outcomes: Health, Wealth & Relationships",
-  "description": "Discover how Big Five trait profiles empirically predict life expectancy, divorce rates, career trajectory, and academic achievement.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Empirical Prediction",
+  "title": "Continuous Traits vs. Types & Bandwidth-Fidelity",
+  "description": "Compare normal bell-curve traits against categorical types and see why narrower facets sharpen prediction.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Trait Precision",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Traits Shape Destiny: Empirical Predictive Power \ud83d\udd2e",
-      "content": "# Do Personality Traits Actually Matter?\n\nSkeptics often wonder whether filling out a personality test has any genuine predictive power over real-world destiny. Longitudinal studies following thousands of participants over 30 to 70 years prove that **personality traits predict major life outcomes as strongly as or stronger than socioeconomic status and IQ**!\n\n### Key Outcome Domains:\n* **Longevity & Health**:\n  - **High Conscientiousness** is the single strongest psychological predictor of longevity. Conscientious people exercise regularly, adhere to medical regimens, wear seatbelts, and avoid toxic substance abuse.\n  - **High Neuroticism** predicts chronic cardiovascular risk, compromised immunity, and sleep disorders due to persistent HPA axis stress activation.\n* **Career & Wealth**:\n  - Conscientiousness predicts job performance across every single occupational category (from manual labor to neurosurgery).\n  - Agreeableness exhibits a **negative correlation with earnings in men**; disagreeable employees negotiate harder for raises and resist non-promotable tasks."
+      "title": "Why Personality Is Bell-Shaped, Not Bimodal Types",
+      "content": "Popular culture loves neat boxes ('Are you an Introvert or an Extravert? Type A or Type B?'). Yet actual trait scores across millions of people form smooth normal bell curves—most people fall near the middle ('ambiverts')! Splitting continuous scores into binary types throws away vital precision and misclassifies people sitting near the average."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: Trait Predictors of Longevity \u23f3",
-      "content": "",
-      "quizData": {
-        "id": "q_ch2_l4_1",
-        "type": "multiple_choice",
-        "question": "Which personality trait is the strongest and most reliable predictor of overall lifespan and physical health adherence?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "High Extraversion",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "High Conscientiousness",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "High Openness to Experience",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Low Agreeableness",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "High Conscientiousness protects health by promoting health behaviors, preventative care, and physical safety while curbing impulsive risk-taking.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Romantic Relationship Trajectories & Divorce \ud83d\udc94",
-      "content": "## Who Stays Together?\n\nPsychologists have extensively studied marital stability and divorce predictors:\n\n### The Deadly Predictor: Neuroticism\n* High **Neuroticism** in either partner is the single most potent personality predictor of relationship dissolution and marital dissatisfaction.\n* High neuroticism generates hyper-reactivity to minor partner irritations, hostile attribution biases (assuming bad intentions), and escalations during conflict.\n\n### Protective Trait Configurations:\n| Trait | Relational Impact | Mechanism |\n| :--- | :--- | :--- |\n| **High Agreeableness** | Fosters intimacy and forgiveness | Resolves conflict through constructive compromise rather than retaliation |\n| **High Conscientiousness** | Financial and domestic reliability | Keeps promises, manages household stability, avoids infidelity |\n| **High Extraversion** | High social network support | Can increase flirtation risks outside marriage if coupled with low Conscientiousness |"
+      "title": "The Bandwidth-Fidelity Trade-Off",
+      "content": "Psychometricians describe a classic trade-off:\n- High bandwidth (broad Big Five factors): good for summarizing general tendencies and predicting broad multi-year outcomes (like overall GPA or job tenure).\n- High fidelity (narrow facets like Orderliness, Dutifulness, or Anxiety): far better at predicting specific behaviors (e.g., Impulse-Control facets predicting healthy eating better than broad Conscientiousness)."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: Personality & Relationships \ud83d\udc8d",
-      "content": "",
-      "quizData": {
-        "id": "q_ch2_l4_2",
-        "type": "multiple_choice",
-        "question": "Which Big Five trait in either partner is the strongest empirical predictor of relationship conflict, dissatisfaction, and eventual divorce?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "High Openness to Experience",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "High Neuroticism",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Low Extraversion",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "High Conscientiousness",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "High Neuroticism breeds hypersensitivity to conflict, emotional volatility, and negative cognitive appraisals that erode relationship bonds over time.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Strategic Insight: Trait Trade-Offs \u2696\ufe0f",
-      "content": "### The Evolutionary Equilibrium\nNo single trait profile is universally superior. High Extraversion brings social status but increases physical danger; high Conscientiousness brings career success but can foster rigid obsessive-compulsive traits; high Agreeableness brings beloved community ties but makes one vulnerable to exploitation. Nature preserves genetic variance because diverse environmental niches require different trait balances."
+      "title": "What Do Big Five Traits Predict in Real Life?",
+      "content": "Brent Roberts and Daniel Ozer's large meta-analyses show:\n- Conscientiousness → academic/job performance, longevity, lower substance risk.\n- Low Neuroticism → subjective well-being, marital stability, lower depression/anxiety.\n- Agreeableness → warm friendships, teamwork, lower aggression.\n- Extraversion → leadership emergence, positive daily mood, social network size.\n- Openness → artistic/scientific creativity, political/cultural curiosity."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Traits vs. Types",
+      "content": "Explain why continuous trait dimensions outperform binary personality types.",
+      "quizData": {
+        "id": "q_pp_ch2_l4_1",
+        "type": "multiple_choice",
+        "question": "Why do personality scientists prefer continuous bell-curve trait scores (e.g., 35th vs. 65th percentile) over binary type labels (e.g., Introvert vs. Extravert)?",
+        "options": [
+          { "id": "a", "text": "Real trait distributions are unimodal and continuous, so binary cutoffs discard information and cause artificial flips near the midpoint", "isCorrect": true },
+          { "id": "b", "text": "Nobody in the real world scores near the average", "isCorrect": false },
+          { "id": "c", "text": "Continuous scores cannot be graphed", "isCorrect": false },
+          { "id": "d", "text": "Binary types have 100% test-retest stability", "isCorrect": false }
+        ],
+        "explanation": "Most people are moderate on most traits, making continuous percentile profiles vastly more accurate and stable.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "The 'Ambivert Advantage'?",
+      "content": "Adam Grant found that moderate-Extraversion 'ambiverts' sometimes outperformed extreme extraverts and extreme introverts in sales—flexibly listening attentively AND asserting confidently!"
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Traits Are Probabilities, Not Straitjackets",
+      "content": "A high Conscientiousness score means you are more likely to plan ahead—not that you can never be spontaneous; every trait interacts with goals and context."
     }
   ]
 }

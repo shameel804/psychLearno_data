@@ -1,99 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_5",
-  "title": "Reconstructive Memory & Bartlett's Schemas",
-  "description": "Explore Sir Frederic Bartlett's War of the Ghosts study, schema theory, and Brewer & Treyens' classic office experiment on memory reconstruction.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Reconstructive Processes",
+  "title": "Taxonomy of Long-Term Memory Systems",
+  "description": "Compare explicit (episodic, semantic) and implicit (procedural, priming, conditioning) memory.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Memory Systems",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Myth of the Mental Video Recorder \ud83d\udcf9",
-      "content": "# Memory Is Reconstructive, Not Reproductive\n\nMany people mistakenly imagine memory as a video camera that faithfully records events to be played back later. In 1932, British psychologist **Sir Frederic Bartlett** overturned this belief in his landmark book *Remembering*.\n\n### Bartlett's \"War of the Ghosts\" Experiment:\nBartlett presented British participants with an Indigenous North American folk tale called *The War of the Ghosts*, filled with supernatural elements, canoe journeys, and non-Western narrative structures. He tested recall repeatedly across days, months, and years (**repeated reproduction**).\n\n### Three Systematic Schema Distortions Discovered:\n1. **Leveling (Omission)**: Stories became substantially shorter; unfamiliar supernatural elements (e.g., spirits, ghost battles) were completely dropped.\n2. **Sharpening**: A few striking, familiar details were exaggerated and made dominant.\n3. **Assimilation / Rationalization**: Participants altered confusing cultural elements to fit their own familiar British cultural schemas:\n   * *Canoes* were recalled as *boats*.\n   * *Paddling* was recalled as *rowing*.\n   * Supernatural deaths were transformed into conventional battlefield combat injuries.\n\n*Conclusion*: Memory is an active **reconstruction** where fragmentary sensory traces are stitched together using present knowledge, expectations, and cultural **schemas**!"
+      "title": "Explicit (Declarative) Memory",
+      "content": "**Explicit (declarative) memory** involves conscious recollection of facts and events, relying heavily on the **hippocampus** and medial temporal lobes:\n\n- **Episodic Memory:** Mental time travel back to personally experienced events with time/place context (your first day of college).\n- **Semantic Memory:** General world knowledge, vocabulary, and facts detached from when you learned them (Paris is the capital of France)."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Check: Bartlett's Reconstructive Distortions \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "In Bartlett's 'War of the Ghosts' experiment, why did British participants systematically recall 'canoes' as 'boats'?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They suffered from damage to their ventral visual stream",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "They assimilated unfamiliar cultural elements into their existing cultural schemas",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The experimenter verbally rewarded the word 'boat' during testing",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Their iconic memory decayed before encoding could occur",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Assimilation occurs when unfamiliar information is actively modified and normalized during recall to conform with the learner's pre-existing cultural schema.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Brewer & Treyens' (1981) Office Experiment \ud83d\uddc4\ufe0f",
-      "content": "## Schemas Create Memory Illusions\n\nWhat is a **schema**? A schema is a generalized mental framework or cluster of knowledge about an object, person, event, or situation derived from past experience.\n\n### The Graduate Student's Office Experiment:\nWilliam Brewer and James Treyens (1981) asked participants to wait briefly for 35 seconds in an office. They were then moved to another room and unexpectedly asked to write down everything that was in the office.\n\n### The Empirical Findings:\n* **High Recall for Schema-Consistent Items**: Participants accurately remembered the desk, chair, and typewriter.\n* **False Memory Intrusion**: Over **30% of participants confidently reported seeing books on the shelves**! In reality, there were *zero books* in the office.\n* **Omission of Schema-Inconsistent Items**: Highly unusual items that were actually present\u2014such as a skull sitting on a shelf and a picnic basket\u2014were forgotten by most participants.\n\nSchemas act as double-edged swords: they make everyday perception efficient, but inject predictable errors and false memories into recall!"
+      "title": "Implicit (Nondeclarative) Memory",
+      "content": "**Implicit memory** shapes behavior without conscious recollection, preserved even in hippocampal amnesia (like Patient H. M.):\n\n- **Procedural Memory:** Motor and cognitive skills like riding a bike or typing (basal ganglia & cerebellum).\n- **Priming:** Faster or biased processing after prior exposure.\n- **Classical Conditioning:** Learned emotional/physiological associations."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Check: Schema-Driven False Memory \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "Why did 30% of participants in Brewer and Treyens' experiment falsely remember seeing books in an office that had no books?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Their 'academic office schema' filled in expected items during reconstructive retrieval",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The office was lit with deceptive strobe lights",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "They were experiencing Korsakoff's amnesic syndrome",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The experimenter flashed subliminal images of books on the wall",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because books are strongly embedded in the typical academic office schema, participants' reconstructive memory automatically generated the presence of books to fill the expectation gap.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: Script Theory \ud83d\ude80",
-      "content": "## Schemas for Events = Scripts\n\nRoger Schank and Robert Abelson coined the term **script** for schemas describing chronological sequences of actions (e.g., the \"Restaurant Script\": enter -> sit -> view menu -> order -> eat -> pay -> leave). When recounting a dining experience, people reliably insert forgotten steps simply because the script dictates they occurred!"
+      "title": "Episodic-to-Semantic Shift",
+      "content": "Over years and repeated retrieval, memories often shift from rich episodic details toward generalized semantic knowledge—a process of **systems consolidation** across neocortex."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Classify long-term memory subtypes.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "Knowing that water boils at 100°C without remembering the exact classroom or day you first learned it is an example of:",
+        "options": [
+          { "id": "opt1", "text": "Semantic memory", "isCorrect": true },
+          { "id": "opt2", "text": "Episodic memory", "isCorrect": false },
+          { "id": "opt3", "text": "Procedural memory", "isCorrect": false },
+          { "id": "opt4", "text": "Iconic memory", "isCorrect": false }
+        ],
+        "explanation": "Semantic memory stores general factual knowledge independent of personal autobiographical context.",
+        "xpReward": 10
+      }
     }
   ]
 }

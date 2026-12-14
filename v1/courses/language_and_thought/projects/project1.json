@@ -1,18 +1,22 @@
 {
   "id": "project1",
-  "title": "Psycholinguistic Eye-Tracking Experiment Design: Resolving Syntactic Ambiguity and Garden-Path Processing",
-  "description": "Design, program, and statistically analyze a chronometric reading experiment dissociating modular syntax-first parsing from interactive constraint-based processing.",
-  "difficulty": "Intermediate",
-  "estimatedHours": "3-5",
-  "problemStatement": "In this project, you will act as a principal psycholinguistics researcher designing a high-speed infrared eye-tracking experiment (1,000 Hz) to adjudicate between two major competing theories of human sentence comprehension: Lyn Frazier's modular Garden-Path (Syntax-First) Model and Trueswell & Tanenhaus's Constraint-Based Interactive Model.\n\n### Your Research Mission:\n1. **Experimental Design Specification**: Formulate a 2x2 factorial reading design manipulating Animacy of Subject (Animate vs. Inanimate) and Syntactic Ambiguity (Ambiguous Reduced Relative Clause vs. Unambiguous Relative Clause):\n   * *Condition 1 (Animate Ambiguous)*: 'The defendant examined by the attorney proved to be unreliable.'\n   * *Condition 2 (Inanimate Ambiguous)*: 'The evidence examined by the attorney proved to be unreliable.'\n   * *Condition 3 (Animate Unambiguous)*: 'The defendant who was examined by the attorney proved to be unreliable.'\n   * *Condition 4 (Inanimate Unambiguous)*: 'The evidence that was examined by the attorney proved to be unreliable.'\n2. **Eye-Tracking Region Segmentation**: Divide the test sentences into four discrete Regions of Interest (ROIs): ROI 1 (Subject NP), ROI 2 (Ambiguous Verb), ROI 3 (Disambiguating By-Phrase), and ROI 4 (Main Predicate). Specify operational definitions for First-Pass Reading Time, Regression Path Duration (Go-Past Time), and Regressive Saccade Percentage.\n3. **Competing Theoretical Predictions**: Detail the contrasting mathematical and behavioral hypotheses:\n   * *Garden-Path Model*: Predicts that the Minimal Attachment heuristic initially builds an active transitive clause regardless of animacy, resulting in identical processing difficulty at ROI 3 for both Condition 1 and Condition 2.\n   * *Constraint-Based Model*: Predicts that semantic animacy cues ('evidence' cannot examine) immediately suppress the active parse, eliminating garden-path difficulty in Condition 2.\n4. **Linear Mixed-Effects Statistical Analysis**: Formulate a linear mixed-effects regression model (lme4 specification in R) treating Subjects and Items as crossed random effects, and define expected effect sizes.",
+  "title": "Child Language & Bilingualism Brief",
+  "description": "Trace early phonetic narrowing, statistical segmentation, and dual-language development.",
+  "difficulty": "Beginner",
+  "estimatedHours": "2-3",
+  "problemStatement": "Write a parent-friendly scientific guide explaining three early milestones in language acquisition: (1) perceptual narrowing of phonemes between 6 and 12 months, (2) Jenny Saffran's statistical word segmentation, and (3) why raising a child bilingually does NOT cause permanent confusion.",
   "requirements": [
-    "Construct a balanced Latin-Square rotation schedule ensuring each participant sees only one condition per item across 24 experimental target items and 48 filler items.",
-    "Formulate explicit directional hypotheses for First-Pass Gaze Durations and Regressive Saccades at the critical disambiguating region.",
-    "Provide an expected dataset table displaying hypothetical mean fixation latencies (in milliseconds) and standard errors across all four experimental conditions.",
-    "Synthesize neurocognitive literature explaining how working memory capacity (measured via Daneman & Carpenter's Reading Span Test) modulates garden-path recovery."
+    "Explain Janet Werker's finding on how infants transition from universal listeners to language-specific listeners.",
+    "Describe how transitional probabilities help babies find word boundaries in continuous speech.",
+    "Address common bilingual myths using evidence on total conceptual vocabulary and code-switching."
   ],
   "hints": [
-    "Hint 1: Remember that in reduced relative clauses, 'examined' is temporarily ambiguous between a past-tense main verb and a passive past participle.",
-    "Hint 2: Animate subjects ('the defendant') allow the parser to infer an agent, whereas inanimate subjects ('the evidence') furnish strong immediate semantic constraints against active transitive interpretations."
+    "Bilingual children's combined vocabulary across both languages matches monolingual peers.",
+    "Code-switching reflects grammatical competence rather than confusion."
+  ],
+  "rubric": [
+    "Accurate developmental timeline",
+    "Clear explanation of statistical learning and perceptual narrowing",
+    "Evidence-based debunking of bilingualism myths"
   ]
 }

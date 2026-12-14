@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_1",
   "chapterId": "ch_1",
-  "title": "Chapter 1 Mastery Quiz: Foundations, Demographics & Research Methods",
-  "description": "Test your mastery of global demographic shifts, multidimensional age, primary vs secondary aging, ageism, and sequential research designs.",
+  "title": "Chapter 1 Mastery Quiz",
+  "description": "Test your understanding of aging demographics, research designs, biological aging theories, SOC, and stereotype embodiment.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch1_q1",
+      "id": "q_ap_ch1_1",
       "type": "multiple_choice",
-      "question": "What primary epidemiological transformation converted the historical population triangle into a modern demographic rectangle?",
+      "question": "What distinguishes primary aging from secondary aging?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Plummeting birth rates coupled with dramatic increases in late-life survival from public health and medical advancements",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A worldwide surge in infant birth rates",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The complete eradication of all chronic diseases in young adults",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A global decrease in median life expectancy",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Primary aging reflects universal, intrinsic biological changes; secondary aging stems from disease, lifestyle, and environment", "isCorrect": true },
+        { "id": "b", "text": "Primary aging occurs before age 40; secondary aging occurs only after age 90", "isCorrect": false },
+        { "id": "c", "text": "Primary aging is completely reversible with vitamins; secondary aging is purely genetic", "isCorrect": false },
+        { "id": "d", "text": "They are identical concepts", "isCorrect": false }
       ],
-      "explanation": "Rectangularization results from fewer births narrowing the base while more people survive into their 70s, 80s, and 90s, broadening the apex.",
+      "explanation": "Primary aging is universal senescence; secondary aging arises from modifiable health behaviors, exposures, and illnesses.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q2",
+      "id": "q_ap_ch1_2",
       "type": "multiple_choice",
-      "question": "An 82-year-old displays excellent cardiovascular fitness and supple arteries. Which dimension of age is specifically low in this individual?",
+      "question": "In gerontology, which age bracket is typically labeled 'oldest-old'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Biological age",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Chronological age",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Social age",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Historical age",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "85 years and older", "isCorrect": true },
+        { "id": "b", "text": "55–64 years", "isCorrect": false },
+        { "id": "c", "text": "65–74 years", "isCorrect": false },
+        { "id": "d", "text": "75–84 years", "isCorrect": false }
       ],
-      "explanation": "Biological age reflects the physical and physiological condition of vital organs, biomarkers, and cellular integrity relative to population standards.",
+      "explanation": "Gerontologists commonly divide later life into young-old (65–74), old-old (75–84), and oldest-old (85+).",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q3",
+      "id": "q_ap_ch1_3",
       "type": "multiple_choice",
-      "question": "Who coined the term 'ageism' in 1969 to describe systematic stereotyping and discrimination against people based on chronological age?",
+      "question": "Which principle of Paul Baltes's life-span perspective states that development at every age involves both growth and decline?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Robert Butler",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Erik Erikson",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Jean Piaget",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sigmund Freud",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Multidirectionality (shifting balance of gains and losses)", "isCorrect": true },
+        { "id": "b", "text": "Biological determinism", "isCorrect": false },
+        { "id": "c", "text": "Cross-sectional invariance", "isCorrect": false },
+        { "id": "d", "text": "Irreversible senescence", "isCorrect": false }
       ],
-      "explanation": "Psychiatrist and gerontologist Robert Butler coined 'ageism' while serving as founding director of the National Institute on Aging.",
+      "explanation": "Multidirectionality means some capacities (such as emotional regulation or vocabulary) grow even as others (like raw speed) decline.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q4",
-      "type": "multiple_choice",
-      "question": "According to Becca Levy's Stereotype Embodiment Theory, what is the documented average longevity impact of holding positive perceptions of aging?",
+      "id": "q_ap_ch1_4",
+      "type": "true_false",
+      "question": "Individual differences in physical and cognitive functioning tend to shrink as people move from childhood into old age.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Individuals live approximately 7.5 years longer than those holding negative age stereotypes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Individuals live 25 years longer with zero wrinkles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "There is no measurable difference in mortality",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Individuals experience immediate reversal of chronological age",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Levy's landmark longitudinal studies showed that positive self-perceptions of aging confer a 7.5-year survival advantage.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q5",
-      "type": "multiple_choice",
-      "question": "Which of the following processes represents an example of primary aging (senescence)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Universal loss of ocular lens accommodation to near objects (presbyopia)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Atherosclerotic coronary artery disease from cigarette smoking",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Type 2 diabetes resulting from physical inactivity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cirrhosis of the liver from chronic alcohol misuse",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Primary aging is the universal, intrinsic, species-wide biological deterioration that occurs irrespective of disease or environment.",
+      "explanation": "False. Heterogeneity increases dramatically with age due to diverging genetics, careers, health habits, and life histories.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q6",
+      "id": "q_ap_ch1_5",
       "type": "multiple_choice",
-      "question": "How is 'secondary aging' formally defined in developmental geropsychology?",
+      "question": "Why can cross-sectional studies exaggerate age-related cognitive decline?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Pathological decline caused by environmental damage, lifestyle factors, or chronic medical diseases that are not universal",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Universal genetic shutdown occurring at exactly age 50",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The final 2 weeks of life immediately preceding death",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Aging that only occurs in second-born children",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "They confound chronological age with generational cohort differences (e.g., education, health, technology exposure)", "isCorrect": true },
+        { "id": "b", "text": "Participants take the same test too many times", "isCorrect": false },
+        { "id": "c", "text": "They require 40 years to complete", "isCorrect": false },
+        { "id": "d", "text": "Selective attrition removes young adults from the sample", "isCorrect": false }
       ],
-      "explanation": "Secondary aging refers to modifiable or preventable physical and cognitive decline driven by disease and lifestyle risk factors.",
+      "explanation": "Cross-sectional snapshots compare different birth cohorts, mixing generational shifts with biological aging.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch1_6",
+      "type": "multiple_choice",
+      "question": "Which bias occurs in longitudinal studies when less healthy or lower-scoring participants drop out over time?",
+      "options": [
+        { "id": "a", "text": "Selective attrition", "isCorrect": true },
+        { "id": "b", "text": "Cohort overlap", "isCorrect": false },
+        { "id": "c", "text": "Cross-linking bias", "isCorrect": false },
+        { "id": "d", "text": "Stereotype lift", "isCorrect": false }
+      ],
+      "explanation": "Selective attrition leaves a disproportionately healthy survivor group, making average decline appear gentler than in the full cohort.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch1_7",
+      "type": "multiple_choice",
+      "question": "How did K. Warner Schaie's Seattle Longitudinal Study separate age changes from cohort effects?",
+      "options": [
+        { "id": "a", "text": "By using sequential designs that track multiple birth cohorts repeatedly across time", "isCorrect": true },
+        { "id": "b", "text": "By testing only 80-year-olds once", "isCorrect": false },
+        { "id": "c", "text": "By ignoring educational differences completely", "isCorrect": false },
+        { "id": "d", "text": "By testing identical twins only at age 5", "isCorrect": false }
+      ],
+      "explanation": "Sequential designs combine cross-sectional and longitudinal comparisons across multiple cohorts.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch1_8",
+      "type": "multiple_choice",
+      "question": "What is the Hayflick limit?",
+      "options": [
+        { "id": "a", "text": "The finite number of times (~40–60) a normal human somatic cell can divide before entering senescence", "isCorrect": true },
+        { "id": "b", "text": "The maximum number of friends an older adult can maintain", "isCorrect": false },
+        { "id": "c", "text": "The maximum human heart rate during exercise", "isCorrect": false },
+        { "id": "d", "text": "The age at which retirement becomes mandatory", "isCorrect": false }
+      ],
+      "explanation": "Hayflick showed normal cells stop dividing after ~40–60 replications due to telomere shortening.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q7",
+      "id": "q_ap_ch1_9",
       "type": "multiple_choice",
-      "question": "What is the phenomenon of 'terminal drop' observed during tertiary aging?",
+      "question": "Which biological mechanism involves sugar molecules binding abnormally to collagen and elastin, stiffening tissues like arteries and eye lenses?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A rapid, precipitous decline in intellectual and cognitive functioning occurring in the final 1 to 2 years before death",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A sudden drop in body temperature during adolescence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The loss of primary teeth in childhood",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A decrease in flight altitude during air travel",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Cross-linking", "isCorrect": true },
+        { "id": "b", "text": "Telomerase activation", "isCorrect": false },
+        { "id": "c", "text": "Neurogenesis", "isCorrect": false },
+        { "id": "d", "text": "Selective optimization", "isCorrect": false }
       ],
-      "explanation": "Terminal drop is the steep acceleration of cognitive deterioration that heralds impending mortality during tertiary aging.",
+      "explanation": "Protein cross-linking (often via advanced glycation end-products) reduces tissue elasticity across skin, joints, and blood vessels.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q8",
+      "id": "q_ap_ch1_10",
       "type": "multiple_choice",
-      "question": "What is the theoretical maximum biological lifespan documented for the human species?",
+      "question": "What does 'inflammaging' refer to?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Approximately 122 years (exemplified by Jeanne Calment)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "85 years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "175 years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "70 years",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Chronic, low-grade systemic inflammation that increases with age and contributes to age-related disease", "isCorrect": true },
+        { "id": "b", "text": "Temporary swelling after an ankle sprain in teenagers", "isCorrect": false },
+        { "id": "c", "text": "Emotional anger during retirement", "isCorrect": false },
+        { "id": "d", "text": "Rapid lengthening of telomeres in older adults", "isCorrect": false }
       ],
-      "explanation": "The maximum verified biological human lifespan is 122 years and 164 days, established by Jeanne Calment.",
+      "explanation": "Inflammaging describes persistent low-level immune activation associated with aging tissues and senescent cells.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch1_11",
+      "type": "multiple_choice",
+      "question": "What is the goal of 'compression of morbidity'?",
+      "options": [
+        { "id": "a", "text": "Postponing chronic illness and disability so they occupy only a short period near the end of life", "isCorrect": true },
+        { "id": "b", "text": "Shortening total human lifespan to 60 years", "isCorrect": false },
+        { "id": "c", "text": "Replacing all hospitals with nursing homes", "isCorrect": false },
+        { "id": "d", "text": "Eliminating sleep in older adulthood", "isCorrect": false }
+      ],
+      "explanation": "Compression of morbidity expands healthspan—maximizing years lived in good functional health.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q9",
-      "type": "multiple_choice",
-      "question": "What is the central goal of James Fries' 'Compression of Morbidity' hypothesis?",
+      "id": "q_ap_ch1_12",
+      "type": "true_false",
+      "question": "Twin studies indicate that genetics accounts for roughly 20–30% of human longevity, leaving 70–80% to lifestyle, environment, and chance.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "To postpone the onset of chronic illness so that disability is squeezed into a brief window at the very end of life",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "To increase the number of years spent in chronic nursing care",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "To lower the average life expectancy to 50 years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "To replace all human nutrition with pharmaceutical pills",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Compression of morbidity aims to maximize vibrant healthspan and compress debilitating illness into the shortest possible terminal phase.",
+      "explanation": "True. While rare centenarians carry strong genetic resilience, most longevity variance is shaped by environment and behavior.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q10",
+      "id": "q_ap_ch1_13",
       "type": "multiple_choice",
-      "question": "What major methodological confounder severely distorts cross-sectional studies comparing different age cohorts at a single point in time?",
+      "question": "Which three components define Rowe and Kahn's (1997) Successful Aging model?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Cohort effects (generational differences in education, healthcare, and historical life experiences)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Practice effects from taking the test hundreds of times",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Selective participant attrition across a 50-year interval",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Hawthorne effect",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Low disease/disability risk, high cognitive and physical functioning, and active engagement with life", "isCorrect": true },
+        { "id": "b", "text": "High wealth, early retirement, and living alone", "isCorrect": false },
+        { "id": "c", "text": "Zero gray hair, 20/20 vision, and competitive athletics", "isCorrect": false },
+        { "id": "d", "text": "Emotional detachment and passive leisure", "isCorrect": false }
       ],
-      "explanation": "Cross-sectional designs confound chronological age with cohort effects—generational differences that mimic biological aging.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q11",
-      "type": "multiple_choice",
-      "question": "Why might a 30-year unadjusted longitudinal study underestimate true population-level cognitive decline in late life?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Selective attrition causes unhealthy and cognitively impaired participants to drop out, leaving an unusually resilient elite sample",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Because all longitudinal studies are completed in a single afternoon",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Because older participants deliberately give incorrect answers to trick researchers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because the tests become progressively easier every decade",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Selective attrition survivor bias leaves only the healthiest, most educated participants in later longitudinal follow-up waves.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q12",
-      "type": "multiple_choice",
-      "question": "Which research methodology was pioneered by K. Warner Schaie in the Seattle Longitudinal Study to isolate age, cohort, and time of measurement?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Cohort-sequential (cross-sequential) design",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Single-case naturalistic observation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pure static cross-sectional survey",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Retrospective autobiographical recall",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Schaie developed sequential designs combining cross-sectional and longitudinal approaches to disentangle age changes from cohort differences.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q13",
-      "type": "multiple_choice",
-      "question": "What did the Seattle Longitudinal Study discover regarding the timing of intellectual decline across adulthood?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Most cognitive abilities remain robust and stable until age 60–65, with significant normative decline rare before the mid-70s",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Intellectual capacity plummets to near-zero by age 35",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cognitive decline begins in utero and accelerates continuously",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Vocabulary is completely lost by age 50",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "SLS demonstrated that normative cognitive abilities remain stable through midlife, with notable decline typically deferred until age 74–80.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q14",
-      "type": "multiple_choice",
-      "question": "What is the critical distinction between legal competence and clinical decisional capacity in geropsychology?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Competence is a global judicial ruling by a judge; capacity is a task-specific clinical determination made by a healthcare clinician",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Competence applies only to finances, while capacity applies only to driving cars",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "There is no difference; both are synonyms in criminal court",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Capacity is permanent from birth, while competence changes daily",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Clinical capacity is evaluated by clinicians for a specific medical or research decision, whereas competence is a judicial determination.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q15",
-      "type": "multiple_choice",
-      "question": "Which of the following is NOT one of the four essential components of clinical decisional capacity?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Possessing a certified IQ score above 120",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Understanding the nature and risks of the decision",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Appreciating how the decision applies personally to oneself",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Communicating a consistent and voluntary choice",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The 4 elements of capacity are understanding, appreciation, reasoning, and expressing a choice. General IQ score is not a required element.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q16",
-      "type": "multiple_choice",
-      "question": "Who revolutionized dementia care in 1997 by introducing the concept of 'Malignant Social Psychology' in *Dementia Reconsidered*?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Tom Kitwood",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "B.F. Skinner",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Carl Jung",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "John Bowlby",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Tom Kitwood established person-centered dementia care, arguing that toxic social interactions accelerate cognitive deterioration.",
+      "explanation": "Rowe and Kahn highlighted disease avoidance, high functional capacity, and active social/productive engagement.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q17",
+      "id": "q_ap_ch1_14",
       "type": "multiple_choice",
-      "question": "What is 'elderspeak' and why is it considered harmful in clinical geropsychology?",
+      "question": "What is a common scholarly critique of Rowe and Kahn's Successful Aging model?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Using simplified, high-pitched baby talk with older adults, which induces stereotype threat and feelings of helplessness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Speaking in an ancient language that older adults do not comprehend",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Using medical terminology that patients request",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Speaking in low-pitch whispers to protect hearing",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Its strict 'low disease' criterion can imply that older adults with chronic conditions or disabilities are 'failing' at aging", "isCorrect": true },
+        { "id": "b", "text": "It ignores physical health entirely", "isCorrect": false },
+        { "id": "c", "text": "It forbids older adults from having friends", "isCorrect": false },
+        { "id": "d", "text": "It applies only to infants", "isCorrect": false }
       ],
-      "explanation": "Elderspeak infantilizes older adults, communicating an assumption of incompetence that damages self-esteem and task performance.",
+      "explanation": "Critics note that many older adults with chronic conditions experience high subjective well-being and adaptation.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch1_15",
+      "type": "multiple_choice",
+      "question": "In Baltes's SOC model, when an older pianist chooses to play a smaller repertoire of favorite pieces rather than dozens of new concertos, which component is this?",
+      "options": [
+        { "id": "a", "text": "Selection", "isCorrect": true },
+        { "id": "b", "text": "Compensation", "isCorrect": false },
+        { "id": "c", "text": "Attrition", "isCorrect": false },
+        { "id": "d", "text": "Senescence", "isCorrect": false }
+      ],
+      "explanation": "Narrowing one's repertoire to focus energy on personally meaningful goals is Selection.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q18",
+      "id": "q_ap_ch1_16",
       "type": "multiple_choice",
-      "question": "In Tom Kitwood's dialectical formula D = P + B + H + NI + SP, what does 'SP' represent?",
+      "question": "According to Becca Levy's Stereotype Embodiment Theory, how do cultural age stereotypes affect older adults?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Social Psychology (the interpersonal environment and quality of relationships)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sensory Processing speed",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Surgical Pathology reports",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sleep Quality duration",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Stereotypes internalized earlier in life become self-fulfilling in old age, shaping stress physiology, memory, and longevity", "isCorrect": true },
+        { "id": "b", "text": "Stereotypes have no measurable effect on physical health", "isCorrect": false },
+        { "id": "c", "text": "Only people over 90 ever hear age stereotypes", "isCorrect": false },
+        { "id": "d", "text": "Negative stereotypes boost cardiovascular recovery", "isCorrect": false }
       ],
-      "explanation": "In Kitwood's model, SP represents the Social Psychology surrounding the individual, which either supports or undermines personhood.",
+      "explanation": "Internalized positive vs. negative aging beliefs predict memory performance, functional recovery, and multi-year survival differences.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q19",
+      "id": "q_ap_ch1_17",
       "type": "multiple_choice",
-      "question": "What is 'diagnostic overshadowing' in the clinical assessment of older adults?",
+      "question": "What happens when older adults face 'stereotype threat' right before a memory test?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Falsely attributing treatable symptoms of illness or depression to 'just normal aging'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Using an X-ray machine that casts dark shadows on the lungs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Diagnosing two diseases on the exact same day",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Over-treating pediatric patients with elder medications",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Anxiety about confirming negative aging myths consumes working memory and lowers test scores", "isCorrect": true },
+        { "id": "b", "text": "Their recall automatically improves by 25%", "isCorrect": false },
+        { "id": "c", "text": "They permanently lose episodic memory", "isCorrect": false },
+        { "id": "d", "text": "They score identically to when instructions emphasize wisdom", "isCorrect": false }
       ],
-      "explanation": "Diagnostic overshadowing occurs when clinicians dismiss reversible secondary pathology as inevitable primary senescence.",
+      "explanation": "Reminding older adults of negative memory stereotypes induces performance-disrupting threat, which disappears when tests are framed neutrally.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q20",
-      "type": "multiple_choice",
-      "question": "When administering a cognitive battery to an older client with high-frequency presbycusis, how should the clinician adapt their vocal delivery?",
+      "id": "q_ap_ch1_18",
+      "type": "true_false",
+      "question": "Using high-pitched, overly simplified 'elderspeak' with cognitively intact older adults can undermine autonomy and self-efficacy.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Speak in a lower, resonant vocal pitch with clear articulation rather than shouting loudly in a high pitch",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Shout at maximum volume directly into the client's ear canal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Speak in rapid, whispered sentences without pausing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Use sign language exclusively without asking the client",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Shouting raises vocal frequency, exacerbating presbycusis; speaking in a lower pitch directly targets preserved lower auditory frequencies.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q21",
-      "type": "multiple_choice",
-      "question": "How does the 'Flynn Effect' confound historical cross-sectional comparisons of intelligence across generations?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Each successive generation in the 20th century scored higher on IQ tests due to improvements in nutrition, schooling, and environmental complexity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Generations born earlier were genetically superior in working memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "IQ scores have declined by 30 points every decade worldwide",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Computer technology eliminated human cognitive processing",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Flynn Effect reflects secular generational IQ gains, making younger cohorts score higher for reasons unrelated to biological aging.",
-      "xpReward": 10,
-      "difficulty": 3
-    },
-    {
-      "id": "ch1_q22",
-      "type": "multiple_choice",
-      "question": "Why is geropsychology described as moving from a 'deficit model' to an 'asset-based developmental model'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Because it emphasizes preserved crystallized wisdom, emotional regulation, and neuroplastic potential alongside physical adaptation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Because it denies that physical death ever occurs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Because older adults have more financial assets than young adults",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because it views young adults as biologically broken",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Modern lifespan psychology recognizes that growth, emotional mastery, and compensation coexist with biological declines throughout late life.",
+      "explanation": "True. Patronizing elderspeak signals incompetence and can provoke withdrawal or resistance.",
       "xpReward": 10,
       "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch1_19",
+      "type": "multiple_choice",
+      "question": "Growing up during the widespread adoption of smartphones and the internet is an example of which Baltesian developmental influence?",
+      "options": [
+        { "id": "a", "text": "Normative history-graded influence", "isCorrect": true },
+        { "id": "b", "text": "Normative age-graded influence", "isCorrect": false },
+        { "id": "c", "text": "Primary biological senescence", "isCorrect": false },
+        { "id": "d", "text": "Selective attrition", "isCorrect": false }
+      ],
+      "explanation": "Historical events and technological eras shared by a generation are normative history-graded influences.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch1_20",
+      "type": "multiple_choice",
+      "question": "Why is 'practice/retest effect' a concern in longitudinal cognitive aging studies?",
+      "options": [
+        { "id": "a", "text": "Participants improve simply from familiarity with taking the same test multiple times, masking true age-related change", "isCorrect": true },
+        { "id": "b", "text": "Participants forget how to read instructions on the second visit", "isCorrect": false },
+        { "id": "c", "text": "It only affects cross-sectional studies", "isCorrect": false },
+        { "id": "d", "text": "It makes every cohort appear 20 years older", "isCorrect": false }
+      ],
+      "explanation": "Repeated exposure to identical cognitive tests creates practice gains that can conceal subtle longitudinal declines.",
+      "xpReward": 10,
+      "difficulty": 2
     }
   ]
 }

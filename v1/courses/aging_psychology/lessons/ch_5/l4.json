@@ -1,99 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_5",
-  "title": "The Psychology of Retirement & Community Engagement",
-  "description": "Trace Robert Atchley's phases of retirement, bridge employment, volunteering, and the severe physical health risks of subjective loneliness.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Retirement & Community",
+  "title": "Loneliness, Social Isolation & Aging in Place",
+  "description": "Distinguish objective isolation from subjective loneliness and evaluate age-friendly community solutions.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Connection & Community",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Robert Atchley's Phases of Retirement 🏖️",
-      "content": "# Retirement Is a Process, Not an Event\n\nSociologist **Robert Atchley** overturned the simplistic view of retirement as an abrupt, single cliff-edge. Atchley conceptualized retirement as a dynamic psychological process involving distinct developmental phases:\n\n1. **Preretirement Phase**: Remote anticipation followed by immediate concrete planning (finances, timelines).\n2. **Honeymoon Phase**: Immediate post-exit euphoria (traveling, gardening, sleeping in, feeling like a perpetual vacation).\n3. **Disenchantment Phase**: The euphoria fades; a void appears. Feelings of boredom, loss of professional status, lack of structure, and depressive aimlessness.\n4. **Reorientation Phase**: Taking stock realistically, establishing a constructive routine, exploring new hobbies, or pursuing volunteer work.\n5. **Stability Phase**: A well-adjusted, satisfying lifestyle routine is maintained.\n6. **Termination Phase**: Loss of independence due to illness, where the retirement role is replaced by the sick or dependent role.\n\n### Modern Variations: Bridge Employment\nMany older adults bypass the abrupt cliff by taking **bridge employment**—part-time jobs, consulting, or phased retirement—which maintains social identity and cognitive stimulation while reducing workplace stress."
+      "title": "Isolation vs. Loneliness",
+      "content": "Though often used interchangeably, social isolation and loneliness are distinct:\n- Objective social isolation: having few social contacts, living alone, or rarely participating in groups.\n- Subjective loneliness: the painful perceived discrepancy between the social intimacy you WANT and what you HAVE. Someone living alone can feel deeply content, while someone in a crowded facility can feel acutely lonely."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: Atchley's Disenchantment Phase 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "A newly retired executive spent six months playing golf every day, but now feels restless, purposeless, and depressed. Which of Robert Atchley's retirement phases is he experiencing?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The Disenchantment phase, where the novelty of free time wears off and the loss of structured identity creates an existential void",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The Termination phase",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The Preretirement remote phase",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The Clinical Amnesia phase",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Disenchantment strikes when the initial vacation high evaporates, forcing the individual to build meaningful daily structure and identity.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Epidemic of Loneliness vs. Solitude 🌧️",
-      "content": "## Subjective Loneliness Kills\n\nNeuroscientist **John Cacioppo** revolutionized health psychology by proving that **loneliness is a biological warning signal** (analogous to hunger or physical pain) designed to alert a social mammal that they are dangerously isolated from the tribe.\n\n### Objective Isolation vs. Subjective Loneliness:\n* **Objective Social Isolation**: The measurable lack of social contacts, living alone, or infrequent human interactions.\n* **Subjective Loneliness**: The painful subjective feeling of emotional emptiness and perceived mismatch between desired and actual social intimacy. An older adult can live surrounded by staff in a crowded nursing home and be devastatingly lonely!\n\n### The Lethality of Chronic Loneliness:\n* Longitudinal meta-analyses led by Julianne Holt-Lunstad demonstrate that chronic subjective loneliness carries a health risk equivalent to **smoking 15 cigarettes a day**!\n* It increases systemic inflammation (upregulated NF-kB genes), elevates blood pressure, accelerates cognitive decline, and increases all-cause mortality risk by **26% to 32%**."
+      "title": "Why Loneliness Hurts Physical Health",
+      "content": "Julianne Holt-Lunstad's meta-analyses revealed that chronic social isolation and loneliness carry mortality risks comparable to smoking 15 cigarettes a day! John Cacioppo showed that chronic loneliness triggers hypervigilance for social threat, elevates cortisol and inflammation, fragments sleep, and accelerates cognitive decline."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: Subjective Loneliness vs. Objective Isolation 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "How does subjective loneliness differ from objective social isolation in epidemiological geropsychology?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Subjective loneliness is the distressing psychological feeling of emotional disconnectedness, which can occur even in the presence of other people",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Subjective loneliness only occurs in people who live on deserted islands",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Objective isolation is purely imaginary and has no physical effects",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They are identical terms with no clinical difference",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Subjective loneliness reflects the painful perception of emotional isolation and lack of belonging, regardless of how many people surround the individual.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Community Pro Tip: Generativity Through Civic Volunteering 🚀",
-      "content": "## Purpose-Driven Longevity: The Experience Corps\n\nIn Baltimore, researchers established **Experience Corps**—placing older adult volunteers as literacy tutors in public elementary schools:\n* **Outcomes for Children**: Significant gains in reading achievement and classroom behavior.\n* **Outcomes for Older Volunteers**: Increased functional brain activity in executive prefrontal regions, expanded social convoys, improved mobility, and lower depressive symptoms!\n* Generativity (giving back to younger generations) is one of the most potent psychological elixirs for late-life thriving!"
+      "title": "What Works—and What Doesn't—for Loneliness",
+      "content": "Simply herding lonely older adults into passive group mixers often fails because lonely individuals may fear rejection and withdraw. Cacioppo's meta-analysis found the most effective interventions target maladaptive social cognition (CBT reframing social threat), build genuine reciprocal roles (volunteering, mentoring), and remove practical barriers like hearing loss and transportation."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Isolation vs. Loneliness",
+      "content": "Differentiate objective contact count from subjective belonging.",
+      "quizData": {
+        "id": "q_ap_ch5_l4_1",
+        "type": "multiple_choice",
+        "question": "Which statement accurately captures the difference between social isolation and loneliness?",
+        "options": [
+          { "id": "a", "text": "Social isolation is an objective lack of social contacts, whereas loneliness is the subjective distress of feeling disconnected", "isCorrect": true },
+          { "id": "b", "text": "Living alone always causes severe loneliness", "isCorrect": false },
+          { "id": "c", "text": "People in crowded nursing homes can never feel lonely", "isCorrect": false },
+          { "id": "d", "text": "Loneliness has no measurable link to physical health", "isCorrect": false }
+        ],
+        "explanation": "Loneliness is about perceived quality and belonging, not merely headcount.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Aging in Place & Age-Friendly Communities",
+      "content": "Over 80% of older adults prefer 'aging in place'—staying in their own home and neighborhood safely. WHO Age-Friendly Cities and 'Village' mutual-aid networks support this through walkable sidewalks, accessible transit, grab bars/zero-step entries, and intergenerational housing."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Driving Cessation & Social Shrinking",
+      "content": "Giving up driving due to vision or reaction slowing is strongly linked to reduced out-of-home social contact and depressive symptoms unless reliable, dignified transit alternatives are arranged beforehand."
     }
   ]
 }

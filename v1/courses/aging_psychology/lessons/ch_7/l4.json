@@ -1,99 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_7",
-  "title": "Age-Friendly Environments & Assistive Technologies",
-  "description": "Apply Lawton's Environmental Press Model, the WHO Age-Friendly Cities framework, and universal design technologies for aging in place.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Environmental Design",
+  "title": "Late-Life Depression, Anxiety & Suicide Prevention",
+  "description": "Differentiate depression-related pseudodementia from neurocognitive decline and identify safety risks.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Late-Life Mood & Safety",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Lawton's Environmental Press Model 🏢",
-      "content": "# Person-Environment Fit\n\nHow does an older person's living environment shape their psychological functioning? In 1973, **M. Powell Lawton and Lucille Nahemow** introduced the **Competence and Environmental Press Model**.\n\n### The Two Core Variables:\n1. **Individual Competence**: The theoretical upper limit of a person's capacity to function (biological health, sensory acuity, motor stamina, cognitive functioning).\n2. **Environmental Press**: The demands, challenges, and barriers placed on the individual by their physical and social environment (e.g., steep stairs, icy sidewalks, poor lighting, fast pedestrian crosswalk timers).\n\n### The Adaptation Zone:\n* **Optimal Adaptation**: Occurs when environmental press matches personal competence.\n* **Excessive Press (Maladaptive Distress)**: When an older adult with low mobility lives in a third-floor walkup apartment with no elevator, environmental press overwhelms competence, triggering falls, panic, and functional disability.\n* **Deficient Press (Maladaptive Boredom / Atrophy)**: When a cognitively intact, mobile older adult is placed in an overprotective nursing home where staff perform every basic task for them, environmental press is too low, inducing learned helplessness, apathy, and cognitive decay."
+      "title": "How Late-Life Depression Looks Different",
+      "content": "Clinical depression is NOT a normal part of aging! Healthy community-dwelling older adults actually have lower rates of major depression than young adults, yet rates spike sharply among medically ill, hospitalized, or isolated elders. Older adults often present less with overt sadness and more with apathy, fatigue, insomnia, appetite loss, physical aches, and 'vascular depression' linked to frontostriatal white-matter changes."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: Environmental Press Model 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "According to Lawton and Nahemow's Environmental Press Model, what occurs when environmental press is excessively low relative to an older adult's high competence?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Learned helplessness, boredom, sensory deprivation, and accelerated functional atrophy",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Physical fracture of the femoral neck",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Immediate cure of all biological aging",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Severe hypertensive crisis",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "When the environment demands too little, individuals lose stimulation, leading to apathy, boredom, and learned dependency.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "WHO Age-Friendly Cities & Universal Design 🌐",
-      "content": "## Building Society for All Ages\n\nThe World Health Organization (WHO) launched the **Age-Friendly Cities and Communities** initiative to build environments that foster healthy aging across 8 core domains:\n\n1. **Outdoor Spaces & Buildings**: Well-maintained sidewalks, non-slip surfaces, ample park benches, and accessible ramps.\n2. **Transportation**: Affordable, reliable public transit with low-step boarding and extended pedestrian crosswalk signals.\n3. **Housing**: Universal design (zero-step entryways, curbless roll-in showers, lever door handles instead of twisting knobs).\n4. **Social Participation**: Accessible, affordable community gatherings.\n5. **Respect & Social Inclusion**: Programs combating public ageism.\n6. **Civic Participation & Employment**: Flexible post-retirement volunteer and work opportunities.\n7. **Communication & Information**: High-contrast, large-print public signage and digital literacy training.\n8. **Community Support & Health Services**: Decentralized neighborhood medical and psychological clinics."
+      "title": "Depression-Related 'Pseudodementia' vs. Alzheimer's",
+      "content": "Severe depression slows concentration so much it can mimic dementia—yet key clues distinguish them:\n- Depression: relatively rapid onset over weeks/months, patient is acutely distressed by memory slips, frequently answers 'I don't know' without trying, yet improves with encouragement/cues.\n- Alzheimer's: insidious multi-year onset, patient often minimizes deficits or confabulates ('tries hard and misses'), and cues fail to restore recent encoding."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: Universal Design for Aging in Place 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "Which of the following architectural modifications exemplifies Universal Design principles supporting 'Aging in Place'?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Curbless roll-in showers, zero-step home entries, lever-style door handles, and wide hallways accommodating walkers or wheelchairs",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Installing spiral staircases with no handrails",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Replacing all electric lighting with flickering candles",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Removing all doors and windows from the home",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Universal design principles eliminate physical barriers (stairs, thresholds, awkward door knobs), enabling individuals to live independently as mobility changes.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Technology Pro Tip: Smart Assistive Tech Without Surveillance 🚀",
-      "content": "## Ethical Ambient Assistive Technology\n\nModern smart home sensors promote aging in place without invading privacy:\n* **Radar/Infrared Fall Sensors**: Detect falls through walls via micro-doppler radar without requiring intrusive cameras in private bedrooms or bathrooms.\n* **Smart Voice Assistants**: Allow an older adult with severe arthritis to turn on lights, adjust thermostats, and call family members hands-free!\n* Thoughtful technology lowers environmental press, restoring independence and dignity."
+      "title": "Anxiety & Effective Psychotherapies",
+      "content": "Generalized anxiety and fear of falling are common yet under-recognized in older adults. Evidence-based therapies—especially Cognitive Behavioral Therapy (CBT), Problem-Solving Therapy (PST), and Behavioral Activation—work just as effectively for older adults as for younger adults when paced clearly!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Depression vs. Dementia",
+      "content": "Identify the clinical clue pointing toward late-life depression.",
+      "quizData": {
+        "id": "q_ap_ch7_l4_1",
+        "type": "multiple_choice",
+        "question": "Which testing pattern points more toward late-life depression ('pseudodementia') than toward Alzheimer's dementia?",
+        "options": [
+          { "id": "a", "text": "Subacute onset over weeks, high distress about forgetting, frequent 'I don't know' responses, and strong benefit from cueing", "isCorrect": true },
+          { "id": "b", "text": "Gradual 4-year decline with intact immediate effort and failure to benefit from recognition cues", "isCorrect": false },
+          { "id": "c", "text": "Sudden visual hallucinations with parkinsonian stiffness", "isCorrect": false },
+          { "id": "d", "text": "Stepwise drops following multiple strokes", "isCorrect": false }
+        ],
+        "explanation": "Depressed patients often give up quickly ('I don't know') due to low motivation/psychomotor slowing, yet retain encoding capacity when prompted.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Suicide Risk in Older Adults",
+      "content": "Older adults—particularly men aged 75 and older—have some of the highest suicide mortality rates of any demographic group. Unlike younger attempters, older adults often use more lethal means, plan carefully, and give fewer warnings, driven by untreated depression, chronic pain, loss of autonomy, or recent bereavement."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Never Dismiss Hopelessness as 'Natural at That Age'",
+      "content": "Assuming an 80-year-old 'has every reason to be depressed' is dangerous ageism. Asking directly and compassionately about hopelessness or thoughts of death, treating pain and depression, and rebuilding social connection save lives."
     }
   ]
 }

@@ -1,18 +1,24 @@
 {
   "id": "project1",
-  "title": "Comprehensive Psychopathology Case Formulation: Comorbid Anxiety & Mood Disorder",
-  "description": "Synthesize the HPA axis, GAD-7/PHQ-9 screening, and DSM-5-TR diagnostic criteria to formulate a complete clinical assessment of a complex clinical intake.",
-  "difficulty": "Intermediate",
-  "estimatedHours": "3-5",
-  "problemStatement": "You are a clinical psychologist completing an intake evaluation for 'Vivian', a 36-year-old corporate accountant referred by her physician. Vivian reports a 9-month history of unremitting dread regarding workplace restructuring, family finances, and her children's health. She suffers from constant trapezius muscle rigidity, tension headaches, and initial insomnia. Additionally, over the last 6 weeks, Vivian notes that her mood has plummeted: she has lost all interest in playing the piano (her lifelong passion), wakes at 3:45 AM every morning in a pit of hopelessness, has lost 11 pounds without dieting, and struggles with profound psychomotor fatigue. Her intake scores reveal a GAD-7 score of 18 (Severe Anxiety) and a PHQ-9 score of 19 (Moderately Severe Depression). Her laboratory tests (TSH, free T4, CBC, metabolic panel) are completely normal.\n\n### Your Deliverables:\n1. **Diagnostic Formulations Under DSM-5-TR**:\n   - Provide primary and secondary diagnoses: Generalized Anxiety Disorder (GAD) comorbid with Major Depressive Disorder (MDD), Single Episode, Severe, With Melancholic Features.\n   - Defend your diagnoses with explicit criterion mappings from the intake case.\n2. **Biological & Neuroendocrine Synthesis**:\n   - Deconstruct Vivian's chronic stress biology: track the HPA axis cascade (CRH -> ACTH -> Cortisol), allostatic load, and the neurotoxic effects of chronic hypercortisolemia on hippocampal neurogenesis and BDNF.\n3. **Cognitive Triad & Borkovec Formulation**:\n   - Analyze her anxiety using Borkovec's Cognitive Avoidance Theory and deconstruct her depressive symptoms using Aaron Beck's Negative Cognitive Triad (Self, World, Future).\n4. **Integrated Treatment Plan**:\n   - Formulate a stepped-care treatment plan combining first-line pharmacotherapy (SSRI/SNRI titration) with evidence-based psychotherapy (CBT incorporating Behavioral Activation and cognitive restructuring).",
+  "title": "Panic & Agoraphobia Exposure Hierarchy Designer",
+  "description": "Construct a graduated interoceptive and in vivo exposure hierarchy with safety-behavior fading.",
+  "difficulty": "Beginner",
+  "estimatedHours": "2-3",
+  "problemStatement": "A 31-year-old client experiences recurrent unexpected panic attacks (palpitations, dizziness, derealization) and now avoids subways, crowded grocery stores, and highway driving unless accompanied by her partner and carrying a bottle of water and unprescribed lorazepam. Design a structured 10-step combined interoceptive and in vivo exposure hierarchy using Subjective Units of Distress (SUDS, 0–100) and inhibitory learning principles.",
   "requirements": [
-    "Construct an explicit DSM-5-TR symptom mapping table for both GAD and MDD.",
-    "Formulate an in-depth biological analysis detailing the HPA axis and hippocampal BDNF neuroplasticity.",
-    "Deconstruct her cognitive patterns across Borkovec's avoidance model and Beck's Cognitive Triad.",
-    "Design a coordinated pharmacotherapeutic and psychotherapeutic treatment blueprint."
+    "Include at least 4 interoceptive exercises (e.g., hyperventilation, straw breathing, spinning) targeting specific feared bodily sensations.",
+    "Include at least 6 graduated in vivo situational steps ranging from 30 to 95 SUDS.",
+    "Specify explicit safety behaviors to fade at each tier (e.g., partner accompaniment, rescue pills, sitting near exits).",
+    "Formulate testable expectancy-violation predictions before and after exposure trials."
   ],
   "hints": [
-    "Notice the co-occurrence of chronic GAD (9 months) with an acute major depressive plunge (6 weeks).",
-    "Identify her early-morning awakening and unreactive anhedonia as indicative of the melancholic specifier."
+    "Inhibitory learning focuses on violating catastrophic expectancies ('I will faint or die') rather than merely waiting for SUDS to drop.",
+    "Vary contexts and combine interoceptive sensations with real-world situations once single trials are mastered."
+  ],
+  "rubric": [
+    "Accurate identification of panic-agoraphobia maintenance cycle (fear of fear + avoidance).",
+    "Clinically realistic SUDS progression from mild to high difficulty.",
+    "Complete removal/fading of subtle safety behaviors.",
+    "Clear expectancy-violation framing rather than reassurance-seeking."
   ]
 }

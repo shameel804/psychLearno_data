@@ -1,12 +1,12 @@
 {
   "id": "task2",
   "chapterId": "ch_2",
-  "title": "Designing a Token Economy Behavior Modification Protocol",
-  "description": "Engineer a complete Applied Behavior Analysis token economy intervention for pediatric medical compliance, specifying exchange ratios, fading, and extinction burst safeguards.",
+  "title": "Schedule Extinction Challenge",
+  "description": "Explain why checking email or social feeds on a variable-interval/ratio schedule resists extinction.",
   "estimatedMinutes": 15,
-  "problemStatement": "You are hired as a behavioral consultant for a pediatric diabetes unit where young patients frequently refuse daily blood glucose monitoring and insulin injections.\n\n### Your Program Design Requirements:\n1. **Target Behaviors & Operational Definitions**: Define 3 discrete, measurable target behaviors (e.g., holding still for finger-prick within 60 seconds).\n2. **Token Economy Architecture**: Design the token system, specifying conditioned reinforcers (e.g., color-coded stamps), delivery timing, and an itemized 'Reward Menu' of backup reinforcers with exchange values.\n3. **Schedule Fading Plan**: Outline how the reinforcement schedule will transition from Continuous Reinforcement (CRF) during initial acquisition to Variable Ratio (VR) or Variable Interval (VI) to promote resistance to extinction.\n4. **Mitigating Extinction Bursts**: Detail how staff will handle the temporary spike in resistance and emotional distress (extinction burst) when old non-compliant behaviors are placed on strict extinction.",
+  "problemStatement": "Why is it much harder to stop refreshing a social-media feed or inbox (where interesting updates appear unpredictably) than to stop pressing a broken vending machine button that previously delivered a snack every single time? Connect your answer to the Partial Reinforcement Extinction Effect (PREE).",
   "hints": [
-    "Hint 1: Tokens should be delivered immediately upon behavior completion to maintain high temporal contiguity.",
-    "Hint 2: An extinction burst is an immediate, temporary surge in frequency and intensity of unwanted behavior when reinforcement is first withheld."
+    "Under continuous reinforcement, the very first few unreinforced attempts signal immediately that the rule changed.",
+    "Under variable reinforcement, long dry spells already happened during training, so extinction feels normal for many attempts."
   ]
 }

@@ -1,99 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_6",
-  "title": "Choice Architecture, Nudge Theory & The Paradox of Choice",
-  "description": "Explore Richard Thaler and Cass Sunstein's nudge interventions, libertarian paternalism, default architecture, and Barry Schwartz's choice overload.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Choice Architecture",
+  "title": "Self-Control, Implementation Intentions & Ulysses Contracts",
+  "description": "Use precommitment, temptation bundling, and environmental design to align today with tomorrow.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Self-Regulation",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Designing the Choice Environment: Nudge Theory 🍎",
-      "content": "# What is Choice Architecture?\n\nThere is no such thing as a 'neutral' design. The moment you arrange food in a cafeteria, list options on a website, or format a retirement enrollment form, you are acting as a **Choice Architect**—structuring the physical or digital environment in which people make choices.\n\nIn 2008, Nobel laureate **Richard Thaler and legal scholar Cass Sunstein** introduced **Nudge Theory** under the philosophy of **Libertarian Paternalism**:\n* **Libertarian**: Individuals must remain completely free to choose whatever they want (no mandates, bans, or economic penalties).\n* **Paternalistic**: The choice architect arranges the environment to encourage choices that improve people's health, wealth, and well-being.\n\n### What Qualifies as a Nudge?\n* **A Pure Nudge**: Placing fresh fruit at eye level in a school cafeteria while putting sugary desserts on a lower shelf behind a counter (healthy choice is easier, but desserts are still freely available).\n* **NOT a Nudge**: Banning soda, taxing sugary snacks, or fining people who eat junk food (those are mandates or economic price distortions)!\n* **The Fly in the Urinal**: Etching the image of a housefly near the drain of urinals at Amsterdam's Schiphol Airport reduced spillage by 80% by providing an unconscious visual target!"
+      "title": "Situational Self-Control Beats Raw Willpower",
+      "content": "Angela Duckworth and Wilhelm Hofmann found that people with high 'self-control' actually **resist fewer temptations** day-to-day—because they **design environments** to avoid temptations altogether! Precommitting while cool-headed (**Ulysses contracts**, like tying Odysseus to the mast) removes impulsive exits before hot temptation strikes."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: Defining a Nudge 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "Which of the following interventions qualifies as a 'nudge' according to Thaler and Sunstein's criteria?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Passing a law imposing a 25% tax on sugary soft drinks",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Automatically enrolling new corporate employees into a 401(k) pension plan, while allowing them to opt out with a single click",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Legally banning the sale of gasoline-powered vehicles",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Mandating a 10-year prison sentence for financial fraud",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Automatic enrollment with an easy opt-out alters the default choice architecture without restricting freedom of choice or introducing economic penalties, making it a classic nudge.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Curse of Abundance: The Paradox of Choice 🍓",
-      "content": "# Does More Choice Always Mean More Happiness?\n\nClassical economics asserts that expanding consumer options strictly increases welfare: more variety guarantees that everyone can find their ideal match. However, psychologist **Barry Schwartz (2004)** revealed **The Paradox of Choice**: excessive options cause paralysis, anxiety, and profound dissatisfaction.\n\n### The Gourmet Jam Study: Sheena Iyengar & Mark Lepper (2000)\nResearchers set up a tasting booth with exotic Wilkin & Sons jams at an upscale grocery store:\n* **Extensive-Choice Condition**: Displaying **24 different flavors** of gourmet jam.\n* **Limited-Choice Condition**: Displaying **6 different flavors** of gourmet jam.\n\n### The Startling Results:\n* **Attracting Attention**: The 24-jam display attracted more browsers (60% stopped vs. 40% for the 6-jam booth).\n* **Actual Purchasing Behavior**: \n  * At the **6-jam display**, **30% of shoppers actually bought a jar**!\n  * At the **24-jam display**, **only 3% of shoppers bought a jar**!\n* Having 24 choices caused cognitive overload: shoppers struggled to compare trade-offs, anticipated future regret, and walked away empty-handed!"
+      "title": "Temptation Bundling & Implementation Intentions",
+      "content": "- **Temptation Bundling (Katy Milkman):** Pair a guilty pleasure *exclusively* with a virtuous chore (only watch your favorite show while folding laundry or cycling).\n- **Implementation Intentions (Gollwitzer):** Pre-plan exact 'If-Then' triggers (*'If it is 7:30 AM and I finish coffee, then I open my textbook for 20 minutes'*) so you don't negotiate with yourself daily."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Check: Maximizers vs Satisficers 🛒",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "In Barry Schwartz's decision-making taxonomy, how do 'Maximizers' differ from 'Satisficers'?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Maximizers only shop at wholesale warehouse stores",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Maximizers exhaustively search for the absolute best possible option and experience high post-choice regret, while Satisficers settle for an option that meets their threshold of 'good enough' and report higher life satisfaction",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Satisficers suffer from severe clinical depression",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Maximizers make all their choices using System 1 heuristics",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Maximizers seek the absolute best outcome, requiring exhaustive comparisons that breed regret and FOMO; Satisficers choose options that meet an acceptable threshold, enjoying greater peace of mind.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Product Design Hack: Curated Choice Architecture 🎯",
-      "content": "## Eliminating Choice Paralysis in Software & Business\n\nWhen designing SaaS pricing tiers, consumer products, or menus:\n* **Limit Core Options to Three**: Goldilocks pricing (Basic, Pro, Enterprise). Humans easily process triads.\n* **Designate a Clear Default**: Mark one tier as *'Most Popular / Recommended'*.\n* **Prune Decision Fatigue**: Do not force users to make 15 micro-decisions during onboarding. Provide pre-configured, evidence-based defaults that work seamlessly out of the box!"
+      "title": "Save More Tomorrow",
+      "content": "Richard Thaler and Shlomo Benartzi's *Save More Tomorrow* program lets employees precommit today to automatically save a slice of *future* pay raises—turning present bias and status quo bias into allies!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Apply self-control architecture.",
+      "quizData": {
+        "id": "l4_q1",
+        "type": "multiple_choice",
+        "question": "How did Richard Thaler and Shlomo Benartzi's 'Save More Tomorrow' program dramatically boost retirement savings?",
+        "options": [
+          { "id": "opt1", "text": "Employees precommitted in advance to divert a portion of future raises automatically, neutralizing loss aversion and present bias", "isCorrect": true },
+          { "id": "opt2", "text": "It lectured employees daily on exponential discounting", "isCorrect": false },
+          { "id": "opt3", "text": "It cut current take-home pay immediately", "isCorrect": false },
+          { "id": "opt4", "text": "It offered 24 different stock menus", "isCorrect": false }
+        ],
+        "explanation": "Future-dated precommitment avoids feeling a pay cut today, and automatic defaults harness inertia.",
+        "xpReward": 10
+      }
     }
   ]
 }

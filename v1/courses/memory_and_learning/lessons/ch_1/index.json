@@ -1,36 +1,43 @@
 {
+  "chapterId": "ch_1",
+  "title": "Classical Conditioning & Associative Foundations",
+  "description": "Master Pavlovian acquisition, extinction, blocking, and Rescorla-Wagner prediction error.",
   "lessons": [
     {
       "id": "l1",
-      "title": "Non-Associative Learning: Habituation, Sensitization & Dual-Process Theory",
-      "description": "Explore how single stimuli modify behavioral responsiveness without association, examining habituation, sensitization, and Kandel's Aplysia neurobiology.",
-      "xpReward": 25,
-      "estimatedMinutes": 6,
-      "section": "Foundations of Learning"
-    },
-    {
-      "id": "l2",
-      "title": "Pavlovian Conditioning: UCS, UCR, CS, and CR Dynamics",
-      "description": "Master the classical conditioning paradigm discovered by Ivan Pavlov, dissecting stimulus-response components and temporal contingency arrangements.",
-      "xpReward": 25,
-      "estimatedMinutes": 7,
+      "title": "Pavlovian Acquisition, Timing & Extinction",
+      "description": "Trace US, UR, CS, CR, trace vs. delay conditioning, and spontaneous recovery.",
+      "order": 1,
+      "xpReward": 35,
+      "estimatedMinutes": 15,
       "section": "Classical Conditioning"
     },
     {
+      "id": "l2",
+      "title": "Generalization, Discrimination & Higher-Order Links",
+      "description": "Understand stimulus gradients, conditioned inhibition, and second-order conditioning.",
+      "order": 2,
+      "xpReward": 35,
+      "estimatedMinutes": 15,
+      "section": "Associative Dynamics"
+    },
+    {
       "id": "l3",
-      "title": "Conditioning Phenomena: Acquisition, Extinction & Generalization",
-      "description": "Trace the lifecycle of a conditioned response from acquisition curves to extinction, spontaneous recovery, renewal, and stimulus generalization gradients.",
-      "xpReward": 25,
-      "estimatedMinutes": 7,
-      "section": "Conditioning Dynamics"
+      "title": "Rescorla-Wagner Model & Kamin's Blocking",
+      "description": "See why prediction error—not mere co-occurrence—drives associative learning.",
+      "order": 3,
+      "xpReward": 35,
+      "estimatedMinutes": 15,
+      "section": "Cognitive Conditioning"
     },
     {
       "id": "l4",
-      "title": "Biological Preparedness, The Garcia Effect & Higher-Order Conditioning",
-      "description": "Investigate evolutionary constraints on learning, taste aversion mechanisms violating equipotentiality, and multi-tier second-order conditioning chains.",
-      "xpReward": 25,
-      "estimatedMinutes": 7,
-      "section": "Advanced Conditioning"
+      "title": "Biological Preparedness, Taste Aversion & Exposure",
+      "description": "Explore Garcia's taste aversion, drug tolerance cues, and clinical extinction therapy.",
+      "order": 4,
+      "xpReward": 40,
+      "estimatedMinutes": 15,
+      "section": "Preparedness & Applications"
     }
   ]
 }

@@ -1,668 +1,282 @@
 {
   "id": "quiz_ch_8",
   "chapterId": "ch_8",
-  "title": "Chapter 8 Mastery Quiz: Contemporary Trends, Diversity & the Replication Crisis",
-  "description": "Demonstrate comprehensive mastery of WEIRD sampling, evolutionary genetics, open science reforms, and computational neuroscience.",
+  "title": "Chapter 8 Mastery Quiz",
+  "description": "Assess your understanding of cognitive neuroscience, cross-cultural psychology, pioneers, and open science.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch8_q1",
       "type": "multiple_choice",
-      "question": "What proportion of participants in top psychological journals came from Western nations in Henrich et al.'s 2010 survey?",
+      "question": "Which two researchers are credited with coining the term 'cognitive neuroscience' in the late 1970s to unite brain science and cognitive psychology?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Roughly 96% of participants (from nations representing only 12% of the globe)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Exactly 50%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Less than 10%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "100% of participants were from Antarctica",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Michael Gazzaniga and George Miller", "isCorrect": true },
+        { "id": "opt2", "text": "John Watson and Ivan Pavlov", "isCorrect": false },
+        { "id": "opt3", "text": "Sigmund Freud and Carl Jung", "isCorrect": false },
+        { "id": "opt4", "text": "Edward Titchener and Wilhelm Wundt", "isCorrect": false }
       ],
-      "explanation": "Henrich et al. showed that 96% of subjects were drawn from WEIRD nations representing only 12% of the global population.",
+      "explanation": "Gazzaniga and Miller brought cognitive scientists and neuroscientists together under cognitive neuroscience.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch8_q2",
       "type": "multiple_choice",
-      "question": "Why did San hunter-gatherers of the Kalahari Desert not fall prey to the M\u00fcller-Lyer optical illusion?",
+      "question": "Who conducted the landmark longitudinal memory studies with Patient H.M., proving the hippocampus is essential for new declarative memory?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They grew up in a non-carpentered visual environment lacking urban right-angle architectural corners",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They had superhuman genetic visual acuity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They were blind in one eye",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They refused to look at the test paper",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Brenda Milner", "isCorrect": true },
+        { "id": "opt2", "text": "Mary Cover Jones", "isCorrect": false },
+        { "id": "opt3", "text": "Evelyn Hooker", "isCorrect": false },
+        { "id": "opt4", "text": "Karen Horney", "isCorrect": false }
       ],
-      "explanation": "The 'carpentered world' hypothesis explains that individuals in non-carpentered environments do not interpret acute/obtuse angles as depth markers.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q3",
-      "type": "multiple_choice",
-      "question": "In cross-cultural cognition, how does East Asian cognitive style generally compare to Western cognitive style?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "East Asian cognition tends to be more holistic and relationship-centered; Western cognition tends to be more analytic and object-centered",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "East Asians have no working memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Westerners cannot perceive colors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Both cognitive styles are 100% identical in every culture",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Richard Nisbett's work demonstrated holistic, relational processing in East Asian populations versus analytic, categorized processing in Western populations.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q4",
-      "type": "multiple_choice",
-      "question": "What is the primary premise of modern Evolutionary Psychology?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Human psychological mechanisms are specialized cognitive adaptations shaped by natural selection in ancestral environments",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "All human behaviors are learned from television",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Animals evolved from computers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Humans will stop evolving within 10 years",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Evolutionary psychology analyzes human cognitive mechanisms as functional adaptations to ancestral survival and reproductive challenges.",
+      "explanation": "Brenda Milner's work with H.M. transformed the neuropsychology of memory.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q5",
+      "id": "ch8_q3",
       "type": "multiple_choice",
-      "question": "What does heritability (h^2) measure in behavioral genetics?",
+      "question": "Which Nobel Prize-winning neuroscientist pioneered split-brain research showing hemispheric specialization?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The proportion of observable variance in a trait within a population attributable to genetic variation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The exact percentage of an individual person's trait caused by their parents' genes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The speed of neural transmission across generations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The likelihood that a mutation will cause immediate death",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Roger Sperry", "isCorrect": true },
+        { "id": "opt2", "text": "B. F. Skinner", "isCorrect": false },
+        { "id": "opt3", "text": "Hermann Ebbinghaus", "isCorrect": false },
+        { "id": "opt4", "text": "Carl Rogers", "isCorrect": false }
       ],
-      "explanation": "Heritability estimates the proportion of phenotypic variation within a specific population that is accounted for by genetic variance.",
+      "explanation": "Roger Sperry won the 1981 Nobel Prize for split-brain discoveries.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch8_q4",
+      "type": "multiple_choice",
+      "question": "Which neuroimaging technique offers millisecond-level temporal precision for tracking brain electrical responses to stimuli?",
+      "options": [
+        { "id": "opt1", "text": "EEG / Event-Related Potentials (ERP)", "isCorrect": true },
+        { "id": "opt2", "text": "Phrenological calipers", "isCorrect": false },
+        { "id": "opt3", "text": "Trained introspection", "isCorrect": false },
+        { "id": "opt4", "text": "Nonsense syllable savings", "isCorrect": false }
+      ],
+      "explanation": "EEG/ERP tracks electrical neural activity on a millisecond timescale, complementing fMRI's spatial precision.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch8_q5",
+      "type": "multiple_choice",
+      "question": "What warning did Joseph Henrich, Steven Heine, and Ara Norenzayan raise in their 2010 'WEIRD' paper?",
+      "options": [
+        { "id": "opt1", "text": "Over-reliance on Western, Educated, Industrialized, Rich, Democratic samples can distort claims about human universals", "isCorrect": true },
+        { "id": "opt2", "text": "Psychology should stop studying culture altogether", "isCorrect": false },
+        { "id": "opt3", "text": "All human groups perceive optical illusions identically", "isCorrect": false },
+        { "id": "opt4", "text": "College sophomores represent 99% of global diversity", "isCorrect": false }
+      ],
+      "explanation": "WEIRD populations often sit at extreme ends of global distributions on individualism, fairness norms, and even visual illusions.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch8_q6",
       "type": "multiple_choice",
-      "question": "How does epigenetics challenge rigid genetic determinism?",
+      "question": "Hazel Markus and Shinobu Kitayama contrasted independent self-construal (common in Western cultures) with what East Asian-emphasized pattern?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It demonstrates that environmental experiences turn genes on or off via molecular chemical tags without altering the underlying DNA sequence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It proves that genes do not exist",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It shows that DNA can be rewritten by conscious willpower alone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It proves that all twin studies were fraudulent",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Interdependent self-construal", "isCorrect": true },
+        { "id": "opt2", "text": "Radical behaviorism", "isCorrect": false },
+        { "id": "opt3", "text": "Interactive dualism", "isCorrect": false },
+        { "id": "opt4", "text": "Functional fixedness", "isCorrect": false }
       ],
-      "explanation": "Epigenetics demonstrates that environmental factors regulate gene activation (methylation/acetylation) dynamically throughout life.",
+      "explanation": "Interdependent self-construal emphasizes harmony, relational roles, and social connectedness.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q7",
       "type": "multiple_choice",
-      "question": "What shocking event occurred in 2011 that catalyzed psychology's Replication Crisis?",
+      "question": "Who became the first African American to earn a PhD in psychology (Clark University, 1920) and built Howard University's psychology department?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A top APA journal published a paper claiming statistically significant evidence for psychic precognition (ESP)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "All psychology departments were shut down by federal law",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Computers achieved general artificial superintelligence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sigmund Freud's personal diary proved he was an actor",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Francis Cecil Sumner", "isCorrect": true },
+        { "id": "opt2", "text": "Kenneth Clark", "isCorrect": false },
+        { "id": "opt3", "text": "G. Stanley Hall", "isCorrect": false },
+        { "id": "opt4", "text": "William James", "isCorrect": false }
       ],
-      "explanation": "Daryl Bem's 2011 JPSP paper reporting statistically significant precognition exposed deep flaws in standard statistical testing practices.",
+      "explanation": "Francis Cecil Sumner is widely honored as the 'father of Black psychology' in the United States.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q8",
       "type": "multiple_choice",
-      "question": "What is 'p-hacking' (or researcher degrees of freedom)?",
+      "question": "How did Mamie Phipps Clark and Kenneth Clark's doll studies influence U.S. history?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Manipulating data collection, removing outliers, and testing multiple variables until finding a statistically significant p < .05 result",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hacking into another researcher's password-protected laptop",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Writing peer-reviewed papers using artificial intelligence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Refusing to collect survey responses",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Their evidence on segregation's psychological harm was cited in Brown v. Board of Education (1954)", "isCorrect": true },
+        { "id": "opt2", "text": "They invented the Skinner box", "isCorrect": false },
+        { "id": "opt3", "text": "They founded the Leipzig laboratory", "isCorrect": false },
+        { "id": "opt4", "text": "They discovered classical conditioning", "isCorrect": false }
       ],
-      "explanation": "P-hacking involves opportunistically tweaking statistical choices until non-significant noise appears statistically significant.",
+      "explanation": "Their research demonstrated how racial segregation damaged children's self-esteem and racial identity.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q9",
       "type": "multiple_choice",
-      "question": "What is 'HARKing' in scientific research?",
+      "question": "Who was the first African American elected president of the American Psychological Association (1971)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hypothesizing After the Results are Known",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hearing Auditory Reflexes in Kittens",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Having All Researchers Know",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Hiding Academic Rejection Letters",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Kenneth Clark", "isCorrect": true },
+        { "id": "opt2", "text": "Francis Cecil Sumner", "isCorrect": false },
+        { "id": "opt3", "text": "Brian Nosek", "isCorrect": false },
+        { "id": "opt4", "text": "Roger Sperry", "isCorrect": false }
       ],
-      "explanation": "HARKing involves presenting post-hoc unexpected findings as if they were confirmatory predictions formulated prior to testing.",
+      "explanation": "Kenneth Clark served as APA president in 1971.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q10",
       "type": "multiple_choice",
-      "question": "What is the 'File Drawer Problem' (publication bias)?",
+      "question": "What did Evelyn Hooker's 1957 blind-rating study demonstrate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Academic journals primarily publish positive significant results, while null replication failures remain hidden away in file drawers",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Filing cabinets are a fire hazard in universities",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Researchers lose their questionnaires in office desks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Digital cloud storage makes physical paper files obsolete",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Independent clinicians could not distinguish psychological adjustment between heterosexual and gay men", "isCorrect": true },
+        { "id": "opt2", "text": "Introspection is reliable across cultures", "isCorrect": false },
+        { "id": "opt3", "text": "Split-brain patients cannot speak", "isCorrect": false },
+        { "id": "opt4", "text": "Variable-ratio schedules resist extinction", "isCorrect": false }
       ],
-      "explanation": "Publication bias leads to a distorted scientific literature where 20 failed replications are hidden while 1 false-positive lucky study is published.",
+      "explanation": "Hooker's rigorous empirical evidence helped dismantle the classification of homosexuality as a mental disorder.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q11",
       "type": "multiple_choice",
-      "question": "In the 2015 Open Science Collaboration Reproducibility Project led by Brian Nosek, what percentage of landmark psychology studies successfully replicated?",
+      "question": "What triggered psychology's 'replication crisis' in the 2010s?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Approximately 36% to 39%",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "100%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Exactly 0%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "85%",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Large-scale replication efforts showed many published findings from small, underpowered studies did not replicate reliably", "isCorrect": true },
+        { "id": "opt2", "text": "Psychologists stopped using statistics", "isCorrect": false },
+        { "id": "opt3", "text": "fMRI machines were banned worldwide", "isCorrect": false },
+        { "id": "opt4", "text": "Wundt's Leipzig lab burned down", "isCorrect": false }
       ],
-      "explanation": "Only about 36% to 39% of 100 examined psychological findings replicated their original significant findings.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q12",
-      "type": "multiple_choice",
-      "question": "What Open Science practice requires researchers to register their hypotheses, sample size, and analysis plans publicly before collecting data?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Preregistration",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Introspection",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Retraction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Extinction",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Preregistration locks down research plans beforehand, preventing post-hoc p-hacking and HARKing.",
+      "explanation": "Systematic replication projects exposed publication bias, low statistical power, and questionable research practices.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
+      "id": "ch8_q12",
+      "type": "multiple_choice",
+      "question": "What is 'p-hacking' in scientific research?",
+      "options": [
+        { "id": "opt1", "text": "Flexibly trying multiple analyses, exclusions, or stopping rules until a result crosses p < 0.05", "isCorrect": true },
+        { "id": "opt2", "text": "Using a large sample size before collecting data", "isCorrect": false },
+        { "id": "opt3", "text": "Publishing null findings openly", "isCorrect": false },
+        { "id": "opt4", "text": "Preregistering hypotheses in advance", "isCorrect": false }
+      ],
+      "explanation": "P-hacking inflates false-positive rates by exploiting analytical flexibility after seeing data.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
       "id": "ch8_q13",
       "type": "multiple_choice",
-      "question": "What is a 'Registered Report' in scientific publishing?",
+      "question": "What does 'HARKing' stand for in open-science critiques?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A format where peer review and publication acceptance occur before data collection, regardless of whether results turn out positive or null",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A paper that has been patented for corporate profit",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A police investigation of academic misconduct",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A government-censored medical study",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Hypothesizing After the Results are Known", "isCorrect": true },
+        { "id": "opt2", "text": "Helping Animals Reach Knowledge", "isCorrect": false },
+        { "id": "opt3", "text": "Humanistic Action Research Kinetics", "isCorrect": false },
+        { "id": "opt4", "text": "Hippocampal Activation Recall Keying", "isCorrect": false }
       ],
-      "explanation": "Registered Reports evaluate the methodology and theory prior to testing, eliminating publication bias against null results.",
+      "explanation": "Presenting an unexpected exploratory pattern as if it were a pre-planned prediction misleads readers about statistical confidence.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q14",
       "type": "multiple_choice",
-      "question": "Which of the following famous psychological claims failed to replicate under rigorous multisite open-science replication?",
+      "question": "How do 'Registered Reports' combat publication bias?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Social elderly priming (walking slower after unscrambling words about the elderly)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Classical conditioning of salivation in dogs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The existence of visual photoreceptor rods and cones",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Nerve conduction taking physical time",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Journals accept or reject a study based on its question and rigorous method BEFORE data are collected and results are known", "isCorrect": true },
+        { "id": "opt2", "text": "Journals only publish studies with p < 0.01", "isCorrect": false },
+        { "id": "opt3", "text": "Authors keep their methods secret until 10 years later", "isCorrect": false },
+        { "id": "opt4", "text": "Null results are automatically deleted", "isCorrect": false }
       ],
-      "explanation": "John Bargh's elderly priming effect was among several high-profile social psychology findings that failed robust replication.",
+      "explanation": "In-principle acceptance before results ensures well-designed null findings still enter the scientific record.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q15",
-      "type": "multiple_choice",
-      "question": "What is the Human Connectome Project seeking to construct?",
+      "type": "true_false",
+      "question": "Publication bias—often called the 'file-drawer problem'—occurs when null or non-significant findings are left unpublished while positive findings fill journals.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A comprehensive network wiring diagram of all anatomical and functional pathways in the human brain",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A complete list of every book ever written about psychology",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A worldwide database of Facebook friendships",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An artificial clone of Sigmund Freud",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The Human Connectome Project maps the complex structural and functional network topology of the living brain.",
+      "explanation": "The file-drawer problem distorts literature reviews by hiding studies that found no effect.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q16",
       "type": "multiple_choice",
-      "question": "What is 'Digital Phenotyping' in modern behavioral science?",
+      "question": "Which organization founded by Brian Nosek and colleagues has championed preregistration, open data badges, and the Reproducibility Project?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Continuous, real-time quantification of individual human behavior and mental states using sensors from smartphones and wearables",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Creating video game avatars that look like celebrities",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Taking photos of patients' teeth",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Printing 3D plastic brains",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Center for Open Science (COS)", "isCorrect": true },
+        { "id": "opt2", "text": "Leipzig Structuralist Guild", "isCorrect": false },
+        { "id": "opt3", "text": "Vienna Psychoanalytic Society", "isCorrect": false },
+        { "id": "opt4", "text": "Phrenology Institute", "isCorrect": false }
       ],
-      "explanation": "Digital phenotyping captures moment-by-moment behavioral data passively from consumer digital devices.",
+      "explanation": "The Center for Open Science (OSF) provides infrastructure and incentives for transparent, reproducible research.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q17",
       "type": "multiple_choice",
-      "question": "How do modern deep learning convolutional neural networks compare with the human visual ventral stream?",
+      "question": "What is 'statistical power' in experimental design, and why did replication reformers emphasize increasing it?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They exhibit striking functional similarities in hierarchical feature extraction from edges to complex object shapes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They have absolutely zero mathematical similarity to biological vision",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They are identical in every chemical detail including blood flow",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They were proven to be psychic by Daryl Bem",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The probability of detecting a true effect when one exists; larger samples produce more reliable effect estimates", "isCorrect": true },
+        { "id": "opt2", "text": "The electrical wattage of an fMRI scanner", "isCorrect": false },
+        { "id": "opt3", "text": "Using the smallest possible sample of 5 students", "isCorrect": false },
+        { "id": "opt4", "text": "Removing all control groups", "isCorrect": false }
       ],
-      "explanation": "Deep neural networks extract visual features in hierarchical tiers that closely model processing in mammalian visual cortex (V1 to IT cortex).",
-      "xpReward": 10,
-      "difficulty": 3
-    },
-    {
-      "id": "ch8_q18",
-      "type": "multiple_choice",
-      "question": "What is the historical cycle observed in the evolution of psychology from antiquity to the present?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "From philosophical contemplation of mind to biological laboratory science, to behavioral reduction, back to computational cognition and integrative neuroscience",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "From complete knowledge in ancient Greece to total ignorance today",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "From studying only animals to studying only plants",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "From computer programming back to stone-age superstition",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Psychology evolved from philosophy of mind to laboratory science, narrowed to behavior, and re-expanded into cognitive and integrative neuroscience.",
+      "explanation": "Underpowered studies miss real effects and produce noisy, exaggerated false positives.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q19",
+      "id": "ch8_q18",
       "type": "multiple_choice",
-      "question": "What movement within modern clinical psychology emphasizes relying strictly on treatments validated by randomized controlled trials (RCTs)?",
+      "question": "Which statement best summarizes the overarching historical arc of psychology from 1879 to today?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Evidence-Based Practice (Empirically Supported Treatments)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Orthodox Freudian Psychoanalysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Mesmeric Animal Magnetism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Phrenological Cranioscopy",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Successive schools expanded psychology's toolkit—integrating biology, cognition, culture, and rigorous self-correcting methods", "isCorrect": true },
+        { "id": "opt2", "text": "Psychology abandoned all experiments and returned to armchair philosophy", "isCorrect": false },
+        { "id": "opt3", "text": "Every historical school was 100% wrong and left zero useful ideas", "isCorrect": false },
+        { "id": "opt4", "text": "Modern psychology studies only introspection", "isCorrect": false }
       ],
-      "explanation": "Evidence-Based Practice mandates that clinical therapies demonstrate empirical efficacy in peer-reviewed randomized controlled trials.",
+      "explanation": "Each era—psychophysics, functionalism, behaviorism, Gestalt, humanism, cognition, neuroscience, and open science—added enduring tools.",
       "xpReward": 10,
       "difficulty": 1
+    },
+    {
+      "id": "ch8_q19",
+      "type": "true_false",
+      "question": "Cross-cultural research has shown that even some perceptual illusions, like the Müller-Lyer illusion, can vary across different built environments.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "People raised in 'carpentered' rectangular environments show stronger Müller-Lyer illusions than some non-carpentered groups.",
+      "xpReward": 10,
+      "difficulty": 2
     },
     {
       "id": "ch8_q20",
-      "type": "multiple_choice",
-      "question": "What did the Open Science movement reveal about the importance of scientific self-correction?",
+      "type": "true_false",
+      "question": "Open science practices like sharing raw data and code make it easier for independent teams to verify and build upon published findings.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A scientific discipline gains strength not by pretending to be infallible, but by transparently uncovering errors and reforming its methods",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Psychology should be eliminated from universities",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Scientists should never share their data with others",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All scientific papers before 2015 should be burned",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The replication crisis proved that science is defined by transparent institutional self-correction and reproducibility.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q21",
-      "type": "multiple_choice",
-      "question": "Which field of psychology investigates how neurological processes, genetic factors, and socio-cultural environments dynamically interact to produce mental health?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Biopsychosocial Model",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Classical Structuralism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cartesian Substance Dualism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Radical Behaviorism",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "George Engel's biopsychosocial model integrates biological, psychological, and social factors into a unified holistic framework.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q22",
-      "type": "multiple_choice",
-      "question": "What core philosophical quest connects Wilhelm Wundt's 1879 Leipzig lab with 21st-century artificial intelligence and neuroscience?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The fundamental endeavor to explain how conscious subjective experience and purposeful behavior emerge from physical systems",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The goal of proving that animals do not feel pain",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The attempt to replace human workers with steam machines",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The commercial advertising of sugar products",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "From Wundt to modern computational neuroscience, psychology's enduring quest is solving how subjective mind and behavior emerge from physical architecture.",
+      "explanation": "Transparency accelerates error detection, reproducibility, and cumulative scientific progress.",
       "xpReward": 10,
       "difficulty": 1
     }

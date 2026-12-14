@@ -1,12 +1,12 @@
 {
   "id": "task1",
   "chapterId": "ch_8",
-  "title": "Auditing a Tragedy of the Commons in Shared Engineering Cloud Compute",
-  "description": "Apply Garrett Hardin's resource dilemma framework and Ostrom's governing principles to resolve runaway server costs across competing engineering squads.",
-  "estimatedMinutes": 12,
-  "problemStatement": "A high-growth tech company provides an unmetered, centralized AWS cloud compute cluster shared across six autonomous development squads. Within nine months, monthly cloud infrastructure costs exploded from $30,000 to $220,000, bringing the company to the brink of fiscal insolvency.\n\nAn engineering audit reveals:\n* Squad Leads spin up massive GPU clusters for trivial testing jobs and leave them running continuously over weekends ('If I don't reserve these GPU instances now, Squad C will take them, and my team's sprint will stall').\n* Although all six squads recognize the company is bleeding money, each squad continues maximizing cluster consumption because withholding usage while others consume feels like playing the sucker.\n\n### Your Analytical Mission:\n1. **Hardin's Commons Formulation**: Deconstruct the cloud cluster crisis using Garrett Hardin's Tragedy of the Commons. Explain how individual rational self-interest drives collective economic disaster.\n2. **Tit-for-Tat & The Sucker Trap**: Explain why voluntary appeals from the CTO failed, highlighting how the fear of being exploited by free-riding squads prevented voluntary conservation.\n3. **Institutional Governance Architecture**: Apply Nobel laureate Elinor Ostrom's principles of governing the commons to design a structural quota, automated cost-identifiability tagging, and mutual monitoring framework to restore sustainable cooperation.",
+  "title": "Transforming Rival Teams with Jigsaw & Superordinate Goals",
+  "description": "Design a school or workplace intervention combining Sherif's superordinate goals and Aronson's Jigsaw interdependence.",
+  "estimatedMinutes": 15,
+  "problemStatement": "Two merged hospital departments (Day-Shift Nursing and Night-Shift Nursing) constantly blame each other for missed handoffs. Management tried hosting a pizza party ('mere contact'), which ended in arguments.\n\nExplain why the pizza party failed using Muzafir Sherif's Robbers Cave findings, and design a Jigsaw-style superordinate goal where neither shift can succeed without the other.",
   "hints": [
-    "Hint 1: Unmetered shared resources remove the cost from the individual user while concentrating the benefit, which triggers the tragedy of the commons.",
-    "Hint 2: Ostrom showed that clear boundary rules, graduated sanctions, and transparent mutual monitoring restore sustainable cooperation without heavy-handed external privatizations."
+    "Mere contact without equal-status shared goals often reinforces stereotypes (as in Robbers Cave dining-hall food fights).",
+    "Create an interdependent handoff checklist or patient-safety initiative where each shift holds unique essential information (Jigsaw) toward a shared ward award (superordinate goal)."
   ]
 }

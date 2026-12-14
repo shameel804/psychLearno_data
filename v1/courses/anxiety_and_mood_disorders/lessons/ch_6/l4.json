@@ -1,91 +1,56 @@
 {
   "id": "l4",
   "chapterId": "ch_6",
-  "title": "Medical Management & Psychosocial Interventions",
-  "description": "Master pharmacotherapy with lithium and mood stabilizers, and examine Interpersonal and Social Rhythm Therapy (IPSRT) daily protocols.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Integrated Treatment",
+  "title": "Genetics, Epigenetics & Stress-Diathesis Interaction",
+  "description": "Evaluate polygenic heritability, early-life adversity, inflammation, and biopsychosocial vulnerability.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Genetics & Environment",
   "slides": [
     {
-      "id": "s_ch6_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Pharmacotherapy: Mood Stabilizers & Antipsychotics 💊",
-      "content": "# The Medical Cornerstone of Bipolar Care\n\nBipolar disorder is a biological medical condition that **mandates pharmacotherapy**. Psychotherapy alone is insufficient to prevent manic relapses.\n\n### 1. Lithium (The Gold Standard Element)\n* **Efficacy**: Unmatched in acute mania, maintenance prophylaxis, and crucially, has documented **anti-suicidal properties** independent of mood stabilization.\n* **Narrow Therapeutic Index**: Effective serum levels are $0.6$ to $1.2\\text{ mEq/L}$. Levels $>1.5\\text{ mEq/L}$ cause severe toxicity (ataxia, coarse tremor, renal failure, seizures). Requires regular monitoring of serum levels, thyroid (TSH), and renal function (BUN/creatinine).\n\n### 2. Anticonvulsant Mood Stabilizers\n* **Valproate / Divalproex Sodium**: Highly effective for rapid-cycling bipolar and mixed episodes; requires liver panel and platelet monitoring.\n* **Lamotrigine**: First-line for bipolar depression prevention; requires slow titration to prevent lethal Stevens-Johnson syndrome rash.\n\n### 3. Atypical Antipsychotics\n* Medications like Quetiapine, Olanzapine, Aripiprazole, and Lurasidone stabilize both acute mania and bipolar depression by modulating dopamine D2 and serotonin 5-HT2A receptors."
+      "title": "Polygenic Heritability & Twin Studies",
+      "content": "Both anxiety and mood disorders are moderately to highly heritable, yet strictly polygenic (shaped by hundreds or thousands of small-effect genetic variants, not a single gene):\n• Generalized Anxiety & Panic Disorder: ~30–48% heritability.\n• Major Depressive Disorder: ~37% heritability (shared substantially with GAD genetics).\n• Bipolar Disorder: ~75–85% heritability.\n\nLarge genome-wide association studies (GWAS) show that older single-candidate-gene claims (like 5-HTTLPR alone) failed to replicate without massive polygenic context."
     },
     {
-      "id": "s_ch6_l4_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Epigenetics, Inflammation & Post's Kindling Hypothesis",
+      "content": "• Epigenetics: Early-life adversity (abuse, neglect) induces DNA methylation on stress-regulation genes such as NR3C1 (the glucocorticoid receptor gene), locking in heightened adult HPA reactivity.\n• Neuroinflammation: Elevated pro-inflammatory cytokines (IL-6, TNF-alpha, CRP) cross or signal across the blood-brain barrier, inducing 'sickness behavior' (fatigue, anhedonia, social withdrawal) and shunting tryptophan away from serotonin synthesis toward neurotoxic kynurenine.\n• Post's Kindling Hypothesis: First depressive or manic episodes are typically triggered by severe psychosocial stressors, whereas after multiple episodes, neurobiological sensitization lowers the threshold so minor stressors — or none at all — can trigger recurrence."
+    },
+    {
+      "id": "s3",
       "type": "quiz",
-      "title": "Quick Check: Lithium Clinical Monitoring 🧪",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of genetics, inflammation, and kindling.",
       "quizData": {
         "id": "q_ch6_l4_1",
         "type": "multiple_choice",
-        "question": "Why is rigorous, periodic blood monitoring mandatory for any patient prescribed lithium carbonate?",
+        "question": "What does Robert Post's 'kindling hypothesis' propose about recurrent mood episodes?",
         "options": [
           {
-            "id": "opt1",
-            "text": "Lithium has a narrow therapeutic window where blood levels slightly above the effective range cause severe neurotoxicity and renal damage",
+            "id": "a",
+            "text": "Early episodes usually require major life stressors, whereas repeated episodes sensitize neural circuits so later recurrences require smaller or no external triggers",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "Lithium instantly evaporates from the bloodstream within 3 minutes",
+            "id": "b",
+            "text": "Each episode permanently immunizes the brain against future episodes",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "Blood tests are legally required to verify the patient's DNA lineage",
+            "id": "c",
+            "text": "Only the fifth episode is influenced by genetics",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "Lithium converts into toxic lead if not exposed to fluorescent light",
+            "id": "d",
+            "text": "Depression is caused solely by viral infections",
             "isCorrect": false
           }
         ],
-        "explanation": "Because the therapeutic range (0.6-1.2 mEq/L) is very close to toxic levels (>1.5 mEq/L), clinicians must closely monitor serum levels, kidney function, and thyroid status.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch6_l4_3",
-      "type": "text",
-      "title": "Interpersonal and Social Rhythm Therapy (IPSRT) 📅",
-      "content": "## Stabilizing Rhythms with IPSRT\n\nDeveloped by psychologist Ellen Frank, **Interpersonal and Social Rhythm Therapy (IPSRT)** is the gold-standard psychosocial treatment designed to augment medication:\n\n### The Social Rhythm Metric (SRM):\nPatients track five core daily social zeitgebers on a structured 0-7 regularity scale:\n1. Time of getting out of bed in the morning\n2. Time of first contact with another person\n3. Time of beginning primary daily work or activity\n4. Time of evening meal\n5. Time of going to sleep\n\n### Relapse Prevention & Prodromal Sign Detection\n* Identifies the patient's idiosyncratic **early warning signatures** (e.g., sleeping 5 hours instead of 8, spending money impulsively, feeling unusually witty).\n* When a signature is detected, patient and clinical team immediately enact a **Mania Action Plan**: canceling non-essential commitments, enforcing dark room sleep therapy, and contacting the psychiatrist for medication adjustments."
-    },
-    {
-      "id": "s_ch6_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: IPSRT Clinical Goals 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch6_l4_2",
-        "type": "multiple_choice",
-        "question": "What is the primary operational objective of utilizing the Social Rhythm Metric (SRM) in Interpersonal and Social Rhythm Therapy?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Establishing and enforcing strict regularity in daily sleep, meal, and social timing to stabilize circadian biological pacemakers",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Measuring cardiovascular heart rate variability during public speaking",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Eliminating the need for all pharmaceutical mood stabilizers",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Training patients to function permanently without any nocturnal sleep",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "IPSRT focuses on regularizing daily social rhythms (waking, meals, work, sleep) to protect vulnerable circadian biological oscillators from desynchronization.",
+        "explanation": "Kindling highlights why early, sustained episode prevention is critical to halt progressive neurobiological sensitization.",
         "xpReward": 10
       }
     }

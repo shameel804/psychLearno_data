@@ -1,670 +1,286 @@
 {
   "id": "quiz_ch_5",
   "chapterId": "ch_5",
-  "title": "Chapter 5 Mastery Quiz: The Rise of Behaviorism",
-  "description": "Demonstrate comprehensive mastery of Pavlovian conditioning, Watson's manifesto, Skinner's operant technology, and biological limits.",
+  "title": "Chapter 5 Mastery Quiz",
+  "description": "Assess your understanding of Pavlov, Watson, Thorndike, Tolman, Hull, and Skinner.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch5_q1",
       "type": "multiple_choice",
-      "question": "For what scientific discovery did Ivan Pavlov win the Nobel Prize in 1904?",
+      "question": "Before becoming famous in psychology, what physiological system did Ivan Pavlov win the 1904 Nobel Prize for studying?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Physiology of digestion",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Classical conditioning of human infants",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Discovery of neurotransmitters",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The structural model of personality",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The digestive system", "isCorrect": true },
+        { "id": "opt2", "text": "The visual cortex", "isCorrect": false },
+        { "id": "opt3", "text": "The pineal gland", "isCorrect": false },
+        { "id": "opt4", "text": "The auditory cochlea", "isCorrect": false }
       ],
-      "explanation": "Pavlov received the 1904 Nobel Prize for his physiological research on digestive secretions.",
+      "explanation": "Pavlov discovered conditioned reflexes while investigating salivary and gastric secretions in digestion.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q2",
       "type": "multiple_choice",
-      "question": "In Pavlov's classical conditioning experiments, what was the meat powder placed in the dog's mouth?",
+      "question": "In classical conditioning, what happens during extinction?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Conditioned Stimulus (CS)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Unconditioned Stimulus (UCS)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Conditioned Response (CR)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Extinction Cue",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Repeatedly presenting the conditioned stimulus without the unconditioned stimulus weakens the conditioned response", "isCorrect": true },
+        { "id": "opt2", "text": "The unconditioned reflex permanently vanishes from biology", "isCorrect": false },
+        { "id": "opt3", "text": "The organism forgets how to eat food", "isCorrect": false },
+        { "id": "opt4", "text": "A variable-ratio schedule doubles responding", "isCorrect": false }
       ],
-      "explanation": "The meat powder naturally and automatically triggered salivation without training, making it the Unconditioned Stimulus.",
+      "explanation": "When the CS no longer predicts the US, the learned CR diminishes.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q3",
       "type": "multiple_choice",
-      "question": "What process occurs when a conditioned stimulus is repeatedly presented alone without the unconditioned stimulus, causing the conditioned response to gradually diminish?",
+      "question": "After an interval of rest following extinction, the sudden reappearance of a weakened conditioned response is called:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Extinction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Generalization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Discrimination",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sublimation",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Spontaneous recovery", "isCorrect": true },
+        { "id": "opt2", "text": "Stimulus generalization", "isCorrect": false },
+        { "id": "opt3", "text": "Latent learning", "isCorrect": false },
+        { "id": "opt4", "text": "Shaping", "isCorrect": false }
       ],
-      "explanation": "Extinction is the weakening and eventual disappearance of a learned response when the CS is no longer paired with the UCS.",
+      "explanation": "Spontaneous recovery shows extinction suppresses rather than completely erases the learned association.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch5_q4",
       "type": "multiple_choice",
-      "question": "What is 'spontaneous recovery' in classical conditioning?",
+      "question": "Which 1913 manifesto by John B. Watson declared that psychology should study only observable behavior and abandon introspection?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The sudden reappearance of an extinguished conditioned response after a rest interval",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The rapid healing of a brain lesion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The immediate extinction of a phobia upon first exposure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The recovery of conscious memory under hypnosis",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Psychology as the Behaviorist Views It", "isCorrect": true },
+        { "id": "opt2", "text": "The Principles of Psychology", "isCorrect": false },
+        { "id": "opt3", "text": "Walden Two", "isCorrect": false },
+        { "id": "opt4", "text": "On Memory", "isCorrect": false }
       ],
-      "explanation": "Spontaneous recovery refers to the return of an extinguished conditioned response following a delay without retraining.",
+      "explanation": "Watson's 1913 article formally launched American behaviorism.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q5",
       "type": "multiple_choice",
-      "question": "A dog conditioned to salivate to a 1000 Hz tone also salivates slightly to an 800 Hz tone. What phenomenon does this illustrate?",
+      "question": "In Watson and Rayner's 1920 Little Albert study, what served as the unconditioned stimulus (US) that naturally triggered fear?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Stimulus generalization",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Stimulus discrimination",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Instinctive drift",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Operant shaping",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "A loud clang from striking a steel bar behind Albert", "isCorrect": true },
+        { "id": "opt2", "text": "A white laboratory rat", "isCorrect": false },
+        { "id": "opt3", "text": "A soft cotton ball", "isCorrect": false },
+        { "id": "opt4", "text": "A gentle lullaby", "isCorrect": false }
       ],
-      "explanation": "Stimulus generalization is the tendency for stimuli similar to the CS to evoke similar conditioned responses.",
+      "explanation": "The sudden loud noise (US) provoked an innate startle/fear reaction (UR), which paired with the white rat (CS).",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q6",
       "type": "multiple_choice",
-      "question": "What was the landmark title of John B. Watson's 1913 Columbia University lecture that launched Behaviorism?",
+      "question": "Little Albert subsequently showed fear not only of the white rat, but also of a rabbit and a furry coat. This illustrates:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Psychology as the Behaviorist Views It",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Principles of Psychology",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Beyond Freedom and Dignity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Reflex Arc Concept in Psychology",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Stimulus generalization", "isCorrect": true },
+        { "id": "opt2", "text": "Stimulus discrimination", "isCorrect": false },
+        { "id": "opt3", "text": "Counterconditioning", "isCorrect": false },
+        { "id": "opt4", "text": "Latent learning", "isCorrect": false }
       ],
-      "explanation": "Watson delivered his historic 'Psychology as the Behaviorist Views It' lecture in 1913, establishing the school of Behaviorism.",
+      "explanation": "Conditioned fear generalized from the rat to other white, furry stimuli.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q7",
       "type": "multiple_choice",
-      "question": "In the Little Albert experiment (1920), what served as the Unconditioned Stimulus (UCS)?",
+      "question": "How did Mary Cover Jones treat 'Peter's' fear of rabbits in 1924?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The loud clanging noise from striking a steel bar",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The tame white laboratory rat",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A Santa Claus mask",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A piece of burning newspaper",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "By gradually bringing the rabbit closer while Peter ate pleasant snacks (counterconditioning)", "isCorrect": true },
+        { "id": "opt2", "text": "By using dream interpretation", "isCorrect": false },
+        { "id": "opt3", "text": "By punishing him whenever he cried", "isCorrect": false },
+        { "id": "opt4", "text": "By keeping him isolated from all animals", "isCorrect": false }
       ],
-      "explanation": "The loud, frightening acoustic noise created by striking the steel bar naturally induced fear, serving as the UCS.",
+      "explanation": "Jones paired the feared stimulus gradually with pleasant food and calm peers.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q8",
       "type": "multiple_choice",
-      "question": "How did Little Albert demonstrate stimulus generalization after fear conditioning?",
+      "question": "Which psychologist used cats in puzzle boxes to formulate the Law of Effect?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "He showed fear toward other white, furry objects like rabbits, dogs, and a Santa mask",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "He refused to eat any solid food",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "He became terrified of loud music only",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "He refused to look at books",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Edward Thorndike", "isCorrect": true },
+        { "id": "opt2", "text": "Ivan Pavlov", "isCorrect": false },
+        { "id": "opt3", "text": "Clark Hull", "isCorrect": false },
+        { "id": "opt4", "text": "Edward Tolman", "isCorrect": false }
       ],
-      "explanation": "Albert generalized his fear of the white rat to a white rabbit, dog, fur coat, and cotton beard.",
+      "explanation": "Thorndike showed responses followed by satisfying consequences become stamped in.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q9",
-      "type": "multiple_choice",
-      "question": "What famous boast did John B. Watson make regarding the power of environmental conditioning over heredity?",
+      "type": "true_false",
+      "question": "Edward Thorndike's puzzle-box experiments suggested that cats escaped through sudden, effortless insight on the very first trial.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'Give me a dozen healthy infants... and I'll guarantee to train any one to become any type of specialist'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "'Genes determine 90% of all intellectual potential'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "'The unconscious mind cannot be influenced by conditioning'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "'Animals cannot learn without language'",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Watson asserted extreme environmentalism, boasting that he could shape any healthy infant into a doctor, lawyer, artist, or thief through conditioning.",
+      "explanation": "Thorndike observed gradual, incremental trial-and-error improvement rather than sudden insight.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q10",
       "type": "multiple_choice",
-      "question": "What apparatus did Edward Thorndike construct to study trial-and-error learning in cats?",
+      "question": "What did neobehaviorists like Clark Hull and Edward Tolman allow into psychological theories that Watson had rejected?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Puzzle Box",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Operant Chamber",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Hipp Chronoscope",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "T-Maze",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Unobservable intervening variables (such as drive or cognitive maps) operationally anchored to inputs and behaviors", "isCorrect": true },
+        { "id": "opt2", "text": "Trained structuralist introspection of raw sensations", "isCorrect": false },
+        { "id": "opt3", "text": "Freudian dream symbolism", "isCorrect": false },
+        { "id": "opt4", "text": "Phrenological skull measurements", "isCorrect": false }
       ],
-      "explanation": "Thorndike used custom-built wooden puzzle boxes with latches, pulleys, and treadles to study learning in cats.",
+      "explanation": "Neobehaviorists operationalized internal variables like drive (Hull) or expectancy/cognitive maps (Tolman).",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch5_q11",
       "type": "multiple_choice",
-      "question": "What does Edward Thorndike's 'Law of Effect' state?",
+      "question": "What did Edward Tolman's latent learning experiments demonstrate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Responses accompanied or closely followed by satisfaction are more likely to recur",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "All learning requires insight and mental problem-solving",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sensations must be categorized into elements",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Reflexes are genetically unmodifiable",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Learning can occur without immediate reinforcement, becoming visible once motivation/reward is introduced", "isCorrect": true },
+        { "id": "opt2", "text": "Rats cannot learn mazes without electric shocks", "isCorrect": false },
+        { "id": "opt3", "text": "Classical conditioning requires conscious awareness", "isCorrect": false },
+        { "id": "opt4", "text": "Only variable-ratio schedules produce maze learning", "isCorrect": false }
       ],
-      "explanation": "The Law of Effect posits that behaviors producing satisfying outcomes are stamped in, while those producing discomfort are stamped out.",
+      "explanation": "Tolman separated learning (forming a cognitive map) from performance (using it when rewarded).",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch5_q12",
       "type": "multiple_choice",
-      "question": "How does Operant Conditioning differ fundamentally from Classical Conditioning?",
+      "question": "Which psychologist developed formal mathematical postulates around habit strength and drive reduction?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Operant conditioning focuses on voluntary behaviors influenced by consequences; Classical conditioning pairs involuntary reflexes with stimuli",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Operant conditioning uses no food or rewards",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Classical conditioning only works on humans",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Operant conditioning relies exclusively on introspection",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Clark Hull", "isCorrect": true },
+        { "id": "opt2", "text": "B. F. Skinner", "isCorrect": false },
+        { "id": "opt3", "text": "John B. Watson", "isCorrect": false },
+        { "id": "opt4", "text": "Ivan Pavlov", "isCorrect": false }
       ],
-      "explanation": "Classical conditioning links involuntary autonomic reflexes to antecedent stimuli; operant conditioning shapes voluntary emitted behaviors through consequences.",
+      "explanation": "Clark Hull built a hypothetico-deductive neobehaviorist system centered on drive reduction.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q13",
       "type": "multiple_choice",
-      "question": "What is the defining characteristic of Negative Reinforcement?",
+      "question": "What is the key distinction between classical conditioning and Skinner's operant conditioning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Removing an unpleasant stimulus to strengthen a desired behavior",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Delivering an electrical shock to punish bad behavior",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Ignoring behavior until it undergoes extinction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Taking away a toy to stop a child from fighting",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Classical conditioning pairs antecedent stimuli with involuntary responses; operant conditioning modifies voluntary behavior via its consequences", "isCorrect": true },
+        { "id": "opt2", "text": "Classical conditioning works only in humans; operant conditioning works only in pigeons", "isCorrect": false },
+        { "id": "opt3", "text": "Operant conditioning never uses reinforcement", "isCorrect": false },
+        { "id": "opt4", "text": "There is no difference between them", "isCorrect": false }
       ],
-      "explanation": "Negative reinforcement increases behavior frequency by terminating or escaping an aversive stimulus (e.g. taking aspirin removes a headache).",
+      "explanation": "Pavlovian conditioning associates two stimuli; operant conditioning links behavior to its consequences.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q14",
       "type": "multiple_choice",
-      "question": "A parent confiscates their teenager's driver's license for breaking curfew, reducing the likelihood of breaking curfew again. What operant contingency is this?",
+      "question": "In Skinner's terminology, 'negative reinforcement' means:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Negative Punishment (Response Cost)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Positive Punishment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Negative Reinforcement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Positive Reinforcement",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Increasing a behavior by removing an unpleasant or aversive stimulus", "isCorrect": true },
+        { "id": "opt2", "text": "Decreasing a behavior by delivering a harsh penalty", "isCorrect": false },
+        { "id": "opt3", "text": "Ignoring a behavior until it extinguishes", "isCorrect": false },
+        { "id": "opt4", "text": "Criticizing someone's personality", "isCorrect": false }
       ],
-      "explanation": "Removing a valued stimulus (driver's license) to decrease unwanted behavior is Negative Punishment.",
+      "explanation": "All reinforcement increases behavior; 'negative' means subtracting an aversive stimulus (like fastening a seatbelt to stop a loud chime).",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q15",
       "type": "multiple_choice",
-      "question": "Which schedule of reinforcement produces the highest and most steady rates of responding, and is most resistant to extinction (e.g. gambling)?",
+      "question": "Which partial reinforcement schedule produces the highest, steadiest rate of responding and greatest resistance to extinction (e.g., slot machines)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Variable Ratio (VR)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Fixed Interval (FI)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Fixed Ratio (FR)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Continuous Reinforcement",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Variable-ratio schedule", "isCorrect": true },
+        { "id": "opt2", "text": "Fixed-interval schedule", "isCorrect": false },
+        { "id": "opt3", "text": "Continuous reinforcement", "isCorrect": false },
+        { "id": "opt4", "text": "Fixed-time noncontingent schedule", "isCorrect": false }
       ],
-      "explanation": "Variable Ratio reinforcement delivers rewards after an unpredictable number of responses, creating powerful, compulsive persistence.",
+      "explanation": "Variable-ratio schedules reward after an unpredictable number of responses, sustaining persistent effort.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q16",
       "type": "multiple_choice",
-      "question": "What behavioral method did B.F. Skinner use to teach complex behaviors by reinforcing successive approximations toward a target goal?",
+      "question": "Why did B. F. Skinner call his philosophy 'radical behaviorism'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Shaping",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Extinction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Habituation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sensitization",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "He treated private events like thoughts and feelings as behaviors themselves, while rejecting them as autonomous inner causes", "isCorrect": true },
+        { "id": "opt2", "text": "He advocated violent political revolution", "isCorrect": false },
+        { "id": "opt3", "text": "He believed thoughts have no physical existence at all", "isCorrect": false },
+        { "id": "opt4", "text": "He relied solely on Freudian psychoanalysis", "isCorrect": false }
       ],
-      "explanation": "Shaping (differential reinforcement of successive approximations) trains novel complex behaviors step-by-step.",
+      "explanation": "Skinner included private events as covert behaviors shaped by reinforcement contingencies, rather than explanatory causes.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 3
     },
     {
       "id": "ch5_q17",
       "type": "multiple_choice",
-      "question": "What 1948 utopian novel did B.F. Skinner publish portraying a society engineered entirely through positive operant reinforcement?",
+      "question": "What mechanical educational tool did Skinner design to give students immediate feedback and small-step mastery?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Walden Two",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "1984",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Brave New World",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Fahrenheit 451",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The teaching machine (programmed instruction)", "isCorrect": true },
+        { "id": "opt2", "text": "The chronoscope", "isCorrect": false },
+        { "id": "opt3", "text": "The puzzle box", "isCorrect": false },
+        { "id": "opt4", "text": "The EEG cap", "isCorrect": false }
       ],
-      "explanation": "Skinner's novel 'Walden Two' depicted an intentional community flourishing through behavioral engineering and positive reinforcement.",
+      "explanation": "Skinner's teaching machines applied operant shaping and immediate reinforcement to classroom learning.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q18",
       "type": "multiple_choice",
-      "question": "In psychiatric hospitals and schools, what name is given to reinforcement systems where patients earn tokens exchangeable for rewards?",
+      "question": "In Skinner's 1948 novel 'Walden Two', how was an ideal community organized?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Token economy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Psychoanalytic free association",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sensory deprivation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Catharsis circle",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Through behavioral engineering using positive reinforcement rather than coercion", "isCorrect": true },
+        { "id": "opt2", "text": "Through strict Freudian psychoanalysis for every citizen", "isCorrect": false },
+        { "id": "opt3", "text": "Through eliminating all technology and agriculture", "isCorrect": false },
+        { "id": "opt4", "text": "Through genetic cloning", "isCorrect": false }
       ],
-      "explanation": "A token economy uses secondary conditioned reinforcers (tokens) that can be exchanged for primary or backup reinforcers.",
+      "explanation": "Walden Two envisioned a community designed around positive reinforcement principles.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch5_q19",
-      "type": "multiple_choice",
-      "question": "What groundbreaking finding did John Garcia establish that violated the traditional behaviorist principle of equipotentiality?",
+      "type": "true_false",
+      "question": "Behaviorism dominated much of American academic psychology from the 1920s through the 1950s.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Rats readily associate taste with nausea even with hours of delay, but cannot easily associate sound with nausea",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Animals can never be conditioned with food rewards",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Conditioning only works under bright sunlight",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Extinction is impossible in rodents",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The Garcia Effect demonstrated biological preparedness: evolutionary survival mechanisms dictate which stimuli can be readily paired.",
+      "explanation": "Behaviorism reshaped experimental, animal, educational, and clinical psychology for decades.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q20",
       "type": "multiple_choice",
-      "question": "What phenomenon did Keller and Marian Breland discover in 'The Misbehavior of Organisms' where animals revert to innate instincts despite operant training?",
+      "question": "If a student studies hard only right before scheduled Friday quizzes and stops studying right after, which schedule pattern does this resemble?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Instinctive drift",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Stimulus error",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sublimation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Latent learning",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Fixed-interval schedule (scalloped responding)", "isCorrect": true },
+        { "id": "opt2", "text": "Variable-ratio schedule", "isCorrect": false },
+        { "id": "opt3", "text": "Continuous reinforcement", "isCorrect": false },
+        { "id": "opt4", "text": "Classical extinction", "isCorrect": false }
       ],
-      "explanation": "Instinctive drift is the tendency of learned operant behaviors to gradually drift back toward innate, biological behavioral patterns.",
+      "explanation": "Fixed-interval schedules produce a characteristic 'scallop' of accelerating effort just before the predictable deadline.",
       "xpReward": 10,
       "difficulty": 2
-    },
-    {
-      "id": "ch5_q21",
-      "type": "multiple_choice",
-      "question": "What therapeutic approach pioneered by Ivar Lovaas relies on operant conditioning principles to treat autism spectrum disorders?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Applied Behavior Analysis (ABA)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Jungian active imagination",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Primal scream therapy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Psychodynamic catharsis",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Applied Behavior Analysis (ABA) uses operant reinforcement and shaping to develop language, academic, and social skills in autistic individuals.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q22",
-      "type": "multiple_choice",
-      "question": "What was Behaviorism's greatest overarching impact on the discipline of psychology?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It established strict operational definitions, objective measurement, and methodological rigor across all psychology",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It proved that thinking and emotions do not biologically exist",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It replaced all pharmaceutical medicine",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It eliminated the study of genetics in psychology",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Behaviorism transformed psychology into an objective science by enforcing precise operational definitions and empirical laboratory measurement.",
-      "xpReward": 10,
-      "difficulty": 1
     }
   ]
 }

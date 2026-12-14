@@ -1,99 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_4",
-  "title": "The Atkinson-Shiffrin Modal Model & Sensory Registers",
-  "description": "Deconstruct the multi-store model of memory and George Sperling's iconic partial-report tachistoscope breakthroughs.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Memory Architectures",
+  "title": "Modal Model & Sensory Registers",
+  "description": "Trace Atkinson-Shiffrin's multi-store flow and Sperling's iconic/echoic experiments.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Sensory Memory",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Architecture of Human Memory 🏛️",
-      "content": "# The Atkinson-Shiffrin Modal Model (1968)\n\nIn 1968, **Richard Atkinson and Richard Shiffrin** formulated the foundational blueprint of cognitive memory science: the **Multi-Store (Modal) Model**.\n\nThey proposed that information flows through three distinct, structural memory stages:\n1. **Sensory Registers**: Massive capacity, raw pre-categorical sensory buffer, ultra-brief duration.\n2. **Short-Term Memory (STM)**: Strict capacity limits (~7 items), conscious focus, duration of 15-30 seconds without rehearsal.\n3. **Long-Term Memory (LTM)**: Theoretically infinite capacity, enduring duration (hours to a lifetime), semantic organization.\n\n| Memory Store | Capacity | Duration | Encoding Format | Mechanism of Loss |\n| :--- | :--- | :--- | :--- | :--- |\n| **Sensory Memory** | Very Large | 250 ms (Iconic) to 4 sec (Echoic) | Raw sensory features | Rapid spontaneous decay & masking |\n| **Short-Term Memory** | 4-7 chunks | 15-30 seconds | Primarily acoustic/verbal | Decay & displacement |\n| **Long-Term Memory** | Virtually limitless | Lifetime | Primarily semantic / conceptual | Retrieval failure & interference |"
+      "title": "Atkinson & Shiffrin's Modal Model (1968)",
+      "content": "Richard Atkinson and Richard Shiffrin organized human memory into three structural stages governed by **control processes** (attention, rehearsal, retrieval):\n\n- **Sensory Memory:** High-capacity, split-second physical buffer.\n- **Short-Term Memory (STM):** Limited-capacity active store lasting ~15–30 seconds without rehearsal.\n- **Long-Term Memory (LTM):** Vast, durable archive."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Check: The Three Stores 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "According to the Atkinson-Shiffrin modal model, what cognitive process is required to transfer information from the sensory register into short-term memory?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Selective attention",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Elaborative mnemonic coding",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "REM sleep consolidation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Non-associative habituation",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Selective attention acts as the gatekeeper, selecting a tiny fraction of information from the high-capacity sensory registers for entry into short-term memory.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "George Sperling & The Iconic Register 👁️",
-      "content": "## Proving the Hidden Sensory Buffer\n\nBefore 1960, psychologists believed people could only see 4 or 5 letters in a momentary glance. In 1960, **George Sperling** suspected that people saw far more, but the memory faded before they could report them!\n\nUsing a **tachistoscope**, Sperling flashed a 3x4 matrix of 12 letters for just 50 milliseconds:\n\n* **Whole Report Condition**: Participants were asked to recall all 12 letters. They consistently recalled only 4 to 5 letters (about 37%).\n* **Partial Report Condition**: Immediately after the flash, Sperling sounded a tone cue signaling which row to recall:\n  * *High Tone* = Top row\n  * *Medium Tone* = Middle row\n  * *Low Tone* = Bottom row\n\n### The Breakthrough Discovery:\n* When cued immediately, participants could report **almost 100% of any cued row** (3.3 out of 4 letters)!\n* This mathematically proved that **Iconic Memory holds virtually the entire visual scene** (9 to 12 items), but fades away within **250 to 500 milliseconds**!\n\n### Echoic Memory (Auditory)\n* Investigated by Darwin, Turvey, and Crowder (\"three-eared listening\").\n* Lasts much longer: **3 to 4 seconds**, allowing you to understand the end of a spoken sentence in relation to its beginning!"
+      "title": "Iconic & Echoic Persistence",
+      "content": "George Sperling's partial-report task proved **iconic memory** holds ~9–12 visual items for ~0.3–0.5 seconds. Similarly, **echoic memory** holds auditory traces for ~2–4 seconds—which explains why you can still answer 'What did I just say?' a moment after tuning back into a conversation."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Check: Sperling's Partial Report 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "What happened to recall accuracy in Sperling's partial-report experiment when the pitch cue was delayed by 1 full second after the letter matrix vanished?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Performance dropped to the level of the whole-report condition (about 4-5 letters), proving iconic memory had decayed",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Recall jumped to 100% due to incubation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Participants developed retrograde amnesia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Accuracy remained completely unchanged",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Delaying the cue by 1 second allowed the visual icon to decay completely, reducing performance back to the standard short-term memory bottleneck.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "The Sparkler Trail Effect ✨",
-      "content": "## Everyday Proof of Iconic Memory\n\nEver wave a sparkler on New Year's Eve or the 4th of July in a dark room and see a continuous glowing circle of light?\n* The sparkler is only ever in one exact physical point in space at any moment.\n* You see a solid circle because your **iconic memory** holds the visual image of previous locations for ~250 milliseconds, stitching them into a continuous line!"
+      "title": "Attention Transfers Input Forward",
+      "content": "Only attended sensory traces enter short-term working memory; unattended background details vanish in fractions of a second."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Review sensory memory and the modal model.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "In Atkinson and Shiffrin's modal model, which control process transfers attended information from sensory memory into short-term memory?",
+        "options": [
+          { "id": "opt1", "text": "Selective attention", "isCorrect": true },
+          { "id": "opt2", "text": "Iconic decay", "isCorrect": false },
+          { "id": "opt3", "text": "Retroactive interference", "isCorrect": false },
+          { "id": "opt4", "text": "Extinction", "isCorrect": false }
+        ],
+        "explanation": "Attention selects relevant sensory input to enter short-term working memory.",
+        "xpReward": 10
+      }
     }
   ]
 }

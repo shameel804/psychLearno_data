@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_1",
-  "title": "Exemplar Theory, Semantic Networks & Spreading Activation",
-  "description": "Examine Medin's exemplar storage model alongside Collins & Quillian's hierarchical semantic network and Collins & Loftus's spreading activation dynamics.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Semantic Architecture",
+  "title": "Fast-and-Frugal Heuristics (Gigerenzer)",
+  "description": "See when simple 'less-is-more' rules like Recognition and Take-the-Best beat complex models.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Ecological Rationality",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Exemplar Theory: Memory Full of Specifics 🐕",
-      "content": "# The Exemplar Alternative\n\nWhile Prototype Theory claims we represent categories via a single abstracted 'average', **Exemplar Theory** (advanced by Douglas Medin and Edward Smith) proposes that our mind stores **specific remembered instances** (exemplars) of category members that we have personally encountered.\n\n### How Exemplar Categorization Operates:\n* When you encounter a new four-legged creature, you do not compare it against a fictional, single 'average dog'.\n* Instead, your memory retrieves a cloud of **actual remembered dogs**: your childhood retriever, your neighbor's corgi, a stray bulldog you saw yesterday.\n* The new creature is categorized as a dog because it activates and matches these stored exemplar traces.\n\n| Dimension | Prototype Theory | Exemplar Theory |\n| :--- | :--- | :--- |\n| **Core Representation** | Single abstract statistical summary/average | Multitude of individual, specific episodic traces |\n| **Handling Outliers** | Struggles with atypical members (e.g., flightless birds) | Easily preserves atypical exemplars (e.g., penguin, emu) |\n| **Sensitivity to Variability** | Loses information about category variance/size | Preserves category variance and correlated features |\n| **Cognitive Stage** | Favored early in learning when categories are new | Dominated by exemplars as real-world expertise grows |"
+      "title": "Ecological Rationality: When Simple Wins",
+      "content": "While Kahneman and Tversky spotlighted where heuristics err, **Gerd Gigerenzer** showed that under real-world uncertainty, **fast-and-frugal heuristics** can actually *outperform* complex regression formulas because simple rules avoid overfitting noisy data (**less-is-more effect**)."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Exemplar vs Prototype 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "A veterinarian immediately recognizes a hairless, three-legged canine as a dog because she recalls treating two specific dogs with identical physical conditions last year. Which model of categorization best explains this recognition?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Classical defining attributes model",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Exemplar theory",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Semantic feature comparison model",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Universal propositional grammar",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Exemplar theory explains recognition through comparison with specific, previously encountered instances (exemplars) stored in memory, rather than comparing against an abstracted prototype.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Semantic Networks & Spreading Activation 🌐",
-      "content": "## Collins & Quillian's Hierarchical Model (1969)\n\nHow is conceptual knowledge organized in long-term memory? **Allan Collins and Ross Quillian** formulated the **Hierarchical Network Model**:\n* **Nodes**: Represent concepts or categories (e.g., 'Animal', 'Bird', 'Canary').\n* **Links**: Connect nodes hierarchically (e.g., Canary $\\rightarrow$ Bird $\\rightarrow$ Animal).\n* **Cognitive Economy**: Properties are stored at the highest possible node to save storage. For example, 'has skin' and 'can breathe' are stored at the 'Animal' node, not repeated under 'Canary'.\n\n### The Sentence Verification Effect:\nParticipants verified statements like:\n* *'A canary can sing'* (0 links to traverse: fastest)\n* *'A canary can fly'* (1 link: Canary $\\rightarrow$ Bird: slower)\n* *'A canary has skin'* (2 links: Canary $\\rightarrow$ Bird $\\rightarrow$ Animal: slowest)\n\n## Collins & Loftus's Spreading Activation Model (1975)\nBecause Collins & Quillian's strict hierarchy could not explain typicality effects or fast responses to 'A pig is an animal' compared to 'A pig is a mammal', **Allan Collins and Elizabeth Loftus** updated the model:\n* Concepts are organized in a **non-hierarchical semantic web**.\n* The distance between nodes reflects **semantic relatedness** (e.g., 'Apple' is closer to 'Pear' than to 'Firetruck').\n* **Spreading Activation**: When a node is activated (e.g., hearing the word 'Bread'), activation ripples outwards along connecting pathways, pre-activating related nodes ('Butter', 'Jam', 'Toaster'). This pre-activation is called **semantic priming**!"
+      "title": "Recognition, Take-the-Best & Gaze Heuristics",
+      "content": "- **Recognition Heuristic:** If you recognize one city/brand and not the other, infer the recognized one is larger—often beating encyclopedic knowledge!\n- **Take-the-Best:** Compare options on the single most valid cue first; if it discriminates, decide immediately and ignore weaker cues.\n- **Gaze Heuristic:** Outfielders catch fly balls not by solving calculus, but by running so the ball's angle stays constant."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: Spreading Activation & Priming ⚡",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "In a lexical decision task, participants identify the letter string 'NURSE' as a real English word significantly faster if it was preceded by the word 'DOCTOR' than if preceded by 'BUTTER'. What cognitive mechanism causes this?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Sensory habituation in auditory cortex",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Spreading activation in a semantic network (semantic priming)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Retroactive interference of phonemes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Algorithmic exhaustive tree search",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Activation of the node 'DOCTOR' spreads along connecting neural pathways to semantically related nodes like 'NURSE', lowering its retrieval threshold and accelerating recognition speed.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Metacognitive Insight: Semantic Clustering 💡",
-      "content": "## Leveraging Spreading Activation for Memory\n\nWhen revising large volumes of psychological terminology:\n* Group terms by **semantic clusters** rather than alphabetical order.\n* Create associative concept maps showing causal links between related concepts.\n* Spreading activation will naturally scaffold your recall during examinations, as retrieving one concept triggers automatic activation of the entire surrounding cognitive web!"
+      "title": "Triage Trees in Medicine",
+      "content": "Fast-and-frugal 3-question ER decision trees help doctors triage chest-pain patients faster and often as accurately as complex 50-variable statistical scores."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Apply ecological rationality.",
+      "quizData": {
+        "id": "l3_q1",
+        "type": "multiple_choice",
+        "question": "Why can Gigerenzer's simple 'Take-the-Best' heuristic sometimes outperform a complex statistical regression model when predicting NEW real-world outcomes?",
+        "options": [
+          { "id": "opt1", "text": "Complex models can overfit random noise in small samples, whereas frugal heuristics focus on robust top cues", "isCorrect": true },
+          { "id": "opt2", "text": "Statistics never works in psychology", "isCorrect": false },
+          { "id": "opt3", "text": "Ignoring all cues is always best", "isCorrect": false },
+          { "id": "opt4", "text": "Simple rules require more working memory", "isCorrect": false }
+        ],
+        "explanation": "Robustness against noise (avoiding overfitting) gives simple heuristics an edge in uncertain environments.",
+        "xpReward": 10
+      }
     }
   ]
 }

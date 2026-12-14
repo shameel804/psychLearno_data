@@ -1,668 +1,282 @@
 {
   "id": "quiz_ch_8",
   "chapterId": "ch_8",
-  "title": "Chapter 8 Mastery Quiz: Emotion, Motivation, Stress & Psychopathology",
-  "description": "Test your mastery of the mesolimbic dopamine pathway, wanting vs. liking, chronic stress remodeling, biological models of depression and schizophrenia, and BCIs.",
+  "title": "Chapter 8 Mastery Quiz",
+  "description": "Assess your understanding of structural/functional neuroimaging, affective neuroscience, and clinical brain disorders.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch8_q1",
       "type": "multiple_choice",
-      "question": "Where are the dopaminergic cell bodies of the mesolimbic reward pathway located in the human brain?",
+      "question": "Why is a CT scan often preferred first in emergency rooms for suspected acute brain bleeding or skull fracture?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Ventral Tegmental Area (VTA) in the midbrain",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Locus Coeruleus in the pons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pineal gland",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Caudate nucleus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It is very fast, widely available, and clearly detects acute blood and bone fractures", "isCorrect": true },
+        { "id": "opt2", "text": "It tracks millisecond neural oscillations", "isCorrect": false },
+        { "id": "opt3", "text": "It uses zero X-ray radiation", "isCorrect": false },
+        { "id": "opt4", "text": "It directly measures serotonin binding", "isCorrect": false }
       ],
-      "explanation": "The mesolimbic pathway originates in the midbrain Ventral Tegmental Area (VTA) and projects to the nucleus accumbens.",
+      "explanation": "CT rapidly rules out acute hemorrhage so stroke clinicians can decide on clot-dissolving therapy.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q2",
       "type": "multiple_choice",
-      "question": "What primary brain region receives dense dopaminergic projections from the VTA to mediate incentive salience and motivation?",
+      "question": "What major advantage does structural MRI have over CT for studying brain anatomy?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Nucleus Accumbens (NAc)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Primary visual cortex (V1)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cochlear nucleus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Substantia gelatinosa",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Superior soft-tissue contrast between gray and white matter with no ionizing X-ray radiation", "isCorrect": true },
+        { "id": "opt2", "text": "It takes only 2 seconds", "isCorrect": false },
+        { "id": "opt3", "text": "It can be used safely with any magnetic metal implants", "isCorrect": false },
+        { "id": "opt4", "text": "It measures synaptic vesicle fusion directly", "isCorrect": false }
       ],
-      "explanation": "The Nucleus Accumbens (part of the ventral striatum) is the primary target of VTA dopamine neurons for reward processing.",
+      "explanation": "MRI provides high-resolution soft-tissue detail safely without X-rays.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q3",
       "type": "multiple_choice",
-      "question": "According to Kent Berridge's model, what neurochemical system mediates 'liking' (hedonic sensory pleasure) rather than 'wanting'?",
+      "question": "Which imaging technique maps the brain's structural white-matter fiber tracts by measuring directional water diffusion?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Endogenous opioids and cannabinoids in discrete hedonic hotspots",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Mesolimbic dopamine exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Thyroid hormone in the bloodstream",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Acetylcholine at neuromuscular junctions",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Diffusion Tensor Imaging (DTI)", "isCorrect": true },
+        { "id": "opt2", "text": "Positron Emission Tomography (PET)", "isCorrect": false },
+        { "id": "opt3", "text": "Electroencephalography (EEG)", "isCorrect": false },
+        { "id": "opt4", "text": "Transcranial Magnetic Stimulation (TMS)", "isCorrect": false }
       ],
-      "explanation": "Consummatory 'liking' is mediated by mu-opioid and endocannabinoid signaling in localized hotspots of the NAc shell and ventral pallidum.",
+      "explanation": "DTI reconstructs axonal tractography from anisotropic water diffusion.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q4",
       "type": "multiple_choice",
-      "question": "In Wolfram Schultz's electrophysiological studies, what do midbrain dopamine neurons encode during associative learning?",
+      "question": "What physical signal does functional MRI (fMRI) measure to infer neural activity?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Reward Prediction Error (the difference between expected and received reward)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The absolute brightness of visual stimuli",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The pitch frequency of auditory tones",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The precise body temperature of the animal",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "BOLD (blood-oxygen-level-dependent) changes in local blood flow and oxygenation", "isCorrect": true },
+        { "id": "opt2", "text": "Direct Na⁺/K⁺ currents inside a single axon", "isCorrect": false },
+        { "id": "opt3", "text": "Radioactive glucose decay", "isCorrect": false },
+        { "id": "opt4", "text": "Sound wave reflections from the skull", "isCorrect": false }
       ],
-      "explanation": "Dopamine neurons signal Reward Prediction Errors: bursting for unexpected rewards, shifting to predictors, and pausing when rewards are omitted.",
+      "explanation": "Active brain regions draw extra oxygenated blood, altering the magnetic BOLD signal.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q5",
       "type": "multiple_choice",
-      "question": "What is the primary cellular mechanism of action of cocaine in the brain?",
+      "question": "Why is fMRI's temporal resolution limited to seconds rather than milliseconds?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Blocking the presynaptic Dopamine Transporter (DAT), preventing dopamine reuptake",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Directly activating postsynaptic GABA-A receptors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Destroying all acetylcholine receptors in muscle cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Inhibiting the sodium-potassium ATPase pump",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The vascular hemodynamic blood-flow response peaks ~4–6 seconds after neural firing", "isCorrect": true },
+        { "id": "opt2", "text": "Action potentials take 5 seconds to cross a synapse", "isCorrect": false },
+        { "id": "opt3", "text": "MRI magnets spin too slowly", "isCorrect": false },
+        { "id": "opt4", "text": "BOLD signals only occur during sleep", "isCorrect": false }
       ],
-      "explanation": "Cocaine competitively blocks DAT, trapping dopamine in the synaptic cleft of the nucleus accumbens and causing persistent receptor stimulation.",
+      "explanation": "Neurovascular coupling lags behind millisecond electrical activity.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch8_q6",
       "type": "multiple_choice",
-      "question": "In addiction neurobiology, the transition from voluntary, goal-directed drug seeking to compulsive habit execution reflects a neural shift from:",
+      "question": "Which imaging modality uses injected radioactive tracers (radioligands) to directly measure brain glucose metabolism or specific receptor occupancy?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The ventral striatum (Nucleus Accumbens) to the dorsal striatum (putamen)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The visual cortex to the auditory cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The spinal cord to the skull bone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The hippocampus to the pineal gland",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "PET (Positron Emission Tomography)", "isCorrect": true },
+        { "id": "opt2", "text": "fMRI", "isCorrect": false },
+        { "id": "opt3", "text": "DTI", "isCorrect": false },
+        { "id": "opt4", "text": "EEG", "isCorrect": false }
       ],
-      "explanation": "As drug use transitions to an automatic compulsive habit, control shifts anatomically from the ventral striatum to the dorsal striatum.",
+      "explanation": "PET radioligands bind specific receptors (like D2) or track FDG glucose uptake.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q7",
       "type": "multiple_choice",
-      "question": "What is 'Allostatic Load' as defined by neuroendocrinologist Bruce McEwen?",
+      "question": "How does MEG (magnetoencephalography) improve upon scalp EEG while keeping millisecond temporal precision?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The cumulative systemic biological wear and tear resulting from chronic, unremitting stress adaptation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The maximum weight a human leg can lift before muscle tear",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The number of action potentials a neuron can fire in one second",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The total volume of cerebrospinal fluid in the spinal cord",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Magnetic fields pass through the skull without distortion, allowing better spatial source localization", "isCorrect": true },
+        { "id": "opt2", "text": "MEG uses radioactive isotopes", "isCorrect": false },
+        { "id": "opt3", "text": "MEG measures blood oxygen rather than neural currents", "isCorrect": false },
+        { "id": "opt4", "text": "MEG permanently lesions deep nuclei", "isCorrect": false }
       ],
-      "explanation": "Allostatic load represents the physiological cost of chronic neuroendocrine activation (hypercortisolemia, sympathetic tone).",
+      "explanation": "Skull bone smears electrical EEG voltages, whereas magnetic fields detected by MEG are largely undistorted.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch8_q8",
       "type": "multiple_choice",
-      "question": "Which limbic structure undergoes dendritic hypertrophy (expansion) and increased synaptic reactivity in response to chronic stress?",
+      "question": "Which noninvasive tool allows researchers to test whether a cortical region is CAUSALLY necessary for a cognitive task by temporarily disrupting it?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Basolateral complex of the Amygdala",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "CA1 field of the Hippocampus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Dorsolateral Prefrontal Cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Mammillary bodies",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Transcranial Magnetic Stimulation (TMS)", "isCorrect": true },
+        { "id": "opt2", "text": "Structural MRI", "isCorrect": false },
+        { "id": "opt3", "text": "Resting-state fMRI alone", "isCorrect": false },
+        { "id": "opt4", "text": "CT scan", "isCorrect": false }
       ],
-      "explanation": "While chronic stress atrophies hippocampal and prefrontal dendrites, it paradoxically expands dendrites in the amygdala, promoting chronic hyper-vigilance.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q9",
-      "type": "multiple_choice",
-      "question": "What is the primary neurotrophic factor whose expression is severely decreased in the hippocampus during chronic stress and depression?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Brain-Derived Neurotrophic Factor (BDNF)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Insulin-like Growth Factor 2",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Epidermal Growth Factor",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Vascular Endothelial Growth Factor C",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "BDNF supports neuronal survival, dendritic branching, and synaptic plasticity; its reduction is a hallmark of depression pathophysiology.",
+      "explanation": "TMS induces brief focal currents to transiently excite or inhibit cortex, testing causal necessity.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q10",
+      "id": "ch8_q9",
       "type": "multiple_choice",
-      "question": "How does intravenous Ketamine produce rapid antidepressant effects within hours in treatment-resistant depression?",
+      "question": "Which large-scale brain network is most active during quiet rest, autobiographical daydreaming, and thinking about oneself or others?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By antagonizing NMDA receptors, triggering a burst of glutamate that activates AMPA receptors and mTOR-dependent synaptogenesis",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "By permanently destroying serotonin reuptake transporters",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "By freezing dopamine release in the substantia nigra",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By stimulating melatonin production during broad daylight",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Default Mode Network (DMN)", "isCorrect": true },
+        { "id": "opt2", "text": "Primary motor tract", "isCorrect": false },
+        { "id": "opt3", "text": "Retinohypothalamic tract", "isCorrect": false },
+        { "id": "opt4", "text": "Cochlear loop", "isCorrect": false }
       ],
-      "explanation": "Low-dose ketamine blocks NMDA receptors on GABAergic interneurons, causing rapid glutamate release, AMPA activation, and synaptogenesis via mTOR.",
+      "explanation": "The DMN (medial PFC, posterior cingulate, precuneus) activates during internally directed thought.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch8_q10",
+      "type": "multiple_choice",
+      "question": "In Joseph LeDoux's dual-pathway model of fear, what is the adaptive advantage of the fast 'low road' (thalamus → amygdala)?",
+      "options": [
+        { "id": "opt1", "text": "It initiates protective fight-or-flight readiness milliseconds before slower cortical analysis finishes", "isCorrect": true },
+        { "id": "opt2", "text": "It provides detailed semantic naming of objects", "isCorrect": false },
+        { "id": "opt3", "text": "It prevents any emotional reaction", "isCorrect": false },
+        { "id": "opt4", "text": "It bypasses the nervous system completely", "isCorrect": false }
+      ],
+      "explanation": "A quick-and-dirty threat response buys crucial survival milliseconds while cortex verifies details.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch8_q11",
       "type": "multiple_choice",
-      "question": "What core circuit abnormality characterizes Generalized Anxiety Disorder and Panic Disorder in functional neuroimaging studies?",
+      "question": "Which brain region sends top-down inhibitory signals to quiet the amygdala during fear extinction and cognitive reappraisal?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hyperactive amygdala responsiveness coupled with deficient top-down inhibitory control from the ventromedial prefrontal cortex",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete absence of blood flow to the occipital visual cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total paralysis of all spinal alpha motor neurons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Excessive enlargement of the ventricles with no cortical changes",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Ventromedial prefrontal cortex (vmPFC)", "isCorrect": true },
+        { "id": "opt2", "text": "Medulla oblongata", "isCorrect": false },
+        { "id": "opt3", "text": "Primary visual cortex (V1)", "isCorrect": false },
+        { "id": "opt4", "text": "Cochlear nucleus", "isCorrect": false }
       ],
-      "explanation": "Anxiety disorders reflect an imbalance: hyper-excitable bottom-up amygdalar threat signaling and impaired top-down prefrontal inhibition.",
+      "explanation": "The vmPFC inhibits amygdala fear output once a stimulus is reappraised or extinguished as safe.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q12",
       "type": "multiple_choice",
-      "question": "Benzodiazepines (e.g., diazepam, lorazepam) exert rapid anxiolytic effects by acting as positive allosteric modulators at which receptor?",
+      "question": "What did Antonio Damasio's somatic marker studies of patients with ventromedial PFC damage show?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "GABA-A receptors (increasing chloride channel opening frequency)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "NMDA glutamate receptors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "D2 dopamine receptors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Nicotinic acetylcholine receptors",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Losing emotional bodily feedback severely impairs real-world decision-making despite intact IQ", "isCorrect": true },
+        { "id": "opt2", "text": "Pure emotionless logic always produces better life choices", "isCorrect": false },
+        { "id": "opt3", "text": "The vmPFC controls only finger tapping", "isCorrect": false },
+        { "id": "opt4", "text": "Patients with vmPFC damage cannot see colors", "isCorrect": false }
       ],
-      "explanation": "Benzodiazepines bind to a specific regulatory site on GABA-A receptors, facilitating GABA binding and increasing inhibitory chloride influx.",
+      "explanation": "Emotional somatic signals help steer choices away from risky or harmful outcomes.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch8_q13",
       "type": "multiple_choice",
-      "question": "In Schizophrenia, what dopaminergic abnormality is linked to positive symptoms such as auditory hallucinations and persecutory delusions?",
+      "question": "In reward learning, when do midbrain VTA dopamine neurons fire a strong burst above baseline?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hyperactivity of dopamine neurotransmission in the mesolimbic pathway",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Total absence of dopamine in the substantia nigra",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Destruction of dopamine receptors in the retina",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Selective overproduction of dopamine in the cerebellum",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "When an outcome is BETTER than expected (positive reward prediction error)", "isCorrect": true },
+        { "id": "opt2", "text": "Only when a punishment occurs", "isCorrect": false },
+        { "id": "opt3", "text": "Whenever a fully expected reward arrives unchanged", "isCorrect": false },
+        { "id": "opt4", "text": "During N3 slow-wave sleep only", "isCorrect": false }
       ],
-      "explanation": "Mesolimbic dopamine hyperactivity is the primary driver of positive psychotic symptoms in schizophrenia, blocked by D2 antagonists.",
+      "explanation": "Wolfram Schultz showed dopamine encodes reward prediction errors to update learning.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch8_q14",
       "type": "multiple_choice",
-      "question": "The NMDA receptor hypofunction hypothesis of Schizophrenia arose from the observation that which recreational drug produces symptoms mimicking schizophrenia?",
+      "question": "What is the main difference between an ischemic stroke and a hemorrhagic stroke?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Phencyclidine (PCP / 'Angel Dust') and Ketamine",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Nicotine",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Aspirin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Caffeine",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Ischemic strokes result from a blocked blood vessel (clot); hemorrhagic strokes result from a ruptured bleeding vessel", "isCorrect": true },
+        { "id": "opt2", "text": "Ischemic strokes occur only in the spinal cord", "isCorrect": false },
+        { "id": "opt3", "text": "Hemorrhagic strokes are treated with clot-busting drugs", "isCorrect": false },
+        { "id": "opt4", "text": "There is no difference between them", "isCorrect": false }
       ],
-      "explanation": "Non-competitive NMDA receptor antagonists like PCP and ketamine induce positive, negative, and cognitive symptoms mimicking schizophrenia.",
+      "explanation": "Distinguishing clot vs. bleed via urgent CT is vital because clot-busters worsen hemorrhage.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q15",
       "type": "multiple_choice",
-      "question": "What is the primary neuroanatomical target of microelectrode arrays in invasive motor Brain-Computer Interfaces (e.g., BrainGate)?",
+      "question": "Why is L-DOPA (levodopa) rather than dopamine itself given to treat Parkinson's disease?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Primary Motor Cortex (M1) on the precentral gyrus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Primary visual cortex (V1) in the occipital lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The pineal gland",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The fourth ventricle choroid plexus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Dopamine cannot cross the blood-brain barrier, whereas L-DOPA crosses and is converted into dopamine in the brain", "isCorrect": true },
+        { "id": "opt2", "text": "Dopamine destroys substantia nigra neurons", "isCorrect": false },
+        { "id": "opt3", "text": "L-DOPA blocks all dopamine receptors", "isCorrect": false },
+        { "id": "opt4", "text": "L-DOPA acts only on the cochlea", "isCorrect": false }
       ],
-      "explanation": "Intracortical BCIs implant arrays into M1 to record single-unit and multi-unit motor action potentials for decoding motor intent.",
+      "explanation": "L-DOPA is a metabolic precursor that crosses the blood-brain barrier via amino acid transporters.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch8_q16",
-      "type": "multiple_choice",
-      "question": "How do modern speech neuroprosthetics restore communication in paralyzed individuals who cannot speak (anarthria)?",
+      "type": "true_false",
+      "question": "Modern clinical neuroscience views major depressive disorder as involving distributed prefrontal-limbic circuits, neuroplasticity, and stress/immune signaling rather than a single 'low serotonin' switch.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By decoding neural activity from speech motor cortices into kinematic vocal tract movements and synthesized words in real time",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "By physically replacing the patient's vocal cords with mechanical titanium wires",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "By delivering electric shocks to the diaphragm to force air out",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By connecting the optic nerve directly to a loudspeaker",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Speech neuroprosthetics use deep learning to translate cortical activity from speech motor areas into text and synthesized speech.",
+      "explanation": "Network connectivity, neuroplasticity, HPA stress, and neurochemistry all interact in depression.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q17",
       "type": "multiple_choice",
-      "question": "What defines a 'Closed-Loop' Deep Brain Stimulation (Responsive Neurostimulation) system?",
+      "question": "Besides dopamine dysregulation, which glutamate receptor hypofunction is strongly implicated in cognitive and negative symptoms of schizophrenia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It continuously records local neural biomarkers and delivers electrical stimulation only when pathological activity is detected",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It delivers high-voltage shocks at a constant, unvarying frequency 24 hours a day",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It requires the patient to manually turn a hand crank to generate power",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It works without any electrical current by using sound echoes",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "NMDA receptor hypofunction", "isCorrect": true },
+        { "id": "opt2", "text": "Orexin receptor activation", "isCorrect": false },
+        { "id": "opt3", "text": "Melanopsin activation", "isCorrect": false },
+        { "id": "opt4", "text": "Nicotinic muscle blockade", "isCorrect": false }
       ],
-      "explanation": "Closed-loop systems monitor local field potentials dynamically, delivering adaptive stimulation only when needed (e.g., aborting a seizure).",
+      "explanation": "NMDA antagonists like ketamine/PCP transiently mimic psychotic and cognitive symptoms, highlighting glutamate's role.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": "ch8_q18",
       "type": "multiple_choice",
-      "question": "The ethical concept of 'Cognitive Liberty' in neuroethics refers to:",
+      "question": "Which neuromodulation treatment delivers targeted repetitive magnetic pulses over left dorsolateral prefrontal cortex for treatment-resistant depression?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The fundamental human right to mental self-determination, cognitive privacy, and protection against unauthorized neural monitoring or manipulation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The freedom to purchase any computer hardware without paying taxes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The requirement that all college students major in neuroscience",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The legal right to drive a vehicle while sleeping",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "rTMS (repetitive transcranial magnetic stimulation)", "isCorrect": true },
+        { "id": "opt2", "text": "CT angiography", "isCorrect": false },
+        { "id": "opt3", "text": "DTI tractography", "isCorrect": false },
+        { "id": "opt4", "text": "Polysomnography", "isCorrect": false }
       ],
-      "explanation": "Cognitive liberty is the proposed human right ensuring mental autonomy and protecting neural data against unauthorized decoding or coercion.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q19",
-      "type": "multiple_choice",
-      "question": "Which brain structure acts as an emotional 'accelerator', while the ventromedial prefrontal cortex acts as the 'brake'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Amygdala",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Corpus callosum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Occipital lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cochlea",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The amygdala drives rapid emotional vigilance (accelerator), whereas the prefrontal cortex provides top-down regulatory inhibition (brake).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q20",
-      "type": "multiple_choice",
-      "question": "How does repeated chronic exposure to drugs of abuse alter D2 dopamine receptor density in the human striatum?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It causes marked downregulation (decrease) of striatal D2 receptors, leading to chronic anhedonia and drug tolerance",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It permanently increases D2 receptors by 1,000%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It converts all D2 receptors into voltage-gated potassium channels",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Receptor density remains completely unchanged in all addiction cases",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Chronic hyperstimulation prompts homeostatic downregulation of postsynaptic D2 receptors, causing blunted responses to normal rewards.",
+      "explanation": "rTMS noninvasively stimulates prefrontal circuits to promote mood-regulating plasticity.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q21",
-      "type": "multiple_choice",
-      "question": "In the neurobiology of anxiety, high concentrations of GABA in the central nervous system generally produce:",
+      "id": "ch8_q19",
+      "type": "true_false",
+      "question": "Deep brain stimulation (DBS) uses surgically implanted electrodes in basal ganglia targets (like the subthalamic nucleus) to relieve severe Parkinson's motor symptoms.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Anxiolysis (reduction in anxiety) through widespread hyperpolarization and reduced neuronal excitability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Intense panic attacks and visual hallucinations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Rapid heart rate exceeding 200 beats per minute",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Severe muscle spasticity and seizures",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "GABA is the chief inhibitory neurotransmitter; increasing GABAergic tone dampens neural firing in limbic circuits, relieving anxiety.",
+      "explanation": "DBS modulates abnormal oscillatory firing in basal ganglia motor loops.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "ch8_q22",
-      "type": "multiple_choice",
-      "question": "What is the primary role of the Prefrontal Cortex in the human brain's emotional regulatory network?",
+      "id": "ch8_q20",
+      "type": "true_false",
+      "question": "No single neuroimaging method excels at everything; combining high-timing tools (EEG/MEG) with high-spatial tools (fMRI/MRI) and causal tools (TMS/lesions) gives the clearest picture.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Exerting top-down cognitive reappraisal and context-dependent inhibition over subcortical limbic structures like the amygdala",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Directly pumping blood through the ventricular chambers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Synthesizing myelin sheaths for peripheral nerves in the legs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Filtering high-frequency sound waves in the middle ear",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The PFC provides top-down cognitive control, modulating emotional reactivity and fear expression through descending inhibitory projections.",
+      "explanation": "Multimodal converging evidence overcomes the resolution and causal limits of any individual method.",
       "xpReward": 10,
       "difficulty": 1
     }

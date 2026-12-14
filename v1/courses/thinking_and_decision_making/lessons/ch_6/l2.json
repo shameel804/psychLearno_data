@@ -1,99 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_6",
-  "title": "Loss Aversion, The S-Shaped Value Function & The Endowment Effect",
-  "description": "Deconstruct why 'losses loom larger than gains', the asymmetric S-shaped value curve, and Richard Thaler's famous coffee mug endowment experiments.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Loss Dynamics",
+  "title": "Sunk Cost Fallacy & Escalation of Commitment",
+  "description": "Learn why unrecoverable past investments distort ongoing decisions and how to walk away.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Sunk Costs",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Evolutionary Math of Pain: Loss Aversion ⚡",
-      "content": "# Why Losing Hurts More than Winning Pleases\n\nImagine a fair coin toss: if the coin lands on tails, you lose **$100**. How much money would you need to win if it lands on heads to make this gamble attractive to you?\n* Classical economic theory says any gain above $100 (e.g., $101) makes the gamble mathematically favorable.\n* Yet in empirical experiments across the globe, the median person refuses the gamble unless the win on heads is **at least $200 to $250**!\n\nThis is the quintessential demonstration of **Loss Aversion**: the psychological pain of an objective loss is roughly twice as intense as the hedonic pleasure of an equivalent gain. The **loss aversion coefficient ($\\lambda$)** typically ranges between **1.8 and 2.5**.\n\n### The Evolutionary Logic of Loss Aversion:\nWhy would natural selection hardwire this asymmetry?\n* For our ancestral hunter-gatherers, living near the margin of subsistence:\n  * An unexpected windfall of extra food provided a modest hedonic boost.\n  * But a loss of the same magnitude meant **starvation and death**!\n* Organisms that treated potential losses as mortal emergencies survived to pass on their genes. As Kahneman noted: *'Threats are prioritized over opportunities.'*"
+      "title": "Throwing Good Money After Bad",
+      "content": "Hal Arkes and Catherine Blumer showed theater subscribers who randomly paid full price attended more plays—even in bad weather—than those who got a discount, and skiers with nonrefundable tickets kept skiing miserably in freezing sleet. The **sunk cost fallacy** lets unrecoverable past costs dictate future choices."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Quick Check: The Loss Aversion Ratio 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "In empirical behavioral economics experiments, what is the typical ratio of the loss aversion coefficient (λ) across human populations?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "1.0 (losses and gains have identical psychological magnitude)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "2.0 to 2.5 (losses hurt roughly twice to two-and-a-half times as much as equivalent gains)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "10.0 to 15.0 (losses are ten times more painful)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "0.5 (gains are twice as pleasurable as losses are painful)",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Extensive empirical research by Kahneman, Tversky, and Richard Thaler confirms that the loss aversion coefficient typically clusters around 2.0 to 2.5.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Power of Ownership: The Endowment Effect ☕",
-      "content": "# Richard Thaler's Endowment Effect (1980)\n\nBecause parting with something you own is coded by the brain as a painful loss, people demand significantly more money to give up an object than they would have been willing to pay to acquire it in the first place. This is the **Endowment Effect**.\n\n### The Cornell Coffee Mug Experiment (Kahneman, Knetsch & Thaler, 1990)\nResearchers distributed attractive university logo coffee mugs (retail price ~$6) to half the students in a classroom:\n* **Sellers (Given a Mug)**: Asked the minimum price they would accept to sell their mug (**Willingness to Accept, WTA**).\n* **Buyers (No Mug)**: Given cash and asked the maximum price they would pay to buy a mug (**Willingness to Pay, WTP**).\n* **Classical Market Prediction**: Since mugs were distributed randomly, standard economic theory predicts that roughly 50% of the mugs would trade, and WTA would equal WTP.\n* **The Actual Result**:\n  * The median Seller demanded **$7.12** to surrender their mug.\n  * The median Buyer was only willing to pay **$2.87**!\n  * Very few trades took place. Merely holding physical possession of the mug for 5 minutes transformed it into an endowed property whose loss demanded high compensation!"
+      "title": "Why Escalation of Commitment Happens",
+      "content": "Organizations also fall into **escalation of commitment** (Barry Staw)—pouring billions into failing projects because quitting feels like admitting personal failure (ego threat + loss aversion + 'don't waste' norms)."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Check: The Endowment Effect in Marketing 🛍️",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "Why do software companies and streaming services offer '30-Day Free Trials with Full Access'?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They want customers to find software bugs for free",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Allowing customers to integrate the product into daily habits creates psychological ownership, so canceling the subscription feels like a painful loss due to the endowment effect",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "It lowers the company's corporate tax burden",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It activates the availability heuristic through bright visual screens",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Free trials exploit the endowment effect: once a user experiences the product as 'theirs', losing access triggers loss aversion, making them far more willing to pay.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Decluttering Protocol: The Reverse-Mug Test 📦",
-      "content": "## Beating the Endowment Effect at Home\n\nWhen deciding whether to throw out, sell, or donate unused possessions cluttering your home or closet:\n* **DO NOT ASK**: *'How much would I sell this jacket or gadget for?'* (Loss aversion will make you hoard it).\n* **ASK THE REVERSE-MUG QUESTION**: *'If I did not own this item today and saw it sitting in a thrift store, how much cash would I pay out of my pocket to buy it right now?'*\n* If you wouldn't pay $5 to buy it, you don't truly value it—get rid of it!"
+      "title": "The Fresh-Eyes / Zero-Based Rule",
+      "content": "Ask: *'If a brand-new leader took over my role today with zero ego invested in the past, would they fund this next step?'* Or: *'Would I buy this ticket right now if it weren't already in my pocket?'*"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Spot sunk cost traps.",
+      "quizData": {
+        "id": "l2_q1",
+        "type": "multiple_choice",
+        "question": "You bought a nonrefundable $18 movie ticket, and 30 minutes in you realize the film is terrible and you have a headache. What is the rational forward-looking choice?",
+        "options": [
+          { "id": "opt1", "text": "Leave now and enjoy your remaining 90 minutes—the $18 is gone either way", "isCorrect": true },
+          { "id": "opt2", "text": "Force yourself to suffer through the rest so the $18 isn't 'wasted'", "isCorrect": false },
+          { "id": "opt3", "text": "Buy a second ticket to average down the cost", "isCorrect": false },
+          { "id": "opt4", "text": "Stay solely because of the endowment effect", "isCorrect": false }
+        ],
+        "explanation": "Staying loses both $18 AND 90 minutes of your evening; leaving saves the 90 minutes.",
+        "xpReward": 10
+      }
     }
   ]
 }

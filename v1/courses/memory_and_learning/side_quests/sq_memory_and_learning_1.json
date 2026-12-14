@@ -1,220 +1,78 @@
 {
   "id": "sq_memory_and_learning_1",
-  "title": "The Canine Academy Conundrum: Integrated Behavior Analysis in Service Dog Training",
-  "triggerChapterIndex": 2,
+  "title": "Conditioning Lab: Prediction & Shaping",
+  "triggerChapterIndex": 1,
   "metadata": {
     "type": "case_study"
   },
   "questions": [
     {
-      "id": "sq1_q1",
+      "id": "sq_memory_and_learning_1_q1",
       "type": "multiple_choice",
-      "question": "A service dog candidate flinches and trembles whenever it hears thunder or loud sirens. The trainer pairs recorded thunder sounds at low volume with high-value beef treats, gradually increasing the decibel level across sessions until the dog wags its tail during sirens. What classical conditioning procedure is being executed?",
+      "question": "A rat already learned that a Tone predicts a mild shock. Now a Light is paired together with the Tone before shock. Later, the Light alone elicits almost zero fear. What is this called?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Counter-conditioning (systematic desensitization)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sensitization via state arousal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Backward inhibitory punishment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Negative reinforcement avoidance",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Kamin's blocking effect", "isCorrect": true },
+        { "id": "opt2", "text": "Spontaneous recovery", "isCorrect": false },
+        { "id": "opt3", "text": "Stimulus generalization", "isCorrect": false },
+        { "id": "opt4", "text": "Second-order conditioning", "isCorrect": false }
       ],
-      "explanation": "Counter-conditioning systematically pairs the conditioned fear-eliciting stimulus (thunder) with an antagonistic appetitive stimulus (beef treats) across gradual stimulus intensity steps.",
-      "xpReward": 20,
+      "explanation": "Because the Tone already fully predicted the shock (zero prediction error), the redundant Light was blocked from acquiring associative strength.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq1_q2",
+      "id": "sq_memory_and_learning_1_q2",
       "type": "multiple_choice",
-      "question": "The trainer uses a mechanical clicker that sounds a sharp 'click' a fraction of a second before delivering a food pellet. In operant conditioning terminology, what has the clicker become?",
+      "question": "Which biological constraint did Breland and Breland discover when raccoons trained to drop coins in a piggy bank began rubbing them instead?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A generalized conditioned (secondary) reinforcer and bridge stimulus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A primary unconditioned punisher",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "An unconditioned stimulus (UCS)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A non-associative habituation cue",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Instinctive drift", "isCorrect": true },
+        { "id": "opt2", "text": "Latent learning", "isCorrect": false },
+        { "id": "opt3", "text": "Conditioned taste aversion", "isCorrect": false },
+        { "id": "opt4", "text": "Premack principle", "isCorrect": false }
       ],
-      "explanation": "Through repeated predictive pairing with food (primary reinforcer), the click sound becomes a conditioned secondary reinforcer that marks target behavior instantaneously.",
-      "xpReward": 20,
+      "explanation": "Instinctive drift occurs when innate species-specific foraging behaviors override learned operant responses.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq1_q3",
+      "id": "sq_memory_and_learning_1_q3",
       "type": "multiple_choice",
-      "question": "To teach the dog to retrieve an emergency medical kit from a shelf and bring it to a bedside table, the trainer begins by reinforcing the dog for dropping the kit onto the bedside table, then picking it up from the floor, and finally reaching up to the shelf. What technique is this?",
+      "question": "According to the Premack principle, how can you use a child's love of playing video games to reinforce practicing math?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Backward chaining",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Forward classical extinction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Latent sensory habituation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Unconditioned reflex induction",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Make the high-probability behavior (video games) contingent on completing the low-probability behavior (math practice)", "isCorrect": true },
+        { "id": "opt2", "text": "Allow unlimited video games before math", "isCorrect": false },
+        { "id": "opt3", "text": "Punish math errors with extra math", "isCorrect": false },
+        { "id": "opt4", "text": "Pair math with a neutral bell only", "isCorrect": false }
       ],
-      "explanation": "Backward chaining teaches the final link of the behavioral sequence first, ensuring the animal always finishes the task nearest to the primary reward.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q4",
-      "type": "multiple_choice",
-      "question": "When the trainer transitions the dog from continuous reinforcement (reward every retrieval) to a Variable Ratio (VR-5) schedule, what behavioral change will be observed?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The dog's response rate increases to a steady, rapid pace, and resistance to extinction surges dramatically",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The dog stops performing immediately",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The dog exhibits long post-reinforcement pauses after every single trial",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The dog displays learned helplessness",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Variable Ratio schedules generate the highest, most persistent rates of responding with minimal pausing and maximum resistance to extinction (PREE).",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q5",
-      "type": "multiple_choice",
-      "question": "A novice puppy is housed in a kennel next to an experienced service dog. Without direct training, the puppy watches the older dog push open a spring-loaded door with its snout, and immediately begins pushing open its own gate. According to Albert Bandura, this is:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Observational learning via social modeling",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Trial-and-error shaping",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Classical respondent conditioning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Non-associative sensitization",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Observational learning occurs when an organism acquires a novel behavioral pattern purely by observing the performance of a model.",
-      "xpReward": 20,
+      "explanation": "Premack showed a preferred, high-probability activity reinforces a less-preferred activity when made contingent.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq1_q6",
+      "id": "sq_memory_and_learning_1_q4",
       "type": "multiple_choice",
-      "question": "The trainer suddenly stops giving treats when the dog jumps up to greet visitors. During the first two days of withholding treats, the dog jumps up three times more vigorously and barks loudly. What is this phenomenon?",
+      "question": "After eating spoiled shellfish and getting sick 4 hours later, you feel nauseated just smelling shellfish—yet not at the restaurant music. This illustrates:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "An extinction burst",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Spontaneous recovery",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Negative reinforcement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sensory receptor fatigue",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Biological preparedness in conditioned taste aversion (Garcia effect)", "isCorrect": true },
+        { "id": "opt2", "text": "Blocking", "isCorrect": false },
+        { "id": "opt3", "text": "Variable-interval extinction", "isCorrect": false },
+        { "id": "opt4", "text": "Negative punishment", "isCorrect": false }
       ],
-      "explanation": "An extinction burst is the temporary spike in frequency, intensity, and variability of a behavior immediately following the termination of reinforcement.",
-      "xpReward": 20,
-      "difficulty": 2
+      "explanation": "John Garcia showed organisms are biologically prepared to link tastes/smells with nausea across long delays.",
+      "xpReward": 15,
+      "difficulty": 1
     },
     {
-      "id": "sq1_q7",
-      "type": "multiple_choice",
-      "question": "A dog refuses to enter an agility tunnel after once receiving a painful shock from an exposed wire inside. Even after the wire is removed, the dog refuses to approach. According to Mowrer's Two-Process Theory, why is the avoidance response self-maintaining?",
+      "id": "sq_memory_and_learning_1_q5",
+      "type": "true_false",
+      "question": "In the Rescorla-Wagner model, classical conditioning occurs fastest when the unconditioned stimulus is surprising (large prediction error).",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Turning away from the tunnel terminates conditioned fear elicited by the tunnel entrance, negatively reinforcing the avoidance response and preventing extinction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The dog's visual iconic memory is permanently damaged",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The tunnel acts as a positive punisher on a variable ratio schedule",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Avoidance behavior is an unconditioned reflex that can never be modified",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Mowrer showed that avoidance terminates the conditioned fear cue; because the dog escapes before entering, it never learns that the shock is gone.",
-      "xpReward": 25,
-      "difficulty": 3
+      "explanation": "Associative learning is driven by surprise/prediction error, not mere temporal contiguity.",
+      "xpReward": 15,
+      "difficulty": 2
     }
   ]
 }

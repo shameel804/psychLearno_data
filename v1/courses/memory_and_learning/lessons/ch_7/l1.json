@@ -1,99 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_7",
-  "title": "The Ebbinghaus Forgetting Curve & Decay vs. Interference",
-  "description": "Examine Hermann Ebbinghaus's 1885 nonsense syllable curve, the savings method, and the debate between trace decay and interference.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Forgetting Foundations",
+  "title": "Schemas, Gist & the Misinformation Effect",
+  "description": "Explore Bartlett's schemas, Loftus's leading questions, and DRM semantic lures.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Reconstructive Memory",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Father of Memory Science: Hermann Ebbinghaus 📜",
-      "content": "# The First Rigorous Forgetting Curve\n\nIn 1885, German psychologist **Hermann Ebbinghaus** published *Über das Gedächtnis* ('On Memory'), establishing the first experimental measurement of human learning and forgetting.\n\nTo eliminate the confounding influence of prior associations and personal meaning, Ebbinghaus invented **2,300 Nonsense Syllables** (Consonant-Vowel-Consonant trigrams like `WUX`, `BAK`, `RIF`, `GEX`). Testing only himself over several grueling years, he memorized lists to a criterion of two perfect recitations and tested his recall across varying intervals (20 minutes to 31 days).\n\n### The Savings Method Calculation:\nEbbinghaus measured forgetting not by crude recall, but by **Savings in Relearning Time**:\n* `Savings Percentage = ((Original Learning Time - Relearning Time) / Original Learning Time) * 100`\n* If a list took 1,000 seconds to learn originally, and 400 seconds to master upon relearning, savings = **60%**!\n\n### The Logarithmic Curve of Forgetting:\n* **20 minutes**: 58% savings remaining (42% lost!).\n* **1 hour**: 44% savings remaining.\n* **1 day**: 33% savings remaining.\n* **31 days**: 21% savings remaining.\n* *Key Discovery*: Forgetting is **steep and precipitous during the first 60 minutes**, then asymptotes into a gentle, highly stable plateau that endures for months!"
+      "title": "Fuzzy-Trace Theory: Verbatim vs. Gist",
+      "content": "Brainerd and Reyna's **Fuzzy-Trace Theory** proposes we encode two parallel traces: exact **verbatim** details (which fade quickly) and broad **gist** meaning (which lasts). Because gist endures, people easily falsely recognize lure words sharing the same meaning—as in the **Deese-Roediger-McDermott (DRM)** paradigm."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Check: Ebbinghaus's Forgetting Curve 📉",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "What is the universal mathematical shape of Hermann Ebbinghaus's forgetting curve?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "A steep logarithmic decline in the first hour followed by an asymptotic, stable plateau over weeks and months",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A linear steady loss of 5% per day until zero is reached",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "An inverted-U curve where memory increases after 30 days",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "A flat horizontal line showing zero forgetting",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Ebbinghaus demonstrated that forgetting occurs most rapidly immediately after learning, stabilizing into an enduring asymptotic baseline over time.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Why Do We Forget? Decay vs. Interference ⚔️",
-      "content": "## The Century-Old Theoretical War\n\nWhat actually causes memories to fade over time? Psychologists split into two major camps:\n\n### 1. Trace Decay Theory (Thorndike's Law of Disuse)\n* Proposes that physical physical memory traces (engrams) in the brain spontaneously erode, fade, and degrade simply due to the passage of time and metabolic turnover.\n* *Problem with Pure Decay*: McGeoch (1932) noted that *time alone causes nothing*! An iron bar left in a room does not rust because of time; it rusts because of chemical oxidation. Similarly, forgetting is caused by events occurring *during* time!\n\n### 2. Interference Theory\n* Memories do NOT simply rot away; other stored memories **compete, collide, and interfere** with retrieval.\n* **Jenkins & Dallenbach (1924) Sleep Experiment**: Participants who slept for 8 hours after learning forgot significantly *less* than participants who stayed awake for 8 hours of normal daytime activities! Being asleep minimized intervening mental interference, proving that interference is the dominant driver of everyday forgetting!"
+      "title": "Loftus's Misinformation Effect",
+      "content": "In Elizabeth Loftus and John Palmer's 1974 study, viewers watched the same car-crash film. Those asked how fast cars were going when they '*smashed*' estimated higher speeds AND a week later falsely remembered broken glass that wasn't there—proving post-event wording alters reconstructive memory."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Check: The Sleep & Forgetting Study 😴",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "What did Jenkins and Dallenbach's (1924) famous sleep experiment prove regarding the cause of human forgetting?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Forgetting is driven primarily by intervening interference from waking cognitive activity rather than the passive decay of time alone",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Sleep destroys memories due to dream hallucinations",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Human memory decays at the exact same rate whether awake or asleep",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Nonsense syllables cannot be retained past midnight",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Sleeping subjects suffered vastly less forgetting than awake subjects over identical durations, proving that new waking experiences actively interfere with memory retention.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "The Power of Overlearning 🛡️",
-      "content": "## Beating Ebbinghaus's Drop-off\n\nEbbinghaus discovered that **Overlearning** (continuing to practice a skill or material *after* achieving 100% initial mastery) dramatically flattens the forgetting curve!\n* Practicing 50% past mastery makes memory traces exponentially more resistant to decay and interference!"
+      "title": "Why Reconstruction Is Actually Adaptive",
+      "content": "Flexible reconstruction lets us recombine past experiences to simulate and plan future scenarios (**constructive episodic simulation**, Daniel Schacter & Donna Rose Addis)."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Test reconstructive memory concepts.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "According to Fuzzy-Trace Theory, why do false memories in the DRM paradigm often increase rather than decrease after a few days?",
+        "options": [
+          { "id": "opt1", "text": "Exact verbatim traces fade quickly while durable gist traces persist, making semantically matching lures feel true", "isCorrect": true },
+          { "id": "opt2", "text": "Gist traces decay within 0.3 seconds", "isCorrect": false },
+          { "id": "opt3", "text": "Verbatim traces double overnight", "isCorrect": false },
+          { "id": "opt4", "text": "People forget how to read", "isCorrect": false }
+        ],
+        "explanation": "Durable gist without verbatim verification leaves people vulnerable to theme-consistent false alarms.",
+        "xpReward": 10
+      }
     }
   ]
 }

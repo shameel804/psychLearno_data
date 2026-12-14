@@ -1,18 +1,23 @@
 {
   "id": "project3",
-  "title": "Cognitive Ergonomics & Decision Architecture: Auditing Choice Architecture in Healthcare Systems",
-  "description": "Conduct a comprehensive cognitive systems audit of an emergency medical record (EMR) interface to mitigate cognitive load, attentional bottlenecks, and heuristic diagnostic biases.",
+  "title": "Cognitive Bias & Problem-Solving Diagnostic",
+  "description": "Deconstruct a real-world reasoning error using mental set, base-rate neglect, and dual-process theory.",
   "difficulty": "Advanced",
-  "estimatedHours": "6-8",
-  "problemStatement": "In hospital emergency departments, clinicians interact with complex Electronic Medical Record (EMR) software under intense time pressure and high cognitive load. Diagnostic errors, alarm fatigue, and prescription dosing mistakes frequently occur due to poor cognitive ergonomics and human factors failures.\n\n### Your Systems Engineering Mandate:\n1. **Cognitive Load Analysis**: Audit an intensive care EMR telemetry dashboard using Sweller's Cognitive Load Theory. Identify specific sources of *extraneous cognitive load* (split-attention effect, visual clutter, redundant alert modals).\n2. **Working Memory & Attentional Bottlenecks**: Apply Baddeley's multicomponent working memory model and Wickens' Multiple Resource Theory to explain why dual-task visual alerts fail during verbal patient handoffs.\n3. **Heuristics & Biases Diagnostic Audit**: Analyze real clinical case histories to uncover where physicians fall victim to the *Availability Heuristic* (over-diagnosing recently seen illnesses), *Anchoring Bias* (fixating on initial triage notes), and *Premature Closure*.\n4. **Behavioral Choice Architecture Redesign**: Propose a complete redesign of the EMR order-entry and diagnostic decision-support system utilizing Kahneman & Tversky's Prospect Theory, smart default nudges, and cognitive forcing functions (forcing deliberate System 2 diagnostic checks before high-risk medication orders).",
+  "estimatedHours": "2-3",
+  "problemStatement": "Analyze a high-stakes judgment failure (such as a medical misdiagnosis, an engineering blind spot, or a financial bubble) using three cognitive frameworks: (1) Type 1 vs. Type 2 dual-process reasoning, (2) heuristics and base-rate neglect, and (3) problem-solving fixation (mental set or functional fixedness). Design a structured protocol to prevent recurrence.",
   "requirements": [
-    "Conduct a detailed cognitive ergonomics evaluation identifying at least four structural interface failures that overload working memory capacity.",
-    "Analyze the neurocognitive mechanisms of clinical diagnostic heuristics (availability, representativeness, anchoring) using Dual-Process Theory (System 1 vs. System 2).",
-    "Design at least two concrete 'cognitive forcing functions' that interrupt automatic System 1 pattern matching to compel System 2 diagnostic reflection.",
-    "Provide before-and-after wireframe descriptions illustrating how the redesigned interface applies Gestalt grouping and reduces extraneous cognitive load."
+    "Map the specific error onto Type 1 intuitive shortcuts vs. Type 2 analytical oversight.",
+    "Quantify or illustrate how base-rate neglect or confirmation bias distorted probability estimates.",
+    "Propose an institutional debiasing checklist (e.g., premortem, base-rate anchoring, analogical reframing)."
   ],
   "hints": [
-    "Hint 1: A cognitive forcing function is an intentional pause or checklist requirement that prevents automatic premature closure in clinical reasoning.",
-    "Hint 2: Smart defaults leverage status quo bias to guide doctors toward evidence-based standard drug dosages while preserving clinician autonomy."
+    "Base-rate neglect happens when vivid symptom matches override low prior probability.",
+    "A premortem ('imagine this plan failed—why?') counteracts confirmation bias and groupthink.",
+    "Analogical problem-solving helps break functional fixedness by importing structural solutions from another domain."
+  ],
+  "rubric": [
+    "Rigorous application of dual-process and heuristic frameworks",
+    "Clear diagnosis of fixation/reasoning traps",
+    "Well-justified debiasing safeguards"
   ]
 }

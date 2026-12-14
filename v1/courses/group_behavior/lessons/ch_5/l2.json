@@ -1,105 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_5",
-  "title": "Irving Janis & The Pathology of Groupthink",
-  "description": "Analyze Janis's seminal groupthink model, the Bay of Pigs and Challenger disasters, and the 8 classic symptoms across 3 categories.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Decision Making & Groupthink",
+  "title": "Pluralistic Ignorance & Diffusion of Responsibility",
+  "description": "Examine classic smoke-room and seizure studies alongside modern CCTV findings on real emergencies.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Group Inhibition",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Bay of Pigs Fiasco (1961) 🏝️",
-      "content": "# When the Best and Brightest Fail\n\nIn April 1961, President John F. Kennedy and his elite advisory council—comprising Pulitzer Prize winners, Harvard deans, and brilliant military minds—approved an invasion of Cuba at the Bay of Pigs using 1,400 CIA-trained Cuban exiles.\n\nThe operation was an immediate, humiliating catastrophe. Within 72 hours, all invaders were killed or captured. Afterward, Kennedy asked in bewilderment: *'How could we have been so stupid?'*\n\nYale social psychologist **Irving Janis** analyzed historical records from the Bay of Pigs, Pearl Harbor, and the Vietnam War escalation. In 1972, he coined the term **Groupthink**:\n\n> *A mode of thinking that people engage in when they are deeply involved in a cohesive in-group, when the members' strivings for unanimity override their motivation to realistically appraise alternative courses of action.*"
+      "title": "The Smoke-Filled Room (Pluralistic Ignorance)",
+      "content": "Latané and Darley (1968) had students fill out questionnaires while smoke poured through a wall vent. Tested ALONE, 75% calmly reported the smoke within 2 minutes. Tested with two impassive confederates who kept writing, only 10% reported it! Why? Each student peeked at the others' poker faces, concluded 'It must just be steam or harmless,' and acted calm too—a classic feedback loop of pluralistic ignorance."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "The Seizure Intercom Study (Diffusion of Responsibility)",
+      "content": "In Darley and Latané's intercom experiment, students discussed college life over microphones in private booths when one student suddenly suffered a simulated epileptic seizure. Thinking they were the ONLY listener, 85% rushed out to get help. Thinking ONE other listener was present, 62% helped. Thinking FOUR others were listening, only 31% helped—diffusion of responsibility!"
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Modern CCTV Field Evidence (Philpot et al., 2020)",
+      "content": "What happens in real-life street conflicts? Richard Philpot, Mark Levine, and colleagues analyzed 219 real CCTV recordings of public disputes across the UK, Netherlands, and South Africa: in 91% of conflicts, at least one bystander stepped in to help! Bigger crowds didn't stop helping overall—because having more people raises the odds that AT LEAST ONE courageous person takes charge, even if each individual's probability drops."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Groupthink Defined 🧠",
-      "content": "",
+      "title": "Quick Check: Pluralistic Ignorance vs. Diffusion",
+      "content": "Distinguish the two classic bystander mechanisms.",
       "quizData": {
-        "id": "q_l2_1",
+        "id": "q_gb_ch5_l2_1",
         "type": "multiple_choice",
-        "question": "What is the core psychological malfunction that defines Groupthink according to Irving Janis?",
+        "question": "In Darley and Latané's intercom seizure experiment, participants were in separate booths and could NOT see other listeners' faces. Why did helping still drop from 85% (alone) to 31% (group of 6)?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "The desire for in-group harmony and unanimity overrides realistic evaluation of alternatives and dissenting evidence",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Extreme personal hatred and conflict among group members preventing consensus",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A severe lack of intellectual intelligence in the individuals",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Financial bankruptcy of the organization",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Diffusion of responsibility—assuming one of the other unseen listeners would handle it", "isCorrect": true },
+          { "id": "b", "text": "Pluralistic ignorance from watching calm facial expressions", "isCorrect": false },
+          { "id": "c", "text": "Participants didn't hear the seizure clearly", "isCorrect": false },
+          { "id": "d", "text": "Smoke filled the booths", "isCorrect": false }
         ],
-        "explanation": "Janis demonstrated that excessive drive for concurrence and harmony blinds intelligent groups to reality.",
+        "explanation": "Because the seizure was unmistakable and faces weren't visible, the drop came from diffusing personal responsibility across others.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l2_3",
+      "id": "s5",
       "type": "text",
-      "title": "The 8 Classic Symptoms of Groupthink ⚠️",
-      "content": "## The Three Symptom Categories\n\nJanis identified eight symptoms grouped into three distinct categories:\n\n### Type I: Overestimations of the Group\n1. **Illusion of Invulnerability**: Excessive optimism blinding the group to obvious warning signs ('We are the brightest team; we cannot fail').\n2. **Belief in Inherent Morality**: Assuming the group's cause is inherently virtuous, ignoring ethical consequences.\n\n### Type II: Closed-Mindedness\n3. **Collective Rationalization**: Discounting warnings and explaining away contrary data rather than reconsidering assumptions.\n4. **Out-Group Stereotyping**: Viewing rivals as too evil, weak, or stupid to pose a threat or negotiate with.\n\n### Type III: Pressures Toward Uniformity\n5. **Self-Censorship**: Members voluntarily withhold their own doubts and criticisms to maintain team cohesion.\n6. **Illusion of Unanimity**: Silence is misconstrued as total agreement ('Everyone agrees, right? No objections? Great, carried unanimously').\n7. **Direct Pressure on Dissenters**: Questioners are ostracized or scolded for being disloyal.\n8. **Self-Appointed Mindguards**: Members who actively shield the leader from hearing dissenting views or troublesome facts."
+      "title": "Audience Inhibition (Fear of Looking Foolish)",
+      "content": "At Step 5, evaluation apprehension also deters action: rushing to give CPR to someone who turns out to be merely napping feels socially embarrassing—so bystanders hesitate until someone else breaks the ice."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Mindguards & Self-Censorship 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "During a strategic planning meeting, an advisor intercepts an engineering memo warning of catastrophic defects and hides it from the CEO to protect the CEO's peace of mind. Which Groupthink symptom is this advisor exhibiting?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Self-Appointed Mindguard",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Evaluation Apprehension",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Autokinetic Transduction",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Deindividuation Feedback",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Mindguards are individuals who take it upon themselves to shield the leader and group from contradictory information.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
-      "type": "text",
-      "title": "The Space Shuttle Challenger Tragedy (1986) 🚀",
-      "content": "## A Textbook Engineering Disaster\n\nOn January 28, 1986, the Space Shuttle Challenger disintegrated 73 seconds into flight, killing all seven astronauts on board.\n\n### The Night Before the Launch:\nMorton Thiokol engineers warned NASA that ambient temperatures of 31°F (-1°C) would stiffen the rubber **O-ring seals** on the solid rocket boosters, causing them to fail.\n\n* **Directive Pressure**: NASA managers pushed back furiously: *'My God, Thiokol, when do you want me to launch—next April?'*\n* **Mindguarding & Rationalization**: Thiokol senior executives asked their engineers to *'take off your engineering hats and put on your management hats.'* Dissenting data was rationalized away.\n* **Self-Censorship**: Engineers fell silent in the face of executive displeasure, creating an **Illusion of Unanimity** that doomed the crew.\n\nThe Rogers Presidential Commission concluded that organizational groupthink, not mere mechanical failure, destroyed Challenger."
-    },
-    {
-      "id": "s_l2_6",
+      "id": "s6",
       "type": "warning",
-      "title": "Psychology Warning: High Cohesion is Dangerous ⚠️",
-      "content": "## The Antecedents of Catastrophe\n\nJanis proved that Groupthink flourishes when four conditions coincide:\n1. **High In-Group Cohesiveness** (members are close friends who value belonging).\n2. **Insulation of the Group** (decisions made behind closed doors without external audit).\n3. **Directive Leadership** (the leader signals their preferred choice upfront).\n4. **High Stress & Time Pressure** (feeling rushed by a crisis).\n\nWhen these four converge, critical thinking suffocates!"
+      "title": "Social Media & Digital Bystander Effect",
+      "content": "When dozens of people film an emergency on smartphones instead of calling 911, diffusion of responsibility combines with audience inhibition—everyone assumes someone else already dialed emergency services."
     }
   ]
 }

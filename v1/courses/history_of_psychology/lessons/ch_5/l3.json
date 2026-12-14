@@ -1,70 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_5",
-  "title": "B.F. Skinner & Operant Technology",
-  "description": "Master Thorndike's Law of Effect, operant chambers, reinforcement schedules, and radical behaviorism.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Operant Conditioning",
+  "title": "Thorndike, Tolman & Hull: Neobehaviorism",
+  "description": "Compare the Law of Effect, Tolman's cognitive maps, and Hull's drive-reduction models.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Neobehaviorism",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Thorndike's Law of Effect \ud83d\udc08",
-      "content": "# Before Skinner: The Puzzle Box\n\nBefore operant conditioning was formalized, **Edward Lee Thorndike** (1874\u20131949) placed hungry cats inside wooden 'puzzle boxes' at Columbia University.\n\nCats clawed and paced randomly until accidentally stepping on a treadle latch that opened the door to fish outside. Over successive trials, ineffective behaviors were stamped out and successful actions were stamped in.\n\n### The Law of Effect\n* Behaviors followed by **satisfying consequences** are more likely to recur in that situation.\n* Behaviors followed by **annoying or unpleasant consequences** are less likely to recur."
+      "title": "Edward Thorndike & the Law of Effect",
+      "content": "Before Watson's manifesto, **Edward Thorndike** (1874–1949) placed cats in wooden puzzle boxes. Over trials, cats escaped faster—not through sudden insight, Thorndike argued, but through gradual trial-and-error stamped in by the **Law of Effect**: behaviors followed by satisfying outcomes strengthen, while those followed by discomfort weaken."
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Clark Hull vs. Edward Tolman",
+      "content": "During the 1930s–1940s, **neobehaviorists** allowed unobservable **intervening variables** if tied strictly to observable inputs and outputs:\n\n- **Clark Hull:** Built formal mathematical equations linking biological drives, habit strength, and drive reduction.\n- **Edward Tolman:** Advocated **purposive behaviorism**, proving via **latent learning** studies that rats form internal **cognitive maps** of mazes even without immediate food rewards."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Tolman as a Bridge to Cognitive Science",
+      "content": "By demonstrating internal mental representations ('cognitive maps') inside rigorous animal experiments, Tolman kept mental constructs alive during behaviorism's peak."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check Your Understanding \ud83e\udde0",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Distinguish Thorndike, Hull, and Tolman.",
       "quizData": {
-        "id": "q_l3_1",
+        "id": "l3_q1",
         "type": "multiple_choice",
-        "question": "What principle did Edward Thorndike formulate stating that behaviors followed by favorable consequences are strengthened?",
+        "question": "Which neobehaviorist demonstrated latent learning and argued that rats navigate mazes using internal cognitive maps?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "The Law of Effect",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The Law of Pragnanz",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Weber's Law",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The Pleasure Principle",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Edward Tolman", "isCorrect": true },
+          { "id": "opt2", "text": "Clark Hull", "isCorrect": false },
+          { "id": "opt3", "text": "Ivan Pavlov", "isCorrect": false },
+          { "id": "opt4", "text": "John B. Watson", "isCorrect": false }
         ],
-        "explanation": "Thorndike's Law of Effect established that responses followed by satisfaction become more firmly attached to the situation.",
+        "explanation": "Tolman's maze experiments proved learning occurs even without immediate reinforcement, guided by cognitive maps.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l3_3",
-      "type": "text",
-      "title": "B.F. Skinner & Operant Conditioning \ud83d\udce6",
-      "content": "## Operant Chambers & Reinforcement Contingencies\n\nHarvard psychologist **Burrhus Frederic Skinner** (1904\u20131990) took behaviorism to its zenith with **Radical Behaviorism**.\n\nSkinner designed the **Operant Conditioning Chamber** ('Skinner Box') where animals (rats or pigeons) press levers or peck disks to receive rewards, recorded on a cumulative recorder.\n\n### The Four Operant Contingencies\n\n| Operation | Stimulus Added (+) | Stimulus Removed (-) |\n| :--- | :--- | :--- |\n| **Strengthens Behavior (Reinforcement)** | **Positive Reinforcement**: Adding a pleasant reward (food, praise) increases behavior frequency. | **Negative Reinforcement**: Removing an aversive stimulus (turning off electric shock, muting loud buzzer) increases behavior frequency. |\n| **Weakens Behavior (Punishment)** | **Positive Punishment**: Adding an aversive stimulus (scolding, spanking) decreases behavior frequency. | **Negative Punishment**: Removing a valued privilege (confiscating smartphone, grounding) decreases behavior frequency. |"
-    },
-    {
-      "id": "s_l3_4",
-      "type": "text",
-      "title": "Schedules of Reinforcement \ud83c\udfb0",
-      "content": "## Why Are Slot Machines So Addictive?\n\nSkinner discovered that the timing of reinforcement dramatically affects the persistence of behavior:\n\n* **Fixed Ratio (FR)**: Reinforcement delivered after a set number of responses (e.g., factory worker paid for every 10 shirts made). Produces high response rate with brief pause after reward.\n* **Variable Ratio (VR)**: Reinforcement delivered after an unpredictable, varying number of responses (e.g., slot machines, lottery tickets). Produces **extremely high, steady rates of response virtually immune to extinction**!\n* **Fixed Interval (FI)**: Reinforcement delivered for the first response after a fixed time elapsed (e.g., studying heavily just before an exam). Produces a scalloped response curve.\n* **Variable Interval (VI)**: Reinforcement delivered for the first response after unpredictable time periods (e.g., checking email/notifications). Produces slow, steady response rate."
-    },
-    {
-      "id": "s_l3_5",
-      "type": "tip",
-      "title": "Radical Behaviorism: The Illusion of Free Will \ud83d\udd4a\ufe0f",
-      "content": "## Beyond Freedom and Dignity (1971)\n\nIn his controversial bestselling book *Beyond Freedom and Dignity*, Skinner argued that human 'free will' and autonomous agency are dangerous prescientific illusions. He asserted that human action is 100% shaped by genetic history and environmental reinforcement contingencies!"
     }
   ]
 }

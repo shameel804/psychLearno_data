@@ -1,91 +1,46 @@
 {
   "id": "l3",
   "chapterId": "ch_2",
-  "title": "Social Anxiety Disorder: The Spotlight & Safety Behaviors",
-  "description": "Deconstruct the fear of negative scrutiny, Clark and Wells' cognitive model, attentional biases, and overt versus covert safety behaviors.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Social Anxiety",
+  "title": "Clark's Cognitive Model & Interoceptive Conditioning",
+  "description": "Trace the vicious cycle of catastrophic misinterpretation and hyperventilation-induced sensations.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Panic Mechanisms",
   "slides": [
     {
-      "id": "s_ch2_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Social Anxiety Disorder (SAD): The Fear of Scrutiny 🎭",
-      "content": "# Social Anxiety Disorder (SAD)\n\nFormerly termed *Social Phobia*, **Social Anxiety Disorder** is characterized by marked, persistent fear or anxiety about one or more social situations in which the individual is exposed to possible scrutiny by others.\n\n### Core Cognitive Fears:\n* Fear of acting in a way or showing anxiety symptoms (e.g., blushing, trembling, sweating, stumbling over words) that will be negatively evaluated as stupid, incompetent, weak, or unlikable.\n* Can be specified as **Performance Only** if fear is restricted to speaking or performing in public.\n\n### Clark & Wells' Cognitive Model of SAD:\n1. **Pre-Event Rumination**: Anticipating catastrophic humiliation before entering a social setting (*'I will freeze and everyone will laugh'*).\n2. **Shift to Self-Focused Attention**: Once inside the event, the individual shifts attention inward, monitoring an observer-perspective mental image of themselves (*'I feel hot, therefore I must look bright red and grotesque'*).\n3. **Post-Event Processing ('The Post-Mortem')**: Reviewing the interaction for hours or days, selectively recalling perceived blunders."
+      "title": "Clark's Cognitive Vicious Cycle",
+      "content": "David Clark's cognitive model explains how a minor benign sensation spirals into a full panic attack within seconds:\n1. Trigger (internal or external): e.g., caffeine, postural dizziness, or a normal skipped heartbeat.\n2. Perceived Threat & Catastrophic Misinterpretation: 'My heart is racing — I'm having a heart attack!' or 'I feel dizzy — I'm going to pass out or lose my mind!'\n3. Apprehension → Sympathetic Surge: Fear triggers adrenaline release, accelerating heart rate, breathing, and sweat.\n4. Intensified Bodily Sensations: The stronger sensations appear to 'confirm' the catastrophic thought, locking the person in a self-amplifying panic loop."
     },
     {
-      "id": "s_ch2_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Hyperventilation & Respiratory Alkalosis",
+      "content": "During panic, rapid shallow breathing blows off excess carbon dioxide (hypocapnia), raising blood pH (respiratory alkalosis). This induces cerebral vasoconstriction and shifts oxygen binding, producing dizziness, lightheadedness, derealization, chest tightness, and tingling in the hands and lips (paresthesia) — sensations patients misinterpret as suffocation or stroke, even though blood oxygen saturation is near 100%."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Interoceptive Conditioning (Bouton, Mineka & Barlow)",
+      "content": "Once someone has experienced an unexpected panic attack, subtle internal bodily cues (a slight rise in heart rate from climbing stairs, warmth, or breathlessness) become conditioned stimuli (CS) predicting impending terror (CR). This interoceptive conditioning explains why panic attacks can appear 'out of the blue' — the trigger was a barely noticed physiological shift rather than an external danger."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Social Anxiety Attentional Shifts 👁️",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your grasp of Clark's panic cycle and interoceptive conditioning.",
       "quizData": {
         "id": "q_ch2_l3_1",
         "type": "multiple_choice",
-        "question": "According to the Clark and Wells cognitive model of Social Anxiety Disorder, where does a person's attention primarily shift when they enter an anxiety-provoking social interaction?",
+        "question": "Why does hyperventilation during a panic attack cause dizziness and tingling fingers?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Inward toward self-focused monitoring of internal bodily sensations and imagined external appearances",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Outward toward objective behavioral cues of warmth and acceptance from others",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Exclusively toward memorizing environmental physical exits",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Toward rapid calculation of mathematical probabilities of conversational success",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Excessive exhalation of CO2 causes hypocapnia and respiratory alkalosis, leading to cerebral vasoconstriction", "isCorrect": true },
+          { "id": "b", "text": "Blood oxygen drops dangerously below 50%", "isCorrect": false },
+          { "id": "c", "text": "Heart rate drops below 30 beats per minute", "isCorrect": false },
+          { "id": "d", "text": "Parasympathetic overactivation paralyzes peripheral nerves", "isCorrect": false }
         ],
-        "explanation": "Social anxiety causes an inward attentional shift; individuals monitor their own somatic feedback (e.g. warmth, tremor) and construct a distorted mental representation of how they appear to others.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch2_l3_3",
-      "type": "text",
-      "title": "The Trap of Safety Behaviors in Social Anxiety 🛡️",
-      "content": "## Safety Behaviors: The Silent Saboteurs\n\nWhen socially anxious individuals cannot avoid an event entirely, they employ **Safety Behaviors**—subtle actions designed to prevent feared social catastrophes:\n\n* **Overt Safety Behaviors**: Clinging to a designated friend, gripping a water glass with two hands to conceal tremors, wearing heavy makeup or high turtlenecks to hide blushing.\n* **Covert Safety Behaviors**: Mentally scripting and rehearsing every sentence before speaking, avoiding direct eye contact, speaking in a flat quiet monotone to avoid drawing notice.\n\n### Why Safety Behaviors Perpetuate Social Anxiety:\n1. **Misattributed Survival**: If a conversation goes smoothly, the individual thinks: *'I only survived because I rehearsed every sentence in my head'*, rather than realizing social interactions are naturally safe.\n2. **Self-Fulfilling Prophecy**: Paradoxically, staring at the floor or speaking in an inaudible whisper makes the person appear aloof or unapproachable, eliciting the very awkwardness they feared."
-    },
-    {
-      "id": "s_ch2_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: The Paradox of Safety Behaviors 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch2_l3_2",
-        "type": "multiple_choice",
-        "question": "Why do subtle safety behaviors (such as rehearsing sentences before speaking or avoiding eye contact) maintain social anxiety over time?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They prevent disconfirmation of catastrophic beliefs by causing the person to attribute safety to the behavior rather than their own capability",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "They directly cause irreversible damage to the ventral striatum",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "They trigger immediate parasympathetic fainting spells during conversations",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They make the person statistically more likely to develop schizophrenia",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Safety behaviors prevent true reality testing; the individual attributes their survival to the crutch rather than learning that social catastrophe was never going to happen.",
+        "explanation": "Blowing off too much CO2 produces respiratory alkalosis and mild cerebral vasoconstriction, causing harmless but frightening dizziness and paresthesias.",
         "xpReward": 10
       }
     }

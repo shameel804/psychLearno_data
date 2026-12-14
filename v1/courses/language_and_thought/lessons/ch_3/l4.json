@@ -1,132 +1,46 @@
 {
   "id": "l4",
   "chapterId": "ch_3",
-  "title": "Electrophysiology of Language: N400 & P600 ERP Signatures",
-  "description": "Master the neural time-course of language comprehension through Kutas & Hillyard's N400 semantic index, P600 syntactic reanalysis, and Left Anterior Negativity (LAN).",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Language ERPs",
+  "title": "Developmental & Acquired Dyslexia",
+  "description": "Distinguish phonological vs. surface dyslexia and evidence-based structured literacy.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Reading Disorders",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Peeking into the Brain: Event-Related Potentials (ERPs) \u26a1",
-      "content": "# The Electrophysiological Signatures of Language\n\nWhile fMRI offers superb spatial localization, its temporal resolution (2-3 seconds) is far too sluggish to track language operations occurring every 100 milliseconds. Psycholinguists rely heavily on **Event-Related Potentials (ERPs)**\u2014millisecond-accurate electrical brainwaves recorded from scalp electroencephalography (EEG).\n\nDecades of research have discovered distinct ERP waveforms that act as neural fingerprints for specific linguistic computations:\n1. **The N400**: Indexing semantic processing and conceptual retrieval.\n2. **The P600**: Indexing syntactic processing, structural violation, and grammatical repair.\n3. **Left Anterior Negativity (LAN)**: Indexing rapid morphosyntactic and word-category agreement violations."
+      "title": "Phonological vs. Surface Dyslexia",
+      "content": "Acquired brain injury (and developmental profiles) reveal a classic double dissociation:\n\n- **Phonological Dyslexia:** Sublexical decoding is impaired—readers recognize familiar real words (*yacht, cat*) yet struggle to sound out unfamiliar pseudowords (*mave*).\n- **Surface Dyslexia:** Whole-word lexical route is impaired—readers sound out regular words and pseudowords cleanly, yet make 'regularization errors' on exception words (reading *pint* to rhyme with *mint*)."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: ERP Strengths \ud83d\udcc8",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "Why are Event-Related Potentials (ERPs) preferred over fMRI when investigating the real-time time-course of sentence comprehension?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "ERPs provide millisecond-level temporal resolution that matches the speed of cognitive language processing",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "ERPs provide perfect anatomical millimeter-level spatial resolution of deep subcortical nuclei",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "fMRI cannot be used with conscious human participants",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "ERPs directly measure vocal cord muscle tension",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "ERPs capture instantaneous postsynaptic electrical field potentials with millisecond precision, ideal for tracking lexical and syntactic operations.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "The N400: The Semantic Surprisal Index \u2615\ud83e\udde6",
-      "content": "## The N400 Discovery\n\nIn 1980, **Marta Kutas and Steven Hillyard** made one of the most famous discoveries in cognitive neuroscience. They presented sentences word-by-word while recording EEG:\n\n* Sentence A (Normal): *'He spread the warm bread with butter.'*\n* Sentence B (Semantic Violation): *'He spread the warm bread with **socks**.'*\n\nWhen readers encountered *'socks'*, a massive **negative voltage deflection peaked exactly 400 milliseconds** after word onset, maximal over centroparietal scalp electrode sites. This became known as the **N400**.\n\n### What Does the N400 Index?\nThe N400 is NOT merely an 'error detector'. Every content word elicits an N400! The amplitude of the N400 directly reflects **the difficulty of integrating a word's meaning into the current semantic context** (semantic predictability / cloze probability / surprisal). An unexpected yet semantically plausible word (e.g., 'jam' instead of 'butter') elicits an intermediate N400."
+      "title": "Developmental Dyslexia: A Phonological Core",
+      "content": "Contrary to old myths about 'seeing letters backward', **developmental dyslexia** stems primarily from difficulty representing and manipulating **phonemes** (**phonological awareness**) and mapping letters to sounds—unrelated to general intelligence."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: The N400 \ud83e\udde6",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "Which sentence ending will elicit the largest N400 ERP amplitude?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "'The pizza was too hot to eat.'",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "'The pizza was too hot to cry.'",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "'The pizza was too hot to share.'",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "'The pizza was too hot to finish.'",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because 'cry' is completely anomalous and semantically unexpected in the context of hot pizza, it triggers high semantic retrieval/integration difficulty, producing a large N400.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "The P600: The Syntactic Repair Wave \ud83d\udee0\ufe0f",
-      "content": "## The P600 Syntactic Signature\n\nIn 1992, **Peter Hagoort** and **Lee Osterhout** discovered a completely different ERP component when testing grammatical violations:\n\n* *'The spoiled child throw the toy on the floor.'* (Subject-verb agreement violation: 'throw' instead of 'throws')\n* *'The broker persuaded to sell the stock was pleased.'* (Garden-path syntactic disambiguation)\n\nInstead of an early negativity, grammatical violations and syntactic garden paths elicit a **large positive voltage deflection peaking around 600 milliseconds** after word onset\u2014the **P600** (also called the Syntactic Positive Shift [SPS]).\n\n### The Double Dissociation:\n| Linguistic Violation | ERP Signature | Polarity & Peak Latency | Cognitive Mechanism |\n| :--- | :--- | :--- | :--- |\n| **Semantic Anomaly** ('bread with socks') | **N400** | Negative @ 400 ms | Lexical access difficulty & semantic integration surprisal |\n| **Syntactic Violation** ('the child throw') | **P600** | Positive @ 600 ms | Structural reanalysis, garden-path repair & syntactic re-parsing |"
+      "title": "Science of Reading: Structured Phonics Works",
+      "content": "Explicit, systematic **phonemic awareness + phonics** instruction paired with rich vocabulary and comprehension builds strong VWFA/phonological wiring—benefiting all learners and especially struggling readers."
     },
     {
-      "id": "s_l4_6",
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Double Dissociation N400 vs. P600 \u2696\ufe0f",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Diagnose dyslexia profiles accurately.",
       "quizData": {
-        "id": "q_l4_3",
+        "id": "l4_q1",
         "type": "multiple_choice",
-        "question": "What ERP wave is elicited by the sentence 'The cats won't eating the food'?",
+        "question": "A patient reads 'table' and 'plim' (pseudoword) accurately, yet reads 'island' aloud as 'iz-land' and 'steak' to rhyme with 'beak'. Which condition fits best?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "A P600, because 'eating' violates syntactic phrase structure rules following the modal auxiliary 'won't'",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "An N400, because cats never eat food",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A P300 visual oddball response only",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "No detectable electrical response",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Surface dyslexia", "isCorrect": true },
+          { "id": "opt2", "text": "Phonological dyslexia", "isCorrect": false },
+          { "id": "opt3", "text": "Broca's aphasia", "isCorrect": false },
+          { "id": "opt4", "text": "Visual agnosia", "isCorrect": false }
         ],
-        "explanation": "A morphosyntactic violation ('won't eating' instead of 'won't eat') triggers syntactic reanalysis and repair, eliciting the characteristic P600 positive wave.",
+        "explanation": "Regularization errors on irregular exception words alongside intact pseudoword decoding define surface dyslexia.",
         "xpReward": 10
       }
     }

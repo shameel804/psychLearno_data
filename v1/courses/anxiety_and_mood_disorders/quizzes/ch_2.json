@@ -1,668 +1,284 @@
 {
   "id": "quiz_ch_2",
   "chapterId": "ch_2",
-  "title": "Chapter 2 Mastery Quiz: GAD & Phobic Disorders",
-  "description": "Test your mastery of GAD diagnostic criteria, Borkovec's avoidance model, phobia subtypes, and Mowrer's two-factor conditioning.",
+  "title": "Chapter 2 Mastery Quiz",
+  "description": "Test your mastery of Generalized Anxiety Disorder, Panic Disorder, Clark's cognitive model, and Agoraphobia.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch2_q1",
+      "id": "q1",
       "type": "multiple_choice",
-      "question": "What is the minimum duration required by DSM-5-TR to assign a diagnosis of Generalized Anxiety Disorder (GAD)?",
+      "question": "What is the minimum duration of excessive, uncontrollable worry required for a DSM-5 diagnosis of Generalized Anxiety Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Excessive anxiety and worry occurring more days than not for at least 6 months",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Intense worry persisting continuously for at least 2 weeks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "At least 1 month following an identifiable trauma",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "At least 5 consecutive years of documented psychotherapy",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "At least 6 months", "isCorrect": true },
+        { "id": "b", "text": "At least 1 month", "isCorrect": false },
+        { "id": "c", "text": "At least 2 weeks", "isCorrect": false },
+        { "id": "d", "text": "At least 2 years", "isCorrect": false }
       ],
-      "explanation": "Criterion A requires excessive anxiety and worry across multiple domains for at least 6 months.",
+      "explanation": "GAD requires excessive worry occurring more days than not for at least 6 months.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q2",
+      "id": "q2",
       "type": "multiple_choice",
-      "question": "How many of the six associated somatic symptoms must be present in adults to meet DSM-5-TR Criterion C for GAD?",
+      "question": "How many associated somatic/cognitive symptoms are required for GAD in children compared to adults?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "At least 3 of the 6 symptoms",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "All 6 symptoms simultaneously",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Only 1 somatic symptom",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Zero somatic symptoms if worry is severe",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Only 1 symptom in children, compared to 3 in adults", "isCorrect": true },
+        { "id": "b", "text": "6 symptoms in children, compared to 3 in adults", "isCorrect": false },
+        { "id": "c", "text": "3 symptoms in both children and adults", "isCorrect": false },
+        { "id": "d", "text": "GAD cannot be diagnosed in children", "isCorrect": false }
       ],
-      "explanation": "Adults must endorse at least 3 of the 6 somatic symptoms (restlessness, fatigue, concentration issues, irritability, muscle tension, sleep disturbance).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q3",
-      "type": "multiple_choice",
-      "question": "Which physical symptom is considered the most reliable somatic hallmark of Generalized Anxiety Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Muscle tension (motor tension)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Loss of dental enamel",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Severe skin purpura",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Bilateral hearing loss",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Chronic skeletal muscle tension (neck rigidity, clenching, tension headaches) is the characteristic somatic marker of GAD.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q4",
-      "type": "multiple_choice",
-      "question": "According to Thomas Borkovec's Cognitive Avoidance Theory, why do individuals with GAD persistently engage in worry?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Verbal-linguistic worry suppresses threatening mental imagery, blunting acute autonomic physiological arousal",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Worry is pleasurable and releases massive endorphin surges",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Worry directly alters the gravitational physics of future events",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Worry completely cures all underlying cardiac arrhythmias",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Borkovec showed that verbal 'what-if' self-talk acts as a cognitive shield, preventing intense emotional imagery and autonomic spikes.",
+      "explanation": "DSM-5 lowers the associated symptom threshold to ≥ 1 for children and adolescents, vs. ≥ 3 for adults.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q5",
+      "id": "q3",
       "type": "multiple_choice",
-      "question": "How does chronic worry become maintained through operant conditioning in Borkovec's model?",
+      "question": "According to Borkovec's cognitive avoidance theory, how does verbal-linguistic worry maintain GAD?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Because dreaded catastrophes rarely happen, the worrier falsely attributes safety to the worry, providing negative reinforcement",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Worry is positively reinforced with monetary rewards by insurance companies",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Worry causes physical extinction of auditory cortex synapses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Worry acts as positive punishment by inflicting physical electric shocks",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "It suppresses vivid emotional imagery and acute autonomic arousal, negatively reinforcing worry", "isCorrect": true },
+        { "id": "b", "text": "It triggers full-blown vasovagal fainting", "isCorrect": false },
+        { "id": "c", "text": "It permanently erases threat memories in the hippocampus", "isCorrect": false },
+        { "id": "d", "text": "It eliminates intolerance of uncertainty", "isCorrect": false }
       ],
-      "explanation": "Non-occurrence of catastrophe is misattributed to the worry ('Because I worried, my son didn't crash'), negatively reinforcing the habit.",
+      "explanation": "Verbal worry dampens somatic/emotional imagery spikes in the short term, reinforcing worry while blocking emotional processing.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q6",
+      "id": "q4",
       "type": "multiple_choice",
-      "question": "In the Intolerance of Uncertainty (IU) model of GAD, how do patients view ambiguous or uncertain situations?",
+      "question": "In Adrian Wells's metacognitive model of GAD, what is 'Type 2 worry' (meta-worry)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "As inherently unacceptable, threatening, and indicative of guaranteed catastrophe",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "As exciting opportunities for personal exploration",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "As neutral statistical variations requiring no action",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "As signs that their memory is deteriorating",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Worrying about one's own worrying ('My worry is uncontrollable and dangerous')", "isCorrect": true },
+        { "id": "b", "text": "Worrying about paying monthly bills", "isCorrect": false },
+        { "id": "c", "text": "Worrying strictly about spiders", "isCorrect": false },
+        { "id": "d", "text": "Experiencing a nocturnal panic attack", "isCorrect": false }
       ],
-      "explanation": "IU causes individuals to equate uncertainty with danger, prompting endless checking, reassurance-seeking, or procrastination.",
+      "explanation": "Type 2 worry consists of negative appraisals of worry itself (e.g., fearing worry will cause a mental breakdown).",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q7",
+      "id": "q5",
       "type": "multiple_choice",
-      "question": "Which of the following is NOT one of the five DSM-5-TR specific phobia subtypes?",
+      "question": "How many of the 13 DSM-5 panic symptoms must peak within minutes to qualify as a full-symptom panic attack?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Interpersonal Evaluation Type",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Animal Type",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Natural Environment Type",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Blood-Injection-Injury Type",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "At least 4 symptoms", "isCorrect": true },
+        { "id": "b", "text": "At least 1 symptom", "isCorrect": false },
+        { "id": "c", "text": "At least 8 symptoms", "isCorrect": false },
+        { "id": "d", "text": "All 13 symptoms", "isCorrect": false }
       ],
-      "explanation": "Interpersonal evaluation is the core of Social Anxiety Disorder, not a specific phobia subtype.",
+      "explanation": "A full panic attack involves ≥ 4 of 13 listed somatic and cognitive symptoms peaking within minutes (fewer than 4 is a limited-symptom attack).",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q8",
-      "type": "multiple_choice",
-      "question": "What unique physiological phenomenon occurs exclusively in Blood-Injection-Injury (BII) phobia?",
+      "id": "q6",
+      "type": "true_false",
+      "question": "True or False: Experiencing panic attacks exclusively when confronted with snakes meets DSM-5 criteria for Panic Disorder.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A biphasic autonomic response featuring initial tachycardia followed by profound vagal bradycardia and vasovagal syncope (fainting)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sustained hypertensive crisis exceeding 220 mmHg systolic pressure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total absence of heart rate changes during exposure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spontaneous involuntary motor paralysis of the legs without fainting",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "True", "isCorrect": false },
+        { "id": "b", "text": "False", "isCorrect": true }
       ],
-      "explanation": "BII phobia features an initial brief surge followed by massive vagal parasympathetic stimulation, causing fainting.",
+      "explanation": "Panic Disorder requires recurrent UNEXPECTED ('out of the blue') panic attacks; attacks cued solely by a specific object reflect Specific Phobia with panic attacks specifier.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q9",
+      "id": "q7",
       "type": "multiple_choice",
-      "question": "In Mowrer's Two-Factor behavioral model, how is a specific phobia originally acquired?",
+      "question": "When do nocturnal panic attacks typically occur during sleep?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Through classical conditioning, where a neutral Conditioned Stimulus (CS) is paired with an aversive Unconditioned Stimulus (UCS)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Through spontaneous chromosomal mutations in early infancy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Through positive operant reinforcement from teachers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Through the dietary consumption of refined sugars",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "During non-REM (Stage 2–3) sleep without a dream narrative", "isCorrect": true },
+        { "id": "b", "text": "Exclusively during vivid REM nightmares", "isCorrect": false },
+        { "id": "c", "text": "Only when sleepwalking in adolescence", "isCorrect": false },
+        { "id": "d", "text": "Only after 12 hours of sleep", "isCorrect": false }
       ],
-      "explanation": "Factor 1 (Acquisition) occurs via Pavlovian classical conditioning, pairing a neutral object with pain or terror.",
+      "explanation": "Nocturnal panic attacks awaken individuals from non-REM sleep with sudden autonomic panic, distinguishing them from REM nightmares.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q10",
+      "id": "q8",
       "type": "multiple_choice",
-      "question": "In Mowrer's Two-Factor model, what behavioral mechanism maintains the phobia over decades?",
+      "question": "In Clark's cognitive model of panic, what is the central psychological driver of a panic attack?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Operant conditioning: active avoidance of the CS is negatively reinforced by immediate reduction in anxiety",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Classical extinction occurring after every encounter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Positive punishment delivered by community members",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spontaneous recovery of prefrontal GABA neurons",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Catastrophic misinterpretation of benign bodily sensations as signs of imminent physical or mental disaster", "isCorrect": true },
+        { "id": "b", "text": "Unconscious childhood Oedipal wishes", "isCorrect": false },
+        { "id": "c", "text": "Low baseline anxiety sensitivity", "isCorrect": false },
+        { "id": "d", "text": "Excessive parasympathetic vagal slowing", "isCorrect": false }
       ],
-      "explanation": "Factor 2 (Maintenance) occurs because fleeing or avoiding provides immediate relief, negatively reinforcing avoidance and blocking extinction.",
+      "explanation": "Misinterpreting palpitations or dizziness as a heart attack or fainting triggers fear, which amplifies sympathetic arousal and symptoms.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "question": "What does interoceptive conditioning explain in Panic Disorder?",
+      "options": [
+        { "id": "a", "text": "How subtle internal physiological cues (e.g., slight heart rate increase) become conditioned triggers for panic", "isCorrect": true },
+        { "id": "b", "text": "How outdoor open spaces cause visual hallucinations", "isCorrect": false },
+        { "id": "c", "text": "How SSRIs block serotonin reuptake", "isCorrect": false },
+        { "id": "d", "text": "How thyroid hormones regulate metabolism", "isCorrect": false }
+      ],
+      "explanation": "Internal bodily sensations become paired with initial panic attacks, so minor physiological shifts later trigger conditioned panic.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q11",
+      "id": "q10",
       "type": "multiple_choice",
-      "question": "Why does avoidance behavior prevent natural psychological recovery from a specific phobia?",
+      "question": "Why is it physiologically rare for a typical panic attack (outside Blood-Injection-Injury phobia) to cause actual fainting?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It prevents the individual from remaining in contact with the stimulus long enough to experience corrective safety learning (inhibitory learning)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It destroys all auditory sensory memory within 24 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It permanently elevates basal metabolic rate",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It forces the patient to become ambidextrous",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Panic involves sympathetic activation that raises blood pressure and heart rate, whereas fainting requires a drop in blood pressure", "isCorrect": true },
+        { "id": "b", "text": "Panic completely stops breathing for 5 minutes", "isCorrect": false },
+        { "id": "c", "text": "Panic eliminates blood flow to the heart", "isCorrect": false },
+        { "id": "d", "text": "Patients with panic have thicker skulls", "isCorrect": false }
       ],
-      "explanation": "Fleeing prevents the nervous system from discovering that the feared stimulus is harmless and that distress naturally subsides.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q12",
-      "type": "multiple_choice",
-      "question": "What is the primary cognitive fear in Social Anxiety Disorder (SAD)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Fear of acting in a way or showing anxiety symptoms that will be negatively evaluated as incompetent, foolish, or offensive",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Fear of contracting airborne bacterial pathogens from group air",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Fear that architectural ceilings will collapse during meetings",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Fear of being kidnapped by government intelligence agents",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The core terror in social anxiety is negative evaluation, scrutiny, humiliation, and rejection by others.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q13",
-      "type": "multiple_choice",
-      "question": "According to the Clark and Wells cognitive model of SAD, what happens to attentional focus when entering a social situation?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Attention shifts inward toward intense self-monitoring and distorted mental representations of one's appearance",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Attention expands outward to scan for exits and fire escapes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Attention focuses exclusively on the clothing choices of other guests",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Attention becomes completely unfocused, entering a hypnotic trance",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Individuals shift attention inward, using internal somatic cues (feeling warm) to construct a distorted image of looking foolish.",
+      "explanation": "Vasovagal syncope is driven by hypotension/bradycardia, whereas panic elevates sympathetic tone and blood pressure.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q14",
+      "id": "q11",
       "type": "multiple_choice",
-      "question": "What is 'post-event processing' (also known as the 'post-mortem') in Social Anxiety Disorder?",
+      "question": "In DSM-5, if a patient meets criteria for BOTH Panic Disorder and Agoraphobia, how should the clinician diagnose them?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Ruminating for hours or days after an event, selectively recalling and magnifying perceived conversational blunders",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Conducting an autopsy in a forensic laboratory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Writing a polite thank-you email following a business dinner",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Practicing deep relaxation techniques immediately before sleep",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Assign both diagnoses independently", "isCorrect": true },
+        { "id": "b", "text": "Diagnose only Panic Disorder with Agoraphobia as a single code", "isCorrect": false },
+        { "id": "c", "text": "Diagnose only Generalized Anxiety Disorder", "isCorrect": false },
+        { "id": "d", "text": "Agoraphobia automatically cancels out Panic Disorder", "isCorrect": false }
       ],
-      "explanation": "Post-event processing is the obsessive mental review of social interactions, where ambiguous cues are recoded as humiliations.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q15",
-      "type": "multiple_choice",
-      "question": "Which of the following is an example of a covert safety behavior employed by a socially anxious individual?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Mentally scripting and rehearsing every sentence before speaking it aloud",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Leaving a party 10 minutes after arriving",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Running out of a classroom during a presentation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Refusing to attend a wedding ceremony",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mental rehearsal is a covert (invisible) safety behavior designed to prevent conversational errors, which paradoxically maintains anxiety.",
+      "explanation": "DSM-5 separated Panic Disorder and Agoraphobia into two independent diagnoses that can be co-diagnosed when both sets of criteria are met.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q16",
+      "id": "q12",
       "type": "multiple_choice",
-      "question": "Why are safety behaviors considered 'silent saboteurs' in the treatment of anxiety disorders?",
+      "question": "What core belief drives avoidance in Agoraphobia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They prevent disconfirmation of catastrophic beliefs because the patient attributes safety to the behavior rather than their own capability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They directly cause permanent damage to prefrontal white matter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They make the patient physically violent toward therapists",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They are illegal under healthcare privacy regulations",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Fear that escape might be difficult or help unavailable if panic-like or incapacitating/embarrassing symptoms occur", "isCorrect": true },
+        { "id": "b", "text": "Delusional belief that crowds are conspiring to poison the patient", "isCorrect": false },
+        { "id": "c", "text": "Fear of germs and contamination", "isCorrect": false },
+        { "id": "d", "text": "Lack of interest in social relationships", "isCorrect": false }
       ],
-      "explanation": "If a person clutches a water bottle or rehearses lines, they conclude: 'I only survived because I clutched the bottle,' preventing true confidence.",
+      "explanation": "Agoraphobia centers on anticipated inability to escape or obtain help during distressing symptoms, rather than fear of the physical place itself.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "question": "Which medical laboratory screening is most standard to rule out an endocrine mimic of GAD or Panic Disorder?",
+      "options": [
+        { "id": "a", "text": "Thyroid-Stimulating Hormone (TSH) to rule out hyperthyroidism", "isCorrect": true },
+        { "id": "b", "text": "Prostate-specific antigen (PSA)", "isCorrect": false },
+        { "id": "c", "text": "Bone mineral density DEXA scan", "isCorrect": false },
+        { "id": "d", "text": "Serum amylase", "isCorrect": false }
+      ],
+      "explanation": "Hyperthyroidism mimics panic and chronic anxiety via sympathetic hyperactivity, making TSH a routine medical rule-out.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q17",
+      "id": "q14",
       "type": "multiple_choice",
-      "question": "To meet DSM-5-TR criteria for Agoraphobia, an individual must fear or avoid situations from at least how many distinct domains?",
+      "question": "Which rare adrenal medulla tumor secretes surges of epinephrine/norepinephrine that closely mimic panic attacks alongside severe hypertension?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "At least 2 of the 5 situational domains",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "All 5 domains without exception",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Only 1 domain if it involves airplanes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "At least 4 domains with documented fainting",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Pheochromocytoma", "isCorrect": true },
+        { "id": "b", "text": "Meningioma", "isCorrect": false },
+        { "id": "c", "text": "Lipoma", "isCorrect": false },
+        { "id": "d", "text": "Osteosarcoma", "isCorrect": false }
       ],
-      "explanation": "Agoraphobia requires fear/avoidance across at least 2 of 5 categories: public transit, open spaces, enclosed spaces, lines/crowds, or outside home alone.",
+      "explanation": "Pheochromocytoma causes paroxysmal catecholamine surges with headache, sweating, palpitations, and marked hypertension.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "question": "Which neurotransmitter/brainstem nucleus is strongly implicated in triggering noradrenergic panic surges?",
+      "options": [
+        { "id": "a", "text": "Locus coeruleus (norepinephrine)", "isCorrect": true },
+        { "id": "b", "text": "Nucleus basalis of Meynert (acetylcholine)", "isCorrect": false },
+        { "id": "c", "text": "Suprachiasmatic nucleus (melatonin)", "isCorrect": false },
+        { "id": "d", "text": "Arcuate nucleus (ghrelin)", "isCorrect": false }
+      ],
+      "explanation": "The locus coeruleus is the brain's primary noradrenergic center governing acute autonomic arousal and alarm.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q16",
+      "type": "true_false",
+      "question": "True or False: In DSM-5, Agoraphobia requires symptoms to persist for at least 6 months.",
+      "options": [
+        { "id": "a", "text": "True", "isCorrect": true },
+        { "id": "b", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Agoraphobia requires ≥ 6 months of persistent fear/avoidance across ≥ 2 of the 5 agoraphobic situations.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q18",
+      "id": "q17",
       "type": "multiple_choice",
-      "question": "Which of the following is NOT one of the five agoraphobic situational domains in DSM-5-TR?",
+      "question": "What is the primary goal of interoceptive exposure (e.g., spinning in a chair, straw breathing) in Panic Disorder CBT?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Eating meals alone in one's private kitchen",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Using public transportation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Being in open spaces",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Standing in line or being in a crowd",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "To disconfirm catastrophic beliefs about bodily sensations by deliberately inducing and tolerating them without safety behaviors", "isCorrect": true },
+        { "id": "b", "text": "To teach patients how to permanently avoid any heart rate elevation", "isCorrect": false },
+        { "id": "c", "text": "To induce vasovagal fainting in every session", "isCorrect": false },
+        { "id": "d", "text": "To replace CBT with long-term benzodiazepine monotherapy", "isCorrect": false }
       ],
-      "explanation": "Being in one's private home is typically the safe zone; fear is centered on leaving the home alone or navigating public domains.",
+      "explanation": "Interoceptive exposure breaks the fear-of-fear cycle by demonstrating that dizziness or breathlessness are safe and self-limiting.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "ch2_q19",
+      "id": "q18",
       "type": "multiple_choice",
-      "question": "What is the core cognitive belief underlying agoraphobic avoidance?",
+      "question": "Which feature best differentiates GAD from Obsessive-Compulsive Disorder (OCD)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Fear that escape might be difficult or help unavailable in the event of developing panic-like or incapacitating symptoms",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Delusional certainty that strangers are reading their private thoughts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A phobic dread of encountering outdoor insects and stray animals",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Belief that spending money in retail shops will cause bankruptcy",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "GAD worries concern realistic everyday life problems (finances, health, work), whereas OCD obsessions are intrusive, often bizarre/ego-dystonic thoughts paired with neutralizing compulsions", "isCorrect": true },
+        { "id": "b", "text": "GAD never involves muscle tension, whereas OCD always does", "isCorrect": false },
+        { "id": "c", "text": "OCD lasts under 1 month, whereas GAD lasts 6 months", "isCorrect": false },
+        { "id": "d", "text": "GAD always involves compulsive handwashing", "isCorrect": false }
       ],
-      "explanation": "Agoraphobia is organized around the fear of being trapped in places where escape is difficult or embarrassing if panic strikes.",
+      "explanation": "GAD worry is ego-syntonic and focused on everyday concerns without ritualized compulsions, unlike OCD.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "ch2_q20",
+      "id": "q19",
       "type": "multiple_choice",
-      "question": "What clinical role does a 'safety companion' play in the presentation of agoraphobia?",
+      "question": "In Donald Klein's suffocation false-alarm theory, what triggers panic attacks in vulnerable individuals?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The patient can enter feared environments when accompanied by the companion, but experiences paralyzing dread when attempting the same task alone",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The companion is legally liable for the patient's medical bills",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The companion acts as a hypnosis coach during social interactions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The companion proves that the patient does not have agoraphobia",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "An overly sensitive brainstem CO2/lactate chemoreceptor monitor misfiring as if the person is suffocating", "isCorrect": true },
+        { "id": "b", "text": "Excessive dietary vitamin C", "isCorrect": false },
+        { "id": "c", "text": "Overactive hippocampal neurogenesis", "isCorrect": false },
+        { "id": "d", "text": "Hypothermia during REM sleep", "isCorrect": false }
       ],
-      "explanation": "Agoraphobic patients often navigate feared environments if a trusted 'safe person' is present, acting as an external safety signal.",
+      "explanation": "Klein proposed that hypersensitivity to rising CO2/lactate falsely triggers a suffocation alarm, explaining why sodium lactate and CO2 inhalation provoke panic in susceptible patients.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 3
     },
     {
-      "id": "ch2_q21",
+      "id": "q20",
       "type": "multiple_choice",
-      "question": "What treatment modality is considered the gold-standard behavioral intervention for Specific Phobias?",
+      "question": "A patient avoids driving over bridges, riding subways, and standing in grocery lines for 9 months because she fears losing bowel control and being unable to exit quickly, though she has never had an unexpected panic attack. What is the diagnosis?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "In vivo exposure therapy (systematic, prolonged contact with the phobic stimulus blocking avoidance)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Long-term psychoanalytic dream interpretation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "High-dose stimulant pharmacotherapy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Complete sensory deprivation in dark chambers",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Agoraphobia", "isCorrect": true },
+        { "id": "b", "text": "Panic Disorder", "isCorrect": false },
+        { "id": "c", "text": "Specific Phobia, Animal type", "isCorrect": false },
+        { "id": "d", "text": "Somatic Symptom Disorder", "isCorrect": false }
       ],
-      "explanation": "In vivo exposure therapy systematically breaks the operant avoidance loop, facilitating rapid inhibitory safety learning.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q22",
-      "type": "multiple_choice",
-      "question": "A patient can deliver high-level corporate presentations if they hold a laser pointer tightly with both hands to hide hand tremors. What is this behavior?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "An overt safety behavior that maintains performance anxiety",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "An adaptive coping strategy recommended by DSM-5-TR",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A motor tic indicating Tourette syndrome",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Evidence of full recovery from Social Anxiety Disorder",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Clutching objects to hide tremors is an overt safety behavior; it prevents the individual from learning that visible tremor is benign.",
+      "explanation": "Agoraphobia can occur without Panic Disorder when the person fears ≥ 2 agoraphobic situations due to anticipated inability to escape or get help during embarrassing/incapacitating symptoms.",
       "xpReward": 10,
       "difficulty": 2
     }

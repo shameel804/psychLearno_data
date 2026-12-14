@@ -1,12 +1,13 @@
 {
   "id": "task1",
   "chapterId": "ch_2",
-  "title": "Mapping Autonomic Sympathetic vs. Parasympathetic Dynamics Under Acute Threat",
-  "description": "Chart physiological organ responses during acute sympathetic activation followed by parasympathetic recovery.",
-  "estimatedMinutes": 12,
-  "problemStatement": "A wilderness hiker suddenly encounters a charging bear, triggering massive autonomic activation. Ten minutes later, safely inside a cabin, the threat is resolved.\n\n### Your Mission:\n1. **Autonomic Manifest**: Create a comparison table tracking the specific response of at least 5 target organs (e.g., eye pupils, bronchioles, heart rate, liver glucose release, gastrointestinal peristalsis) during the acute encounter vs. ten minutes later.\n2. **Neurochemical Tracing**: Identify the preganglionic and postganglionic neurotransmitters involved in both branches.\n3. **Receptor Pharmacology**: Explain why a beta-blocker medication (which blocks sympathetic beta-adrenergic receptors) prevents tachycardia (rapid heart rate) during public speaking anxiety.",
+  "title": "Membrane Voltage Phase Map",
+  "description": "Trace ion channel states across resting, depolarization, repolarization, and hyperpolarization.",
+  "estimatedMinutes": 15,
+  "problemStatement": "Write a four-stage table or bulleted sequence describing what happens to voltage-gated Na⁺ channels, voltage-gated K⁺ channels, and membrane potential (in mV) during: (1) resting state (−70 mV), (2) rising depolarization phase, (3) falling repolarization phase, and (4) undershoot hyperpolarization.",
   "hints": [
-    "Hint 1: Sympathetic postganglionic terminals release norepinephrine onto adrenergic receptors, while parasympathetic postganglionic terminals release acetylcholine onto muscarinic receptors.",
-    "Hint 2: In the eye, sympathetic activation contracts the pupillary dilator muscle, causing mydriasis."
+    "At −55 mV threshold, voltage-gated Na⁺ channels snap open rapidly, driving potential toward +30 mV.",
+    "Near the peak, Na⁺ channels inactivate while slower voltage-gated K⁺ channels open, letting K⁺ exit.",
+    "Slow closing of K⁺ channels briefly overshoots below −70 mV (afterhyperpolarization)."
   ]
 }

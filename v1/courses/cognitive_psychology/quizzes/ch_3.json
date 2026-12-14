@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_3",
   "chapterId": "ch_3",
-  "title": "Chapter 3 Mastery Quiz: Working Memory & Short-Term Storage Systems",
-  "description": "Assess your mastery of the Atkinson-Shiffrin model, Baddeley's working memory subsystems, the central executive, and working memory measurement.",
+  "title": "Chapter 3 Mastery Quiz",
+  "description": "Assess your understanding of selective attention, Stroop, divided attention, and attentional networks.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch3_q1",
       "type": "multiple_choice",
-      "question": "In the Atkinson-Shiffrin Modal Model of memory, what is the sequence through which sensory information moves into permanent storage?",
+      "question": "In a dichotic listening task, what is the participant instructed to do during 'shadowing'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Sensory Memory -> Short-Term Memory -> Long-Term Memory",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Long-Term Memory -> Sensory Memory -> Short-Term Memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Short-Term Memory -> Iconic Store -> Episodic Buffer",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Episodic Memory -> Semantic Memory -> Procedural Memory",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Repeat aloud word-for-word the message played into one attended ear while ignoring the other ear", "isCorrect": true },
+        { "id": "opt2", "text": "Listen quietly to both ears and write a summary", "isCorrect": false },
+        { "id": "opt3", "text": "Draw visual geons on paper", "isCorrect": false },
+        { "id": "opt4", "text": "Name ink colors of printed words", "isCorrect": false }
       ],
-      "explanation": "The Modal Model posits a sequential linear flow: incoming physical stimuli enter sensory memory, attended inputs pass to short-term memory, and rehearsed items are encoded into long-term memory.",
+      "explanation": "Shadowing keeps attention anchored on one auditory stream so researchers can test what leaks from the unattended ear.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q2",
       "type": "multiple_choice",
-      "question": "What is the approximate duration of visual iconic sensory memory before its contents decay?",
+      "question": "According to Donald Broadbent's 1958 early-selection filter model, on what basis does the attentional filter initially select messages?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "250 to 500 milliseconds",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "15 to 30 seconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "5 to 10 minutes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "3 to 4 hours",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Physical sensory features such as ear of entry, pitch, or loudness", "isCorrect": true },
+        { "id": "opt2", "text": "Deep semantic meaning of every unattended word", "isCorrect": false },
+        { "id": "opt3", "text": "Long-term episodic emotional memories", "isCorrect": false },
+        { "id": "opt4", "text": "Conjunction feature binding", "isCorrect": false }
       ],
-      "explanation": "Iconic memory holds an exact sensory replica of the visual scene for roughly a quarter to half a second before rapid decay occurs.",
+      "explanation": "Broadbent placed the bottleneck before semantic identification, selecting by physical attributes.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q3",
       "type": "multiple_choice",
-      "question": "How did George Sperling demonstrate that the whole-report technique underestimated the capacity of iconic memory?",
+      "question": "Which finding challenged Broadbent's strict early-filter model by showing unattended semantic meaning can sometimes break through?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By cuing participants with an auditory tone after the array vanished to report only a single row (partial report)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "By teaching participants mnemonic acronyms before testing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "By having participants complete an fMRI scan while sleeping",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By increasing the visual exposure time to 10 full seconds",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Hearing your own name in the unattended ear (cocktail party effect) or bias from unattended ambiguous words", "isCorrect": true },
+        { "id": "opt2", "text": "Participants noticing when a speaker's voice changes from male to female", "isCorrect": false },
+        { "id": "opt3", "text": "People forgetting nonsense syllables after 20 minutes", "isCorrect": false },
+        { "id": "opt4", "text": "Slowing down on Stroop color patches", "isCorrect": false }
       ],
-      "explanation": "Sperling's partial-report technique showed that participants could report almost any cued row immediately after the stimulus flashed, proving iconic capacity is large but fleeting.",
+      "explanation": "Physical voice changes fit Broadbent, whereas semantic breakthroughs (like your name) required Treisman's attenuator or late selection.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q4",
       "type": "multiple_choice",
-      "question": "Nelson Cowan's (2001) experimental work showed that when chunking, rehearsal, and long-term associations are strictly controlled, pure short-term memory capacity is:",
+      "question": "How does Nilli Lavie's perceptual load theory resolve the early- vs. late-selection debate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "4 \u00b1 1 chunks",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "7 \u00b1 2 chunks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Exactly 1 item",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "20 items",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "High-perceptual-load tasks consume capacity early so distractors are filtered out; low-load tasks leave spare capacity that processes distractors", "isCorrect": true },
+        { "id": "opt2", "text": "Selection is always late regardless of task difficulty", "isCorrect": false },
+        { "id": "opt3", "text": "Selection never happens in vision", "isCorrect": false },
+        { "id": "opt4", "text": "Only auditory tasks have capacity limits", "isCorrect": false }
       ],
-      "explanation": "Cowan demonstrated that when verbal rehearsal strategies and LTM cues are eliminated, the true core capacity of short-term storage is approximately 4 chunks.",
+      "explanation": "Whether filtering looks early or late depends on how much perceptual capacity the primary task uses.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q5",
       "type": "multiple_choice",
-      "question": "The Brown-Peterson task prevents participants from rehearsing letters by having them count backwards by 3s. Memory performance drops near zero within:",
+      "question": "Which cognitive phenomenon explains why experienced readers struggle to ignore the word meaning when naming ink colors in the Stroop task?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "15 to 18 seconds",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "250 milliseconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "2 minutes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "1 hour",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Automaticity of word reading", "isCorrect": true },
+        { "id": "opt2", "text": "Inattentional blindness", "isCorrect": false },
+        { "id": "opt3", "text": "Change blindness", "isCorrect": false },
+        { "id": "opt4", "text": "Cocktail party shadowing", "isCorrect": false }
       ],
-      "explanation": "Without rehearsal, short-term memory duration is constrained to roughly 15 to 30 seconds due to decay and rapid proactive interference.",
+      "explanation": "Years of reading practice make word decoding automatic and involuntary.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q6",
       "type": "multiple_choice",
-      "question": "Which two subcomponents make up the Phonological Loop in Baddeley's Working Memory model?",
+      "question": "In visual search, finding a single green 'T' among 40 red 'T's takes roughly the same fast time regardless of how many distractors are present. This is called:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The phonological store ('inner ear') and the articulatory rehearsal process ('inner voice')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The visual cache and the inner scribe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The central executive and the episodic buffer",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Iconic store and echoic store",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Feature search (pop-out)", "isCorrect": true },
+        { "id": "opt2", "text": "Conjunction search", "isCorrect": false },
+        { "id": "opt3", "text": "Task switching", "isCorrect": false },
+        { "id": "opt4", "text": "Attentional blink", "isCorrect": false }
       ],
-      "explanation": "The Phonological Loop consists of the passive phonological store that holds acoustic traces for ~2 seconds and the active articulatory rehearsal mechanism that refreshes them.",
+      "explanation": "A unique single feature (color) pops out preattentively in parallel.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q7",
       "type": "multiple_choice",
-      "question": "What does the 'phonological similarity effect' reveal about verbal working memory?",
+      "question": "According to Treisman's Feature Integration Theory, what happens when attention is overloaded or diverted while viewing multiple colored letters briefly?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Words that sound similar (e.g., cat, bat, hat) are harder to recall in order because information is stored acoustically",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Similar-sounding words trigger higher dopamine release in the striatum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Rhyming words bypass the central executive entirely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Memory capacity is determined strictly by the number of letters in a word",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Illusory conjunctions—features from different objects can be miscombined (e.g., seeing a red X when shown green X and red O)", "isCorrect": true },
+        { "id": "opt2", "text": "All colors disappear permanently", "isCorrect": false },
+        { "id": "opt3", "text": "Participants read twice as fast", "isCorrect": false },
+        { "id": "opt4", "text": "Echoic memory activates", "isCorrect": false }
       ],
-      "explanation": "The phonological similarity effect proves that verbal working memory codes information using acoustic/speech-based representations rather than semantic meaning.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q8",
-      "type": "multiple_choice",
-      "question": "The 'word length effect' shows that memory span is longer for short monosyllabic words than long multisyllabic words because:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Shorter words can be articulated faster, allowing more words to be refreshed within the ~2-second decay limit of the phonological loop",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Long words are visually uglier to the retina",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Shorter words have more geons in their 3D representation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Long words activate the dorsal action pathway rather than the ventral pathway",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Working memory span depends on pronunciation time; words that take longer to articulate cannot all be rehearsed before traces in the phonological store decay.",
+      "explanation": "Without focused attention acting as 'glue', free-floating features can bind erroneously.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q9",
+      "id": "ch3_q8",
       "type": "multiple_choice",
-      "question": "Which manipulation eliminates the word length effect by occupying the articulatory rehearsal mechanism with an irrelevant vocalization?",
+      "question": "What is a 'task-switching cost'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Articulatory suppression (repeating 'the, the, the' continuously)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Wearing sunglasses during testing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Drinking caffeinated beverages",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Mental rotation of block diagrams",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Slower reaction times and more errors immediately after shifting from one cognitive rule set to another", "isCorrect": true },
+        { "id": "opt2", "text": "The financial price of a dual-monitor setup", "isCorrect": false },
+        { "id": "opt3", "text": "Faster performance when alternating every trial", "isCorrect": false },
+        { "id": "opt4", "text": "Automaticity in driving", "isCorrect": false }
       ],
-      "explanation": "Articulatory suppression forces the vocal rehearsal loop to repeat irrelevant syllables, preventing subvocal rehearsal of the target list and abolishing the word length advantage.",
+      "explanation": "Reconfiguring mental task sets takes measurable time and increases errors.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q9",
+      "type": "true_false",
+      "question": "Most people who believe they are 'great multitaskers' actually perform worse on cognitive switching and distractor-filtering tests than infrequent multitaskers.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Ophir et al. (2009) showed heavy media multitaskers were more easily distracted by irrelevant stimuli.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q10",
       "type": "multiple_choice",
-      "question": "Roger Shepard and Jacqueline Metzler's (1971) mental rotation experiments proved that mental imagery in the visuospatial sketchpad:",
+      "question": "What is the 'attentional blink'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Operates as an analog spatial simulation where response time is linearly proportional to the angle of rotation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Is purely verbal and linguistic, with zero spatial properties",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Occurs instantaneously regardless of degrees of rotation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Only exists in professional architects and artists",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "A brief (~200–500 ms) window after detecting a first target in a rapid stream during which a second target is often missed", "isCorrect": true },
+        { "id": "opt2", "text": "Closing your eyelids during a bright flash", "isCorrect": false },
+        { "id": "opt3", "text": "Forgetting someone's name at a party", "isCorrect": false },
+        { "id": "opt4", "text": "Inability to read upside-down faces", "isCorrect": false }
       ],
-      "explanation": "Shepard and Metzler showed that response latency increased linearly with angular disparity, demonstrating that humans rotate mental visual objects continuously through intermediate spatial angles.",
+      "explanation": "Consolidating Target 1 temporarily ties up attentional resources, causing Target 2 to be missed.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q11",
       "type": "multiple_choice",
-      "question": "Which subcomponents comprise the Visuospatial Sketchpad in Logie's (1995) expanded working memory model?",
+      "question": "How does inattentional blindness differ from change blindness?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The visual cache (stores visual form and color) and the inner scribe (spatial movement and rehearsal)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The auditory buffer and the echoic trace",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The syntactic parser and the semantic dictionary",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The retinal fovea and the optic chiasm",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Inattentional blindness is missing an unexpected visible object while focused elsewhere; change blindness is failing to spot an alteration between two views", "isCorrect": true },
+        { "id": "opt2", "text": "Inattentional blindness happens only in blind people", "isCorrect": false },
+        { "id": "opt3", "text": "Change blindness happens only with sounds", "isCorrect": false },
+        { "id": "opt4", "text": "They are identical terms for retinal damage", "isCorrect": false }
       ],
-      "explanation": "Logie partitioned the sketchpad into a passive visual cache (storing visual appearance) and an active inner scribe (handling spatial sequences, motion, and active rehearsal).",
+      "explanation": "Both reveal how sparse our unattended visual representation is, in different paradigms.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q12",
       "type": "multiple_choice",
-      "question": "Which of the following is NOT one of Akira Miyake's three core executive functions?",
+      "question": "In Michael Posner's spatial cueing task, valid arrow cues speed up target detection even when eyes stay fixed on the center. This demonstrates:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Passive acoustic sensory storage",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Inhibition of prepotent responses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Shifting between mental sets or tasks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Updating and monitoring working memory contents",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Covert orienting of attention (moving the mental spotlight without moving the eyes)", "isCorrect": true },
+        { "id": "opt2", "text": "Overt eye-muscle paralysis", "isCorrect": false },
+        { "id": "opt3", "text": "Change blindness", "isCorrect": false },
+        { "id": "opt4", "text": "Echoic persistence", "isCorrect": false }
       ],
-      "explanation": "Miyake's three classic executive functions are Inhibition, Shifting, and Updating. Passive acoustic sensory storage is a function of peripheral sensory/phonological buffers.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q13",
-      "type": "multiple_choice",
-      "question": "A patient with prefrontal cortex damage repeatedly categorizes cards by color on the Wisconsin Card Sorting Test, unable to change rules even after being told 'wrong'. This symptom is known as:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Perseveration",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Apperceptive agnosia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Inattentional blindness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Retrograde amnesia",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Perseveration is the pathological inability to disengage from a previously reinforced behavioral rule, indicating executive dysfunction and failure of cognitive set-shifting.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q14",
-      "type": "multiple_choice",
-      "question": "What is the primary function of the Episodic Buffer introduced by Alan Baddeley in 2000?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "To integrate and bind phonological, visual, spatial, and long-term memory into temporary multimodal representations",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "To produce motor speech via Broca's area",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "To replace the hippocampus in permanent memory consolidation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "To block all emotional feelings during mathematical problem solving",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Episodic Buffer provides a limited-capacity multimodal workspace that binds representations from the slave systems and long-term memory into coherent conscious episodes.",
+      "explanation": "Attention can shift covertly ahead of or independently of eye gaze.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q15",
+      "id": "ch3_q13",
       "type": "multiple_choice",
-      "question": "In an Operation Span (OSPAN) test, what dual tasks must the participant perform simultaneously?",
+      "question": "Which brain region in Posner's executive attention network detects response conflict (such as incongruent Stroop trials) and signals the prefrontal cortex to boost control?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Verify mathematical equations while memorizing words in sequence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Run on a treadmill while singing vowels",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Stare at a red dot while listening to pure tones",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Copy an oil painting while reciting the alphabet backwards",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Anterior cingulate cortex (ACC)", "isCorrect": true },
+        { "id": "opt2", "text": "Primary auditory cortex", "isCorrect": false },
+        { "id": "opt3", "text": "Cerebellar vermis", "isCorrect": false },
+        { "id": "opt4", "text": "Olfactory bulb", "isCorrect": false }
       ],
-      "explanation": "OSPAN requires participants to solve math problems (processing component) while retaining a sequence of target letters or words (storage component).",
+      "explanation": "The ACC monitors conflict and recruits dorsolateral PFC top-down control.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q14",
+      "type": "multiple_choice",
+      "question": "What happens in 'endogenous' (top-down) vs. 'exogenous' (bottom-up) attentional orienting?",
+      "options": [
+        { "id": "opt1", "text": "Endogenous orienting is voluntary goal-driven focus; exogenous orienting is automatic capture by a sudden flash or loud sound", "isCorrect": true },
+        { "id": "opt2", "text": "Exogenous orienting requires deliberate planning", "isCorrect": false },
+        { "id": "opt3", "text": "Endogenous orienting happens only during sleep", "isCorrect": false },
+        { "id": "opt4", "text": "Both are controlled solely by the retina", "isCorrect": false }
+      ],
+      "explanation": "Sudden salience grabs exogenous attention reflexively, while goals steer endogenous attention.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
+      "id": "ch3_q15",
+      "type": "true_false",
+      "question": "After an exogenous flash draws attention to a location and nothing appears for ~300 ms, people actually become SLOWER to respond to a subsequent target there ('inhibition of return').",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Inhibition of return biases visual search toward unexplored locations rather than re-checking empty spots.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
       "id": "ch3_q16",
       "type": "multiple_choice",
-      "question": "In the N-back cognitive task (e.g., 2-back), what mental operation is constantly demanded of the participant?",
+      "question": "Why does Walter Schneider and Richard Shiffrin's 'consistent mapping' practice make visual search feel effortless?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Continually updating working memory by discarding the oldest item and encoding the newest item to match with the item N steps prior",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Recalling events from their early childhood before age 5",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Counting the total number of vowels in a book chapter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Rotating 3D blocks continuously for 20 minutes without pausing",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Consistent target-distractor rules allow processing to shift from slow controlled search to fast automatic detection", "isCorrect": true },
+        { "id": "opt2", "text": "Targets grow physically larger on screen", "isCorrect": false },
+        { "id": "opt3", "text": "It disables the prefrontal cortex", "isCorrect": false },
+        { "id": "opt4", "text": "It eliminates the need for retinas", "isCorrect": false }
       ],
-      "explanation": "The N-back task taxes the updating function of the central executive, requiring real-time replacement of contents in working memory.",
+      "explanation": "Consistent practice builds automaticity, reducing sensitivity to distractor set size.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q17",
       "type": "multiple_choice",
-      "question": "What is the key difference between 'near transfer' and 'far transfer' in cognitive training research?",
+      "question": "What does 'attention residue' refer to during frequent task switching?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Near transfer improves performance on tasks similar to the trained game; far transfer improves performance on unpracticed, generalized cognitive abilities",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Near transfer applies only to children; far transfer applies only to elderly adults",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Near transfer requires surgery; far transfer requires pharmacology",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no scientific difference between near and far transfer",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Part of your cognitive capacity remains stuck thinking about Task A after you switch to Task B", "isCorrect": true },
+        { "id": "opt2", "text": "A chemical buildup in the optic nerve", "isCorrect": false },
+        { "id": "opt3", "text": "Extra memory chunks gained from multitasking", "isCorrect": false },
+        { "id": "opt4", "text": "Improved reading comprehension", "isCorrect": false }
       ],
-      "explanation": "Near transfer reflects skill acquisition on the trained task or closely related variants; far transfer is the elusive generalization of training to distinct domains like reasoning or IQ.",
+      "explanation": "Sophie Leroy's attention residue research shows incomplete Task A thoughts degrade Task B performance.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q18",
       "type": "multiple_choice",
-      "question": "In Cognitive Load Theory (Sweller), which type of cognitive load should instructional designers seek to MINIMIZE?",
+      "question": "Which brain damage syndrome causes patients to ignore the left half of visual space—even eating food only from the right half of a plate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Extraneous cognitive load caused by confusing layouts and poorly integrated text/visuals",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Germane cognitive load dedicated to schema construction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Intrinsic load inherent to complex concepts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All mental processing of any kind",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Hemispatial neglect (typically from right parietal damage)", "isCorrect": true },
+        { "id": "opt2", "text": "Stroop interference", "isCorrect": false },
+        { "id": "opt3", "text": "Wernicke's aphasia", "isCorrect": false },
+        { "id": "opt4", "text": "Prosopagnosia", "isCorrect": false }
       ],
-      "explanation": "Extraneous load stems from bad design or presentation methods and consumes working memory capacity without contributing to learning.",
+      "explanation": "Right parietal orienting network damage produces left-sided spatial neglect.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q19",
       "type": "multiple_choice",
-      "question": "Why does Kane and Engle's Executive Attention Theory argue that Working Memory Capacity predicts fluid intelligence ($G_f$)?",
+      "question": "In Posner's framework, which neurotransmitter system primarily drives the 'alerting' network for sustained vigilance?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Because WMC reflects the executive capability to maintain goal-relevant representations in an active state amidst interference and distraction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Because high WMC individuals have larger skulls that amplify acoustic waveforms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Because fluid intelligence is purely determined by the size of the iconic visual store",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because simple digit span is identical to the Raven's Progressive Matrices score",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Norepinephrine (from the locus coeruleus)", "isCorrect": true },
+        { "id": "opt2", "text": "Melatonin", "isCorrect": false },
+        { "id": "opt3", "text": "Ghrelin", "isCorrect": false },
+        { "id": "opt4", "text": "Endorphins", "isCorrect": false }
       ],
-      "explanation": "Kane and Engle demonstrated that WMC is fundamentally an index of controlled, executive attentional capacity that prevents distraction during complex goal pursuit.",
+      "explanation": "Locus coeruleus norepinephrine modulates alertness and arousal.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q20",
-      "type": "multiple_choice",
-      "question": "What symptom describes a patient with frontal dysexecutive syndrome who compulsively picks up a coffee cup on the doctor's desk and drinks from it without permission?",
+      "type": "true_false",
+      "question": "Attention acts as a selective gatekeeper: information we fail to attend to is rarely encoded into durable episodic memory.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Utilization behavior",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Prosopagnosia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Articulatory suppression",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Retrograde amnesia",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Utilization behavior occurs when patients automatically execute actions triggered by environmental affordances due to damaged frontal inhibitory control.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q21",
-      "type": "multiple_choice",
-      "question": "Which cortical region is most strongly implicated in working memory maintenance and executive manipulation of information?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Dorsolateral Prefrontal Cortex (DLPFC)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Primary visual cortex (V1)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Primary somatosensory cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Occipital pole",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The DLPFC (Brodmann areas 9 and 46) is the key hub for active working memory maintenance, manipulation, and central executive control.",
+      "explanation": "Focused attention is essential for binding features and encoding lasting memories.",
       "xpReward": 10,
       "difficulty": 1
-    },
-    {
-      "id": "ch3_q22",
-      "type": "multiple_choice",
-      "question": "In Lee Brooks' classic 1968 experiment, why did pointing to answers on a sheet disrupt a spatial imagery task far more than speaking the answers aloud?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Both the mental imagery task and the physical pointing task competed for the limited resources of the Visuospatial Sketchpad",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Pointing causes temporary paralysis in the optic nerve",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Speaking aloud destroys all forms of short-term memory instantly",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Visual pointing activates only the phonological loop",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Brooks proved selective intra-modal interference: two simultaneous spatial tasks overload the visuospatial sketchpad, whereas distributing one task to speech and one to space avoids interference.",
-      "xpReward": 10,
-      "difficulty": 2
     }
   ]
 }

@@ -1,64 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_4",
-  "title": "Defense Mechanisms & Psychosexual Stages",
-  "description": "Master ego defense mechanisms, psychosexual fixation stages, and Popper's critique of unfalsifiability.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Dynamics & Critiques",
+  "title": "Adler, Jung & Neo-Freudian Shifts",
+  "description": "Compare Adler's inferiority/striving, Jung's collective unconscious, and Horney's cultural critique.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Neo-Freudian Perspectives",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Ego Defense Mechanisms \ud83d\udee1\ufe0f",
-      "content": "# Safeguarding the Conscious Self\n\nTo protect itself against overwhelming anxiety, the Ego employs unconscious psychological strategies termed **Defense Mechanisms** (systematized largely by Freud's daughter, **Anna Freud**, in 1936):\n\n* **Repression**: The foundational defense\u2014banishing threatening thoughts, urges, or memories entirely into the unconscious.\n* **Denial**: Refusing to acknowledge painful external realities.\n* **Projection**: Attributing one's own unacceptable impulses onto someone else (e.g., an aggressive person accusing others of being hostile).\n* **Displacement**: Redirecting emotional impulses toward a safer, less threatening substitute target (e.g., yelling at your dog after being reprimanded by your boss).\n* **Sublimation**: Channeling raw instinctual impulses into socially constructive, creative, or athletic endeavors (e.g., transforming aggression into competitive martial arts or painting).\n* **Reaction Formation**: Unconsciously converting an unacceptable urge into its exact opposite (e.g., displaying smothering over-affection to mask underlying resentment)."
+      "title": "Alfred Adler & Individual Psychology",
+      "content": "**Alfred Adler** (1870–1937) broke with Freud over biological reductionism. He argued humans are motivated not primarily by sexual drives, but by overcoming early **feelings of inferiority** through **striving for superiority** (competence and mastery) and **social interest** (contributing to community), while also highlighting birth-order dynamics."
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Carl Jung & Analytical Psychology",
+      "content": "**Carl Jung** (1875–1961) introduced **introversion vs. extraversion** and distinguished the **personal unconscious** from a deeper **collective unconscious**—inherited ancestral memory patterns called **archetypes** (such as the Shadow, Hero, Persona, and Anima/Animus) appearing across world myths."
+    },
+    {
+      "id": "s3",
+      "type": "text",
+      "title": "Karen Horney & Cultural Critique",
+      "content": "**Karen Horney** (1885–1952) challenged Freud's male-centered assumptions and emphasized how cultural norms and **basic anxiety** (a child's feeling of helplessness in a potentially hostile world) shape neurotic coping styles—moving toward, against, or away from people."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check Your Understanding \ud83e\udde0",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Match Neo-Freudian pioneers to their key concepts.",
       "quizData": {
-        "id": "q_l3_1",
+        "id": "l3_q1",
         "type": "multiple_choice",
-        "question": "Which defense mechanism involves channeling unacceptable instinctual or aggressive urges into socially celebrated, productive activities like art or sports?",
+        "question": "Which theorist introduced the concepts of the collective unconscious, universal archetypes, and introversion/extraversion?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Sublimation",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Projection",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Reaction formation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Displacement",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Carl Jung", "isCorrect": true },
+          { "id": "opt2", "text": "Alfred Adler", "isCorrect": false },
+          { "id": "opt3", "text": "Karen Horney", "isCorrect": false },
+          { "id": "opt4", "text": "Edward Titchener", "isCorrect": false }
         ],
-        "explanation": "Sublimation is considered the most mature defense mechanism, transforming primitive drives into cultural or creative achievements.",
+        "explanation": "Carl Jung's analytical psychology centered on the collective unconscious, archetypes, and psychological types.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l3_3",
-      "type": "text",
-      "title": "Psychosexual Development & Fixation \ud83d\udc76",
-      "content": "## Freud's Stage Theory\n\nFreud argued that personality is forged during early childhood across five discrete psychosexual stages, where the id's libido focuses on specific erogenous body zones:\n\n| Stage | Approximate Age | Erogenous Focus | Developmental Challenge / Fixation Risk |\n| :--- | :--- | :--- | :--- |\n| **Oral** | 0 \u2013 1.5 yrs | Mouth (sucking, biting) | Weaning. Adult fixation: smoking, overeating, sarcasm. |\n| **Anal** | 1.5 \u2013 3 yrs | Anus (bowel retention/release) | Toilet training. Anal-retentive (rigid, perfectionist) vs. Anal-expulsive (messy, disorganized). |\n| **Phallic** | 3 \u2013 6 yrs | Genitals | Oedipus / Electra complex; identification with same-sex parent. |\n| **Latency** | 6 \u2013 Puberty | Dormant sexuality | Peer socialization, schoolwork, athletic sublimation. |\n| **Genital** | Puberty onwards | Mature sexual intimacy | Form balanced adult romantic and vocational partnerships. |"
-    },
-    {
-      "id": "s_l3_4",
-      "type": "warning",
-      "title": "Karl Popper's Falsifiability Critique \u26a0\ufe0f",
-      "content": "## Is Psychoanalysis Science?\n\nPhilosopher of science **Karl Popper** singled out Freudian psychoanalysis as the textbook example of **pseudoscience** because it is **unfalsifiable**.\n\n* If an adult is stingy, Freudians claim: *'He had anal-retentive fixation.'*\n* If an adult is generous, Freudians claim: *'He is using reaction formation against his anal fixation!'*\n\nBecause any conceivable human behavior can be explained after the fact, no experimental test could ever prove the theory wrong. Modern clinical psychology has largely replaced classical psychoanalysis with empirically supported cognitive-behavioral and attachment-based therapies."
     }
   ]
 }

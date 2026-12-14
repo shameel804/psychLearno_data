@@ -1,99 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_8",
-  "title": "Personality Pathology & The Alternative DSM-5 Model",
-  "description": "Transition from flawed categorical personality disorder diagnoses to the modern dimensional Alternative Model for Personality Disorders (AMPD).",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Personality Pathology",
+  "title": "Health, Longevity, Careers & Well-Being Outcomes",
+  "description": "Connect Conscientiousness to longevity, hostility to heart risk, Holland's RIASEC to career fit, and well-being.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Real-World Impact",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Crisis of Categorical Diagnosis \ud83c\udfe5",
-      "content": "# When Personality Becomes Pathological\n\nA **Personality Disorder** is defined as an enduring, inflexible pattern of inner experience and behavior that deviates markedly from cultural expectations, is pervasive across situations, leads to clinical distress or impairment, and is stable over time.\n\n### The Traditional DSM-5 Categorical Clusters:\n* **Cluster A (Odd / Eccentric)**: Paranoid, Schizoid, Schizotypal.\n* **Cluster B (Dramatic / Emotional / Erratic)**: Antisocial, Borderline, Histrionic, Narcissistic.\n* **Cluster C (Anxious / Fearful)**: Avoidant, Dependent, Obsessive-Compulsive Personality Disorder (OCPD).\n\n### Why the Categorical Model Failed:\n1. **Massive Comorbidity**: If a patient meets criteria for one personality disorder, they usually qualify for 3 or 4 others!\n2. **Arbitrary Thresholds**: If a disorder requires 5 out of 9 symptoms, a patient with 4 symptoms gets zero diagnosis and no insurance coverage, despite having 80% of the disorder.\n3. **Extreme Heterogeneity**: Two patients can be diagnosed with Borderline Personality Disorder while sharing only a single overlapping symptom!"
+      "title": "Personality Predicts Health & Longevity",
+      "content": "In Howard Friedman's follow-up of Lewis Terman's 1921 gifted children cohort across 70+ years, ONE childhood trait predicted living significantly longer: Conscientiousness! Why? Conscientious people smoke less, wear seatbelts, manage stress, adhere to medical care, and build stable marriages. Conversely, cynical hostility (the toxic core of 'Type A' behavior—not hard work itself!) predicts cardiovascular disease."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: Categorical Limitations \ud83d\udea8",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l4_1",
-        "type": "multiple_choice",
-        "question": "What is one of the primary clinical flaws that led psychiatric researchers to reform the traditional categorical personality disorder model in DSM-5?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Personality disorders were proven to only affect animals",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "High comorbidity, arbitrary cutoffs, and patients with identical diagnoses having completely different symptom profiles",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The total absence of clinical patients in psychiatric hospitals",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The discovery that the brain does not have an amygdala",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The traditional categorical model suffers from rampant comorbidity, artificial diagnostic thresholds, and extreme within-diagnosis variation.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Future: The Alternative Model (AMPD) \ud83e\uddec",
-      "content": "## Section III: The Dimensional Revolution\n\nTo resolve the categorical crisis, the DSM-5 created the **Alternative Model for Personality Disorders (AMPD)**\u2014a groundbreaking dimensional system rooted in trait psychology:\n\n### Criterion A: Level of Personality Functioning (Severity)\nAssesses core structural impairment on a 0 (Healthy) to 4 (Extreme) scale across two domains:\n1. **Self**: *Identity* (experience of unique self, clear boundaries, self-esteem) & *Self-Direction* (meaningful goals, constructive standards).\n2. **Interpersonal**: *Empathy* (comprehending others' experiences) & *Intimacy* (capacity for mutual, lasting closeness).\n\n### Criterion B: Pathological Trait Domains (Style)\nMeasures the person's specific pathological personality profile across **5 Trait Domains** (which represent the maladaptive extremes of the Big Five!):\n\n| AMPD Pathological Domain | Normal Big Five Trait Equivalent |\n| :--- | :--- |\n| **Negative Affectivity** | Extreme high **Neuroticism** (emotional lability, anxiousness, hostility) |\n| **Detachment** | Extreme low **Extraversion** (social withdrawal, intimacy avoidance, anhedonia) |\n| **Antagonism** | Extreme low **Agreeableness** (grandiosity, manipulativeness, deceitfulness) |\n| **Disinhibition** | Extreme low **Conscientiousness** (impulsivity, irresponsibility, distractibility) |\n| **Psychoticism** | Maladaptive high **Openness** (unusual beliefs, eccentricity, cognitive dysregulation) |"
+      "title": "Holland's RIASEC Vocational Fit",
+      "content": "John Holland mapped six vocational personality interests (RIASEC): Realistic (hands-on tools), Investigative (science/analysis), Artistic (creative), Social (helping/teaching), Enterprising (leading/persuading), and Conventional (organizing data). Matching your interests to your work environment boosts job satisfaction and tenure."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: The AMPD Maladaptive Traits \ud83d\udd2c",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l4_2",
-        "type": "multiple_choice",
-        "question": "In the DSM-5 Alternative Model for Personality Disorders (AMPD), what pathological trait domain represents the maladaptive, extreme low end of normal Agreeableness?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Detachment",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Antagonism",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Negative Affectivity",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Disinhibition",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Antagonism is the clinical counterpart of low Agreeableness, featuring manipulativeness, deceitfulness, callousness, and grandiosity.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Clinical Integration \ud83d\udca1",
-      "content": "### The Full Circle of Personality Science\nThe AMPD unites clinical abnormal psychology with empirical personality science. Personality pathology is no longer viewed as a mysterious foreign infection, but as extreme, rigid, and maladaptive expressions of the same universal traits that exist within us all."
+      "title": "Traits & Subjective Well-Being",
+      "content": "Ed Diener and Richard Lucas showed that Extraversion (frequent positive affect) and Low Neuroticism (low negative affect) strongly predict baseline happiness ('set point'). Yet longitudinal panel studies prove life isn't a rigid treadmill: severe unemployment, disability, or lasting purpose shifts long-term satisfaction meaningfully!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Type A & Health",
+      "content": "Identify the true cardiovascular risk component in Type A personality research.",
+      "quizData": {
+        "id": "q_pp_ch8_l4_1",
+        "type": "multiple_choice",
+        "question": "Follow-up medical research on the 'Type A behavior pattern' revealed that which specific component—NOT mere hard work or ambition—drives elevated coronary heart disease risk?",
+        "options": [
+          { "id": "a", "text": "Cynical hostility and chronic anger reactivity", "isCorrect": true },
+          { "id": "b", "text": "Organized Conscientiousness", "isCorrect": false },
+          { "id": "c", "text": "Openness to Experience", "isCorrect": false },
+          { "id": "d", "text": "Friendly Extraversion", "isCorrect": false }
+        ],
+        "explanation": "Chronic hostility elevates sympathetic reactivity, inflammation, and blood pressure, whereas conscientious hard work protects health.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Synthesizing Personality Psychology",
+      "content": "Across all eight chapters, you traced personality from dictionaries and factor analysis to genes, brain circuits, unconscious defenses, humanistic growth, CAPS if-then signatures, psychometric tests, and lifespan outcomes—revealing humans as both biologically rooted and remarkably capable of growth."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Traits Are Guides, Not Excuses",
+      "content": "Knowing your personality profile illuminates where you thrive naturally and which habits deserve intentional practice—empowering wiser choices in health, love, and work."
     }
   ]
 }

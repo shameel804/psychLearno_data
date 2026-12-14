@@ -1,668 +1,280 @@
 {
   "id": "quiz_ch_8",
   "chapterId": "ch_8",
-  "title": "Chapter 8 Mastery Quiz: Cooperation, Social Dilemmas & Conflict Resolution",
-  "description": "Demonstrate comprehensive mastery of social dilemmas, the Prisoner's Dilemma, Axelrod's Tit-for-Tat, Sherif's Robbers Cave, superordinate goals, and psychological safety.",
+  "title": "Chapter 8 Mastery Quiz",
+  "description": "Test your mastery of Realistic Conflict Theory, Robbers Cave, Minimal Group Paradigm, Contact Hypothesis, Jigsaw, GRIT, and Wisdom of Crowds.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch8_q1",
+      "id": "q_gb_ch8_1",
       "type": "multiple_choice",
-      "question": "What is the psychological definition of a Social Dilemma (Dawes, 1980)?",
+      "question": "What does Muzafer Sherif's Realistic Conflict Theory propose causes intergroup hostility?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A situation where individual rational choices produce a collective outcome that leaves all participants worse off than mutual cooperation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "An awkward social blunder committed at a formal party",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A clinical disagreement between two psychiatrists",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A legal dispute between international shipping companies",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Zero-sum competition over scarce, valued resources (territory, jobs, trophies, status)", "isCorrect": true },
+        { "id": "b", "text": "Working together toward shared superordinate goals", "isCorrect": false },
+        { "id": "c", "text": "Equal-status cooperative classrooms", "isCorrect": false },
+        { "id": "d", "text": "Independent private estimation", "isCorrect": false }
       ],
-      "explanation": "Social dilemmas capture the tension between short-term self-interest and long-term collective well-being.",
+      "explanation": "When one group's gain requires another's loss, derogation and hostility escalate rapidly.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q2",
+      "id": "q_gb_ch8_2",
       "type": "multiple_choice",
-      "question": "In the classic Prisoner's Dilemma matrix, what choice represents the dominant strategy for each individual player in a one-shot game?",
+      "question": "In the Robbers Cave experiment, why did bringing the Rattlers and Eagles together for pleasant meals and movies FAIL to reduce hostility?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Defection (Confessing/Betraying)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cooperation (Remaining Silent)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Flipping a coin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Asking the judge for mercy",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Mere non-cooperative contact without shared superordinate goals left their rival identities intact and sparked food fights", "isCorrect": true },
+        { "id": "b", "text": "The boys disliked movies and food", "isCorrect": false },
+        { "id": "c", "text": "Superordinate goals caused the food fights", "isCorrect": false },
+        { "id": "d", "text": "They had already forgotten each other's names", "isCorrect": false }
       ],
-      "explanation": "In a single-shot game, defection protects against the worst outcome and maximizes personal payoff regardless of the partner's choice.",
+      "explanation": "Contact alone is insufficient when rivalry persists; cooperative interdependence toward shared goals is needed.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch8_3",
+      "type": "multiple_choice",
+      "question": "What is a 'superordinate goal'?",
+      "options": [
+        { "id": "a", "text": "A shared urgent goal valued by both groups that neither group can achieve without the other's cooperation", "isCorrect": true },
+        { "id": "b", "text": "A prize awarded to only one winning team", "isCorrect": false },
+        { "id": "c", "text": "An individual solo homework assignment", "isCorrect": false },
+        { "id": "d", "text": "A command issued by a coercive dictator", "isCorrect": false }
+      ],
+      "explanation": "Fixing the camp water supply and pulling the stalled truck gave Rattlers and Eagles a shared mission.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch8_4",
+      "type": "multiple_choice",
+      "question": "What did Henri Tajfel's Minimal Group Paradigm reveal?",
+      "options": [
+        { "id": "a", "text": "Even arbitrary categorization (coin flip or fake art preference) with zero conflict or self-interest triggers ingroup favoritism", "isCorrect": true },
+        { "id": "b", "text": "People show zero bias unless they fight over scarce trophies first", "isCorrect": false },
+        { "id": "c", "text": "Strangers always favor the outgroup", "isCorrect": false },
+        { "id": "d", "text": "Only groups larger than 100 show bias", "isCorrect": false }
+      ],
+      "explanation": "Social categorization alone sparks ingroup preference to bolster positive social identity.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch8_5",
+      "type": "multiple_choice",
+      "question": "What is the 'outgroup homogeneity effect'?",
+      "options": [
+        { "id": "a", "text": "Perceiving members of an outgroup as all alike while seeing one's own ingroup as varied individuals", "isCorrect": true },
+        { "id": "b", "text": "Believing your own group has identical personalities", "isCorrect": false },
+        { "id": "c", "text": "Treating all outgroup members as unique experts", "isCorrect": false },
+        { "id": "d", "text": "Merging two rival teams into one", "isCorrect": false }
+      ],
+      "explanation": "Less intimate familiarity and category-level processing make outgroups seem uniform ('they're all the same').",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch8_6",
+      "type": "true_false",
+      "question": "Marilynn Brewer noted that minimal-group bias begins primarily as 'ingroup love' (favoring one's own) rather than active 'outgroup hate,' though perceived threat can ignite hostility.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Distinguishing ingroup preference from active hostility helps target conflict prevention.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q3",
+      "id": "q_gb_ch8_7",
       "type": "multiple_choice",
-      "question": "What title did Garrett Hardin give to his influential 1968 Science essay on the overexploitation of shared environmental resources?",
+      "question": "What does Gaertner and Dovidio's 'Common Ingroup Identity Model' recommend to reduce intergroup bias?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'The Tragedy of the Commons'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "'The Selfish Gene'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "'The Evolution of Cooperation'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "'Silent Spring'",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Recategorizing 'us vs. them' into an inclusive shared 'we' (ideally preserving dual subgroup identities too)", "isCorrect": true },
+        { "id": "b", "text": "Emphasizing sharper zero-sum boundaries", "isCorrect": false },
+        { "id": "c", "text": "Forbidding any shared goals", "isCorrect": false },
+        { "id": "d", "text": "Isolating groups permanently", "isCorrect": false }
       ],
-      "explanation": "Garrett Hardin coined the phrase 'The Tragedy of the Commons' to describe resource exhaustion by unconstrained self-interest.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q4",
-      "type": "multiple_choice",
-      "question": "What is the defining challenge in a 'Public Goods Dilemma' (e.g., funding public radio or Wikipedia)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Individuals are tempted to free-ride and enjoy the service without paying, causing underfunding and collapse",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The government bans all public donations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The service generates too much money to distribute",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "No one is allowed to use the service once created",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Public goods suffer from free-riding: individuals consume without contributing, endangering the resource.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q5",
-      "type": "multiple_choice",
-      "question": "Which algorithm won Robert Axelrod's (1984) famous computer tournaments for iterated Prisoner's Dilemma games?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Tit-for-Tat",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Always Defect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Random Choice",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Deep Blue",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Anatol Rapoport's simple Tit-for-Tat strategy outperformed all complex manipulative algorithms.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q6",
-      "type": "multiple_choice",
-      "question": "Which of the following is NOT one of the four essential properties that made Tit-for-Tat so successful in Axelrod's tournament?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Deceptive (hiding future moves to surprise the opponent)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Nice (never being the first to defect)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Retaliatory (immediately punishing defection on the next round)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Forgiving (returning to cooperation the instant the partner cooperates)",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Tit-for-Tat was transparent and clear, not deceptive; predictability was key to its success.",
+      "explanation": "Expanding the circle of 'we' extends ingroup empathy to former outgroup members.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q7",
+      "id": "q_gb_ch8_8",
       "type": "multiple_choice",
-      "question": "In Muzafer Sherif's 1954 Robbers Cave study, what names did the two groups of boys choose for themselves in Phase 1?",
+      "question": "Which four conditions did Gordon Allport propose optimize intergroup contact for reducing prejudice?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Eagles and The Rattlers",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Lions and The Tigers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Guards and The Prisoners",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Blues and The Greens",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Equal status, common goals, intergroup cooperation, and institutional/authority support", "isCorrect": true },
+        { "id": "b", "text": "Unequal rank, fierce competition, hostility, and secrecy", "isCorrect": false },
+        { "id": "c", "text": "Silent coexistence with zero conversation", "isCorrect": false },
+        { "id": "d", "text": "High time pressure and anonymous rivalry", "isCorrect": false }
       ],
-      "explanation": "The boys spontaneously chose the team names 'The Eagles' and 'The Rattlers'.",
+      "explanation": "Pettigrew and Tropp's meta-analysis of 500+ studies confirmed Allport's conditions maximize prejudice reduction.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q8",
+      "id": "q_gb_ch8_9",
       "type": "multiple_choice",
-      "question": "What theoretical framework did Muzafer Sherif formulate based on the Robbers Cave experiment?",
+      "question": "How does Elliot Aronson's Jigsaw Classroom structure learning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Realistic Group Conflict Theory (RGCT)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Social Impact Theory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Drive Theory of Facilitation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cognitive Dissonance Theory",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Each diverse group member holds a unique essential piece of the material and must teach peers so everyone succeeds", "isCorrect": true },
+        { "id": "b", "text": "Students compete individually for the single highest grade", "isCorrect": false },
+        { "id": "c", "text": "Teachers lecture silently with no group work", "isCorrect": false },
+        { "id": "d", "text": "Students assemble literal cardboard puzzles during recess only", "isCorrect": false }
       ],
-      "explanation": "Sherif established Realistic Group Conflict Theory, showing scarce resource competition causes prejudice.",
+      "explanation": "Structured interdependence turns every classmate into an indispensable partner.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q9",
+      "id": "q_gb_ch8_10",
       "type": "multiple_choice",
-      "question": "What happened in Phase 3 of Robbers Cave when the experimenters initially arranged pleasant, non-competitive social contact (movies, meals)?",
+      "question": "What is Charles Osgood's GRIT strategy designed to do?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hostility and fighting worsened, with boys hurling insults and launching cafeteria food fights",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The boys immediately became lifelong best friends",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The boys refused to eat and went on hunger strikes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Prejudice declined by 90% within one hour",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "De-escalate mutual conflict/arms races through small, announced, verifiable unilateral peace gestures that invite reciprocation", "isCorrect": true },
+        { "id": "b", "text": "Win a tug-of-war by loafing", "isCorrect": false },
+        { "id": "c", "text": "Surrender all defenses unconditionally on day one", "isCorrect": false },
+        { "id": "d", "text": "Increase outgroup homogeneity", "isCorrect": false }
       ],
-      "explanation": "Mere social contact without interdependence provided a physical venue for escalating attacks.",
+      "explanation": "Graduated and Reciprocated Initiatives in Tension-Reduction builds trust incrementally without sacrificing security.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q10",
-      "type": "multiple_choice",
-      "question": "What finally healed the intergroup hostility between the Eagles and Rattlers in Phase 3?",
+      "id": "q_gb_ch8_11",
+      "type": "true_false",
+      "question": "According to the 'extended contact effect' (Stephen Wright), merely knowing that a friend in your ingroup has a close friend in the outgroup can reduce your own prejudice.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Introducing Superordinate Goals that required mutual, cooperative interdependence (e.g., fixing the camp water pipe)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Lecturing the boys on religious morality",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Giving both groups identical monetary cash payouts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Expelling the leaders of both groups",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Superordinate goals forced collaborative interdependence, dissolving tribal barriers.",
+      "explanation": "True. Cross-group friendships model positive intergroup norms across social networks.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q11",
+      "id": "q_gb_ch8_12",
       "type": "multiple_choice",
-      "question": "Who authored the 1954 classic 'The Nature of Prejudice' formulating the Contact Hypothesis?",
+      "question": "Which four conditions did James Surowiecki identify as essential for the 'wisdom of crowds'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Gordon Allport",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Leon Festinger",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Kurt Lewin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Carl Rogers",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Diversity of opinion, independence, decentralization, and an aggregation mechanism", "isCorrect": true },
+        { "id": "b", "text": "Unanimity, directive leadership, secrecy, and conformity", "isCorrect": false },
+        { "id": "c", "text": "Groupthink, social loafing, and deindividuation", "isCorrect": false },
+        { "id": "d", "text": "Identical backgrounds and public hand-raises", "isCorrect": false }
       ],
-      "explanation": "Gordon Allport established the foundational Contact Hypothesis in 1954.",
+      "explanation": "Independent, diverse errors cancel out when aggregated mathematically.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q12",
+      "id": "q_gb_ch8_13",
       "type": "multiple_choice",
-      "question": "What did Thomas Pettigrew and Linda Tropp's (2006) meta-analysis of 515 studies conclude regarding intergroup contact and prejudice?",
+      "question": "In Francis Galton's famous 1906 ox-weight contest, why was the crowd's median guess (1,207 lbs) remarkably close to the true weight (1,198 lbs)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Intergroup contact reliably and significantly reduces prejudice across diverse groups, settings, and nations",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Intergroup contact always increases racism and hostility",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Contact has zero measurable statistical impact on human attitudes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Contact only works in laboratory settings with undergraduate psychology majors",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Villagers guessed independently from diverse local experience, so random over- and under-estimates canceled out", "isCorrect": true },
+        { "id": "b", "text": "Everyone copied the village mayor's guess", "isCorrect": false },
+        { "id": "c", "text": "Every villager guessed 1,207 lbs identically", "isCorrect": false },
+        { "id": "d", "text": "Galton altered the numbers afterward", "isCorrect": false }
       ],
-      "explanation": "Pettigrew & Tropp confirmed that intergroup contact robustly reduces prejudice worldwide.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q13",
-      "type": "multiple_choice",
-      "question": "In the Common In-Group Identity Model (Gaertner & Dovidio, 2000), what is the psychological mechanism that reduces intergroup bias?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Recategorizing members of two separate subgroups into a single, inclusive superordinate in-group identity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hypnotizing participants to forget their family history",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Forcing everyone to wear identical white masks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Paying members of the out-group to stay silent",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Recategorizing former rivals into a shared superordinate identity extends in-group favoritism to all members.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q14",
-      "type": "multiple_choice",
-      "question": "What distinguishes Integrative Bargaining from Distributive Bargaining in negotiation theory?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Integrative bargaining focuses on underlying interests to create win-win trade-offs, whereas distributive bargaining views negotiation as a zero-sum fixed pie",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Integrative bargaining is only used in international criminal trials",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Distributive bargaining always produces 100% satisfaction for both parties",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no difference between them",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Integrative bargaining seeks creative value creation based on complementary interests rather than fixed zero-sum division.",
+      "explanation": "Independent aggregation extracts signal while canceling idiosyncratic noise.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q15",
+      "id": "q_gb_ch8_14",
       "type": "multiple_choice",
-      "question": "What does the acronym GRIT stand for in Charles Osgood's (1962) conflict de-escalation framework?",
+      "question": "Why did social influence in Jan Lorenz et al.'s (2011) experiment REDUCE crowd accuracy while INCREASING confidence?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Graduated and Reciprocated Initiatives in Tension-Reduction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Group Resistance to Institutional Tyranny",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Generalized Reaction to Immediate Threat",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Global Redistribution of Income and Tariffs",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Seeing others' guesses destroyed independence, correlated errors, and gave people false reassurance from a narrower herd", "isCorrect": true },
+        { "id": "b", "text": "Participants stopped caring about math", "isCorrect": false },
+        { "id": "c", "text": "Seeing peers' guesses erased short-term memory", "isCorrect": false },
+        { "id": "d", "text": "Confidence always drops when people agree", "isCorrect": false }
       ],
-      "explanation": "GRIT stands for Graduated and Reciprocated Initiatives in Tension-Reduction.",
+      "explanation": "Herding undermines diversity and independence—the two pillars of crowd wisdom.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q16",
+      "id": "q_gb_ch8_15",
       "type": "multiple_choice",
-      "question": "How did President John F. Kennedy apply Osgood's GRIT strategy during the Cold War in June 1963?",
+      "question": "In Anita Woolley and Thomas Malone's research on collective intelligence ('c-factor'), what best predicted a team's performance across diverse tasks?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "He unilaterally announced the US would halt atmospheric nuclear tests, prompting Soviet reciprocation and the Nuclear Test Ban Treaty",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "He launched a surprise naval blockade without warning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "He challenged Nikita Khrushchev to a live televised boxing match",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "He threatened to double the US nuclear arsenal within 24 hours",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Members' social perceptiveness, balanced conversational turn-taking, and team diversity—not average individual IQ", "isCorrect": true },
+        { "id": "b", "text": "Having the single highest-IQ genius talk 95% of the time", "isCorrect": false },
+        { "id": "c", "text": "Strict autocratic silence", "isCorrect": false },
+        { "id": "d", "text": "Zero communication among members", "isCorrect": false }
       ],
-      "explanation": "Kennedy's unilateral halt to nuclear atmospheric tests was a textbook real-world execution of GRIT.",
+      "explanation": "Collective intelligence depends on how well a group interacts, listens, and shares air time.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q17",
-      "type": "multiple_choice",
-      "question": "What is 'Psychological Safety' as defined by Amy Edmondson (1999)?",
+      "id": "q_gb_ch8_16",
+      "type": "true_false",
+      "question": "Forcing minority subgroups to completely erase their distinct cultural identity under a single 'colorblind' label can backfire compared with a 'dual identity' approach.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A shared team belief that the team environment is safe for interpersonal risk-taking, admitting mistakes, and voicing dissent",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A guarantee that no employee will ever be fired",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Installing security cameras in every corporate conference room",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A psychiatric insurance benefit covering counseling sessions",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Psychological safety ensures team members feel secure to ask questions, admit errors, and propose bold ideas without humiliation.",
+      "explanation": "True. Dual identity honors both subgroup heritage and shared superordinate belonging.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch8_17",
+      "type": "multiple_choice",
+      "question": "Why does recording independent private estimates BEFORE holding a team forecast meeting improve accuracy?",
+      "options": [
+        { "id": "a", "text": "It preserves Surowiecki's independence and diversity before anchoring and conformity skew the room", "isCorrect": true },
+        { "id": "b", "text": "It wastes time so nobody speaks", "isCorrect": false },
+        { "id": "c", "text": "It increases group polarization", "isCorrect": false },
+        { "id": "d", "text": "It encourages social loafing", "isCorrect": false }
+      ],
+      "explanation": "Private pre-meeting estimates capture independent signal before social influence sets in.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q18",
+      "id": "q_gb_ch8_18",
       "type": "multiple_choice",
-      "question": "What was the #1 predictor of high-performing teams identified in Google's multi-year 'Project Aristotle' investigation?",
+      "question": "When Pettigrew and Tropp meta-analyzed over 500 intergroup contact studies, which mediator most strongly explained why contact reduced prejudice?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Psychological Safety",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Individual employee coding IQ",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The physical size of executive salaries",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Strict adherence to autocratic deadlines",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Reduced intergroup anxiety and increased empathy/perspective-taking", "isCorrect": true },
+        { "id": "b", "text": "Memorizing historical dates", "isCorrect": false },
+        { "id": "c", "text": "Increased zero-sum competition", "isCorrect": false },
+        { "id": "d", "text": "Higher autocratic surveillance", "isCorrect": false }
       ],
-      "explanation": "Project Aristotle proved that psychological safety far outweighed individual IQ, pedigree, or work experience in predicting team excellence.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q19",
-      "type": "multiple_choice",
-      "question": "What was Elinor Ostrom's Nobel Prize-winning contribution regarding the Tragedy of the Commons?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "She proved that local communities can successfully govern shared common resources through bottom-up collective rules without private ownership or state coercion",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "She proved that all shared resources inevitably collapse within 30 days",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "She invented mathematical game theory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "She demonstrated that only male herders can manage cattle",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Ostrom proved communities worldwide successfully sustain commons through monitoring, graduated sanctions, and shared rules.",
+      "explanation": "Warm cross-group contact lowers threat anxiety and builds empathy.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q20",
-      "type": "multiple_choice",
-      "question": "In the 'Orange Parable' of integrative negotiation, why did splitting the orange in half represent a suboptimal distributive compromise?",
+      "id": "q_gb_ch8_19",
+      "type": "true_false",
+      "question": "In Robbers Cave, Boys' hostility only decreased after they were forced to compete in a second, larger sports tournament.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "One party only wanted the peel for baking, while the other only wanted the juice for drinking; both could have received 100% of their desired value",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The orange was rotten inside",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The knife was too dull to cut properly",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Oranges are toxic to human digestions",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Exploring underlying interests revealed complementary desires, permitting a win-win 100% satisfaction outcome.",
+      "explanation": "False. More competition worsened hostility; only cooperative superordinate goals healed it.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q21",
+      "id": "q_gb_ch8_20",
       "type": "multiple_choice",
-      "question": "How does clear communication between parties resolve social dilemmas in laboratory experiments?",
+      "question": "Which overarching lesson unites all eight chapters of Group Behavior & Influence?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It builds mutual trust, allows explicit commitments, activates personal norms of honesty, and reduces the fear of being exploited as a sucker",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It hypnotizes opponents into giving away their assets",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It lengthens the experimental session so participants get hungry",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It has zero impact on cooperation rates",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Groups can amplify bias, loafing, and blind obedience—yet thoughtful structure, shared identity, and open dissent unlock extraordinary collective wisdom and courage", "isCorrect": true },
+        { "id": "b", "text": "Humans always make better decisions completely alone", "isCorrect": false },
+        { "id": "c", "text": "Crowds are always mindless and violent", "isCorrect": false },
+        { "id": "d", "text": "Social influence disappears in adulthood", "isCorrect": false }
       ],
-      "explanation": "Direct communication dismantles paranoia and establishes verifiable cooperative norms.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q22",
-      "type": "multiple_choice",
-      "question": "What is the overarching conclusion of the course regarding human group behavior?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Human behavior in groups is profoundly shaped by situational structures, social norms, and psychological architecture, which can be deliberately engineered for either devastating catastrophe or heroic collective flourishing",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Human beings are purely solitary animals who should never live in groups",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Groups always eliminate all individual cognitive thought permanently",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Personality traits completely override all environmental forces in 100% of social settings",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Group behavior demonstrates the tremendous power of situational architecture to shape human morality, decision-making, and collaboration.",
+      "explanation": "Understanding group psychology lets us design teams, institutions, and communities that bring out the best in human collaboration.",
       "xpReward": 10,
       "difficulty": 1
     }

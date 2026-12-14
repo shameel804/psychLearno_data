@@ -1,140 +1,70 @@
 {
   "id": "l2",
   "chapterId": "ch_8",
-  "title": "Autism Spectrum Disorder & Intellectual Disabilities",
-  "description": "Analyze social communication and sensory-repetitive criteria in ASD, neurodiversity frameworks, and adaptive functioning in ID.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Autism & Development",
+  "title": "Dissociative Disorders: DID, Amnesia & Depersonalization",
+  "description": "Examine trauma-related dissociation, diagnostic controversies, and differential diagnosis.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Dissociation & Consciousness",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Autism Spectrum Disorder (ASD): The Two Dyads 🧩",
-      "content": "# The Spectrum of Connectivity\n\nIn DSM-5, previously fractured labels (Autistic Disorder, Asperger's Syndrome, Childhood Disintegrative Disorder, PDD-NOS) were unified into a single continuum: **Autism Spectrum Disorder (ASD)**.\n\n### The Two Mandatory Diagnostic Domains:\n\n### Domain A: Persistent Deficits in Social Communication & Interaction (All 3 Required):\n1. **Deficits in Social-Emotional Reciprocity**: Abnormal social approach, failure of normal back-and-forth conversation, reduced sharing of interests, emotions, or affect.\n2. **Deficits in Nonverbal Communicative Behaviors**: Poorly integrated verbal/nonverbal communication, abnormalities in eye contact and body language, deficits in understanding gestures, lack of facial expressions.\n3. **Deficits in Developing, Maintaining & Understanding Relationships**: Difficulties adjusting behavior to various social contexts, difficulties in sharing imaginative play or making friends, absence of interest in peers.\n\n### Domain B: Restricted, Repetitive Patterns of Behavior, Interests, or Activities (At least 2 of 4 Required):\n1. Stereotyped or repetitive motor movements, use of objects, or speech (hand flapping, lining up toys, echolalia).\n2. Insistence on sameness, inflexible adherence to routines, ritualized patterns of verbal/nonverbal behavior (extreme distress at small changes, rigid thinking).\n3. Highly restricted, fixated interests that are abnormal in intensity or focus (deep preoccupation with train timetables or vacuum cleaner models).\n4. **Hyper- or Hypo-Reactivity to Sensory Input** or unusual interest in sensory aspects of environment (apparent indifference to pain/temperature, adverse response to specific sounds/textures, excessive smelling/touching of objects)."
+      "title": "What Is Dissociation?",
+      "content": "Dissociation is a disruption and/or discontinuity in the normal integration of consciousness, memory, identity, emotion, perception, body representation, motor control, and behavior. Mild everyday dissociation — such as highway hypnosis or getting absorbed in a film — is normal. Pathological dissociation, however, causes severe distress or functional impairment and is strongly associated with overwhelming psychological trauma."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Three Major Dissociative Disorders",
+      "content": "• Dissociative Identity Disorder (DID): Disruption of identity characterized by two or more distinct personality states (or experience of possession in some cultures), accompanied by recurrent gaps in recall of everyday events, personal information, or traumatic events (beyond ordinary forgetting).\n• Dissociative Amnesia: Inability to recall important autobiographical information, usually of a traumatic or stressful nature, that is inconsistent with ordinary forgetting. May include a 'dissociative fugue' specifier (purposeful travel or bewildered wandering associated with amnesia for identity).\n• Depersonalization/Derealization Disorder: Persistent or recurrent episodes of depersonalization (feeling detached from one's own mind, body, or actions, as if an outside observer) and/or derealization (experiencing the external world as dreamlike, foggy, or unreal) while reality testing remains intact."
+    },
+    {
+      "id": "s3",
+      "type": "warning",
+      "title": "Reality Testing in Depersonalization vs. Psychosis",
+      "content": "A critical differential point: during depersonalization or derealization, reality testing remains INTACT — the person says 'I feel AS IF I am in a dream or watching myself from outside,' knowing it is a perceptual feeling rather than literal truth. If a person holds a fixed, unshakeable belief that their body has literally disappeared or is controlled by an external force, consider a psychotic disorder."
+    },
+    {
+      "id": "s4",
+      "type": "text",
+      "title": "Etiological Models of DID: Trauma vs. Sociocognitive",
+      "content": "Two major theoretical perspectives debate DID's origins:\n• Posttraumatic Model: Severe, chronic childhood abuse or trauma overwhelms a child's coping capacity, prompting defensive compartmentalization of traumatic memories and affects into distinct self-states.\n• Sociocognitive (Iatrogenic) Model: Suggests that high hypnotizability, media portrayals, and suggestive therapeutic techniques (e.g., leading questions, naming alters) can inadvertently shape and reinforce fragmented identity enactments.\n\nCurrent clinical consensus emphasizes careful, non-suggestive assessment and phase-oriented trauma therapy (stabilization and emotion regulation first, followed by trauma processing and integration)."
+    },
+    {
+      "id": "s5",
       "type": "quiz",
-      "title": "Quick Check: ASD Domain Requirements 🎯",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your knowledge of dissociative disorders.",
       "quizData": {
         "id": "q_ch8_l2_1",
         "type": "multiple_choice",
-        "question": "Which symptom domain was newly added to Criterion B of Autism Spectrum Disorder in DSM-5, reflecting critical sensory processing differences?",
+        "question": "Which statement accurately describes reality testing during an episode of Depersonalization/Derealization Disorder?",
         "options": [
           {
-            "id": "opt1",
-            "text": "Hyper- or hypo-reactivity to sensory input or unusual interest in sensory environmental features",
+            "id": "a",
+            "text": "Reality testing remains intact; the person recognizes the detachment as a feeling rather than literal reality",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "Auditory verbal hallucinations of historical figures",
+            "id": "b",
+            "text": "Reality testing is completely lost, with fixed bizarre delusions",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "Compulsive handwashing in scalding water",
+            "id": "c",
+            "text": "The person always forgets their name and travels to a new city",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "Manic spending sprees",
+            "id": "d",
+            "text": "It is always caused by neurodegenerative plaques",
             "isCorrect": false
           }
         ],
-        "explanation": "DSM-5 formally incorporated sensory hyper/hypo-reactivity into Criterion B, recognizing sensory processing challenges as central to autism.",
+        "explanation": "Intact reality testing is a core DSM-5 criterion separating Depersonalization/Derealization Disorder from psychotic disorders.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l2_3",
-      "type": "text",
-      "title": "The Neurodiversity Paradigm & Camouflaging 🌈",
-      "content": "## From Pathology to Neurodivergence\n\nContemporary clinical psychology has been transformed by the **Neurodiversity Paradigm**, championed by autistic self-advocates and neuroscientists:\n\n* **Core Tenet**: Atypical neurological development (autism, ADHD) represents natural human cognitive variation, not an inherent disease entity to be eradicated.\n* **The Double Empathy Problem (Damian Milton)**: Communication breakdowns between autistic and non-autistic individuals are bidirectional; non-autistic individuals struggle to read autistic communication just as autistic individuals struggle with neurotypical norms.\n\n### Camouflaging (Masking) in Autistic Females:\n* Autistic girls and women are historically underdiagnosed or diagnosed late in adulthood.\n* **Masking**: Consciously copying neurotypical facial expressions, suppressing stimming behaviors, rehearsing small talk, and forcing eye contact.\n* *Clinical Toll*: Chronic masking produces extreme executive exhaustion, severe burnout, secondary depression, and late-onset identity crises."
-    },
-    {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Autistic Masking & Camouflaging 🎭",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l2_2",
-        "type": "multiple_choice",
-        "question": "What is 'camouflaging' (masking) in high-masking autistic individuals, and what is its primary psychological consequence?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Consciously suppressing autistic traits and imitating neurotypical social norms, leading to severe burnout and exhaustion",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Wearing military hunting camouflage clothing to school",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Painting hospital walls in pastel colors",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Permanently curing all neurological divergence",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Masking involves exhausting cognitive effort to suppress stims and copy social behaviors, frequently causing autistic burnout and delayed diagnosis.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
-      "type": "text",
-      "title": "Intellectual Disability (Intellectual Developmental Disorder) 🧠",
-      "content": "# Measuring Adaptive Independence\n\n**Intellectual Disability** begins during the developmental period and includes both intellectual and adaptive functioning deficits:\n\n### The Three Diagnostic Criteria:\n1. **Deficits in Intellectual Functions**: Reasoning, problem-solving, planning, abstract thinking, judgment, academic learning, confirmed by clinical assessment and individualized standardized intelligence testing (typically IQ score $\\le 70 \\pm 5$).\n2. **Deficits in Adaptive Functioning**: Failure to meet developmental and sociocultural standards for personal independence and social responsibility. Without ongoing support, adaptive deficits limit functioning in one or more activities of daily life across multiple environments.\n3. **Onset during the developmental period** (before age 18).\n\n### The Three Adaptive Domains:\n\n| Adaptive Domain | Core Capacities Evaluated | Severity Metric (Mild to Profound) |\n| :--- | :--- | :--- |\n| **Conceptual** | Language, reading, writing, math, reasoning, memory, money concepts | Determines academic and vocational assistance needs |\n| **Social** | Empathy, interpersonal communication, friendships, social judgment, gullibility | Dictates social support and safety guardianship needs |\n| **Practical** | Personal care, eating, dressing, hygiene, job responsibilities, transportation, safety | Dictates degree of daily living caregiving required |\n\n*Crucial DSM-5 Rule*: **Severity (Mild, Moderate, Severe, Profound) is determined by ADAPTIVE FUNCTIONING, NOT IQ SCORE!** Adaptive functioning dictates the level of support an individual requires."
-    },
-    {
-      "id": "s_l2_6",
-      "type": "quiz",
-      "title": "Quick Check: Adaptive Functioning in ID ⚖️",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l2_3",
-        "type": "multiple_choice",
-        "question": "Under DSM-5-TR, how is the severity level (Mild, Moderate, Severe, Profound) of Intellectual Disability determined?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "By the level of adaptive functioning across Conceptual, Social, and Practical domains, rather than by IQ score alone",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Strictly by the mathematical decimal places of the WAIS-IV IQ score",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "By the circumference of the patient's head",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "By whether the patient can run a 5K race",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "DSM-5 emphasizes that adaptive functioning dictates real-world supports required, making it the primary determinant of severity rather than rigid IQ numbers.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_7",
-      "type": "warning",
-      "title": "Scientific Warning: The Disproven Vaccine-Autism Myth ⚠️",
-      "content": "## Debunking Dangerous Pseudoscience\n\n* In 1998, Andrew Wakefield published a fraudulent paper in *The Lancet* claiming the MMR vaccine caused autism. Extensive investigations revealed fabricated data and financial conflicts of interest; the paper was fully retracted and Wakefield was stripped of his medical license.\n* Dozens of rigorous global epidemiological studies involving millions of children have conclusively proven: **Vaccines do NOT cause autism!** Autism is rooted in polygenic prenatal brain architecture."
     }
   ]
 }

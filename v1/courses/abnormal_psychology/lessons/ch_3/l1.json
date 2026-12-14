@@ -1,140 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_3",
-  "title": "PTSD & Acute Stress Disorder: Neurobiology & Treatment",
-  "description": "Analyze PTSD criterion clusters, HPA axis and hippocampal neurocircuitry, prolonged exposure, and cognitive processing therapy.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Trauma Foundations",
+  "title": "Phobias, Social Anxiety & Panic Disorder",
+  "description": "Examine Mowrer's two-factor conditioning, David Clark's panic misappraisal, and safety behaviors.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Fear & Panic",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Trauma Spectrum: PTSD vs. ASD 💥",
-      "content": "# The Imprint of Horror\n\nUnder DSM-5-TR, trauma is not defined as ordinary grief, financial distress, or divorce. **Criterion A** requires exposure to actual or threatened death, serious injury, or sexual violence (directly experienced, witnessed in person, learned of occurring to a close relative/friend, or repeated extreme exposure to aversive details in professional duties).\n\n### The Four Core Symptom Clusters of PTSD:\n1. **Intrusion Symptoms**: Involuntary, recurrent distressing memories, traumatic nightmares, or dissociative flashbacks where the individual feels the trauma is recurring.\n2. **Avoidance**: Persistent avoidance of internal memories/thoughts or external reminders (people, places, conversations) associated with the trauma.\n3. **Negative Alterations in Cognitions & Mood**: Persistent negative emotional state (horror, anger, guilt), distorted blame of oneself or others, feelings of detachment, and inability to experience positive emotions.\n4. **Alterations in Arousal & Reactivity**: Irritable outbursts, reckless behavior, hypervigilance, exaggerated startle response, and sleep disturbances.\n\n| Feature | Acute Stress Disorder (ASD) | Post-Traumatic Stress Disorder (PTSD) |\n| :--- | :--- | :--- |\n| **Onset** | Immediately following traumatic event | May begin immediately or with delayed expression (>6 months) |\n| **Duration** | 3 days to exactly 1 month | Persists for **greater than 1 month** (can endure for decades) |\n| **Symptom Emphasis** | High proportion of acute dissociative reactions (daze, derealization) | Broad consolidation of avoidance, intrusive re-experiencing, and arousal |\n| **Trajectory** | Approximately 50% transition to full chronic PTSD if untreated | Chronic, relapsing course without evidence-based trauma intervention |"
+      "title": "Fear vs. Anxiety & Specific Phobias",
+      "content": "Fear is an immediate alarm to present danger; anxiety is future-oriented apprehension about potential threat. In Specific Phobia, intense, disproportionate fear of a bounded object or situation (heights, needles, flying, spiders) drives persistent avoidance. O. Hobart Mowrer's Two-Factor Theory explains why: (1) classical conditioning links a cue to fear, and (2) negative reinforcement locks in avoidance because escaping drops anxiety immediately!"
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: ASD vs. PTSD Duration ⏱️",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l1_1",
-        "type": "multiple_choice",
-        "question": "A combat veteran experiences severe nightmares, hypervigilance, and flashbacks 2 weeks after returning from an active combat deployment. Which diagnosis is clinically appropriate at this 2-week mark?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Acute Stress Disorder (ASD), because the duration is between 3 days and 1 month",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Chronic Post-Traumatic Stress Disorder (PTSD)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Schizoaffective Disorder, combat type",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Malingering syndrome",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Symptoms occurring within the first month (between 3 days and 30 days) are diagnosed as Acute Stress Disorder. If symptoms persist beyond 1 month, the diagnosis changes to PTSD.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Neurocircuitry: The Triad of Trauma 🧠",
-      "content": "## The Living Neurobiology of Trauma\n\nTrauma physically alters the structural connectivity and functional firing of three key brain regions:\n\n### 1. The Amygdala (Hyperactive Alarm)\n* The amygdala functions as the brain's smoke detector. In PTSD, it remains permanently hyper-reactive, misinterpreting benign stimuli (e.g., a car backfire) as life-threatening emergencies.\n\n### 2. The Ventromedial Prefrontal Cortex (vmPFC / Hypoactive Brake)\n* Normally, the vmPFC applies top-down cognitive inhibition to extinguish amygdala alarms once threat has passed. In PTSD, vmPFC gray matter volume and functional connectivity are markedly diminished—the brake fails.\n\n### 3. The Hippocampus (Dysfunctional Time-Keeper)\n* The hippocampus consolidates narrative memory and assigns spatial-temporal tags (stamping memories as *'This happened in the past at location X'*).\n* Under severe cortisol wash and neurotoxicity during trauma, the hippocampus fails to encode memories into unified chronological narratives.\n* **The Flashback Mechanism**: Unintegrated sensory fragments (smell of diesel, sound of screeching tires) erupt into consciousness without a time-stamp. The brain concludes the trauma is happening **right now**!"
+      "title": "Social Anxiety Disorder",
+      "content": "Far beyond ordinary shyness, Social Anxiety Disorder (SAD) involves intense fear of humiliation, scrutiny, or rejection in social/performance situations—maintained by hyper-self-focused attention ('I look awkward, everyone sees me sweating') and subtle safety behaviors like avoiding eye contact or rehearsing every sentence silently."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Neurobiology of Flashbacks ⚡",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l1_2",
-        "type": "multiple_choice",
-        "question": "Why do traumatic flashbacks feel like they are occurring in the present moment rather than being remembered as past events?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Hippocampal disruption prevents the memory from receiving a chronological time-stamp, leaving it as raw sensory fragments",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The amygdala has been completely surgically removed",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The patient's visual retina stores traumatic memories instead of the cortex",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The prefrontal cortex becomes 500 percent larger than normal",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Hippocampal dysfunction prevents proper consolidation and contextualization of the traumatic memory, causing sensory triggers to reactivate the memory as a present-moment reality.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
-      "type": "text",
-      "title": "Evidence-Based Trauma Psychotherapies 🛡️",
-      "content": "## Reclaiming Safety & Meaning\n\nClinical trials demonstrate that psychotherapies directly addressing the traumatic memory produce far superior outcomes compared to supportive counseling or medication alone:\n\n### 1. Prolonged Exposure (PE - Edna Foa)\n* Involves repeated, detailed imaginal exposure (narrating the traumatic event in the present tense with eyes closed) combined with in vivo exposure to avoided, harmless trauma-related situations.\n* Breaks the association between trauma cues and conditioned panic via inhibitory learning.\n\n### 2. Cognitive Processing Therapy (CPT - Patricia Resick)\n* Focuses on identifying and dismantling **'Stuck Points'**—distorted beliefs regarding safety, trust, power, esteem, and intimacy.\n* Unravels assimilated beliefs (*'The assault happened because I wore a red shirt'*) and over-accommodated beliefs (*'No human being on earth can ever be trusted'*).\n\n### 3. Eye Movement Desensitization and Reprocessing (EMDR - Francine Shapiro)\n* The patient holds a vivid trauma image, negative cognition, and somatic sensation in mind while engaging in bilateral sensory stimulation (saccadic eye movements, alternating auditory tones, or tactile hand taps).\n* Working memory taxation dampens the emotional intensity of the traumatic memory, facilitating adaptive cognitive reconsolidation."
-    },
-    {
-      "id": "s_l1_6",
-      "type": "quiz",
-      "title": "Quick Check: Cognitive Processing Therapy 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l1_3",
-        "type": "multiple_choice",
-        "question": "In Cognitive Processing Therapy (CPT), what is a 'stuck point'?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "A rigid, distorted belief about the cause or consequences of trauma that halts emotional recovery",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A physical acupuncture needle inserted into the temporal bone",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A total inability of the patient to pronounce English vowels",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "A legal contract preventing the patient from speaking to attorneys",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Stuck points are cognitive distortions (such as self-blame or extreme overgeneralization) that trap the individual in trauma-related guilt and dread.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_7",
+      "id": "s3",
       "type": "tip",
-      "title": "Clinical Tip: The Risk of Critical Incident Debriefing ⚠️",
-      "content": "## When Good Intentions Cause Harm\n\n* **Critical Incident Stress Debriefing (CISD)**: A popular protocol where all individuals exposed to a disaster are forced into a group within 24-72 hours to recount their feelings and trauma.\n* **Empirical Finding**: Randomized controlled trials reveal that forced immediate debriefing actually **increases the incidence of PTSD**! It interrupts natural psychological coping and traumatizes individuals who were merely shaken. Psychological First Aid (providing warmth, safety, food, and social connection without forced trauma rehearsal) is the evidence-based standard."
+      "title": "Panic Disorder & Clark's Cognitive Spiral",
+      "content": "Panic attacks are abrupt surges of intense fear peaking within minutes (racing heart, shortness of breath, dizziness, derealization). Panic Disorder develops when unexpected attacks trigger persistent worry about MORE attacks—often leading to Agoraphobia (avoiding places where escape feels hard). David Clark showed panic is fueled by catastrophic misinterpretation of normal bodily cues ('My heart skipped a beat → I'm having a heart attack!')."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Panic Misappraisal",
+      "content": "Identify the cognitive mechanism driving Panic Disorder.",
+      "quizData": {
+        "id": "q_ab_ch3_l1_1",
+        "type": "multiple_choice",
+        "question": "According to David Clark's cognitive model of Panic Disorder, what turns a benign flutter of dizziness or rapid heartbeat into a full-blown panic attack?",
+        "options": [
+          { "id": "a", "text": "Catastrophic misinterpretation of normal bodily sensations as signaling imminent death, suffocation, or losing one's mind", "isCorrect": true },
+          { "id": "b", "text": "Compulsive handwashing rituals", "isCorrect": false },
+          { "id": "c", "text": "Lack of any sympathetic nervous system activity", "isCorrect": false },
+          { "id": "d", "text": "Obsessive worry about taxes only", "isCorrect": false }
+        ],
+        "explanation": "Catastrophic appraisal spikes adrenaline, intensifying the very bodily sensations the person fears!",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Interoceptive Exposure",
+      "content": "Spinning in a chair, jogging in place, or breathing through a thin coffee stirrer safely recreates dizziness and breathlessness in therapy—teaching the brain those sensations are uncomfortable yet harmless!"
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Safety Behaviors Keep Fear Alive",
+      "content": "Carrying 'just-in-case' benzodiazepines, sitting strictly by exits, or gripping a friend's arm prevents the brain from learning 'I survived entirely on my own.'"
     }
   ]
 }

@@ -1,220 +1,78 @@
 {
   "id": "sq_abnormal_psychology_3",
-  "title": "The Master Clinician Speed Gauntlet: From Personality to Forensics",
+  "title": "Psychosis, Personality & Treatment Blitz",
   "triggerChapterIndex": 6,
   "metadata": {
     "type": "speed"
   },
   "questions": [
     {
-      "id": "sq3_q1",
+      "id": "sq_ab_3_q1",
       "type": "multiple_choice",
-      "question": "Speed 1: What clinical feature sharply separates Borderline Personality Disorder from Bipolar Disorder?",
+      "question": "Which symptom cluster in schizophrenia includes flat affect, avolition (lack of motivation), and alogia (poverty of speech)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "BPD mood shifts occur rapidly within hours in response to interpersonal triggers; Bipolar episodes last weeks to months independently",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "BPD patients never experience any emotional distress",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Bipolar disorder only occurs in childhood",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "BPD is caused by an organic brain aneurysm",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Negative symptoms (diminished normal emotional/motivational functions)", "isCorrect": true },
+        { "id": "b", "text": "Positive symptoms (hallucinations and delusions)", "isCorrect": false },
+        { "id": "c", "text": "Hypomanic symptoms", "isCorrect": false },
+        { "id": "d", "text": "Compulsive rituals", "isCorrect": false }
       ],
-      "explanation": "BPD features ultra-rapid emotional reactivity to relational triggers; bipolar episodes represent sustained neurochemical phases.",
-      "xpReward": 20,
+      "explanation": "Negative symptoms reflect an absence or reduction of typical emotional and goal-directed capacities.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq3_q2",
+      "id": "sq_ab_3_q2",
       "type": "multiple_choice",
-      "question": "Speed 2: In a forensic evaluation under the Dusky standard, what does Competence to Stand Trial evaluate?",
+      "question": "In Marsha Linehan's Biosocial Theory of Borderline Personality Disorder (BPD), what two factors interact to produce severe emotion dysregulation?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The defendant's present mental capacity to rationally understand courtroom proceedings and consult with their attorney",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The defendant's mental state at the time of the crime 3 years ago",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Whether the defendant has an IQ score above 120",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Whether the defendant feels guilty for the offense",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Biological emotional vulnerability (high sensitivity + slow return to baseline) paired with a chronically invalidating environment", "isCorrect": true },
+        { "id": "b", "text": "Too much unconditional positive regard", "isCorrect": false },
+        { "id": "c", "text": "Low sensitivity to emotion", "isCorrect": false },
+        { "id": "d", "text": "Complete absence of attachment feelings", "isCorrect": false }
       ],
-      "explanation": "Trial competence focuses on present courtroom capacity to assist counsel, distinct from sanity at the time of the offense.",
-      "xpReward": 20,
+      "explanation": "Linehan's Dialectical Behavior Therapy (DBT) combines validation with practical emotion-regulation skills.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_ab_3_q3",
+      "type": "multiple_choice",
+      "question": "Which eating disorder involves recurrent episodes of binge eating accompanied by inappropriate compensatory behaviors (vomiting, laxatives, extreme exercise) typically at normal or slightly above-normal weight?",
+      "options": [
+        { "id": "a", "text": "Bulimia Nervosa", "isCorrect": true },
+        { "id": "b", "text": "Anorexia Nervosa (restricting type)", "isCorrect": false },
+        { "id": "c", "text": "Binge-Eating Disorder (no regular compensatory purging)", "isCorrect": false },
+        { "id": "d", "text": "Illness Anxiety Disorder", "isCorrect": false }
+      ],
+      "explanation": "Binge-purge cycles without dangerously low body weight distinguish Bulimia from Anorexia.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq3_q3",
-      "type": "multiple_choice",
-      "question": "Speed 3: A patient exhibits complete paralysis of the left leg with zero physical nerve damage, but demonstrates a positive Hoover's sign. What is the diagnosis?",
+      "id": "sq_ab_3_q4",
+      "type": "true_false",
+      "question": "Families high in 'Expressed Emotion' (hostility, criticism, emotional over-involvement) inadvertently increase relapse risk in loved ones recovering from schizophrenia—and family psychoeducation lowers relapse substantially.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Functional Neurological Disorder (Conversion Disorder)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Malingering",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Factitious Disorder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Multiple Sclerosis",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "A positive Hoover's sign confirms clinical incompatibility with organic lesions, defining Functional Neurological Disorder.",
-      "xpReward": 20,
-      "difficulty": 1
+      "explanation": "True. Calm, supportive family communication halves relapse rates alongside medication.",
+      "xpReward": 15,
+      "difficulty": 2
     },
     {
-      "id": "sq3_q4",
+      "id": "sq_ab_3_q5",
       "type": "multiple_choice",
-      "question": "Speed 4: A 16-year-old patient with a BMI of 14.5 refuses to eat, exhibits severe bradycardia, and has lanugo hair. What is the first-line outpatient psychotherapy?",
+      "question": "What does 'Coordinated Specialty Care' (CSC) provide for young people experiencing a first episode of psychosis?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Family-Based Treatment (FBT / Maudsley Method)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hypnotic age regression",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Individual psychoanalytic dream analysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Aversive shock conditioning",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "A team-based blend of low-dose medication, CBT/resilience coaching, family education, and supported school/work placement", "isCorrect": true },
+        { "id": "b", "text": "Permanent institutional confinement", "isCorrect": false },
+        { "id": "c", "text": "Ignoring family and employment completely", "isCorrect": false },
+        { "id": "d", "text": "Psychoanalysis alone", "isCorrect": false }
       ],
-      "explanation": "Family-Based Treatment empowers parents to take charge of re-feeding as the first-line adolescent anorexia intervention.",
-      "xpReward": 20,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q5",
-      "type": "multiple_choice",
-      "question": "Speed 5: What is the primary instruction of Stimulus Control Therapy in CBT-I when a patient has been tossing and turning in bed for 25 minutes?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Get out of bed, move to another room in dim light, and return only when drowsy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Turn on all bedroom lights and do vigorous calisthenics",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Drink two cups of caffeinated tea in bed",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Force yourself to stay in bed until morning",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Stimulus control breaks the conditioned association between bed and frustration by requiring leaving bed when awake.",
-      "xpReward": 20,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q6",
-      "type": "multiple_choice",
-      "question": "Speed 6: Under the California Tarasoff ruling, when must a mental health professional breach confidentiality to fulfill the Duty to Protect?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "When a patient communicates a credible, serious threat of physical violence against an identifiable third party",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "When a patient reveals they have not paid state income taxes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "When a patient decides to switch to a different therapist",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "When a patient skips two scheduled appointments",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Tarasoff mandates breaching confidentiality to warn and protect identifiable targets of serious violent threats.",
-      "xpReward": 20,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q7",
-      "type": "multiple_choice",
-      "question": "Speed 7: Under DSM-5-TR, how is the severity level of Intellectual Disability determined?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "By the level of adaptive functioning across Conceptual, Social, and Practical domains, rather than by IQ score alone",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Strictly by the mathematical decimals of the WAIS-IV IQ score",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "By the circumference of the patient's head",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By whether the patient can run a 5K race",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "DSM-5 emphasizes that adaptive functioning dictates real-world supports required, making it the primary determinant of severity.",
-      "xpReward": 20,
-      "difficulty": 1
+      "explanation": "Early multidisciplinary CSC significantly improves functional recovery and quality of life.",
+      "xpReward": 15,
+      "difficulty": 2
     }
   ]
 }

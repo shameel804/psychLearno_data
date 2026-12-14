@@ -1,99 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_8",
-  "title": "Advance Care Planning & Medical Autonomy",
-  "description": "Analyze living wills, healthcare proxies, POLST orders, surrogate substituted judgment, and psychological barriers to advance planning.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Ethics & Autonomy",
+  "title": "Palliative Care, Hospice & Dignity Therapy",
+  "description": "Contrast palliative and hospice care, understand Cicely Saunders's total pain, and apply Dignity Therapy.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "End-of-Life Care",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Architecture of Advance Directives 📝",
-      "content": "# Preserving Your Voice When You Cannot Speak\n\n**Advance Care Planning (ACP)** ensures that an individual's personal values, treatment preferences, and healthcare wishes are honored even if they become incapacitated by trauma or dementia.\n\n### Core Legal & Clinical Documents:\n\n1. **Living Will**: Specifies which life-sustaining medical treatments an individual desires or refuses (e.g., mechanical ventilation, cardiopulmonary resuscitation [CPR], artificial tube nutrition, kidney dialysis) if they reach a terminal condition or persistent vegetative state.\n2. **Durable Power of Attorney for Healthcare (Healthcare Proxy)**: Designates a trusted surrogate decision-maker legally authorized to make medical choices if the patient loses decisional capacity.\n3. **POLST (Physician Orders for Life-Sustaining Treatment)**: Translates patient preferences into actionable, legally binding medical orders signed by a physician, instantly recognized by paramedics and emergency rooms.\n4. **DNR (Do Not Resuscitate) Order**: Specifically instructs medical personnel not to attempt CPR if heartbeat or breathing stops."
+      "title": "Palliative Care vs. Hospice Care",
+      "content": "Many families confuse these two supportive services:\n- Palliative care: specialized symptom, pain, and emotional support at ANY stage of serious illness, and it can be given ALONGSIDE curative treatments.\n- Hospice care: a specialized philosophy of comfort-focused care when curative treatment is stopped or life expectancy is roughly 6 months or less, supporting both the patient and family (including bereavement follow-up)."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Healthcare Proxy vs. Living Will 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "What is the primary operational difference between a Living Will and a Durable Power of Attorney for Healthcare (Healthcare Proxy)?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "A living will lists specific medical interventions desired or refused, while a healthcare proxy designates an authorized surrogate decision-maker to interpret care decisions",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A living will only applies to financial estate taxes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A healthcare proxy can only be appointed by a criminal court judge",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They are completely identical documents with no legal distinction",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "A living will documents explicit treatment wishes; a proxy designates a human agent empowered to make decisions under unanticipated medical circumstances.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Surrogate Standards: Substituted Judgment vs. Best Interests ⚖️",
-      "content": "# How Surrogates Must Decide\n\nWhen a healthcare proxy must make life-or-death choices for an incapacitated older adult, medical ethics mandates two hierarchical decision-making standards:\n\n### 1. The Substituted Judgment Standard (Primary)\n* **Rule**: The surrogate must decide **what the patient would have chosen for themselves** if they were momentarily conscious and competent.\n* **Evidence**: Based on the patient's explicit living wills, prior oral statements, personal religious values, and philosophical outlook.\n* The surrogate's personal opinions must step aside; they serve purely as the patient's surrogate voice!\n\n### 2. The Best Interests Standard (Secondary)\n* **Rule**: Used ONLY when the patient's prior wishes are unknown or cannot be determined.\n* **Evaluation**: The surrogate and medical team decide what a reasonable person would choose, weighing the objective clinical benefits versus burdens of continuing treatment."
+      "title": "Cicely Saunders & 'Total Pain'",
+      "content": "Dame Cicely Saunders, founder of the modern hospice movement, coined the concept of 'total pain'—recognizing that suffering at the end of life has four intertwined dimensions: physical pain, psychological distress (fear, grief), social pain (isolation, family worry), and spiritual/existential pain (loss of meaning). Effective care treats all four."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: The Substituted Judgment Standard 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "Under the ethical principle of 'Substituted Judgment', how must a healthcare proxy make a critical medical decision for an incapacitated patient?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "By deciding what the patient themselves would have chosen based on their known values, statements, and prior beliefs",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "By choosing what makes the hospital administration happiest",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "By flipping a coin in the hallway",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "By choosing whatever minimizes the surrogate's own emotional distress, ignoring the patient's wishes",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Substituted judgment requires the surrogate to channel the patient's personal voice, deciding according to the patient's known values.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Clinical Planning Tip: The Conversation Project 🚀",
-      "content": "## Words Matter More Than Forms\n\nHaving a signed legal form buried in a safe deposit box is useless during a 2:00 AM emergency room crisis:\n* The true value of advance care planning is the **ongoing family conversation**.\n* When older adults clearly tell their children: *'If I am in an irreversible vegetative state, I do not want machines keeping my heart beating'*, it relieves family members of overwhelming moral guilt and trauma when making end-of-life decisions!"
+      "title": "Chochinov's Dignity Therapy",
+      "content": "Psychiatrist Harvey Chochinov developed Dignity Therapy for patients facing life-limiting illness: a brief, structured life-reflection interview where patients share proudest moments, lessons, and wishes for loved ones, transcribed into a lasting 'generativity document.' Randomized trials show it strengthens sense of purpose, dignity, and family comfort."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Palliative vs. Hospice",
+      "content": "Distinguish palliative care from hospice eligibility.",
+      "quizData": {
+        "id": "q_ap_ch8_l3_1",
+        "type": "multiple_choice",
+        "question": "How does palliative care differ from hospice care?",
+        "options": [
+          { "id": "a", "text": "Palliative care can begin at any stage of serious illness alongside curative treatment, whereas hospice focuses on comfort when curative treatment is foregone near end of life", "isCorrect": true },
+          { "id": "b", "text": "Palliative care forbids all pain medication", "isCorrect": false },
+          { "id": "c", "text": "Hospice is only for healthy 30-year-olds", "isCorrect": false },
+          { "id": "d", "text": "They are strictly identical terms with no difference", "isCorrect": false }
+        ],
+        "explanation": "Early palliative care alongside active treatment actually improves quality of life—and in some trials (such as Temel et al. in lung cancer), even extended survival!",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Four Dying Trajectories",
+      "content": "Clinicians note distinct end-of-life courses: sudden unexpected death, steady terminal decline (e.g., advanced cancer), fluctuating organ failure with crises and partial recoveries (heart failure/COPD), and prolonged dwindling frailty/dementia—each needing tailored communication and support."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Late Hospice Referrals Limit Benefit",
+      "content": "Many families enroll in hospice only in the final days of life out of fear it means 'giving up,' missing months of home nursing, respite, pain relief, and emotional support."
     }
   ]
 }

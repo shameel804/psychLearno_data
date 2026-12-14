@@ -1,218 +1,76 @@
 {
   "id": "sq_biopsychology_3",
-  "title": "Speed Run: The Cognitive Neuroscientist's High-Velocity Gauntlet",
+  "title": "Neuroimaging & Circadian Blitz",
   "triggerChapterIndex": 6,
   "metadata": {
     "type": "speed"
   },
   "questions": [
     {
-      "id": "sq3_q1",
+      "id": "sq_biopsychology_3_q1",
       "type": "multiple_choice",
-      "question": "Rapid Fire 1: Which ion's rapid entry triggers the depolarizing upstroke of an action potential?",
+      "question": "Which brain structure acts as the master circadian pacemaker entrained by light signals from the retina?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Sodium (Na+)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Potassium (K+)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Chloride (Cl-)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Magnesium (Mg2+)",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Suprachiasmatic nucleus (SCN) of the hypothalamus", "isCorrect": true },
+        { "id": "opt2", "text": "Medulla oblongata", "isCorrect": false },
+        { "id": "opt3", "text": "Angular gyrus", "isCorrect": false },
+        { "id": "opt4", "text": "Basal ganglia", "isCorrect": false }
       ],
-      "explanation": "Sodium influx depolarizes the membrane toward +30 mV.",
+      "explanation": "The SCN receives light input via the retinohypothalamic tract to synchronize ~24-hour rhythms.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_biopsychology_3_q2",
+      "type": "multiple_choice",
+      "question": "Which imaging method measures changes in blood oxygenation (BOLD signal) with strong spatial detail and no radiation?",
+      "options": [
+        { "id": "opt1", "text": "fMRI (functional magnetic resonance imaging)", "isCorrect": true },
+        { "id": "opt2", "text": "CT scan", "isCorrect": false },
+        { "id": "opt3", "text": "PET scan", "isCorrect": false },
+        { "id": "opt4", "text": "Single-cell ablation", "isCorrect": false }
+      ],
+      "explanation": "fMRI tracks blood-oxygen-level-dependent responses safely without radioactive tracers.",
       "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq3_q2",
+      "id": "sq_biopsychology_3_q3",
       "type": "multiple_choice",
-      "question": "Rapid Fire 2: Which master pacemaker in the anterior hypothalamus regulates the 24-hour circadian cycle?",
+      "question": "During which sleep stage do vivid narrative dreams, rapid eye movements, and muscle atonia (temporary paralysis) co-occur?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Suprachiasmatic Nucleus (SCN)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Substantia Nigra",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Nucleus Accumbens",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Mammillary Body",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "REM sleep", "isCorrect": true },
+        { "id": "opt2", "text": "NREM Stage 1", "isCorrect": false },
+        { "id": "opt3", "text": "NREM Stage 3 slow-wave sleep", "isCorrect": false },
+        { "id": "opt4", "text": "Relaxed alpha wakefulness", "isCorrect": false }
       ],
-      "explanation": "The SCN entrains internal circadian timing to ambient light.",
+      "explanation": "REM ('paradoxical') sleep pairs cortical activation and dreaming with brainstem-mediated muscle atonia.",
       "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq3_q3",
+      "id": "sq_biopsychology_3_q4",
       "type": "multiple_choice",
-      "question": "Rapid Fire 3: In polysomnography, what EEG wave is the defining hallmark of deep Stage N3 slow-wave sleep?",
+      "question": "Which noninvasive tool temporarily stimulates or inhibits targeted cortical regions using magnetic pulses to test causal roles?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Delta wave (0.5 to 4 Hz)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Beta wave (13 to 30 Hz)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Alpha wave (8 to 12 Hz)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sleep spindle burst only",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "TMS (transcranial magnetic stimulation)", "isCorrect": true },
+        { "id": "opt2", "text": "Structural MRI", "isCorrect": false },
+        { "id": "opt3", "text": "EEG", "isCorrect": false },
+        { "id": "opt4", "text": "Polysomnography", "isCorrect": false }
       ],
-      "explanation": "High-voltage slow delta waves define Stage N3 SWS.",
+      "explanation": "TMS creates a reversible magnetic perturbation to test whether a cortical area is causally involved in a task.",
       "xpReward": 15,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "sq3_q4",
-      "type": "multiple_choice",
-      "question": "Rapid Fire 4: Which neuroimaging methodology records brain activity with millisecond temporal resolution using magnetic field induction?",
+      "id": "sq_biopsychology_3_q5",
+      "type": "true_false",
+      "question": "Slow-wave sleep (NREM Stage 3) is characterized by high-amplitude, low-frequency delta brain waves.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Magnetoencephalography (MEG)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Structural CT scan",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "FDG PET scan",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "T1-weighted MRI",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "MEG records magnetic fields with millisecond temporal resolution without skull distortion.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q5",
-      "type": "multiple_choice",
-      "question": "Rapid Fire 5: What is the molecular plug that blocks the NMDA receptor at resting membrane potential?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Magnesium ion (Mg2+)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sodium ion (Na+)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Glutamate molecule",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cholesterol crystal",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Mg2+ ion blocks the pore until membrane depolarization expels it.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q6",
-      "type": "multiple_choice",
-      "question": "Rapid Fire 6: The primary auditory cortex (Heschl's gyrus) is situated within which cerebral lobe?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Temporal lobe",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Occipital lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Frontal lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Parietal lobe",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The superior temporal gyrus houses the primary auditory cortex.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q7",
-      "type": "multiple_choice",
-      "question": "Rapid Fire 7: Which causal perturbation method delivers focal magnetic pulses to create transient 'virtual lesions' in awake humans?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Transcranial Magnetic Stimulation (TMS)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Positron Emission Tomography (PET)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Diffusion Tensor Imaging (DTI)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Electroencephalography (EEG)",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "TMS non-invasively depolarizes local cortex to test causal necessity in human cognition.",
+      "explanation": "Deep restorative N3 sleep exhibits synchronized delta waves (0.5–4 Hz).",
       "xpReward": 15,
       "difficulty": 1
     }

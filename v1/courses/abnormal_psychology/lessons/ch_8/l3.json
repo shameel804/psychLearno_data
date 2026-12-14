@@ -1,140 +1,70 @@
 {
   "id": "l3",
   "chapterId": "ch_8",
-  "title": "Neurocognitive Disorders: Delirium & Dementia",
-  "description": "Distinguish delirium from dementia, analyze Alzheimer's amyloid/tau neuropathology, vascular dementia, and Lewy Body disease.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Neurocognitive Decline",
+  "title": "Neurocognitive Disorders: Delirium vs. Major NCD",
+  "description": "Distinguish acute fluctuating delirium from progressive dementias such as Alzheimer's and Lewy body disease.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Neurocognitive Conditions",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Delirium: The Acute Medical Emergency 🚨",
-      "content": "# The Fluctuating Storm\n\n**Delirium** is a neuropsychiatric syndrome characterized by an acute disturbance in attention and awareness that develops rapidly and fluctuates throughout the day.\n\n### DSM-5-TR Diagnostic Criteria:\n1. **Disturbance in Attention** (reduced ability to direct, focus, sustain, and shift attention) and **Awareness** (reduced orientation to the environment).\n2. The disturbance develops over a **short period of time (hours to a few days)**, represents a clear change from baseline, and **tends to fluctuate in severity** during the course of a day (frequently worsening in evening: *'Sundowning'*).\n3. An additional disturbance in cognition (memory deficit, disorientation, language, visual-spatial ability, or perceptual disturbance like visual illusions).\n4. Direct physiological evidence that the disturbance is a **direct physiological consequence of another medical condition, substance intoxication/withdrawal, or toxin exposure**.\n\n### Clinical Imperative:\n* **Delirium is a medical emergency with high mortality!** Common causes in elderly patients include urinary tract infections (UTIs), anticholinergic medication toxicity, electrolyte imbalances, sepsis, hypoxia, and alcohol withdrawal delirium (delirium tremens)."
+      "title": "Delirium: An Acute Medical Emergency",
+      "content": "Delirium is an acute disturbance in attention (reduced ability to direct, focus, sustain, and shift attention) and awareness (reduced orientation to the environment) that develops over a short period (hours to a few days), represents a change from baseline, and tends to fluctuate in severity during the course of a day (often worsening at night — 'sundowning').\n\nUnlike dementia, delirium is usually REVERSIBLE if its underlying medical cause — such as infection (UTI, pneumonia), medication toxicity, electrolyte imbalance, hypoxia, or alcohol withdrawal — is promptly identified and treated."
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Major vs. Mild Neurocognitive Disorder (NCD)",
+      "content": "DSM-5 replaced the term 'dementia' with Major Neurocognitive Disorder (while retaining 'dementia' as an acceptable parenthetical label). Both Mild and Major NCD involve acquired cognitive decline from a previous level of performance in one or more domains (complex attention, executive function, learning/memory, language, perceptual-motor, or social cognition).\n\nThe boundary between them is functional independence:\n• Mild NCD: Cognitive deficits do NOT interfere with capacity for independence in everyday activities (though greater effort or compensatory strategies are needed).\n• Major NCD: Cognitive deficits DO interfere with independence in everyday activities (at minimum, requiring assistance with complex instrumental activities like paying bills or managing medications)."
+    },
+    {
+      "id": "s3",
+      "type": "text",
+      "title": "Major NCD Etiological Subtypes",
+      "content": "• Alzheimer's Disease (most common, ~60–70%): Insidious onset and gradual progression, starting with episodic memory impairment; neuropathology features extracellular beta-amyloid plaques and intracellular neurofibrillary tangles (hyperphosphorylated tau).\n• Vascular NCD: Stepwise or patchy cognitive decline temporally linked to cerebrovascular events (strokes, small-vessel ischemic disease).\n• NCD with Lewy Bodies: Core features include fluctuating cognition, recurrent well-formed visual hallucinations, REM sleep behavior disorder, and spontaneous parkinsonism (alpha-synuclein Lewy bodies).\n• Frontotemporal NCD: Early prominent behavioral disinhibition/apathy or progressive aphasia with relative preservation of memory early on."
+    },
+    {
+      "id": "s4",
+      "type": "tip",
+      "title": "Quick Clinical Comparison: Delirium vs. Alzheimer's NCD",
+      "content": "• Onset: Delirium = acute (hours–days); Alzheimer's = insidious (months–years).\n• Course: Delirium = fluctuating within a day; Alzheimer's = steadily progressive.\n• Core early deficit: Delirium = attention and awareness (clouded sensorium); Alzheimer's = episodic memory (rapid forgetting) with clear consciousness early on.\n• Reversibility: Delirium = often reversible upon treating medical cause; Alzheimer's = progressive neurodegeneration."
+    },
+    {
+      "id": "s5",
       "type": "quiz",
-      "title": "Quick Check: Delirium Hallmarks ⏱️",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Differentiate delirium from Major Neurocognitive Disorder.",
       "quizData": {
         "id": "q_ch8_l3_1",
         "type": "multiple_choice",
-        "question": "What clinical features distinguish Delirium from the slow progressive cognitive decline of Alzheimer's dementia?",
+        "question": "Which clinical feature best distinguishes Delirium from Alzheimer's-type Major Neurocognitive Disorder?",
         "options": [
           {
-            "id": "opt1",
-            "text": "Acute rapid onset (hours to days), marked inattention, and fluctuating diurnal severity driven by underlying medical illness",
+            "id": "a",
+            "text": "Acute onset over hours to days with fluctuating disturbances in attention and awareness",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "Gradual unnoticeable onset across 15 years with crystal-clear attention",
+            "id": "b",
+            "text": "Gradual memory loss over 3 years with intact alertness",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "Delirium only strikes healthy teenagers during summer holidays",
+            "id": "c",
+            "text": "Presence of beta-amyloid plaques on autopsy",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "Delirium never causes any cognitive confusion",
+            "id": "d",
+            "text": "Age over 65",
             "isCorrect": false
           }
         ],
-        "explanation": "Delirium is defined by its acute emergence, prominent attention disruption, diurnal fluctuation, and direct medical etiology.",
+        "explanation": "Delirium presents acutely with fluctuating attention and awareness driven by an underlying physiological stressor, whereas Alzheimer's NCD progresses insidiously with clear consciousness early on.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l3_3",
-      "type": "text",
-      "title": "Major vs. Mild Neurocognitive Disorder (Dementia) 🧠",
-      "content": "## Measuring Cognitive Decline\n\nIn DSM-5, the clinical entity historically known as 'dementia' was renamed **Major Neurocognitive Disorder**, and a prodromal category was introduced: **Mild Neurocognitive Disorder**.\n\n### The Diagnostic Boundary:\n\n| Feature | Mild Neurocognitive Disorder | Major Neurocognitive Disorder (Dementia) |\n| :--- | :--- | :--- |\n| **Degree of Cognitive Decline** | **Modest** cognitive decline from previous baseline in $\\ge 1$ domain | **Significant** cognitive decline from previous baseline in $\\ge 1$ domain |\n| **Neuropsychological Testing** | Performance typically in the **1 to 2 standard deviation range** below norms (3rd to 16th percentile) | Performance typically **2 or more standard deviations** below norms ($<3$rd percentile) |\n| **Independence in Daily Living** | **INDEPENDENCE IS PRESERVED**. Can manage IADLs (bills, medications), but requires compensatory strategies/effort | **INTERFERES WITH INDEPENDENCE**. Requires assistance with complex instrumental activities of daily life (IADLs) |\n\n### Six Key Cognitive Domains Evaluated:\n1. Complex Attention, 2. Executive Function, 3. Learning & Memory, 4. Language, 5. Perceptual-Motor, 6. Social Cognition."
-    },
-    {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Major vs. Mild NCD ⚖️",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l3_2",
-        "type": "multiple_choice",
-        "question": "What is the crucial functional threshold that separates Mild Neurocognitive Disorder from Major Neurocognitive Disorder?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Whether the cognitive deficits interfere with independence in everyday activities (IADLs)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Whether the patient can still speak English",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Whether the patient has a valid driver's license",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Whether the patient is married or divorced",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Independence in daily living is the defining boundary: in Mild NCD independence is preserved (with effort), while in Major NCD independence is lost.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "text",
-      "title": "Specific Etiologies: Alzheimer's, Vascular & Lewy Body 🔬",
-      "content": "## The Pathological Signatures\n\n### 1. Alzheimer's Disease (Most Common: 60–70% of Dementias)\n* **Neuropathology**:\n  1. **Extracellular Amyloid-Beta (Aβ42) Plaques**: Toxic aggregates derived from amyloid precursor protein (APP) cleavage.\n  2. **Intracellular Hyperphosphorylated Tau Neurofibrillary Tangles (NFTs)**: Microtubule structural collapse inside neurons.\n* **Early Cognitive Deficit**: Anterograde episodic memory loss (hippocampal and entorhinal cortex atrophy).\n\n### 2. Vascular Neurocognitive Disorder\n* Stepwise, fluctuating, or sudden cognitive decline resulting from cumulative cerebrovascular accidents (strokes, microvascular subcortical white matter ischemia).\n* Prominent executive dysfunction and processing speed slowing rather than isolated memory loss.\n\n### 3. Lewy Body Disease (DLB)\n* Characterized by intraneuronal inclusions of **alpha-synuclein (Lewy bodies)**.\n* **Clinical Triad**:\n  1. Marked fluctuating cognition with pronounced variations in attention and alertness.\n  2. **Recurrent, vivid, detailed visual hallucinations** (animals, people) occurring early in the course.\n  3. Spontaneous parkinsonian motor features (tremor, rigidity, bradykinesia).\n* *Deadly Warning*: **Extreme Neuroleptic Sensitivity!** Administering typical antipsychotics to DLB patients can precipitate fatal catatonia or neuroleptic malignant syndrome."
-    },
-    {
-      "id": "s_l3_6",
-      "type": "quiz",
-      "title": "Quick Check: Lewy Body Dementia Triad 👁️",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l3_3",
-        "type": "multiple_choice",
-        "question": "An elderly patient presents with fluctuating attention, spontaneous parkinsonian motor tremors, and recurrent vivid visual hallucinations of small animals. What is the most likely diagnosis?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Major Neurocognitive Disorder with Lewy Bodies",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Pure Alzheimer's Disease without complications",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Paranoid Schizophrenia, late onset",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Dissociative Amnesia with fugue",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Fluctuating alertness, spontaneous parkinsonism, and early detailed visual hallucinations form the classic clinical triad of Dementia with Lewy Bodies.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_7",
-      "type": "tip",
-      "title": "Pro Tip: Differentiating Delirium, Depression & Dementia 🩺",
-      "content": "## The Geriatric '3 D's'\n\n* **Delirium**: Acute onset (hours/days), fluctuating consciousness, inattention, medical cause, reversible.\n* **Dementia**: Insidious onset (months/years), stable clear consciousness, progressive memory/executive decline, irreversible.\n* **Depression (Pseudodementia)**: Subacute onset, patient frequently responds with *'I don't know'* on memory tests (giving up due to low motivation, rather than fabricating confabulations), mood symptoms prominent, reversible with treatment."
     }
   ]
 }

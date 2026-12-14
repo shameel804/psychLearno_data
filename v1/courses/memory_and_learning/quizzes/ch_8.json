@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_8",
   "chapterId": "ch_8",
-  "title": "Chapter 8 Mastery Quiz: Neurobiology of Memory & Synaptic Plasticity",
-  "description": "Assess your understanding of medial temporal lobe anatomy, trisynaptic hippocampal circuits, basolateral amygdala modulation, cerebellar eyeblink conditioning, LTP molecular cascades, NMDA coincidence detection, Korsakoff's syndrome, and Alzheimer's pathology.",
+  "title": "Chapter 8 Mastery Quiz",
+  "description": "Assess your understanding of mnemonics, evidence-based study science, metacognition, and lifelong memory.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch8_q1",
       "type": "multiple_choice",
-      "question": "What three major cortical areas comprise the parahippocampal gyrus in the medial temporal lobe?",
+      "question": "Which ancient mnemonic system places vivid visual images of items along a familiar mental walking route?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Entorhinal Cortex, Perirhinal Cortex, and Parahippocampal Cortex",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Primary Motor Cortex, Broca's Area, and Wernicke's Area",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Visual Cortex V1, V2, and V4",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Caudate, Putamen, and Globus Pallidus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Method of loci (Memory Palace)", "isCorrect": true },
+        { "id": "opt2", "text": "Massed cramming", "isCorrect": false },
+        { "id": "opt3", "text": "Articulatory suppression", "isCorrect": false },
+        { "id": "opt4", "text": "Backward chaining", "isCorrect": false }
       ],
-      "explanation": "The parahippocampal gyrus consists of the perirhinal, parahippocampal, and entorhinal cortices surrounding the hippocampus.",
+      "explanation": "The method of loci pairs spatial landmarks with interactive mental imagery.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q2",
       "type": "multiple_choice",
-      "question": "In the hippocampal trisynaptic circuit, the axonal tract projecting from the Entorhinal Cortex to the Dentate Gyrus is called the:",
+      "question": "Why does 'interactive, bizarre imagery' work better in mnemonics than static, separate pictures?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Perforant Path",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Mossy Fibers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Schaffer Collaterals",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Corpus Callosum",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Interactive distinctiveness links cue and target together and reduces interference with ordinary memories", "isCorrect": true },
+        { "id": "opt2", "text": "Bizarre images erase the hippocampus", "isCorrect": false },
+        { "id": "opt3", "text": "Static images cannot be seen by cones", "isCorrect": false },
+        { "id": "opt4", "text": "Bizarre images use only echoic memory", "isCorrect": false }
       ],
-      "explanation": "The perforant path carries neocortical sensory inputs from entorhinal cortex layer II to dentate gyrus granule cells.",
+      "explanation": "Making items interact physically with the locus creates a strong, distinctive retrieval bond.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q3",
       "type": "multiple_choice",
-      "question": "What axonal projection connects CA3 pyramidal neurons to CA1 pyramidal neurons within the hippocampus?",
+      "question": "What is the 'peg-word' mnemonic system best suited for?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Schaffer Collaterals",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Mossy Fibers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Perforant Path",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Anterior Commissure",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Remembering numbered items in order so you can jump directly to item #6 or #9 without reciting from #1", "isCorrect": true },
+        { "id": "opt2", "text": "Learning motor skills like swimming", "isCorrect": false },
+        { "id": "opt3", "text": "Measuring reaction time", "isCorrect": false },
+        { "id": "opt4", "text": "Extinguishing phobias", "isCorrect": false }
       ],
-      "explanation": "Schaffer collateral axons project from CA3 pyramidal cells to the dendrites of CA1 pyramidal cells.",
+      "explanation": "Rhyming number pegs (1-bun, 2-shoe...) give direct random-access cues for numbered items.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q4",
       "type": "multiple_choice",
-      "question": "According to the Binding of Items and Context (BIC) model, which structure processes item representations ('Who/What')?",
+      "question": "To remember the Spanish word 'carta' (letter), you picture a shopping CART overflowing with stamped LETTERS. Which mnemonic is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Perirhinal Cortex",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Parahippocampal Cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cerebellar Interpositus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Mammillary Bodies",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Keyword method", "isCorrect": true },
+        { "id": "opt2", "text": "Acrostic", "isCorrect": false },
+        { "id": "opt3", "text": "Method of loci", "isCorrect": false },
+        { "id": "opt4", "text": "Retrieval-induced forgetting", "isCorrect": false }
       ],
-      "explanation": "The perirhinal cortex receives ventral visual stream inputs and codes item identity and familiarity.",
+      "explanation": "The keyword method bridges a foreign word's sound to a concrete English keyword via interactive imagery.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q5",
       "type": "multiple_choice",
-      "question": "What computational operation is performed by the Dentate Gyrus to prevent similar memories from interfering with one another?",
+      "question": "In Eleanor Maguire's neuroimaging study of World Memory Champions, what explained their extraordinary recall?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Pattern Separation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Pattern Completion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Iconic Decay",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Non-associative Habituation",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Trained use of spatial mnemonic strategies (method of loci) recruiting parietal and hippocampal spatial networks", "isCorrect": true },
+        { "id": "opt2", "text": "Larger overall brain volume and higher general IQ", "isCorrect": false },
+        { "id": "opt3", "text": "Photographic eidetic retinas", "isCorrect": false },
+        { "id": "opt4", "text": "Lack of prefrontal cortex", "isCorrect": false }
       ],
-      "explanation": "The dentate gyrus performs pattern separation, mapping overlapping inputs onto distinct, non-overlapping granule cell ensembles.",
+      "explanation": "Even ordinary volunteers trained in the method of loci for 6 weeks showed similar brain-network shifts and large memory gains.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": "ch8_q6",
       "type": "multiple_choice",
-      "question": "What is 'Pattern Completion' in the hippocampal CA3 network?",
+      "question": "According to John Dunlosky's review of study methods, why did 'highlighting' and 'rereading' earn LOW utility ratings?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Reconstructing an entire stored memory representation from a partial or degraded sensory retrieval cue",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Drawing a complete circle with a pen",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Erasing unwanted childhood memories",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Converting working memory into sensory memory",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "They require little generative retrieval or deep processing and foster an illusion of competence", "isCorrect": true },
+        { "id": "opt2", "text": "They take longer than practice testing", "isCorrect": false },
+        { "id": "opt3", "text": "Yellow ink damages iconic memory", "isCorrect": false },
+        { "id": "opt4", "text": "They cause retrograde amnesia", "isCorrect": false }
       ],
-      "explanation": "CA3's recurrent collateral network enables pattern completion, retrieving the full stored state from a partial cue.",
+      "explanation": "Passive review feels easy without building strong retrieval pathways.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q7",
       "type": "multiple_choice",
-      "question": "How does emotional arousal chemically enhance long-term memory consolidation in the brain?",
+      "question": "What is the 'protégé effect' in learning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Stress hormones activate norepinephrine release in the Basolateral Amygdala (BLA), which projects to and boosts consolidation in the hippocampus and cortex",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Arousal destroys all prefrontal neurons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Adrenaline freezes blood flow to the brain",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Emotional events bypass all synaptic transmission",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Studying with the expectation of teaching—or actually explaining material to someone else—boosts organization, retrieval, and comprehension", "isCorrect": true },
+        { "id": "opt2", "text": "Copying a tutor's notes silently", "isCorrect": false },
+        { "id": "opt3", "text": "Forgetting material right after teaching", "isCorrect": false },
+        { "id": "opt4", "text": "Only experts can learn from peers", "isCorrect": false }
       ],
-      "explanation": "McGaugh demonstrated that norepinephrine in the basolateral amygdala modulates hippocampal synaptic consolidation.",
+      "explanation": "Teaching forces coherent causal structure and exposes hidden gaps in understanding.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q8",
       "type": "multiple_choice",
-      "question": "In Richard Thompson's classical conditioning studies of the rabbit eyeblink reflex, what occurred when the Interpositus Nucleus of the cerebellum was surgically lesioned?",
+      "question": "Why does drawing a concept map CLOSED-BOOK (from memory) before checking notes outperform copying a concept map open-book?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The learned conditioned eye-blink response was permanently abolished, but the unconditioned reflex blink to an air-puff remained intact",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The rabbit went completely blind",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The rabbit blinked continuously 100 times per second",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The rabbit lost all episodic memory of its home cage",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Closed-book mapping combines retrieval practice with relational organization and dual coding", "isCorrect": true },
+        { "id": "opt2", "text": "Open-book mapping uses too much ink", "isCorrect": false },
+        { "id": "opt3", "text": "Closed-book mapping skips long-term memory", "isCorrect": false },
+        { "id": "opt4", "text": "Open-book mapping causes proactive interference", "isCorrect": false }
       ],
-      "explanation": "Thompson proved that the interpositus nucleus is the essential biological locus for conditioned motor reflex associations.",
+      "explanation": "Karpicke and Blunt showed retrieval practice + organization yields superior conceptual transfer.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q9",
-      "type": "multiple_choice",
-      "question": "What is the primary role of the Dorsal Striatum (Caudate and Putamen) in learning and memory?",
+      "type": "true_false",
+      "question": "Expanding spacing intervals (e.g., reviewing after 1 day, then 3 days, then 10 days, then 30 days) supports long-term retention far better than massing all reviews in one weekend.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The gradual formation of automated Stimulus-Response (S-R) habits and procedural motor routines",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Holding sensory iconic representations for 250 milliseconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Conscious recollection of your 10th birthday",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Color perception in the fovea",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The dorsal striatum mediates habit formation and motor chunking through dopaminergic reinforcement signals from the substantia nigra.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q10",
-      "type": "multiple_choice",
-      "question": "What was Donald Hebb's (1949) famous postulate regarding synaptic learning?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "'When an axon of cell A excites cell B and repeatedly takes part in firing it, some growth process takes place such that A's efficiency in firing B is increased'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Synapses only grow during the full moon",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Neurons die whenever they are stimulated",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All memories are stored in the spinal cord",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Hebb predicted that coordinated, coincident pre- and postsynaptic firing strengthens synaptic efficacy ('cells that fire together, wire together').",
+      "explanation": "Spaced retrieval just before forgetting sets in produces durable consolidation.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q11",
+      "id": "ch8_q10",
       "type": "multiple_choice",
-      "question": "Terje Lømo and Timothy Bliss (1973) discovered Long-Term Potentiation (LTP) by applying what type of stimulation to hippocampal pathways?",
+      "question": "In metacognition, what is the difference between 'monitoring' and 'control'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A brief high-frequency train of electrical stimulation (Tetanus, e.g., 100 Hz for 1 sec)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A low-frequency 0.1 Hz pulse for 3 weeks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Direct exposure to sunlight",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Injection of thiamine vitamins",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Monitoring evaluates how well you know material (JOLs); control decides how to allocate study time and strategies based on that judgment", "isCorrect": true },
+        { "id": "opt2", "text": "Monitoring is unconscious; control happens only in sleep", "isCorrect": false },
+        { "id": "opt3", "text": "Control measures heart rate; monitoring measures pupil size", "isCorrect": false },
+        { "id": "opt4", "text": "There is no distinction", "isCorrect": false }
       ],
-      "explanation": "Bliss and Lømo discovered LTP by delivering high-frequency tetanus, causing persistent elevation in synaptic EPSP slope.",
+      "explanation": "Accurate monitoring guides effective study control decisions.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch8_q11",
+      "type": "multiple_choice",
+      "question": "What does 'metacognitive calibration' measure?",
+      "options": [
+        { "id": "opt1", "text": "How closely your predicted confidence (JOL) matches your actual objective test accuracy", "isCorrect": true },
+        { "id": "opt2", "text": "How fast you can read 100 words", "isCorrect": false },
+        { "id": "opt3", "text": "How many hours you slept last night", "isCorrect": false },
+        { "id": "opt4", "text": "Your raw digit span", "isCorrect": false }
+      ],
+      "explanation": "Well-calibrated learners neither stop studying prematurely out of overconfidence nor waste time over-drilling mastered items.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch8_q12",
       "type": "multiple_choice",
-      "question": "Under resting membrane conditions (-70 mV), why cannot calcium ions flow through the open pore of an NMDA receptor even when glutamate is bound?",
+      "question": "What does the 'delayed-JOL effect' (Nelson & Dunlosky) recommend before rating whether you truly know a flashcard?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The channel pore is physically blocked by an extracellular Magnesium ion (Mg2+)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The channel is filled with solid bone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "NMDA receptors do not conduct calcium under any circumstances",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Glutamate destroys the receptor instantly",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Wait several minutes after studying before testing yourself and judging confidence, so short-term memory has cleared", "isCorrect": true },
+        { "id": "opt2", "text": "Rate confidence 1 second after reading the answer", "isCorrect": false },
+        { "id": "opt3", "text": "Never test yourself before an exam", "isCorrect": false },
+        { "id": "opt4", "text": "Rate confidence only on easy cards", "isCorrect": false }
       ],
-      "explanation": "At resting potential, the positively charged Mg2+ ion sits inside the channel pore, repelling divalent cations until depolarization expels it.",
+      "explanation": "Delayed JOLs force genuine LTM retrieval diagnostic checking.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q13",
       "type": "multiple_choice",
-      "question": "How is the magnesium (Mg2+) block removed from the NMDA receptor channel to allow calcium influx?",
+      "question": "What is 'ease-of-learning / processing fluency bias'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Strong postsynaptic membrane depolarization (driven by sodium influx through AMPA receptors) electrostatically repels the positive Mg2+ ion out of the pore",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "By cooling the brain with ice water",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "By stopping all presynaptic action potentials",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Through hyperpolarization to -90 mV",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Assuming that because material feels smooth and easy to read right now, you will easily recall it later on an exam", "isCorrect": true },
+        { "id": "opt2", "text": "Preferring difficult interleaved practice", "isCorrect": false },
+        { "id": "opt3", "text": "Using delayed JOLs accurately", "isCorrect": false },
+        { "id": "opt4", "text": "Forgetting fluent speakers' names", "isCorrect": false }
       ],
-      "explanation": "Depolarization makes the inside of the cell positive, repelling the positively charged Mg2+ ion out of the channel mouth.",
+      "explanation": "Fluency tricks students into mistaking current familiarity for future recallability.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q14",
       "type": "multiple_choice",
-      "question": "Once calcium enters the postsynaptic dendritic spine during LTP induction, what critical enzyme does it activate to enhance synaptic sensitivity?",
+      "question": "In healthy aging, which cognitive capacities are most likely to show modest declines compared to young adulthood?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "CaMKII (Calcium/Calmodulin-dependent Protein Kinase II)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Digestive pepsin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Monoamine oxidase exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Alcohol dehydrogenase",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Processing speed, working-memory manipulation under distraction, and free recall of new names/episodes", "isCorrect": true },
+        { "id": "opt2", "text": "Vocabulary and accumulated semantic knowledge", "isCorrect": false },
+        { "id": "opt3", "text": "Well-practiced procedural skills", "isCorrect": false },
+        { "id": "opt4", "text": "Emotional wisdom", "isCorrect": false }
       ],
-      "explanation": "CaMKII autophosphorylates and inserts new AMPA receptors into the postsynaptic density, elevating synaptic responsiveness.",
+      "explanation": "Fluid speed and effortful episodic retrieval dip modestly, while crystallized knowledge and procedural skills hold steady.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 1
     },
     {
       "id": "ch8_q15",
       "type": "multiple_choice",
-      "question": "What is the primary postsynaptic structural change that accounts for the increased EPSP amplitude following early LTP?",
+      "question": "What is 'cognitive reserve' (Yaakov Stern)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The phosphorylation and trafficking of additional AMPA receptors from intracellular pools into the postsynaptic density",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The complete destruction of all dendrites",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The removal of all glutamate receptors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The death of the postsynaptic neuron",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The brain's resilience and ability to maintain function despite aging or pathology through flexible, enriched neural networks", "isCorrect": true },
+        { "id": "opt2", "text": "Saving unused working memory chunks in a bank", "isCorrect": false },
+        { "id": "opt3", "text": "Avoiding mental effort after age 40", "isCorrect": false },
+        { "id": "opt4", "text": "Genetic immunity to sleep deprivation", "isCorrect": false }
       ],
-      "explanation": "Recruiting more AMPA receptors to the postsynaptic membrane allows greater sodium influx per subsequent glutamate release event.",
+      "explanation": "Education, complex work, bilingualism, exercise, and social engagement build cognitive reserve.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q16",
-      "type": "multiple_choice",
-      "question": "What cellular mechanism characterizes Long-Term Depression (LTD)?",
+      "type": "true_false",
+      "question": "Randomized trials in older adults (e.g., Kirk Erickson et al.) show regular aerobic walking increases hippocampal volume and BDNF, improving spatial memory.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Low-frequency stimulation induces modest calcium influx, activating protein phosphatases that endocytose (remove) AMPA receptors from the synapse",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A sudden burst of 1,000 action potentials that burns the axon",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The conversion of glutamate into glucose",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A complete freeze of all cellular metabolism",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "LTD internalizes AMPA receptors through phosphatase cascades, systematically weakening underused synapses.",
+      "explanation": "Aerobic exercise stimulates neuroplasticity, cerebral blood flow, and BDNF across adulthood.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q17",
       "type": "multiple_choice",
-      "question": "What is 'Transient Global Amnesia' (TGA)?",
+      "question": "Why does learning a genuinely novel, effortful skill (like photography or a new language) build more cognitive resilience than doing familiar daily crossword puzzles?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A temporary, benign syndrome characterized by sudden, dense anterograde amnesia and repetitive questioning lasting less than 24 hours, followed by full recovery",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A permanent genetic dementia occurring in infants",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Amnesia caused by drinking milk",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Loss of procedural skills like walking",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Novel challenges demand active working memory, error correction, and new synaptic wiring rather than automatic retrieval", "isCorrect": true },
+        { "id": "opt2", "text": "Crosswords destroy semantic memory", "isCorrect": false },
+        { "id": "opt3", "text": "Familiar puzzles prevent sleep", "isCorrect": false },
+        { "id": "opt4", "text": "New skills require zero attention", "isCorrect": false }
       ],
-      "explanation": "TGA is an acute, self-limiting episode of anterograde amnesia with preserved self-identity and procedural memory, resolving within hours.",
+      "explanation": "Denise Park's Synapse Project showed productive engagement in unfamiliar complex skills boosted episodic memory.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q18",
       "type": "multiple_choice",
-      "question": "What specific brain structures are atrophied in Korsakoff's Syndrome as a result of chronic thiamine (Vitamin B1) deficiency?",
+      "question": "Why do memory athletes still advise using spaced repetition alongside mnemonics for long-term knowledge?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Mammillary Bodies and the Dorsomedial Nucleus of the Thalamus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Primary Visual Cortex and Retina",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Spinal Cord ventral horns exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Cochlear hair cells",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Mnemonics create strong initial hooks, while spaced retrieval consolidates those hooks permanently into long-term memory", "isCorrect": true },
+        { "id": "opt2", "text": "Mnemonics erase semantic meaning after 1 hour", "isCorrect": false },
+        { "id": "opt3", "text": "Spaced repetition replaces imagery completely", "isCorrect": false },
+        { "id": "opt4", "text": "Mnemonics work only for numbers", "isCorrect": false }
       ],
-      "explanation": "Thiamine deficiency selectively damages diencephalic relay structures, notably the mammillary bodies and mediodorsal thalamus.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q19",
-      "type": "multiple_choice",
-      "question": "What is 'Confabulation' in Korsakoff's syndrome patients?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The spontaneous fabrication of false, bizarre, or distorted memories to fill amnesic gaps, produced without conscious awareness or intent to deceive",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Deliberately lying under oath to avoid criminal charges",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "An inability to speak words aloud",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Speaking in multiple foreign languages simultaneously",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Confabulation is 'honest lying': patients invent memories to bridge memory lacunae, lacking frontal monitoring to evaluate plausibility.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q20",
-      "type": "multiple_choice",
-      "question": "What are the two definitive neuropathological hallmarks of Alzheimer's Disease observed at autopsy?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Extracellular Amyloid-Beta (Aβ) neuritic plaques and intracellular hyperphosphorylated Tau neurofibrillary tangles (NFTs)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cerebellar Purkinje loss and spinal muscular atrophy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Dopamine receptor duplication in the retina",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Excessive accumulation of Vitamin C in the pineal gland",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Alzheimer's disease is pathologically defined by amyloid-beta plaques outside neurons and hyperphosphorylated tau tangles inside neurons.",
+      "explanation": "Combining vivid encoding (mnemonics/dual coding) with spaced retrieval maximizes durability.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q21",
+      "id": "ch8_q19",
       "type": "multiple_choice",
-      "question": "Where does neurofibrillary tangle (Tau) pathology typically initiate in the brains of patients with early Alzheimer's disease?",
+      "question": "What does 'chunking + interleaving + spaced retrieval' accomplish together?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Transentorhinal and Entorhinal Cortex before spreading into the Hippocampus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Primary Motor Cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Optic Chiasm",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Medulla Oblongata",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Reduces working-memory overload, sharpens category discrimination, and builds durable long-term accessibility", "isCorrect": true },
+        { "id": "opt2", "text": "Maximizes extraneous cognitive load", "isCorrect": false },
+        { "id": "opt3", "text": "Induces retrieval-induced forgetting", "isCorrect": false },
+        { "id": "opt4", "text": "Replaces sleep consolidation", "isCorrect": false }
       ],
-      "explanation": "Braak staging establishes that tau tangles begin in the transentorhinal/entorhinal cortex and hippocampus, causing early memory deficits.",
+      "explanation": "Together they align study habits with how human memory encodes, discriminates, and consolidates.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 1
     },
     {
-      "id": "ch8_q22",
-      "type": "multiple_choice",
-      "question": "The profound cognitive deficits in Alzheimer's disease are exacerbated by early neurodegeneration of cholinergic projection neurons in which subcortical nucleus?",
+      "id": "ch8_q20",
+      "type": "true_false",
+      "question": "Treating errors during practice quizzes as diagnostic feedback rather than failure accelerates calibration and long-term mastery.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Nucleus Basalis of Meynert (Basal Forebrain)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Red Nucleus of the Midbrain",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Subthalamic Nucleus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Inferior Colliculus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Degeneration of cholinergic neurons in the basal forebrain (Nucleus Basalis of Meynert) depletes acetylcholine, inspiring acetylcholinesterase inhibitor drugs.",
+      "explanation": "Prediction errors during low-stakes practice drive corrective updating and lasting learning.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

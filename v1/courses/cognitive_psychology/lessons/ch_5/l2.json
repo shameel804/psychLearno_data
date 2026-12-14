@@ -1,99 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_5",
-  "title": "The Misinformation Effect & Eyewitness Testimony",
-  "description": "Master Elizabeth Loftus's car crash experiments, post-event misinformation, source monitoring errors, and the forensic reform of police lineups.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Eyewitness Memory",
+  "title": "Levels of Processing, Spacing & Retrieval Practice",
+  "description": "See why deep semantic encoding, self-reference, spacing, and testing beat passive rereading.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Encoding & Consolidation",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Loftus & Palmer (1974): How Words Alter Memories \ud83d\ude97\ud83d\udca5",
-      "content": "# The Malleability of Memory\n\nCan a single word spoken by an investigator alter an eyewitness's permanent memory of an event? Cognitive psychologist **Elizabeth Loftus** and John Palmer proved it conclusively.\n\n### The Classic Car Crash Experiment:\nParticipants watched a film of a multi-car traffic collision. Afterward, they answered questions, including one critical question with a manipulated verb:\n* *\"About how fast were the cars going when they [SMASHED / COLLIDED / BUMPED / HIT / CONTACTED] each other?\"*\n\n### Estimated Speeds by Verb:\n* **\"Smashed\"**: **40.5 mph**\n* **\"Collided\"**: 39.3 mph\n* **\"Bumped\"**: 38.1 mph\n* **\"Hit\"**: 34.0 mph\n* **\"Contacted\"**: **31.8 mph**\n\n### The Broken Glass Test (One Week Later):\nOne week later, without rewatching the film, participants were asked: *\"Did you see any broken glass?\"*\n* In reality, **there was no broken glass in the accident film**.\n* **\"Smashed\" Group**: **32% falsely swore they saw broken glass!**\n* **\"Hit\" Group**: Only 14% reported broken glass.\n\nThis established the **Misinformation Effect**: misleading post-event information presented after an event becomes seamlessly integrated into the original episodic memory trace!"
+      "title": "Craik & Lockhart: Levels of Processing",
+      "content": "Fergus Craik and Robert Lockhart (1972) showed memory durability depends on *how deeply* information is processed:\n\n- **Shallow (Structural/Phonemic):** Checking capital letters or rhyming sounds → weak recall.\n- **Deep (Semantic):** Analyzing meaning, causes, and **self-reference** (relating material to your own life) → strong, lasting recall."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Check: The Misinformation Effect \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "What did Loftus and Palmer's 'broken glass' finding prove about the nature of eyewitness memory?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Post-event verbal suggestion can actively rewrite and alter the contents of episodic long-term memory",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Human vision cannot detect glass under daylight conditions",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Eyewitnesses have infallible photographic recall after 7 days",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Participants always agree with whatever authority figures suggest",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The experiment proved that leading questions do not just bias immediate answers; they retroactively modify the underlying mental representation of the remembered event.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Source Monitoring Errors & Forensic Realities \u2696\ufe0f",
-      "content": "## Source Misattribution in the Courtroom\n\nWhy does the misinformation effect occur? Marcia Johnson proposed the **Source Monitoring Framework**:\n\n* **Source Monitoring**: The cognitive process of determining the origin or source of a memory (e.g., \"Did I witness this myself, did someone tell me, did I see it on television, or did I imagine it?\").\n* **Source Misattribution**: When a memory is retrieved accurately in content, but attributed to the wrong origin.\n* **Cryptomnesia**: Unconscious plagiarism\u2014generating an idea thinking it is completely original, when you actually encountered it elsewhere earlier.\n\n### The Innocence Project Reality:\nAccording to data from **The Innocence Project**, faulty eyewitness identification is the single largest contributing factor in **over 70% of wrongful convictions** later overturned by post-conviction DNA exoneration!\n\n| Variable Type | Definition | Key Forensic Examples |\n| :--- | :--- | :--- |\n| **Estimator Variables** | Factors inherent to the crime and witness; beyond police control | Lighting, distance, witness stress/arousal, weapon focus effect, cross-race bias |\n| **System Variables** | Factors within the direct control of the criminal justice system | Lineup composition, double-blind administration, sequential vs. simultaneous presentation |"
+      "title": "Desirable Difficulties: Spacing & Testing Effects",
+      "content": "Henry Roediger and Jeffrey Karpicke demonstrated the **testing effect (retrieval practice)**: actively testing yourself produces dramatically better long-term retention than rereading notes repeatedly, even when rereading *feels* easier. Pairing retrieval practice with **spaced repetition** and **interleaving** creates 'desirable difficulties' (Robert Bjork)."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Check: System vs. Estimator Variables \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "Which of the following represents a 'system variable' that can be modified by police departments to reduce eyewitness misidentifications?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The amount of adrenaline in the victim's bloodstream during the robbery",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Using double-blind sequential photo lineups where the officer does not know who the suspect is",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The presence of a visible firearm carried by the perpetrator",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The distance between the witness and the perpetrator during the crime",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "System variables are procedures under law enforcement control, such as conducting double-blind sequential photo arrays to prevent confirmatory officer bias.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: The Cognitive Interview \ud83d\ude80",
-      "content": "## Geiselman & Fisher's Cognitive Interview Protocol\n\nTo overcome misinformation and maximize witness recall, cognitive psychologists developed the **Cognitive Interview**:\n1. Reconstruct the physical and emotional environmental context (Encoding Specificity).\n2. Report everything, even fragmentary or trivial impressions.\n3. Recount the event in reverse chronological order (disrupts schema expectations!).\n4. Recall from different physical spatial vantage points."
+      "title": "Generation & Elaboration",
+      "content": "Generating answers in your own words or explaining concepts to a friend engages elaborative rehearsal—building multiple retrieval hooks."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Apply levels of processing and retrieval practice.",
+      "quizData": {
+        "id": "l2_q1",
+        "type": "multiple_choice",
+        "question": "Which study activity produces the strongest long-term retention one week later according to Roediger and Karpicke's research?",
+        "options": [
+          { "id": "opt1", "text": "Reading a passage once and then taking spaced recall practice tests without looking", "isCorrect": true },
+          { "id": "opt2", "text": "Rereading the highlighted passage four times in one sitting", "isCorrect": false },
+          { "id": "opt3", "text": "Counting how many vowels appear in each sentence", "isCorrect": false },
+          { "id": "opt4", "text": "Checking whether words are printed in bold", "isCorrect": false }
+        ],
+        "explanation": "Active retrieval practice strengthens memory traces far more than passive rereading.",
+        "xpReward": 10
+      }
     }
   ]
 }

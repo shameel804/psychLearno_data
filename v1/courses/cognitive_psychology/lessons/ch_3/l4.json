@@ -1,99 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_3",
-  "title": "Measuring Working Memory & Real-World Applications",
-  "description": "Examine complex working memory span tasks (OSPAN, N-back), the correlation with fluid intelligence, and the scientific reality of cognitive brain training.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Assessment & Intelligence",
+  "title": "Inattentional & Change Blindness & Brain Networks",
+  "description": "Investigate overlooked visual surprises and Posner's alerting, orienting, and executive networks.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Attentional Failures & Networks",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Measuring Capacity: Simple vs. Complex Span Tasks \ud83d\udcca",
-      "content": "# Simple vs. Complex Span\n\nHow do cognitive psychologists measure individual differences in Working Memory Capacity (WMC)?\n\n* **Simple Span Tasks (e.g., Digit Span)**: Present a string of digits (`5 - 8 - 2 - 9 - 1`) and ask the subject to repeat them. Simple span reflects basic storage in the phonological loop, but correlates weakly with high-level intelligence.\n* **Complex Span Tasks (Storage + Processing)**: Daneman and Carpenter (1980) proved that working memory must be tested under concurrent computational load:\n  * **Operation Span (OSPAN)**: Participants solve a math equation and then memorize a word:\n    * `Is (3 * 2) + 1 = 7? [True/False] -> Memorize word: \"TIGER\"`\n    * `Is (8 / 2) - 1 = 4? [True/False] -> Memorize word: \"RIVER\"`\n    * *Recall*: What were the words in order? (`TIGER, RIVER`)\n  * **The N-Back Task**: Subjects view a stream of letters and press a button whenever the current letter matches the one presented $N$ steps back (e.g., 2-back or 3-back), requiring continuous memory updating and item replacement."
+      "title": "Inattentional Blindness & Change Blindness",
+      "content": "- **Inattentional Blindness:** Failing to notice a fully visible unexpected object (like a person in a gorilla suit) because attention is focused elsewhere.\n- **Change Blindness:** Failing to notice major changes in a visual scene (even a conversation partner swapping behind a door!) across brief visual interruptions, because we store sparse gist rather than a pixel-complete mental snapshot."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Check: Complex Span Tasks \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "Why do complex span tasks like OSPAN correlate far more strongly with general fluid intelligence (Gf) than simple digit span tests?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They evaluate the ability to maintain active information while simultaneously executing executive cognitive processing",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "They test purely auditory acuity in the inner ear",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "They measure motor reflex speed in milliseconds",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They activate the occipital lobe exclusively",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Complex span tasks require active attentional control and executive coordination between simultaneous storage and computational processing, which is the hallmark of fluid cognitive reasoning.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Working Memory & Fluid Intelligence (Gf) \ud83e\udde0",
-      "content": "## WMC: The Engine of Human Cognition\n\nWorking memory capacity is one of the strongest psychometric predictors of real-world cognitive performance:\n\n* **Fluid Intelligence ($G_f$) Correlation**: WMC shares approximately 50\u201370% of its variance with fluid reasoning and matrix reasoning tasks (such as Raven's Progressive Matrices).\n* **Attentional Filtering in High vs. Low WMC**: Michael Kane and Randall Engle demonstrated that individuals with high WMC resist the Stroop effect and cocktail party distractions much better than individuals with low WMC because their central executive maintains active goal representations under interference.\n\n### The \"Brain Training\" Controversy:\nCan playing N-back or memory apps permanently increase your IQ?\n* **Near Transfer**: Practicing N-back tasks makes you exceptionally good at N-back tasks.\n* **Failure of Far Transfer**: Large-scale meta-analyses demonstrate that brain training games fail to produce meaningful \"far transfer\" to generalized fluid intelligence, academic achievement, or professional reasoning."
+      "title": "Posner's Three Attention Networks",
+      "content": "Michael Posner mapped three distinct attentional brain networks:\n\n1. **Alerting Network (Norepinephrine / Locus Coeruleus):** Maintains vigilance and readiness.\n2. **Orienting Network (Parietal Lobe & Frontal Eye Fields):** Shifts spotlight attention to spatial locations.\n3. **Executive Control Network (Anterior Cingulate & Prefrontal Cortex):** Resolves conflict (as in Stroop) and inhibits distractors."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Check: Brain Training Reality \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "What is the consensus of scientific meta-analyses regarding commercial computerized 'brain training' games?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They permanently boost generalized fluid intelligence across all domains",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "They reliably produce near transfer (improvement on practiced tasks), but fail to show meaningful far transfer to real-world intelligence",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "They reduce working memory capacity by 50%",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They completely cure all neurodegenerative dementias",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Extensive empirical research shows robust near transfer (getting better at the specific game), but no consistent evidence for far transfer to unrelated real-world cognitive abilities or general IQ.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: Managing Cognitive Load in Learning \ud83d\ude80",
-      "content": "## Cognitive Load Theory (Sweller)\n\nBecause working memory is strictly bottlenecked, instructional design must minimize **extraneous cognitive load** (poor formatting, confusing graphics) and manage **intrinsic cognitive load** (inherent difficulty) so learners can dedicate their precious central executive capacity to **germane load** (building long-term mental schemas)!"
+      "title": "Attention Is the Gatekeeper of Memory",
+      "content": "Because we only deeply encode what we attend to, reducing distractions during study directly boosts long-term retention."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Distinguish attentional blindnesses and networks.",
+      "quizData": {
+        "id": "l4_q1",
+        "type": "multiple_choice",
+        "question": "During a real-world experiment, a researcher asking for directions is secretly swapped with a different person while two workers carry a door between them, and half of pedestrians don't notice. What is this?",
+        "options": [
+          { "id": "opt1", "text": "Change blindness", "isCorrect": true },
+          { "id": "opt2", "text": "Stroop interference", "isCorrect": false },
+          { "id": "opt3", "text": "Prosopagnosia", "isCorrect": false },
+          { "id": "opt4", "text": "Phonemic restoration", "isCorrect": false }
+        ],
+        "explanation": "Simons and Levin's door study is a famous real-world demonstration of change blindness.",
+        "xpReward": 10
+      }
     }
   ]
 }

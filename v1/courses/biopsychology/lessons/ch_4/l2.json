@@ -1,64 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_4",
-  "title": "The Split-Brain Revolution: Sperry, Gazzaniga, & Dual Consciousness",
-  "description": "Analyze tachistoscopic testing of surgical callosotomy patients, contralateral sensory pathways, and the left-hemisphere 'Interpreter'.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Split-Brain Research",
+  "title": "Somatic & Autonomic Nervous Systems",
+  "description": "Contrast voluntary somatic control with sympathetic fight-or-flight and parasympathetic rest-and-digest.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Peripheral Divisions",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Surgical Callosotomy: Severing the Bridge \u2702\ufe0f",
-      "content": "# The Split-Brain Phenomenon\n\nIn the 1960s, neurosurgeons Joseph Bogen and Philip Vogel performed total **corpus callosotomies** (severing the corpus callosum) to prevent life-threatening epileptic seizures from spreading between hemispheres.\n\n### The Miracle Discovery:\nTo casual observers, split-brain patients appeared completely unchanged in everyday life! They walked, talked, and reasoned normally. But Nobel laureate **Roger Sperry** and cognitive neuroscientist **Michael Gazzaniga** devised specialized laboratory testing that revealed a profound truth: *the surgery created two independent conscious streams inside a single skull!*"
+      "title": "Somatic vs. Autonomic Control",
+      "content": "The peripheral nervous system splits functionally into:\n\n- **Somatic Nervous System:** Governs voluntary skeletal muscle movement and relays conscious touch, proprioception, and pain.\n- **Autonomic Nervous System (ANS):** Regulates involuntary internal organs—heart, smooth muscle, blood vessels, and glands."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
       "type": "text",
-      "title": "The Tachistoscopic Paradigm: Contralateral Wiring \ud83d\udc41\ufe0f",
-      "content": "## Contralateral Visual & Motor Pathways\n\nTo isolate each hemisphere, stimuli were flashed for <150 ms (faster than a saccadic eye movement) to either the left or right of a central fixation cross:\n\n* **Right Visual Field (RVF)** $\\rightarrow$ Left Visual Cortex $\\rightarrow$ **Left Hemisphere (Language-dominant)**.\n  * *Result*: Patient easily names the object aloud ('I saw an apple!').\n* **Left Visual Field (LVF)** $\\rightarrow$ Right Visual Cortex $\\rightarrow$ **Right Hemisphere (Mute/Non-verbal)**.\n  * *Result*: Patient verbally reports: *'I saw nothing at all.'*\n  * *The Twist*: When told to reach under a partition with their **left hand** (controlled by right hemisphere), the patient feels among hidden objects and immediately picks up the correct item!\n  * When asked why their left hand is holding an apple, the patient's verbal left hemisphere has no idea!"
+      "title": "Sympathetic vs. Parasympathetic Divisions",
+      "content": "- **Sympathetic Division (Fight-or-Flight):** Mobilizes energy under threat or exertion—accelerating heart rate, dilating pupils and airways, inhibiting digestion, and stimulating adrenal epinephrine release.\n- **Parasympathetic Division (Rest-and-Digest):** Conserves and restores energy—slowing heart rate (via the **vagus nerve**), constricting pupils, and stimulating digestion."
     },
     {
-      "id": "s_l2_3",
+      "id": "s3",
+      "type": "tip",
+      "title": "Dynamic Balance, Not On/Off",
+      "content": "Both autonomic branches stay partially active at rest, shifting tone smoothly like an accelerator and brake pedal rather than an all-or-nothing switch."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check: Split-Brain Experiments \ud83d\udd0d",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Identify autonomic division effects.",
       "quizData": {
-        "id": "q_l2_1",
+        "id": "l2_q1",
         "type": "multiple_choice",
-        "question": "A split-brain patient is flashed an image of a spoon to their Left Visual Field (LVF). What happens when asked to identify what they saw?",
+        "question": "Which cranial nerve carries the majority of parasympathetic 'rest-and-digest' signals to the heart, lungs, and digestive tract?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "They say 'spoon' immediately without hesitation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "They say they saw nothing, but can retrieve the spoon with their left hand",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "They write 'spoon' with their right hand",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They lose consciousness for ten seconds",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Vagus nerve (cranial nerve X)", "isCorrect": true },
+          { "id": "opt2", "text": "Optic nerve (cranial nerve II)", "isCorrect": false },
+          { "id": "opt3", "text": "Olfactory nerve (cranial nerve I)", "isCorrect": false },
+          { "id": "opt4", "text": "Sciatic nerve", "isCorrect": false }
         ],
-        "explanation": "The image reaches the mute right hemisphere. The verbal left hemisphere saw nothing and says so, but the right hemisphere guides the contralateral left hand to pick the object.",
+        "explanation": "The vagus nerve is the primary parasympathetic highway regulating heart rate deceleration and digestion.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l2_4",
-      "type": "text",
-      "title": "The Left-Hemisphere 'Interpreter' \ud83c\udfad",
-      "content": "## The Storyteller in Your Head\n\nGazzaniga discovered that the left hemisphere possesses a specialized module he dubbed **The Interpreter**:\n\n### The Chicken Claw & Snow Scene Experiment:\n* Flashed to Right Visual Field (Left Hemisphere): A chicken claw.\n* Flashed to Left Visual Field (Right Hemisphere): A snowy winter scene.\n* The patient's hands pointed to corresponding cards: Right hand pointed to a chicken; Left hand pointed to a snow shovel.\n* When asked: *'Why did you pick the shovel?'*, the verbal left hemisphere did not know about the snow scene. Instead of admitting ignorance, it instantly concocted a logical fiction:\n> *'Oh, that's simple! The chicken claw goes with the chicken, and you need a shovel to clean out the chicken coop!'*\n\n*Takeaway*: The human mind constantly invents post-hoc rationalizations to weave fragmented, unconscious neural signals into a coherent conscious narrative!"
     }
   ]
 }

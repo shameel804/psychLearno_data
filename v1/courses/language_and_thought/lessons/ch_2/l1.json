@@ -1,132 +1,46 @@
 {
   "id": "l1",
   "chapterId": "ch_2",
-  "title": "The Classical Brain Model: Broca, Wernicke & The Geschwind Synthesis",
-  "description": "Trace the historic localization of language in the human brain, from Paul Broca's Patient 'Tan' and Carl Wernicke's sensory aphasia to the classical Wernicke-Geschwind connectionist circuit.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Neuroanatomical Foundations",
+  "title": "Infant Speech Tuning & Statistical Learning",
+  "description": "Follow fetal prosody learning, perceptual narrowing, and Saffran's transitional probabilities.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Early Infancy",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Localization of Language: Broca's Revelation \ud83e\udde0",
-      "content": "# The Birth of Cognitive Neuropsychology\n\nFor centuries, the physical seat of human language in the brain remained unknown. In 1861, French physician **Paul Broca** presented the autopsy findings of Louis Victor Leborgne\u2014affectionately known as **Patient 'Tan'** because 'tan' was the only syllable he could articulate.\n\nBroca discovered a focal lesion in the **posterior third of the left inferior frontal gyrus** (now famously designated **Broca's area**, Brodmann Areas 44 and 45). Broca demonstrated two groundbreaking neurological realities:\n1. Language production is localized to specific anatomical regions of the cerebral cortex.\n2. Language functions are strongly **lateralized to the left hemisphere** ('Nous parlons avec l'h\u00e9misph\u00e8re gauche').\n\nThirteen years later, in 1874, German neurologist **Carl Wernicke** discovered that damage to the **posterior superior temporal gyrus** (Brodmann Area 22, **Wernicke's area**) causes a completely distinct deficit: patients speak fluently with natural rhythm, but their speech is devoid of meaning and they cannot comprehend spoken language."
+      "title": "Listening Starts Before Birth",
+      "content": "Even in the womb, fetuses hear the low-frequency **prosody** (rhythm and melody) of their mother's voice—newborns prefer their native language's rhythm and stories heard prenatally (DeCasper & Spence). At birth, infants can discriminate nearly all ~800 phonemes across world languages, then undergo **perceptual narrowing** around 6–12 months to specialize in native sounds."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: Broca vs. Wernicke \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "Which neuroanatomical structure and primary deficit are correctly paired?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Broca's area (left inferior frontal gyrus) - Impaired grammatical speech production with preserved comprehension",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Wernicke's area (occipital lobe) - Complete inability to see printed text",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Broca's area (superior temporal gyrus) - Hyper-fluent nonsense speech",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Wernicke's area (prefrontal cortex) - Loss of fine motor finger coordination",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Broca's area in the posterior inferior frontal lobe governs motor programming and syntactic production; damage causes non-fluent, effortful speech while comprehension remains relatively intact.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Wernicke-Geschwind Connectionist Model \ud83d\udd04",
-      "content": "## The Wernicke-Geschwind Model\n\nIn the 1960s, Norman Geschwind revived and expanded Wernicke's connectionist architecture into the influential **Wernicke-Geschwind Model**:\n\n* **Auditory Speech Processing**: Sound is received by the Primary Auditory Cortex (Heschl's gyrus) -> transmitted to Wernicke's area for acoustic-phonetic decoding and semantic comprehension.\n* **Spoken Repetition**: Meaning decoded in Wernicke's area is routed via a prominent white-matter tract\u2014the **Arcuate Fasciculus**\u2014directly to Broca's area, which formulates the motor articulatory code -> dispatched to the Primary Motor Cortex to move the vocal apparatus.\n* **Reading Aloud**: Visual text received in the Primary Visual Cortex is translated into an auditory/phonological code by the **Angular Gyrus** (Brodmann Area 39) before entering Wernicke's and Broca's areas.\n\n| Structure | Brodmann Area | Classical Function in Model |\n| :--- | :--- | :--- |\n| **Broca's Area** | BA 44 / 45 | Motor articulatory programming & syntax |\n| **Wernicke's Area** | BA 22 | Auditory speech comprehension & lexical retrieval |\n| **Arcuate Fasciculus** | White matter tract | Bidirectional connection between Wernicke's and Broca's areas |\n| **Angular Gyrus** | BA 39 | Cross-modal integration: visual text to phonological code |"
+      "title": "Jenny Saffran & Statistical Word Segmentation",
+      "content": "How do babies find word boundaries in continuous speech? At 8 months, infants automatically track **transitional probabilities**—syllables inside a word (*ba-by*) co-occur reliably, whereas syllables spanning two words (*by-runs*) drop sharply in predictability."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: White Matter Tracts \ud83d\udd17",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "What symptom occurs when a patient suffers a lesion selectively severing the arcuate fasciculus while leaving both Broca's and Wernicke's areas intact?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Conduction aphasia: preserved comprehension and fluent spontaneous speech, but severe inability to repeat spoken phrases verbatim",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Complete mutism and loss of all auditory hearing",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Total inability to understand spoken words while repetition is flawless",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Blindness in the right visual field",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Disconnecting the sensory comprehension zone (Wernicke's) from the motor execution zone (Broca's) damages the bridge\u2014producing conduction aphasia, marked by catastrophic repetition failure despite intact comprehension.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Clinical Neuropsychology Reality Check \ud83d\udd2c",
-      "content": "## Beyond the 19th-Century Model\n\nWhile the Wernicke-Geschwind model is historically foundational and conceptually elegant, modern neuroimaging (fMRI, DTI tractography) has shown it is an oversimplification:\n\n* Real-world language relies on widespread distributed networks including the **anterior temporal lobe**, the **insula**, the **basal ganglia**, and the **cerebellum**.\n* Broca's aphasics do suffer subtle syntactic comprehension deficits (e.g., struggling with passive voice: 'The lion was chased by the tiger').\n* Lesions restricted strictly to Broca's cortex produce only mild, temporary dysfluent speech; permanent severe Broca's aphasia requires extensive subcortical damage to the underlying insula and white matter."
+      "title": "Infant-Directed Speech ('Parentese')",
+      "content": "Adults worldwide naturally use higher pitch, slower tempo, exaggerated vowels, and warm melodic contours when talking to babies—making phoneme boundaries clearer and holding infant attention."
     },
     {
-      "id": "s_l1_6",
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Modern Neurological Nuance \ud83c\udfaf",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Review infant speech perception and statistical learning.",
       "quizData": {
-        "id": "q_l1_3",
+        "id": "l1_q1",
         "type": "multiple_choice",
-        "question": "Why do patients with Broca's aphasia struggle to understand the sentence 'The girl was kissed by the boy'?",
+        "question": "Why do 6-month-old infants distinguish non-native speech sounds that 12-month-olds and adults from their culture can no longer tell apart?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Because they cannot rely on simple word order (Agent-Verb-Object) and their syntactic parsing deficits prevent them from decoding passive grammatical structures",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Because they have forgotten the semantic meaning of the words 'boy' and 'girl'",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Because their primary visual cortex is damaged",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Because Broca's aphasia causes profound generalized amnesia",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Perceptual narrowing tunes the auditory system selectively to contrasts meaningful in the child's native language", "isCorrect": true },
+          { "id": "opt2", "text": "Hearing sensitivity declines 50% between 6 and 12 months", "isCorrect": false },
+          { "id": "opt3", "text": "12-month-olds suffer from aphasia", "isCorrect": false },
+          { "id": "opt4", "text": "Parentese erases vowels", "isCorrect": false }
         ],
-        "explanation": "Broca's area is involved in hierarchical syntactic computation; when semantic plausibility cannot determine the subject (both boys and girls can kiss), Broca's aphasics fail to decode passive-voice syntax.",
+        "explanation": "Neural commitment to native categories trades broad universal sensitivity for fast native fluency.",
         "xpReward": 10
       }
     }

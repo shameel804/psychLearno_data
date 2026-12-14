@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_6",
   "chapterId": "ch_6",
-  "title": "Chapter 6 Mastery Quiz: Crowds, Collective Behavior & Bystander Effect",
-  "description": "Demonstrate comprehensive mastery of crowd psychology, Le Bon's contagion, Turner & Killian's emergent norms, Darley & Latané's decision model, and active intervention techniques.",
+  "title": "Chapter 6 Mastery Quiz",
+  "description": "Test your knowledge of Milgram's obedience studies, engaged followership, Hofling's hospital study, CRM, and whistleblowing.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch6_q1",
+      "id": "q_gb_ch6_1",
       "type": "multiple_choice",
-      "question": "What 1895 classic book laid the foundations for early crowd psychology by depicting crowds as primitive and irrational?",
+      "question": "In Stanley Milgram's classic voice-feedback baseline study, roughly what percentage of participants administered the maximum 450-volt shock?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'The Crowd: A Study of the Popular Mind' by Gustave Le Bon",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "'The Social Animal' by Elliot Aronson",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "'Influence' by Robert Cialdini",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "'The Division of Labor' by Émile Durkheim",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "65%", "isCorrect": true },
+        { "id": "b", "text": "1%", "isCorrect": false },
+        { "id": "c", "text": "15%", "isCorrect": false },
+        { "id": "d", "text": "100%", "isCorrect": false }
       ],
-      "explanation": "Gustave Le Bon authored 'The Crowd: A Study of the Popular Mind' in 1895.",
+      "explanation": "Whereas psychiatrists predicted <1%, 65% of ordinary adult participants continued to 450 volts.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q2",
+      "id": "q_gb_ch6_2",
       "type": "multiple_choice",
-      "question": "What is 'Emergent Norm Theory' formulated by Ralph Turner and Lewis Killian (1957)?",
+      "question": "How did increasing shocks in small 15-volt increments contribute to Milgram's high obedience rate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Crowds are not mindless; members develop new, situation-specific social norms through interaction and follow keynoters",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "All crowds automatically dissolve after 15 minutes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Crowd behavior is driven entirely by biological pheromones",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Crowds always follow the laws of parliamentary procedure",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Gradual commitment (foot-in-the-door) made each extra step feel only slightly worse than the previous one", "isCorrect": true },
+        { "id": "b", "text": "Participants didn't know numbers went higher than 15", "isCorrect": false },
+        { "id": "c", "text": "Small steps caused instant amnesia", "isCorrect": false },
+        { "id": "d", "text": "The learner encouraged higher shocks", "isCorrect": false }
       ],
-      "explanation": "Emergent Norm Theory explains that crowds construct new norms to navigate unstructured, crisis situations.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q3",
-      "type": "multiple_choice",
-      "question": "What role does a 'Keynoter' play in Emergent Norm Theory?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "An individual whose distinctive or assertive initial action provides a behavioral template that the crowd adopts as a norm",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A musician hired to play trumpet at political rallies",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A police officer arresting crowd leaders",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A journalist writing notes on a crowd",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Keynoters take decisive action in ambiguous settings, triggering norm crystallization.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q4",
-      "type": "multiple_choice",
-      "question": "What tragic 1964 event in Kew Gardens, Queens, inspired social psychologists to investigate the Bystander Effect?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The stabbing murder of Catherine 'Kitty' Genovese",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The collapse of the Queensboro Bridge",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The assassination of John F. Kennedy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The sinking of a Staten Island ferry",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The murder of Kitty Genovese and reports of unresponsive neighbors inspired Darley and Latané's research.",
+      "explanation": "Once committed at low voltage, stopping later required admitting the earlier shocks were wrong.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q5",
+      "id": "q_gb_ch6_3",
       "type": "multiple_choice",
-      "question": "What is the defining finding of the 'Bystander Effect'?",
+      "question": "When participants in Milgram's touch-proximity condition had to physically press the learner's hand onto a shock plate, how did full obedience change?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Individuals are less likely to offer help to a victim in an emergency when other bystanders are present",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bystanders always attack the emergency responder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "People help faster in large crowds than when alone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Women help in crowds while men flee",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "It dropped from 65% down to 30%", "isCorrect": true },
+        { "id": "b", "text": "It rose to 95%", "isCorrect": false },
+        { "id": "c", "text": "It stayed exactly 65%", "isCorrect": false },
+        { "id": "d", "text": "It dropped to 0%", "isCorrect": false }
       ],
-      "explanation": "The bystander effect demonstrates an inverse relationship between group size and helping behavior.",
+      "explanation": "Direct physical proximity to the victim's suffering reduced obedience substantially.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch6_4",
+      "type": "multiple_choice",
+      "question": "What happened in Milgram's study when the experimenter left the lab and issued orders by telephone?",
+      "options": [
+        { "id": "a", "text": "Full obedience dropped sharply (to ~21%), and some participants pretended to give higher shocks while quietly giving 15 V", "isCorrect": true },
+        { "id": "b", "text": "Obedience doubled to 98%", "isCorrect": false },
+        { "id": "c", "text": "Participants hung up immediately in 100% of cases", "isCorrect": false },
+        { "id": "d", "text": "The learner took over the phone", "isCorrect": false }
+      ],
+      "explanation": "Physical absence of the authority figure sharply weakened compliance.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch6_5",
+      "type": "multiple_choice",
+      "question": "In Milgram's peer-rebellion variation (two confederate co-teachers refused to continue), what happened to the participant's obedience?",
+      "options": [
+        { "id": "a", "text": "Full obedience fell to ~10% (90% defied the experimenter)", "isCorrect": true },
+        { "id": "b", "text": "Participants shocked the confederates too", "isCorrect": false },
+        { "id": "c", "text": "Obedience stayed at 65%", "isCorrect": false },
+        { "id": "d", "text": "Only men defied while women obeyed", "isCorrect": false }
+      ],
+      "explanation": "Peer modeling of disobedience is one of the strongest antidotes to destructive authority.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q6",
-      "type": "multiple_choice",
-      "question": "In Darley and Latané's (1968) Intercom Seizure study, what percentage of participants in the solo condition reported the seizure?",
+      "id": "q_gb_ch6_6",
+      "type": "true_false",
+      "question": "Jerry Burger's 2009 ethical partial replication (stopping at 150 V) found obedience rates comparable to Milgram's 1961 sample, with no significant gender difference.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "85%",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "31%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "0%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "100%",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "85% of solo participants responded rapidly, compared to only 31% in 6-person groups.",
+      "explanation": "True. Roughly 70% continued past the 150 V threshold.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q7",
+      "id": "q_gb_ch6_7",
       "type": "multiple_choice",
-      "question": "In the 'Smoke-Filled Room' experiment (1968), what percentage of participants in the presence of two passive confederates reported the smoke?",
+      "question": "What did Stanley Milgram mean by the 'agentic state'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Only 10%",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "75%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "100%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "50%",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Shifting from feeling personally responsible to viewing oneself as an instrument executing an authority's wishes", "isCorrect": true },
+        { "id": "b", "text": "Refusing all orders assertively", "isCorrect": false },
+        { "id": "c", "text": "Working as a real-estate agent", "isCorrect": false },
+        { "id": "d", "text": "Exerting less effort in a tug-of-war", "isCorrect": false }
       ],
-      "explanation": "90% of subjects in the passive confederate condition sat silently in a smoke-filled room, with only 10% reporting it.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q8",
-      "type": "multiple_choice",
-      "question": "What is the psychological definition of 'Pluralistic Ignorance'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A situation where people privately suspect an emergency exists, but mistakenly assume others know it is safe because everyone maintains a calm outward appearance",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A total lack of formal education across a demographic group",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Willful ignorance of international legal treaties",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An inability to read foreign languages",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Pluralistic ignorance occurs when individuals look to others' calm faces and falsely conclude nothing is wrong.",
+      "explanation": "Milgram hypothesized that entering a hierarchy shifts perceived moral responsibility upward to the authority.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q9",
+      "id": "q_gb_ch6_8",
       "type": "multiple_choice",
-      "question": "What is 'Diffusion of Responsibility' in emergency bystander dynamics?",
+      "question": "What did Haslam and Reicher discover when they examined Milgram's archived recordings of the four standardized prods?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The psychological dilution of personal moral obligation across all perceived witnesses ($Obligation = 1/N$)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The physical evaporation of liquids during high temperatures",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A company delegating work across five departments",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Forgetting who committed a crime",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Almost every participant who heard Prod 4 ('You have no other choice, you must go on') refused to continue, challenging passive 'agentic' obedience", "isCorrect": true },
+        { "id": "b", "text": "Prod 4 produced 100% instant obedience", "isCorrect": false },
+        { "id": "c", "text": "Prods were never used in Milgram's lab", "isCorrect": false },
+        { "id": "d", "text": "Participants laughed throughout all 4 prods", "isCorrect": false }
       ],
-      "explanation": "Diffusion of responsibility divides the psychological burden of intervention among all onlookers.",
+      "explanation": "Obedience relied on appealing to the scientific mission (Prods 2–3), whereas bare coercive command triggered rebellion.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch6_9",
+      "type": "multiple_choice",
+      "question": "How does Haslam and Reicher's 'engaged followership' model explain Milgram-style harm?",
+      "options": [
+        { "id": "a", "text": "Followers actively identify with a seemingly noble cause or authority mission and push through discomfort to advance it", "isCorrect": true },
+        { "id": "b", "text": "Followers fall into a hypnotic coma and forget who they are", "isCorrect": false },
+        { "id": "c", "text": "Followers hate the authority figure from second one", "isCorrect": false },
+        { "id": "d", "text": "Followers never care about goals or values", "isCorrect": false }
+      ],
+      "explanation": "Engaged followership highlights active identification with an authority's framing rather than mindless passivity.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch6_10",
+      "type": "multiple_choice",
+      "question": "In Charles Hofling's (1966) hospital field study, what happened when an unknown doctor phoned nurses to give double the maximum dose of an unlisted drug?",
+      "options": [
+        { "id": "a", "text": "21 out of 22 nurses prepared the unsafe dose before being stopped", "isCorrect": true },
+        { "id": "b", "text": "All 22 nurses hung up immediately", "isCorrect": false },
+        { "id": "c", "text": "Only 1 nurse obeyed", "isCorrect": false },
+        { "id": "d", "text": "Nurses called the police on the doctor", "isCorrect": false }
+      ],
+      "explanation": "Isolated night-shift nurses deferred to a confident physician voice despite clear policy violations.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q10",
+      "id": "q_gb_ch6_11",
       "type": "multiple_choice",
-      "question": "Which cognitive hurdle in Darley and Latané's 5-stage model is blocked by Pluralistic Ignorance?",
+      "question": "What changed in Rank and Jacobson's (1977) replication of Hofling's study where 16 of 18 nurses REFUSED the unsafe order?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Stage 2: Interpreting the event as an emergency",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Stage 1: Noticing the event",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Stage 3: Assuming personal responsibility",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Stage 4: Knowing how to help",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Nurses dealt with a familiar drug (Valium) and could consult peers and hospital references", "isCorrect": true },
+        { "id": "b", "text": "The doctor whispered quietly", "isCorrect": false },
+        { "id": "c", "text": "Nurses were paid extra to refuse", "isCorrect": false },
+        { "id": "d", "text": "Hospital phones were disconnected", "isCorrect": false }
       ],
-      "explanation": "Pluralistic ignorance occurs at Stage 2 when people try to interpret whether ambiguous cues represent an emergency.",
+      "explanation": "Familiarity and peer consultation broke blind deference to authority.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q11",
-      "type": "multiple_choice",
-      "question": "Which cognitive hurdle in the 5-stage model is blocked by Diffusion of Responsibility?",
+      "id": "q_gb_ch6_12",
+      "type": "true_false",
+      "question": "In Robert Cialdini's influence research, superficial symbols of authority (such as titles, suits, or uniforms) can trigger automatic compliance even when the person lacks real legitimacy.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Stage 3: Assuming personal responsibility to act",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Stage 1: Noticing the event",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Stage 2: Interpreting the emergency",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Stage 5: Deciding to implement action",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Diffusion prevents individuals from taking personal ownership (Stage 3) because others could act.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q12",
-      "type": "multiple_choice",
-      "question": "What is 'Audience Inhibition' at Stage 5 of the bystander decision model?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Hesitation to intervene driven by the fear of social embarrassment, overreacting, or making a public mistake",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The legal ban on loud cheering in theaters",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Inability to hear due to loud background crowds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A neurological reflex that paralyzes vocal cords",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Audience inhibition is evaluation apprehension applied to emergency help: fearing public ridicule if one makes an error.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q13",
-      "type": "multiple_choice",
-      "question": "What is Stanley Milgram's (1970) 'Urban Overload Hypothesis' regarding urban bystander behavior?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Dense city environments bombard individuals with excessive sensory stimuli, forcing residents to narrow their attentional focus and miss peripheral distress cues",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cities have higher atmospheric carbon dioxide that impairs memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "City residents lack empathy genes compared to rural residents",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Urban buildings block electromagnetic neural signals",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Milgram showed that urban sensory overload forces attentional filtering, blocking Stage 1 (Noticing).",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q14",
-      "type": "multiple_choice",
-      "question": "In Arthur Beaman et al.'s (1978) study, what was the 'Enlightenment Effect'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Students who were taught about the social psychology of bystander apathy were nearly twice as likely to help a real victim two weeks later",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bright laboratory lighting increased visual acuity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Meditation training produced spiritual detachment from physical pain",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "College graduates earned more money than non-graduates",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Beaman proved that academic education on bystander dynamics inoculates individuals and boosts helping behavior.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q15",
-      "type": "multiple_choice",
-      "question": "If you are injured in a crowd, what is the single most effective way to eliminate diffusion of responsibility among onlookers?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Look directly at one specific person, point at them, and give an explicit directive (e.g., 'You in the blue shirt, call 911!')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Scream 'Somebody help me!' as loudly as possible",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Close your eyes and wait silently for medical professionals",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Insult the crowd to provoke a reaction",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Singling out a specific individual eliminates anonymity and diffusion, concentrating 100% of moral responsibility on them.",
+      "explanation": "True. Authority cues act as mental shortcuts ('click-whirr') unless we pause to verify credentials and evidence.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q16",
+      "id": "q_gb_ch6_13",
       "type": "multiple_choice",
-      "question": "Which of the 5Ds of Bystander Intervention involves non-confrontational tactics like asking the victim for directions or dropping a water bottle?",
+      "question": "Why was Crew Resource Management (CRM) introduced in aviation and later surgical teams?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Distract",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Direct",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Document",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Delegate",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "To flatten rigid hierarchy enough that junior crew can assertively challenge unsafe decisions before disasters occur", "isCorrect": true },
+        { "id": "b", "text": "To forbid co-pilots from speaking in cockpits", "isCorrect": false },
+        { "id": "c", "text": "To remove all checklists", "isCorrect": false },
+        { "id": "d", "text": "To maximize blind obedience to captains", "isCorrect": false }
       ],
-      "explanation": "Distract diffuses interpersonal tension by creating an innocent diversion without confronting the aggressor.",
+      "explanation": "CRM replaces deference-silence with structured assertion protocols and open safety culture.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q17",
+      "id": "q_gb_ch6_14",
       "type": "multiple_choice",
-      "question": "In Piliavin, Rodin, and Piliavin's (1969) Subway Samaritan study on the New York subway, which victim was helped significantly faster and more frequently?",
+      "question": "What does Ira Chaleff's 'courageous follower' model emphasize?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The victim carrying a cane (illness cue) was helped 95% of the time, compared to 50% for the victim carrying a liquor bottle (drunk cue)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The drunk victim was helped three times faster",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Neither victim received any assistance from subway riders",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Subway riders robbed both victims",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Serving the organization's ethical mission by supporting leaders when right and challenging or refusing them when harmful", "isCorrect": true },
+        { "id": "b", "text": "Agreeing with every boss's whim unconditionally", "isCorrect": false },
+        { "id": "c", "text": "Sabotaging every leader regardless of merit", "isCorrect": false },
+        { "id": "d", "text": "Avoiding all responsibility for team outcomes", "isCorrect": false }
       ],
-      "explanation": "Piliavin showed that perceived cost and victim responsibility regulate helping: the ill victim with a cane received immediate help.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q18",
-      "type": "multiple_choice",
-      "question": "In Mark Levine et al.'s (2005) study with soccer fans, what factor determined whether bystanders intervened to help an injured runner?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Whether the injured runner wore a shirt representing the bystander's favored soccer team (in-group social identity)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The runner's running shoe brand",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The weather temperature on the soccer pitch",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The physical height of the runner",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Levine demonstrated that shared social identity (in-group team jersey) dramatically increases bystander intervention.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q19",
-      "type": "multiple_choice",
-      "question": "What is the 'Cyberbystander Effect' in modern digital spaces?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The reduction in likelihood of confronting cyberbullying or flagging misinformation when hundreds of other users are silently viewing the same online post",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A computer virus that spreads through social media apps",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A robot designed to monitor chat rooms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Lag in broadband internet gaming servers",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Online anonymity and visible viewer counts produce digital diffusion of responsibility and pluralistic ignorance.",
+      "explanation": "True organizational loyalty prioritizes the mission and public safety over blind personal flattery.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q20",
+      "id": "q_gb_ch6_15",
       "type": "multiple_choice",
-      "question": "What is the primary ethical and legal rule regarding the 'Document' step in the 5Ds framework?",
+      "question": "Which organizational feature best protects whistleblowers and surfaces early misconduct?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Keep a safe distance, and never post or distribute footage publicly without the victim's explicit consent",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Immediately livestream the footage to social media for monetization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sell the video to the highest bidder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Delete the recording immediately after capturing it",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Confidential reporting channels outside the direct chain of command paired with anti-retaliation enforcement", "isCorrect": true },
+        { "id": "b", "text": "Requiring employees to report misconduct only to the boss committing it", "isCorrect": false },
+        { "id": "c", "text": "Punishing anyone who raises safety concerns", "isCorrect": false },
+        { "id": "d", "text": "Eliminating compliance audits", "isCorrect": false }
       ],
-      "explanation": "Documentation must prioritize victim safety and agency, requiring consent before sharing.",
+      "explanation": "Independent reporting routes and retaliation protection lower the personal cost of ethical dissent.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q21",
-      "type": "multiple_choice",
-      "question": "What is the purpose of Good Samaritan legislation in legal jurisdictions?",
+      "id": "q_gb_ch6_16",
+      "type": "true_false",
+      "question": "Obedient participants in Milgram's original experiment appeared relaxed, cheerful, and indifferent to the learner's screams.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "To protect bystanders who provide reasonable emergency medical care from civil liability and lawsuits",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "To force all citizens to become certified medical doctors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "To punish bystanders who fail to carry first aid kits",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "To pay cash bounties to people who call the police",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Good Samaritan laws remove fear of legal liability, tackling Stage 5 audience inhibition and risk.",
+      "explanation": "False. Many showed acute nervous tension, sweating, trembling, and verbal protests while continuing.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch6_17",
+      "type": "multiple_choice",
+      "question": "Why does pre-committing to explicit ethical 'red lines' help resist Milgram-style moral drift?",
+      "options": [
+        { "id": "a", "text": "It creates a clear boundary beforehand so gradual small escalations cannot quietly normalize unacceptable harm", "isCorrect": true },
+        { "id": "b", "text": "It increases foot-in-the-door compliance", "isCorrect": false },
+        { "id": "c", "text": "It eliminates the need for any laws", "isCorrect": false },
+        { "id": "d", "text": "It increases diffusion of responsibility", "isCorrect": false }
+      ],
+      "explanation": "Clear pre-committed boundaries interrupt incremental slippery-slope rationalization.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q22",
+      "id": "q_gb_ch6_18",
       "type": "multiple_choice",
-      "question": "How did Manning, Levine, and Collins (2007) evaluate the original 1964 media narrative of the Kitty Genovese murder?",
+      "question": "In a hospital 'stop-the-line' safety culture, if a surgical nurse spots a wrong-site mark, what should happen?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They found that the claim of 38 eyewitnesses who passively watched from windows was an unsubstantiated media myth that distorted historical reality",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They proved there were actually over 500 witnesses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They concluded that Kitty Genovese never actually existed",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They verified that the New York Times article was 100% mathematically precise",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Any team member has protected authority to pause the procedure immediately until verified—without fear of retaliation", "isCorrect": true },
+        { "id": "b", "text": "The nurse must stay silent because the surgeon ranks higher", "isCorrect": false },
+        { "id": "c", "text": "The team waits until after surgery to mention it", "isCorrect": false },
+        { "id": "d", "text": "Only the hospital CEO can pause surgery", "isCorrect": false }
       ],
-      "explanation": "Manning et al. demonstrated that court transcripts and police logs contradicted the sensationalized '38 silent witnesses' headline.",
+      "explanation": "Empowering every team member to pause for safety directly counters lethal authority deference.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch6_19",
+      "type": "multiple_choice",
+      "question": "In Milgram's Bridgeport commercial-office variation (no Yale affiliation), how did 450-V obedience compare with the Yale campus baseline?",
+      "options": [
+        { "id": "a", "text": "It dropped noticeably (to ~47.5%), yet nearly half of participants still obeyed", "isCorrect": true },
+        { "id": "b", "text": "It dropped to 0%", "isCorrect": false },
+        { "id": "c", "text": "It rose to 95%", "isCorrect": false },
+        { "id": "d", "text": "Participants refused to enter the building", "isCorrect": false }
+      ],
+      "explanation": "Institutional prestige boosted obedience, though substantial compliance persisted even in a modest office.",
       "xpReward": 10,
       "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch6_20",
+      "type": "multiple_choice",
+      "question": "If you ever suspect an authority figure is pressuring you into an unethical shortcut, what two-step check helps break 'click-whirr' compliance?",
+      "options": [
+        { "id": "a", "text": "Ask 'Is this authority genuinely legitimate/expert here?' and consult an independent peer outside the immediate pressure bubble", "isCorrect": true },
+        { "id": "b", "text": "Comply immediately and ask questions next year", "isCorrect": false },
+        { "id": "c", "text": "Focus only on their expensive suit or title", "isCorrect": false },
+        { "id": "d", "text": "Assume nobody else cares", "isCorrect": false }
+      ],
+      "explanation": "Verifying legitimacy and consulting a trusted peer mirror the two most powerful moderators in Milgram and Rank & Jacobson.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

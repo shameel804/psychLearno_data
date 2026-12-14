@@ -1,189 +1,77 @@
 {
   "id": "sq_abnormal_psychology_2",
-  "title": "Trauma, Mood & Psychosis: The Clinical Crossroads",
-  "triggerChapterIndex": 4,
+  "title": "Anxiety, OCD & Mood Differential Clinic",
+  "triggerChapterIndex": 3,
   "metadata": {
     "type": "scenario_analysis"
   },
   "questions": [
     {
-      "id": "sq2_q1",
+      "id": "sq_ab_2_q1",
       "type": "multiple_choice",
-      "question": "Scenario 1: A combat veteran hears a loud firecracker at a festival, instantly dives behind a dumpster, smells diesel smoke, and believes he is under sniper attack. Which neurobiological failure explains why he experiences the trauma in the present moment?",
+      "question": "What maintains avoidance in phobias and panic disorder according to Mowrer's Two-Factor Theory?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hippocampal failure to encode a chronological spatial-temporal time-stamp on the trauma memory",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete surgical excision of the amygdala",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Hyperactivity of the prefrontal inhibitory brake",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Excessive production of slow-wave sleep spindles",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Classical conditioning acquires fear, and negative reinforcement (anxiety drops when escaping/avoiding) maintains avoidance", "isCorrect": true },
+        { "id": "b", "text": "Positive reinforcement from hugging spiders", "isCorrect": false },
+        { "id": "c", "text": "Purely conscious logical choice", "isCorrect": false },
+        { "id": "d", "text": "Genetic mutation during panic attacks", "isCorrect": false }
       ],
-      "explanation": "Hippocampal dysfunction prevents temporal contextualization, causing traumatic memory fragments to feel present.",
-      "xpReward": 20,
+      "explanation": "Because avoiding prevents discovering the feared outcome doesn't happen, fear stays locked in—which is why exposure breaks the loop!",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_ab_2_q2",
+      "type": "multiple_choice",
+      "question": "What is the gold-standard behavioral therapy for Obsessive-Compulsive Disorder (OCD)?",
+      "options": [
+        { "id": "a", "text": "Exposure and Response Prevention (ERP)", "isCorrect": true },
+        { "id": "b", "text": "Psychoanalytic dream free association", "isCorrect": false },
+        { "id": "c", "text": "Encouraging extra reassurance rituals", "isCorrect": false },
+        { "id": "d", "text": "Strict avoidance of all triggers", "isCorrect": false }
+      ],
+      "explanation": "ERP pairs triggering cues with refraining from compulsions so anxiety extinguishes naturally.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq2_q2",
+      "id": "sq_ab_2_q3",
       "type": "multiple_choice",
-      "question": "Scenario 2: A 24-year-old student experiences a 9-day period of continuous euphoria, sleeps 2 hours a night, spends $25,000 on sports cars, and claims to be an immortal archangel. What diagnosis is established?",
+      "question": "What is the key diagnostic distinction between Bipolar I Disorder and Bipolar II Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Bipolar I Disorder (Manic Episode)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bipolar II Disorder (Hypomanic Episode)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Major Depressive Disorder with catatonia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cyclothymic Disorder",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Bipolar I requires at least one full manic episode (severe impairment, psychosis, or >=7 days), whereas Bipolar II involves hypomania (>=4 days) plus at least one major depressive episode", "isCorrect": true },
+        { "id": "b", "text": "Bipolar II has zero depressive episodes", "isCorrect": false },
+        { "id": "c", "text": "Bipolar I lasts only 2 hours", "isCorrect": false },
+        { "id": "d", "text": "Bipolar II is milder in suicide risk (actually false—suicide risk is high in both!)", "isCorrect": false }
       ],
-      "explanation": "A manic episode lasting $\\ge 1$ week with grandiosity, decreased sleep, and psychosis establishes Bipolar I Disorder.",
-      "xpReward": 20,
+      "explanation": "Full mania defines Bipolar I; hypomania plus Major Depression defines Bipolar II.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_ab_2_q4",
+      "type": "true_false",
+      "question": "Asking a distressed person directly and compassionately if they are having thoughts of suicide plants the idea in their head and increases risk.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False! Research consistently proves asking directly reduces distress, opens support, and does NOT increase suicidal ideation.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq2_q3",
+      "id": "sq_ab_2_q5",
       "type": "multiple_choice",
-      "question": "Scenario 3: A patient presents with flat affect, poverty of speech (alogia), and sits in a chair staring at a wall for 14 hours (avolition). How are these symptoms classified in Schizophrenia?",
+      "question": "In Aaron Beck's Cognitive Triad of Depression, a depressed person holds negative beliefs about:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Negative symptoms (the Deficit Syndrome)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Positive psychotic symptoms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Catatonic motor excitement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Delusions of reference",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The Self ('I am worthless'), the World ('No one cares'), and the Future ('Nothing will ever improve')", "isCorrect": true },
+        { "id": "b", "text": "Id, Ego, and Superego", "isCorrect": false },
+        { "id": "c", "text": "Past, Present, and Grammar", "isCorrect": false },
+        { "id": "d", "text": "Dopamine, Serotonin, and GABA", "isCorrect": false }
       ],
-      "explanation": "The 5 A's represent negative symptoms—the loss or diminution of normal behavioral and emotional functioning.",
-      "xpReward": 20,
-      "difficulty": 1
-    },
-    {
-      "id": "sq2_q4",
-      "type": "multiple_choice",
-      "question": "Scenario 4: A recovering schizophrenia patient takes his antipsychotic medication daily, but returns home to parents who constantly berate him as lazy and intrude on his privacy. What is the predicted clinical outcome?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Significantly elevated risk of psychotic relapse due to high family Expressed Emotion (EE)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Immediate permanent elimination of all negative symptoms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Zero impact because medication completely neutralizes all social stress",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spontaneous transition into bipolar hypomania",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "High family Expressed Emotion (criticism, hostility, over-involvement) drastically accelerates relapse.",
-      "xpReward": 20,
-      "difficulty": 1
-    },
-    {
-      "id": "sq2_q5",
-      "type": "multiple_choice",
-      "question": "Scenario 5: A client surviving childhood domestic captivity presents with chronic affective instability, persistent toxic shame/worthlessness, and chronic inability to sustain friendships, alongside PTSD flashbacks. Under ICD-11, what is the diagnosis?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Complex Post-Traumatic Stress Disorder (C-PTSD)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Acute Stress Disorder (ASD)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Adjustment Disorder with anxious mood",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Dissociative Amnesia with fugue",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "ICD-11 Complex PTSD requires core PTSD symptoms plus all three Disturbances in Self-Organization (DSO).",
-      "xpReward": 20,
-      "difficulty": 1
-    },
-    {
-      "id": "sq2_q6",
-      "type": "multiple_choice",
-      "question": "Scenario 6: A depressed patient refuses to leave bed, believing: 'I will go for a walk once I feel motivated.' Why does Behavioral Activation reject this logic?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Depression depletes spontaneous motivation; action must precede motivation to jump-start dopamine reward circuits",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Walking is medically dangerous for depressed patients",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Motivation only occurs during deep REM sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Depression is caused by excess physical exercise",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Behavioral activation operates on the core principle that action precedes motivation.",
-      "xpReward": 20,
+      "explanation": "Cognitive Behavioral Therapy helps clients test and revise these distorted automatic beliefs.",
+      "xpReward": 10,
       "difficulty": 1
     }
   ]

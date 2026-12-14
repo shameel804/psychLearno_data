@@ -1,19 +1,23 @@
 {
   "id": "project1",
-  "title": "Clinical Neuroanatomy Portfolio: Localizing Brain Lesions in Acute Neurological Cases",
-  "description": "Synthesize neuroanatomical knowledge to analyze three detailed neurological case studies, identifying lesion loci and predicting clinical deficits.",
-  "difficulty": "Intermediate",
-  "estimatedHours": "3-5",
-  "problemStatement": "You are a clinical neurobiology resident appointed to author a comprehensive diagnostic neurology portfolio analyzing three complex acute patient presentations:\n\n* **Case 1 (The Mute Reacher)**: A 62-year-old patient who exhibits severe non-fluent, telegraphic speech with intact auditory comprehension, accompanied by spastic right arm hemiparesis and a positive Babinski sign.\n* **Case 2 (The Balance and Vibration Paradox)**: A 48-year-old patient presenting with a broad-based staggering gait, intention tremors when reaching for targets, dysdiadochokinesia (inability to perform rapid alternating hand movements), but completely intact touch, pain, and position sense.\n* **Case 3 (The Split Vision Mystery)**: A 35-year-old who suffered an ischemic stroke causing total visual agnosia and prosopagnosia while maintaining flawless motor reaching, eye tracking, and tactile identification.\n\nYour portfolio must provide a rigorous anatomical, physiological, and clinical breakdown for each case.",
+  "title": "Action Potential & Synapse Walkthrough",
+  "description": "Map the ionic and chemical sequence carrying a signal from dendrite to postsynaptic receptor.",
+  "difficulty": "Beginner",
+  "estimatedHours": "2-3",
+  "problemStatement": "Write a step-by-step physiological trace of neural communication: start at graded dendritic potentials (EPSPs and IPSPs), cross the threshold at the axon hillock, track Na⁺ and K⁺ channel gating during an action potential, and finish with Ca²⁺-triggered neurotransmitter release and signal termination at the synapse.",
   "requirements": [
-    "Localize the primary lesion site for each case with anatomical precision (e.g., left inferior frontal gyrus / Broca's area with adjacent precentral gyrus; cerebellar hemisphere/vermis; bilateral ventral occipitotemporal cortex / fusiform gyrus).",
-    "Contrast the Upper Motor Neuron (UMN) signs in Case 1 (spasticity, hyperreflexia, Babinski sign) with Lower Motor Neuron (LMN) lesions.",
-    "Differentiate the intention tremor in Case 2 from the resting tremor characteristic of basal ganglia substantia nigra degeneration in Parkinson's disease.",
-    "Map the dual visual streams in Case 3, detailing the divergent functions of the dorsal ('where/how') vs. ventral ('what') pathways.",
-    "Recommend specific structural and functional neuroimaging modalities (e.g., T1/T2 MRI, DTI, or fMRI) to confirm the anatomical diagnosis in each patient."
+    "Include exact ion movements (Na⁺ influx, K⁺ efflux, Ca²⁺ entry) and approximate voltage milestones (−70 mV resting, −55 mV threshold, +30 mV peak).",
+    "Explain why myelin and nodes of Ranvier accelerate conduction via saltatory conduction.",
+    "Describe three ways neurotransmitters are cleared from the synaptic cleft."
   ],
   "hints": [
-    "Hint 1: Broca's area lies immediately adjacent to the primary motor cortex representation for the face and upper arm in the left frontal lobe.",
-    "Hint 2: Cerebellar damage produces ipsilateral motor ataxia and intention tremor, whereas basal ganglia lesions produce involuntary movements at rest."
+    "Keep EPSPs/IPSPs graded and local, whereas the action potential is all-or-none.",
+    "Distinguish absolute and relative refractory periods.",
+    "Clearance mechanisms include reuptake transporters, enzymatic breakdown, and diffusion."
+  ],
+  "rubric": [
+    "Accurate ionic sequence and polarity changes",
+    "Clear distinction between electrical axonal conduction and chemical synaptic transmission",
+    "Complete explanation of signal termination"
   ]
 }

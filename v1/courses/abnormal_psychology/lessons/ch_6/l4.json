@@ -1,140 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_6",
-  "title": "The Alternative DSM-5 Dimensional Model (AMPD)",
-  "description": "Deconstruct Section III Level of Personality Functioning (LPFS Criterion A) and the Big Five maladaptive trait facets (Criterion B).",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Dimensional Psychopathology",
+  "title": "Cluster C: Avoidant, Dependent & OCPD",
+  "description": "Differentiate Avoidant PD from Social Anxiety, Dependent PD, and OCPD from OCD.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Cluster C (Anxious/Fearful)",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Why the Categorical PD Model Is Broken ⚠️",
-      "content": "# The Revolution in Classification\n\nFor four decades, the traditional 10 categorical personality disorders suffered from severe, crippling psychometric flaws:\n\n1. **Astronomical Comorbidity**: If a patient meets criteria for one personality disorder, they statistically qualify for an average of **three to four distinct PD diagnoses**! Categories are not clean, separate entities.\n2. **Extreme Within-Category Heterogeneity**: Two patients can both meet criteria for Borderline Personality Disorder while sharing only **one solitary symptom in common**!\n3. **Arbitrary Diagnostic Cutoffs**: Requiring 5 of 9 symptoms means a patient with 4 debilitating symptoms receives no official diagnosis.\n4. **Poor Stability Over Time**: Longitudinal studies revealed that patients frequently drift in and out of categorical criteria within 1–2 years.\n\nTo rescue personality pathology, DSM-5 introduced the **Alternative Model for Personality Disorders (AMPD)** in Section III (Emerging Models)."
+      "title": "Avoidant Personality Disorder vs. Social Anxiety",
+      "content": "Cluster C (anxious/fearful) features three patterns:\n- Avoidant PD: pervasive social inhibition, feelings of inadequacy, and hypersensitivity to criticism. Unlike Schizoid PD (which genuinely prefers solitude), Avoidant individuals deeply CRAVE love and acceptance yet stay away out of terror of humiliation—overlapping closely with severe generalized Social Anxiety Disorder."
     },
     {
-      "id": "s_l4_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Dependent Personality Disorder",
+      "content": "Dependent PD involves an excessive, pervasive need to be taken care of—submissive clinging, difficulty making everyday decisions without constant reassurance, and urgent fear of being left to fend for oneself. Clinicians must weigh cultural norms carefully so respectful interdependent family consulting isn't mislabeled!"
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Obsessive-Compulsive PD (OCPD) vs. OCD",
+      "content": "OCPD is preoccupation with orderliness, perfectionism, and mental/interpersonal control at the expense of flexibility and efficiency (workaholism, moral rigidity, hoarding worn-out items). Key difference from OCD: OCPD lacks true intrusive obsessions/compulsions and is typically EGO-SYNTONIC ('If everyone just followed my exact rules, life would be better!')."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Flaws of Categorical PDs 📊",
-      "content": "",
+      "title": "Quick Check: Avoidant vs. Schizoid & OCPD vs. OCD",
+      "content": "Distinguish Cluster C patterns cleanly.",
       "quizData": {
-        "id": "q_ch6_l4_1",
+        "id": "q_ab_ch6_l4_1",
         "type": "multiple_choice",
-        "question": "What is a major empirical limitation of the traditional 10 categorical personality disorder diagnoses in DSM-5?",
+        "question": "How does Avoidant Personality Disorder differ from Schizoid Personality Disorder?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "High comorbidity, arbitrary cutoffs, and severe heterogeneity within the same diagnostic label",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "They cannot be printed on paper manuals",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "They only apply to infants under 6 months old",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They require blood tests that take 4 years to process",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "People with Avoidant PD deeply desire closeness yet avoid it out of fear of rejection, whereas people with Schizoid PD feel genuinely indifferent to close relationships", "isCorrect": true },
+          { "id": "b", "text": "Avoidant PD involves magical thinking", "isCorrect": false },
+          { "id": "c", "text": "Schizoid PD craves constant applause", "isCorrect": false },
+          { "id": "d", "text": "They are identical diagnoses", "isCorrect": false }
         ],
-        "explanation": "Categorical personality diagnosis suffers from massive comorbidity (overlap), arbitrary diagnostic thresholds, and extreme patient heterogeneity.",
+        "explanation": "Both appear socially isolated on the surface, yet their internal desire for connection is completely opposite.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l4_3",
+      "id": "s5",
       "type": "text",
-      "title": "Criterion A: Level of Personality Functioning (LPFS) ⚖️",
-      "content": "## Measuring Core Character Impairment\n\nUnder the AMPD framework, a clinician first evaluates **Criterion A**: Does the individual possess significant personality impairment across two foundational spheres?\n\n### 1. Self Functioning\n* **Identity**: Experience of oneself as unique, with clear boundaries between self and others; stability of self-esteem and accuracy of self-appraisal; capacity for a range of emotional experience.\n* **Self-Direction**: Pursuit of coherent and meaningful short-term and life goals; constructive and prosocial internal standards of behavior; ability to productively self-reflect.\n\n### 2. Interpersonal Functioning\n* **Empathy**: Comprehension and appreciation of others' experiences and motivations; tolerance of differing perspectives; understanding the effects of one's own behavior on others.\n* **Intimacy**: Depth and duration of connection with others; desire and capacity for closeness; mutuality of regard reflected in interpersonal behavior.\n\n*The Scale*: Rated on a 5-point continuum from **Level 0 (Little or no impairment)** to **Level 4 (Extreme impairment)**. A diagnosis of personality disorder requires at least **Level 2 (Moderate impairment)**."
+      "title": "Treating Cluster C",
+      "content": "Cognitive Behavioral Therapy, social-skills/assertiveness training, and graded exposure help Avoidant and Dependent clients build self-efficacy, while CBT/ACT flexibility helps OCPD clients loosen rigid perfectionism."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: AMPD Criterion A 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch6_l4_2",
-        "type": "multiple_choice",
-        "question": "What two core domains are evaluated under Criterion A (Level of Personality Functioning) in the DSM-5 Alternative Model?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Self Functioning (Identity, Self-Direction) and Interpersonal Functioning (Empathy, Intimacy)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Cardiovascular output and pulmonary oxygenation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Financial credit score and driving velocity",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Typing speed and visual acuity",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Criterion A assesses the universal severity of personality impairment across Self (Identity, Self-Direction) and Interpersonal (Empathy, Intimacy) capacities.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
-      "type": "text",
-      "title": "Criterion B: The Five Pathological Trait Domains 🧬",
-      "content": "## The Maladaptive Big Five\n\nIf Criterion A impairment is present, **Criterion B** determines the unique stylistic coloring of the personality disorder by evaluating **25 specific trait facets** organized under **Five Broad Maladaptive Domains**:\n\n| Maladaptive Trait Domain | Normal Big Five Counterpart | Core Pathological Facets |\n| :--- | :--- | :--- |\n| **Negative Affectivity** | Neuroticism vs. Emotional Stability | Emotional lability, anxiousness, separation insecurity, submissiveness, depressivity |\n| **Detachment** | Low Extraversion (Introversion) | Social withdrawal, social detachment, intimacy avoidance, anhedonia, restricted affectivity |\n| **Antagonism** | Low Agreeableness | Manipulativeness, deceitfulness, grandiosity, attention seeking, callousness, hostility |\n| **Disinhibition** | Low Conscientiousness | Irresponsibility, impulsivity, distractibility, risk taking, rigid perfectionism (low disinhibition) |\n| **Psychoticism** | High Openness to Experience (Unconventionality) | Unusual beliefs and experiences, eccentricity, cognitive and perceptual dysregulation |"
-    },
-    {
-      "id": "s_l4_6",
-      "type": "quiz",
-      "title": "Quick Check: AMPD Trait Domains 🧩",
-      "content": "",
-      "quizData": {
-        "id": "q_ch6_l4_3",
-        "type": "multiple_choice",
-        "question": "In the DSM-5 Alternative Model (Criterion B), which pathological trait domain represents the maladaptive extreme of low Agreeableness, featuring manipulativeness, grandiosity, and callousness?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Antagonism",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Negative Affectivity",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Detachment",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Disinhibition",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Antagonism corresponds to the negative pole of Agreeableness, capturing interpersonal antipathy, deceitfulness, and callous exploitation.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_7",
-      "type": "exercise",
-      "title": "Clinical Exercise: Profiling BPD Under the AMPD 🩺",
-      "content": "## Dimensional Case Conceptualization\n\nUnder the Alternative Model, Borderline Personality Disorder is formulated not as a rigid checklist, but as:\n1. **Criterion A**: Moderate or greater impairment in personality functioning (marked identity instability and intense, conflicted intimacy).\n2. **Criterion B Traits**:\n   * *Negative Affectivity*: Emotional lability, anxiousness, separation insecurity, depressivity.\n   * *Disinhibition*: Impulsivity, risk taking.\n   * *Antagonism*: Hostility.\n* *Result*: A rich, granular psychological profile that guides individualized therapy rather than assigning a stigmatizing binary label."
+      "id": "s6",
+      "type": "warning",
+      "title": "Respect Cultural Interdependence in Cluster C",
+      "content": "Deferring major career or marriage decisions to elders in collectivist traditions is normal cultural respect—not Dependent Personality Disorder."
     }
   ]
 }

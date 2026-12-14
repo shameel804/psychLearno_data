@@ -1,668 +1,282 @@
 {
   "id": "quiz_ch_6",
   "chapterId": "ch_6",
-  "title": "Chapter 6 Mastery Quiz: Endocrine System, Circadian Rhythms & Sleep",
-  "description": "Test your mastery of the HPA axis, cortisol regulation, the SCN master clock, sleep architecture, glymphatic clearance, and sleep disorders.",
+  "title": "Chapter 6 Mastery Quiz",
+  "description": "Assess your understanding of vision, hearing, vestibular balance, touch/pain, and motor control.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch6_q1",
       "type": "multiple_choice",
-      "question": "What is the primary master clock governing circadian rhythms in the mammalian brain?",
+      "question": "How do retinal cones differ from rods?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Suprachiasmatic Nucleus (SCN) of the anterior hypothalamus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Pineal gland exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Substantia nigra",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cerebellar cortex",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Cones support bright-light color vision and sharp foveal acuity, whereas rods excel in dim light and peripheral motion", "isCorrect": true },
+        { "id": "opt2", "text": "Rods detect color while cones work only in pitch darkness", "isCorrect": false },
+        { "id": "opt3", "text": "Cones are located only in the optic nerve blind spot", "isCorrect": false },
+        { "id": "opt4", "text": "Rods connect directly to the cerebellum", "isCorrect": false }
       ],
-      "explanation": "The SCN in the hypothalamus contains cell-autonomous molecular pacemakers that synchronize internal circadian timing.",
+      "explanation": "Cones cluster in the fovea for high-acuity color vision; rods dominate peripheral night vision.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch6_q2",
       "type": "multiple_choice",
-      "question": "In the HPA stress axis, what hormone is secreted by the hypothalamus to stimulate ACTH release from the anterior pituitary?",
+      "question": "Why does everyone have a physiological 'blind spot' in each eye?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Corticotropin-Releasing Hormone (CRH)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Thyroid-Stimulating Hormone (TSH)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Melatonin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Growth Hormone",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Where retinal ganglion cell axons exit as the optic nerve (optic disc), there are no photoreceptors", "isCorrect": true },
+        { "id": "opt2", "text": "The cornea blocks light from hitting the fovea", "isCorrect": false },
+        { "id": "opt3", "text": "V1 cortex deletes the center of vision", "isCorrect": false },
+        { "id": "opt4", "text": "Rods absorb all incoming photons before cones see them", "isCorrect": false }
       ],
-      "explanation": "CRH is synthesized in the paraventricular nucleus of the hypothalamus and triggers pituitary ACTH secretion.",
+      "explanation": "The optic disc lacks rods and cones, though the brain fills in the gap seamlessly.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch6_q3",
       "type": "multiple_choice",
-      "question": "Which endocrine gland synthesizes and secretes the primary glucocorticoid stress hormone Cortisol?",
+      "question": "What happens at the optic chiasm?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Adrenal cortex",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Posterior pituitary",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Thyroid gland",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Thymus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Axons from the nasal half of each retina cross to the opposite hemisphere so the right visual field goes to the left cortex and vice versa", "isCorrect": true },
+        { "id": "opt2", "text": "Both eyes merge into a single nerve going only to the right hemisphere", "isCorrect": false },
+        { "id": "opt3", "text": "Sound and vision signals swap pathways", "isCorrect": false },
+        { "id": "opt4", "text": "Photoreceptors regenerate", "isCorrect": false }
       ],
-      "explanation": "The adrenal cortex (specifically the zona fasciculata) secretes cortisol in response to circulating ACTH.",
+      "explanation": "Partial crossing at the optic chiasm routes contralateral visual fields to each hemisphere.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch6_q4",
       "type": "multiple_choice",
-      "question": "What is the biological effect of chronic elevated cortisol on hippocampal CA3/CA1 pyramidal neurons?",
+      "question": "Which cortical visual pathway runs from V1 into the inferior temporal lobe and specializes in object and face recognition ('what')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Dendritic retraction, loss of spines, and neurotoxic vulnerability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Massive acceleration of neurogenesis by 500%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Immediate calcification into bone tissue",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Increased synaptic resistance to glutamate excitotoxicity",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Ventral stream", "isCorrect": true },
+        { "id": "opt2", "text": "Dorsal stream", "isCorrect": false },
+        { "id": "opt3", "text": "Spinothalamic tract", "isCorrect": false },
+        { "id": "opt4", "text": "Corticospinal tract", "isCorrect": false }
       ],
-      "explanation": "Chronic hypercortisolemia causes dendritic atrophy and synaptic loss in the hippocampus, impairing negative feedback shut-off.",
+      "explanation": "The ventral ('what') stream identifies objects, whereas the dorsal ('where/how') stream guides spatial action.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch6_q5",
       "type": "multiple_choice",
-      "question": "What natural environmental cue is the primary Zeitgeber for entraining the human master circadian clock?",
+      "question": "A patient with dorsal stream parietal damage can name a pencil accurately by sight, yet reaches awkwardly and misses it. This condition is:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Sunlight (ambient light exposure)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Ambient air humidity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Atmospheric barometric pressure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Earth's magnetic pole fluctuations",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Optic ataxia", "isCorrect": true },
+        { "id": "opt2", "text": "Visual agnosia", "isCorrect": false },
+        { "id": "opt3", "text": "Prosopagnosia", "isCorrect": false },
+        { "id": "opt4", "text": "Broca's aphasia", "isCorrect": false }
       ],
-      "explanation": "Light is the predominant Zeitgeber that entrains human circadian rhythms via the retinohypothalamic tract.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch6_q6",
-      "type": "multiple_choice",
-      "question": "Intrinsically Photosensitive Retinal Ganglion Cells (ipRGCs) are most sensitive to which wavelength spectrum of light?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Blue light (460 to 480 nanometers)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Far-red light (700 nanometers)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Infrared light",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Ultraviolet-C light",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Melanopsin in ipRGCs exhibits peak absorption around 480 nm (blue light spectrum).",
+      "explanation": "Optic ataxia impairs visually guided reaching while sparing conscious object recognition.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q7",
+      "id": "ch6_q6",
       "type": "multiple_choice",
-      "question": "Which endocrine gland synthesizes Melatonin under the regulatory control of the SCN?",
+      "question": "In the inner ear, which snail-shaped structure houses the basilar membrane and auditory hair cells?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Pineal gland",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Anterior pituitary",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Adrenal medulla",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Parathyroid glands",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Cochlea", "isCorrect": true },
+        { "id": "opt2", "text": "Cornea", "isCorrect": false },
+        { "id": "opt3", "text": "Semicircular canal", "isCorrect": false },
+        { "id": "opt4", "text": "Pinna", "isCorrect": false }
       ],
-      "explanation": "The pineal gland converts serotonin into melatonin during nocturnal darkness, signaling biological night.",
+      "explanation": "The cochlea transduces fluid pressure waves into auditory nerve action potentials.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
+      "id": "ch6_q7",
+      "type": "multiple_choice",
+      "question": "According to place theory of pitch perception, where along the basilar membrane do high-frequency sounds produce peak vibration?",
+      "options": [
+        { "id": "opt1", "text": "Near the stiff, narrow base close to the oval window", "isCorrect": true },
+        { "id": "opt2", "text": "At the wide, floppy apex", "isCorrect": false },
+        { "id": "opt3", "text": "Inside the semicircular canals", "isCorrect": false },
+        { "id": "opt4", "text": "Outside the eardrum", "isCorrect": false }
+      ],
+      "explanation": "High pitches vibrate the stiff base; low pitches travel further toward the flexible apex.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
       "id": "ch6_q8",
       "type": "multiple_choice",
-      "question": "Which brain waves predominate during calm, relaxed wakefulness with eyes closed?",
+      "question": "How does the brain localize a sound source to your left versus your right?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Alpha waves (8 to 12 Hz)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Beta waves (13 to 30 Hz)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Delta waves (0.5 to 4 Hz)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Gamma waves (>40 Hz)",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "By detecting tiny interaural time differences and intensity (level) differences between the two ears", "isCorrect": true },
+        { "id": "opt2", "text": "By using retinal cones", "isCorrect": false },
+        { "id": "opt3", "text": "By measuring cerebrospinal fluid temperature", "isCorrect": false },
+        { "id": "opt4", "text": "By turning off the auditory cortex in one hemisphere", "isCorrect": false }
       ],
-      "explanation": "Alpha oscillations emerge prominently over the occipital cortex when an individual rests quietly with eyes shut.",
+      "explanation": "Brainstem auditory nuclei compare arrival timing and sound intensity across both ears.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch6_q9",
       "type": "multiple_choice",
-      "question": "What are Sleep Spindles in polysomnography?",
+      "question": "Which vestibular structures detect linear acceleration (like an elevator starting) and static head tilt relative to gravity?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Brief 11-16 Hz bursts of rhythmic EEG activity generated by the thalamus during Stage N2 sleep",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sudden violent muscle contractions of the legs during REM sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Slow delta waves of less than 1 Hz in Stage N3 sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Artifacts produced by cardiac pacemaker leads",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Otolith organs (utricle and saccule)", "isCorrect": true },
+        { "id": "opt2", "text": "Pacinian corpuscles", "isCorrect": false },
+        { "id": "opt3", "text": "Rods and cones", "isCorrect": false },
+        { "id": "opt4", "text": "LGN nuclei", "isCorrect": false }
       ],
-      "explanation": "Sleep spindles are 11-16 Hz bursts generated by the thalamic reticular nucleus in N2 sleep that aid memory consolidation.",
+      "explanation": "Otolith crystals shift across gelatinous hair-cell beds during linear acceleration and gravity tilt.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch6_q10",
       "type": "multiple_choice",
-      "question": "What is the primary function of K-complexes observed during Stage N2 sleep?",
+      "question": "Which sensory receptors detect tissue-damaging heat, pressure, or chemical injury to initiate pain signaling?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Protecting sleep continuity by suppressing cortical processing of non-threatening environmental noises",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Triggering immediate emotional crying",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Stimulating saliva secretion to prevent dry mouth",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Accelerating heart rate during intense nightmare dreams",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Nociceptors", "isCorrect": true },
+        { "id": "opt2", "text": "Photoreceptors", "isCorrect": false },
+        { "id": "opt3", "text": "Otoliths", "isCorrect": false },
+        { "id": "opt4", "text": "Mirror neurons", "isCorrect": false }
       ],
-      "explanation": "K-complexes provide isolated cortical down-states that protect sleep continuity from disruptive ambient sounds.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q11",
-      "type": "multiple_choice",
-      "question": "Stage N3 Slow-Wave Sleep (SWS) is electrophysiologically characterized by which prominent waves?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "High-amplitude, ultra-slow Delta waves (0.5 to 4 Hz)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Rapid, low-voltage Beta waves (15 to 25 Hz)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sawtooth waves only",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Continuous absence of any electrical voltage",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Stage N3 (deep slow-wave sleep) requires delta waves occupying more than 20% of an epoch.",
+      "explanation": "Nociceptors are free nerve endings tuned to potentially harmful mechanical, thermal, or chemical stimuli.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q12",
+      "id": "ch6_q11",
       "type": "multiple_choice",
-      "question": "During which sleep stage does the highest surge of human Growth Hormone (GH) release occur?",
+      "question": "Which midbrain region plays a central role in descending pain inhibition by releasing endorphins to close the spinal pain gate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Stage N3 Slow-Wave Sleep",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "REM Sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Stage N1 Sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "During wakefulness immediately before breakfast",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Periaqueductal gray (PAG)", "isCorrect": true },
+        { "id": "opt2", "text": "Primary visual cortex", "isCorrect": false },
+        { "id": "opt3", "text": "Fovea", "isCorrect": false },
+        { "id": "opt4", "text": "Cochlea", "isCorrect": false }
       ],
-      "explanation": "Pulsatile secretion of growth hormone peaks sharply during slow-wave sleep (N3), supporting tissue repair and protein synthesis.",
+      "explanation": "The PAG activates descending serotonergic/noradrenergic pathways that inhibit dorsal-horn pain transmission.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch6_q12",
+      "type": "true_false",
+      "question": "Phantom limb pain shows that pain perception is generated by central brain and spinal circuits rather than solely by active skin receptors.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Even after limb loss, cortical remapping and central firing can produce vivid pain perceptions.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch6_q13",
       "type": "multiple_choice",
-      "question": "What is the biological mechanism preventing people from physically acting out their dreams during REM sleep?",
+      "question": "Which cortical region plans and sequences complex multi-step motor actions just before primary motor cortex executes them?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Active motor atonia driven by pontine inhibitory projections using glycine and GABA to paralyze spinal motor neurons",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Total exhaustion of ATP inside muscle fibers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Temporary disconnection of the optic nerves from the thalamus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Complete closure of the spinal central canal",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Premotor cortex and supplementary motor area (SMA)", "isCorrect": true },
+        { "id": "opt2", "text": "Primary auditory cortex", "isCorrect": false },
+        { "id": "opt3", "text": "Occipital V1", "isCorrect": false },
+        { "id": "opt4", "text": "Retinal ganglion layer", "isCorrect": false }
       ],
-      "explanation": "REM sleep atonia is mediated by pontine subcoeruleus neurons projecting to spinal inhibitory interneurons, hyperpolarizing motor neurons.",
+      "explanation": "Premotor and SMA regions assemble motor sequences and posture before M1 fires.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch6_q14",
       "type": "multiple_choice",
-      "question": "In the Glymphatic System discovered by Nedergaard, which astrocytic water channel facilitates bulk flow of CSF through brain tissue?",
+      "question": "Where do most axons of the corticospinal motor tract cross over (decussate) to control the opposite side of the body?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Aquaporin-4 (AQP4)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Voltage-gated calcium channel",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sodium-potassium pump",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "NMDA receptor pore",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "At the medullary pyramids in the lower brainstem", "isCorrect": true },
+        { "id": "opt2", "text": "At the optic chiasm", "isCorrect": false },
+        { "id": "opt3", "text": "Inside the cochlea", "isCorrect": false },
+        { "id": "opt4", "text": "Inside the pineal gland", "isCorrect": false }
       ],
-      "explanation": "Aquaporin-4 channels clustered on perivascular astrocyte end-feet facilitate convective CSF-interstitial fluid exchange.",
+      "explanation": "Pyramidal decussation in the medulla gives each motor cortex contralateral control.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch6_q15",
       "type": "multiple_choice",
-      "question": "By what percentage does the brain's interstitial space expand during deep Slow-Wave Sleep to flush metabolic debris?",
+      "question": "What distinguishes the motor role of the basal ganglia from the cerebellum?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Approximately 60%",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Only 2%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Over 500%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It shrinks by 50%",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Basal ganglia help select/initiate desired movements and suppress unwanted ones; cerebellum fine-tunes timing, balance, and error correction", "isCorrect": true },
+        { "id": "opt2", "text": "Basal ganglia control vision while cerebellum controls smell", "isCorrect": false },
+        { "id": "opt3", "text": "Cerebellum sends axons directly to finger muscles", "isCorrect": false },
+        { "id": "opt4", "text": "Neither structure communicates with motor cortex", "isCorrect": false }
       ],
-      "explanation": "Nedergaard et al. proved that interstitial space increases by ~60% during natural sleep, reducing hydrodynamic resistance.",
+      "explanation": "Both modulate motor cortex via thalamic loops—basal ganglia for action selection/habits, cerebellum for precision timing.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch6_q16",
       "type": "multiple_choice",
-      "question": "What neurotoxic peptides are actively cleared from brain parenchyma by the glymphatic system during sleep?",
+      "question": "What are 'mirror neurons'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Amyloid-beta and hyperphosphorylated tau",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hemoglobin and platelets",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Myelin basic protein exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Keratin and melanin",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Neurons that fire both when an individual performs a goal-directed action and when observing another perform that action", "isCorrect": true },
+        { "id": "opt2", "text": "Photoreceptors that reflect light off the retina", "isCorrect": false },
+        { "id": "opt3", "text": "Cells that exist only in the spinal cord", "isCorrect": false },
+        { "id": "opt4", "text": "Neurons that reverse action potential direction", "isCorrect": false }
       ],
-      "explanation": "Glymphatic clearance flushes out metabolic waste products including amyloid-beta and tau, which otherwise form Alzheimer's pathology.",
+      "explanation": "Mirror neurons link action observation and motor execution in premotor and parietal networks.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch6_q17",
       "type": "multiple_choice",
-      "question": "The Synaptic Homeostasis Hypothesis (Tononi & Cirelli) posits that a core function of sleep is to:",
+      "question": "Which autoimmune disorder destroys nicotinic acetylcholine receptors at the neuromuscular junction, causing progressive muscle weakness?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Downscale overall synaptic strength to baseline levels to restore energy balance and prevent network saturation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Increase every synapse in the cortex by 10-fold",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Eliminate all glial astrocytes from the cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Freeze all neurotransmitter vesicle production",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Myasthenia gravis", "isCorrect": true },
+        { "id": "opt2", "text": "Prosopagnosia", "isCorrect": false },
+        { "id": "opt3", "text": "Optic ataxia", "isCorrect": false },
+        { "id": "opt4", "text": "Aphasia", "isCorrect": false }
       ],
-      "explanation": "The SHY hypothesis proposes that slow-wave sleep renormalizes net synaptic weight increases accumulated during waking learning.",
+      "explanation": "Antibodies against neuromuscular ACh receptors weaken muscle contraction in myasthenia gravis.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch6_q18",
-      "type": "multiple_choice",
-      "question": "Narcolepsy with Cataplexy is caused by the autoimmune loss of neurons producing which neuropeptide?",
+      "type": "true_false",
+      "question": "The primary auditory cortex is organized tonotopically—neighboring neurons respond to neighboring sound frequencies.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Orexin (Hypocretin)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dopamine",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Substance P",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Oxytocin",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Narcolepsy Type 1 is caused by selective destruction of ~70,000 orexin/hypocretin neurons in the lateral hypothalamus.",
+      "explanation": "Tonotopic organization mirrors the frequency map of the cochlear basilar membrane.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch6_q19",
       "type": "multiple_choice",
-      "question": "What is Cataplexy in patients with Narcolepsy?",
+      "question": "Why is visual acuity sharpest when you look directly at an object so its image lands on the fovea?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Sudden, temporary loss of voluntary muscle tone triggered by strong emotions while consciousness is preserved",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A severe convulsive seizure occurring during swimming",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Uncontrollable sleepwalking in the dark",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total inability to open the eyes upon waking",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The fovea packs densely arranged cones with minimal convergence onto ganglion cells", "isCorrect": true },
+        { "id": "opt2", "text": "The fovea contains only rods", "isCorrect": false },
+        { "id": "opt3", "text": "The fovea is located at the optic disc blind spot", "isCorrect": false },
+        { "id": "opt4", "text": "The fovea bypasses the thalamus", "isCorrect": false }
       ],
-      "explanation": "Cataplexy involves sudden intrusion of REM atonia into wakefulness, typically provoked by laughing, joy, or surprise.",
+      "explanation": "Nearly one-to-one cone-to-ganglion wiring in the fovea preserves fine spatial detail.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch6_q20",
-      "type": "multiple_choice",
-      "question": "REM Sleep Behavior Disorder (RBD) is of immense diagnostic importance because it represents a strong early prodrome for:",
+      "type": "true_false",
+      "question": "Proprioceptors in muscles and joints continuously inform the brain about limb position and movement even with your eyes closed.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Alpha-synucleinopathies such as Parkinson's disease and Dementia with Lewy Bodies",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Huntington's disease",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Multiple sclerosis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Amyotrophic lateral sclerosis (ALS)",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Loss of REM atonia causing violent dream enactment precedes clinical motor signs of Parkinson's disease in up to 80-90% of cases.",
-      "xpReward": 10,
-      "difficulty": 3
-    },
-    {
-      "id": "ch6_q21",
-      "type": "multiple_choice",
-      "question": "How long is a typical human ultradian NREM-REM sleep cycle in healthy adults?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Approximately 90 to 110 minutes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Exactly 24 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "15 minutes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "4 hours",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Adults cycle through NREM and REM stages roughly every 90-110 minutes, repeating 4-5 times per night.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch6_q22",
-      "type": "multiple_choice",
-      "question": "What is the primary underlying pathophysiology of Obstructive Sleep Apnea (OSA)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Repeated mechanical collapse and obstruction of the upper pharyngeal airway during sleep leading to hypoxemia and micro-arousals",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete failure of the diaphragm muscle due to spinal trauma",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Excessive accumulation of CSF in the fourth ventricle",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Autoimmune destruction of lung alveoli",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Pharyngeal airway collapse blocks airflow, triggering nocturnal oxygen desaturations, sympathetic surges, and sleep fragmentation.",
+      "explanation": "Muscle spindles and Golgi tendon organs supply real-time proprioceptive feedback for smooth motor control.",
       "xpReward": 10,
       "difficulty": 1
     }

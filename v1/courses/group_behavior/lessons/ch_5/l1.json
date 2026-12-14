@@ -1,105 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_5",
-  "title": "The Risky Shift & Group Polarization",
-  "description": "Examine James Stoner's risky shift discovery, Moscovici's group polarization, persuasive arguments theory, and social comparison dynamics.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Decision Making & Groupthink",
+  "title": "Latané & Darley's 5-Step Bystander Model",
+  "description": "Correct the Kitty Genovese myth and map the five decision hurdles between witnessing distress and helping.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Bystander Decision Tree",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Discovery of the 'Risky Shift' 🎲",
-      "content": "# Do Groups Moderate Us or Radicalize Us?\n\nConventional wisdom long held that groups act as a moderating force—smoothing out extreme opinions toward a sensible middle ground.\n\nIn 1961, an MIT graduate student named **James Stoner** tested this belief in his master's thesis. He gave participants the **Choice Dilemmas Questionnaire (CDQ)**, presenting scenarios where fictional characters faced career-defining choices (e.g., an engineer choosing whether to stay at a secure, boring job or join a high-risk startup that could revolutionize tech or go bankrupt).\n* Participants first decided alone what minimum odds of success (e.g., 6 in 10, 3 in 10) they would require before recommending the risky path.\n* Next, Stoner placed them in 5-person groups to discuss and reach a unanimous group decision.\n\n### The Surprise:\nContrary to all expectations, the group decisions were **significantly riskier** than the average of the members' individual pre-discussion choices! Stoner termed this the **Risky Shift**."
+      "title": "Beyond the Kitty Genovese Myth",
+      "content": "In 1964, newspapers famously claimed 38 neighbors watched Kitty Genovese's murder without lifting a finger—inspiring Bibb Latané and John Darley's research on the bystander effect. Modern historical investigations (Manning, Levine, & Collins, 2007) revealed the newspaper account was exaggerated: few neighbors could see the attack, several shouted or called police, and one friend held Kitty before she died. Yet the scientific question Latané and Darley tested proved profound: why does the presence of MORE bystanders often REDUCE any one person's likelihood of helping?"
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: Stoner's Risky Shift 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "What unexpected finding did James Stoner (1961) discover when groups discussed Choice Dilemma scenarios?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Group decisions were significantly more willing to embrace risk than individual pre-discussion choices",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Groups always chose the most conservative, timid option possible",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Groups completely disbanded without reaching a consensus",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Individual opinions did not shift by even 1%",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Stoner discovered that group discussion pushed members toward higher risk acceptance, challenging the notion of group moderation.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Moscovici & Group Polarization 📈",
-      "content": "## Beyond Risk: The Polarization Phenomenon\n\nSubsequent research revealed that groups do not always shift toward risk. If a dilemma predisposes people toward caution (e.g., an investor risking life savings on a gamble), group discussion makes them **even more cautious**!\n\nIn 1969, French psychologists **Serge Moscovici and Marisa Zavalloni** generalized the concept as **Group Polarization**:\n\n> *Group discussion tends to strengthen and exaggerate the initial leaning or inclination of the group's members, shifting the consensus toward a more extreme position in that same direction.*\n\n### The Two Dual-Process Explanations:\n1. **Persuasive Arguments Theory (PAT - Informational)**: Group members pool their arguments. Because most members initially lean in one direction, the pool contains a disproportionate number of novel, persuasive arguments supporting that direction, intellectually convincing members to take a more extreme stance.\n2. **Social Comparison Theory (Normative)**: People want to be perceived as exemplary, forward-thinking representatives of the group's values. Once they discover where the group stands, they take a position slightly *more extreme* than the average to demonstrate leadership and social virtue!"
+      "title": "The Five Steps to Helping",
+      "content": "Latané and Darley mapped five sequential hurdles every potential helper must clear:\n1. Notice the event (hurry or distraction blocks this).\n2. Interpret it as an emergency (ambiguity + calm faces trigger pluralistic ignorance).\n3. Assume personal responsibility (other bystanders cause diffusion of responsibility).\n4. Know how to help (lack of CPR/skills stalls action).\n5. Decide to act (fear of embarrassment—evaluation apprehension—or danger)."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Group Polarization Mechanisms 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "According to Persuasive Arguments Theory, why does group discussion lead to polarization?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Discussion introduces a disproportionate volume of novel, compelling arguments favoring the group's initial inclination",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Participants are physically coerced by the loudest member",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "People lose all logical reasoning faculties in groups",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Dissenting members are legally prosecuted",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Persuasive Arguments Theory shows that hearing new, persuasive reasons that align with one's existing bias drives cognitive shift toward the extreme.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
-      "type": "text",
-      "title": "Polarization in Modern Echo Chambers 📱",
-      "content": "## Digital Algorithmic Polarization\n\nGroup polarization explains the radicalization of modern online communities:\n* When individuals with mild political, conspiratorial, or ideological leanings congregate on forums (Reddit, X, Discord), they encounter a constant stream of **Persuasive Arguments** reinforcing their bias.\n* They compete for likes and upvotes (**Social Comparison**), driving rhetoric to ever-more radical frontiers.\n\nWithout heterogeneous viewpoint diversity, like-minded groups inevitably drift toward fanaticism!"
-    },
-    {
-      "id": "s_l1_6",
+      "id": "s3",
       "type": "tip",
-      "title": "Psychology Pro Tip: Deliberate Depolarization 🚀",
-      "content": "## How to Depolarize a Team\n\nIf your team is evaluating a critical strategy, intentionally introduce **Cognitive Cross-Pollination**:\n1. Invite outside guests with fundamentally opposing viewpoints to present their best 3 arguments.\n2. Ask members to write down the strongest argument *against* their preferred view.\n3. Exposure to valid counter-arguments halts polarization and restores nuanced judgment!"
+      "title": "Breaking Any Step Stops Helping",
+      "content": "Notice the multiplicative logic: even if someone notices an event and sees it is an emergency, failing at Step 3 (assuming responsibility) or Step 4 (knowing what to do) still results in zero help!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Step 4 Competence",
+      "content": "Identify which step in Latané and Darley's model explains inaction when someone wants to help.",
+      "quizData": {
+        "id": "q_gb_ch5_l1_1",
+        "type": "multiple_choice",
+        "question": "A hiker sees a fellow climber choking, recognizes it is a life-threatening emergency, and feels personally responsible—but freezes because she has no idea how to perform the Heimlich maneuver. Which step stalled helping?",
+        "options": [
+          { "id": "a", "text": "Step 4: Knowing how to help (competence)", "isCorrect": true },
+          { "id": "b", "text": "Step 1: Noticing the event", "isCorrect": false },
+          { "id": "c", "text": "Step 2: Interpreting as an emergency", "isCorrect": false },
+          { "id": "d", "text": "Step 3: Diffusion of responsibility", "isCorrect": false }
+        ],
+        "explanation": "Even willing bystanders freeze when they lack the skills or clear next action—which is why basic first-aid training boosts real helping.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Not Apathy—Social Paralysis",
+      "content": "Crucially, non-helping bystanders in Latané and Darley's experiments were NOT cold or uncaring: participants who stayed in the booth during a simulated seizure often trembled, sweated, and asked anxiously afterward if the victim was okay! They were paralyzed by social ambiguity, not heartlessness."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Danger & Physical Imbalance Matter Too",
+      "content": "When emergencies are clearly dangerous and unmistakable (like a violent street assault), Peter Fischer's meta-analysis showed the bystander effect shrinks or reverses—crowds actually help MORE because teammates provide physical backup!"
     }
   ]
 }

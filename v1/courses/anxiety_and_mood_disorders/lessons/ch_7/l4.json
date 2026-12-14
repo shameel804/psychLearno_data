@@ -1,91 +1,40 @@
 {
   "id": "l4",
   "chapterId": "ch_7",
-  "title": "Suicide Risk Assessment & Crisis Intervention",
-  "description": "Differentiate static vs dynamic risk factors, apply the Columbia C-SSRS framework, and construct the 6-step Stanley-Brown Safety Plan.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Crisis Intervention",
+  "title": "Mood Stabilizers & Atypical Antipsychotics in Bipolar Disorder",
+  "description": "Master lithium monitoring and toxicity, valproate, lamotrigine (Stevens-Johnson warning), and bipolar depression agents.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Mood Stabilizers",
   "slides": [
     {
-      "id": "s_ch7_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Suicide Risk Assessment: Static vs. Dynamic Factors ⚠️",
-      "content": "# Clinical Evaluation of Suicide Risk\n\nSuicide risk assessment is an essential core competency in psychological practice. Risk factors are scientifically divided into two categories:\n\n### 1. Static Risk Factors (Historical & Non-Modifiable)\n* Prior suicide attempts (the single strongest statistical predictor of future completion)\n* Demographic risk: Older Caucasian males, LGBTQ+ youth in unsupportive environments\n* Family history of completed suicide or affective disorders\n* History of severe childhood physical/sexual abuse\n\n### 2. Dynamic Risk Factors (Acute & Modifiable Targets for Intervention)\n* **Severe Hopelessness & Psychic Agony**: The subjective belief that misery will never end\n* **Acute Agitation & Insomnia**: Profound motor restlessness combined with acute sleep deprivation dramatically spikes immediate impulsivity\n* **Intoxication / Substance Abuse**: Disinhibits impulse control\n* **Access to Lethal Means**: Unsecured firearms in the home, lethal stockpiles of medications\n* **Recent Interpersonal Rupture**: Humiliation, divorce, arrest, bankruptcy"
+      "title": "Lithium: Gold-Standard Maintenance & Anti-Suicidal Efficacy",
+      "content": "Lithium remains the gold-standard mood stabilizer for Bipolar I maintenance and acute mania, and is uniquely proven to reduce suicide mortality. Its therapeutic window is narrow: 0.6–1.2 mEq/L (0.6–0.8 for maintenance, 0.8–1.2 for acute mania).\n\nBecause lithium is cleared exclusively by the kidneys and handled like sodium, dehydration, hyponatremia, NSAIDs (ibuprofen, naproxen), ACE inhibitors, and thiazide diuretics raise lithium levels and can precipitate lithium toxicity (> 1.5–2.0 mEq/L: coarse tremor, ataxia, slurred speech, vomiting, seizures, coma). Baseline and periodic monitoring of serum lithium, renal function (eGFR/creatinine), and TSH (hypothyroidism risk) is mandatory."
     },
     {
-      "id": "s_ch7_l4_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Anticonvulsants & Atypical Antipsychotics",
+      "content": "• Valproate (Divalproex): Effective for acute mania and mixed/rapid-cycling presentations. Requires LFT and platelet/CBC monitoring; STRICTLY contraindicated in pregnancy (high risk of neural tube defects like spina bifida).\n• Lamotrigine: Strong efficacy for preventing and treating BIPOLAR DEPRESSION (weak against acute mania). Must be titrated VERY slowly over weeks to minimize the risk of life-threatening Stevens-Johnson syndrome (SJS) / toxic epidermal necrolysis.\n• Atypical Antipsychotics: Agents such as quetiapine, lurasidone, cariprazine, and olanzapine-fluoxetine combination have FDA approval for acute Bipolar Depression, while olanzapine, risperidone, and aripiprazole rapidly control acute mania."
+    },
+    {
+      "id": "s3",
       "type": "quiz",
-      "title": "Quick Check: Dynamic Suicide Risk Factors 🎯",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of mood stabilizer safety and monitoring.",
       "quizData": {
         "id": "q_ch7_l4_1",
         "type": "multiple_choice",
-        "question": "Which of the following represents a modifiable dynamic suicide risk factor that clinicians can immediately target in emergency crisis intervention?",
+        "question": "Why must Lamotrigine be titrated very slowly when initiated for Bipolar Disorder?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Immediate access to lethal firearms in the home and severe acute sleep deprivation",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The patient's biological age and biological sex",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A history of suicide completion in the patient's grandfather 30 years ago",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Childhood kindergarten attendance records",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "To minimize the risk of life-threatening rash (Stevens-Johnson syndrome)", "isCorrect": true },
+          { "id": "b", "text": "To prevent immediate tyramine hypertensive crisis", "isCorrect": false },
+          { "id": "c", "text": "To avoid acute respiratory alkalosis", "isCorrect": false },
+          { "id": "d", "text": "Because it causes severe thyroid storm", "isCorrect": false }
         ],
-        "explanation": "Dynamic factors are modifiable and immediate targets: securing firearms, treating acute insomnia, managing agitation, and establishing safety planning reduce immediate lethality.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch7_l4_3",
-      "type": "text",
-      "title": "The Stanley-Brown Safety Planning Intervention (SPI) 📝",
-      "content": "## Evidence-Based Crisis Intervention\n\nPioneered by Barbara Stanley and Gregory Brown, the **Safety Planning Intervention (SPI)** replaces outdated and ineffective 'contracts for safety' with an evidence-based, collaborative, tiered clinical tool:\n\n### The 6 Hierarchical Steps of the Safety Plan:\n1. **Step 1: Recognizing Warning Signs**: Specific thoughts, images, moods, or bodily sensations signaling that a crisis is developing (*'Pacing at 2 AM, listening to sad music'*).\n2. **Step 2: Internal Coping Strategies**: Actions the patient can take completely on their own to distract without contacting others (*'Going for a 20-minute run, playing guitar, cold shower'*).\n3. **Step 3: People & Social Settings for Distraction**: Friends, family members, or public places that provide distraction without discussing crisis (*'Sitting at the local coffee shop, calling brother to talk about sports'*).\n4. **Step 4: Contacting Trusted Individuals for Help**: People who can be told the patient is in crisis (*'Spouse, trusted mentor'*).\n5. **Step 5: Professionals & Crisis Agencies**: Therapists, psychiatrists, emergency room, and **988 Suicide & Crisis Lifeline** (Call/Text 988).\n6. **Step 6: Making the Environment Safe (Lethal Means Restriction)**: Temporarily removing firearms from the home, locking medications in a timed lockbox with family."
-    },
-    {
-      "id": "s_ch7_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: Stanley-Brown Safety Planning 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_ch7_l4_2",
-        "type": "multiple_choice",
-        "question": "Why is 'Lethal Means Restriction' (Step 6 of the Stanley-Brown Safety Plan) universally considered one of the single most effective public health suicide prevention interventions?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Most suicidal crises are acutely time-limited, and creating delay between impulse and lethal access allows the crisis wave to pass safely",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "It permanently eliminates all sadness from the human genome",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Patients will immediately refuse to see any mental health professional",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Firearms cannot be locked in safes under federal law",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Empirical research shows suicidal crises are often acutely time-limited. Putting distance and time between the suicidal impulse and highly lethal means saves lives.",
+        "explanation": "Rapid dose escalation of lamotrigine sharply elevates the risk of Stevens-Johnson syndrome (SJS).",
         "xpReward": 10
       }
     }

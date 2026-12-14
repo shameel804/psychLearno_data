@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_7",
   "chapterId": "ch_7",
-  "title": "Chapter 7 Mastery Quiz: Somatic, Eating & Sleep Disorders",
-  "description": "Test your mastery of Somatic Symptom Disorder, Hoover's sign in FND, Factitious Disorder vs Malingering, Anorexia, and CBT-I.",
+  "title": "Chapter 7 Mastery Quiz",
+  "description": "Assess your mastery of substance use neurobiology, eating disorders, and somatic symptom disorders.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch7_q1",
+      "id": "q1",
       "type": "multiple_choice",
-      "question": "Under DSM-5-TR, what is the primary diagnostic requirement for Somatic Symptom Disorder (SSD)?",
+      "question": "In DSM-5, how many criteria within a 12-month period are required to diagnose a Moderate Substance Use Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Distressing physical symptoms accompanied by excessive, disproportionate thoughts, anxiety, and behaviors related to the symptoms",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Proof that symptoms are 100 percent medically unexplained and impossible",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The presence of continuous manic flight of ideas for 2 weeks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Undergoing at least 15 unnecessary surgical amputations",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "4 to 5 criteria", "isCorrect": true },
+        { "id": "b", "text": "1 to 2 criteria", "isCorrect": false },
+        { "id": "c", "text": "2 to 3 criteria", "isCorrect": false },
+        { "id": "d", "text": "6 or more criteria", "isCorrect": false }
       ],
-      "explanation": "DSM-5 defines SSD by the excessive psychological response to distressing somatic symptoms, regardless of whether medical pathology exists.",
+      "explanation": "DSM-5 classifies SUD severity by symptom count: 2–3 = mild, 4–5 = moderate, and 6 or more = severe.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q2",
-      "type": "multiple_choice",
-      "question": "What clinical feature distinguishes Illness Anxiety Disorder (IAD) from Somatic Symptom Disorder?",
+      "id": "q2",
+      "type": "true_false",
+      "question": "True or False: A patient taking prescribed oxycodone strictly as directed who develops tolerance and withdrawal meets DSM-5 criteria for Opioid Use Disorder.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "In Illness Anxiety Disorder, prominent somatic symptoms are absent or minimal; the core fear is acquiring a catastrophic illness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "IAD patients only experience symptoms during rapid eye movement sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "SSD patients never visit medical doctors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "IAD patients have confirmed metastatic cancer",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "True", "isCorrect": false },
+        { "id": "b", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Illness Anxiety Disorder is characterized by dread of disease in the absence of significant physical symptoms.",
+      "explanation": "Tolerance and withdrawal occurring solely under appropriate medical supervision do not count toward an SUD diagnosis.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q3",
+      "id": "q3",
       "type": "multiple_choice",
-      "question": "What is the defining criterion of Conversion Disorder (Functional Neurological Symptom Disorder - FND)?",
+      "question": "Which neurotransmitter pathway is most directly responsible for the acute rewarding effects of nearly all addictive substances?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Clinical findings showing incompatibility between the neurological symptom and recognized medical/neurological conditions",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Conscious symptom fabrication to collect insurance disability payouts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Bacterial infection of the cerebral spinal fluid",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Complete loss of hearing following exposure to rock concerts",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Mesolimbic dopamine pathway (VTA → nucleus accumbens)", "isCorrect": true },
+        { "id": "b", "text": "Nigrostriatal acetylcholine pathway", "isCorrect": false },
+        { "id": "c", "text": "Retinohypothalamic tract", "isCorrect": false },
+        { "id": "d", "text": "Spinothalamic pain tract", "isCorrect": false }
       ],
-      "explanation": "FND requires objective clinical evidence of incompatibility (e.g., positive Hoover's sign) with organic structural lesions.",
+      "explanation": "Addictive drugs acutely increase dopamine release in the nucleus accumbens via the mesolimbic pathway from the ventral tegmental area.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q4",
+      "id": "q4",
       "type": "multiple_choice",
-      "question": "What does a positive Hoover's sign demonstrate during neurological evaluation of a patient with functional leg weakness?",
+      "question": "According to Robinson and Berridge's incentive-sensitization theory, chronic drug use causes:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Voluntary hip extension is weak, but involuntary extension strength normalizes when the opposite hip is flexed against resistance",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The patient has an inoperable spinal cord tumor",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The patient is consciously lying to deceive the examiner",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All motor nerves in the leg have severed completely",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Sensitized 'wanting' (cue-triggered craving) even as hedonic 'liking' diminishes", "isCorrect": true },
+        { "id": "b", "text": "Equal increases in both hedonic pleasure and conscious control", "isCorrect": false },
+        { "id": "c", "text": "Complete elimination of cue reactivity", "isCorrect": false },
+        { "id": "d", "text": "Permanent elevation of baseline prefrontal inhibition", "isCorrect": false }
       ],
-      "explanation": "Hoover's sign demonstrates that motor pathways are structurally intact and functional, confirming non-organic etiology.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q5",
-      "type": "multiple_choice",
-      "question": "Modern fMRI studies in Functional Neurological Disorder reveal that functional paralysis is mediated by:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Hyperactive limbic emotional circuits (amygdala/ACC) exerting an involuntary inhibitory brake over motor execution areas",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Permanent necrosis of the motor strip in the frontal cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete absence of blood flow to the lower extremities",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A conscious desire to avoid manual labor",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "fMRI shows that emotional circuits abnormally disrupt motor planning areas, producing genuine involuntary functional paralysis.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q6",
-      "type": "multiple_choice",
-      "question": "What is the primary motivation driving an individual with Factitious Disorder Imposed on Self (Munchausen Syndrome)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "An internal psychological need to adopt the sick role and receive medical nurturance, in the absence of external rewards",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Obtaining a multi-million-dollar insurance settlement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Evading active military draft to an armed conflict zone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Acquiring prescription opioid medications to sell on the street",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Factitious disorder is driven by the internal psychological need to assume the patient role without tangible external incentives.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q7",
-      "type": "multiple_choice",
-      "question": "In Factitious Disorder Imposed on Another (Munchausen by Proxy), who receives the formal psychiatric diagnosis?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The perpetrator (the caregiver who fabricates or induces illness in the dependent)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The victim (the child who undergoes medical procedures)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The hospital pediatric nurse",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The health insurance claims adjuster",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The formal diagnosis is assigned to the deceptive perpetrator, not the victimized child.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q8",
-      "type": "multiple_choice",
-      "question": "What defines Malingering compared to Factitious Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Malingering is motivated by tangible external incentives (financial compensation, evading criminal prosecution, avoiding work)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Malingering is an involuntary neurological disease caused by viruses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Malingering is officially classified as a personality disorder in Cluster B",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Malingering only occurs in pediatric patients under age 5",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Malingering is the intentional fabrication of symptoms driven by clear external gain (money, evading prison).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q9",
-      "type": "multiple_choice",
-      "question": "On a two-alternative forced-choice memory test (where random guessing yields 50%), what does a defendant scoring 30% prove?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Conscious malingering/feigning, because scoring below chance requires knowing the correct answers to systematically avoid them",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Total destruction of both temporal lobes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Severe organic vascular dementia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Superior photographic memory consolidation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Scoring significantly below chance mathematically requires conscious avoidance of correct answers, proving deception.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q10",
-      "type": "multiple_choice",
-      "question": "What diagnostic requirement trumps all other criteria to establish Anorexia Nervosa over Bulimia Nervosa?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Significantly low body weight (underweight BMI, typically <18.5)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The presence of compensatory vomiting",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Age of the patient being over 40",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Presence of dental enamel erosion",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Significantly low body weight is the overriding clinical criterion; an underweight patient who purges is diagnosed with Anorexia.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q11",
-      "type": "multiple_choice",
-      "question": "Fine, downy hair growth developing on the back and arms of a severely malnourished Anorexia patient is called:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Lanugo",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Russell's sign",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Alogia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Catalepsy",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Lanugo is the fine downy hair the body grows as an adaptive thermoregulatory mechanism during starvation hypothermia.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q12",
-      "type": "multiple_choice",
-      "question": "Calluses on the dorsal surface of the knuckles caused by repeated contact with incisors during self-induced vomiting are known as:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Russell's sign",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hoover's sign",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Tarasoff's sign",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spurling's sign",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Russell's sign is an objective physical marker of chronic self-induced vomiting in bulimia or purging anorexia.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q13",
-      "type": "multiple_choice",
-      "question": "What core feature distinguishes Binge Eating Disorder (BED) from Bulimia Nervosa?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "BED lacks the recurrent inappropriate compensatory behaviors (purging, fasting, driven exercise) seen in Bulimia",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "BED patients eat only raw vegetables",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Bulimia patients never experience guilt after eating",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "BED only strikes professional athletes",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "BED involves recurrent binge eating with loss of control, but without compensatory purging or fasting.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q14",
-      "type": "multiple_choice",
-      "question": "What is the first-line outpatient psychotherapy for adolescent Anorexia Nervosa?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Family-Based Treatment (FBT / The Maudsley Method)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Individual psychoanalytic dream analysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Aversive electric shock exposure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Hypnotic age regression",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Family-Based Treatment (Maudsley) is the empirical gold standard, mobilizing parents to re-feed the adolescent.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q15",
-      "type": "multiple_choice",
-      "question": "What life-threatening electrolyte imbalance occurs during rapid refeeding of a starved anorexia patient?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Severe hypophosphatemia (precipitous drop in serum phosphate triggering acute cardiac and respiratory failure)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Massive hypercalcemia causing kidney stones",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total dehydration from lack of water",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Excessive iron buildup in the fingernails",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Refeeding carbohydrates prompts an insulin spike that drives phosphate into cells, causing lethal hypophosphatemic cardiac arrest.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q16",
-      "type": "multiple_choice",
-      "question": "What classic polysomnographic alteration in sleep architecture is frequently observed in Major Depressive Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Shortened REM latency (entering REM sleep abnormally early in the night) and diminished slow-wave sleep",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Total absence of all dream activity for 10 continuous years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "100 percent of the night spent in deep N3 slow-wave sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Permanent elimination of the pineal gland",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Depression is characterized by shortened REM latency, heightened REM density, and reduced deep slow-wave N3 sleep.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q17",
-      "type": "multiple_choice",
-      "question": "According to Spielman's 3P model of insomnia, what factors maintain chronic sleeplessness after the initial crisis has passed?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Perpetuating factors (maladaptive behavioral compensations like spending excessive time in bed and napping)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Precipitating factors exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Predisposing genetic factors only",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Permanent destruction of the cerebral cortex",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Perpetuating behaviors (spending 11 hours in bed, napping, anxiety rumination) keep insomnia alive long after initial triggers resolve.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q18",
-      "type": "multiple_choice",
-      "question": "What is the primary instruction of Stimulus Control Therapy in CBT-I when a patient cannot sleep after 20 minutes?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Get out of bed, move to another room in dim light, and return only when genuinely drowsy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Stay in bed and do 100 pushups under bright ceiling lights",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Drink four cups of caffeinated coffee while lying down",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Stare at the bedroom alarm clock continuously until morning",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Stimulus control breaks the conditioned association between bed and wakeful frustration by requiring the patient to leave bed when awake.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q19",
-      "type": "multiple_choice",
-      "question": "In CBT-I, how is Sleep Restriction Therapy initially implemented?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Restricting total time in bed to match the patient's actual average sleep time, building homeostatic sleep pressure",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Forcing the patient to stay awake for 7 days without sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Prescribing 14 hours of mandatory bed rest every weekend",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Placing the patient in a sensory deprivation tank for a month",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Sleep restriction curtails time in bed to actual sleep duration, consolidating fragmented sleep and rebuilding sleep pressure.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q20",
-      "type": "multiple_choice",
-      "question": "What sudden motor phenomenon characterizes Narcolepsy, triggered by laughter or intense positive emotion while fully conscious?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Cataplexy (sudden bilateral loss of muscle tone)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Catalepsy (waxy flexibility)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Akathisia (motor restlessness)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Tardive Dyskinesia",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Cataplexy is the sudden loss of voluntary muscle tone triggered by emotion in narcolepsy, leaving consciousness intact.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q21",
-      "type": "multiple_choice",
-      "question": "Narcolepsy with cataplexy is caused by the autoimmune destruction of neurons producing which hypothalamic neuropeptide?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Orexin (Hypocretin)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dopamine",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Melatonin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Acetylcholine",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Autoimmune loss of orexin/hypocretin neurons in the lateral hypothalamus abolishes sleep-wake stability.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q22",
-      "type": "multiple_choice",
-      "question": "If a patient spends 8 hours in bed (480 minutes) but only sleeps for 4 hours (240 minutes), what is their Sleep Efficiency?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "50%",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "75%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "90%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "25%",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Sleep efficiency is calculated as (Time Asleep / Time in Bed) * 100. Here: (240 / 480) * 100 = 50%, indicating severe insomnia.",
+      "explanation": "Incentive-sensitization explains why individuals compulsively pursue drugs ('wanting') despite reporting reduced pleasure ('liking') and severe negative consequences.",
       "xpReward": 10,
       "difficulty": 2
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "question": "Which medication is an opioid receptor antagonist used in Alcohol Use Disorder to blunt the rewarding 'buzz' of drinking?",
+      "options": [
+        { "id": "a", "text": "Naltrexone", "isCorrect": true },
+        { "id": "b", "text": "Methadone", "isCorrect": false },
+        { "id": "c", "text": "Amphetamine", "isCorrect": false },
+        { "id": "d", "text": "Haloperidol", "isCorrect": false }
+      ],
+      "explanation": "Naltrexone blocks mu-opioid receptors, reducing endogenous opioid-mediated dopamine release triggered by alcohol.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "question": "How does Disulfiram (Antabuse) deter alcohol consumption?",
+      "options": [
+        { "id": "a", "text": "It inhibits aldehyde dehydrogenase, causing acetaldehyde buildup and nausea/flushing if alcohol is consumed", "isCorrect": true },
+        { "id": "b", "text": "It directly stimulates GABA-A receptors to mimic intoxication", "isCorrect": false },
+        { "id": "c", "text": "It reverses alcohol-induced respiratory depression", "isCorrect": false },
+        { "id": "d", "text": "It blocks dopamine reuptake in the prefrontal cortex", "isCorrect": false }
+      ],
+      "explanation": "Disulfiram blocks acetaldehyde breakdown, producing an acute aversive reaction whenever alcohol is ingested.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q7",
+      "type": "multiple_choice",
+      "question": "What is the primary emergency treatment for an acute opioid overdose?",
+      "options": [
+        { "id": "a", "text": "Naloxone (competitive mu-opioid antagonist)", "isCorrect": true },
+        { "id": "b", "text": "Disulfiram", "isCorrect": false },
+        { "id": "c", "text": "Buprenorphine maintenance", "isCorrect": false },
+        { "id": "d", "text": "Acamprosate", "isCorrect": false }
+      ],
+      "explanation": "Naloxone rapidly displaces opioids from mu-opioid receptors, reversing life-threatening respiratory depression.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q8",
+      "type": "true_false",
+      "question": "True or False: Gambling Disorder is the only non-substance behavioral addiction currently classified in the main Substance-Related and Addictive Disorders chapter of DSM-5.",
+      "options": [
+        { "id": "a", "text": "True", "isCorrect": true },
+        { "id": "b", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Gambling Disorder is the sole behavioral addiction in the main DSM-5 chapter; Internet Gaming Disorder was placed in Section III for further study.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "question": "Which clinical feature most reliably differentiates Bulimia Nervosa from Binge-Eating Disorder?",
+      "options": [
+        { "id": "a", "text": "Recurrent inappropriate compensatory behaviors (e.g., vomiting, laxatives, fasting)", "isCorrect": true },
+        { "id": "b", "text": "Presence of binge eating with loss of control", "isCorrect": false },
+        { "id": "c", "text": "Guilt and distress following binge episodes", "isCorrect": false },
+        { "id": "d", "text": "Occurrence at least once per week for 3 months", "isCorrect": false }
+      ],
+      "explanation": "Both BN and BED involve recurrent binge eating (≥ 1/week for 3 months), but only BN includes regular inappropriate compensatory behaviors.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "question": "A patient with normal BMI engages in weekly binge eating followed by self-induced vomiting for 6 months. What is the diagnosis?",
+      "options": [
+        { "id": "a", "text": "Bulimia Nervosa", "isCorrect": true },
+        { "id": "b", "text": "Anorexia Nervosa, Binge-Eating/Purging type", "isCorrect": false },
+        { "id": "c", "text": "Binge-Eating Disorder", "isCorrect": false },
+        { "id": "d", "text": "Somatic Symptom Disorder", "isCorrect": false }
+      ],
+      "explanation": "Normal body weight with recurrent bingeing and purging ≥ 1/week for ≥ 3 months meets criteria for Bulimia Nervosa.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "question": "Which electrolyte abnormality is most dangerous in patients who engage in frequent self-induced vomiting or laxative abuse?",
+      "options": [
+        { "id": "a", "text": "Hypokalemia (low potassium), risking fatal cardiac arrhythmias", "isCorrect": true },
+        { "id": "b", "text": "Hypercalcemia", "isCorrect": false },
+        { "id": "c", "text": "Hypernatremia", "isCorrect": false },
+        { "id": "d", "text": "Elevated serum ferritin", "isCorrect": false }
+      ],
+      "explanation": "Purging depletes potassium, which can trigger lethal cardiac arrhythmias.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "question": "What are calluses on the dorsal surface of the knuckles caused by repeated self-induced vomiting called?",
+      "options": [
+        { "id": "a", "text": "Russell's sign", "isCorrect": true },
+        { "id": "b", "text": "Hoover's sign", "isCorrect": false },
+        { "id": "c", "text": "Babinski's sign", "isCorrect": false },
+        { "id": "d", "text": "Lanugo", "isCorrect": false }
+      ],
+      "explanation": "Russell's sign refers to knuckle calluses or abrasions from contact with the upper incisors during self-induced vomiting.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "question": "Which psychotherapy is considered the first-line evidence-based treatment for adolescents with Anorexia Nervosa?",
+      "options": [
+        { "id": "a", "text": "Family-Based Treatment (FBT / Maudsley method)", "isCorrect": true },
+        { "id": "b", "text": "Systematic desensitization alone", "isCorrect": false },
+        { "id": "c", "text": "Aversive conditioning", "isCorrect": false },
+        { "id": "d", "text": "Electroconvulsive therapy", "isCorrect": false }
+      ],
+      "explanation": "Family-Based Treatment (Maudsley method) has the strongest empirical support for adolescents with anorexia nervosa, prioritizing parent-supported refeeding.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q14",
+      "type": "true_false",
+      "question": "True or False: In DSM-5, Somatic Symptom Disorder can be diagnosed even when the patient has a confirmed medical illness such as heart disease or arthritis.",
+      "options": [
+        { "id": "a", "text": "True", "isCorrect": true },
+        { "id": "b", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "DSM-5 removed the requirement that somatic symptoms be 'medically unexplained'; SSD depends on excessive, disproportionate thoughts, feelings, and behaviors regarding the symptoms.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "question": "In Functional Neurological Symptom Disorder (Conversion Disorder), what does Hoover's sign demonstrate?",
+      "options": [
+        { "id": "a", "text": "Involuntary hip extension in a 'paralyzed' leg during contralateral hip flexion, showing intact motor pathways", "isCorrect": true },
+        { "id": "b", "text": "Deliberate falsification of laboratory blood tests", "isCorrect": false },
+        { "id": "c", "text": "Complete absence of deep tendon reflexes due to spinal cord transection", "isCorrect": false },
+        { "id": "d", "text": "Excessive checking of skin moles for melanoma", "isCorrect": false }
+      ],
+      "explanation": "Hoover's sign reveals positive clinical incompatibility between the apparent paralysis and preserved involuntary neuromuscular pathways.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "q16",
+      "type": "multiple_choice",
+      "question": "How does Factitious Disorder differ from Malingering?",
+      "options": [
+        { "id": "a", "text": "Factitious Disorder lacks obvious external rewards (seeking the sick role), whereas Malingering is motivated by external incentives", "isCorrect": true },
+        { "id": "b", "text": "Factitious Disorder involves unconscious symptoms, whereas Malingering is involuntary", "isCorrect": false },
+        { "id": "c", "text": "Malingering is classified as a psychotic disorder in DSM-5", "isCorrect": false },
+        { "id": "d", "text": "Factitious Disorder only occurs in children", "isCorrect": false }
+      ],
+      "explanation": "Both involve intentional symptom fabrication, but Factitious Disorder is driven by internal psychological needs to assume the sick role rather than external gains like money or avoiding legal prosecution.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q17",
+      "type": "multiple_choice",
+      "question": "Which DSM-5 eating disorder is characterized by persistent avoidance or restriction of food due to sensory sensitivity, lack of interest, or fear of choking — WITHOUT body image disturbance?",
+      "options": [
+        { "id": "a", "text": "Avoidant/Restrictive Food Intake Disorder (ARFID)", "isCorrect": true },
+        { "id": "b", "text": "Anorexia Nervosa, Restricting type", "isCorrect": false },
+        { "id": "c", "text": "Bulimia Nervosa", "isCorrect": false },
+        { "id": "d", "text": "Pica", "isCorrect": false }
+      ],
+      "explanation": "ARFID causes nutritional deficiency or weight loss without fear of weight gain or disturbance in body shape/weight perception.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q18",
+      "type": "multiple_choice",
+      "question": "Which statement best describes the CBT-E (Enhanced Cognitive-Behavioral Therapy) maintenance model of Bulimia Nervosa?",
+      "options": [
+        { "id": "a", "text": "Overvaluation of shape/weight drives rigid dietary restraint, which triggers biological/psychological binges followed by purging", "isCorrect": true },
+        { "id": "b", "text": "Purging occurs first and causes excessive appetite via thyroid suppression", "isCorrect": false },
+        { "id": "c", "text": "Binge eating is purely a conditioned response to olfactory cues unrelated to dieting", "isCorrect": false },
+        { "id": "d", "text": "Compensatory behaviors permanently cure body dissatisfaction", "isCorrect": false }
+      ],
+      "explanation": "Fairburn's CBT-E model shows how strict dietary rules create deprivation and 'all-or-nothing' slips into bingeing, which then reinforces purging and renewed restriction.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "question": "Which brain region's executive dysfunction most contributes to the Preoccupation/Anticipation (craving and relapse) stage of addiction?",
+      "options": [
+        { "id": "a", "text": "Prefrontal cortex", "isCorrect": true },
+        { "id": "b", "text": "Primary auditory cortex", "isCorrect": false },
+        { "id": "c", "text": "Cochlear nucleus", "isCorrect": false },
+        { "id": "d", "text": "Medullary pyramid", "isCorrect": false }
+      ],
+      "explanation": "Weakened prefrontal cortical top-down control impairs inhibitory regulation over cue-triggered craving and habitual drug-seeking.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q20",
+      "type": "multiple_choice",
+      "question": "A defendant exaggerates memory loss and auditory hallucinations solely to be declared incompetent to stand trial. This is best classified as:",
+      "options": [
+        { "id": "a", "text": "Malingering", "isCorrect": true },
+        { "id": "b", "text": "Factitious Disorder", "isCorrect": false },
+        { "id": "c", "text": "Functional Neurological Symptom Disorder", "isCorrect": false },
+        { "id": "d", "text": "Somatic Symptom Disorder", "isCorrect": false }
+      ],
+      "explanation": "Intentional fabrication of symptoms for an obvious external incentive (avoiding criminal prosecution) is malingering.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

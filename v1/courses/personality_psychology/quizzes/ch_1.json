@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_1",
   "chapterId": "ch_1",
-  "title": "Chapter 1 Mastery Quiz: Foundations & Science",
-  "description": "Test your knowledge of trait theory, the person-situation debate, lexical hypothesis, and LOTS assessment.",
+  "title": "Chapter 1 Mastery Quiz",
+  "description": "Test your mastery of personality definitions, McAdams's 3 levels, nomothetic/idiographic methods, LOTS data, SOKA, and psychometrics.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch1_q1",
+      "id": "q_pp_ch1_1",
       "type": "multiple_choice",
-      "question": "How do psychologists formally define personality?",
+      "question": "Which best defines 'personality' in modern psychological science?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A superficial mask adopted solely for job interviews",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "An individual's characteristic, enduring patterns of thought, emotion, and behavior",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The total number of friends an individual has on social media",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A temporary mood state caused by lack of sleep",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "An individual's characteristic, enduring patterns of thought, emotion, and behavior along with the psychological mechanisms behind them", "isCorrect": true },
+        { "id": "b", "text": "Temporary mood swings lasting 10 minutes", "isCorrect": false },
+        { "id": "c", "text": "Only physical attractiveness and clothing style", "isCorrect": false },
+        { "id": "d", "text": "Identical behavior across every single human being", "isCorrect": false }
       ],
-      "explanation": "Personality refers to enduring, characteristic psychological patterns across time and situations.",
+      "explanation": "Personality captures relatively consistent, distinctive patterns and underlying psychological processes.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q2",
+      "id": "q_pp_ch1_2",
       "type": "multiple_choice",
-      "question": "In the 'Climate vs. Weather' analogy of personality, what does 'climate' represent?",
+      "question": "In Dan McAdams's three-level model of personality, what is Level 3 ('Narrative Identity')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A single momentary temper tantrum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Long-term, enduring personality trait distributions",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "A transient physiological panic attack",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Immediate physical temperature in the room",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The evolving internalized life story that weaves a person's past, present, and imagined future into unity and meaning", "isCorrect": true },
+        { "id": "b", "text": "Broad Big Five trait scores", "isCorrect": false },
+        { "id": "c", "text": "Short-term reaction time on a Stroop task", "isCorrect": false },
+        { "id": "d", "text": "Genetic DNA base pairs", "isCorrect": false }
       ],
-      "explanation": "Climate reflects long-term enduring patterns (traits), while weather reflects momentary situational states.",
+      "explanation": "Narrative identity acts as the 'author' integrating lived experiences into coherent meaning.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q3",
+      "id": "q_pp_ch1_3",
       "type": "multiple_choice",
-      "question": "What was the 'personality coefficient' identified by Walter Mischel in his 1968 critique?",
+      "question": "What does Kluckhohn and Murray's maxim ('Every person is like all other people, like some other people, and like no other person') highlight?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "r = 0.90 to 0.99",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "r = 0.30 to 0.40",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "r = 0.00 exactly",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "r = -0.75",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Personality psychology studies universal human nature, group/trait differences, AND unique individuality", "isCorrect": true },
+        { "id": "b", "text": "Everyone has identical Big Five scores", "isCorrect": false },
+        { "id": "c", "text": "Individual differences cannot be studied scientifically", "isCorrect": false },
+        { "id": "d", "text": "Only twin studies matter", "isCorrect": false }
       ],
-      "explanation": "Mischel argued that correlations between self-reported traits and single behaviors rarely exceeded r = 0.30 to 0.40.",
+      "explanation": "It bridges universal mechanisms, nomothetic traits, and idiographic uniqueness.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch1_4",
+      "type": "multiple_choice",
+      "question": "Which research approach focuses on discovering general laws and trait correlations across large groups of people?",
+      "options": [
+        { "id": "a", "text": "Nomothetic approach", "isCorrect": true },
+        { "id": "b", "text": "Idiographic approach", "isCorrect": false },
+        { "id": "c", "text": "Projective free-association only", "isCorrect": false },
+        { "id": "d", "text": "Single-case biography", "isCorrect": false }
+      ],
+      "explanation": "Nomothetic research compares many individuals on shared dimensions.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch1_5",
+      "type": "true_false",
+      "question": "In personality psychology, a correlation of r = .25 between a trait and a major life outcome (like longevity or job success) is considered trivially meaningless.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False! Ozer and Benet-Martínez showed r = .20–.30 is practically meaningful—comparable to major medical risk factors.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q4",
+      "id": "q_pp_ch1_6",
       "type": "multiple_choice",
-      "question": "What did situationism argue regarding the primary driver of human behavior?",
+      "question": "In David Funder's LOTS taxonomy, what is an example of L-data (Life outcomes)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Innate genetic chromosomes dictate 100% of human conduct",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Immediate environmental contexts and situations, rather than internal traits, determine behavior",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Unconscious archetypes govern all decisions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Physical height is the sole determinant of leadership",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Grade point average, speeding tickets, job promotions, or divorce records", "isCorrect": true },
+        { "id": "b", "text": "Filling out a self-report Big Five survey", "isCorrect": false },
+        { "id": "c", "text": "Your roommate rating how talkative you are", "isCorrect": false },
+        { "id": "d", "text": "Measuring skin conductance in a laboratory shock test", "isCorrect": false }
       ],
-      "explanation": "Situationism claimed that the power of the immediate situation dominates internal individual dispositions.",
+      "explanation": "L-data consists of verifiable real-world records and behavioral residue.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q5",
+      "id": "q_pp_ch1_7",
       "type": "multiple_choice",
-      "question": "How did Seymour Epstein resolve Mischel's challenge regarding behavioral consistency?",
+      "question": "In Funder's LOTS taxonomy, what is T-data (Test data)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By inventing the electroencephalogram (EEG)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "By demonstrating that aggregating behaviors across multiple occasions reveals high trait consistency (r = 0.60 to 0.80)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "By eliminating all observational field studies",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By proving that humans behave randomly",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Objective behavior or physiological responses measured in standardized lab tasks or natural audio sampling (e.g., EAR)", "isCorrect": true },
+        { "id": "b", "text": "A self-report questionnaire filled out at home", "isCorrect": false },
+        { "id": "c", "text": "A coworker's opinion", "isCorrect": false },
+        { "id": "d", "text": "A birth certificate", "isCorrect": false }
       ],
-      "explanation": "Epstein showed that aggregating multiple observations cancels out single-instance measurement noise.",
+      "explanation": "T-data records standardized performance, reaction times, or physiological/observational samples.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch1_8",
+      "type": "multiple_choice",
+      "question": "According to Simine Vazire's SOKA (Self-Other Knowledge Asymmetry) model, for which type of trait does the SELF tend to be MORE accurate than close friends?",
+      "options": [
+        { "id": "a", "text": "Low-observability, internal traits like Neuroticism (private anxiety and self-doubt)", "isCorrect": true },
+        { "id": "b", "text": "Highly evaluative observable traits like arrogance or physical attractiveness", "isCorrect": false },
+        { "id": "c", "text": "How loudly someone talks at parties", "isCorrect": false },
+        { "id": "d", "text": "The self is always less accurate on every trait", "isCorrect": false }
+      ],
+      "explanation": "You have privileged access to your own internal anxious thoughts (Neuroticism), whereas friends often judge evaluative/observable traits more objectively.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q6",
+      "id": "q_pp_ch1_9",
       "type": "multiple_choice",
-      "question": "In contemporary personality science, what does 'Interactionism' assert?",
+      "question": "What did Samuel Gosling's research on dorm rooms and offices ('behavioral residue') show?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Behavior is solely a function of genetic mutations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Behavior is a joint function of both the Person and the Situation (B = f(P, S))",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Situations have zero effect on human actions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Personality is completely erased by adulthood",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Unacquainted observers inspecting someone's living space can judge traits like Conscientiousness and Openness above chance", "isCorrect": true },
+        { "id": "b", "text": "Rooms reveal zero clues about personality", "isCorrect": false },
+        { "id": "c", "text": "Only messy rooms belong to extraverts", "isCorrect": false },
+        { "id": "d", "text": "Observers must interview someone for 10 hours to judge Extraversion", "isCorrect": false }
       ],
-      "explanation": "Interactionism asserts that behavior emerges from the continuous interplay between personal traits and situational features.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q7",
-      "type": "multiple_choice",
-      "question": "Which environment represents a 'Strong Situation' where individual personality differences are suppressed?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "An open, unstructured Saturday afternoon at a park",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "A formal military funeral with rigid behavioral protocols",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "An empty room with a blank canvas and paints",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A casual gathering among lifelong childhood friends",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Strong situations provide strict scripts, clear rules, and high incentives that constrain behavioral variation.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q8",
-      "type": "multiple_choice",
-      "question": "What is the core premise of the Lexical Hypothesis?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Grammatical syntax dictates unconscious sexual desires",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The most important individual differences become encoded into natural language over time",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "People who read more dictionaries have higher extraversion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Personality can only be evaluated using numerical equations",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The lexical hypothesis states that human cultures invent words for the behavioral differences that matter most.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q9",
-      "type": "multiple_choice",
-      "question": "How many trait-descriptive words did Gordon Allport and Henry Odbert extract from Webster's dictionary in 1936?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Exactly 50 words",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "17,953 terms",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "500,000 terms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "12 terms",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Allport and Odbert identified 17,953 terms describing human behavior and personality.",
+      "explanation": "Physical environments leave reliable behavioral clues (organization, diverse books/art) tied to traits.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q10",
+      "id": "q_pp_ch1_10",
       "type": "multiple_choice",
-      "question": "What mathematical technique is used to discover latent dimensions by analyzing correlation matrices of survey items?",
+      "question": "Why is 'triangulation' across LOTS data sources recommended in personality assessment?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Linear regression analysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Factor Analysis",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Chi-square contingency testing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Standard deviation calculation",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Each single data source has biases (self-enhancement, limited observer access, lab artificiality), so combining them yields stronger accuracy", "isCorrect": true },
+        { "id": "b", "text": "To make tests take three times longer for no reason", "isCorrect": false },
+        { "id": "c", "text": "Because S-data is completely useless", "isCorrect": false },
+        { "id": "d", "text": "To eliminate reliability", "isCorrect": false }
       ],
-      "explanation": "Factor analysis groups correlated items into underlying latent factors or dimensions.",
+      "explanation": "Converging evidence across multiple methods offsets single-method weaknesses.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q11",
+      "id": "q_pp_ch1_11",
       "type": "multiple_choice",
-      "question": "How many primary personality factors did Raymond Cattell identify using oblique factor rotation?",
+      "question": "Which type of reliability checks whether two independent raters agree when scoring the same videotaped interview?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "3 factors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "16 factors (16PF)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "100 factors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "5 factors",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Inter-rater reliability", "isCorrect": true },
+        { "id": "b", "text": "Test-retest reliability", "isCorrect": false },
+        { "id": "c", "text": "Internal consistency", "isCorrect": false },
+        { "id": "d", "text": "Discriminant validity", "isCorrect": false }
       ],
-      "explanation": "Cattell developed the 16 Personality Factor (16PF) questionnaire using oblique rotation.",
+      "explanation": "Inter-rater reliability ensures observational coding isn't idiosyncratic to one judge.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q12",
+      "id": "q_pp_ch1_12",
       "type": "multiple_choice",
-      "question": "Which three supertraits comprise Hans Eysenck's PEN model?",
+      "question": "What does 'discriminant validity' demonstrate for a new Empathy Scale?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Pleasure, Ego, and Nirvana",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Psychoticism, Extraversion, and Neuroticism",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Prudence, Empathy, and Novelty",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Perception, Emotion, and Navigation",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Scores on the Empathy Scale do NOT correlate artificially high with unrelated traits like math anxiety or acquiescence", "isCorrect": true },
+        { "id": "b", "text": "Scores correlate strongly with other validated empathy scales", "isCorrect": false },
+        { "id": "c", "text": "Scores stay identical over 6 weeks", "isCorrect": false },
+        { "id": "d", "text": "The scale discriminates unfairly against minorities", "isCorrect": false }
       ],
-      "explanation": "Eysenck's PEN model consists of Psychoticism, Extraversion, and Neuroticism.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q13",
-      "type": "multiple_choice",
-      "question": "What distinguishes the Nomothetic approach from the Idiographic approach?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Nomothetic studies animals, while idiographic studies humans",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Nomothetic seeks universal laws and shared dimensions, while idiographic focuses on the unique individual",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Nomothetic relies purely on dream analysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Idiographic only uses mathematical factor analysis",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Nomothetic identifies universal dimensions across populations; idiographic examines the unique configuration within one person.",
+      "explanation": "Convergent validity shows it correlates with what it SHOULD; discriminant validity shows it does NOT blur into unrelated constructs.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q14",
-      "type": "multiple_choice",
-      "question": "In Gordon Allport's trait hierarchy, what is a Cardinal Trait?",
+      "id": "q_pp_ch1_13",
+      "type": "true_false",
+      "question": "A test can have high reliability without having validity, whereas a test CANNOT have high validity if it has zero reliability.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A minor, situational preference like enjoying dark chocolate",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "An all-pervasive, dominant disposition that organizes an individual's entire life",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "One of the 5 to 10 traits written in a recommendation letter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A temporary emotional mood state",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Cardinal traits are rare, overwhelming master dispositions (e.g., Christ-like, Machiavellian) that govern almost every act.",
+      "explanation": "True. Reliability sets an upper limit on validity; random noise cannot validly predict anything.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q15",
+      "id": "q_pp_ch1_14",
       "type": "multiple_choice",
-      "question": "In Allport's hierarchy, which traits represent the 5 to 10 core building blocks of an individual's personality?",
+      "question": "What did Bertram Forer's 1948 classroom demonstration reveal about the 'Barnum effect'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Secondary Traits",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Central Traits",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Cardinal Traits",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Idiosyncratic Reflexes",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "People readily endorse vague, flattering, universally true statements as uniquely accurate portraits of themselves", "isCorrect": true },
+        { "id": "b", "text": "Students easily spot fake horoscope paragraphs immediately", "isCorrect": false },
+        { "id": "c", "text": "Only projective tests suffer from bias", "isCorrect": false },
+        { "id": "d", "text": "Personality tests never work", "isCorrect": false }
       ],
-      "explanation": "Central traits are the prominent, reliable dispositions that characterize someone across many situations.",
+      "explanation": "Barnum statements appear uncanny only because they fit almost everyone.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q16",
+      "id": "q_pp_ch1_15",
       "type": "multiple_choice",
-      "question": "In the LOTS data framework, what does 'L-Data' represent?",
+      "question": "Why do well-constructed questionnaires include reverse-scored items (e.g., both 'I am organized' and 'I often leave things messy')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Laboratory test data",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Life outcome data (verifiable archival records like marriage, GPA, or criminal records)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Language vocabulary size",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Libidinal energy ratings",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "To detect and control for acquiescence bias ('yea-saying' regardless of item content)", "isCorrect": true },
+        { "id": "b", "text": "To confuse respondents intentionally", "isCorrect": false },
+        { "id": "c", "text": "To lower internal consistency", "isCorrect": false },
+        { "id": "d", "text": "To replace test-retest reliability", "isCorrect": false }
       ],
-      "explanation": "L-Data consists of objective, archival life records and real-world outcomes.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q17",
-      "type": "multiple_choice",
-      "question": "What constitutes 'O-Data' in personality assessment?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Objective blood pressure readings",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Observer data (ratings from peers, parents, spouses, or supervisors)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Online search engine history",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Open-ended dream journals",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "O-Data is information provided by knowledgeable informants who observe the individual.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q18",
-      "type": "multiple_choice",
-      "question": "What is the primary vulnerability of Self-Report Data (S-Data)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It requires expensive medical imaging equipment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Susceptibility to social desirability bias, self-enhancement, and lack of self-insight",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It cannot measure private emotional experiences",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It can only be administered to children",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "S-Data is prone to conscious faking, impression management, and defensive cognitive distortions.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q19",
-      "type": "multiple_choice",
-      "question": "What is 'T-Data' in Cattell and Funder's LOTS framework?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Telephone interview transcripts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Standardized test data obtained from controlled laboratory experiments or physiological tasks",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Trait adjectives found in textbooks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Therapist subjective impressions",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "T-Data comes from standardized, objective test situations where participants' behavior is directly measured.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q20",
-      "type": "multiple_choice",
-      "question": "According to Simine Vazire's SOKA model, when do self-ratings yield higher accuracy than peer ratings?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "On traits that are highly observable and socially prestigious (like charm)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "On traits that are internal and low in evaluativeness (like chronic anxiety or private sadness)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "On physical height and athletic running speed",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Self-ratings are never more accurate than peer ratings",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The self has privileged access to internal, low-evaluative affective states that peers cannot observe.",
+      "explanation": "Balanced positive and negative keying prevents mindless 'strongly agree' responding from inflating trait scores.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q21",
+      "id": "q_pp_ch1_16",
       "type": "multiple_choice",
-      "question": "Why are close peer informants often more accurate than the individual themselves on traits like intellect or arrogance?",
+      "question": "What is a key limitation of 'high face validity' in a job-applicant honesty test?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Informants possess psychic mind-reading capabilities",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "These traits are highly evaluative, making self-assessments prone to defensive self-serving bias",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The individual is biologically unconscious during interactions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Intellect has no behavioral manifestation",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Applicants can easily guess the socially desirable answer and 'fake good'", "isCorrect": true },
+        { "id": "b", "text": "Nobody understands what the questions mean", "isCorrect": false },
+        { "id": "c", "text": "It lowers inter-rater reliability", "isCorrect": false },
+        { "id": "d", "text": "It violates nomothetic rules", "isCorrect": false }
       ],
-      "explanation": "When traits carry heavy social value (evaluativeness), self-enhancement biases blind the individual, while peers judge observable conduct.",
+      "explanation": "Obvious items ('Do you steal from employers?') invite impression management.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q22",
-      "type": "multiple_choice",
-      "question": "What is the methodological solution to avoid mono-method bias in personality assessment?",
+      "id": "q_pp_ch1_17",
+      "type": "true_false",
+      "question": "Experience Sampling Methods (ESM) using smartphone prompts reduce memory-recall bias compared with asking someone how anxious they felt 'over the past 6 months.'",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Relying exclusively on the individual's self-report questionnaire",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Triangulating data across multiple LOTS sources (e.g., self-reports, peer ratings, and objective records)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Administering the same test five times in a single afternoon",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Discarding all empirical tests in favor of astrology",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Triangulation across S, O, T, and L data provides a robust, multi-dimensional view that overcomes single-method flaws.",
+      "explanation": "True. Capturing thoughts and feelings in the moment avoids retrospective distortion.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch1_18",
+      "type": "multiple_choice",
+      "question": "Which research design is required to conclude that a situation CAUSES a temporary shift in shy behavior?",
+      "options": [
+        { "id": "a", "text": "An experiment with random assignment to different situational conditions", "isCorrect": true },
+        { "id": "b", "text": "A single cross-sectional survey", "isCorrect": false },
+        { "id": "c", "text": "A purely correlational study", "isCorrect": false },
+        { "id": "d", "text": "An archival yearbook review", "isCorrect": false }
+      ],
+      "explanation": "Random assignment isolates causal effects of manipulated situations (and person × situation interactions).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch1_19",
+      "type": "multiple_choice",
+      "question": "Nalini Ambady's 'thin-slice' research found that strangers watching brief 30-second silent clips of a teacher or presenter:",
+      "options": [
+        { "id": "a", "text": "Made surprisingly accurate judgments of Extraversion and end-of-semester warmth ratings", "isCorrect": true },
+        { "id": "b", "text": "Could judge zero traits above chance", "isCorrect": false },
+        { "id": "c", "text": "Were accurate only for private Neuroticism", "isCorrect": false },
+        { "id": "d", "text": "Needed 40 hours of video to beat chance", "isCorrect": false }
+      ],
+      "explanation": "Expressive nonverbal cues convey rapid, valid signals for observable interpersonal traits.",
       "xpReward": 10,
       "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch1_20",
+      "type": "multiple_choice",
+      "question": "Why should a personality psychologist avoid calling someone 'irresponsible' based on a single missed deadline?",
+      "options": [
+        { "id": "a", "text": "Personality traits reflect aggregated behavioral trends across many situations, not one isolated data point", "isCorrect": true },
+        { "id": "b", "text": "Because traits never predict deadlines", "isCorrect": false },
+        { "id": "c", "text": "Because L-data cannot measure deadlines", "isCorrect": false },
+        { "id": "d", "text": "Because only projective inkblots can measure responsibility", "isCorrect": false }
+      ],
+      "explanation": "Seymour Epstein's principle of aggregation shows traits predict averages across many occasions far better than single acts.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

@@ -1,99 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_2",
-  "title": "Shaping, Chaining & Applied Behavior Analysis (ABA)",
-  "description": "Examine successive approximations, backward chaining, token economies, Premack's Principle, and behavioral intervention engineering.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Applied Behavior Analysis",
+  "title": "Punishment Limits, Learned Helplessness & Instinctive Drift",
+  "description": "Understand why punishment suppresses rather than teaches, Seligman's helplessness, and biological limits.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Constraints & Applications",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
+      "type": "warning",
+      "title": "Drawbacks of Harsh Punishment",
+      "content": "Punishment suppresses unwanted behavior only temporarily when the punisher is present, fails to teach *what to do instead*, and risks triggering fear, avoidance, aggression, or secrecy. Pairing clear boundaries with **differential reinforcement of alternative behavior (DRA)** builds lasting change."
+    },
+    {
+      "id": "s2",
       "type": "text",
-      "title": "Shaping: Successive Approximations 🐬",
-      "content": "# How Do Animals Learn Brand New Behaviors?\n\nYou cannot reinforce a behavior until it occurs. But how do you train a dolphin to leap 20 feet through a flaming hoop, or a dog to fetch slippers, if they never perform that complex action naturally?\n\nThe answer is **Shaping by Successive Approximations**:\n* The trainer reinforces any spontaneous behavior that remotely resembles the final target behavior.\n* Once that baseline is established, the trainer withholds reinforcement until the animal performs a closer approximation.\n* *Example with Dolphin*:\n  1. Reinforce swimming near the surface.\n  2. Reinforce popping head out of water.\n  3. Reinforce touching a target pole above the water.\n  4. Reinforce leaping 2 feet out of water.\n  5. Gradually raise the pole until full jump is achieved!"
+      "title": "Learned Helplessness & Instinctive Drift",
+      "content": "- **Learned Helplessness (Martin Seligman):** Exposure to inescapable aversive events teaches an expectation of zero control, impairing later escape even when escape becomes possible.\n- **Instinctive Drift (Breland & Breland):** Innate species instincts (like raccoons washing coins) can intrude on and override arbitrary operant training."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Check: Shaping Principles 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "A speech therapist teaching a non-verbal child to say 'ball' first rewards the sound 'buh', then rewards 'bah', and finally only rewards the complete word 'ball'. This technique is:",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Sensitization",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Shaping via successive approximations",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Negative punishment",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Backward conditioning",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Shaping systematically reinforces behaviors that are progressively closer to the desired terminal behavior while putting earlier steps on extinction.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
-      "type": "text",
-      "title": "Chaining & The Premack Principle 🔗",
-      "content": "## Chaining Complex Behavioral Sequences\n\nWhile shaping builds a *single* new response, **behavioral chaining** links multiple distinct operant behaviors together in an orderly chronological sequence.\n* **Forward Chaining**: Teach Step 1 first, then link to Step 2, and so on.\n* **Backward Chaining**: Teach the final step first (e.g., putting a puzzle's final piece in place). Because the final step directly precedes the primary reward, it establishes a powerful conditioned reinforcer, working backward to Step 1!\n\n### Premack's Principle (\"Grandma's Rule\")\nFormulated by **David Premack (1965)**:\n* Any high-probability behavior (something an organism freely chooses to do frequently, like playing video games) can be used to reinforce a low-probability behavior (something the organism avoids, like doing algebra homework).\n* *Formula*: \"Complete your 30 minutes of math exercises (low-probability), and then you may play 30 minutes of video games (high-probability).\""
-    },
-    {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Check: Premack's Principle 🎮",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "A parent tells a child: 'As soon as you eat your broccoli, you can go outside and jump on the trampoline.' Which behavioral principle is directly being applied?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Premack's Principle",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Garcia Effect",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Negative punishment",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Stimulus generalization",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Premack's Principle states that access to a high-probability preferred activity (jumping on the trampoline) reinforces a low-probability behavior (eating broccoli).",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Token Economies & Conditioned Reinforcers 🪙",
-      "content": "## Applied Behavior Analysis in Action\n\nIn psychiatric facilities, classrooms, and rehabilitation clinics, therapists use **Token Economies**:\n* Individuals receive secondary/conditioned reinforcers (plastic tokens, stars, points) immediately following desired adaptive behaviors.\n* These tokens can later be exchanged for backup primary reinforcers (snacks, outings, privileges).\n* *Advantage*: Tokens bridge the delay between behavior and reward, preventing reinforcer satiation!"
+      "title": "Applied Behavior Analysis (ABA)",
+      "content": "Modern behavioral interventions use **functional behavioral assessment** to identify what maintains a behavior (attention, escape, sensory feedback) and reinforce safer functional alternatives."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Review constraints and drawbacks in operant learning.",
+      "quizData": {
+        "id": "l4_q1",
+        "type": "multiple_choice",
+        "question": "Why does behavior modification generally prefer reinforcing an alternative desired behavior over relying heavily on punishment?",
+        "options": [
+          { "id": "opt1", "text": "Punishment suppresses behavior without teaching a replacement skill and often triggers fear or avoidance", "isCorrect": true },
+          { "id": "opt2", "text": "Punishment increases the unwanted behavior", "isCorrect": false },
+          { "id": "opt3", "text": "Reinforcement works only on pigeons", "isCorrect": false },
+          { "id": "opt4", "text": "Punishment causes instinctive drift", "isCorrect": false }
+        ],
+        "explanation": "Reinforcement builds constructive alternative habits without the emotional side effects of aversive control.",
+        "xpReward": 10
+      }
     }
   ]
 }

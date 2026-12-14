@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_4",
   "chapterId": "ch_4",
-  "title": "Chapter 4 Mastery Quiz: Psychodynamic Perspectives",
-  "description": "Test your knowledge of Freud's models, defense mechanisms, psychosexual stages, Jung, Adler, and Horney.",
+  "title": "Chapter 4 Mastery Quiz",
+  "description": "Test your mastery of Freud's structural model, defense mechanisms, Vaillant's hierarchy, Jung, Adler, Horney, and modern psychodynamic science.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch4_q1",
+      "id": "q_pp_ch4_1",
       "type": "multiple_choice",
-      "question": "In Freud's topographical model, what is the 'Preconscious' mind?",
+      "question": "In Freud's structural model, which system operates on the 'pleasure principle' seeking immediate gratification of basic drives?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Mental content of which we are actively aware right now",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Information not currently in consciousness, but easily retrieved at will into awareness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The inaccessible biological core containing repressed trauma",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The collective inherited archetypes of human history",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The Id", "isCorrect": true },
+        { "id": "b", "text": "The Ego", "isCorrect": false },
+        { "id": "c", "text": "The Superego", "isCorrect": false },
+        { "id": "d", "text": "The Persona", "isCorrect": false }
       ],
-      "explanation": "The preconscious holds accessible memories and thoughts just beneath active awareness.",
+      "explanation": "The Id drives primary impulses; the Ego mediates with reality; the Superego enforces moral ideals.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch4_q2",
+      "id": "q_pp_ch4_2",
       "type": "multiple_choice",
-      "question": "What principle asserts that all psychological symptoms, slips of the tongue, and dreams have meaningful unconscious causes?",
+      "question": "Why did philosopher Karl Popper critique classical Freudian psychoanalysis as unscientific?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Psychic Determinism",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Aggregation Axiom",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Lexical Principle",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Reality Law",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Its sweeping interpretations were often unfalsifiable—able to explain opposite behaviors after the fact as confirming the same hidden complex", "isCorrect": true },
+        { "id": "b", "text": "Freud never wrote any case studies", "isCorrect": false },
+        { "id": "c", "text": "Because Freud used too many randomized experiments", "isCorrect": false },
+        { "id": "d", "text": "Because unconscious mental processes do not exist", "isCorrect": false }
       ],
-      "explanation": "Psychic determinism posits that no mental event occurs by random chance; everything is unconsciously driven.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch4_q3",
-      "type": "multiple_choice",
-      "question": "On what operating principle does the Id function?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Reality Principle",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Morality Principle",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Pleasure Principle",
-          "isCorrect": true
-        },
-        {
-          "id": "opt4",
-          "text": "The Cognitive Principle",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Id operates on the pleasure principle, demanding immediate discharge and gratification of instincts.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch4_q4",
-      "type": "multiple_choice",
-      "question": "What mode of thinking characterizes the Id in Freudian theory?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Secondary Process (logical, rational, reality-oriented)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Primary Process (illogical, fantasy-oriented, dream-like)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Executive Metacognition",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Empirical Factor Analysis",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Primary process thinking is irrational, associative, and hallucinatory wish-fulfillment.",
+      "explanation": "A scientific theory must specify testable predictions that could potentially be falsified.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch4_q5",
+      "id": "q_pp_ch4_3",
       "type": "multiple_choice",
-      "question": "On what principle does the Ego operate?",
+      "question": "Who systematically cataloged the Ego's defense mechanisms (such as projection, displacement, and reaction formation)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Pleasure Principle",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Reality Principle",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The Death Principle",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Ascetic Principle",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Anna Freud", "isCorrect": true },
+        { "id": "b", "text": "Abraham Maslow", "isCorrect": false },
+        { "id": "c", "text": "Raymond Cattell", "isCorrect": false },
+        { "id": "d", "text": "Jeffrey Gray", "isCorrect": false }
       ],
-      "explanation": "The Ego operates on the reality principle, delaying gratification until realistic avenues are available.",
+      "explanation": "Anna Freud expanded ego psychology by detailing how defenses protect against anxiety.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch4_q6",
+      "id": "q_pp_ch4_4",
       "type": "multiple_choice",
-      "question": "What are the two subdivisions of the Superego?",
+      "question": "A politician who secretly craves corrupt bribes publicly leads an aggressive, moralizing crusade against minor rule-breakers. Which defense mechanism is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Id and the Ego",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Conscience (punishes with guilt) and the Ego-Ideal (rewards with pride)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The Persona and the Shadow",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Eros and Thanatos",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Reaction formation", "isCorrect": true },
+        { "id": "b", "text": "Sublimation", "isCorrect": false },
+        { "id": "c", "text": "Displacement", "isCorrect": false },
+        { "id": "d", "text": "Anticipation", "isCorrect": false }
       ],
-      "explanation": "The Superego comprises the conscience (rules/guilt) and the ego-ideal (moral aspirations/pride).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch4_q7",
-      "type": "multiple_choice",
-      "question": "Which defense mechanism involves forcibly expelling threatening thoughts or traumatic memories from conscious awareness?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Projection",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Repression",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Sublimation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Displacement",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Repression is the foundational defense mechanism that banishes disturbing impulses into the unconscious.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch4_q8",
-      "type": "multiple_choice",
-      "question": "A patient diagnosed with terminal cancer refuses to accept the lab results and continues planning a marathon. What defense is this?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Denial",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sublimation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Reaction Formation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Intellectualization",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Denial involves refusing to acknowledge undeniable objective external reality.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch4_q9",
-      "type": "multiple_choice",
-      "question": "An executive who harbors unconscious desires to embezzle funds constantly accuses his business partners of being dishonest thieves. What defense is this?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Sublimation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Projection",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Rationalization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Regression",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Projection attributes one's own disowned, unacceptable impulses onto external individuals.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch4_q10",
-      "type": "multiple_choice",
-      "question": "A mother who unconsciously resents her demanding child acts with exaggerated, smothering, sickeningly sweet devotion. What defense is this?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Displacement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Reaction Formation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Repression",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Denial",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Reaction formation transforms an intolerable impulse into its exact opposite behavioral expression.",
+      "explanation": "Reaction formation overcompensates for an unacceptable impulse by adopting its exaggerated opposite.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch4_q11",
+      "id": "q_pp_ch4_5",
       "type": "multiple_choice",
-      "question": "After an argument with an abusive boss, an employee drives home and kicks the family dog. What defense is this?",
+      "question": "Attributing your own unacknowledged hostility or dishonesty onto innocent coworkers ('Everyone here is plotting against me!') illustrates:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Displacement",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sublimation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Projection",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Intellectualization",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Projection", "isCorrect": true },
+        { "id": "b", "text": "Altruism", "isCorrect": false },
+        { "id": "c", "text": "Humor", "isCorrect": false },
+        { "id": "d", "text": "Individuation", "isCorrect": false }
       ],
-      "explanation": "Displacement redirects emotional energy from a dangerous target to a safer substitute target.",
+      "explanation": "Projection disowns an uncomfortable internal trait by perceiving it in others.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch4_q12",
+      "id": "q_pp_ch4_6",
       "type": "multiple_choice",
-      "question": "Which defense mechanism transforms aggressive or sexual impulses into culturally praised, productive accomplishments (e.g., painting, surgery)?",
+      "question": "In George Vaillant's 70-year Harvard Grant Study, which cluster of defenses predicted the healthiest relationships and aging?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Projection",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Sublimation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Regression",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Denial",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Mature defenses (sublimation, humor, altruism, anticipation, suppression)", "isCorrect": true },
+        { "id": "b", "text": "Immature defenses (denial, projection, acting out)", "isCorrect": false },
+        { "id": "c", "text": "Zero coping strategies at all", "isCorrect": false },
+        { "id": "d", "text": "Delusional distortion", "isCorrect": false }
       ],
-      "explanation": "Sublimation is a mature defense that channels primal drives into constructive, admired pursuits.",
+      "explanation": "Mature defenses acknowledge reality while channeling stress into humor, foresight, and service.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch4_q13",
-      "type": "multiple_choice",
-      "question": "In George Vaillant's hierarchy of defenses, which level includes sublimation, humor, and suppression?",
+      "id": "q_pp_ch4_7",
+      "type": "true_false",
+      "question": "Roy Baumeister's modern cognitive reviews found empirical parallels for ego-protective mechanisms like projection (false-consensus bias) and rationalization (self-serving excuses).",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Level I: Pathological Defenses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Level II: Immature Defenses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Level III: Neurotic Defenses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Level IV: Mature Defenses",
-          "isCorrect": true
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Level IV mature defenses maximize adaptive functioning, healthy coping, and long-term well-being.",
+      "explanation": "True. While Freud's hydraulic energy metaphor is outdated, self-protective cognitive biases are robustly documented.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch4_q14",
+      "id": "q_pp_ch4_8",
       "type": "multiple_choice",
-      "question": "What occurs during 'Intellectualization'?",
+      "question": "What did Carl Jung call the universal, inherited symbolic patterns (such as the Hero, Shadow, or Wise Old Sage) residing in the collective unconscious?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The person uses cold, detached abstract logic and academic terminology to avoid experiencing painful emotions",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The person experiences an immediate 30-point drop in IQ",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The person physically attacks an intellectual rival",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The person regresses to thumb-sucking",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Archetypes", "isCorrect": true },
+        { "id": "b", "text": "Conditions of worth", "isCorrect": false },
+        { "id": "c", "text": "Source traits", "isCorrect": false },
+        { "id": "d", "text": "CAPS signatures", "isCorrect": false }
       ],
-      "explanation": "Intellectualization treats emotional agony as a detached intellectual puzzle to shield against pain.",
+      "explanation": "Jung saw archetypes as recurring human motifs reflected in myths, dreams, and art.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch4_9",
+      "type": "multiple_choice",
+      "question": "In Jungian psychology, what does the 'Shadow' archetype represent?",
+      "options": [
+        { "id": "a", "text": "The unacknowledged, repressed darker or instinctual side of the personality that must be integrated for wholeness", "isCorrect": true },
+        { "id": "b", "text": "The polite public social mask (Persona)", "isCorrect": false },
+        { "id": "c", "text": "Visual shadows on a sidewalk", "isCorrect": false },
+        { "id": "d", "text": "Conscientiousness", "isCorrect": false }
+      ],
+      "explanation": "Facing and integrating the Shadow is central to Jung's midlife 'individuation.'",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch4_q15",
+      "id": "q_pp_ch4_10",
       "type": "multiple_choice",
-      "question": "During which psychosexual stage does the child experience the Oedipus / Electra complex?",
+      "question": "What did Alfred Adler mean by 'social interest' (Gemeinschaftsgefühl)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Oral Stage",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Anal Stage",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Phallic Stage",
-          "isCorrect": true
-        },
-        {
-          "id": "opt4",
-          "text": "Genital Stage",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "A sense of empathy, belonging, and desire to contribute constructively to human community", "isCorrect": true },
+        { "id": "b", "text": "Dominating coworkers to prove superiority", "isCorrect": false },
+        { "id": "c", "text": "Chasing purely selfish fame", "isCorrect": false },
+        { "id": "d", "text": "Social loafing in groups", "isCorrect": false }
       ],
-      "explanation": "The Phallic stage (ages 3 to 6) centers on Oedipal dynamics and genital erogenous interest.",
+      "explanation": "Adler viewed healthy striving as channeling personal growth toward the common good.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch4_q16",
-      "type": "multiple_choice",
-      "question": "What is an adult characterological manifestation of an 'Anal Retentive' fixation?",
+      "id": "q_pp_ch4_11",
+      "type": "true_false",
+      "question": "Large modern studies (Damian & Roberts; Rohrer et al.) prove that birth order strongly determines Big Five personality traits (r ≈ .45).",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Excessive overeating, chain-smoking, and sarcastic speech",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Obsessive orderliness, stinginess, stubbornness, and rigid perfectionism",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Chaotic rebellion, extreme messiness, and carelessness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total detachment from reality",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Anal retentive fixation produces obstinate orderliness, frugality, and perfectionistic control.",
+      "explanation": "False. Birth-order effects on Big Five personality are near zero (r < .02) in rigorous non-biased samples.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch4_q17",
+      "id": "q_pp_ch4_12",
       "type": "multiple_choice",
-      "question": "What core Freudian concept has been strongly confirmed and vindicated by modern cognitive science?",
+      "question": "How did Karen Horney directly challenge Freud's theory of female psychology?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The universal validity of female penis envy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The profound existence of extensive unconscious cognitive and emotional processing",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The literal biological death drive (Thanatos)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The 5-stage psychosexual developmental schedule",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "She rejected 'penis envy' as male-biased, arguing women reacted instead to unequal social power and freedom—and proposed basic anxiety from caregiving", "isCorrect": true },
+        { "id": "b", "text": "She claimed women have no unconscious at all", "isCorrect": false },
+        { "id": "c", "text": "She agreed completely with every Freudian biological claim", "isCorrect": false },
+        { "id": "d", "text": "She founded the Big Five lexical model", "isCorrect": false }
       ],
-      "explanation": "Neuroscience confirms that the vast majority of information processing occurs outside conscious awareness.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch4_q18",
-      "type": "multiple_choice",
-      "question": "What did Carl Jung define as the 'Collective Unconscious'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A shared database of computer passwords",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "A deeper, universal layer of the psyche shared across all humanity containing ancestral memories and archetypes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The personal memories of childhood trauma",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The physiological reflex pathways of the spinal cord",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Jung's collective unconscious is an inherited psychic layer common to all human beings.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch4_q19",
-      "type": "multiple_choice",
-      "question": "In Analytical Psychology, what archetype represents the public social mask we present to society?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Shadow",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Persona",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The Anima",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Self",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Persona is the social role or disguise an individual wears to navigate collective life.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch4_q20",
-      "type": "multiple_choice",
-      "question": "What archetype represents the disowned, dark, animalistic, and repressed aspects of the self?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Persona",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Shadow",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The Wise Old Man",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Animus",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Shadow holds the repressed, darker instinctual elements of personality that the ego rejects.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch4_q21",
-      "type": "multiple_choice",
-      "question": "What did Alfred Adler identify as the primary motivational engine of human personality?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The libido's pleasure principle",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Striving for superiority and mastery to overcome universal childhood feelings of inferiority",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The death instinct",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Strict operant behavioral conditioning",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Adler's Individual Psychology centers on striving for mastery and overcoming inferiority feelings.",
+      "explanation": "Horney pioneered feminist psychodynamic psychology and interpersonal coping theory.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch4_q22",
+      "id": "q_pp_ch4_13",
       "type": "multiple_choice",
-      "question": "According to Karen Horney, what interpersonal coping strategy is adopted by someone who seeks security through dominance, control, and aggression?",
+      "question": "In Karen Horney's three coping trends for basic anxiety, someone who becomes fiercely competitive, dominant, and views life as a ruthless battle is:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Moving Toward People",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Moving Against People",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Moving Away from People",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Moving Beneath People",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Moving against people", "isCorrect": true },
+        { "id": "b", "text": "Moving toward people", "isCorrect": false },
+        { "id": "c", "text": "Moving away from people", "isCorrect": false },
+        { "id": "d", "text": "Practicing sublimation", "isCorrect": false }
       ],
-      "explanation": "Moving Against People copes with basic anxiety through power, competition, and controlling others.",
+      "explanation": "Moving against seeks safety through power and control over others.",
       "xpReward": 10,
       "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch4_14",
+      "type": "multiple_choice",
+      "question": "What did Donald Winnicott's 'good-enough mother' (caregiver) concept emphasize?",
+      "options": [
+        { "id": "a", "text": "Consistent, responsive care that tolerates normal human imperfection helps a child develop a secure, authentic sense of self", "isCorrect": true },
+        { "id": "b", "text": "Parents must be 100% flawless robots or children are ruined", "isCorrect": false },
+        { "id": "c", "text": "Parents should ignore infants completely", "isCorrect": false },
+        { "id": "d", "text": "Only genetics shapes object relations", "isCorrect": false }
+      ],
+      "explanation": "Ordinary responsive caregiving—not impossible perfection—creates a healthy 'holding environment.'",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch4_15",
+      "type": "multiple_choice",
+      "question": "How did Timothy Wilson distinguish the modern 'adaptive unconscious' from Freud's unconscious?",
+      "options": [
+        { "id": "a", "text": "The adaptive unconscious consists of fast, efficient, nonconscious perceptual and evaluative systems—not just repressed sexual/aggressive urges", "isCorrect": true },
+        { "id": "b", "text": "The adaptive unconscious controls only sleepwalking", "isCorrect": false },
+        { "id": "c", "text": "Wilson proved the brain has zero nonconscious processing", "isCorrect": false },
+        { "id": "d", "text": "They are strictly identical concepts", "isCorrect": false }
+      ],
+      "explanation": "Cognitive science confirms vast nonconscious processing, framed around adaptive efficiency rather than repression alone.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch4_16",
+      "type": "true_false",
+      "question": "Michael Anderson's 'Think/No-Think' neuroimaging experiments show people can actively inhibit unwanted memories via prefrontal control.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Voluntary retrieval suppression is a real, measurable prefrontal mechanism.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch4_17",
+      "type": "multiple_choice",
+      "question": "What did David McClelland's research on 'implicit motives' (measured via storytelling) vs. 'explicit motives' (self-report) show?",
+      "options": [
+        { "id": "a", "text": "They correlate weakly with each other and predict different behaviors—implicit motives predict spontaneous long-term trends, explicit goals predict deliberate choices", "isCorrect": true },
+        { "id": "b", "text": "They always give 100% identical scores", "isCorrect": false },
+        { "id": "c", "text": "Implicit motives don't affect behavior", "isCorrect": false },
+        { "id": "d", "text": "Only explicit self-reports matter", "isCorrect": false }
+      ],
+      "explanation": "Dual-motive systems explain why people sometimes pursue careers they consciously say they want while feeling unfulfilled implicitly.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch4_18",
+      "type": "multiple_choice",
+      "question": "Which theorist coined the personality terms 'Introversion' and 'Extraversion'?",
+      "options": [
+        { "id": "a", "text": "Carl Jung", "isCorrect": true },
+        { "id": "b", "text": "Sigmund Freud", "isCorrect": false },
+        { "id": "c", "text": "B. F. Skinner", "isCorrect": false },
+        { "id": "d", "text": "Abraham Maslow", "isCorrect": false }
+      ],
+      "explanation": "Jung introduced introversion and extraversion in Psychological Types (1921).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch4_19",
+      "type": "multiple_choice",
+      "question": "When a stressed executive snaps at his polite assistant right after being humiliated by the board of directors, he is showing:",
+      "options": [
+        { "id": "a", "text": "Displacement", "isCorrect": true },
+        { "id": "b", "text": "Rationalization", "isCorrect": false },
+        { "id": "c", "text": "Sublimation", "isCorrect": false },
+        { "id": "d", "text": "Altruism", "isCorrect": false }
+      ],
+      "explanation": "Redirecting frustration from a powerful threat onto a less powerful bystander is classic displacement.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch4_20",
+      "type": "multiple_choice",
+      "question": "What do modern meta-analyses (e.g., Jonathan Shedler) conclude about evidence-based psychodynamic psychotherapy?",
+      "options": [
+        { "id": "a", "text": "Short-term and relational psychodynamic therapies achieve meaningful, lasting improvements comparable to other established therapies", "isCorrect": true },
+        { "id": "b", "text": "All psychodynamic therapy has zero empirical effectiveness", "isCorrect": false },
+        { "id": "c", "text": "Psychodynamic therapy works only by suppressing all emotions", "isCorrect": false },
+        { "id": "d", "text": "It requires 20 years of silent couch sessions", "isCorrect": false }
+      ],
+      "explanation": "Modern psychodynamic approaches focusing on affect, relational patterns, and insight are well supported.",
+      "xpReward": 10,
+      "difficulty": 2
     }
   ]
 }

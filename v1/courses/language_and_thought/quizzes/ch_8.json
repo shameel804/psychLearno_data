@@ -1,608 +1,282 @@
 {
   "id": "quiz_ch_8",
   "chapterId": "ch_8",
-  "title": "Chapter 8 Mastery Quiz: Language Pathology, Disorders & Recovery",
-  "description": "Assess your mastery of clinical aphasia syndromes, DLD/SLI, Childhood Apraxia of Speech, dual-route reading models, dyslexia subtypes, Melodic Intonation Therapy, and CILT.",
+  "title": "Chapter 8 Mastery Quiz",
+  "description": "Test your mastery of aphasia syndromes, dual-stream neurobiology, ERPs, language evolution, and LLMs vs. human cognition.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch8_q1",
+      "id": "q_ch8_1",
       "type": "multiple_choice",
-      "question": "What is the defining clinical triad used by speech-language pathologists to classify classical aphasia syndromes?",
+      "question": "Which clinical profile is most characteristic of Broca's aphasia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Fluency of spontaneous speech, Auditory comprehension, and Verbatim repetition",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Body temperature, blood pressure, and pupil dilation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Handwriting neatness, spelling, and typing speed",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Vocabulary size in Latin, Greek, and French",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Effortful, nonfluent, telegraphic speech with omitted function words and difficulty parsing complex syntax", "isCorrect": true },
+        { "id": "b", "text": "Fluent, rapid speech filled with nonsense words and severe auditory comprehension loss", "isCorrect": false },
+        { "id": "c", "text": "Total blindness in the right visual field only", "isCorrect": false },
+        { "id": "d", "text": "Intact spontaneous speech paired with an isolated inability to read numbers", "isCorrect": false }
       ],
-      "explanation": "Assessing fluency, comprehension, and repetition allows clinicians to map the exact clinical aphasia syndrome and underlying neuroanatomy.",
+      "explanation": "Broca's aphasia impairs fluent production and morphosyntax while leaving concrete content-word comprehension relatively preserved.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q2",
+      "id": "q_ch8_2",
       "type": "multiple_choice",
-      "question": "Which behavioral pattern characterizes Broca's aphasia?",
+      "question": "A stroke patient speaks fluently with normal melody, but says 'The blicket was on the trundle' and cannot understand simple spoken questions. Which syndrome fits best?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Non-fluent, effortful, agrammatic speech with relatively preserved comprehension but impaired repetition",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hyper-fluent meaningless speech with total loss of comprehension",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Flawless speech with complete loss of the ability to hear vowels",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Loss of memory for personal childhood events only",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Wernicke's aphasia", "isCorrect": true },
+        { "id": "b", "text": "Broca's aphasia", "isCorrect": false },
+        { "id": "c", "text": "Conduction aphasia", "isCorrect": false },
+        { "id": "d", "text": "Anomic aphasia", "isCorrect": false }
       ],
-      "explanation": "Broca's aphasia features halting, telegraphic output, intact everyday comprehension, and impaired verbatim repetition.",
+      "explanation": "Wernicke's aphasia features fluent prosody paired with paraphasias, neologisms, and impaired comprehension.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q3",
+      "id": "q_ch8_3",
       "type": "multiple_choice",
-      "question": "What is 'jargon aphasia' classically observed in severe Wernicke's aphasia?",
+      "question": "What is the hallmark symptom of conduction aphasia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Fluent, rapid verbal output dominated by neologisms (made-up words) and semantic paraphasias, completely devoid of communicative meaning",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Speaking strictly in legal contracts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Speaking in rhythmic rhymes like Shakespearean verse",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total inability to articulate any vocal sounds",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Disproportionate difficulty repeating heard words verbatim despite fluent speech and good comprehension", "isCorrect": true },
+        { "id": "b", "text": "Complete inability to move the tongue or lips", "isCorrect": false },
+        { "id": "c", "text": "Loss of all semantic knowledge across pictures and sounds", "isCorrect": false },
+        { "id": "d", "text": "Speaking only in whispers", "isCorrect": false }
       ],
-      "explanation": "In Wernicke's aphasia, jargon aphasia manifests as fluent, rapid speech saturated with meaningless neologistic substitutions.",
+      "explanation": "Conduction aphasia disrupts the auditory-to-motor repetition pathway while sparing comprehension and fluent spontaneous output.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch8_4",
+      "type": "multiple_choice",
+      "question": "In Hickok and Poeppel's Dual-Stream Model, what does the ventral stream primarily do?",
+      "options": [
+        { "id": "a", "text": "Maps speech sounds onto conceptual/lexical meaning bilaterally in the temporal lobes", "isCorrect": true },
+        { "id": "b", "text": "Controls finger movements for typing", "isCorrect": false },
+        { "id": "c", "text": "Translates auditory syllables directly into articulatory motor plans", "isCorrect": false },
+        { "id": "d", "text": "Regulates emotional crying exclusively", "isCorrect": false }
+      ],
+      "explanation": "The ventral stream supports sound-to-meaning comprehension, whereas the dorsal stream maps sound to articulatory motor execution.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch8_5",
+      "type": "true_false",
+      "question": "Deaf signers with left-hemisphere strokes can exhibit Broca-like or Wernicke-like aphasias in sign language while retaining intact nonlinguistic drawing and gesture.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Left perisylvian networks support linguistic structure regardless of whether the modality is spoken or signed.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q4",
+      "id": "q_ch8_6",
       "type": "multiple_choice",
-      "question": "What is the defining clinical dissociation observed in conduction aphasia?",
+      "question": "In the Hub-and-Spoke model of semantic memory, which brain region serves as the amodal semantic hub damaged in semantic dementia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Fluent spontaneous speech and preserved comprehension, but severe and disproportionate impairment in verbatim repetition",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete inability to speak while repetition is flawless",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total loss of memory for numbers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Inability to move the right hand",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The bilateral anterior temporal lobes (ATL)", "isCorrect": true },
+        { "id": "b", "text": "The primary visual cortex (V1)", "isCorrect": false },
+        { "id": "c", "text": "The cerebellum", "isCorrect": false },
+        { "id": "d", "text": "The primary motor strip", "isCorrect": false }
       ],
-      "explanation": "Conduction aphasia selectively damages the sensory-to-motor arcuate bridge, producing profound repetition failure despite intact comprehension.",
+      "explanation": "Atrophy of the bilateral anterior temporal lobes causes multimodal loss of conceptual knowledge across words, pictures, and environmental sounds.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q5",
+      "id": "q_ch8_7",
       "type": "multiple_choice",
-      "question": "What clinical syndrome results from a massive ischemic stroke encompassing the entire left perisylvian middle cerebral artery (MCA) territory?",
+      "question": "Which ERP component peaks around 400 ms and grows larger when a word is semantically unexpected in context?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Global aphasia: profound loss of all receptive and expressive language modalities across fluency, comprehension, and repetition",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Mild anomic aphasia with slight word pauses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Surface dyslexia only",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Isolated phonological dyslexia",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The N400", "isCorrect": true },
+        { "id": "b", "text": "The P600", "isCorrect": false },
+        { "id": "c", "text": "The P100", "isCorrect": false },
+        { "id": "d", "text": "The brainstem auditory potential", "isCorrect": false }
       ],
-      "explanation": "Global aphasia destroys both frontal and temporal language zones, causing catastrophic loss across all language faculties.",
+      "explanation": "The N400 indexes semantic prediction error / lexical-semantic integration difficulty.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q6",
+      "id": "q_ch8_8",
       "type": "multiple_choice",
-      "question": "How do Transcortical aphasia syndromes differ from perisylvian aphasias (Broca's, Wernicke's, Conduction)?",
+      "question": "Which ERP component is classically associated with syntactic violations and structural reanalysis (e.g., garden-path recovery)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Transcortical aphasias feature remarkably preserved verbatim repetition because the central perisylvian core is spared from watershed infarction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Transcortical aphasias never affect elderly patients",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Transcortical aphasias affect only written spelling and never spoken speech",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Transcortical aphasias involve involuntary whistling",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The P600", "isCorrect": true },
+        { "id": "b", "text": "The N170", "isCorrect": false },
+        { "id": "c", "text": "The N400 exclusively", "isCorrect": false },
+        { "id": "d", "text": "The alpha rhythm", "isCorrect": false }
       ],
-      "explanation": "Watershed strokes isolate the intact perisylvian circuit from the association cortex, uniquely preserving verbatim repetition.",
+      "explanation": "The P600 (a late positive shift around 600 ms) is elicited by grammatical agreement errors, phrase-structure violations, and syntactic repair.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q7",
+      "id": "q_ch8_9",
       "type": "multiple_choice",
-      "question": "What is 'circumlocution' in anomic aphasia?",
+      "question": "What language-related difficulties are most commonly observed after right-hemisphere brain damage?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Talking around an inaccessible target word using descriptions, functions, or synonyms (e.g., calling a pen 'the thing you write with')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Walking in circles while speaking",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Repeating the last syllable of every sentence three times",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Involuntary swearing during stress",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Flat emotional prosody, difficulty grasping sarcasm, novel metaphors, and discourse inferences", "isCorrect": true },
+        { "id": "b", "text": "Complete loss of all phoneme perception", "isCorrect": false },
+        { "id": "c", "text": "Inability to pronounce regular past-tense verbs only", "isCorrect": false },
+        { "id": "d", "text": "No communication difficulties of any kind", "isCorrect": false }
       ],
-      "explanation": "Circumlocution is a compensatory communicative strategy where patients describe an unretrieved word's attributes.",
+      "explanation": "The right hemisphere contributes importantly to affective prosody, nonliteral nuance, and broad discourse coherence.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch8_10",
+      "type": "true_false",
+      "question": "Among left-handed individuals, roughly 70% still show left-hemisphere dominance for language.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Left-hemisphere language dominance is the majority pattern in both right-handers (~90–95%) and left-handers (~70%).",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch8_11",
+      "type": "multiple_choice",
+      "question": "In Hockett's design features, what does 'displacement' mean?",
+      "options": [
+        { "id": "a", "text": "The ability to communicate about objects, events, or ideas removed in time, space, or reality", "isCorrect": true },
+        { "id": "b", "text": "Replacing a missing phoneme during noise", "isCorrect": false },
+        { "id": "c", "text": "Moving the tongue forward to pronounce /t/", "isCorrect": false },
+        { "id": "d", "text": "Forgetting an L1 word after learning L2", "isCorrect": false }
+      ],
+      "explanation": "Displacement lets speakers refer to the past, future, distant places, and hypothetical worlds.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q8",
+      "id": "q_ch8_12",
       "type": "multiple_choice",
-      "question": "Which persistent grammatical error is considered a classic clinical marker of Developmental Language Disorder (DLD/SLI)?",
+      "question": "What do wild vervet monkey alarm calls demonstrate about animal communication?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Omission of finite verb morphemes like past tense '-ed' and third-person singular '-s' (e.g., 'He play yesterday')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Refusal to speak any vowels",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Repeating all sentences in reverse alphabetical order",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pronouncing words only in a whisper",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Animals can produce functionally referential signals specific to predator types (eagle, leopard, snake)", "isCorrect": true },
+        { "id": "b", "text": "Vervets use recursive subordinate clauses to discuss past hunts", "isCorrect": false },
+        { "id": "c", "text": "Vervets possess 10,000 arbitrary vocabulary words", "isCorrect": false },
+        { "id": "d", "text": "Vervet calls are identical regardless of the predator", "isCorrect": false }
       ],
-      "explanation": "Children with DLD struggle profoundly with tense and agreement morphemes, systematically dropping inflectional affixes.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q9",
-      "type": "multiple_choice",
-      "question": "What is Paula Tallal's auditory temporal processing hypothesis of Developmental Language Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "DLD is caused by a low-level sensory deficit in discriminating rapid acoustic frequency changes occurring within tens of milliseconds",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "DLD is caused by watching television before age one",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "DLD is caused by lack of maternal warmth during feeding",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "DLD is a purely emotional disorder caused by school anxiety",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Tallal links DLD to a rapid auditory temporal processing bottleneck that hinders phonetic discrimination of brief, unstressed word inflections.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q10",
-      "type": "multiple_choice",
-      "question": "How does Childhood Apraxia of Speech (CAS) differ fundamentally from dysarthria?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "CAS is a motor planning and programming disorder with inconsistent errors, while dysarthria involves muscle weakness/paralysis causing consistent slurred speech",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "CAS affects only teenagers, while dysarthria affects only newborn babies",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "CAS only impairs written reading, while dysarthria impairs walking",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no difference between the two conditions",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "CAS is a cognitive motor planning deficit without muscle weakness; dysarthria is peripheral motor weakness affecting execution.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q11",
-      "type": "multiple_choice",
-      "question": "In the Dual-Route Cascaded (DRC) model of reading, what is the function of the lexical orthographic route?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Directly mapping visual word forms onto stored lexical and semantic representations, essential for reading irregular exception words like 'yacht'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Translating letters one by one into phonetic sounds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Controlling the movements of the fingers during typing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Detecting background auditory noise during silent reading",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The direct lexical route retrieves familiar stored orthographic entries as whole units, necessary for words that violate phonetic spelling rules.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q12",
-      "type": "multiple_choice",
-      "question": "What is the hallmark symptom of Surface Dyslexia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Regularization errors on irregular exception words (e.g., pronouncing 'sew' as 'soo' or 'broad' as 'brode') with preserved non-word reading",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Total inability to read pronounceable non-words like 'slint'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Seeing letters floating upside down on the page",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Inability to distinguish between the colors red and green while reading",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Surface dyslexia disrupts direct lexical lookup, forcing readers to sound words out via GPC rules, causing regularizations of irregular words.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q13",
-      "type": "multiple_choice",
-      "question": "What is the hallmark symptom of Phonological Dyslexia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Severe impairment in reading novel pseudowords (like 'wug' or 'slint') despite preserved ability to read familiar regular and irregular real words",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Pronouncing 'pint' to rhyme with 'mint'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete deafness to spoken words",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Loss of the ability to recognize printed capital letters",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Phonological dyslexia selectively damages the sublexical GPC route, preventing the sounding out of novel non-words.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q14",
-      "type": "multiple_choice",
-      "question": "What is a 'semantic paralexia' observed exclusively in Deep Dyslexia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Reading a written word as an entirely different semantically related word (e.g., reading 'DAUGHTER' as 'SISTER' or 'PRAY' as 'CHURCH')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Reading a word backwards letter-by-letter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Stuttering on the initial consonant of a sentence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Translating an English word into fluent Russian",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Semantic paralexias occur in deep dyslexia when damaged dual routes force reading through imprecise, fuzzy semantic networks.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q15",
-      "type": "multiple_choice",
-      "question": "What neurological phenomenon explains why severe Broca's aphasics who cannot speak a simple sentence can often sing familiar songs fluently?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Singing and musical melody recruit intact right-hemisphere frontotemporal circuits and the right arcuate fasciculus, bypassing left-hemisphere damage",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Song lyrics are processed exclusively in the stomach and diaphragm",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Singing requires zero brain activation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Singing cures stroke within five minutes",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Musical melody, rhythm, and song lyrics engage right-hemisphere homologues and dual-stream networks spared by left MCA strokes.",
+      "explanation": "Vervet alarm calls are contextually referential, triggering distinct defensive behaviors, though they lack open-ended syntax and displacement.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q16",
+      "id": "q_ch8_13",
       "type": "multiple_choice",
-      "question": "What are the three core clinical components of Melodic Intonation Therapy (MIT)?",
+      "question": "Which animal communication system exhibits a rare natural form of spatial displacement?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Intoning spoken phrases into simple melodies, rhythmic left-hand tapping, and gradual fading of melodic scaffolding",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Listening to Mozart, drinking warm tea, and resting in dark rooms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Memorizing dictionary definitions, shouting, and physical jumping",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Learning sign language, painting watercolors, and silent meditation",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The honeybee waggle dance, signaling direction and distance to distant food sources", "isCorrect": true },
+        { "id": "b", "text": "Dog barking at a doorbell", "isCorrect": false },
+        { "id": "c", "text": "Frog mating croaks", "isCorrect": false },
+        { "id": "d", "text": "Cat purring when petted", "isCorrect": false }
       ],
-      "explanation": "MIT uses sung intonation, left-hand tapping (engaging right motor cortex), and systematic fading to transition back to spoken speech.",
+      "explanation": "The honeybee waggle dance conveys information about nectar sources located far from the hive.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ch8_14",
+      "type": "multiple_choice",
+      "question": "What was the main takeaway from ape language projects such as Kanzi the bonobo?",
+      "options": [
+        { "id": "a", "text": "Apes can learn hundreds of symbols and comprehend many spoken requests, but rarely generate human-like hierarchical syntax", "isCorrect": true },
+        { "id": "b", "text": "Bonobos spontaneously invent complex passive and relative clauses", "isCorrect": false },
+        { "id": "c", "text": "Apes cannot associate visual symbols with foods or actions", "isCorrect": false },
+        { "id": "d", "text": "Kanzi spoke fluent English using human vocal cords", "isCorrect": false }
+      ],
+      "explanation": "Kanzi demonstrated impressive symbolic comprehension and pragmatic use, while falling short of open-ended human syntactic productivity.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q17",
+      "id": "q_ch8_15",
       "type": "multiple_choice",
-      "question": "What neurostructural adaptation has Gottfried Schlaug documented in chronic aphasia patients following successful Melodic Intonation Therapy?",
+      "question": "What does study of the KE family and the FOXP2 gene reveal about language biology?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Significant remodeling, white-matter expansion, and increased fiber tract volume of the right arcuate fasciculus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete shrinkage of the right hemisphere",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Loss of all motor control in the left hand",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Severe calcification of the corpus callosum",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "FOXP2 is a regulatory gene important for fine orofacial motor sequencing and vocal/grammatical development, not a solo 'language gene'", "isCorrect": true },
+        { "id": "b", "text": "A single FOXP2 mutation creates an entirely new vocabulary", "isCorrect": false },
+        { "id": "c", "text": "Only humans possess any version of the FOXP2 gene", "isCorrect": false },
+        { "id": "d", "text": "FOXP2 affects only visual color discrimination", "isCorrect": false }
       ],
-      "explanation": "Schlaug's neuroimaging revealed structural plasticity in the right arcuate fasciculus following intensive MIT training.",
+      "explanation": "FOXP2 is conserved across vertebrates (including songbirds) and supports motor-sequencing circuits recruited by speech and language.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q18",
+      "id": "q_ch8_16",
       "type": "multiple_choice",
-      "question": "What is the primary constraint enforced in Constraint-Induced Language Therapy (CILT)?",
+      "question": "What is the core idea behind distributional semantics ('you shall know a word by the company it keeps')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Patients are strictly forbidden from using compensatory non-verbal gestures, pointing, or drawing, forcing spoken verbal communication",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Patients are physically tied to chairs for 24 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Patients are forbidden from eating until they speak",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Patients must whisper all words",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Words that occur in similar linguistic contexts tend to have related meanings", "isCorrect": true },
+        { "id": "b", "text": "Word meanings are determined solely by alphabetical spelling", "isCorrect": false },
+        { "id": "c", "text": "Children learn words only by memorizing dictionary definitions", "isCorrect": false },
+        { "id": "d", "text": "Context never influences word meaning", "isCorrect": false }
       ],
-      "explanation": "CILT constrains compensatory gesturing and non-verbal shortcuts, targeting 'learned non-use' to drive neural reorganization of residual speech circuits.",
+      "explanation": "Distributional semantics models meaning from patterns of co-occurrence across large corpora—a principle central to modern word embeddings and LLMs.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ch8_17",
+      "type": "true_false",
+      "question": "Next-word surprisal values from Large Language Models significantly correlate with human reading times and N400 brain responses.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Transformer surprisal predicts human processing effort and neural responses during natural comprehension, supporting predictive processing.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q19",
+      "id": "q_ch8_18",
       "type": "multiple_choice",
-      "question": "What distinguishes the early phase of stroke recovery from the subacute/chronic phase?",
+      "question": "What does the 'symbol grounding problem' highlight when comparing text-only LLMs to human speakers?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Early recovery is driven by edema resolution and reversal of diaschisis; chronic recovery is driven by true neuroplastic cortical reorganization",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Early recovery is purely psychological, while chronic recovery is purely surgical",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "No recovery occurs until two years after a stroke",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Early recovery requires hemispherectomy",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Purely text-trained models relate symbols to other symbols without direct sensorimotor experience of the physical world", "isCorrect": true },
+        { "id": "b", "text": "LLMs cannot process punctuation marks", "isCorrect": false },
+        { "id": "c", "text": "Humans never use statistical patterns when learning language", "isCorrect": false },
+        { "id": "d", "text": "Computers cannot store dictionary definitions", "isCorrect": false }
       ],
-      "explanation": "Early gains reflect physiological stabilization (edema reduction, diaschisis resolution), while later recovery depends on dendritic remodeling and synaptogenesis.",
+      "explanation": "Stevan Harnad's symbol grounding problem asks how symbols connect to real-world referents rather than circling endlessly inside a dictionary.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q20",
+      "id": "q_ch8_19",
       "type": "multiple_choice",
-      "question": "Why is peri-lesional left-hemisphere reorganization typically associated with better long-term aphasia recovery than right-hemisphere compensation?",
+      "question": "How does human language acquisition compare in data efficiency with Large Language Model training?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Left peri-lesional cortex already possesses specialized evolutionary microcircuitry optimized for rapid phonological and syntactic computation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The right hemisphere has no blood supply in human adults",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The left hemisphere regrows completely within three weeks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Right hemisphere neurons cannot form synapses",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Children acquire syntax from tens of millions of words grounded in social interaction, whereas LLMs train on trillions of tokens", "isCorrect": true },
+        { "id": "b", "text": "Children must read more text than an LLM before speaking", "isCorrect": false },
+        { "id": "c", "text": "Both learn from the exact same number of tokens", "isCorrect": false },
+        { "id": "d", "text": "LLMs learn fluent English from 500 spoken words", "isCorrect": false }
       ],
-      "explanation": "The left perisylvian cortex possesses pre-adapted cytoarchitecture for syntax and phonology; peri-lesional tissue reorganization yields superior functional outcomes.",
+      "explanation": "Human children are orders of magnitude more data-efficient, aided by embodied experience, social cues, and inductive biases.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch8_20",
+      "type": "multiple_choice",
+      "question": "Why is distinguishing 'formal linguistic competence' from 'functional linguistic competence' useful when evaluating AI?",
+      "options": [
+        { "id": "a", "text": "It explains how a system can master grammatical fluency (formal) while still making errors in real-world reasoning and truth-tracking (functional)", "isCorrect": true },
+        { "id": "b", "text": "It proves that LLMs have biological Broca's areas", "isCorrect": false },
+        { "id": "c", "text": "It shows that grammar and factual truth are identical", "isCorrect": false },
+        { "id": "d", "text": "It applies only to honeybee waggle dances", "isCorrect": false }
+      ],
+      "explanation": "Just as human neuroscience separates language from domain-general reasoning, separating formal fluency from functional reasoning clarifies LLM strengths and limits.",
       "xpReward": 10,
       "difficulty": 2
     }

@@ -1,190 +1,78 @@
 {
   "id": "sq_group_behavior_1",
-  "title": "The Startup Midnight Crunch: Facilitation, Loafing & Deindividuation",
+  "title": "Conformity, Norms & Facilitation Lab",
   "triggerChapterIndex": 1,
   "metadata": {
     "type": "case_study"
   },
   "questions": [
     {
-      "id": "sq1_q1",
+      "id": "sq_gb_1_q1",
       "type": "multiple_choice",
-      "question": "Case Background: At fintech startup 'ApexPay', the CEO orders an all-night hackathon where eight developers work in a single dark open-plan room with music blaring. Senior engineer Liam is rapidly answering routine customer support tickets, while junior engineer Maya is trying to learn an unfamiliar cryptography library. Observers note Liam's ticket speed increased by 30%, while Maya made 45% more syntax errors than when working alone. According to Robert Zajonc's Drive Theory (Chapter 1), what explains this divergence?",
+      "question": "In Solomon Asch's line-judgment experiment, what happened when ONE other confederate broke unanimity by giving the correct answer?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Social presence heightens physiological arousal, facilitating well-learned dominant responses for Liam while amplifying errors on novel, complex tasks for Maya",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Maya suffered from extreme clinical narcolepsy triggered by fluorescent light",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Liam is genetically superior in all cognitive and social domains",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Social presence uniformly improves performance for everyone equally",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Conformity plummeted dramatically to roughly 5–10%, even if the ally disagreed with the group", "isCorrect": true },
+        { "id": "b", "text": "Conformity doubled to 80%", "isCorrect": false },
+        { "id": "c", "text": "Participants stopped seeing the lines altogether", "isCorrect": false },
+        { "id": "d", "text": "Only informational influence remained", "isCorrect": false }
       ],
-      "explanation": "Zajonc showed arousal strengthens dominant responses: routine tasks are facilitated, while complex novel tasks suffer social inhibition.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q2",
-      "type": "multiple_choice",
-      "question": "Case Continuation: All eight developers submit their code into a single joint commit repository, and the CEO promises a collective $10,000 bonus shared equally if the system launches by 6:00 AM. By 3:00 AM, engineer Derek has contributed zero code, spending hours watching YouTube. What phenomenon from Chapter 2 is Derek exhibiting?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Social loafing / Free-riding, enabled by the lack of individual identifiability and pooled collective rewards",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Social compensation based on high intrinsic dedication",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The autokinetic illusion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Audience inhibition",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Derek free-rides because his individual effort is dispensable and unidentifiable in the pooled repository.",
-      "xpReward": 20,
+      "explanation": "Having even a single social ally shatters the unanimous majority illusion and frees individuals to voice their judgment.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq1_q3",
+      "id": "sq_gb_1_q2",
       "type": "multiple_choice",
-      "question": "Case Continuation: Hardworking engineer Sophia notices Derek watching YouTube while she works feverishly. Outraged that Derek will receive an identical bonus without working, Sophia deliberately stops writing code and goes to the cafeteria to read a novel. What psychological mechanism from Chapter 2 explains Sophia's withdrawal of effort?",
+      "question": "In Muzafir Sherif's autokinetic light experiment, participants converged on a shared group estimate of movement and kept using it even when tested alone later. Which type of influence does this demonstrate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Sucker Effect (Norbert Kerr), reducing effort to avoid being exploited by a free-riding teammate",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Evaluation apprehension",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Groupthink",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Entitativity dissolution",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Informational social influence (private acceptance under ambiguity)", "isCorrect": true },
+        { "id": "b", "text": "Pure coercive obedience", "isCorrect": false },
+        { "id": "c", "text": "Social loafing", "isCorrect": false },
+        { "id": "d", "text": "Deindividuation", "isCorrect": false }
       ],
-      "explanation": "The sucker effect occurs when a productive worker refuses to carry lazy peers and intentionally scales back effort.",
-      "xpReward": 20,
+      "explanation": "When reality is ambiguous, people look to others as a source of information and genuinely internalize the group norm.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq1_q4",
+      "id": "sq_gb_1_q3",
       "type": "multiple_choice",
-      "question": "Case Continuation: At 4:00 AM, the developers create an anonymous Slack channel called '#roast-executives' where everyone uses randomized robot avatars. Within 30 minutes, developers who are normally timid begin posting vicious personal insults and crude memes targeting the CEO's family. Applying Philip Zimbardo's model of deindividuation, which environmental inputs triggered this hostility?",
+      "question": "According to Robert Zajonc's Drive Theory of social facilitation, how does an audience affect performance?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Anonymity via avatars, diffusion of responsibility across the group, and high physiological fatigue/arousal",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Clear personal name tags and public eye contact",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Strict adherence to formal corporate bylaws",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A sudden drop in ambient barometric pressure",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Arousal strengthens the dominant response—improving easy/well-learned tasks but hurting complex/novel tasks", "isCorrect": true },
+        { "id": "b", "text": "An audience improves performance on every task equally", "isCorrect": false },
+        { "id": "c", "text": "An audience always causes failure on simple habits", "isCorrect": false },
+        { "id": "d", "text": "Arousal eliminates all memory traces", "isCorrect": false }
       ],
-      "explanation": "Zimbardo proved that anonymity, shared responsibility, and arousal combine to induce deindividuation and dismantle moral inhibitions.",
-      "xpReward": 20,
+      "explanation": "Social presence raises physiological arousal, energizing well-practiced dominant responses and interfering with unfamiliar tasks.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_gb_1_q4",
+      "type": "true_false",
+      "question": "In Serge Moscovici's studies of minority influence, a consistent, confident minority can shift majority attitudes through private conversion rather than mere public compliance.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Consistent minority dissent triggers deeper cognitive processing of the alternative view.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq1_q5",
+      "id": "sq_gb_1_q5",
       "type": "multiple_choice",
-      "question": "Case Continuation: The CEO switches the Slack channel to enforce real employee profile photos and full legal names. Hostile personal attacks stop immediately, but developers start posting supportive tips on how to fix bugs. How does the SIDE Model (Reicher, Spears, & Postmes) explain this dramatic shift?",
+      "question": "What does the Ringelmann effect demonstrate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Removing anonymity shifted salience from the anti-social anonymous sub-identity back to individual accountability and professional corporate norms",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The employees suffered spontaneous retrograde amnesia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The employees became terrified that their internet router would explode",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The SIDE model claims that anonymity has zero impact on social identity",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Individual effort per person decreases as group size increases in pooled tasks like rope-pulling", "isCorrect": true },
+        { "id": "b", "text": "Groups always pull harder per person than solo pullers", "isCorrect": false },
+        { "id": "c", "text": "Smaller groups show zero coordination", "isCorrect": false },
+        { "id": "d", "text": "Audience applause causes amnesia", "isCorrect": false }
       ],
-      "explanation": "The SIDE model shows that manipulating identity cues directly regulates which set of social norms dominates behavior.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q6",
-      "type": "multiple_choice",
-      "question": "Synthesis: Based on Campbell's entitativity criteria (Chapter 1) and Harkins' loafing research (Chapter 2), what single intervention would simultaneously boost team entitativity and eliminate social loafing?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Establishing a public dashboard displaying individual sprint contributions while linking the shared goal to a clear common fate milestone",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Making all future work completely secret and anonymous",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Increasing team size from 8 to 50 developers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Banning all direct communication between engineers",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Individual accountability removes social loafing, while a shared milestone establishes common fate, strengthening entitativity.",
-      "xpReward": 20,
-      "difficulty": 2
+      "explanation": "Ringelmann observed both coordination loss and motivational social loafing as group size grew.",
+      "xpReward": 15,
+      "difficulty": 1
     }
   ]
 }

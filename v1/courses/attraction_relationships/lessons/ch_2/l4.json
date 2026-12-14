@@ -1,99 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_2",
-  "title": "The Neurochemical Cocktail of Romance",
-  "description": "Trace Helen Fisher's three distinct brain systems: lust (testosterone), attraction (dopamine/norepinephrine), and attachment (oxytocin/vasopressin).",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Evolutionary & Biological Bases",
+  "title": "Neurobiology of Bonding & Love Languages Critique",
+  "description": "Explore dopamine, oxytocin, fMRI love studies, and what science says about Chapman's 5 Love Languages.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Brain & Popular Myths",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Brain in Love: Three Primary Systems 🧠",
-      "content": "# Helen Fisher's Neurochemistry of Love\n\nBiological anthropologist **Helen Fisher** utilized functional Magnetic Resonance Imaging (fMRI) to scan the brains of people who were 'madly in love.'\n\nFisher demonstrated that romantic love is not a single emotion, but an intricate interaction of **three distinct, evolved brain systems**:\n\n| Brain System | Primary Neurochemicals | Evolutionary Goal | Behavioral Manifestation |\n| :--- | :--- | :--- | :--- |\n| **1. Lust (Sex Drive)** | Androgens (Testosterone) & Estrogens | Seek sexual mating with an array of partners | Raw physical libido, sexual urgency |\n| **2. Romantic Attraction** | High Dopamine, High Norepinephrine, Low Serotonin | Focus precious mating energy on one preferred partner | Obsessive thinking, euphoria, intense focus, sleeplessness |\n| **3. Deep Attachment** | Oxytocin & Vasopressin | Maintain long-term pair bond to rear offspring | Calm security, warmth, dyadic trust, psychological peace |"
+      "title": "Your Brain in Early Romance vs. Long-Term Love",
+      "content": "Neuroscientist Helen Fisher, Lucy Brown, and Arthur Aron used fMRI to scan people madly in love while viewing photos of their partner vs. acquaintances. Early romantic love lit up dopamine-rich reward and motivation centers—the ventral tegmental area (VTA) and caudate nucleus—like intense goal pursuit! Later, scanning 20-year happily married couples (Acevedo & Aron) showed VTA reward STILL lit up alongside oxytocin/vasopressin-rich attachment regions (ventral pallidum, insula)!"
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: Helen Fisher's Three Systems 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "Which neurochemical signature is characteristic of the initial 'Romantic Attraction' (infatuation) phase according to Helen Fisher's fMRI research?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "High melatonin and high adenosine producing lethargy",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Elevated dopamine and norepinephrine coupled with depleted serotonin",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Complete absence of oxytocin and endorphins",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "High acetylcholine and low cortisol",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Fisher demonstrated that early romantic obsession involves dopamine-driven reward seeking and low serotonin levels—strikingly similar to the neurochemical profile of Obsessive-Compulsive Disorder (OCD)!",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Dopamine & The Ventral Tegmental Area (VTA) ⚡",
-      "content": "## Love as a Dopaminergic Addiction\n\nWhen Fisher placed passionately infatuated participants into fMRI scanners and showed them photographs of their beloved, one subcortical structure lit up with blinding intensity:\n\n### The Ventral Tegmental Area (VTA) & Caudate Nucleus\n* The VTA is the core of the brain's primitive **dopaminergic reward pathway**—the identical circuit activated by cocaine and nicotine.\n* It produces craving, motivation, focused attention, and ecstatic euphoria.\n* **Depleted Serotonin (Marazziti et al., 1999)**: Italian psychiatrist Donatella Marazziti discovered that people in early infatuation possess serotonin levels 40% below normal—identical to unmedicated patients with severe OCD. This explains why lovers experience intrusive, involuntary thoughts about their partner up to 85% of their waking day!"
+      "title": "Oxytocin & Vasopressin: Nuance Over Hype",
+      "content": "Oxytocin (often nicknamed the 'cuddle hormone') and vasopressin support pair-bonding, trust, and stress buffering in mammals (famously studied in monogamous prairie voles by Sue Carter and Larry Young). Yet oxytocin isn't a magic 'love potion'—in humans it enhances social salience, strengthening ingroup bonding while sometimes heightening outgroup wariness!"
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: The Ventral Tegmental Area 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "Why did Helen Fisher classify intense romantic love as a motivation system (drive) rather than a simple transient emotion?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "It activates the primitive dopaminergic reward pathway (VTA) responsible for basic drives like hunger and thirst",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "It is controlled exclusively by the cerebral cortex and linguistic centers",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "It only occurs after adulthood cognitive testing",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It produces zero physiological changes in heart rate",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "By lighting up the dopaminergic reward machinery (VTA), passionate love functions like a fundamental biological drive aimed at acquiring life's greatest evolutionary prize: a mating partner.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Neuropeptides of Bonding: Oxytocin & Vasopressin 🫂",
-      "content": "## From Obsession to Lasting Bonding\n\nInfatuation's neurochemical storm is metabolically unsustainable, typically subsiding after 12 to 24 months. What sustains long-term love?\n\n* **Oxytocin (The 'Cuddle Hormone')**: Released during skin-to-skin touch, eye contact, and orgasm. It dampens amygdala fear reactivity and builds profound interpersonal trust.\n* **Vasopressin**: Studied extensively in monogamous prairie voles by Thomas Insel; vasopressin receptors in the ventral pallidum promote territorial defense, partner loyalty, and parental fidelity."
+      "title": "What Science Actually Says About '5 Love Languages'",
+      "content": "Gary Chapman's 5 Love Languages (words of affirmation, quality time, gifts, acts of service, physical touch) is wildly popular—yet empirical studies (Egbert & Polk; Impett, Park, & Muise, 2024) find THREE big caveats:\n1. People rarely fit a single primary language; most want ALL five.\n2. Strictly matching a partner's supposed quiz 'primary language' rarely predicts higher satisfaction than simply showing generous, responsive care overall.\n3. Think of love expressions like a balanced nutritional diet rather than one fixed personality type!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Neurobiology & Love Languages",
+      "content": "Evaluate empirical findings on brain reward and love languages.",
+      "quizData": {
+        "id": "q_ar_ch2_l4_1",
+        "type": "multiple_choice",
+        "question": "What did Emily Impett and colleagues' (2024) scientific review conclude about Gary Chapman's '5 Love Languages' hypothesis?",
+        "options": [
+          { "id": "a", "text": "Relationships thrive on a balanced 'diet' of all five affectionate behaviors and perceived responsiveness—not strict matching to one narrow primary quiz label", "isCorrect": true },
+          { "id": "b", "text": "People can only ever feel loved through exactly one of the five channels", "isCorrect": false },
+          { "id": "c", "text": "Giving gifts ruins all relationships", "isCorrect": false },
+          { "id": "d", "text": "Language matching explains 95% of marital satisfaction", "isCorrect": false }
+        ],
+        "explanation": "Empirical evidence supports broad responsiveness and variety of care rather than rigid single-language categorization.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Why the Love Languages Metaphor Still Helps Conversations",
+      "content": "Even without rigid scientific validity, asking 'What specific gestures make you feel most appreciated this week?' is a helpful conversation starter—as long as couples don't box themselves into rigid labels."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Serotonin & Obsessive Thinking in Limerence",
+      "content": "Donatella Marazziti found early infatuation temporarily lowers platelet serotonin transporter levels similar to mild obsessive-compulsive states—explaining why new crushes dominate your thoughts!"
     }
   ]
 }

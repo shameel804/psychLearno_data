@@ -1,64 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_3",
-  "title": "Darwin's Evolutionary Impact & Galton's Legacy",
-  "description": "Examine how evolutionary adaptation reshaped psychology, continuity across species, and Galton's mental testing.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Evolutionary Foundations",
+  "title": "Edward Titchener & Structuralism",
+  "description": "Examine how Titchener sought to map the periodic table of consciousness through introspection.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Structuralism",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Evolution Enters the Mind \ud83d\udc12",
-      "content": "# Darwin's Biological Shockwave\n\nWhen Charles Darwin published *On the Origin of Species* (1859) and later *The Descent of Man* (1871), he fundamentally shattered the theological assumption that the human mind was an isolated divine creation separate from the animal kingdom.\n\n### Core Evolutionary Insights for Psychology\n1. **Continuity Across Species**: If human physical bodies evolved from animal ancestors, then human mental capacities, emotions, and problem-solving abilities also share evolutionary continuity with non-human animals (giving rise to **Comparative Psychology**).\n2. **Adaptive Function**: Psychological faculties\u2014vision, memory, fear, attachment\u2014did not arise accidentally. They evolved because they conferred a **survival and reproductive advantage** in ancient ancestral environments.\n3. **Individual Variation**: Evolution requires variance. Understanding differences between individuals became just as important as identifying general laws."
+      "title": "Cataloging the Elements of Consciousness",
+      "content": "Edward Bradford Titchener (1867–1927), a British student of Wundt who taught at Cornell University, coined **structuralism**. Unlike Wundt's emphasis on active apperception, Titchener wanted to break consciousness down into its basic building blocks—much like chemistry's periodic table—identifying sensations, images, and affective states."
     },
     {
-      "id": "s_l1_2",
+      "id": "s2",
+      "type": "warning",
+      "title": "Avoiding the Stimulus Error",
+      "content": "Titchener trained observers to avoid the **stimulus error**—naming the physical object ('I see a rose') instead of describing pure sensory qualities ('redness, ovalness, sweet scent'). Yet labs frequently disagreed on results, such as whether 'imageless thought' existed, exposing introspection's subjectivity."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Why Structuralism Faded",
+      "content": "Structuralism excluded children, animals, and clinical disorders because they could not perform trained introspection. As rival labs failed to replicate introspective findings, American psychologists looked toward more practical, observable, and evolutionary questions."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check Your Understanding \ud83e\udde0",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your grasp of Titchener's structuralism.",
       "quizData": {
-        "id": "q_l1_1",
+        "id": "l1_q1",
         "type": "multiple_choice",
-        "question": "What core implication did Darwin's theory of evolution hold for the development of psychology?",
+        "question": "In Titchener's lab, what was the 'stimulus error'?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "It proved that the human mind has no biological connection to animal behavior",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "It established mental continuity between animals and humans, focusing psychology on adaptive function",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "It demonstrated that introspection is the only valid scientific method",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It eliminated the need for empirical observation",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Reporting the name or meaning of an object instead of its raw sensory elements", "isCorrect": true },
+          { "id": "opt2", "text": "Failing to press a reaction-time telegraph key", "isCorrect": false },
+          { "id": "opt3", "text": "Using nonsense syllables in memory tests", "isCorrect": false },
+          { "id": "opt4", "text": "Studying animal behavior in mazes", "isCorrect": false }
         ],
-        "explanation": "Darwin's work established evolutionary continuity between humans and animals and directed scientific inquiry toward how mental processes help organisms adapt.",
+        "explanation": "Titchener demanded pure descriptions of raw sensations rather than everyday object labels.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l1_3",
-      "type": "text",
-      "title": "Francis Galton & The Measurement of Individual Differences \ud83d\udccf",
-      "content": "## Nature vs. Nurture\n\nDarwin's half-cousin, **Francis Galton** (1822\u20131911), was obsessed with quantifying individual human variations. He coined the famous phrase **'Nature and Nurture'** in 1874.\n\n### Galton's Scientific Innovations\n* **Twin Studies**: First to compare identical and fraternal twins to untangle genetic from environmental influences.\n* **Mental Testing**: Created the world's first anthropometric laboratory at the 1884 London International Health Exhibition, measuring reaction times, visual acuity, and grip strength.\n* **Statistical Methods**: Developed the concepts of **correlation** and regression toward the mean (later formalized mathematically by Karl Pearson).\n* **Word Association Tests**: Precursor to techniques used by Jung and Freud."
-    },
-    {
-      "id": "s_l1_4",
-      "type": "warning",
-      "title": "The Dark Side: Eugenics \u26a0\ufe0f",
-      "content": "## Galton's Dangerous Ideology\n\nGalton coined the term **'Eugenics'** in 1883, arguing that society should actively encourage breeding among those deemed 'genetically superior' while restricting reproduction among 'undesirable' populations.\n\nHis pseudoscientific ideas caused immense historical harm, fueling forced sterilizations and institutional discrimination in the 20th century. Modern psychology strictly repudiates eugenics while recognizing Galton's lasting methodological contributions to psychometrics and statistics."
     }
   ]
 }

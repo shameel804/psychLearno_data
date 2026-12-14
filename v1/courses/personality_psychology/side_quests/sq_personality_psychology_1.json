@@ -1,189 +1,77 @@
 {
   "id": "sq_personality_psychology_1",
-  "title": "The Trait Detective: Lexical Roots to the Big Five & HEXACO",
-  "triggerChapterIndex": 1,
+  "title": "Traits, Big Five & Genetics Lab",
+  "triggerChapterIndex": 2,
   "metadata": {
     "type": "case_study"
   },
   "questions": [
     {
-      "id": "sq1_q1",
+      "id": "sq_pp_1_q1",
       "type": "multiple_choice",
-      "question": "Case 1: A research team combs an unabridged dictionary to find all descriptors of human behavior, distilling 18,000 terms down to core personality clusters. Which foundational methodological approach is being applied?",
+      "question": "Which Big Five trait is the most consistent positive predictor of academic GPA, workplace performance, and longevity?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Projective Hypothesis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Lexical Hypothesis originated by Galton, Allport, and Odbert",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Topographical Psychodynamic Mapping",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Behavioral Genotyping",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Conscientiousness", "isCorrect": true },
+        { "id": "b", "text": "Neuroticism", "isCorrect": false },
+        { "id": "c", "text": "Extraversion alone", "isCorrect": false },
+        { "id": "d", "text": "Openness alone", "isCorrect": false }
       ],
-      "explanation": "The lexical hypothesis posits that the most important individual differences in human transactions will eventually become encoded into natural language.",
-      "xpReward": 20,
+      "explanation": "Conscientiousness (organization, self-discipline, reliability) consistently predicts achievement and healthy habits.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq1_q2",
+      "id": "sq_pp_1_q2",
       "type": "multiple_choice",
-      "question": "Case 2: Beatrice displays high meticulousness, punctuality, and self-discipline across academic and domestic settings, but in Walter Mischel's classic challenge to trait theory, what was argued regarding cross-situational consistency?",
+      "question": "What major sixth factor does the HEXACO model add to the classic Big Five?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Traits predict behavior with a correlation coefficient exceeding r = 0.85 across all scenarios",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Behavior is primarily determined by situational contexts, with trait-behavior correlations rarely exceeding r = 0.30 to 0.40",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Traits only exist in clinical populations diagnosed with personality disorders",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Personality changes completely every seven years",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Honesty-Humility (sincerity, fairness, greed avoidance, modesty)", "isCorrect": true },
+        { "id": "b", "text": "Intelligence / IQ", "isCorrect": false },
+        { "id": "c", "text": "Psychoticism", "isCorrect": false },
+        { "id": "d", "text": "Self-actualization", "isCorrect": false }
       ],
-      "explanation": "Walter Mischel's 1968 critique highlighted the 'personality coefficient' of roughly 0.30, arguing that situations exert immense influence over behavior.",
-      "xpReward": 20,
+      "explanation": "Lee and Ashton's HEXACO model adds Honesty-Humility, strongly predicting ethical behavior and low Dark Triad tendencies.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_pp_1_q3",
+      "type": "multiple_choice",
+      "question": "In behavioral genetics twin studies, roughly what percentage of Big Five personality variance is attributed to heritability (genetics), and what accounts for MOST of the remaining variance?",
+      "options": [
+        { "id": "a", "text": "Roughly 40–50% genetic heritability, with MOST of the rest coming from NON-SHARED unique environment rather than shared family home", "isCorrect": true },
+        { "id": "b", "text": "100% genetic with 0% environmental influence", "isCorrect": false },
+        { "id": "c", "text": "5% genetic and 95% shared parenting style", "isCorrect": false },
+        { "id": "d", "text": "50% astrological birth order", "isCorrect": false }
+      ],
+      "explanation": "Surprisingly, identical twins raised apart resemble each other nearly as much as identical twins raised together—highlighting genetics + non-shared unique experiences.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq1_q3",
-      "type": "multiple_choice",
-      "question": "Case 3: In an executive team evaluation, Leo is praised for never cutting corners, being intellectually curious, but is noted for manipulating company perks and feeling entitled to special luxuries. In the HEXACO model, which dimension specifically captures this trait?",
+      "id": "sq_pp_1_q4",
+      "type": "true_false",
+      "question": "According to Hans Eysenck's arousal theory, introverts have LOWER baseline cortical arousal and seek out loud parties to wake up their brains.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Low Extraversion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Low Honesty-Humility",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "High Emotionality",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Low Conscientiousness",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "The HEXACO model adds the Honesty-Humility factor, which distinguishes sincere, fair, and modest individuals from manipulative, entitled, and greedy individuals.",
-      "xpReward": 20,
+      "explanation": "False! Eysenck proposed introverts have HIGHER baseline cortical arousal, so they avoid overstimulation, whereas extraverts seek stimulation to reach optimal arousal.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq1_q4",
+      "id": "sq_pp_1_q5",
       "type": "multiple_choice",
-      "question": "Case 4: An HR analyst evaluates candidate scores on the NEO-PI-R. Two candidates have identical overall Conscientiousness scores, but Candidate A scores high on Order and low on Dutifulness, whereas Candidate B scores low on Order and high on Dutifulness. What does this demonstrate?",
+      "question": "In Jeffrey Gray's Reinforcement Sensitivity Theory, which brain-behavioral system drives sensitivity to punishment, threat, and anxiety?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Broad domains can mask critical facet-level distinctions that drive specific workplace behaviors",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The NEO-PI-R has zero construct validity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Order and Dutifulness are identical constructs with different names",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Facet scores should always be discarded in favor of broad domain averages",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Behavioral Inhibition System (BIS)", "isCorrect": true },
+        { "id": "b", "text": "Behavioral Approach System (BAS)", "isCorrect": false },
+        { "id": "c", "text": "Narrative identity system", "isCorrect": false },
+        { "id": "d", "text": "Superego", "isCorrect": false }
       ],
-      "explanation": "The hierarchical structure of the Big Five allows facet-level analysis to reveal meaningful nuances that composite domain scores obscure.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q5",
-      "type": "multiple_choice",
-      "question": "Case 5: Longitudinal data tracking 50,000 individuals over 40 years reveals which Big Five trait is the strongest and most consistent predictor of longevity and physical health?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "High Extraversion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "High Conscientiousness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "High Openness to Experience",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Low Agreeableness",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Conscientiousness consistently predicts longer lifespan because conscientious individuals adhere to healthy habits, avoid reckless behaviors, and follow medical guidance.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q6",
-      "type": "multiple_choice",
-      "question": "Case 6: A researcher utilizes an informant rating (O-data) alongside self-reports (S-data). For which type of traits are peer observers generally MORE accurate than the individual themselves?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Highly evaluative traits with social desirability implications (e.g., intellect, narcissism)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Private internal neurotic rumination during nighttime insomnia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Unexpressed existential daydreams",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Hidden somatic headaches without behavioral cues",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "According to Vazire's Self-Other Knowledge Asymmetry (SOKA) model, others are often more objective judges of observable or evaluative traits where self-serving bias is strong.",
-      "xpReward": 20,
+      "explanation": "BIS responds to threat/punishment cues (linked to Neuroticism/anxiety), whereas BAS responds to reward cues (linked to Extraversion/impulsivity).",
+      "xpReward": 15,
       "difficulty": 2
     }
   ]

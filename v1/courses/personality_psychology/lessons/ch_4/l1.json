@@ -1,99 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_4",
-  "title": "Topographical & Structural Models of the Mind",
-  "description": "Explore Sigmund Freud's monumental architecture of personality: Conscious, Preconscious, Unconscious, and the Id, Ego, and Superego.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Freudian Foundations",
+  "title": "Freud's Unconscious & Structural Model",
+  "description": "Examine the Id, Ego, and Superego alongside modern scientific evaluation of Freudian theory.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Classical Psychoanalysis",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Iceberg of the Psyche: Topographical Model \ud83e\uddca",
-      "content": "# Freud's Psychological Revolution\n\nIn the late 19th century, Viennese physician **Sigmund Freud** forever altered human self-understanding by proposing that conscious awareness is only the tip of a massive mental iceberg.\n\n### The Three Topographical Layers:\n* **The Conscious Mind**: Thoughts, perceptions, and sensations of which you are currently, directly aware right now.\n* **The Preconscious Mind**: Information just beneath the surface that is not currently conscious, but can be easily recalled into awareness at will (e.g., your childhood address or what you ate for breakfast yesterday).\n* **The Unconscious Mind**: The vast reservoir of repressed memories, forbidden impulses, traumatic experiences, and instinctual drives that are actively kept out of conscious awareness because they evoke unbearable anxiety.\n\n> **Psychic Determinism**: Freud believed nothing happens by accident. Slips of the tongue ('Freudian slips'), dreams, jokes, and neurotic symptoms are all disguised communications from the unconscious mind."
+      "title": "The Iceberg of the Mind",
+      "content": "Sigmund Freud transformed psychology by arguing that conscious awareness is only the tip of an iceberg—beneath it lies a vast unconscious of motives, conflicts, and emotional associations. In his structural model, personality is a constant tug-of-war among three interacting systems:\n- Id: innate impulses seeking immediate gratification (pleasure principle).\n- Ego: rational executive balancing impulses against real-world consequences (reality principle).\n- Superego: internalized moral standards and ideal conscience (morality principle)."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: The Topographical Model \ud83c\udf0a",
-      "content": "",
-      "quizData": {
-        "id": "q_ch4_l1_1",
-        "type": "multiple_choice",
-        "question": "In Freud's topographical model, what layer contains thoughts and memories that are not currently in awareness but can be effortlessly recalled?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The Conscious Mind",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "The Preconscious Mind",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The Deep Unconscious Mind",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The Archaic Genome",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The preconscious acts as a mental waiting room holding accessible memories that can be called into active consciousness whenever needed.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Tripartite Mind: Id, Ego, and Superego \u2696\ufe0f",
-      "content": "## The Internal Battlefield\n\nLater in his career, Freud complemented his topographical model with the **Structural Model**, describing personality as an eternal struggle between three distinct mental agencies:\n\n### The Three Agencies:\n| Agency | Guiding Principle | Thinking Mode | Description |\n| :--- | :--- | :--- | :--- |\n| **Id** (The 'It') | **Pleasure Principle** | Primary Process (illogical, fantasy-driven, instant gratification) | Present from birth; holds primal instinctual drives: **Eros** (life/sexual libido) and **Thanatos** (death/aggressive drive) |\n| **Ego** (The 'I') | **Reality Principle** | Secondary Process (logical, rational, realistic planning) | Develops to negotiate between the Id's urges and the harsh constraints of physical reality |\n| **Superego** (The 'Above-I') | **Morality Principle** | Rigid perfectionism & moral absolutism | Internalized societal and parental rules; comprises the **Conscience** (punishes with guilt) and the **Ego-Ideal** (rewards with pride) |\n\n### The Ego Under Siege:\nFreud famously described the poor Ego as serving **three harsh masters simultaneously**: the demanding Id, the punitive Superego, and external reality. When the Ego struggles to mediate this conflict, **neurotic anxiety** erupts."
+      "title": "Psychosexual Stages & Fixation",
+      "content": "Freud also proposed developmental psychosexual stages (oral, anal, phallic, latency, genital), claiming unresolved childhood conflicts could leave lingering adult 'fixations.' While literal stage claims (such as the Oedipus complex) lacked empirical support, Freud's broader insight—that early attachment and family dynamics echo into adulthood—proved enduringly influential."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Id, Ego, and Superego \ud83d\udee1\ufe0f",
-      "content": "",
-      "quizData": {
-        "id": "q_ch4_l1_2",
-        "type": "multiple_choice",
-        "question": "Which agency of Freud's structural model operates on the Reality Principle and must constantly negotiate compromises between raw biological desires and societal morality?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The Id",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "The Ego",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The Superego",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The Collective Unconscious",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The Ego acts as the executive mediator, balancing the immediate demands of the Id against the moral perfectionism of the Superego and physical reality.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Metaphor of the Rider and Horse \ud83d\udc0e",
-      "content": "### Freud's Equestrian Analogy\nFreud compared the Ego to a rider and the Id to a powerful horse. The horse supplies the raw locomotion and muscular energy, but the rider must guide and steer it. Too often, however, the rider is dragged wherever the wild horse wants to go!"
+      "title": "Scientific Critique: Falsifiability",
+      "content": "Philosopher Karl Popper famously critiqued classical psychoanalysis for lacking falsifiability: if a theory can explain BOTH 'he loves his mother' and 'he hates his mother' as proving the same hidden complex, it cannot be cleanly disproven! Modern psychodynamic researchers therefore translate insights into testable hypotheses."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Freud's Structural Model",
+      "content": "Distinguish Id, Ego, and Superego.",
+      "quizData": {
+        "id": "q_pp_ch4_l1_1",
+        "type": "multiple_choice",
+        "question": "Which part of Freud's structural model operates on the 'reality principle'—mediating between raw impulses, moral guilt, and real-world constraints?",
+        "options": [
+          { "id": "a", "text": "The Ego", "isCorrect": true },
+          { "id": "b", "text": "The Id", "isCorrect": false },
+          { "id": "c", "text": "The Superego", "isCorrect": false },
+          { "id": "d", "text": "The Collective Unconscious", "isCorrect": false }
+        ],
+        "explanation": "The Ego balances Id desires and Superego standards realistically.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Freud's Enduring Contributions",
+      "content": "Even critics credit Freud for highlighting inner conflict, self-deception, early relational templates, and the reality that we don't always consciously understand why we react emotionally."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Beware Over-Interpreting Every Slip",
+      "content": "A 'Freudian slip' of the tongue can sometimes reflect genuine cognitive priming or competing speech plans—yet often it's just normal phonological speech-production error!"
     }
   ]
 }

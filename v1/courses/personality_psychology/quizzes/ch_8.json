@@ -1,668 +1,282 @@
 {
   "id": "quiz_ch_8",
   "chapterId": "ch_8",
-  "title": "Chapter 8 Mastery Quiz: Assessment, Culture & Pathology",
-  "description": "Test your knowledge of psychometrics, the MBTI critique, cultural personality, and the AMPD dimensional model.",
+  "title": "Chapter 8 Mastery Quiz",
+  "description": "Test your knowledge of lifespan trait stability, Maturity Principle, cultural self-construal, Dark Triad, health/longevity, and RIASEC career fit.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch8_q1",
-      "type": "multiple_choice",
-      "question": "What psychometric term describes whether a personality test produces consistent, reproducible scores upon re-testing?",
+      "id": "q_pp_ch8_1",
+      "type": "true_false",
+      "question": "Modern longitudinal meta-analyses confirm William James's 1890 claim that personality is completely 'set like plaster' at age 30 with zero mean-level change afterward.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Construct Validity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Test-Retest Reliability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Criterion Specificity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Social Desirability",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Test-retest reliability measures the stability and repeatability of test scores over time.",
+      "explanation": "False! While rank-order stability increases, mean-level maturation continues well into middle and later adulthood.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q2",
+      "id": "q_pp_ch8_2",
       "type": "multiple_choice",
-      "question": "What statistical index is most commonly used to measure the internal consistency of a personality scale?",
+      "question": "What does Brent Roberts's 'Maturity Principle' describe?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Pearson's r",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Cronbach's alpha (\u03b1)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Student's t-test",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Chi-square",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Across young to middle adulthood, people on average become higher in Conscientiousness, Agreeableness, and Emotional Stability (lower Neuroticism)", "isCorrect": true },
+        { "id": "b", "text": "People become more neurotic and impulsive every decade", "isCorrect": false },
+        { "id": "c", "text": "Rank-order stability drops to zero at age 40", "isCorrect": false },
+        { "id": "d", "text": "Only Openness increases while everything else vanishes", "isCorrect": false }
       ],
-      "explanation": "Cronbach's alpha assesses whether all items within a scale measure the same underlying construct.",
+      "explanation": "Normative adult maturation reflects adapting to social roles and responsibilities.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q3",
+      "id": "q_pp_ch8_3",
       "type": "multiple_choice",
-      "question": "What is 'Discriminant Validity' in test construction?",
+      "question": "According to the 'Social Investment Principle,' why does personality tend to mature during young adulthood?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Proving that the test discriminates against minority populations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Demonstrating that the test does NOT correlate with tests of theoretically unrelated constructs",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Showing that high scorers earn higher corporate salaries",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Measuring the speed at which questions are answered",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Committing to adult social roles (careers, partnerships, parenting, community) rewards reliability, patience, and emotional stability", "isCorrect": true },
+        { "id": "b", "text": "Investing in the stock market changes DNA", "isCorrect": false },
+        { "id": "c", "text": "Teens are forced to take the MMPI", "isCorrect": false },
+        { "id": "d", "text": "Sleep disappears at age 25", "isCorrect": false }
       ],
-      "explanation": "Discriminant validity proves that a scale measures a distinct construct rather than overlapping with unrelated concepts.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q4",
-      "type": "multiple_choice",
-      "question": "What response bias occurs when a test-taker systematically agrees with statements regardless of content?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Social Desirability",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Acquiescence Bias (Yea-Saying)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Malingering",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Extreme Responding",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Acquiescence bias is the tendency to endorse statements indiscriminately, controlled by reverse-keyed items.",
+      "explanation": "Investing in meaningful social roles reshapes daily habits and traits.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q5",
+      "id": "q_pp_ch8_4",
       "type": "multiple_choice",
-      "question": "What did Bertram Forer's classic 1948 experiment demonstrate regarding the 'Barnum Effect'?",
+      "question": "What did Nathan Hudson and Chris Fraley's 'volitional personality change' studies show?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Students accurately detected flaws in astrology texts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Students gave overwhelming accuracy ratings to vague, generic, universally applicable personality descriptions",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Students refused to read feedback that was not written in Latin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Students with high IQ rejected all personality feedback",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Merely wishing to change fails, whereas practicing repeated weekly implementation-intention behaviors shifts targeted traits measurably", "isCorrect": true },
+        { "id": "b", "text": "Wishful thinking alone doubles Extraversion overnight", "isCorrect": false },
+        { "id": "c", "text": "Intentional behavior practice never changes anything", "isCorrect": false },
+        { "id": "d", "text": "Only hypnosis changes Conscientiousness", "isCorrect": false }
       ],
-      "explanation": "The Barnum effect explains why people believe generalized statements apply uniquely to themselves.",
+      "explanation": "Repeated small actions gradually rewire habits and self-perceptions.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch8_5",
+      "type": "multiple_choice",
+      "question": "What did Brent Roberts's (2017) meta-analysis of 207 clinical intervention studies find about psychotherapy and personality traits?",
+      "options": [
+        { "id": "a", "text": "Even relatively brief psychotherapy produced meaningful, lasting drops in Neuroticism and gains in Extraversion", "isCorrect": true },
+        { "id": "b", "text": "Psychotherapy never alters personality traits", "isCorrect": false },
+        { "id": "c", "text": "Therapy increased Neuroticism", "isCorrect": false },
+        { "id": "d", "text": "Only 10-year psychoanalysis changed anything", "isCorrect": false }
+      ],
+      "explanation": "Clinical interventions can accelerate positive emotional stability changes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch8_6",
+      "type": "multiple_choice",
+      "question": "How does Hazel Markus and Shinobu Kitayama's 'interdependent self-construal' define identity?",
+      "options": [
+        { "id": "a", "text": "Primarily through relationships, social roles, and maintaining harmony with close others", "isCorrect": true },
+        { "id": "b", "text": "As completely isolated from family and community", "isCorrect": false },
+        { "id": "c", "text": "As refusing to adapt to social context", "isCorrect": false },
+        { "id": "d", "text": "Through Dark Triad manipulation", "isCorrect": false }
+      ],
+      "explanation": "Interdependent cultures emphasize connectedness and role responsiveness.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q6",
+      "id": "q_pp_ch8_7",
       "type": "multiple_choice",
-      "question": "How was the Minnesota Multiphasic Personality Inventory (MMPI) originally constructed?",
+      "question": "What did Janet Shibley Hyde's 'Gender Similarities Hypothesis' conclude?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Using Freudian dream analysis symbolism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Through empirical criterion keying, selecting items that statistically differentiated clinical groups from healthy controls",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "By interviewing 10 Fortune 500 CEOs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By translating ancient Greek philosophy texts",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Men and women are far more similar than different across most psychological variables, with large distribution overlap", "isCorrect": true },
+        { "id": "b", "text": "Men and women come from completely non-overlapping planets", "isCorrect": false },
+        { "id": "c", "text": "Zero average differences exist anywhere", "isCorrect": false },
+        { "id": "d", "text": "Women lack Conscientiousness", "isCorrect": false }
       ],
-      "explanation": "Empirical criterion keying retains items that empirically differentiate target groups, regardless of face validity.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q7",
-      "type": "multiple_choice",
-      "question": "Which validity scale on the MMPI detects individuals attempting to present an impossibly virtuous moral image ('faking good')?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The F (Infrequency) Scale",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The L (Lie) Scale",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The K Scale",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The TRIN Scale",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Lie (L) scale catches test-takers claiming impossible moral perfection (e.g., 'I have never told a lie').",
+      "explanation": "Within-gender variation is vastly larger than between-gender average differences.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q8",
+      "id": "q_pp_ch8_8",
       "type": "multiple_choice",
-      "question": "What is one of the primary psychometric flaws of the Myers-Briggs Type Indicator (MBTI)?",
+      "question": "Which three traits form Paulhus and Williams's 'Dark Triad'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It forces continuous normal bell-curve distributions into artificial either/or dichotomous types",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It takes 80 hours to score",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It only measures physical running agility",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It requires psychiatric hospitalization to take",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Machiavellianism, Narcissism, and Psychopathy", "isCorrect": true },
+        { "id": "b", "text": "Openness, Extraversion, and Agreeableness", "isCorrect": false },
+        { "id": "c", "text": "Autonomy, Competence, and Relatedness", "isCorrect": false },
+        { "id": "d", "text": "Id, Ego, and Superego", "isCorrect": false }
       ],
-      "explanation": "The MBTI divides continuous distributions at the median, creating false types and poor reliability.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q9",
-      "type": "multiple_choice",
-      "question": "Why is the test-retest reliability of the MBTI considered scientifically unacceptable for hiring?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Because test-takers never remember taking it",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Because up to 50% of test-takers receive a completely different 4-letter type when retested within 5 weeks",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Because all 16 types are identical",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because computers cannot calculate MBTI letters",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "High test-retest instability makes the MBTI unsuited for hiring or high-stakes personnel decisions.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q10",
-      "type": "multiple_choice",
-      "question": "What major personality dimension is completely omitted from the MBTI?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Extraversion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Neuroticism / Emotional Stability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Thinking vs. Feeling",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Judging vs. Perceiving",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The MBTI omits Neuroticism\u2014the single strongest predictor of psychological distress and workplace stress.",
+      "explanation": "All three share callous antagonism and low Honesty-Humility.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q11",
+      "id": "q_pp_ch8_9",
       "type": "multiple_choice",
-      "question": "What psychological premise underlies 'Projective Tests' like the Rorschach and TAT?",
+      "question": "In the Dark Triad, which trait specifically captures cynical, calculating, long-term social manipulation ('the ends justify the means')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Projective Hypothesis: presenting ambiguous stimuli prompts people to project their unconscious motives and conflicts onto the stimulus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The assumption that all test-takers lie on self-reports",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The belief that inkblots measure eye vision clarity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The idea that personality is located in the retina",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Machiavellianism", "isCorrect": true },
+        { "id": "b", "text": "Vulnerable narcissism", "isCorrect": false },
+        { "id": "c", "text": "Altruism", "isCorrect": false },
+        { "id": "d", "text": "Social interest", "isCorrect": false }
       ],
-      "explanation": "The projective hypothesis assumes ambiguous stimuli bypass conscious defenses to reveal unconscious motives.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q12",
-      "type": "multiple_choice",
-      "question": "What implicit motives are reliably measured by trained scoring of the Thematic Apperception Test (TAT)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Need for Achievement (nAch), Need for Affiliation (nAff), and Need for Power (nPower)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Openness, Conscientiousness, and Agreeableness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Oral, Anal, and Phallic Fixations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Dopamine, Serotonin, and Cortisol",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "David McClelland established that TAT stories reliably measure implicit achievement, affiliation, and power motives.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q13",
-      "type": "multiple_choice",
-      "question": "What demographic critique does the 'WEIRD' acronym highlight in psychological research?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Over-reliance on Western, Educated, Industrialized, Rich, Democratic participant samples",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The total absence of clinical patients in laboratories",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The study of weird animal species rather than humans",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The use of outdated electronic survey tools",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "WEIRD points out that mainstream psychology has historically generalized from a tiny global demographic.",
+      "explanation": "Machiavellianism reflects strategic, emotionally detached exploitation.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q14",
+      "id": "q_pp_ch8_10",
       "type": "multiple_choice",
-      "question": "In Markus and Kitayama's cultural framework, what characterizes the 'Independent Self' in Western cultures?",
+      "question": "What does Mitja Back's 'chocolate cake' finding describe about grandiose narcissists in new social groups?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The self is defined primarily through family roles and community harmony",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The self is seen as autonomous, unique, bounded, and distinct from others",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The self is viewed as an illusion that must be dissolved",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The self is determined entirely by astrological star signs",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "They seem charming and confident on first impression, yet peer liking drops sharply over time as arrogance and entitlement surface", "isCorrect": true },
+        { "id": "b", "text": "Everyone hates them in the first 10 seconds", "isCorrect": false },
+        { "id": "c", "text": "They become more beloved every year forever", "isCorrect": false },
+        { "id": "d", "text": "They love baking desserts", "isCorrect": false }
       ],
-      "explanation": "The independent self values autonomy, individual uniqueness, and personal self-expression.",
+      "explanation": "Initial charisma fades once repeated interaction reveals self-centeredness.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch8_11",
+      "type": "true_false",
+      "question": "The DSM-5 Alternative Model for Personality Disorders (AMPD) conceptualizes personality pathology as extreme, inflexible variants of normal personality trait dimensions.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Maladaptive dimensions (Negative Affectivity, Detachment, Antagonism, Disinhibition, Psychoticism) align closely with Big Five extremes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch8_12",
+      "type": "multiple_choice",
+      "question": "In Howard Friedman's 70-year follow-up of the Terman cohort, which childhood personality trait best predicted living a LONGER life?",
+      "options": [
+        { "id": "a", "text": "Conscientiousness", "isCorrect": true },
+        { "id": "b", "text": "High cheerfulness/optimism alone (which actually predicted slightly more risk-taking)", "isCorrect": false },
+        { "id": "c", "text": "High Neuroticism", "isCorrect": false },
+        { "id": "d", "text": "Psychopathy", "isCorrect": false }
+      ],
+      "explanation": "Conscientious self-care, seatbelt/health habits, and stable relationships drive substantial longevity gains.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch8_13",
+      "type": "multiple_choice",
+      "question": "Which component of the classic 'Type A' pattern actually predicts cardiovascular disease?",
+      "options": [
+        { "id": "a", "text": "Cynical hostility and chronic anger", "isCorrect": true },
+        { "id": "b", "text": "Punctuality", "isCorrect": false },
+        { "id": "c", "text": "Enthusiastic hard work without anger", "isCorrect": false },
+        { "id": "d", "text": "Artistic openness", "isCorrect": false }
+      ],
+      "explanation": "Hostility—not conscientious ambition—damages cardiovascular health.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q15",
+      "id": "q_pp_ch8_14",
       "type": "multiple_choice",
-      "question": "What indigenous personality dimension was discovered by the Chinese Personality Assessment Inventory (CPAI)?",
+      "question": "In John Holland's RIASEC career-interest model, which pair best fits a research biologist who loves solving complex scientific puzzles?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Machiavellianism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Interpersonal Relatedness (Ren Qing, Harmony, Face)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Cortical Arousal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Openness to Aesthetics",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Investigative", "isCorrect": true },
+        { "id": "b", "text": "Conventional", "isCorrect": false },
+        { "id": "c", "text": "Enterprising", "isCorrect": false },
+        { "id": "d", "text": "Machiavellian", "isCorrect": false }
       ],
-      "explanation": "Interpersonal Relatedness emerged as a distinct indigenous Chinese factor not captured by the Big Five.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q16",
-      "type": "multiple_choice",
-      "question": "What is the 'Reference-Group Effect' in cross-cultural personality assessment?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "People compare themselves to their local cultural peers rather than an absolute global standard, distorting comparisons",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "People only take tests when sitting next to best friends",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Translating surveys into French always produces errors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All cultures have identical average scores on all traits",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "People judge themselves relative to local norms, leading citizens of conscientious nations to rate themselves harshly.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q17",
-      "type": "multiple_choice",
-      "question": "What are the three traditional personality disorder clusters in DSM-5?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Cluster 1, 2, and 3",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Cluster A (Odd/Eccentric), Cluster B (Dramatic/Erratic), Cluster C (Anxious/Fearful)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Cluster Alpha, Beta, and Gamma",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cluster Primary, Secondary, and Tertiary",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "DSM-5 divides personality disorders into Clusters A (odd), B (dramatic), and C (anxious).",
+      "explanation": "Investigative interests thrive on analytical inquiry, science, and intellectual problem solving.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q18",
+      "id": "q_pp_ch8_15",
       "type": "multiple_choice",
-      "question": "What major clinical flaw plagued the traditional categorical personality disorder model?",
+      "question": "Which two Big Five traits correlate most strongly with baseline Subjective Well-Being (happiness)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Massive comorbidity, arbitrary diagnostic thresholds, and extreme within-diagnosis heterogeneity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Personality disorders were proven to be purely contagious infections",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Patients could only have one disorder at a time",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There were too few diagnostic categories",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "High Extraversion and Low Neuroticism (high Emotional Stability)", "isCorrect": true },
+        { "id": "b", "text": "High Neuroticism and Low Agreeableness", "isCorrect": false },
+        { "id": "c", "text": "Low Conscientiousness and High Psychopathy", "isCorrect": false },
+        { "id": "d", "text": "Low Openness and High Avoidance", "isCorrect": false }
       ],
-      "explanation": "Categorical diagnosis created arbitrary cutoffs and high overlap, where patients met criteria for 3+ disorders.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q19",
-      "type": "multiple_choice",
-      "question": "In the Alternative Model for Personality Disorders (AMPD), what does Criterion A evaluate?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The patient's biological genome sequence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Level of Personality Functioning (Self: Identity & Self-Direction; Interpersonal: Empathy & Intimacy)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The patient's monthly income and credit score",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The number of psychiatric medications prescribed",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "AMPD Criterion A assesses core structural personality impairment across self and interpersonal domains.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q20",
-      "type": "multiple_choice",
-      "question": "In AMPD Criterion B, what are the five pathological trait domains?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Pleasure, Pain, Anger, Fear, Sadness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Negative Affectivity, Detachment, Antagonism, Disinhibition, and Psychoticism",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Orality, Anality, Phallicism, Latency, Genitality",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "AMPD Criterion B measures 5 pathological domains, which are the maladaptive variants of the Big Five.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q21",
-      "type": "multiple_choice",
-      "question": "In the AMPD model, what is the pathological trait equivalent of extreme low Agreeableness?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Negative Affectivity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Antagonism",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Detachment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Disinhibition",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Antagonism (featuring grandiosity, deceitfulness, and callousness) is the maladaptive polar extreme of low Agreeableness.",
+      "explanation": "Extraversion fuels positive affect while low Neuroticism buffers against chronic distress.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q22",
-      "type": "multiple_choice",
-      "question": "In the AMPD model, what pathological trait domain represents the maladaptive extreme of low Conscientiousness?",
+      "id": "q_pp_ch8_16",
+      "type": "true_false",
+      "question": "According to longitudinal panel studies (e.g., Richard Lucas), life events like prolonged unemployment or disability can shift long-term life satisfaction rather than snapping instantly back to an unchangeable set point.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Disinhibition",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Detachment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Psychoticism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Negative Affectivity",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Disinhibition (impulsivity, irresponsibility, distractibility, risk-taking) reflects extreme low Conscientiousness.",
+      "explanation": "True. Set-point adaptation is partial, not total—circumstances and social support genuinely matter.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch8_17",
+      "type": "multiple_choice",
+      "question": "Why does 'WEIRD' sampling bias matter when evaluating personality psychology theories?",
+      "options": [
+        { "id": "a", "text": "Over-relying on Western, Educated, Industrialized, Rich, Democratic college students risks mistaking local cultural habits for universal human nature", "isCorrect": true },
+        { "id": "b", "text": "College students don't have Big Five traits", "isCorrect": false },
+        { "id": "c", "text": "Only Westerners score high on Conscientiousness", "isCorrect": false },
+        { "id": "d", "text": "It refers to unusual inkblot responses", "isCorrect": false }
+      ],
+      "explanation": "Cross-cultural sampling tests what is truly universal vs. culturally shaped.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch8_18",
+      "type": "multiple_choice",
+      "question": "How does 'vulnerable narcissism' differ from 'grandiose narcissism'?",
+      "options": [
+        { "id": "a", "text": "Vulnerable narcissism is marked by fragile self-worth, defensive shame, and anxious resentment rather than overt bold bragging", "isCorrect": true },
+        { "id": "b", "text": "Vulnerable narcissism equals high Agreeableness", "isCorrect": false },
+        { "id": "c", "text": "Grandiose narcissism involves zero desire for admiration", "isCorrect": false },
+        { "id": "d", "text": "They are unrelated to entitlement", "isCorrect": false }
+      ],
+      "explanation": "Both share entitlement and self-focus, expressed through shy fragility vs. bold dominance.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch8_19",
+      "type": "multiple_choice",
+      "question": "What is the 'ecological fallacy' in cultural personality research?",
+      "options": [
+        { "id": "a", "text": "Assuming a country's average cultural score describes every individual citizen in that country", "isCorrect": true },
+        { "id": "b", "text": "Studying outdoor temperament", "isCorrect": false },
+        { "id": "c", "text": "Using factor analysis on dictionaries", "isCorrect": false },
+        { "id": "d", "text": "Testing identical twins", "isCorrect": false }
+      ],
+      "explanation": "Individual differences within any nation are far wider than differences between national averages.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch8_20",
+      "type": "multiple_choice",
+      "question": "Which integrative takeaway best unites all eight chapters of Personality Psychology?",
+      "options": [
+        { "id": "a", "text": "Human personality weaves together biological traits, dynamic 'if-then' situational adaptations, and evolving life stories—leaving genuine room for growth across the lifespan", "isCorrect": true },
+        { "id": "b", "text": "A 4-letter pop quiz locks your destiny permanently at birth", "isCorrect": false },
+        { "id": "c", "text": "Traits never predict health, careers, or relationships", "isCorrect": false },
+        { "id": "d", "text": "Situations erase all individual differences", "isCorrect": false }
+      ],
+      "explanation": "Modern personality science honors both enduring dispositions and lifelong agency.",
       "xpReward": 10,
       "difficulty": 1
     }

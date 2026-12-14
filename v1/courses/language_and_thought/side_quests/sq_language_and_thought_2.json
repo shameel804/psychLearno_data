@@ -1,220 +1,78 @@
 {
   "id": "sq_language_and_thought_2",
-  "title": "The Cross-Linguistic Trial: Perceptual Relativity, Eyewitness Memory & Infant Deprivation",
+  "title": "Metaphor & Pragmatics Clinic",
   "triggerChapterIndex": 4,
   "metadata": {
     "type": "scenario_analysis"
   },
   "questions": [
     {
-      "id": "sq2_q1",
+      "id": "sq_language_and_thought_2_q1",
       "type": "multiple_choice",
-      "question": "In a criminal trial, two witnesses observe a hit-and-run at dusk involving a blue car. Witness 1 is a native Russian speaker; Witness 2 is a native English speaker. The paint chip matches an intermediate shade near the boundary of Russian 'goluboy' (light blue) and 'siniy' (dark blue). Based on Winawer et al. (2007), what perceptual prediction can be made?",
+      "question": "In Paul Thibodeau and Lera Boroditsky's crime-metaphor experiment, readers who read 'Crime is a VIRUS plaguing the city' recommended:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Russian witness will discriminate and categorize subtle boundary-crossing shades of blue faster and with sharper boundaries than the English witness, unless subjected to concurrent verbal interference",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Russian witness is physically unable to see blue light wavelengths",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The English witness will perceive the car as bright red",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Language background has zero impact on reaction time or perceptual categorization",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Social reform, education, and poverty prevention—whereas 'Crime is a BEAST' led readers to favor harsher policing and prisons", "isCorrect": true },
+        { "id": "opt2", "text": "Identical policing policies regardless of metaphor", "isCorrect": false },
+        { "id": "opt3", "text": "Medical antibiotics only", "isCorrect": false },
+        { "id": "opt4", "text": "Closing all parks", "isCorrect": false }
       ],
-      "explanation": "Winawer et al. proved that distinct basic linguistic color terms accelerate cross-boundary discrimination by providing active verbal categorical scaffolding.",
-      "xpReward": 20,
+      "explanation": "A single subtle metaphor word steered causal reasoning and policy choices covertly.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_language_and_thought_2_q2",
+      "type": "multiple_choice",
+      "question": "Someone asks 'Are you coming to dinner tonight?' and you reply 'I have a huge exam at 8 AM tomorrow.' How does the listener understand you meant 'No'?",
+      "options": [
+        { "id": "opt1", "text": "Conversational implicature via Grice's Maxim of Relation (assuming your reply is relevant to the invitation)", "isCorrect": true },
+        { "id": "opt2", "text": "Garden-path syntactic parsing", "isCorrect": false },
+        { "id": "opt3", "text": "Phonemic restoration", "isCorrect": false },
+        { "id": "opt4", "text": "Literal word-for-word semantics", "isCorrect": false }
+      ],
+      "explanation": "Assuming cooperative relevance lets listeners infer unstated meaning smoothly.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_language_and_thought_2_q3",
+      "type": "multiple_choice",
+      "question": "In Lakoff and Johnson's Conceptual Metaphor Theory, expressions like 'wasting time', 'investing an hour', and 'running out of time' reflect which underlying mapping?",
+      "options": [
+        { "id": "opt1", "text": "TIME IS MONEY (a limited valuable resource)", "isCorrect": true },
+        { "id": "opt2", "text": "TIME IS A LIQUID", "isCorrect": false },
+        { "id": "opt3", "text": "TIME IS A PLANT", "isCorrect": false },
+        { "id": "opt4", "text": "TIME IS A BUILDING", "isCorrect": false }
+      ],
+      "explanation": "Abstract domains like time are structured via concrete experiential source domains like money or space.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_language_and_thought_2_q4",
+      "type": "multiple_choice",
+      "question": "When speakers gesture with their hands while explaining a math problem—even on a phone call where nobody can see them—why do they still gesture?",
+      "options": [
+        { "id": "opt1", "text": "Susan Goldin-Meadow showed gesturing helps speakers organize spatial thought and lighten working-memory load", "isCorrect": true },
+        { "id": "opt2", "text": "Gesture is purely a visual habit with zero cognitive benefit", "isCorrect": false },
+        { "id": "opt3", "text": "Hands control Broca's area directly", "isCorrect": false },
+        { "id": "opt4", "text": "Speakers forget they are on a phone", "isCorrect": false }
+      ],
+      "explanation": "Co-speech gesture supports lexical retrieval and spatial problem-solving for the speaker as well as the listener.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq2_q2",
-      "type": "multiple_choice",
-      "question": "During police interrogation, the detective asks the witness: 'Did you see the defendant smash the glass door?' A second officer asks another witness: 'Did you see the defendant hit the door?' Based on Loftus and Palmer's (1974) findings, what memory distortion will occur?",
+      "id": "sq_language_and_thought_2_q5",
+      "type": "true_false",
+      "question": "In Austin and Searle's speech-act theory, saying 'I now pronounce you married' or 'I promise to pay you Friday' performs an action rather than merely describing a state of the world.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The witness asked the 'smash' question will significantly overestimate the velocity of impact and will be more likely to falsely remember broken glass a week later",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Both witnesses will have identical, indelible video-record memories of the incident",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The 'hit' question will cause retrograde amnesia for the entire day",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Verbs in questioning have no effect on reconstructive memory",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Leading verbs embed presuppositions into memory schemas, altering speed estimates and fabricating false episodic details like non-existent broken glass.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q3",
-      "type": "multiple_choice",
-      "question": "An electrophysiological ERP recording during the reading of a witness transcript reveals a sharp positive deflection peaking at 600 ms (P600) at the word 'was' in: 'The officer arrested by the detective was corrupt.' What cognitive parsing process does this waveform index?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Syntactic reanalysis and structural repair following a garden-path misparse",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A semantic anomaly indicating the word 'corrupt' does not exist in English",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "An acoustic hearing threshold deficit in the cochlea",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A sudden burst of stage-fright anxiety",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The P600 indexes syntactic violation, structural reanalysis, and garden-path recovery when the reader's initial parse crashes.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q4",
-      "type": "multiple_choice",
-      "question": "An 8-month-old infant is placed in a head-turn preference booth and presented with an artificial speech stream containing words with high within-word transitional probabilities (1.0) and lower between-word transitional probabilities (0.33). What capability will the infant display?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Statistical word segmentation: extracting discrete word units purely from conditional transitional probabilities without pauses or definitions",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Speaking full grammatical English sentences",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Translating the artificial language into Morse code",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total indifference with zero statistical discrimination",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Saffran, Aslin, & Newport proved that 8-month-old infants extract word units from continuous speech using statistical transitional probability tracking.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q5",
-      "type": "multiple_choice",
-      "question": "Consider the tragic case of Genie Wiley, who was isolated until age 13.5. What specific linguistic dissociation supports Eric Lenneberg's Critical Period Hypothesis?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "She successfully acquired a large vocabulary of semantic words, but was permanently unable to acquire recursive syntax and grammatical morphology",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "She mastered syntax instantly but could not learn a single word",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "She acquired language identically to a normal 2-year-old child without limits",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "She forgot how to vocalize vowels entirely",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Genie demonstrated that while vocabulary acquisition remains possible after puberty, generative recursive syntax requires exposure during an early critical developmental window.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q6",
-      "type": "multiple_choice",
-      "question": "A speaker of the Australian language Guugu Yimithirr is led into a windowless room, spun around blindfolded twenty times, and asked to point toward the distant crime scene. What behavior is expected?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They point accurately toward the absolute cardinal direction of the location, maintaining constant cognitive dead-reckoning orientation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They are completely disoriented and can only guess randomly",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They refuse to answer because they only understand left and right",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They experience immediate motion sickness and faint",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Guugu Yimithirr's reliance on absolute cardinal directions trains speakers to maintain a continuous, highly accurate mental compass.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q7",
-      "type": "multiple_choice",
-      "question": "When a prosecutor frames a corporate financial scandal as a 'parasitic plague infecting the market' versus a 'financial predator hunting weak firms', how will mock jurors' policy remedies systematically differ?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The 'plague' frame promotes systemic regulatory reform and institutional prevention; the 'predator' frame promotes punitive criminal sentencing and prosecution",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Both frames result in identical monetary fines with zero divergence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Jurors identify the metaphor and dismiss the trial",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The 'predator' frame leads jurors to demand free market deregulation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Thibodeau & Boroditsky showed that conceptual metaphors structure cognitive problem spaces: illness frames demand systemic treatment, while predator frames demand punitive capture.",
-      "xpReward": 20,
-      "difficulty": 2
+      "explanation": "Performative utterances change social commitments or institutional status through speaking.",
+      "xpReward": 15,
+      "difficulty": 1
     }
   ]
 }

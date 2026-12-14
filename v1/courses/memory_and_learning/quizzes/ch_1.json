@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_1",
   "chapterId": "ch_1",
-  "title": "Chapter 1 Mastery Quiz: Foundations of Non-Associative & Classical Conditioning",
-  "description": "Assess your comprehensive mastery of habituation, sensitization, Aplysia synaptic mechanisms, Pavlovian conditioning dynamics, Rescorla contingency, and biological preparedness.",
+  "title": "Chapter 1 Mastery Quiz",
+  "description": "Assess your understanding of classical conditioning, prediction error, blocking, and preparedness.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch1_q1",
       "type": "multiple_choice",
-      "question": "What is the defining characteristic of non-associative learning compared to associative learning?",
+      "question": "Which temporal arrangement generally produces the strongest classical conditioning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It requires linking two distinct environmental events together",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Behavioral response changes as a result of repeated exposure to a single stimulus without paired associations",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It only occurs in humans and higher primates",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It requires conscious voluntary motor planning in the prefrontal cortex",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Short-delay conditioning (CS starts slightly before US and overlaps with it)", "isCorrect": true },
+        { "id": "opt2", "text": "Backward conditioning (US finishes before CS begins)", "isCorrect": false },
+        { "id": "opt3", "text": "Simultaneous conditioning with zero warning", "isCorrect": false },
+        { "id": "opt4", "text": "Random unpaired presentations", "isCorrect": false }
       ],
-      "explanation": "Non-associative learning alters behavioral responsiveness following repeated presentations of a single isolated stimulus (such as habituation or sensitization).",
+      "explanation": "Delay conditioning maximizes the CS's predictive warning value.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q2",
       "type": "multiple_choice",
-      "question": "In Eric Kandel's neurobiological experiments on the sea slug Aplysia, short-term habituation of the gill-withdrawal reflex was caused by:",
+      "question": "How does 'trace conditioning' differ from 'delay conditioning'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Presynaptic depression resulting in reduced glutamate vesicle release from sensory neurons",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Destruction of all post-synaptic acetylcholine receptors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A permanent blockade of the sodium-potassium pump in muscle cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Degeneration of motor axons in the peripheral siphon nerve",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "In trace conditioning, a silent time gap separates the end of the CS and the onset of the US, requiring hippocampal memory", "isCorrect": true },
+        { "id": "opt2", "text": "In trace conditioning, the US comes first", "isCorrect": false },
+        { "id": "opt3", "text": "Trace conditioning works without a brain", "isCorrect": false },
+        { "id": "opt4", "text": "Delay conditioning never produces a CR", "isCorrect": false }
       ],
-      "explanation": "Short-term habituation in Aplysia occurs presynaptically: less calcium influx causes fewer glutamate neurotransmitter vesicles to be exocytosed.",
+      "explanation": "The organism must hold a memory 'trace' of the CS across the gap until the US arrives.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q3",
       "type": "multiple_choice",
-      "question": "According to Groves & Thompson's Dual-Process Theory, what system is responsible for producing sensitization?",
+      "question": "Why does 'spontaneous recovery' prove that extinction does not erase the original conditioned memory?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Stimulus-Response (S-R) reflex pathway",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The State System, governing generalized organismic arousal and vigilance",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The cerebellar Purkinje cell layer exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The primary auditory cortex",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "After a rest period without further US pairings, the extinguished CR partially returns", "isCorrect": true },
+        { "id": "opt2", "text": "The dog forgets how to eat food", "isCorrect": false },
+        { "id": "opt3", "text": "Spontaneous recovery happens before acquisition", "isCorrect": false },
+        { "id": "opt4", "text": "It only occurs with taste aversion", "isCorrect": false }
       ],
-      "explanation": "Dual-Process Theory posits that the S-R pathway always habituates, while the State System modulates general arousal to cause sensitization.",
+      "explanation": "Extinction adds inhibitory learning on top of the intact original association.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch1_q4",
       "type": "multiple_choice",
-      "question": "How do behavioral researchers empirically differentiate habituation from motor fatigue?",
+      "question": "In Mark Bouton's 'renewal effect', fear extinguished in a safe therapy room returns when the client encounters the CS back in the original fear setting or a novel context. Why?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By waiting 30 days without testing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "By demonstrating dishabituation: presenting a novel dishabituating stimulus immediately restores the original response",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "By surgically transecting motor nerves",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By measuring pupil dilation alone",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Extinction learning ('CS = safe') is strongly tied to the extinction context", "isCorrect": true },
+        { "id": "opt2", "text": "Therapy caused anterograde amnesia", "isCorrect": false },
+        { "id": "opt3", "text": "Generalization cannot occur", "isCorrect": false },
+        { "id": "opt4", "text": "The therapy room triggered backward conditioning", "isCorrect": false }
       ],
-      "explanation": "Dishabituation proves that the motor muscles and sensory organs are fully functional; the rapid restoration of the response confirms central learning.",
+      "explanation": "Extinction is context-specific, whereas original acquisition generalizes more broadly across contexts.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q5",
       "type": "multiple_choice",
-      "question": "In Pavlov's original digestion experiments, what was the meat powder placed on the dog's tongue?",
+      "question": "If a dog is conditioned to salivate to a 1000 Hz tone and also salivates somewhat to 900 Hz and 1100 Hz tones (less as pitch differs more), this shows:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Conditioned Stimulus (CS)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Unconditioned Stimulus (UCS)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Conditioned Response (CR)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Neutral Stimulus (NS)",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "A stimulus generalization gradient", "isCorrect": true },
+        { "id": "opt2", "text": "Latent inhibition", "isCorrect": false },
+        { "id": "opt3", "text": "Blocking", "isCorrect": false },
+        { "id": "opt4", "text": "Second-order conditioning", "isCorrect": false }
       ],
-      "explanation": "The meat powder is an Unconditioned Stimulus (UCS) because it reflexively triggers salivation without any prior training.",
+      "explanation": "Response strength tapers smoothly as test stimuli diverge from the trained CS.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q6",
       "type": "multiple_choice",
-      "question": "Which temporal relationship between CS and UCS generally results in the fastest acquisition of a conditioned response?",
+      "question": "How is 'stimulus discrimination' trained in the laboratory?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Short-delay conditioning",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Backward conditioning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Simultaneous conditioning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Long-trace conditioning with a 60-second gap",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Pair CS+ with the US while presenting a similar CS− repeatedly WITHOUT the US", "isCorrect": true },
+        { "id": "opt2", "text": "Pair both CS+ and CS− with food equally", "isCorrect": false },
+        { "id": "opt3", "text": "Present the US before any CS", "isCorrect": false },
+        { "id": "opt4", "text": "Wait 6 months between trials", "isCorrect": false }
       ],
-      "explanation": "Short-delay conditioning, where the CS begins shortly before and overlaps with the UCS, provides optimal predictive contingency.",
+      "explanation": "Differential reinforcement teaches the organism to respond only to CS+ and withhold response to CS−.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q7",
       "type": "multiple_choice",
-      "question": "What primary brain structure is required for trace conditioning that is NOT required for basic short-delay eye-blink conditioning?",
+      "question": "What is 'latent inhibition'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Hippocampus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Spinal Cord reflex arc",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Medulla oblongata",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Cochlear nucleus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Pre-exposure to a neutral stimulus alone without consequences slows later conditioning to that stimulus", "isCorrect": true },
+        { "id": "opt2", "text": "Faster conditioning when two cues appear together", "isCorrect": false },
+        { "id": "opt3", "text": "Inability to learn during REM sleep", "isCorrect": false },
+        { "id": "opt4", "text": "Sudden recovery of an extinguished fear", "isCorrect": false }
       ],
-      "explanation": "Because trace conditioning involves an unfilled temporal gap between CS offset and UCS onset, bridging this trace interval requires hippocampal memory processing.",
+      "explanation": "Familiarity with an uninformative cue reduces attention and associability later.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": "ch1_q8",
       "type": "multiple_choice",
-      "question": "What occurs during classical extinction?",
+      "question": "What does a 'conditioned inhibitor' signal?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The CS is repeatedly presented without the UCS, causing the CR to diminish",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The animal's nervous system permanently erases the original synaptic memory trace",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The UCS is presented with increasing intensity until the animal habituates",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The animal develops complete motor paralysis",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "That an otherwise expected unconditioned stimulus (US) will NOT occur", "isCorrect": true },
+        { "id": "opt2", "text": "That a double dose of US is arriving", "isCorrect": false },
+        { "id": "opt3", "text": "That the organism has forgotten the CS", "isCorrect": false },
+        { "id": "opt4", "text": "That operant shaping has begun", "isCorrect": false }
       ],
-      "explanation": "Extinction occurs when the CS is repeatedly delivered without reinforcement from the UCS, progressively weakening the conditioned response.",
+      "explanation": "A conditioned inhibitor predicts safety or US absence.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch1_q9",
-      "type": "multiple_choice",
-      "question": "The reappearance of an extinguished conditioned response following a period of rest without further training is termed:",
+      "type": "true_false",
+      "question": "In Robert Rescorla's 'truly random control' experiments, if a shock occurs just as often in the ABSENCE of a tone as in its PRESENCE, strong fear conditioning to the tone still develops.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Sensitization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Spontaneous recovery",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Stimulus discrimination",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sensory preconditioning",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Spontaneous recovery proves that extinction does not eradicate the learned association, but rather creates an inhibitory mask that fades over time.",
+      "explanation": "Zero contingency (no predictive information) produces little or no conditioning even with many tone-shock pairings.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch1_q10",
       "type": "multiple_choice",
-      "question": "If an extinguished conditioned fear response is revived simply by presenting the unconditioned stimulus (UCS) alone in the test setting, this is called:",
+      "question": "In Leon Kamin's blocking effect, why does the newly added Light fail to acquire conditioning when paired alongside an already-trained Tone?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Reinstatement",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Renewal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Habituation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Blocking",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The Tone already fully predicts the US, leaving zero prediction error (surprise) to drive learning to the Light", "isCorrect": true },
+        { "id": "opt2", "text": "Rats cannot see light while hearing tones", "isCorrect": false },
+        { "id": "opt3", "text": "Lights never condition in mammals", "isCorrect": false },
+        { "id": "opt4", "text": "The Tone causes retrograde amnesia", "isCorrect": false }
       ],
-      "explanation": "Reinstatement occurs when unsignaled exposure to the UCS alone restores responding to an extinguished CS.",
+      "explanation": "Blocking proved surprise/prediction error—not mere pairing—is required for conditioning.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q11",
       "type": "multiple_choice",
-      "question": "What is the 'Renewal Effect' in classical conditioning?",
+      "question": "In the Rescorla-Wagner model, what happens on an 'overexpectation' trial when two separately trained food cues (Tone + Light) are presented together for a single normal food pellet?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The recovery of an extinguished CR when the organism is tested in a context different from the extinction context",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The replacement of a weak CS with a stronger CS",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A sudden boost in energy when given vitamins",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The automatic conversion of classical conditioning into operant conditioning",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Because expected food exceeds actual food (negative prediction error), both cues actually LOSE some associative strength", "isCorrect": true },
+        { "id": "opt2", "text": "Both cues double in strength", "isCorrect": false },
+        { "id": "opt3", "text": "Neither cue changes at all", "isCorrect": false },
+        { "id": "opt4", "text": "Food turns into a conditioned inhibitor", "isCorrect": false }
       ],
-      "explanation": "The Renewal Effect shows that extinction learning is highly context-dependent; leaving the extinction environment allows the CR to re-emerge.",
+      "explanation": "Overexpectation creates negative prediction error, calibrating summed expectations down.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": "ch1_q12",
       "type": "multiple_choice",
-      "question": "A child is stung by a yellowjacket and subsequently displays panic when seeing honeybees, wasps, and hornets. This reaction best exemplifies:",
+      "question": "Why does 'conditioned taste aversion' (the Garcia effect) challenge classical equipotentiality?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Stimulus generalization",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Stimulus discrimination",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Extinction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Non-associative sensitization",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It forms in a single trial across hours of delay, and specifically links tastes/smells with nausea rather than lights with nausea", "isCorrect": true },
+        { "id": "opt2", "text": "It requires 500 trials with a 0.5-second delay", "isCorrect": false },
+        { "id": "opt3", "text": "It occurs only in humans", "isCorrect": false },
+        { "id": "opt4", "text": "It never extinguishes", "isCorrect": false }
       ],
-      "explanation": "Stimulus generalization occurs when stimuli physically similar to the conditioned stimulus elicit the conditioned response.",
+      "explanation": "Evolutionary preparedness biases organisms toward ecologically valid cue-consequence links.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q13",
       "type": "multiple_choice",
-      "question": "How is stimulus discrimination established experimentally in classical conditioning?",
+      "question": "Why are humans far more likely to develop phobias of snakes, heights, or spiders than of electrical outlets or cars?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By pairing CS+ with the UCS while presenting CS- repeatedly without the UCS",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "By blinding the experimental subject",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "By presenting the UCS exclusively at midnight",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By keeping the CS and UCS at identical decibel levels",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Biological preparedness—ancestral survival threats condition fear rapidly and resist extinction", "isCorrect": true },
+        { "id": "opt2", "text": "Cars never cause harm", "isCorrect": false },
+        { "id": "opt3", "text": "Electrical outlets are invisible to rods and cones", "isCorrect": false },
+        { "id": "opt4", "text": "Snakes trigger positive reinforcement", "isCorrect": false }
       ],
-      "explanation": "Discrimination training reinforces responses to CS+ while extinguishing responses to non-reinforced CS- stimuli.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q14",
-      "type": "multiple_choice",
-      "question": "In the historic 1920 experiment on 'Little Albert' by Watson and Rayner, what served as the Unconditioned Stimulus (UCS)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A white laboratory rat",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "A loud noise made by clanging a steel bar with a hammer",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "A Santa Claus beard",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A burning newspaper",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The sudden loud clanging sound was the innately frightening unconditioned stimulus (UCS) that triggered crying (UCR).",
+      "explanation": "Martin Seligman's preparedness hypothesis explains why ancestral dangers condition fear so readily.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q15",
+      "id": "ch1_q14",
       "type": "multiple_choice",
-      "question": "Robert Rescorla's (1968) experiments demonstrated that classical conditioning depends primarily on:",
+      "question": "In Shepard Siegel's research on drug tolerance, what IS the conditioned response (CR) elicited by familiar drug-taking cues?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Temporal contiguity alone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Contingency: the degree to which the CS reliably predicts the occurrence or non-occurrence of the UCS",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The physical size of the animal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The number of hours the animal slept prior to testing",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "A compensatory physiological reaction opposite to the drug's direct effect to defend homeostasis", "isCorrect": true },
+        { "id": "opt2", "text": "An exact duplicate of the drug's overdose symptoms", "isCorrect": false },
+        { "id": "opt3", "text": "Complete memory loss", "isCorrect": false },
+        { "id": "opt4", "text": "Conditioned taste aversion", "isCorrect": false }
       ],
-      "explanation": "Rescorla proved that predictive information (correlation/contingency) is the primary driver of classical conditioning, not mere temporal closeness.",
+      "explanation": "Compensatory CRs buffer the drug's impact in familiar settings—leaving users vulnerable in unfamiliar rooms.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch1_q15",
+      "type": "true_false",
+      "question": "Conditioned compensatory responses help explain why cues associated with a drug can also trigger intense cravings even after physical detox.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Opponent/compensatory responses without the drug feel unpleasant, motivating drug-seeking to restore balance.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q16",
       "type": "multiple_choice",
-      "question": "Leon Kamin's (1969) 'blocking effect' demonstrated that if Light is already established as a CS for shock, subsequently pairing Tone + Light with shock results in:",
+      "question": "How does 'evaluative conditioning' work in advertising and everyday preferences?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Little or no conditioning to the Tone alone, because the Light already fully predicts the shock",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Double the amount of conditioning to the Tone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Immediate extinction of fear to the Light",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spontaneous recovery of salivation",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Pairing a neutral product or brand (CS) with liked music, humor, or admired people (US) shifts emotional liking toward the product", "isCorrect": true },
+        { "id": "opt2", "text": "Listing technical product specs in fine print", "isCorrect": false },
+        { "id": "opt3", "text": "Punishing customers with loud alarms", "isCorrect": false },
+        { "id": "opt4", "text": "Using variable-ratio slot machines", "isCorrect": false }
       ],
-      "explanation": "In Kamin's blocking effect, prior conditioning to CS1 blocks learning to CS2 because the compound CS2 provides no new predictive information.",
+      "explanation": "Evaluative conditioning transfers affective valence from US to CS.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 1
     },
     {
       "id": "ch1_q17",
       "type": "multiple_choice",
-      "question": "What is the central finding of John Garcia and Robert Koelling's (1966) 'bright, noisy, tasty water' study?",
+      "question": "Which clinical procedure uses classical extinction (and sometimes counterconditioning) by safely confronting feared cues without the feared catastrophe?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Rats selectively associated sweet taste with nausea, and audiovisual cues with shock, refuting equipotentiality",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Rats learned all associations with equal speed regardless of sensory modality",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Rats cannot taste sweetness after experiencing radiation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Conditioning only occurs if shock and nausea are combined simultaneously",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Exposure therapy", "isCorrect": true },
+        { "id": "opt2", "text": "Blocking therapy", "isCorrect": false },
+        { "id": "opt3", "text": "Second-order conditioning", "isCorrect": false },
+        { "id": "opt4", "text": "Taste aversion", "isCorrect": false }
       ],
-      "explanation": "Garcia & Koelling proved that biological preparedness constrains learning: internal visceral illness is preferentially linked to gustatory stimuli.",
+      "explanation": "Repeated safe exposure violates threat expectancy, building strong inhibitory safety learning.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch1_q18",
       "type": "multiple_choice",
-      "question": "Conditioned Taste Aversion (CTA) is unique among classical conditioning paradigms because:",
+      "question": "Why does modern exposure therapy emphasize 'expectancy violation' (testing whether the feared disaster actually happens) rather than just calming down?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It can be acquired in a single trial even with a delay of several hours between ingestion and illness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It requires at least 500 contiguous trials to form an association",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It only occurs when the animal is conditioned under general anesthesia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It completely extinguishes within 10 seconds",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Maximizing prediction error ('I expected panic/collapse, and it didn't happen') drives stronger inhibitory extinction learning", "isCorrect": true },
+        { "id": "opt2", "text": "Prediction error weakens extinction", "isCorrect": false },
+        { "id": "opt3", "text": "Clients should avoid all anxiety forever", "isCorrect": false },
+        { "id": "opt4", "text": "Safety behaviors boost extinction", "isCorrect": false }
       ],
-      "explanation": "Conditioned taste aversion is an evolutionary adaptation that forms robustly over long temporal gaps to protect animals from ingested poisons.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q19",
-      "type": "multiple_choice",
-      "question": "Martin Seligman categorized the fear of heights, snakes, and dark enclosed spaces as examples of:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Prepared learning shaped by evolutionary selection pressures",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Contraprepared learning that violates Darwinian theory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Operant shaping through continuous schedules of token rewards",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Random non-associative sensitization",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Seligman's preparedness theory explains that humans are biologically prepared by natural selection to rapidly acquire phobias of ancient ancestral hazards.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q20",
-      "type": "multiple_choice",
-      "question": "In higher-order conditioning, how does a second neutral stimulus (CS2) acquire the ability to elicit a conditioned response?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "By being paired directly with an already established CS1 without the original UCS",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "By being paired directly with a massive dose of the UCS",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Through spontaneous gene mutation in cortical neurons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Via physical punishment following error trials",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Higher-order (second-order) conditioning pairs CS2 with CS1, transferring associative power down the chain without direct exposure to the UCS.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q21",
-      "type": "multiple_choice",
-      "question": "What is the primary factor limiting the extent of higher-order conditioning beyond third-order in laboratory experiments?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Extinction: presenting CS1 repeatedly without the UCS during pairing causes CS1 to lose its own conditioned strength",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Animals run out of neurotransmitters in the cerebellum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The law of effect explicitly forbids chains longer than two stimuli",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sensory receptors become physically calcified",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Because the UCS is never presented during higher-order training, CS1 undergoes extinction while attempting to train CS2, creating an inherent ceiling.",
+      "explanation": "Michelle Craske's inhibitory learning model leverages Rescorla-Wagner prediction error in therapy.",
       "xpReward": 10,
       "difficulty": 3
     },
     {
-      "id": "ch1_q22",
+      "id": "ch1_q19",
       "type": "multiple_choice",
-      "question": "Mary Cover Jones successfully treated Peter's conditioned phobia of white rabbits by pairing the rabbit at gradual distances with eating his favorite food. This therapeutic technique is known as:",
+      "question": "In Pavlovian fear conditioning, which brain structure is essential for forming and storing the CS-US fear association?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Counter-conditioning (systematic desensitization)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sensory habituation via flooding",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Backward punishment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Trace discrimination training",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Amygdala (especially basolateral & central nuclei)", "isCorrect": true },
+        { "id": "opt2", "text": "Primary visual cortex V1", "isCorrect": false },
+        { "id": "opt3", "text": "Corpus callosum", "isCorrect": false },
+        { "id": "opt4", "text": "Pineal gland", "isCorrect": false }
       ],
-      "explanation": "Counter-conditioning pairs a conditioned fear stimulus with an antagonistic positive appetitive stimulus to replace anxiety with relaxation.",
+      "explanation": "Auditory/sensory CS and shock US inputs converge in the basolateral amygdala to drive fear conditioning.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
+    },
+    {
+      "id": "ch1_q20",
+      "type": "true_false",
+      "question": "In second-order conditioning, a stimulus that never directly touched the original food or shock can still acquire emotional or motivational power through a chain of associations.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Pairing CS2 with CS1 transfers associative value down the chain.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

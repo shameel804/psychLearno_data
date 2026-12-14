@@ -1,12 +1,13 @@
 {
   "id": "task2",
   "chapterId": "ch_3",
-  "title": "Dual-Task Cognitive Load Interference Experiment",
-  "description": "Design an experimental protocol using concurrent working memory load (digit-span rehearsal) to measure the breakdown of System 2 deliberative reasoning.",
+  "title": "Informal Fallacy Rewriter",
+  "description": "Spot three informal fallacies in sample arguments and rewrite them as steel-man evidence-based points.",
   "estimatedMinutes": 15,
-  "problemStatement": "System 2 processing relies on finite working memory capacity, whereas System 1 operates relatively independently of cognitive load. In this task, you will design a dual-task experiment to empirically dissociate these two systems.\n\n### Your Experimental Mission:\n1. **Dual-Task Architecture & Load Calibration**:\n   * Define two experimental conditions:\n     * **Low Load**: Participants hold a 2-digit number (e.g., '47') in mind during the reasoning task.\n     * **High Load**: Participants hold an 8-digit randomized alphanumeric string (e.g., '7-M-2-Q-9-B-4-R') in working memory while reasoning.\n2. **Reasoning Battery Selection**:\n   * Select two sets of decision tasks:\n     * Set 1: Heuristic belief-bias syllogisms (e.g., 'All flowers need sunlight; roses need sunlight; therefore roses are flowers').\n     * Set 2: Simple perceptual classifications (identifying angry vs happy faces).\n3. **Hypothesis Formulation & Data Prediction**:\n   * Predict the specific error rate and reaction time differences across both loads for Set 1 versus Set 2.\n   * Explain why High Load selectively paralyzes the ability to reject invalid syllogisms with believable conclusions, leaving facial emotion perception completely intact.",
+  "problemStatement": "Identify the fallacy in each statement and write a fairer, evidence-grounded alternative: (A) 'Either we ban all smartphones in schools or education will collapse completely.' (B) 'Don't listen to Dr. Lee's nutrition data—he eats fast food sometimes!' (C) 'Ever since the city installed bike lanes, coffee prices rose, so bike lanes caused inflation!'",
   "hints": [
-    "Hint 1: Holding 8 digits monopolizes the central executive and phonological loop of working memory, preventing System 2 from simulating counter-examples in syllogisms.",
-    "Hint 2: Because facial emotion recognition is driven by automatic subcortical and fusiform face area processing in System 1, it requires zero working memory load."
+    "(A) False dilemma (black-and-white fallacy).",
+    "(B) Ad hominem / tu quoque (attacking the person rather than the data).",
+    "(C) Post hoc ergo propter hoc (confusing sequence with causation)."
   ]
 }

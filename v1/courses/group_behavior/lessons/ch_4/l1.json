@@ -1,105 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_4",
-  "title": "Stanley Milgram & The Yale Obedience Experiments",
-  "description": "Trace Milgram's 1963 landmark shock generator study, the shocking 65% baseline obedience finding, and the power of incremental escalation.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Obedience & Power",
+  "title": "Classical Crowd Psychology: Le Bon & Contagion",
+  "description": "Examine 19th-century contagion theories of crowds and why modern psychology moved beyond 'mindless mobs.'",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Classical Crowd Views",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Question That Haunts Humanity ⚡",
-      "content": "# The Trial of Adolf Eichmann\n\nIn 1961, Nazi bureaucrat Adolf Eichmann stood trial in Jerusalem for organizing the mass deportation of millions to extermination camps. When asked how he could orchestrate such unspeakable atrocities, his defense was chillingly bureaucratic: *'I was just following orders.'*\n\nAt Yale University, 27-year-old assistant professor **Stanley Milgram** wondered: *Was Eichmann a monstrous sadist, or could any ordinary human be driven to commit atrocities under the command of legitimate authority?*\n\n### The Yale Laboratory Setup (1963):\n* Milgram placed newspaper ads seeking men from New Haven for a study on **'Memory and Learning'** paying \\$4.50.\n* Two men arrived: a naive participant and a pleasant 47-year-old accountant named **Mr. Wallace** (an experimental confederate).\n* A rigged slip-drawing ensured the naive subject was always assigned the role of **'Teacher'** and Wallace was always the **'Learner'**.\n* Wallace was strapped into a simulated electric chair in an adjoining room. The teacher sat before a formidable metallic apparatus: the **Shock Generator**."
+      "title": "Gustave Le Bon's 'Group Mind' (1895)",
+      "content": "Writing in the wake of French political upheavals, Gustave Le Bon argued in The Crowd that stepping into a dense crowd strips away rational self-control. He proposed three mechanisms—anonymity (feeling invincible), contagion (emotions spreading rapidly like a virus), and suggestibility (hypnotic obedience to crowd leaders)—transforming educated citizens into an impulsive 'mob.'"
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: Milgram's Setup 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "What cover story did Stanley Milgram provide to participants when recruiting them for his Yale laboratory study?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "An investigation into the effects of punishment on memory and learning",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A clinical study on sadistic personality traits",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "An audition for an espionage agency",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "A medical trial testing cardiovascular endurance",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Milgram framed the experiment as a scientific inquiry into how physical punishment influences learning efficiency.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Shock Generator & The Verbal Prods 🎛️",
-      "content": "## 15 Volts to 450 Volts 'XXX'\n\nThe shock generator featured 30 toggle switches arranged in 15-volt increments, labeled clearly from **15V ('Slight Shock')** to **375V ('Danger: Severe Shock')** and ending at **450V ('XXX')**.\n\n* Whenever the Learner made an error in paired-associate word recall, the Teacher had to announce the voltage and flip the next higher switch.\n* At 75V, Wallace grunted. At 150V, he shouted: *'Experimenter, get me out of here! My heart's bothering me!'* At 300V, he kicked the wall and refused to answer. Beyond 330V, absolute silence fell.\n\n### The Four Standardized Prods:\nWhenever the teacher hesitated, the stern experimenter in a grey lab coat delivered four escalating verbal prods:\n1. *'Please continue.'* or *'Please go on.'*\n2. *'The experiment requires that you continue.'*\n3. *'It is absolutely essential that you continue.'*\n4. *'You have no other choice, you must go on.'*"
+      "title": "What Le Bon Got Right—and Wrong",
+      "content": "Le Bon rightly noticed that collective settings can amplify emotion and lower personal accountability. However, modern historians and social psychologists found a huge flaw: real crowds are rarely blind, random stampedes! Even during riots, participants show selective targets—damaging symbols of perceived injustice while sparing neighborhood homes, hospitals, or allies."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Predictions vs. Reality 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "Prior to running the experiment, Milgram surveyed 39 psychiatrists. What percentage did they predict would obey the experimenter all the way to the maximum 450-volt shock?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Approximately 1.2% (only a tiny lunatic fringe of sadists)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Around 50%",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Nearly 90%",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Exactly 0%",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Psychiatrists estimated that over 98% of healthy citizens would refuse, expecting only pathological sadists (~1.2%) to reach 450V.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
-      "type": "text",
-      "title": "The Baseline Shock: 65% Total Obedience 📊",
-      "content": "## The Result That Shook the World\n\nHow many ordinary New Haven citizens complied to the bitter end?\n\n* **65% (26 out of 40 participants)** progressed through every single switch, delivering the maximum 450-volt shock three times as ordered!\n* Not a single participant stopped before 300 volts (the point where Wallace kicked the wall in agony).\n\n### Extreme Emotional Anguish:\nCrucially, participants were **not cold, sadistic monsters**. They exhibited acute physiological torment:\n* Sweating profusely, trembling uncontrollably, biting their lips till they bled, groaning in anguish, and digging their fingernails into their palms.\n* Several suffered bizarre fits of nervous, uncontrollable laughter.\n* Yet, despite their moral agony, the vast majority obeyed the commands of the lab-coated experimenter over the cries of a fellow human being."
-    },
-    {
-      "id": "s_l1_6",
+      "id": "s3",
       "type": "tip",
-      "title": "Psychology Pro Tip: The 15-Volt Escalation Trap 🚀",
-      "content": "## The Slippery Slope of Incrementalism\n\nWhy did so many people reach 450 volts? Because nobody was asked to deliver 450 volts immediately!\n\nThey started at a harmless 15 volts. Once you flip 15V, why not 30V? If 30V is acceptable, what makes 45V different? Each switch was an incremental step of cognitive rationalization (a sequential Foot-in-the-Door trap).\n\nWhenever you feel pressured to cross an ethical line at work, beware of tiny initial compromises—they establish the precedent for catastrophic compliance!"
+      "title": "Emergent Norm Theory (Turner & Killian)",
+      "content": "Sociologists Ralph Turner and Lewis Killian challenged pure 'contagion' with Emergent Norm Theory: when an unusual crowd situation lacks clear rules, early visible actions by a few members establish a new local norm that others infer is appropriate—giving crowds structure and meaning rather than pure madness."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Le Bon vs. Modern Crowd Research",
+      "content": "Evaluate classical contagion claims against empirical evidence.",
+      "quizData": {
+        "id": "q_gb_ch4_l1_1",
+        "type": "multiple_choice",
+        "question": "Which observation about real-world urban riots directly challenges Gustave Le Bon's claim that crowds become completely irrational and indiscriminate?",
+        "options": [
+          { "id": "a", "text": "Rioters typically target specific symbolic properties while sparing unrelated neighbors, schools, or hospitals", "isCorrect": true },
+          { "id": "b", "text": "Crowds always move in silent straight lines", "isCorrect": false },
+          { "id": "c", "text": "Nobody in a crowd ever experiences heightened emotion", "isCorrect": false },
+          { "id": "d", "text": "Crowds form only in rural areas", "isCorrect": false }
+        ],
+        "explanation": "Selective targeting reveals shared social norms and boundaries even inside intense collective unrest.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Disaster Myths vs. Actual Crowd Solidarity",
+      "content": "Contrary to movie tropes of 'mass panic,' disaster sociologists (such as Enrico Quarantelli) find that in earthquakes, fires, and blackouts, strangers overwhelmingly cooperate, form spontaneous rescue chains, and help vulnerable neighbors!"
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Careful with the Word 'Mob'",
+      "content": "Calling any large protest a 'mindless mob' often reflects political bias rather than psychology; distinguishing legitimate collective identity from genuine violent escalation requires looking at norms and triggers."
     }
   ]
 }

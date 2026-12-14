@@ -1,91 +1,46 @@
 {
   "id": "l2",
   "chapterId": "ch_3",
-  "title": "Cognitive Etiology: Clark's Catastrophic Misinterpretation Model",
-  "description": "Trace David M. Clark's cognitive spiral from benign visceral sensations to catastrophic appraisals of imminent death or madness.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Cognitive Mechanisms",
+  "title": "Social Anxiety Disorder (Social Phobia)",
+  "description": "Analyze fear of negative evaluation, Clark and Wells's self-focused attention loop, and performance-only specifiers.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Social Evaluation Anxiety",
   "slides": [
     {
-      "id": "s_ch3_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Catastrophic Cognitive Spiral 🔄",
-      "content": "# Clark's Cognitive Model of Panic\n\nIn 1986, psychologist David M. Clark demonstrated that panic attacks are driven and maintained by a vicious self-reinforcing cognitive feedback loop:\n\n```text\n       [Trigger Stimulus]\n    (Internal bodily sensation or external stressor)\n              │\n              ▼\n      [Perceived Threat]\n              │\n              ▼\n       [Apprehension]\n              │\n              ▼\n    [Body Sensations (Autonomic)]\n  (Heart accelerates, chest tightens, lightheaded)\n              │\n              ▼\n[Catastrophic Misinterpretation]\n ('I am having a massive heart attack!')\n              │\n              └──────> Feeds directly back into Perceived Threat!\n```\n\n### The Core Cognitive Engine:\n* The physical sensation itself is benign (e.g., normal sinus tachycardia from walking up stairs, drinking an espresso, or mild postural hypotension).\n* The **linchpin of panic** is the catastrophic cognitive appraisal that normal visceral sensations signify immediate somatic, psychiatric, or psychological annihilation."
+      "title": "Core DSM-5 Features & Performance-Only Specifier",
+      "content": "Social Anxiety Disorder (SAD) involves marked fear or anxiety about one or more social situations in which the individual is exposed to possible scrutiny by others (conversations, meeting unfamiliar people, being observed eating/drinking, or performing in front of others) for ≥ 6 months.\n\nThe core fear is negative evaluation — being judged as anxious, weak, stupid, boring, or unlikable, or humiliating/offending others. When fear is restricted strictly to speaking or performing in public (without generalized conversational anxiety), DSM-5 applies the 'performance only' specifier (where beta-blockers like propranolol are sometimes used acutely)."
     },
     {
-      "id": "s_ch3_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Clark & Wells's Cognitive Model of Social Anxiety",
+      "content": "David Clark and Adrian Wells identified four self-reinforcing mechanisms in SAD:\n1. Shift to Self-Focused Attention: Upon entering a social situation, attention turns inward to monitor heart rate, blushing, or vocal tremor, starving attention from external social cues (like listeners nodding warmly).\n2. Negative Impression of Self as a Social Object: Internal feelings ('I feel shaky') are converted into distorted mental images ('Everyone can see I look terrified').\n3. Safety Behaviors: Avoiding eye contact, rehearsing every sentence, gripping a glass tightly, or wearing turtlenecks to hide blushing — which ironically make the person appear aloof or stiff.\n4. Post-Event Processing ('Post-Mortem'): Replaying the interaction afterward through a harsh, biased lens, cementing shame and anticipatory dread."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Social Anxiety vs. Agoraphobia vs. Avoidant PD",
+      "content": "• Social Anxiety vs. Agoraphobia: In SAD, fear centers on social embarrassment and scrutiny; in Agoraphobia, fear centers on inability to escape or get help if panic/incapacitation strikes.\n• Social Anxiety vs. Avoidant Personality Disorder (AvPD): AvPD shares extreme social inhibition and fear of rejection, but represents a pervasive, lifelong identity-level sense of personal inadequacy across virtually all interpersonal domains (often conceptualized on a severity continuum with generalized SAD)."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Clark's Cognitive Spiral 🌀",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of Clark and Wells's social anxiety model.",
       "quizData": {
         "id": "q_ch3_l2_1",
         "type": "multiple_choice",
-        "question": "In David M. Clark's cognitive model of panic, what is the crucial cognitive catalyst that transforms a harmless bodily sensation into a full-blown panic attack?",
+        "question": "In Clark and Wells's cognitive model of Social Anxiety Disorder, what happens when a person shifts to intense self-focused attention during a conversation?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Catastrophically misinterpreting the physical sensation as a sign of imminent medical or mental catastrophe",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Completely ignoring the sensation through dissociative amnesia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A structural mutation in the cardiac ventricular septum",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Engaging in intensive slow diaphragmatic breathing",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "They monitor internal sensations and infer they look visibly foolish, while missing positive external social feedback", "isCorrect": true },
+          { "id": "b", "text": "They accurately observe every encouraging smile from their listeners", "isCorrect": false },
+          { "id": "c", "text": "They experience complete vasovagal fainting", "isCorrect": false },
+          { "id": "d", "text": "They stop engaging in post-event processing afterward", "isCorrect": false }
         ],
-        "explanation": "Clark's model proves that the panic surge is sparked when benign sensations (like a skipped heartbeat or lightheadedness) are catastrophically appraised as signs of dying, stroke, or insanity.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch3_l2_3",
-      "type": "text",
-      "title": "Decatastrophizing Visceral Cues 🧠",
-      "content": "## Cognitive Restructuring in Panic Disorder\n\nCognitive restructuring teaches patients to identify, challenge, and replace catastrophic automatic thoughts with objective biological reality:\n\n| Catastrophic Automatic Thought | Cognitive Distortion | Evidence-Based Rational Reappraisal |\n| :--- | :--- | :--- |\n| *'My heart is racing—I am having a fatal heart attack.'* | Catastrophizing / Jumping to conclusions | *'My heart is an athletic pump designed to beat up to 180 bpm safely. My EKG is clear; this is adrenaline, not infarction.'* |\n| *'I feel dizzy and detached—I am losing my mind and going insane.'* | Emotional reasoning | *'Derealization is a documented consequence of hyperventilation shunting blood flow. Nobody develops psychosis from a panic attack.'* |\n| *'My throat is closing—I will suffocate and die.'* | All-or-nothing thinking | *'If I can speak and gasp for air, my airway is fully open. The tight lump in my throat is the globus sensation from throat muscle tension.'* |"
-    },
-    {
-      "id": "s_ch3_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Reappraising Somatic Feedback 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l2_2",
-        "type": "multiple_choice",
-        "question": "What is the primary physiological mechanism causing lightheadedness and feeling faint during an acute hyperventilation episode?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Excessive exhalation of CO2 causes respiratory alkalosis and cerebral vasoconstriction, slightly reducing cerebral blood flow",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A sudden rupture of the carotid artery",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "An acute loss of all red blood cells in the systemic circulation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Permanent damage to the vestibular eighth cranial nerve",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Rapid over-breathing blows off carbon dioxide, causing hypocapnia, temporary blood alkalosis, and mild cerebral vasoconstriction, generating benign lightheadedness and paresthesias.",
+        "explanation": "Self-focused attention amplifies awareness of internal arousal (blushing, sweating) and blocks disconfirming external cues from the audience.",
         "xpReward": 10
       }
     }

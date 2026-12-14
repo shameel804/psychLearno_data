@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_7",
   "chapterId": "ch_7",
-  "title": "Chapter 7 Mastery Quiz: Development & Narrative Identity",
-  "description": "Test your knowledge of rank-order stability, the Maturity Principle, McAdams' three layers, and volitional change.",
+  "title": "Chapter 7 Mastery Quiz",
+  "description": "Test your knowledge of NEO-PI-R, MMPI-3 validity scales, Rorschach/TAT/IAT, MBTI critiques, EAR/digital footprints, and testing ethics.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch7_q1",
+      "id": "q_pp_ch7_1",
       "type": "multiple_choice",
-      "question": "What mathematical concept describes whether individuals maintain their relative standing compared to peers over time?",
+      "question": "Which test construction strategy selects items strictly because they statistically distinguish clinical criterion groups from controls—even if the item's surface meaning isn't obvious?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Mean-Level Trajectory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Rank-Order Stability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Standard Error of the Mean",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Bimodal Kurtosis",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Empirical criterion keying (e.g., MMPI-3)", "isCorrect": true },
+        { "id": "b", "text": "Projective inkblot free association", "isCorrect": false },
+        { "id": "c", "text": "Barnum horoscope writing", "isCorrect": false },
+        { "id": "d", "text": "Binary type sorting", "isCorrect": false }
       ],
-      "explanation": "Rank-order stability refers to consistency in individual differences and relative ranking within a cohort over time.",
+      "explanation": "Empirical criterion keying relies on observed statistical discrimination rather than face validity alone.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q2",
+      "id": "q_pp_ch7_2",
       "type": "multiple_choice",
-      "question": "According to the Cumulative Continuity Principle, how does rank-order stability change as adults grow older?",
+      "question": "On the MMPI-3, what do Infrequency (F) validity scales primarily detect?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It drops to zero by age 30",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "It increases systematically with age, peaking between ages 50 and 70 (r \u2248 0.70)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It fluctuates randomly every two years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It only increases during childhood and plummets in adulthood",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Over-reporting or exaggerating rare, implausible symptoms (potential malingering or extreme distress)", "isCorrect": true },
+        { "id": "b", "text": "Claiming saintly perfection (faking good)", "isCorrect": false },
+        { "id": "c", "text": "High Openness to Aesthetics", "isCorrect": false },
+        { "id": "d", "text": "Math aptitude", "isCorrect": false }
       ],
-      "explanation": "Rank-order stability steadily strengthens across the lifespan, reflecting cumulative continuity.",
+      "explanation": "F scales flag endorsement of items rarely chosen even by genuine psychiatric patients.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q3",
+      "id": "q_pp_ch7_3",
       "type": "multiple_choice",
-      "question": "What is the 'Maturity Principle of Personality Development'?",
+      "question": "If a custody-evaluation litigant claims 'I never get annoyed and have zero human flaws,' which MMPI validity scale elevates?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "All adults become clinically depressed after retirement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Normative adult development brings increases in Conscientiousness, Agreeableness, and Emotional Stability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Traits become completely unmeasurable by age 40",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Extraversion increases while all other traits decline",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Lie / Uncommon Virtues (L) scale (faking good / defensiveness)", "isCorrect": true },
+        { "id": "b", "text": "Infrequency (F) scale", "isCorrect": false },
+        { "id": "c", "text": "Variable Response Inconsistency", "isCorrect": false },
+        { "id": "d", "text": "Openness facet", "isCorrect": false }
       ],
-      "explanation": "The Maturity Principle describes normative increases in traits that facilitate productive adult functioning.",
+      "explanation": "L and K scales catch unrealistic virtue-claiming and defensive minimization.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q4",
+      "id": "q_pp_ch7_4",
       "type": "multiple_choice",
-      "question": "How does Brent Roberts' Social Investment Theory explain personality maturation in young adulthood?",
+      "question": "If a clinical scale has a standardized T-score of 70 (where mean = 50, SD = 10), where does that score sit?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Through mandatory psychiatric medication in university",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Investing in adult social roles (work, marriage, parenthood) provides norms and expectations that reward mature traits",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Through genetic chromosome alteration in office cubicles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By cutting ties with all friends and family",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Two standard deviations above the normative average", "isCorrect": true },
+        { "id": "b", "text": "Right at the exact 50th percentile", "isCorrect": false },
+        { "id": "c", "text": "Two standard deviations below average", "isCorrect": false },
+        { "id": "d", "text": "Invalidated automatically", "isCorrect": false }
       ],
-      "explanation": "Committing to adult social roles demands and reinforces conscientiousness, reliability, and emotional stability.",
+      "explanation": "T = 50 + 10z, so T = 70 is +2 SD above the reference mean.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q5",
+      "id": "q_pp_ch7_5",
       "type": "multiple_choice",
-      "question": "Why did Dan McAdams characterize broad trait profiles as the 'psychology of the stranger'?",
+      "question": "What is the 'projective hypothesis' behind tests like the Rorschach and TAT?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Because traits only describe foreigners",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Because traits describe general stylistic behavioral outlines without revealing personal values, motives, or identity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Because strangers answer surveys more truthfully than friends",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because traits are invented by stranger-danger education programs",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "When interpreting ambiguous stimuli, people project unconscious needs, motives, and perceptual habits onto them", "isCorrect": true },
+        { "id": "b", "text": "Clear True/False items work best for unconscious motives", "isCorrect": false },
+        { "id": "c", "text": "Inkblots measure visual acuity only", "isCorrect": false },
+        { "id": "d", "text": "Everyone sees identical things in every inkblot", "isCorrect": false }
       ],
-      "explanation": "Big Five traits tell you what a person is generally like upon first meeting, but miss their goals, strivings, and life story.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q6",
-      "type": "multiple_choice",
-      "question": "In McAdams' three-layer framework, which layer represents the 'Personality as Social Actor'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Conscious moral values and life strivings",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Dispositional traits (emerging in infancy/toddlerhood, answering 'How do I act?')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Autobiographical narrative identity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Somatic reflex loops",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Level 1 is the Social Actor, embodied in observable behavioral traits and social performance.",
+      "explanation": "Ambiguity invites individualized cognitive-emotional structuring.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q7",
+      "id": "q_pp_ch7_6",
       "type": "multiple_choice",
-      "question": "Which of McAdams' three layers emerges in middle childhood (ages 7 to 9) and encapsulates goals, values, and strivings?",
+      "question": "What does Henry Murray's Thematic Apperception Test (TAT) ask respondents to do?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Social Actor",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Motivated Agent",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The Autobiographical Author",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Instinctual Vessel",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Tell stories (what led up, what characters feel, how it ends) about ambiguous dramatic pictures", "isCorrect": true },
+        { "id": "b", "text": "Rate 240 Likert-scale adjectives", "isCorrect": false },
+        { "id": "c", "text": "Sort 100 Q-sort cards", "isCorrect": false },
+        { "id": "d", "text": "React to sour lemon drops", "isCorrect": false }
       ],
-      "explanation": "The Motivated Agent represents intentional goals, personal projects, and conscious moral values.",
+      "explanation": "Trained coders score TAT narratives for implicit motives like Need for Achievement, Power, and Affiliation.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q8",
-      "type": "multiple_choice",
-      "question": "When does Level 3 (The Autobiographical Author / Narrative Identity) typically begin to emerge developmentally?",
+      "id": "q_pp_ch7_7",
+      "type": "true_false",
+      "question": "Unstandardized, intuitive 'gut-feeling' Rorschach interpretation has poor validity and tends to over-pathologize healthy individuals.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "During infancy (0-12 months)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "During adolescence and emerging adulthood",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Only after retirement (age 65+)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "In the third trimester of pregnancy",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Narrative identity requires advanced cognitive abilities (autobiographical reasoning) that emerge in adolescence.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q9",
-      "type": "multiple_choice",
-      "question": "What is Narrative Identity in contemporary psychology?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A fictional novel written for commercial publication",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "An internalized, evolving life story that integrates past, present, and future to provide unity and purpose",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "A medical case report written by a psychiatrist",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A verbatim photographic memory of all childhood dinners",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Narrative identity is the evolving, integrative life myth a person constructs to make sense of their existence.",
+      "explanation": "True. Only structured, norm-referenced systems like Exner/R-PAS show solid validity—and primarily for thought disorder/perceptual style.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q10",
+      "id": "q_pp_ch7_8",
       "type": "multiple_choice",
-      "question": "What narrative structure is occurring when an individual describes a painful crisis that directly produced newfound resilience and wisdom?",
+      "question": "What did Loren and Jean Chapman's 'illusory correlation' studies reveal about clinicians using projective drawings?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A Contamination Sequence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "A Redemption Sequence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "A Regression Sequence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A Disillusionment Sequence",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Clinicians mistakenly saw expected links (e.g., 'big eyes = paranoia') even in randomly paired data", "isCorrect": true },
+        { "id": "b", "text": "Drawing tests were 100% immune to confirmation bias", "isCorrect": false },
+        { "id": "c", "text": "Big eyes reliably diagnosed schizophrenia", "isCorrect": false },
+        { "id": "d", "text": "Clinicians never used intuition", "isCorrect": false }
       ],
-      "explanation": "A redemption sequence moves from an initial negative state to a demonstrably positive, growth-oriented outcome.",
+      "explanation": "Confirmation bias makes unstandardized projective signs look valid when they aren't.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch7_9",
+      "type": "multiple_choice",
+      "question": "How does the Implicit Association Test (IAT) assess personality or self-concept without relying on conscious self-report?",
+      "options": [
+        { "id": "a", "text": "By measuring millisecond reaction-time speed when pairing 'self' vs. 'other' with trait words (e.g., shy vs. outgoing)", "isCorrect": true },
+        { "id": "b", "text": "By asking respondents to write a 10-page autobiography", "isCorrect": false },
+        { "id": "c", "text": "By showing symmetrical inkblots", "isCorrect": false },
+        { "id": "d", "text": "By asking friends on social media", "isCorrect": false }
+      ],
+      "explanation": "Reaction-time latency captures automatic associative strength.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q11",
+      "id": "q_pp_ch7_10",
       "type": "multiple_choice",
-      "question": "What narrative sequence moves from an initially positive, joyful event to a subsequent ruinous catastrophe?",
+      "question": "Which major Big Five dimension is COMPLETELY MISSING from the 4-letter Myers-Briggs Type Indicator (MBTI)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A Redemption Sequence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "A Contamination Sequence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "An Agency Progression",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A Transcendence Arc",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Neuroticism (Emotional Stability vs. Stress Reactivity)", "isCorrect": true },
+        { "id": "b", "text": "Extraversion", "isCorrect": false },
+        { "id": "c", "text": "Openness", "isCorrect": false },
+        { "id": "d", "text": "Conscientiousness", "isCorrect": false }
       ],
-      "explanation": "A contamination sequence spoils an initially positive event with a following tragedy, predicting depression.",
+      "explanation": "MBTI dimensions map roughly onto E, O, A, and C, omitting Neuroticism entirely.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q12",
+      "id": "q_pp_ch7_11",
       "type": "multiple_choice",
-      "question": "What psychological outcomes are strongly correlated with redemption sequences in adult life stories?",
+      "question": "Why is using the MBTI to reject or promote job applicants both scientifically flawed and discouraged by test publishers?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Elevated well-being, life satisfaction, psychological resilience, and generativity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Severe chronic major depression and paranoia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Immediate decline in cognitive IQ",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Anti-social criminal recidivism",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "It has low retest type stability near midpoints and poor predictive validity for actual job performance", "isCorrect": true },
+        { "id": "b", "text": "It predicts job performance too accurately", "isCorrect": false },
+        { "id": "c", "text": "It costs zero dollars", "isCorrect": false },
+        { "id": "d", "text": "It measures 30 continuous facets", "isCorrect": false }
       ],
-      "explanation": "Redemptive framing consistently predicts emotional health, life satisfaction, and caring for future generations.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q13",
-      "type": "multiple_choice",
-      "question": "In narrative psychology coding, what does the theme of 'Agency' reflect?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The individual's capacity to dominate financial stock markets",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Themes of personal empowerment, mastery, achievement, self-determination, and impact on the world",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Submitting passively to fate and destiny",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The number of corporate agencies owned by the person",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Agency captures themes of mastery, competence, status, and personal empowerment in life stories.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q14",
-      "type": "multiple_choice",
-      "question": "What does the theme of 'Communion' capture in narrative life story research?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Attending religious mass every Sunday",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Themes of intimacy, connection, love, belonging, and emotional warmth with others",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Communist political party affiliation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Financial joint bank accounts",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Communion reflects relational intimacy, mutual care, connection, and empathy in personal stories.",
+      "explanation": "Selection decisions require job-relevant, validated predictors like Conscientiousness, SJTs, and structured interviews.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q15",
-      "type": "multiple_choice",
-      "question": "What famous historical claim did William James make in 1890 regarding adult personality change?",
+      "id": "q_pp_ch7_12",
+      "type": "true_false",
+      "question": "The Enneagram has strong factor-analytic replication matching the Big Five and HEXACO in mainstream personality science.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Personality changes completely every twelve months",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "By age 30, personality has set like plaster and will never soften again",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Personality is entirely an illusion created by hypnosis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All traits can be rewritten in 24 hours",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "William James famously asserted that personality is set like plaster by age thirty.",
+      "explanation": "False. Like other categorical typologies, the Enneagram lacks strong psychometric validation.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q16",
+      "id": "q_pp_ch7_13",
       "type": "multiple_choice",
-      "question": "What did clinical trials by Nathan Hudson and Chris Fraley demonstrate regarding volitional personality change?",
+      "question": "What does Matthias Mehl's Electronically Activated Recorder (EAR) capture?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Adults can intentionally shift Big Five traits if they actively desire to and engage in sustained behavioral challenges",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Desiring to change personality always results in clinical psychosis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Traits are 100% fixed by biological DNA and impossible to alter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Only children under 5 can change their behavior",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Brief, periodic ambient audio snippets of real-world daily speech and social environments with participant consent", "isCorrect": true },
+        { "id": "b", "text": "MRI brain blood flow", "isCorrect": false },
+        { "id": "c", "text": "Secret wiretapping without consent", "isCorrect": false },
+        { "id": "d", "text": "Rorschach inkblot responses", "isCorrect": false }
       ],
-      "explanation": "Hudson and Fraley showed that deliberate behavioral engagement enables adults to shift trait scores.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q17",
-      "type": "multiple_choice",
-      "question": "What are the two most common personality changes desired by adults worldwide?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Increasing Neuroticism and decreasing Conscientiousness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Decreasing Neuroticism (reducing anxiety) and increasing Conscientiousness / Extraversion",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Eliminating all Openness to Experience",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Becoming completely disagreeable",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Most adults desire less anxiety/stress (lower Neuroticism) and greater productivity and social confidence.",
+      "explanation": "EAR provides objective T-data on everyday social behavior without retrospective memory bias.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q18",
+      "id": "q_pp_ch7_14",
       "type": "multiple_choice",
-      "question": "What is an 'Implementation Intention' formulated by Peter Gollwitzer?",
+      "question": "What did Michal Kosinski and Wu Youyou's social-media studies show about digital footprints?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A vague New Year's resolution like 'I want to be kinder'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "An explicit 'If [Situation X arises], then I will execute [Behavior Y]' behavioral trigger",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "An aggressive legal contract enforced by courts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A meditative trance technique",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Algorithms analyzing Facebook Likes predicted Big Five traits accurately—sometimes rivaling close human acquaintances—raising major privacy concerns", "isCorrect": true },
+        { "id": "b", "text": "Online Likes have zero correlation with personality", "isCorrect": false },
+        { "id": "c", "text": "Only Introverts click 'Like'", "isCorrect": false },
+        { "id": "d", "text": "Algorithms cannot process text", "isCorrect": false }
       ],
-      "explanation": "Implementation intentions automate action by linking a specific situational cue directly to a behavioral response.",
+      "explanation": "Passive digital traces reveal traits powerfully, underscoring why consent and data protection are vital.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q19",
+      "id": "q_pp_ch7_15",
       "type": "multiple_choice",
-      "question": "In the TESSERA framework (Wrzus & Roberts), what does the acronym stand for?",
+      "question": "What is a 'Situational Judgment Test' (SJT) in ethical workplace assessment?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Traits, Emotion, Sensation, Serotonin, Energy, Reflex, Action",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Trigger, Expectation, State, State Expression, and Reaction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Testing, Evaluation, Standard, Scoring, Error, Report, Analysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Thought, Ego, Superego, Sublimation, Eros, Regression, Adaptation",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Presenting realistic job-relevant scenarios and asking candidates to choose or rank the most effective response", "isCorrect": true },
+        { "id": "b", "text": "Asking candidates their zodiac sign", "isCorrect": false },
+        { "id": "c", "text": "Reading palms in HR", "isCorrect": false },
+        { "id": "d", "text": "Giving an unstandardized inkblot", "isCorrect": false }
       ],
-      "explanation": "TESSERA stands for Trigger, Expectation, State, State Expression, and Reaction\u2014the micro-cycle of trait change.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q20",
-      "type": "multiple_choice",
-      "question": "How do repeated micro-level state changes turn into an enduring, macro-level personality trait?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Through magical manifestation rituals",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Repeated state expressions alter social feedback, rewire neural habits, and crystallize into enduring traits over time",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "They never alter traits under any circumstances",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Through sudden physical genetic chromosome replacement",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Habitual state expressions gradually alter identity, social feedback, and neural connections, solidifying into traits.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q21",
-      "type": "multiple_choice",
-      "question": "Why do life story turning points hold immense psychological significance?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They show where an individual underwent open-heart surgery",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "They mark decisive biographical crossroads where an individual's self-understanding and life trajectory shifted",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "They represent the exact moment a person took an IQ test",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They indicate geographical moving dates",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Turning points represent narrative pivots where self-understanding, values, or life direction underwent fundamental transformation.",
+      "explanation": "SJTs combine realistic context with standardized scoring and high job relevance.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q22",
-      "type": "multiple_choice",
-      "question": "Can an individual who is naturally introverted intentionally train themselves to act extraverted when their core values require it?",
+      "id": "q_pp_ch7_16",
+      "type": "true_false",
+      "question": "Ethical personality feedback frames scores as flexible, probabilistic tendencies rather than permanent verdicts on a person's worth.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "No, biological introverts experience cardiac arrest if they socialize",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Yes, Brian Little's 'Free Trait Theory' shows people can act out of character to serve core personal projects",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Only if they undergo brain surgery",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Yes, but they permanently lose their introversion forever",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Brian Little's Free Trait Theory proves people can adopt 'free traits' to advance meaningful personal projects.",
+      "explanation": "True. Responsible feedback respects autonomy, privacy, and growth potential.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch7_17",
+      "type": "multiple_choice",
+      "question": "Why must clinicians check for 'cultural/linguistic bias' before using a personality test across diverse populations?",
+      "options": [
+        { "id": "a", "text": "Translated idioms or unfamiliar norms can make healthy cultural behaviors look falsely pathological", "isCorrect": true },
+        { "id": "b", "text": "Translation automatically doubles reliability", "isCorrect": false },
+        { "id": "c", "text": "Culture never affects item interpretation", "isCorrect": false },
+        { "id": "d", "text": "Only English speakers have traits", "isCorrect": false }
+      ],
+      "explanation": "Measurement equivalence and local norms are essential ethical requirements.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch7_18",
+      "type": "multiple_choice",
+      "question": "Why do unvalidated AI 'video-interview facial personality' tools worry industrial-organizational psychologists?",
+      "options": [
+        { "id": "a", "text": "They often lack transparent construct validity and can penalize neurodivergent expressions, accents, or dark-skinned faces", "isCorrect": true },
+        { "id": "b", "text": "They are too slow", "isCorrect": false },
+        { "id": "c", "text": "They use too many structured job-sample questions", "isCorrect": false },
+        { "id": "d", "text": "They measure Conscientiousness directly", "isCorrect": false }
+      ],
+      "explanation": "Automated black-box scoring can perpetuate unfair bias without genuine job-relevant validity.",
       "xpReward": 10,
       "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch7_19",
+      "type": "multiple_choice",
+      "question": "If an MMPI-3 respondent answers 'True' to 'I love all spiders' on item 12 and 'False' to the exact same statement on item 190, which validity scale catches this?",
+      "options": [
+        { "id": "a", "text": "Variable Response Inconsistency (VRIN)", "isCorrect": true },
+        { "id": "b", "text": "Lie (L) scale", "isCorrect": false },
+        { "id": "c", "text": "Extraversion", "isCorrect": false },
+        { "id": "d", "text": "TAT Achievement", "isCorrect": false }
+      ],
+      "explanation": "VRIN detects random or careless responding by checking pairs of semantically matched items.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch7_20",
+      "type": "multiple_choice",
+      "question": "Which assessment battery is most defensible for studying a person's everyday personality thoroughly?",
+      "options": [
+        { "id": "a", "text": "A validated Big Five / HEXACO inventory (S-data) paired with peer ratings (O-data) and behavioral/life records (T/L-data)", "isCorrect": true },
+        { "id": "b", "text": "A 5-question horoscope quiz alone", "isCorrect": false },
+        { "id": "c", "text": "An unstandardized inkblot guess alone", "isCorrect": false },
+        { "id": "d", "text": "A single 4-letter binary type label", "isCorrect": false }
+      ],
+      "explanation": "Multi-method triangulation using psychometrically sound tools delivers the highest accuracy and fairness.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

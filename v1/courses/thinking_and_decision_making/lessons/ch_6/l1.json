@@ -1,99 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_6",
-  "title": "Expected Utility Theory vs. Prospect Theory",
-  "description": "Contrast classical rational-agent economics (von Neumann & Morgenstern) with Kahneman and Tversky's Nobel Prize-winning Prospect Theory.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Decision Theory",
+  "title": "Hyperbolic Discounting & Present Bias",
+  "description": "See why immediate rewards hijack future plans and how brain reward/PFC systems compete.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Intertemporal Choice",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Death of Homo Economicus 📉",
-      "content": "# How Do Humans Make Choices?\n\nFor over two centuries, classical economics assumed that human decision makers were perfectly rational agents—often dubbed ***Homo economicus***. Under **Expected Utility Theory (EUT)** (formulated by mathematician John von Neumann and economist Oskar Morgenstern in 1944):\n* People evaluate choices by calculating expected utility:\n$$\\text{Expected Utility} = \\sum [p_i \\times U(x_i)]$$\n* Crucially, classical theory assumed individuals evaluate outcomes based on their **final state of total wealth**.\n\n### The Human Reality: Kahneman & Tversky's Revolution\nIn 1979, psychologists **Daniel Kahneman and Amos Tversky** published *'Prospect Theory: An Analysis of Decision under Risk'*, which later earned Kahneman the 2002 Nobel Prize in Economics. They proved that actual humans systematically violate Expected Utility Theory:\n\n* **Reference Dependence**: People do not evaluate decisions in terms of overall wealth. They evaluate outcomes as **gains or losses relative to a neutral reference point** (usually the current status quo).\n* **The Multi-Millionaire Thought Experiment**:\n  * Person A has $1 million today and had $5 million yesterday (lost $4 million).\n  * Person B has $1 million today and had $100,000 yesterday (gained $900,000).\n  * EUT claims both people have identical financial utility because both have $1 million in total wealth.\n  * In psychological reality, Person B is overjoyed, while Person A is in despair! The mind feels the **change**, not the absolute state."
+      "title": "Present Bias & Preference Reversal",
+      "content": "Standard economics assumed consistent **exponential discounting** over time. Yet real humans show **hyperbolic discounting (present bias)**: we gladly choose *two apples in 31 days* over *one apple in 30 days*—yet when Day 30 arrives, we flip and grab the *one immediate apple right now*! Immediate rewards activate ventral striatal reward circuits far more strongly than distant future payoffs."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: Reference Points 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "What is the foundational departure of Prospect Theory from classical Expected Utility Theory?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Prospect theory assumes humans have infinite computing capacity",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Outcomes are evaluated as gains and losses relative to a psychological reference point, rather than as final states of total wealth",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Prospect theory only applies to non-monetary choices like romance",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Expected utility theory accounts for emotional joy, while prospect theory ignores it",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Kahneman and Tversky proved that the human mind evaluates changes in wealth relative to an internal reference point (status quo), rather than evaluating absolute global net worth.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The S-Shaped Value Function 〰️",
-      "content": "## The Three Core Pillars of Prospect Theory\n\nProspect Theory replaces classical utility with a psychological **Value Function** that exhibits three universal mathematical properties:\n\n1. **Reference-Dependent Origin**: The center of the graph is the subjective reference point (zero change).\n2. **Diminishing Marginal Sensitivity**: The subjective difference between gaining $100 and $200 feels vast; the difference between gaining $1,100 and $1,200 feels negligible. This produces a **concave curve for gains** and a **convex curve for losses**.\n3. **Loss Aversion (Asymmetric Slope)**: The value function is significantly steeper in the negative quadrant than in the positive quadrant! The psychological sting of losing $100 is roughly **2 to 2.5 times more intense** than the pleasure of gaining $100.\n\n| Feature | Domain of Gains | Domain of Losses |\n| :--- | :--- | :--- |\n| **Curve Shape** | Concave (flattens out) | Convex (flattens out) |\n| **Risk Attitude** | **Risk-Averse** (prefers sure win) | **Risk-Seeking** (gambles to avoid sure loss) |\n| **Emotional Weight** | Pleasant satisfaction | Visceral pain (2x intensity) |\n| **Choice Example** | Prefers sure $500 over 50% chance at $1,000 | Prefers 50% chance to lose $1,000 over sure loss of $500 |"
+      "title": "Episodic Future Thinking",
+      "content": "Hal Hershfield showed people save significantly more for retirement after viewing age-progressed photos of their **future selves**—reducing the feeling that 'Future Me' is a stranger. Similarly, vividly imagining a specific future milestone (**episodic future thinking**) curbs present-bias impulsivity."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Check: Risk-Seeking in Losses 🎲",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "A business faces two options: Option A is a certain loss of $50,000. Option B is a 50% chance of losing $100,000 and a 50% chance of losing nothing. What does Prospect Theory predict most managers will choose?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Managers will universally choose the sure loss of $50,000 to minimize variance",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Managers will be risk-seeking, overwhelmingly choosing the 50/50 gamble (Option B) in a desperate attempt to break even",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Option A and Option B will be chosen with exact 50/50 indifference",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Managers will refuse to make any decision until interest rates drop",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "In the domain of losses, the convex value function makes human decision makers risk-seeking: people will take extreme gambles to avoid locking in a certain loss.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Strategic Insight: Shifting the Reference Point 🧭",
-      "content": "## Mastering Reference Point Dynamics\n\nBecause all gains and losses are evaluated against an arbitrary internal reference point:\n* If you frame an investment as *'We are already down $10,000'*, your brain enters the **loss quadrant**, triggering reckless risk-seeking behavior.\n* **The Reset Protocol**: Consciously reset your reference point to the current moment: *'If I woke up with my current remaining capital today, would I buy this asset at its current price?'*\n* If the answer is no, sell immediately. Resetting your reference point destroys loss-driven gambling!"
+      "title": "Tomorrow's Self-Control Illusion",
+      "content": "Notice how easy it is to promise 'I'll start exercising *tomorrow*!' Tomorrow feels abstract and cheap to Type 2, whereas today's comfort feels concrete to Type 1."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Test intertemporal choice and present bias.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "A person picks $110 in 31 days over $100 in 30 days—yet picks $100 today over $110 tomorrow. What explains this preference reversal?",
+        "options": [
+          { "id": "opt1", "text": "Hyperbolic discounting (present bias)—immediacy adds a huge subjective spike to 'today'", "isCorrect": true },
+          { "id": "opt2", "text": "Consistent exponential discounting", "isCorrect": false },
+          { "id": "opt3", "text": "The gambler's fallacy", "isCorrect": false },
+          { "id": "opt4", "text": "Belief bias", "isCorrect": false }
+        ],
+        "explanation": "Immediate availability spikes subjective valuation, reversing choices made with a 1-day gap far in the future.",
+        "xpReward": 10
+      }
     }
   ]
 }

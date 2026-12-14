@@ -1,105 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_7",
-  "title": "Social Cognition, Attribution & Attitudes",
-  "description": "Examine fundamental attribution error, cognitive dissonance theory, and dual-route persuasion.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Social Cognition",
+  "title": "Cognitive Development: Piaget & Vygotsky",
+  "description": "Examine schemas, Piaget's four stages, and Vygotsky's social scaffolding.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Lifespan Development",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Attribution Theory & The FAE \ud83d\udd0d",
-      "content": "# Explaining Human Behavior\n\nSocial psychology investigates how individuals think about, influence, and relate to one another.\n\n* **Attribution Theory** (Fritz Heider): We explain behavior by crediting either internal dispositions (personality traits) or external situations (environmental context).\n* **The Fundamental Attribution Error (FAE)**: The persistent human tendency to **overestimate dispositional traits** and **underestimate external situational pressures** when evaluating the actions of *others*.\n  * *Example*: When a driver cuts you off in traffic, you instinctively conclude 'What a reckless, selfish jerk!' (internal attribution) rather than considering they might be rushing a sick child to the hospital (situational attribution)."
+      "title": "Schemas, Assimilation & Accommodation",
+      "content": "Jean Piaget proposed that children actively construct knowledge through **schemas** (mental frameworks). When encountering something new, children use **assimilation** (fitting it into an existing schema, like calling a zebra a 'striped horse') or **accommodation** (revising their schema to form a new category for zebras)."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Attribution Check \ud83d\ude97",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "A hiring manager assumes a job candidate arrived late because the candidate is lazy and irresponsible, completely ignoring that a severe subway power outage shut down the transit system. What cognitive bias is operating?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Fundamental Attribution Error (FAE)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Bystander Effect",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Deindividuation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Social Facilitation",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The manager overemphasizes personal character flaws while disregarding major external situational realities.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Cognitive Dissonance Theory \u26a1",
-      "content": "## When Beliefs Clash with Actions\n\nProposed by **Leon Festinger** (1957), **Cognitive Dissonance** is the unpleasant state of psychological tension that arises when our attitudes and behaviors are contradictory.\n\n* Because psychological inconsistency is deeply uncomfortable, humans are motivated to reduce the tension.\n* In Festinger and Carlsmith's famous **$1 vs. $20 experiment**:\n  * Participants performed a painfully boring peg-turning task, then were paid either $1 or $20 to tell the next participant the task was delightful.\n  * Those paid **only $1** experienced high dissonance ('I lied for a measly dollar!') and genuinely convinced themselves the task was interesting!\n  * Those paid **$20** had external financial justification ('I lied because I was paid $20') and felt zero need to alter their internal belief."
+      "title": "Piaget's Four Cognitive Stages",
+      "content": "Piaget outlined four qualitative shifts in thinking:\n\n1. **Sensorimotor (0–2 yrs):** Learning through senses and action; develops **object permanence**.\n2. **Preoperational (2–7 yrs):** Symbolic play and language flourish, but thinking is intuitive, marked by **egocentrism** and difficulty with **conservation**.\n3. **Concrete Operational (7–11 yrs):** Masters conservation and logical operations about concrete objects.\n4. **Formal Operational (12+ yrs):** Capable of abstract, hypothetical, and systematic scientific reasoning."
     },
     {
-      "id": "s_l1_4",
-      "type": "text",
-      "title": "Persuasion & Compliance Techniques \ud83c\udfaf",
-      "content": "## Routes to Persuasion & Compliance\n\n### The Elaboration Likelihood Model\n* **Central Route**: Focuses on logical evidence, data, and deep factual arguments. Produces enduring attitude change.\n* **Peripheral Route**: Influenced by superficial cues, speaker attractiveness, celebrity endorsements, or catchy jingles. Fast but temporary.\n\n### Strategic Compliance Tactics\n* **Foot-in-the-Door**: Getting someone to agree to a minor request first makes them significantly more likely to comply with a subsequent large request.\n* **Door-in-the-Face**: Presenting an extreme request first (which gets rejected), making a subsequent moderate request seem like a reasonable compromise."
-    },
-    {
-      "id": "s_l1_5",
-      "type": "quiz",
-      "title": "Compliance Strategy Check \ud83d\udeaa",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "A charity volunteer first asks a resident to sign a free petition supporting clean water. Two days later, they return and ask for a $50 financial donation. What compliance tactic is being used?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Foot-in-the-Door Technique",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Door-in-the-Face Technique",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Central Route Elaboration",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Cognitive Dissonance Inversion",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Securing agreement to a small initial request increases compliance with a subsequent larger request.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_6",
+      "id": "s3",
       "type": "tip",
-      "title": "The Self-Serving Bias \ud83d\udee1\ufe0f",
-      "content": "## Protecting Our Ego\n\nNotice how people explain their own outcomes: When you earn an 'A' on an exam, you attribute it to your brilliant intelligence and hard work (internal attribution). When you fail an exam, you blame the unfairly tricky professor or noisy testing room (situational attribution). This asymmetry is the **Self-Serving Bias**!"
+      "title": "Vygotsky & the Zone of Proximal Development",
+      "content": "While Piaget emphasized independent discovery, Lev Vygotsky highlighted culture and social interaction. Learning thrives in the **Zone of Proximal Development (ZPD)**—tasks a learner cannot yet solve alone but can master with **scaffolding** from a skilled mentor or peer."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Test Piagetian concepts.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "A 4-year-old watches water poured from a short wide glass into a tall thin glass and insists the tall glass now holds more water. Which principle has the child not yet mastered?",
+        "options": [
+          { "id": "opt1", "text": "Conservation", "isCorrect": true },
+          { "id": "opt2", "text": "Object permanence", "isCorrect": false },
+          { "id": "opt3", "text": "Assimilation", "isCorrect": false },
+          { "id": "opt4", "text": "Formal operations", "isCorrect": false }
+        ],
+        "explanation": "Conservation is the understanding that quantity remains the same despite changes in shape or container.",
+        "xpReward": 10
+      }
     }
   ]
 }

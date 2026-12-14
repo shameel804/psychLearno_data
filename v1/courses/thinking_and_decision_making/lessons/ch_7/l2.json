@@ -1,99 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_7",
-  "title": "Conditional Reasoning & Peter Wason's Four-Card Selection Task",
-  "description": "Master Modus Ponens and Modus Tollens, the Affirming the Consequent fallacy, and Peter Wason's iconic four-card selection task.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Conditional Logic",
+  "title": "Overconfidence, Illusion of Explanatory Depth & Calibration",
+  "description": "Measure overprecision, Dunning-Kruger gaps, and how to test your mental models.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Confidence & Calibration",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Four Forms of 'If-Then' Logic 🔀",
-      "content": "# Conditional Reasoning\n\n**Conditional reasoning** involves evaluating propositions in the form: **'If P, then Q'** ($P \\rightarrow Q$):\n* **P** is called the **Antecedent** (the condition or premise).\n* **Q** is called the **Consequent** (the result or consequence).\n\nIn formal logic, there are exactly four ways to reason from this statement—two are **valid**, and two are **fallacious**:\n\n| Inference Form | Proposition Given | Derived Conclusion | Logical Validity |\n| :--- | :--- | :--- | :--- |\n| **Modus Ponens**<br>(Affirming Antecedent) | P is true | Therefore, **Q is true** | **VALID** (97% of people solve easily) |\n| **Modus Tollens**<br>(Denying Consequent) | Q is false (not Q) | Therefore, **P is false (not P)** | **VALID** (Only ~40% solve correctly) |\n| **Affirming the Consequent** | Q is true | Therefore, P is true | **INVALID FALLACY** (e.g., 'If it rains, street is wet; street is wet $\\rightarrow$ therefore it rained'—could be a street cleaner!) |\n| **Denying the Antecedent** | P is false (not P) | Therefore, Q is false | **INVALID FALLACY** (e.g., 'It did not rain $\\rightarrow$ therefore street cannot be wet') |"
+      "title": "Three Types of Overconfidence",
+      "content": "Don Moore and Paul Healy distinguished three distinct overconfidence traps:\n\n- **Overestimation:** Thinking you scored higher or will finish faster than you actually do.\n- **Overplacement:** Believing you are 'above average' (e.g., 80%+ of drivers rating themselves above-average drivers!).\n- **Overprecision:** Giving 90% confidence intervals that contain the true answer less than 50% of the time."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Quick Check: Conditional Fallacies 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "A manager declares: 'If a worker gets COVID-19, they will have a high fever. Employee Sarah has a high fever today; therefore, Sarah definitely has COVID-19.' What formal logical fallacy did the manager commit?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Modus Ponens",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Affirming the Consequent (invalid inference)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Denying the Antecedent",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Modus Tollens",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Affirming the Consequent is an invalid deduction. Having a fever (Q) does not prove the specific antecedent (P, COVID-19), because flu, infections, or heatstroke also cause fevers.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Peter Wason's Selection Task (1966) 🃏",
-      "content": "# The Most Famous Problem in Cognitive Psychology\n\nIn 1966, **Peter Wason** devised the **Four-Card Selection Task** to evaluate human conditional logic. Four cards are placed on a table, each with a letter on one side and a number on the other:\n\n$$\\mathbf{[A]} \\quad \\mathbf{[D]} \\quad \\mathbf{[4]} \\quad \\mathbf{[7]}$$\n\n**The Rule Given**: *'If a card has a Vowel on one side, then it has an Even Number on the other side.'*\n* **The Question**: *Which cards MUST you turn over to definitively test whether this rule is true or false?*\n\n### The Human Performance:\n* **Card [A]**: Chosen by nearly everyone (Modus Ponens: A vowel MUST have an even number on back. If it has odd, rule is dead!).\n* **Card [4]**: Chosen by over **60% of people** (A TOTAL MISTAKE: Turning over 4 is *Affirming the Consequent*. The rule never said consonant cards cannot have even numbers!).\n* **Card [7]**: Chosen by **fewer than 10% of people** (THE MANDATORY CARD: Modus Tollens! If 7 has a vowel on the other side, the rule is SHATTERED!).\n* **Correct Answer**: **[A] and [7]**! Fewer than 10% of university students get this right."
+      "title": "Illusion of Explanatory Depth & Dunning-Kruger",
+      "content": "Leonid Rozenblit and Frank Keil discovered the **Illusion of Explanatory Depth**: we confuse knowing *that* something works with knowing *how* it works—until forced to explain the mechanism step by step. Meanwhile, David Dunning and Justin Kruger showed low performers often lack the metacognitive skill to recognize their own errors."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Check: The Social Contract Rescue 🍺",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "In Griggs and Cox's (1982) study, the Wason selection task was converted to a bar scenario: 'If a person is drinking beer, they must be over 21.' Cards: [Beer], [Soda], [25 years old], [16 years old]. Why did over 75% of people immediately identify the correct cards ([Beer] and [16])?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "College students are more interested in alcohol than in letters",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Evolutionary cheater-detection: human cognition possesses specialized pragmatic reasoning schemas for social contracts and rule violations (Cosmides & Tooby)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The cards were larger in the alcohol condition",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Modus Tollens is only valid when dealing with legal statutes",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Evolutionary psychologists Leda Cosmides and John Tooby showed that our minds evolved dedicated 'cheater-detection modules' to monitor social contracts, making Modus Tollens intuitive in social contexts.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Logical Rule of Thumb: Seek the Falsifier 🛡️",
-      "content": "## Remembering Modus Tollens\n\nWhenever you test an operational rule or policy (*'If P, then Q'*):\n* Don't just check instances where **P happened** (Modus Ponens).\n* Look immediately for instances where **Q failed to happen (not-Q)** and inspect whether P occurred!\n* If an adverse event occurred (not-Q) when your protocol was present (P), your system has failed!"
+      "title": "How to Calibrate Confidence",
+      "content": "Keep a simple **prediction log** with explicit probabilities (60%, 80%, 95%) and score yourself—feedback quickly trains realistic calibration!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Distinguish types of overconfidence.",
+      "quizData": {
+        "id": "l2_q1",
+        "type": "multiple_choice",
+        "question": "A manager gives a 90% confidence range for next quarter's sales, yet real sales fall outside her range more than half the time. Which form of overconfidence is this?",
+        "options": [
+          { "id": "opt1", "text": "Overprecision", "isCorrect": true },
+          { "id": "opt2", "text": "Overplacement", "isCorrect": false },
+          { "id": "opt3", "text": "Sunk cost fallacy", "isCorrect": false },
+          { "id": "opt4", "text": "Choice overload", "isCorrect": false }
+        ],
+        "explanation": "Overprecision means excessive certainty that your numerical estimates or intervals are exact.",
+        "xpReward": 10
+      }
     }
   ]
 }

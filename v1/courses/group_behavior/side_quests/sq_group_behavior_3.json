@@ -1,168 +1,76 @@
 {
   "id": "sq_group_behavior_3",
-  "title": "Group Behavior Speed Gauntlet: From Triplett to Moscovici",
+  "title": "Bystander, Obedience & Leadership Blitz",
   "triggerChapterIndex": 6,
   "metadata": {
     "type": "speed"
   },
   "questions": [
     {
-      "id": "sq3_q1",
+      "id": "sq_gb_3_q1",
       "type": "multiple_choice",
-      "question": "Speed Check 1: In Robert Zajonc's Drive Theory, physiological arousal caused by social presence improves performance on complex, unmastered tasks.",
+      "question": "In Latané and Darley's smoke-filled room experiment, why did participants sitting with two calm strangers report smoke far less often than participants sitting alone?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": true
-        }
+        { "id": "a", "text": "Pluralistic ignorance—each person saw the others staying calm and interpreted the smoke as a non-emergency", "isCorrect": true },
+        { "id": "b", "text": "Strangers blocked their noses physically", "isCorrect": false },
+        { "id": "c", "text": "People sitting alone wanted to start a fire", "isCorrect": false },
+        { "id": "d", "text": "Groups have worse eyesight than individuals", "isCorrect": false }
       ],
-      "explanation": "False! Arousal strengthens dominant responses, which impairs (inhibits) performance on complex or unmastered tasks.",
+      "explanation": "Pluralistic ignorance occurs when everyone privately doubts what's happening yet outwardly acts calm, misleading one another into inaction.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_gb_3_q2",
+      "type": "multiple_choice",
+      "question": "What is the most effective way for a collapsed victim or upstander to overcome diffusion of responsibility in a crowd?",
+      "options": [
+        { "id": "a", "text": "Make eye contact and assign a specific individual ('You in the red coat, call 911 right now!')", "isCorrect": true },
+        { "id": "b", "text": "Whisper softly to the crowd in general", "isCorrect": false },
+        { "id": "c", "text": "Wait silently for someone else to notice", "isCorrect": false },
+        { "id": "d", "text": "Ask 30 people simultaneously 'Someone maybe help?'", "isCorrect": false }
+      ],
+      "explanation": "Singularizing responsibility removes ambiguity about whose job it is to act.",
       "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq3_q2",
+      "id": "sq_gb_3_q3",
       "type": "multiple_choice",
-      "question": "Speed Check 2: Max Ringelmann's 1913 rope-pulling study demonstrated that individual pulling effort increases as group size expands.",
+      "question": "In Milgram's obedience experiments, what happened when TWO peer confederates openly defied the experimenter and refused to continue?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": true
-        }
+        { "id": "a", "text": "Full obedience plummeted from ~65% down to ~10%", "isCorrect": true },
+        { "id": "b", "text": "Obedience rose to 95%", "isCorrect": false },
+        { "id": "c", "text": "Participants ignored the peers completely", "isCorrect": false },
+        { "id": "d", "text": "Every participant reached 450 volts", "isCorrect": false }
       ],
-      "explanation": "False! Ringelmann showed individual effort decreases progressively as group size grows (the Ringelmann Effect / Social Loafing).",
+      "explanation": "Seeing peers model disobedience shattered the authority's legitimacy and empowered 90% of participants to stop.",
       "xpReward": 15,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "sq3_q3",
-      "type": "multiple_choice",
-      "question": "Speed Check 3: The Sucker Effect occurs when productive group members reduce their own effort to avoid being taken advantage of by free-riding peers.",
+      "id": "sq_gb_3_q4",
+      "type": "true_false",
+      "question": "In Muzafer Sherif's Robbers Cave experiment, simply bringing hostile boy-camp groups together for friendly movies and meals immediately eliminated their hostility.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "True! Norbert Kerr showed that individuals withhold effort when they perceive others are exploiting their labor.",
+      "explanation": "False. Mere contact during meals turned into food fights; only working together toward shared superordinate goals (fixing the water supply, pulling a stuck truck) reduced prejudice.",
       "xpReward": 15,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "sq3_q4",
+      "id": "sq_gb_3_q5",
       "type": "multiple_choice",
-      "question": "Speed Check 4: In Solomon Asch's line judgment studies, approximately 75% of participants conformed to the unanimous incorrect majority at least once.",
+      "question": "What distinguishes transformational leadership from transactional leadership?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Transformational leaders inspire shared vision, values, and intrinsic growth, whereas transactional leaders rely mainly on contingent rewards and rules", "isCorrect": true },
+        { "id": "b", "text": "Transformational leaders avoid communicating any vision", "isCorrect": false },
+        { "id": "c", "text": "Transactional leaders never use rewards or deadlines", "isCorrect": false },
+        { "id": "d", "text": "They are identical terms", "isCorrect": false }
       ],
-      "explanation": "True! Three-quarters of all subjects conformed on one or more critical trials.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q5",
-      "type": "multiple_choice",
-      "question": "Speed Check 5: In Stanley Milgram's baseline Yale experiment, less than 5% of participants obeyed orders to administer the maximum 450-volt shock.",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": true
-        }
-      ],
-      "explanation": "False! 65% of participants obeyed all the way to 450 volts, defying pre-study psychiatrist predictions.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q6",
-      "type": "multiple_choice",
-      "question": "Speed Check 6: Pluralistic ignorance blocks Stage 2 (Interpretation) of Darley & Latané's decision model because individuals mistake other bystanders' calm expressions for evidence of safety.",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "True! Pluralistic ignorance paralyzes emergency interpretation as everyone monitors everyone else's passive exterior.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q7",
-      "type": "multiple_choice",
-      "question": "Speed Check 7: Serge Moscovici proved that minority groups can shift majority opinions, provided the minority displays unwavering behavioral consistency.",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "True! Moscovici's blue-green experiments demonstrated that consistent minorities trigger deep cognitive validation and private conversion.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q8",
-      "type": "multiple_choice",
-      "question": "Speed Check 8: Edwin Hollander's Idiosyncrasy Credits theory states that newcomers have the greatest social license to deviate from group norms on their first day.",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": true
-        }
-      ],
-      "explanation": "False! Idiosyncrasy credits must be earned over time through initial conformity and competence before deviations are tolerated.",
+      "explanation": "Effective leaders often combine clear transactional structure with inspiring transformational purpose.",
       "xpReward": 15,
       "difficulty": 1
     }

@@ -1,0 +1,52 @@
+{
+  "id": "l2",
+  "chapterId": "ch_8",
+  "title": "Blameless Post-Mortems After Project Mistakes",
+  "description": "Asking 'What broke in our process?' instead of hunting a scapegoat when launches go sideways.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Learning Culture",
+  "slides": [
+    {
+      "id": "s1",
+      "type": "text",
+      "title": "Fix the System, Not a Scapegoat",
+      "content": "When a launch breaks or a client deliverable ships with an error, blaming one person (*\"Whose fault was this?!\"*) guarantees that next time, everyone will hide risks and point fingers.\n\nHigh-trust teams run **Blameless Post-Mortems**:\n- Assume everyone acted with good intent and the information they had.\n- Ask: *\"What gap in our checklist, handoff, or tooling allowed this mistake to slip through?\"*\n- Agree on one concrete guardrail so the whole team gets stronger."
+    },
+    {
+      "id": "s2",
+      "type": "quiz",
+      "title": "Quick Check: Blameless Post-Mortems",
+      "content": "Identify the question that drives system learning after a mistake.",
+      "quizData": {
+        "id": "q_tf_tcol_ch8_l2_1",
+        "type": "multiple_choice",
+        "question": "During a post-mortem after a buggy release, which question best reflects a blameless learning culture?",
+        "options": [
+          {
+            "id": "opt1",
+            "text": "'Who pushed the bad file so we can publicly shame them?'",
+            "isCorrect": false
+          },
+          {
+            "id": "opt2",
+            "text": "'What gap in our review checklist let this slip through, and what guardrail can we add before next sprint?'",
+            "isCorrect": true
+          },
+          {
+            "id": "opt3",
+            "text": "'Let's never talk about mistakes at all!'",
+            "isCorrect": false
+          },
+          {
+            "id": "opt4",
+            "text": "'Which department should we blame?'",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Process-focused curiosity turns painful mistakes into durable team upgrades.",
+        "xpReward": 10
+      }
+    }
+  ]
+}

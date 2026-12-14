@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_6",
-  "title": "Retrieval Cues, Encoding Specificity & State-Dependent Memory",
-  "description": "Master Tulving's Encoding Specificity Principle, Godden & Baddeley's underwater diver study, and state-dependent retrieval.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Retrieval Dynamics",
+  "title": "Context, Mood & Encoding Specificity",
+  "description": "Optimize retrieval cues across physical settings, internal states, and test formats.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Retrieval Cues",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Key to the Lock: Retrieval Cues 🔑",
-      "content": "# Why Do We Forget? Available vs. Accessible Memories\n\nEndel Tulving made a crucial distinction that transformed memory science:\n* **Availability**: Whether a memory trace is physically stored in the brain's long-term repository.\n* **Accessibility**: Whether the stored memory trace can be retrieved into conscious awareness at a given moment.\n* Most of what we call \"forgetting\" is not true loss of data (unavailability); it is **retrieval failure** (inaccessibility) due to ineffective retrieval cues!\n\n### The Encoding Specificity Principle (Tulving & Thomson, 1973):\n* A retrieval cue will successfully trigger recall **if and only if** the information contained in the cue was encoded at the time the original memory was formed.\n* Memory is a composite of the target item PLUS its surrounding context, physical setting, emotional state, and internal physiological thoughts."
+      "title": "Availability vs. Accessibility",
+      "content": "Endel Tulving and Zena Pearlstone distinguished what is **available** (stored somewhere in memory) from what is **accessible** (retrievable right now). Giving category cues ('animals', 'fruits') often unlocks dozens of 'forgotten' words—proving most forgetting is **cue-dependent retrieval failure**."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Check: Availability vs Accessibility 🚪",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "A person experiences the 'Tip-of-the-Tongue' phenomenon: they cannot recall an actor's name, but immediately identify it when shown their photograph. What does this demonstrate?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The memory was available in storage all along, but temporarily inaccessible until the proper retrieval cue was provided",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The memory was permanently erased and re-created on the spot",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The actor does not actually exist",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Sensory iconic decay",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Tip-of-the-tongue proves the distinction between availability and accessibility: the item exists in LTM, but requires an effective retrieval cue to access.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Context-Dependent Memory: The Deep-Sea Divers 🤿",
-      "content": "## Godden & Baddeley's (1975) Landmark Scuba Experiment\n\nTo test context-dependent memory, British researchers **Duncan Godden and Alan Baddeley** recruited scuba divers to memorize a list of 36 unrelated words in two distinct physical environments:\n* **On Dry Land** (edge of a Scottish lake).\n* **Underwater** (20 feet below the surface in full diving gear).\n\nSubsequently, divers were tested for free recall in either the matching or mismatching environment:\n\n| Learning Context | Testing Context | Mean Words Recalled |\n| :--- | :--- | :--- |\n| **Dry Land** | **Dry Land** | **13.5 words** (Matching -> Optimal) |\n| **Dry Land** | **Underwater** | 8.6 words (Mismatching -> 40% Drop) |\n| **Underwater** | **Underwater** | **11.4 words** (Matching -> Optimal) |\n| **Underwater** | **Dry Land** | 8.4 words (Mismatching -> 40% Drop) |\n\n### The Takeaway:\n* Memory recall dropped by **over 40%** when the physical environment during testing did not match the encoding environment!\n* The environmental context (ambient sounds, water pressure, visual surroundings) was unconsciously bound into the memory trace!"
+      "title": "Context, State & Mood Effects",
+      "content": "- **Context-Dependent Memory:** Physical surroundings act as cues (Godden & Baddeley's divers).\n- **State-Dependent Memory:** Internal physiological states (caffeine, alertness) aid recall when matched at test.\n- **Mood-Congruent vs. Mood-Dependent:** Mood-congruent memory recalls events matching current emotion; mood-dependent memory recalls *any* material learned in the same mood."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: Context-Dependent Memory 🌊",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "In Godden & Baddeley's scuba diving experiment, what happened when divers learned words underwater and were subsequently tested on dry land?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Their recall dropped by roughly 40% compared to divers who were both trained and tested underwater",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Their recall improved by 200%",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "They suffered irreversible retrograde amnesia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Their performance was completely identical in both settings",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Context mismatch deprived the divers of environmental cues bound to the words during underwater encoding, degrading retrieval.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "State-Dependent & Mood-Congruent Memory 🎭",
-      "content": "## Your Internal Context Matters Just as Much!\n\n* **State-Dependent Memory**: Recall is superior when an individual's internal physiological state (e.g., heart rate, caffeine level, nicotine state) matches between encoding and retrieval.\n* **Mood-Congruent Memory (Bower, 1981)**: When you are in a sad mood, your brain preferentially retrieves sad, depressing autobiographical memories; when happy, joyful memories surface effortlessly!"
+      "title": "Vary Study Contexts to Generalize",
+      "content": "Smith, Glenberg, and Bjork showed that studying in **two different rooms** produces better recall in a *new* exam room than studying twice in one room—because varying contexts detaches memory from a single narrow room cue."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Distinguish availability, accessibility, and context variation.",
+      "quizData": {
+        "id": "l3_q1",
+        "type": "multiple_choice",
+        "question": "Why did studying vocabulary in two different classrooms improve final recall in a brand-new exam room compared to studying twice in the same room?",
+        "options": [
+          { "id": "opt1", "text": "Varying contexts attaches multiple distinct cues and reduces dependence on a single room's cues", "isCorrect": true },
+          { "id": "opt2", "text": "Walking between rooms erases interference", "isCorrect": false },
+          { "id": "opt3", "text": "Studying in one room causes anterograde amnesia", "isCorrect": false },
+          { "id": "opt4", "text": "New exam rooms boost iconic memory", "isCorrect": false }
+        ],
+        "explanation": "Varied encoding contexts encourage reliance on semantic cues that transfer cleanly anywhere.",
+        "xpReward": 10
+      }
     }
   ]
 }

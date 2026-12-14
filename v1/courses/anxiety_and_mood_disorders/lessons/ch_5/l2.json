@@ -1,91 +1,46 @@
 {
   "id": "l2",
   "chapterId": "ch_5",
-  "title": "Persistent Depressive Disorder & Double Depression",
-  "description": "Deconstruct chronic low-grade dysthymia, evaluate 2-year duration requirements, and analyze the clinical risks of double depression.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Chronic Depressive States",
+  "title": "Bipolar I, Bipolar II & Cyclothymic Disorder",
+  "description": "Map longitudinal diagnostic combinations, mixed features, rapid cycling, and bipolar II depression burden.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Bipolar Spectrum",
   "slides": [
     {
-      "id": "s_ch5_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Persistent Depressive Disorder (Dysthymia) ⏳",
-      "content": "# Chronic Low-Grade Depressive States\n\nIn the DSM-5, chronic dysthymia and chronic major depressive disorder were unified under the single diagnostic entity: **Persistent Depressive Disorder (PDD)**.\n\n### Diagnostic Criteria:\n* **A. Depressed Mood**: Depressed mood for most of the day, for more days than not, for **at least 2 years** (at least 1 year in children and adolescents).\n* **B. Accompanying Symptoms**: Presence, while depressed, of **at least 2 of the following 6**:\n  1. Poor appetite or overeating\n  2. Insomnia or hypersomnia\n  3. Low energy or fatigue\n  4. Low self-esteem\n  5. Poor concentration or difficulty making decisions\n  6. Feelings of hopelessness\n* **C. No Extended Remission**: During the 2-year period, the individual has never been without symptoms for **more than 2 months at a time**."
+      "title": "Diagnosing Across the Bipolar Spectrum",
+      "content": "• Bipolar I Disorder: Defined by at least ONE lifetime Manic Episode. While most individuals also experience Major Depressive Episodes and hypomanic episodes, neither depression nor hypomania is required to diagnose Bipolar I.\n• Bipolar II Disorder: Defined by at least ONE lifetime Major Depressive Episode (≥ 2 weeks) AND at least ONE lifetime Hypomanic Episode (≥ 4 days), with NO lifetime Manic Episode.\n• Cyclothymic Disorder: At least 2 YEARS (≥ 1 year in children/adolescents) of numerous periods with hypomanic symptoms (not meeting full hypomanic episode criteria) and numerous periods with depressive symptoms (not meeting full MDE criteria), present at least half the time and never absent for > 2 months."
     },
     {
-      "id": "s_ch5_l2_2",
+      "id": "s2",
+      "type": "warning",
+      "title": "Bipolar II Is NOT 'Mild Bipolar'",
+      "content": "Clinicians once mistakenly viewed Bipolar II as a mild variant of Bipolar I. Longitudinal data show that individuals with Bipolar II spend far more time depressed than hypomanic, suffer severe occupational impairment, and carry suicide attempt and completion rates comparable to or exceeding Bipolar I — often worsened when misdiagnosed as unipolar MDD and treated with antidepressant monotherapy."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Rapid Cycling & Mixed Features Specifiers",
+      "content": "• With Rapid Cycling: At least 4 distinct mood episodes (mania, hypomania, or major depression) within a 12-month period, separated by ≥ 2 months of full/partial remission or a switch to opposite polarity. Occurs in ~10–20% of bipolar patients and is associated with female sex, hypothyroidism, and antidepressant exposure.\n• With Mixed Features: Full criteria for mania, hypomania, or MDE alongside ≥ 3 symptoms of the opposite pole (e.g., depressed mood and suicidal thoughts during mania, or racing thoughts and pressured speech during depression)."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: PDD Diagnostic Duration ⏱️",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of Bipolar I, II, and Cyclothymic Disorder.",
       "quizData": {
         "id": "q_ch5_l2_1",
         "type": "multiple_choice",
-        "question": "What is the maximum duration of symptom-free remission permitted during the 2-year qualifying period for Persistent Depressive Disorder?",
+        "question": "Which diagnostic criterion separates Bipolar I Disorder from Bipolar II Disorder?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "No more than 2 consecutive months without depressive symptoms",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Up to 6 months of complete normal functioning",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Zero days; symptoms must be present every single second",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Up to 1 year if taking multivitamins",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Presence of at least one lifetime Manic Episode in Bipolar I (never in Bipolar II)", "isCorrect": true },
+          { "id": "b", "text": "Bipolar I requires Major Depressive Episodes, whereas Bipolar II does not", "isCorrect": false },
+          { "id": "c", "text": "Bipolar II has higher suicide risk because it includes psychosis", "isCorrect": false },
+          { "id": "d", "text": "Bipolar I lasts under 2 weeks total", "isCorrect": false }
         ],
-        "explanation": "Criterion C stipulates that during the 2-year period (1 year in youth), the individual must never experience a symptom-free gap exceeding 2 consecutive months.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch5_l2_3",
-      "type": "text",
-      "title": "Double Depression: When Chronic Dysthymia Plummets 📉",
-      "content": "## The Phenomenon of Double Depression\n\n**Double Depression** occurs when an individual suffering from baseline Persistent Depressive Disorder (chronic low-grade dysthymia) develops a superimposed **Major Depressive Episode**:\n\n```text\nMood Baseline (+10 to -10)\n    0 ─── Normal Euthymia ──────────────────────────────────────\n      \n   -3 ─── Chronic PDD Baseline (Years of low-grade dysthymia) ──\n               │\n               │  <── Precipitating Stressor\n               ▼\n   -8 ─── Superimposed Major Depressive Episode (Acute plunge) ─\n```\n\n### Clinical Prognosis & Challenges:\n* When the acute major depressive episode is treated and remits, the patient does not return to healthy euthymia—they return to their **chronically depressed baseline (-3)**.\n* Many patients believe this low-grade gloom is their inherent personality (*'I've just always been a broken, gloomy person'*), leading to delayed treatment-seeking."
-    },
-    {
-      "id": "s_ch5_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Double Depression Dynamics 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch5_l2_2",
-        "type": "multiple_choice",
-        "question": "What happens when a patient successfully recovers from an acute Major Depressive Episode that was superimposed on pre-existing Persistent Depressive Disorder?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They return to their baseline chronic dysthymic mood state rather than full euthymic psychological wellness",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "They immediately transition into full-blown bipolar mania",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Their personality traits permanently revert to early childhood patterns",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They develop irreversible amnesia for the preceding two years",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "In double depression, resolving the acute major episode merely restores the patient to their underlying chronic dysthymia, requiring ongoing long-term treatment to achieve true euthymia.",
+        "explanation": "A single lifetime manic episode defines Bipolar I; Bipolar II requires ≥ 1 MDE and ≥ 1 hypomanic episode with zero lifetime manic episodes.",
         "xpReward": 10
       }
     }

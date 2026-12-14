@@ -1,610 +1,284 @@
 {
   "id": "quiz_ch_2",
   "chapterId": "ch_2",
-  "title": "Chapter 2 Mastery Quiz: Biological & Neural Foundations of Language",
-  "description": "Assess your mastery of Broca's and Wernicke's areas, the Wernicke-Geschwind model, the Hickok-Poeppel Dual-Stream Model, split-brain findings, FOXP2, and neuroplasticity.",
+  "title": "Chapter 2 Mastery Quiz",
+  "description": "Assess your understanding of infant speech tuning, word-learning constraints, grammar acquisition, and sensitive periods.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch2_q1",
       "type": "multiple_choice",
-      "question": "Which specific brain area did Paul Broca identify in 1861 as essential for articulate speech production?",
+      "question": "What did DeCasper and Spence's 'Cat in the Hat' prenatal study show?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Posterior inferior frontal gyrus of the left hemisphere (Brodmann Areas 44 and 45)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Superior temporal gyrus of the right hemisphere",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Primary somatosensory cortex in the postcentral gyrus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Medial occipital lobe surrounding the calcarine fissure",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Newborns sucked differently on a pacifier to hear a story their mother read aloud during the last weeks of pregnancy, showing prenatal prosody learning", "isCorrect": true },
+        { "id": "opt2", "text": "Fetuses cannot hear any sounds in the womb", "isCorrect": false },
+        { "id": "opt3", "text": "Newborns already understand English syntax", "isCorrect": false },
+        { "id": "opt4", "text": "Babies forget their mother's voice at birth", "isCorrect": false }
       ],
-      "explanation": "Broca's area resides in the left posterior inferior frontal gyrus (pars opercularis and pars triangularis, BA 44/45).",
+      "explanation": "Low-frequency speech rhythm passes through amniotic fluid, familiarizing fetuses with native prosody.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch2_q2",
       "type": "multiple_choice",
-      "question": "What is the primary characteristic of Wernicke's aphasia resulting from damage to the posterior superior temporal gyrus?",
+      "question": "What happens during 'perceptual narrowing' between 6 and 12 months of age?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Fluent, grammatically structured speech that is semantically meaningless, accompanied by severe auditory comprehension deficits",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Halting, telegraphic speech with preserved word comprehension",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete paralysis of the vocal cords with intact writing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Loss of the ability to recognize musical melodies only",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Infants lose sensitivity to non-native phoneme contrasts while sharpening sensitivity to native phoneme boundaries", "isCorrect": true },
+        { "id": "opt2", "text": "Infants become deaf to high pitches", "isCorrect": false },
+        { "id": "opt3", "text": "Infants stop babbling completely", "isCorrect": false },
+        { "id": "opt4", "text": "Infants learn 5,000 written words", "isCorrect": false }
       ],
-      "explanation": "Wernicke's aphasia (fluent or sensory aphasia) features effortless speech output with neologisms and paraphasias, coupled with profound failure to understand spoken speech.",
+      "explanation": "Neural commitment tunes perception to the native phonological system.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch2_q3",
       "type": "multiple_choice",
-      "question": "In the classical Wernicke-Geschwind model, which white-matter fiber bundle connects Wernicke's area to Broca's area?",
+      "question": "In Jenny Saffran's statistical learning study, how did 8-month-olds tell 'words' apart from 'part-words' in a continuous monotone syllable stream?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Arcuate fasciculus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Corpus callosum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Optic radiation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Anterior commissure",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Syllables within a word had high transitional probabilities (~1.0), whereas syllables straddling word boundaries had low probabilities (~0.33)", "isCorrect": true },
+        { "id": "opt2", "text": "The speaker paused 2 seconds after every word", "isCorrect": false },
+        { "id": "opt3", "text": "Words were spoken louder than part-words", "isCorrect": false },
+        { "id": "opt4", "text": "Infants used mutual exclusivity", "isCorrect": false }
       ],
-      "explanation": "The arcuate fasciculus is the superior longitudinal white-matter pathway transmitting auditory linguistic codes from temporal regions forward to frontal motor areas.",
+      "explanation": "Infants implicitly compute syllable transition statistics to segment words.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch2_q4",
       "type": "multiple_choice",
-      "question": "What clinical syndrome is classically predicted by a selective lesion to the arcuate fasciculus?",
+      "question": "How does Patricia Kuhl's 'social gating hypothesis' explain why 9-month-olds learned Mandarin phoneme distinctions from a live tutor but NOT from video?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Conduction aphasia: preserved comprehension and fluent speech, but marked inability to repeat spoken phrases verbatim",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Global aphasia with total destruction of all language abilities",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pure word deafness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Visual agnosia",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Social interaction, eye gaze, and contingent responsiveness engage attention and neural plasticity mechanisms that passive screens fail to trigger", "isCorrect": true },
+        { "id": "opt2", "text": "TV speakers cannot produce Mandarin consonants", "isCorrect": false },
+        { "id": "opt3", "text": "Babies cannot see television screens at 9 months", "isCorrect": false },
+        { "id": "opt4", "text": "Video causes perceptual narrowing immediately", "isCorrect": false }
       ],
-      "explanation": "Conduction aphasia reflects disconnection between intact auditory comprehension (Wernicke's) and intact motor production (Broca's), manifesting as severe repetition failure.",
+      "explanation": "Live social contingency gates early phonological learning.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch2_q5",
-      "type": "multiple_choice",
-      "question": "What functional role was assigned to the angular gyrus (Brodmann Area 39) in Geschwind's expanded connectionist model?",
+      "type": "true_false",
+      "question": "Deaf infants exposed to sign language from birth produce rhythmic 'manual babbling' with their hands on a timeline parallel to hearing infants' vocal babbling.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Translating written visual words into auditory/phonological representations for processing in Wernicke's area",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Controlling reflexive eye blinks during reading",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Direct motor execution of the tongue and lips",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Filtering background auditory noise in noisy rooms",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The angular gyrus sits at the junction of temporal, parietal, and occipital lobes, cross-modally integrating visual orthography with phonological codes.",
+      "explanation": "Laura-Ann Petitto showed babbling reflects amodal linguistic-rhythmic development.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch2_q6",
       "type": "multiple_choice",
-      "question": "In Hickok and Poeppel's Dual-Stream Model, what are the primary computational functions of the ventral and dorsal streams?",
+      "question": "What does 'fast mapping' (Carey & Bartlett) refer to in early vocabulary growth?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Ventral stream maps sounds to meaning (comprehension); Dorsal stream maps sounds to articulatory motor networks (production/repetition)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Ventral stream produces speech; Dorsal stream comprehends syntax",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Ventral stream processes sign language; Dorsal stream processes spoken language",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Both streams perform identical computations on opposite sides of the brain",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "A child's ability to form an initial hypothesis about a new word's meaning after just one or two brief exposures", "isCorrect": true },
+        { "id": "opt2", "text": "Memorizing an entire dictionary in one day", "isCorrect": false },
+        { "id": "opt3", "text": "Mapping eye movements in adults", "isCorrect": false },
+        { "id": "opt4", "text": "Speaking at 200 words per minute", "isCorrect": false }
       ],
-      "explanation": "The ventral ('what') pathway processes semantics and lexical recognition bilaterally, while the dorsal ('how') pathway translates acoustic speech into frontal motor articulatory codes.",
+      "explanation": "Fast mapping lets toddlers rapidly link new words to referents, then refine details over time.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch2_q7",
       "type": "multiple_choice",
-      "question": "Which anatomical characteristic distinguishes the ventral stream from the dorsal stream in the Dual-Stream Model?",
+      "question": "What does 'syntactic bootstrapping' (Lila Gleitman) mean?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The ventral stream is organized bilaterally across both temporal lobes, while the dorsal stream is strongly left-lateralized",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The ventral stream resides purely in the cerebellum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The dorsal stream exists only in the right hemisphere",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The ventral stream operates only in children under age 7",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Children use a new word's grammatical position in a sentence (e.g., 'The duck is GORPing the bunny' vs. 'They are GORPing') to infer its meaning", "isCorrect": true },
+        { "id": "opt2", "text": "Ignoring grammar completely until age 6", "isCorrect": false },
+        { "id": "opt3", "text": "Learning words only by pointing silently", "isCorrect": false },
+        { "id": "opt4", "text": "Overextending 'dog' to all animals", "isCorrect": false }
       ],
-      "explanation": "Speech comprehension is robustly distributed across both cerebral hemispheres (bilateral ventral stream), while sensorimotor articulation is left-lateralized (dorsal stream).",
+      "explanation": "Transitive vs. intransitive sentence frames help toddlers distinguish causal actions from non-causal ones.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch2_q8",
       "type": "multiple_choice",
-      "question": "What is the critical function of Area Spt (Sylvian parietal temporal) in speech processing?",
+      "question": "A child calls ONLY her own pet poodle 'dog' and insists the neighbor's golden retriever is NOT a dog. This is:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It acts as a sensorimotor translation interface linking auditory representations with motor articulatory commands",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It stores long-term semantic knowledge of animal names",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It controls the visual saccades needed for reading text",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It secretes dopamine during speech production",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Underextension", "isCorrect": true },
+        { "id": "opt2", "text": "Overextension", "isCorrect": false },
+        { "id": "opt3", "text": "Overregularization", "isCorrect": false },
+        { "id": "opt4", "text": "Creolization", "isCorrect": false }
       ],
-      "explanation": "Area Spt exhibits both auditory sensory and motor rehearsal firing, transforming acoustic speech patterns into motor plans.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q9",
-      "type": "multiple_choice",
-      "question": "How does an 'efference copy' operate during human speech production?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The motor cortex sends a predictive forward signal to the auditory cortex to anticipate self-generated vocal sounds and monitor for errors",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It transcribes heard words into permanent long-term memory traces",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It transmits copies of thoughts across the corpus callosum to induce sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It prevents speech from being processed by the ears",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "An efference copy allows internal forward models to predict expected sensory feedback, dampening auditory response to one's own voice and quickly correcting slips.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q10",
-      "type": "multiple_choice",
-      "question": "What percentage of right-handed individuals exhibit left-hemisphere dominance for core language functions?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Approximately 95% to 96%",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Exactly 50%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Less than 25%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "100% of all humans regardless of handedness",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Left-hemisphere language dominance is present in roughly 95% of right-handers and approximately 70% of left-handers.",
+      "explanation": "Underextension applies a category word too narrowly; overextension applies it too broadly.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q11",
+      "id": "ch2_q9",
       "type": "multiple_choice",
-      "question": "During a Wada test, sodium amytal injected into the left carotid artery of a left-dominant patient causes:",
+      "question": "Why does 'child-directed speech' (parentese) actually HELP rather than hinder infant language acquisition?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Temporary right-sided motor paralysis and transient inability to speak or comprehend language",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hyper-fluent poetic speech without any motor weakness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Permanent blindness in both eyes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Loss of long-term memory with fully preserved spontaneous speech",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Hyper-articulated vowels, slower pace, and warm pitch contours highlight word boundaries and hold infant attention", "isCorrect": true },
+        { "id": "opt2", "text": "It teaches broken syntax permanently", "isCorrect": false },
+        { "id": "opt3", "text": "It replaces statistical learning", "isCorrect": false },
+        { "id": "opt4", "text": "It delays vocabulary by 2 years", "isCorrect": false }
       ],
-      "explanation": "The Wada test transiently puts the left hemisphere to sleep, causing contralateral (right) hemiplegia and acute aphasia in left-dominant patients.",
+      "explanation": "Studies show clearer parentese vowel triangles predict larger later toddler vocabularies.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch2_q10",
+      "type": "multiple_choice",
+      "question": "In B. F. Skinner's behaviorist view vs. Noam Chomsky's critique, how do parents actually respond to toddlers' grammatical mistakes like 'He taked my cookie'?",
+      "options": [
+        { "id": "opt1", "text": "Parents usually respond to factual truth ('Yes, he took your cookie') rather than explicitly punishing grammar—showing children don't rely solely on explicit correction", "isCorrect": true },
+        { "id": "opt2", "text": "Parents punish every single grammatical error with timeouts", "isCorrect": false },
+        { "id": "opt3", "text": "Children never make grammatical errors", "isCorrect": false },
+        { "id": "opt4", "text": "Parents give candy only for passive sentences", "isCorrect": false }
+      ],
+      "explanation": "Roger Brown and Camille Hanlon showed parents correct *truth* far more than *syntax*, though supportive recasts do help.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch2_q11",
+      "type": "multiple_choice",
+      "question": "What does Jean Berko Gleason's 'Wug Test' prove?",
+      "options": [
+        { "id": "opt1", "text": "Young children internalize productive morphological rules (like plural '-s' and past '-ed') and apply them to brand-new nonsense words", "isCorrect": true },
+        { "id": "opt2", "text": "Children can only pluralize words they have memorized", "isCorrect": false },
+        { "id": "opt3", "text": "Children cannot recognize cartoon birds", "isCorrect": false },
+        { "id": "opt4", "text": "Syntax develops only after age 12", "isCorrect": false }
+      ],
+      "explanation": "Producing 'wugs' from 'wug' demonstrates rule-governed morphological productivity.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch2_q12",
       "type": "multiple_choice",
-      "question": "In split-brain research, what visual arrangement allows researchers to send an image exclusively to the patient's right hemisphere?",
+      "question": "What happens when children grow up speaking a simplified contact 'pidgin' language (lacking full grammar) as their native tongue?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Flashing the image briefly in the Left Visual Field while the patient fixates centrally",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Flashing the image in the Right Visual Field",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Covering the patient's right ear",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Presenting the stimulus for at least 5 seconds to ensure deep encoding",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "They spontaneously elaborate it within a single generation into a grammatically rich 'creole' language", "isCorrect": true },
+        { "id": "opt2", "text": "They stop speaking altogether", "isCorrect": false },
+        { "id": "opt3", "text": "The language loses even more vocabulary", "isCorrect": false },
+        { "id": "opt4", "text": "Only adults can create creoles", "isCorrect": false }
       ],
-      "explanation": "Because visual field projections are crossed, stimuli presented to the Left Visual Field project exclusively to the right cerebral hemisphere.",
+      "explanation": "Creolization (Derek Bickerton) and Nicaraguan Sign Language highlight children's drive to systematize grammar.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch2_q13",
       "type": "multiple_choice",
-      "question": "When a split-brain patient is shown a picture of a hammer in their Left Visual Field, why do they verbally deny seeing anything?",
+      "question": "What did Betty Hart and Todd Risley—and later conversational-turn studies—find about early home language environments?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The image reached the right hemisphere, which cannot communicate with the verbal left hemisphere across the severed corpus callosum",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The patient suffered retinal damage during the callosotomy procedure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The hammer is an emotionally traumatic stimulus that triggers repression",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The right hemisphere cannot perceive shapes or tools",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Back-and-forth conversational turns between adults and children strongly predict later vocabulary, Broca's area activation, and reading readiness", "isCorrect": true },
+        { "id": "opt2", "text": "Passive background TV talk boosts vocabulary just as well as live conversation", "isCorrect": false },
+        { "id": "opt3", "text": "Early conversation has zero link to brain development", "isCorrect": false },
+        { "id": "opt4", "text": "Only silent reading before age 1 matters", "isCorrect": false }
       ],
-      "explanation": "The left hemisphere generates speech output; having received no input from the disconnected right hemisphere, the verbal left hemisphere honestly reports seeing nothing.",
+      "explanation": "Rachel Romeo's neuroimaging showed conversational turn-taking—even more than raw word count—predicted left-frontal language activation.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch2_q14",
-      "type": "multiple_choice",
-      "question": "What is the specialized communicative contribution of the right cerebral hemisphere?",
+      "type": "true_false",
+      "question": "In Johnson and Newport's study of Korean and Chinese immigrants to the U.S., English grammar test scores depended primarily on age of arrival (younger = higher mastery) rather than total years lived in the U.S.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Emotional prosody, intonation contours, narrative discourse coherence, and pragmatic interpretation of metaphors",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Morphological inflections and grammatical suffix parsing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Phonemic categorical discrimination based on voice onset time",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Motor speech articulation via the corticobulbar tract",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The right hemisphere is vital for the emotional and social dimensions of language: prosody, sarcasm, humor, metaphors, and global discourse context.",
+      "explanation": "Maturational age constraints strongly shape ultimate native-like syntactic and phonological attainment.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch2_q15",
       "type": "multiple_choice",
-      "question": "What symptom typically characterizes patients suffering from aprosodia following right-hemisphere damage?",
+      "question": "How do deaf adults who were exposed to ASL from birth compare to deaf adults who first learned ASL after age 12?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Monotonic, flat vocal delivery lacking emotional inflection and difficulty interpreting emotional tone in others",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Inability to pronounce multi-syllabic nouns",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Excessive, involuntary rhyming of words",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Complete deafness to high-frequency tones",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Native early signers achieve far stronger grammatical accuracy and faster online syntactic processing than late learners—even after 30 years of signing", "isCorrect": true },
+        { "id": "opt2", "text": "Late learners always outperform native signers", "isCorrect": false },
+        { "id": "opt3", "text": "Age of first language exposure makes zero difference in sign language", "isCorrect": false },
+        { "id": "opt4", "text": "Late signers can only finger-spell", "isCorrect": false }
       ],
-      "explanation": "Aprosodia is the loss of emotional vocal melody and intonation, leaving speech flat and robotic and impairing emotional comprehension.",
+      "explanation": "Rachel Mayberry and Elissa Newport showed critical-period effects apply equally to signed languages.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch2_q16",
       "type": "multiple_choice",
-      "question": "What genetic finding was made regarding the KE family who exhibited severe developmental speech apraxia?",
+      "question": "Why do 'recasts' (repeating a child's ungrammatical sentence in corrected form while keeping the conversation flowing) help grammar growth?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A point mutation in the FOXP2 gene on chromosome 7 disrupting fronto-striatal speech motor sequencing circuits",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "An extra copy of chromosome 21 causing Down syndrome",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete deletion of the BDNF gene in the occipital cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A mitochondrial DNA mutation preventing ATP synthesis in the ear",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "They supply immediate positive and contrasting grammatical models tied directly to the child's current meaning", "isCorrect": true },
+        { "id": "opt2", "text": "They punish the child emotionally", "isCorrect": false },
+        { "id": "opt3", "text": "They force rote memorization", "isCorrect": false },
+        { "id": "opt4", "text": "They block joint attention", "isCorrect": false }
       ],
-      "explanation": "The KE family carried a heterozygous point mutation in the FOXP2 gene, which regulates the development of fronto-striatal neural loops governing rapid orofacial motor control.",
+      "explanation": "Conversational recasts provide natural, non-disruptive grammatical feedback.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch2_q17",
       "type": "multiple_choice",
-      "question": "Why is FOXP2 more accurately described as a transcription factor regulating neural development rather than a 'grammar gene'?",
+      "question": "What is 'joint attention' in infant word learning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It regulates the expression of hundreds of downstream genes that build basal ganglia and corticostriatal motor circuits across many vertebrates",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It directly synthesizes grammatical suffixes in the endoplasmic reticulum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It is active only in the vocal cords and not in the central nervous system",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It was invented in a genetic engineering laboratory in 2005",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "When infant and caregiver share focus on the same object or event, letting the infant link the caregiver's spoken label to the right referent", "isCorrect": true },
+        { "id": "opt2", "text": "Watching two different TVs at once", "isCorrect": false },
+        { "id": "opt3", "text": "Speaking two languages simultaneously", "isCorrect": false },
+        { "id": "opt4", "text": "Tracking syllable transition probabilities in noise", "isCorrect": false }
       ],
-      "explanation": "FOXP2 encodes a DNA-binding transcription factor regulating brain pathways involved in procedural learning, motor coordination, and vocal imitation.",
+      "explanation": "Dare Baldwin showed 18-month-olds check a speaker's eye gaze—not just what they themselves are holding—to attach new labels.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 1
     },
     {
       "id": "ch2_q18",
       "type": "multiple_choice",
-      "question": "What neurodevelopmental outcome is observed when a child undergoes complete left hemispherectomy at age 3?",
+      "question": "What is 'whole-object bias' (Ellen Markman)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Remarkable functional plasticity allows the intact right hemisphere to develop near-normal spoken language abilities",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Permanent mutism without any recovery of speech or comprehension",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Immediate regrowth of the left hemisphere within 12 months",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total loss of memory for all events prior to age 18",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Assuming a novel label refers to an entire object rather than its parts, texture, or color", "isCorrect": true },
+        { "id": "opt2", "text": "Assuming every word is a verb", "isCorrect": false },
+        { "id": "opt3", "text": "Remembering only whole sentences", "isCorrect": false },
+        { "id": "opt4", "text": "Ignoring unfamiliar objects", "isCorrect": false }
       ],
-      "explanation": "Early childhood developmental plasticity permits the right hemisphere to be recruited to organize syntactic and lexical language networks when the left hemisphere is removed early in life.",
+      "explanation": "Whole-object assumption helps solve Quine's referential indeterminacy puzzle.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch2_q19",
       "type": "multiple_choice",
-      "question": "When deaf native signers process American Sign Language (ASL), which brain regions show predominant neural activation?",
+      "question": "Why is the term 'sensitive period' often preferred over 'rigid critical period' in modern language science?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The classical left perisylvian language areas (Broca's and Wernicke's areas), identical to hearing individuals listening to spoken language",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Exclusively the primary somatosensory cortex of the hands",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The right occipital lobe only",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "No cerebral cortical areas show significant activation",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Plasticity declines gradually rather than slamming shut overnight at a sharp biological cutoff, and adults can still achieve high second-language proficiency", "isCorrect": true },
+        { "id": "opt2", "text": "Adults learn native accents effortlessly in 2 weeks", "isCorrect": false },
+        { "id": "opt3", "text": "Age has zero effect on language learning", "isCorrect": false },
+        { "id": "opt4", "text": "Only infants can learn new vocabulary", "isCorrect": false }
       ],
-      "explanation": "fMRI studies demonstrate that the human left perisylvian network is specialized for symbolic grammatical processing regardless of whether the output modality is auditory or visual-spatial.",
+      "explanation": "Gradual plasticity curves capture both early biological advantages and lifelong learning capacity.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch2_q20",
-      "type": "multiple_choice",
-      "question": "What happens when a native deaf signer suffers a stroke localized to Broca's area in the left hemisphere?",
+      "type": "true_false",
+      "question": "Before toddlers can speak multi-word sentences, they can already understand word-order differences (who did what to whom) in preferential-looking experiments.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Sign-language aphasia: difficulty formulating fluent grammatical manual signs, while non-linguistic gestures and pantomime remain intact",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Loss of all motor control in the legs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Inability to see colors in the environment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spontaneous emergence of spoken German speech",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Left-hemisphere lesions in signers produce sign-language aphasia, demonstrating a double dissociation between linguistic signing (impaired) and non-linguistic pantomime (preserved).",
+      "explanation": "Receptive syntactic comprehension consistently precedes expressive production.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

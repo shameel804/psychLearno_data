@@ -1,99 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_1",
-  "title": "The Cognitive Revolution & The Birth of Cognitive Science",
-  "description": "Trace the historic paradigm shift from Watson and Skinner's radical behaviorism to the cognitive revolution, the computer metaphor, and mental representation.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Historical Foundations",
+  "title": "What Is Cognitive Psychology?",
+  "description": "Trace how cognitive psychology studies invisible mental processes objectively.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Cognitive Foundations",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Fall of Behaviorism & The Rise of Mind \ud83c\udfdb\ufe0f",
-      "content": "# The Dawn of Cognitive Science\n\nFor nearly five decades, American psychology was dominated by **Radical Behaviorism** led by John B. Watson and B.F. Skinner. Behaviorists insisted that internal mental states\u2014thoughts, desires, and mental images\u2014were unobservable \"black box\" mysteries that had no place in rigorous science.\n\n### The Catalysts of Revolution:\n* **Noam Chomsky (1959)**: Delivered a devastating critique of Skinner's book *Verbal Behavior*. Chomsky proved that language cannot be learned solely via operant conditioning (stimulus-response-reinforcement); children generate novel grammatical sentences they have never heard before, proving the necessity of internal mental rules and an innate language faculty.\n* **George Miller (1956)**: Published \"The Magical Number Seven, Plus or Minus Two\", demonstrating quantitative constraints on human immediate memory capacity.\n* **Allen Newell & Herbert Simon (1956)**: Unveiled the \"Logic Theorist\", the world's first artificial intelligence program capable of proving mathematical theorems using heuristic search.\n* **Ulric Neisser (1967)**: Published the seminal textbook *Cognitive Psychology*, officially christening and defining the field as the study of how sensory input is transformed, reduced, elaborated, stored, recovered, and used.\n\n| Paradigm | Primary Focus | View on Mental States | Core Method |\n| :--- | :--- | :--- | :--- |\n| **Behaviorism** | Observable stimuli and external responses | Unscientific \"black box\" | Animal conditioning, rate of response |\n| **Cognitive Psychology** | Internal information processing and mental representations | Essential causal mechanisms | Mental chronometry, computer modeling, neuroimaging |"
+      "title": "Studying the Mind Scientifically",
+      "content": "**Cognitive psychology** is the scientific study of mental processes—how we perceive, attend, remember, represent knowledge, use language, solve problems, and make decisions. Although we cannot see thoughts directly under a microscope, we can infer them rigorously from behavior, response times, errors, and brain activity."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Check: Chomsky's Critique \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "What central argument did Noam Chomsky use in 1959 to refute Skinner's behaviorist account of language?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Children only speak when explicitly rewarded with food or verbal praise",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Language exhibits infinite generativity and rule-based creativity that cannot be explained by stimulus-reinforcement associations",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Language is controlled exclusively by peripheral motor reflexes in the vocal cords",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Animals and humans acquire vocabulary through identical operant conditioning schedules",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Chomsky showed that human language is productive and creative: speakers generate sentences they have never previously uttered or reinforced, requiring internal cognitive rule systems.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Computer Metaphor & Information Processing \ud83d\udcbb",
-      "content": "## The Computer Metaphor\n\nThe technological breakthrough of digital computing in the 1940s and 1950s provided cognitive psychologists with their foundational operational metaphor:\n\n* **Hardware = The Brain**: The physical, biological substrate composed of billions of interconnected neurons and glial cells.\n* **Software = The Mind**: The symbolic algorithms, cognitive programs, and representational transformations that run on the physical hardware.\n\n### Core Tenets of Information Processing:\n1. **Mental Representations**: The mind constructs internal symbolic structures that stand for objects, concepts, or events in the external physical world.\n2. **Serial & Parallel Transformations**: Information flows through distinct cognitive stages (encoding, storage, retrieval, decision-making).\n3. **Capacity Constraints**: Humans are bounded information processors with finite channel capacity for processing sensory information."
+      "title": "From Introspection & Behaviorism to Cognition",
+      "content": "Early structuralists relied on subjective introspection, while behaviorists banned mental talk altogether. Cognitive psychology bridged the gap: it kept **objective experimental measurement** while restoring **internal mental representations** as testable scientific constructs."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Check: The Computer Metaphor \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "In the classical cognitive computer metaphor, what does 'software' correspond to?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The biochemical neurotransmitters in synaptic clefts",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "The skull and spinal cord anatomical structures",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The mental algorithms, symbolic representations, and cognitive processes",
-            "isCorrect": true
-          },
-          {
-            "id": "opt4",
-            "text": "The electrical myelin sheaths insulating axon fibers",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "In the cognitive architecture metaphor, the mind's computational algorithms and mental representations correspond to software, while neural anatomy corresponds to hardware.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: Mental Representation \ud83d\ude80",
-      "content": "## Mental Representations Are Theoretical Primitives\n\nWhenever you analyze any cognitive phenomenon\u2014from recognizing a friend's face to planning your chess move\u2014always ask:\n* *What format does the mental representation take?* (Is it propositional symbols, spatial analog imagery, or activation patterns in a neural net?)\n* *What computation or transformation is being performed on that representation?*\n\nThis simple mental habit will unlock the core logic of every cognitive theory you will encounter!"
+      "title": "Everyday Cognitive Complexity",
+      "content": "Even a seemingly simple act—reading a text message while walking across a street—requires visual feature decoding, lexical access, syntactic parsing, working memory, and divided attention happening in parallel within milliseconds."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Review the core approach of cognitive psychology.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "How does modern cognitive psychology study unobservable mental processes like attention or memory retrieval?",
+        "options": [
+          { "id": "opt1", "text": "By inferring internal representations and stages from objective behavioral measures (reaction times, accuracy, errors) and brain data", "isCorrect": true },
+          { "id": "opt2", "text": "By relying exclusively on unverified philosophical introspection", "isCorrect": false },
+          { "id": "opt3", "text": "By denying that mental states exist", "isCorrect": false },
+          { "id": "opt4", "text": "By studying only muscle reflexes", "isCorrect": false }
+        ],
+        "explanation": "Cognitive scientists test precise predictions about hidden mental operations using measurable behavioral and neural indicators.",
+        "xpReward": 10
+      }
     }
   ]
 }

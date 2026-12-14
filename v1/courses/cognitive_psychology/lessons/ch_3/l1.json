@@ -1,99 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_3",
-  "title": "The Modal Model & Short-Term Memory Architecture",
-  "description": "Deconstruct Atkinson and Shiffrin's modal model, Sperling's iconic memory partial-report paradigm, and the capacity constraints of short-term storage.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Memory Architecture",
+  "title": "Selective Attention & the Cocktail Party Effect",
+  "description": "Compare Broadbent's early filter, Treisman's attenuation model, and late selection.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Selective Filtering",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Atkinson-Shiffrin Modal Model of Memory \ud83d\udcbe",
-      "content": "# The Classic Architecture of Memory\n\nIn 1968, Richard Atkinson and Richard Shiffrin proposed the **Modal Model of Memory**, conceptualizing memory as three sequential structural stores:\n\n1. **Sensory Memory**: A high-capacity, raw sensory buffer holding fleeting impressions for fractions of a second.\n   * **Iconic Memory (Visual)**: Fades in ~250\u2013500 ms.\n   * **Echoic Memory (Auditory)**: Fades in ~2\u20134 seconds (explaining why you can ask \"What did you say?\" and suddenly realize what you heard!).\n2. **Short-Term Memory (STM)**: A limited-capacity gateway holding active information for ~15\u201330 seconds without maintenance rehearsal.\n3. **Long-Term Memory (LTM)**: An essentially limitless, permanent repository of knowledge.\n\n### George Sperling's Partial-Report Paradigm (1960):\nWhen participants were flashed a 3x3 array of letters for 50 ms, whole-report recall plateaued at ~4.5 letters. Sperling played high, medium, or low tones immediately after the array vanished, cuing participants to report only one row. Participants reported virtually 100% of that row! This proved that iconic memory captures the *entire* visual field, but fades before conscious attention can readout all items.\n\n| Memory Store | Capacity | Duration | Primary Encoding Format |\n| :--- | :--- | :--- | :--- |\n| **Sensory Memory** | Massive / Photographic | 250 ms (iconic) to 4 s (echoic) | Raw physical sensory features |\n| **Short-Term Memory** | 4 to 7 chunks | 15 to 30 seconds | Acoustic / Phonological |\n| **Long-Term Memory** | Virtually infinite | Minutes to lifetime | Semantic meaning |"
+      "title": "The Cocktail Party Effect",
+      "content": "In a noisy room, you can focus on one friend's voice while tuning out dozens of others—yet if someone across the room speaks your name, your attention snaps immediately (**cocktail party effect**, Colin Cherry). Researchers used **dichotic listening** (different messages to each ear, shadowing one) to find *where* in the mind filtering happens."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Check: Sperling's Partial Report \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "What did George Sperling's partial-report experiment demonstrate about visual iconic sensory memory?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Visual sensory memory can hold only 2 letters at any instant",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Iconic memory holds virtually the entire visual display, but its contents decay in under a second",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Visual memories are permanent and immune to decay",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Auditory cues destroy visual memories immediately",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because participants could accurately report any row when cued immediately after presentation, Sperling proved that iconic memory has high initial capacity, but fades within ~500 ms.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "STM Capacity & The Power of Chunking \ud83e\udde9",
-      "content": "## Miller's 7\u00b12 vs. Cowan's 4 Chunks\n\nHow much information can Short-Term Memory hold?\n\n* **George Miller (1956)**: Stated capacity is $7 \\pm 2$ items. However, Miller emphasized that the fundamental unit of capacity is not individual letters or numbers, but **chunks**\u2014meaningful, integrated cognitive packages.\n* **Nelson Cowan (2001)**: Showed that when maintenance rehearsal and long-term memory associations are strictly prevented, pure short-term memory capacity is only **$4 \\pm 1$ chunks**.\n\n### The Magic of Chunking:\nTry memorizing this 12-letter sequence:\n`F B I C I A N B A I R S`\nNearly impossible for most people without errors! But recode it into meaningful cultural acronyms:\n`[FBI] [CIA] [NBA] [IRS]`\nInstantly, 12 isolated letters are compressed into **4 chunks**, fitting comfortably within your working memory capacity limit!"
+      "title": "Early Filter vs. Attenuation vs. Late Selection",
+      "content": "- **Broadbent's Early Filter (1958):** Blocks unattended channels completely based on physical cues (pitch, ear) *before* meaning is analyzed.\n- **Treisman's Attenuation Model (1964):** Turns down the 'volume' of unattended input rather than blocking it completely—so low-threshold words (your name, 'fire!') still break through.\n- **Late Selection (Deutsch & Deutsch):** Analyzes meaning of all inputs first, then selects which reaches conscious awareness and response."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Check: Chunking in STM \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "How does chunking overcome the limited capacity of short-term memory?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "It physically expands the anatomical volume of the prefrontal cortex",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "It recodes individual items into fewer, richer, semantically meaningful units",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "It slows down conscious reaction time to zero",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It converts auditory sounds into radioactive isotopes",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Chunking reorganizes individual data points into meaningful higher-order units, allowing more total information to fit within the finite 4\u20137 chunk capacity.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: Phone Numbers & OTPs \ud83d\ude80",
-      "content": "## Ergonomic Design of Numerical Verification\n\nNotice why modern two-factor authentication (2FA) SMS codes and phone numbers are formatted with hyphens (e.g., `492-817` rather than `492817`)? By breaking 6 digits into two 3-digit chunks, system designers ensure the code stays within Cowan's 4-chunk capacity limit!"
+      "title": "Flexible Bottlenecks: Load Theory",
+      "content": "Nilli Lavie's **perceptual load theory** reconciled early and late models: high-load primary tasks exhaust capacity early (blocking distractors), whereas low-load tasks leave spare capacity that spills over to process distractors late."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Compare selective-attention models.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "How does Anne Treisman's attenuation theory explain why you can still hear your own name in an unattended conversation?",
+        "options": [
+          { "id": "opt1", "text": "Unattended input is weakened (attenuated) rather than eliminated, and personally meaningful words have low activation thresholds", "isCorrect": true },
+          { "id": "opt2", "text": "The brain never filters any sounds at all", "isCorrect": false },
+          { "id": "opt3", "text": "Your name is louder in decibels than every other word", "isCorrect": false },
+          { "id": "opt4", "text": "Broadbent's early filter only applies to vision", "isCorrect": false }
+        ],
+        "explanation": "Treisman's attenuator + low-threshold dictionary units let high-priority signals pass through.",
+        "xpReward": 10
+      }
     }
   ]
 }

@@ -1,668 +1,282 @@
 {
   "id": "quiz_ch_8",
   "chapterId": "ch_8",
-  "title": "Chapter 8 Mastery Quiz: Problem Solving, Decision Making & Reasoning",
-  "description": "Assess your mastery of problem solving, functional fixedness, Newell-Simon problem spaces, deductive logic, cognitive heuristics, and Prospect Theory.",
+  "title": "Chapter 8 Mastery Quiz",
+  "description": "Assess your understanding of problem solving, analogical transfer, reasoning, and decision making.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch8_q1",
       "type": "multiple_choice",
-      "question": "What is 'Functional Fixedness' as demonstrated in Karl Duncker's classic Candle Problem?",
+      "question": "In Newell and Simon's problem-solving framework, what is 'means-ends analysis'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A cognitive bias that limits an individual to perceiving an object only in terms of its conventional, standard function",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The inability to remember what tools are called",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A physical trembling in the hands while lighting matches",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An obsession with keeping one's desk organized",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Comparing the current state to the goal state and choosing operators or subgoals that reduce the difference", "isCorrect": true },
+        { "id": "opt2", "text": "Trying every random move blindly without a goal", "isCorrect": false },
+        { "id": "opt3", "text": "Ignoring obstacles completely", "isCorrect": false },
+        { "id": "opt4", "text": "Waiting for unconscious dreams only", "isCorrect": false }
       ],
-      "explanation": "Functional fixedness blinds problem solvers from seeing novel uses for familiar objects (such as realizing a box of tacks can serve as a wall candleholder).",
+      "explanation": "Means-ends analysis systematically shrinks the gap between current and goal states.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q2",
       "type": "multiple_choice",
-      "question": "In Abraham Luchins' (1942) Water Jar experiments, what phenomenon caused participants to continue using a complex 3-jar equation even when a simple 2-jar shortcut was available?",
+      "question": "How is a 'well-defined' problem (like Tower of Hanoi) different from an 'ill-defined' problem (like designing a satisfying career)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Mental set (Einstellung effect)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Stroop effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Inattentional blindness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Retrograde amnesia",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Well-defined problems have clear starting states, legal operators, and unambiguous goal criteria; ill-defined problems do not", "isCorrect": true },
+        { "id": "opt2", "text": "Well-defined problems are always harder", "isCorrect": false },
+        { "id": "opt3", "text": "Ill-defined problems have only one mathematical solution", "isCorrect": false },
+        { "id": "opt4", "text": "There is no difference", "isCorrect": false }
       ],
-      "explanation": "A mental set is a tendency to approach problems using a previously successful strategy, creating cognitive blindness to novel, simpler solutions.",
+      "explanation": "Real-life problems are often ill-defined, requiring solvers to frame goals and criteria themselves.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q3",
       "type": "multiple_choice",
-      "question": "What happens during the 'Incubation Effect' when someone temporarily steps away from an intractable problem?",
+      "question": "What does the 'incubation effect' in problem solving refer to?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Inappropriate mental sets and misleading fixation pathways decay from working memory while subconscious processing continues",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The problem space increases by a factor of ten",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The hippocampus permanently erases all previous math knowledge",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The person forgets that a problem ever existed",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Stepping away from an unsolved problem temporarily often helps a fresh solution emerge upon return", "isCorrect": true },
+        { "id": "opt2", "text": "Staring nonstop at a problem for 12 hours straight", "isCorrect": false },
+        { "id": "opt3", "text": "Forgetting the goal completely", "isCorrect": false },
+        { "id": "opt4", "text": "Using a rigid water-jug formula", "isCorrect": false }
       ],
-      "explanation": "Incubation relieves mental fixation: pausing allows rigid mental constraints to fade, facilitating fresh cognitive restructuring.",
+      "explanation": "Pausing lets misleading mental sets fade while remote associations spread.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q4",
       "type": "multiple_choice",
-      "question": "In Newell and Simon's (1972) problem-space framework, what are 'operators'?",
+      "question": "In Norman Maier's two-string problem, failing to see that heavy pliers can serve as a pendulum weight rather than just a gripping tool illustrates:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Permissible legal actions or transformations that transition a problem from one state to another",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The human participants solving the puzzles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Telephone company employees managing phone lines",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The emotional feelings of satisfaction upon solving a puzzle",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Functional fixedness", "isCorrect": true },
+        { "id": "opt2", "text": "Analogical transfer", "isCorrect": false },
+        { "id": "opt3", "text": "Conjunction fallacy", "isCorrect": false },
+        { "id": "opt4", "text": "Base-rate neglect", "isCorrect": false }
       ],
-      "explanation": "Operators are the specific rules and allowable moves that transform the current problem configuration toward the goal state.",
+      "explanation": "Functional fixedness narrows perception of an object to its standard use.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q5",
       "type": "multiple_choice",
-      "question": "What is the primary danger of the 'Hill Climbing' search heuristic in problem solving?",
+      "question": "What did Mary Gick and Keith Holyoak find when testing analogical transfer from the Fortress story to Duncker's Radiation problem?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The solver can get stuck on a 'local maximum' because solving the puzzle may require taking an initial step away from the goal",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It requires physical mountain climbing equipment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It causes oxygen deprivation in the occipital lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It only works when solving crossword puzzles",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Most people missed the analogy spontaneously because surface features differed, but solved it readily once given a hint to compare", "isCorrect": true },
+        { "id": "opt2", "text": "100% of participants transferred the analogy automatically without hints", "isCorrect": false },
+        { "id": "opt3", "text": "Even with hints, nobody could map the analogy", "isCorrect": false },
+        { "id": "opt4", "text": "Surface features help more than structural features", "isCorrect": false }
       ],
-      "explanation": "Hill climbing blindly chooses moves that seem closest to the goal. It fails whenever reaching the ultimate peak requires first descending into a valley.",
+      "explanation": "Retrieving cross-domain analogies is hard when surface details differ, highlighting the value of structural abstraction.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q6",
       "type": "multiple_choice",
-      "question": "In the Tower of Hanoi problem, what search heuristic is essential to move the large bottom disk to the destination peg?",
+      "question": "How do physics experts classify physics problems differently from novices?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Means-ends analysis (creating subgoals to clear intermediate obstructing disks)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Random trial and error",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Dichotic listening shadowing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Articulatory suppression",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Experts group problems by deep underlying principles (like conservation of energy), whereas novices group by surface objects (pulleys vs. ramps)", "isCorrect": true },
+        { "id": "opt2", "text": "Experts group solely by diagram color", "isCorrect": false },
+        { "id": "opt3", "text": "Novices ignore surface objects", "isCorrect": false },
+        { "id": "opt4", "text": "Experts never use schemas", "isCorrect": false }
       ],
-      "explanation": "Means-ends analysis breaks down the major goal into hierarchical subgoals (e.g., subgoal 1: move top two disks to the spare peg).",
+      "explanation": "Chi, Feltovich, and Glaser showed expertise organizes knowledge around deep structural principles.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch8_q7",
       "type": "multiple_choice",
-      "question": "What did William Chase and Herbert Simon's (1973) study of chess masters reveal about the nature of human expertise?",
+      "question": "Which reasoning error occurs when someone judges a logically INVALID syllogism as valid simply because they agree with its real-world conclusion?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Experts organize domain knowledge into thousands of structured chunks, allowing superior recall for structured games but no advantage for randomized pieces",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Chess grandmasters have general photographic memory for all visual objects",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Expertise is 100% determined by eyeball pupil diameter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Grandmasters calculate 50 moves ahead in every single turn",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Belief bias", "isCorrect": true },
+        { "id": "opt2", "text": "Conjunction fallacy", "isCorrect": false },
+        { "id": "opt3", "text": "Mental set", "isCorrect": false },
+        { "id": "opt4", "text": "Loss aversion", "isCorrect": false }
       ],
-      "explanation": "Expert superiority is built on vast libraries of domain-specific pattern chunks (~50,000 schemas) rather than general photographic memory.",
+      "explanation": "Belief bias substitutes conclusion believability for deductive validity.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q8",
       "type": "multiple_choice",
-      "question": "In conditional logic, which of the following represents the logically VALID rule of Modus Tollens?",
+      "question": "Why do people solve Wason's four-card task far more accurately when it is framed as checking underage drinking ('If drinking beer, must be 21+') than abstract letters and numbers?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "If P then Q; Not Q; Therefore, Not P",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "If P then Q; Q; Therefore, P",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "If P then Q; Not P; Therefore, Not Q",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "If P then Q; P; Therefore, Not Q",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Concrete permission/social-contract schemas make potential rule violators ('drinking beer' and 'under 21') immediately obvious", "isCorrect": true },
+        { "id": "opt2", "text": "People cannot read vowels", "isCorrect": false },
+        { "id": "opt3", "text": "Social rules do not follow 'If P then Q' logic", "isCorrect": false },
+        { "id": "opt4", "text": "Alcohol improves deductive logic", "isCorrect": false }
       ],
-      "explanation": "Modus Tollens (denying the consequent) is valid: if P leads to Q, and Q is false, then P must necessarily be false.",
+      "explanation": "Pragmatic reasoning schemas and evolved cheater-detection cues simplify falsification.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch8_q9",
-      "type": "multiple_choice",
-      "question": "What is the logical fallacy committed when one reasons: 'If it rains, the grass is wet. The grass is wet. Therefore, it rained'?",
+      "type": "true_false",
+      "question": "Deductive reasoning guarantees a true conclusion whenever the premises are true and the logical form is valid, whereas inductive reasoning yields probable conclusions.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Affirming the Consequent",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Modus Ponens",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Denying the Antecedent",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Functional Fixedness",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Affirming the Consequent assumes that because the outcome (Q: wet grass) occurred, the stated cause (P: rain) must be true, ignoring alternative explanations (e.g., sprinklers).",
+      "explanation": "Deduction preserves truth by logical necessity; induction generalizes probabilistically from evidence.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q10",
       "type": "multiple_choice",
-      "question": "In Peter Wason's classic 4-card selection task ('E', 'K', '4', '7'), to test 'If vowel, then even number', which two cards must be turned over?",
+      "question": "In Kahneman and Tversky's Linda problem, why do most people mistakenly rate 'Linda is a bank teller AND active in the feminist movement' as more probable than 'Linda is a bank teller'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'E' (Modus Ponens) and '7' (Modus Tollens)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "'E' and '4'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "'K' and '7'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All four cards",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The representativeness heuristic makes the combined description match Linda's activist biography closely, causing the conjunction fallacy", "isCorrect": true },
+        { "id": "opt2", "text": "Anchoring on bank salaries", "isCorrect": false },
+        { "id": "opt3", "text": "Loss aversion", "isCorrect": false },
+        { "id": "opt4", "text": "Functional fixedness", "isCorrect": false }
       ],
-      "explanation": "Turning over 'E' tests if a vowel has an even number. Turning over '7' (an odd number) tests if an odd number has a vowel (which would falsify the rule).",
+      "explanation": "Representativeness substitutes stereotype similarity for mathematical probability.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q11",
       "type": "multiple_choice",
-      "question": "What pervasive cognitive bias describes the human tendency to selectively seek out, notice, and remember evidence that supports one's existing beliefs while ignoring contradictory data?",
+      "question": "What is 'base-rate neglect'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Confirmation Bias",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Stroop Effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Graceful Degradation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Serial Exhaustion",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Ignoring the overall prior frequency of an event in a population when judging probability from a vivid description or test result", "isCorrect": true },
+        { "id": "opt2", "text": "Forgetting the baseline of an EEG wave", "isCorrect": false },
+        { "id": "opt3", "text": "Using natural frequencies in medicine", "isCorrect": false },
+        { "id": "opt4", "text": "Paying too much attention to statistical norms", "isCorrect": false }
       ],
-      "explanation": "Confirmation bias is the universal inclination to search for confirmatory instances rather than actively attempting to falsify hypotheses.",
+      "explanation": "Individualized anecdotes often overwhelm statistical base rates.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q12",
       "type": "multiple_choice",
-      "question": "According to Cosmides and Tooby's evolutionary psychology perspective, why do people solve the Wason task easily when framed as a drinking age law?",
+      "question": "According to Gerd Gigerenzer, how can clinicians and patients dramatically reduce base-rate errors on medical test results?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Human brains evolved specialized cheater-detection cognitive adaptations to govern social exchange contracts",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Adults think about alcohol more than numbers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The drinking task bypasses the cerebral cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The police force requires all citizens to memorize the rule",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Present probabilities as natural frequencies (e.g., '10 out of 1,000') rather than conditional percentages", "isCorrect": true },
+        { "id": "opt2", "text": "Avoid giving any numbers to patients", "isCorrect": false },
+        { "id": "opt3", "text": "Use only availability heuristics", "isCorrect": false },
+        { "id": "opt4", "text": "Frame survival rates as mortality rates", "isCorrect": false }
       ],
-      "explanation": "Social contract theory posits that human evolutionary fitness depended on unmasking social cheaters who take benefits without paying costs.",
+      "explanation": "Natural frequencies make true positives vs. false positives transparent to intuitive reasoning.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q13",
       "type": "multiple_choice",
-      "question": "What is the 'Availability Heuristic' identified by Daniel Kahneman and Amos Tversky?",
+      "question": "In Prospect Theory, why do people generally prefer a guaranteed $500 gain over a 50% chance at $1,000, yet gamble on a 50% chance of losing $1,000 rather than accept a guaranteed $500 loss?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Estimating the likelihood of an event based on how easily and vividly instances of it come to conscious memory",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Buying products only when they are physically in stock on store shelves",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Believing that whatever is cheapest is of lowest quality",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Assuming that tall people are always basketball players",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Loss aversion and diminishing sensitivity make people risk-averse for gains and risk-seeking to avoid sure losses", "isCorrect": true },
+        { "id": "opt2", "text": "People love losing money", "isCorrect": false },
+        { "id": "opt3", "text": "Expected utility theory predicts opposite behavior", "isCorrect": false },
+        { "id": "opt4", "text": "Confirmation bias prevents arithmetic", "isCorrect": false }
       ],
-      "explanation": "The availability heuristic substitutes cognitive ease of recall for statistical frequency, causing rare but sensational events (like plane crashes) to be judged as common.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q14",
-      "type": "multiple_choice",
-      "question": "In the famous 'Linda Problem', why do over 85% of people commit the Conjunction Fallacy by ranking 'Linda is a bank teller AND a feminist' as more probable than 'Linda is a bank teller'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The detailed description is highly representative of a feminist prototype, leading the Representativeness Heuristic to override probability logic",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Participants do not know what a bank teller does",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The math was explained in ancient Greek",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Participants were suffering from sleep deprivation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Because the description matches the prototype of a feminist activist, the representativeness heuristic blinds people to the fundamental rule of joint probability.",
+      "explanation": "Kahneman and Tversky's S-shaped value function is steeper for losses than gains.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch8_q14",
+      "type": "multiple_choice",
+      "question": "What does the 'sunk cost fallacy' describe?",
+      "options": [
+        { "id": "opt1", "text": "Continuing to invest time or money in a failing project solely because of already-spent, unrecoverable costs", "isCorrect": true },
+        { "id": "opt2", "text": "Cutting losses early based on future prospects", "isCorrect": false },
+        { "id": "opt3", "text": "Anchoring on a low initial price", "isCorrect": false },
+        { "id": "opt4", "text": "Using an algorithm to solve math", "isCorrect": false }
+      ],
+      "explanation": "Rational decisions weigh future costs and benefits, not unrecoverable past expenses.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch8_q15",
       "type": "multiple_choice",
-      "question": "What is 'Base-Rate Neglect' in human judgment?",
+      "question": "In Tversky and Kahneman's Asian Disease framing problem, when identical medical outcomes are framed as '200 people saved' vs. '400 people will die,' what shifts?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Failing to take into account the general prior statistical frequency of an event when evaluating specific evidence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Ignoring the interest rate on a bank mortgage",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Forgetting the baseline pitch in musical melodies",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Refusing to calculate simple addition",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Participants choose the sure option under gain framing ('saved') and the risky gamble under loss framing ('die')", "isCorrect": true },
+        { "id": "opt2", "text": "Participants choose identically under both frames", "isCorrect": false },
+        { "id": "opt3", "text": "Participants refuse to answer", "isCorrect": false },
+        { "id": "opt4", "text": "Loss framing makes people risk-averse", "isCorrect": false }
       ],
-      "explanation": "Base-rate neglect occurs when individuals focus entirely on specific descriptive cues, ignoring the foundational prior probability of the condition occurring.",
+      "explanation": "Framing equivalent odds as gains vs. losses flips risk preferences.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q16",
       "type": "multiple_choice",
-      "question": "What is the 'Anchoring and Adjustment Heuristic'?",
+      "question": "In Dual-Process Theory, how do Type 1 and Type 2 processes differ?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The tendency to rely heavily on the first piece of information encountered (the anchor) and make mathematically insufficient adjustments from it",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dropping an anchor when steering a ship into a harbor",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Adjusting eyeglass lenses to fit the bridge of the nose",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Tying strings around fingers to remember appointments",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Type 1 is fast, automatic, and associative; Type 2 is slower, working-memory-demanding, and analytical", "isCorrect": true },
+        { "id": "opt2", "text": "Type 1 uses working memory while Type 2 is unconscious", "isCorrect": false },
+        { "id": "opt3", "text": "Type 1 is always wrong and Type 2 is always right", "isCorrect": false },
+        { "id": "opt4", "text": "Type 2 occurs only during sleep", "isCorrect": false }
       ],
-      "explanation": "Anchoring occurs when an initial starting value disproportionately influences subsequent estimates, leading to biased estimates close to the anchor.",
+      "explanation": "Type 1 provides rapid intuition (often accurate in familiar domains), while Type 2 enables deliberate checking and hypothetical simulation.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q17",
-      "type": "multiple_choice",
-      "question": "In Kahneman and Tversky's Prospect Theory, what is 'Loss Aversion'?",
+      "type": "true_false",
+      "question": "Conducting a 'premortem'—asking a team to imagine their plan failed and list why—helps counter overconfidence and confirmation bias.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The psychological pain of a monetary loss is roughly twice as intense as the psychological pleasure of an equivalent monetary gain",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The irrational fear of losing one's car keys",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The preference for gambling away all savings",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Refusing to accept gifts from strangers",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Loss aversion demonstrates that the human value function is asymmetric: losses hurt significantly more than equivalent gains please.",
+      "explanation": "Gary Klein's premortem legitimizes constructive dissent and surfaces hidden risks before launch.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q18",
       "type": "multiple_choice",
-      "question": "In the Asian Disease Problem, how does shifting the framing from gains (lives saved) to losses (lives lost) alter human risk preferences?",
+      "question": "In Jonathan Haidt's moral judgment research, why do people often struggle to explain *why* a harmless taboo act feels wrong ('moral dumbfounding')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "People are risk-averse when choices are framed as gains, but become risk-seeking when choices are framed as losses",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "People become completely indifferent to life and death",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Framing has zero effect on medical decisions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "People always choose the certainty regardless of framing",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Rapid intuitive gut reactions often precede slow post-hoc rational justification", "isCorrect": true },
+        { "id": "opt2", "text": "People lack vocabulary for emotions", "isCorrect": false },
+        { "id": "opt3", "text": "Moral judgments use only Type 2 syllogisms", "isCorrect": false },
+        { "id": "opt4", "text": "Visual cortex blocks speech", "isCorrect": false }
       ],
-      "explanation": "When facing guaranteed losses, people gamble to avoid pain (risk-seeking); when facing guaranteed gains, people lock in certainty (risk-averse).",
+      "explanation": "Intuitive affective reactions frequently guide moral judgment before conscious reasoning constructs arguments.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q19",
       "type": "multiple_choice",
-      "question": "Which of the following characteristics defines 'System 1' in Dual-Process cognitive theory?",
+      "question": "What is 'satisficing' (coined by Herbert Simon)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Fast, automatic, effortless, associative, and largely unconscious",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Slow, deliberative, effortful, and rule-governed",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Completely absent in healthy adult humans",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Only active during formal chess tournaments",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Choosing the first option that is 'good enough' to meet your criteria rather than exhaustively searching for the theoretical best", "isCorrect": true },
+        { "id": "opt2", "text": "Maximizing every possible variable forever", "isCorrect": false },
+        { "id": "opt3", "text": "Ignoring all criteria completely", "isCorrect": false },
+        { "id": "opt4", "text": "Refusing to make any decision", "isCorrect": false }
       ],
-      "explanation": "System 1 represents intuitive, automatic cognition that operates rapidly with little or no effort and no sense of voluntary control.",
+      "explanation": "Under bounded rationality, satisficing saves time and cognitive effort effectively.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch8_q20",
-      "type": "multiple_choice",
-      "question": "Which of the following characteristics defines 'System 2' in Dual-Process cognitive theory?",
+      "type": "true_false",
+      "question": "Neuroeconomics studies how prefrontal valuation, striatal reward prediction, and insula risk/loss signals combine during real-world decision making.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Slow, deliberate, highly capacity-limited, effortful, and under conscious voluntary control",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Involuntary reflex actions in the spinal cord",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Instantaneous emotional reactions to spider images",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Operates without consuming any glucose or working memory",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "System 2 allocates attention to effortful mental operations, including complex computations, logical checking, and executive self-control.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q21",
-      "type": "multiple_choice",
-      "question": "What is the 'Status Quo Bias' in behavioral economics and decision making?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The emotional and cognitive preference for the current state of affairs, treating any deviation as a potential loss",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The desire to change one's job every 6 months",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The legal requirement to obey traffic lights",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A clinical fear of standing still",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Status quo bias causes individuals to stick with default options because departing from the baseline triggers loss aversion.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q22",
-      "type": "multiple_choice",
-      "question": "Why did Richard Thaler and Cass Sunstein propose 'Nudges' in public policy choice architecture?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "To gently steer people's decisions toward health and wealth by changing the presentation environment (like setting smart defaults) without banning any choices",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "To impose criminal fines on citizens who eat junk food",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "To eliminate the need for human judges in courts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "To mandate that all citizens become vegetarian",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Nudges alter the choice architecture to harness System 1 heuristics (such as defaults) to help people make better choices without restricting freedom.",
+      "explanation": "Neuroeconomics bridges cognitive decision theory, behavioral economics, and brain imaging.",
       "xpReward": 10,
       "difficulty": 1
     }

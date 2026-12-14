@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_1",
   "chapterId": "ch_1",
-  "title": "Chapter 1 Mastery Quiz: Foundations & Assessment",
-  "description": "Test your mastery of the Four D's, historical traditions, DSM-5 classification, MSE, and psychological assessment tools.",
+  "title": "Chapter 1 Mastery Quiz",
+  "description": "Test your mastery of the 4 D's, humane reform, biopsychosocial & diathesis-stress models, DSM-5-TR, RDoC, and HiTOP.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch1_q1",
+      "id": "q_ab_ch1_1",
       "type": "multiple_choice",
-      "question": "Which of the 'Four D's' evaluates the extent to which a behavior disrupts an individual's ability to maintain employment or social relationships?",
+      "question": "Which four criteria make up the '4 D's' used to evaluate psychological abnormality?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Dysfunction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Deviance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Distress",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Danger",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Deviance, Distress, Dysfunction, and Danger", "isCorrect": true },
+        { "id": "b", "text": "Depression, Delusions, Dementia, and Denial", "isCorrect": false },
+        { "id": "c", "text": "Diagnosis, Drugs, Discharge, and Documentation", "isCorrect": false },
+        { "id": "d", "text": "Dopamine, Diet, DNA, and Development", "isCorrect": false }
       ],
-      "explanation": "Dysfunction refers to impairment in performing everyday roles in work, social life, or self-care.",
+      "explanation": "Clinicians weigh statistical/cultural deviance, personal suffering, daily impairment, and safety risk.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q2",
+      "id": "q_ab_ch1_2",
       "type": "multiple_choice",
-      "question": "Why is statistical deviance alone insufficient to classify a behavior as a psychological disorder?",
+      "question": "Why is 'Deviance' alone insufficient to diagnose a psychological disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Statistical infrequency includes highly desirable traits like exceptional musical talent or genius",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Statistical calculations are illegal in clinical psychology",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Deviance only applies to non-human species",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All psychological disorders are statistically the majority experience in human populations",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Rare talents, harmless eccentricities, and unfamiliar cultural traditions deviate from statistical norms without causing impairment or harm", "isCorrect": true },
+        { "id": "b", "text": "Because statistical deviance never occurs in mental disorders", "isCorrect": false },
+        { "id": "c", "text": "Because only physical danger matters", "isCorrect": false },
+        { "id": "d", "text": "Because everyone acts identically in all cultures", "isCorrect": false }
       ],
-      "explanation": "Deviance simply measures infrequency; genius is statistically deviant but adaptive, not pathological.",
+      "explanation": "Healthy nonconformity and cultural diversity must not be pathologized.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q3",
+      "id": "q_ab_ch1_3",
       "type": "multiple_choice",
-      "question": "What ancient surgical procedure involved boring circular holes into a living patient's skull to release presumed evil spirits?",
+      "question": "What did Jerome Wakefield mean by defining a disorder as 'harmful dysfunction'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Trephination",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Phrenology",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Abreaction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Lobotomy",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "An internal psychological mechanism fails to perform its natural function AND causes real harm as judged by cultural standards", "isCorrect": true },
+        { "id": "b", "text": "Any behavior disliked by neighbors", "isCorrect": false },
+        { "id": "c", "text": "Any rare genetic variant even if beneficial", "isCorrect": false },
+        { "id": "d", "text": "Only conditions requiring hospitalization", "isCorrect": false }
       ],
-      "explanation": "Prehistoric trephination was practiced to allow possessing supernatural spirits to escape the skull.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q4",
-      "type": "multiple_choice",
-      "question": "Hippocrates attributed psychological imbalances to disturbances among which biological entities?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Four bodily humors (blood, yellow bile, black bile, phlegm)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Levels of dopamine and serotonin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Electrochemical synapses in the basal ganglia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Astrological positions of planetary bodies",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Hippocrates proposed the humoral theory, linking melancholia to an excess of black bile.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q5",
-      "type": "multiple_choice",
-      "question": "The discovery that advanced syphilis infection caused the psychiatric delusions of 'general paresis' validated which model of mental illness?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The somatogenic (biological) tradition",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The supernatural tradition",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The behavioral operant conditioning tradition",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The existential-humanistic tradition",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Proving that bacterial infection caused general paresis provided foundational proof for biological somatogenesis.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q6",
-      "type": "multiple_choice",
-      "question": "Philippe Pinel in France and William Tuke in England famously pioneered which institutional reform in asylum care?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Moral Therapy (humane treatment, unchaining patients, outdoor activity)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Universal electroconvulsive therapy for all patients",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete surgical isolation of all inmates",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Permanent locked confinement in basement cells",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Pinel and Tuke led the Moral Treatment movement, advocating dignity, sunlight, and humane care.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q7",
-      "type": "multiple_choice",
-      "question": "In the Diathesis-Stress model, what constitutes the 'diathesis'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "An underlying vulnerability or predisposition (genetic, biological, or cognitive)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "An acute traumatic environmental trigger occurring in adulthood",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The physical prescription of medication",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The legal declaration of competence by a judge",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Diathesis refers to the pre-existing predisposition that increases susceptibility to psychopathology.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q8",
-      "type": "multiple_choice",
-      "question": "What major psychotropic medication, synthesized in 1952, catalyzed the global deinstitutionalization movement?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Chlorpromazine (Thorazine)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Fluoxetine (Prozac)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Lithium carbonate",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Diazepam (Valium)",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Chlorpromazine was the first effective antipsychotic, allowing thousands of hospitalized patients to be discharged.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q9",
-      "type": "multiple_choice",
-      "question": "What is the primary difference between the DSM-5-TR and the ICD-11 classification systems?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "DSM is published by the American Psychiatric Association, whereas ICD is published by the World Health Organization",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "DSM covers only veterinary conditions, while ICD covers humans",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "ICD is strictly categorical, while DSM has zero categories",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "DSM is written entirely in Latin, while ICD is in English",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "DSM-5-TR is produced by the APA; ICD-11 is produced by the WHO for worldwide global health tracking.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q10",
-      "type": "multiple_choice",
-      "question": "A diagnostic model that conceptualizes symptoms as existing along continuous quantitative spectrums of severity is known as:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A dimensional model",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A categorical model",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A prototypal binary model",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A somatogenic model",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Dimensional models evaluate the continuous quantitative severity of traits rather than all-or-nothing categories.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q11",
-      "type": "multiple_choice",
-      "question": "If two independent clinical psychologists evaluate the same patient using a diagnostic interview and arrive at the identical diagnosis, the tool demonstrates high:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Inter-rater reliability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Predictive invalidity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Statistical skewness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Content divergence",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Inter-rater reliability measures consensus agreement across different evaluators.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q12",
-      "type": "multiple_choice",
-      "question": "What did David Rosenhan's 1973 hospital study 'On Being Sane in Insane Places' demonstrate regarding psychiatric labeling?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Diagnostic labels create powerful cognitive confirmation bias that pathologizes normal behaviors",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hospital staff can reliably identify pseudopatients within 10 minutes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Schizophrenia is caused exclusively by cold parenting",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All mental illnesses can be cured in exactly 48 hours",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Rosenhan showed that hospital staff interpreted normal pseudopatient actions through the lens of their schizophrenia label.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q13",
-      "type": "multiple_choice",
-      "question": "In a standard Mental Status Examination (MSE), how is 'Mood' distinguished from 'Affect'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Mood is the patient's sustained internal emotional state; Affect is the clinician's observable emotional expression",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Mood refers to intellectual IQ; Affect refers to motor reflexes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Mood is evaluated only in children; Affect is evaluated in adults",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Mood refers to speech velocity; Affect refers to thought delusions",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mood is the patient's reported internal climate; affect is the externally observable emotional weather.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q14",
-      "type": "multiple_choice",
-      "question": "In the ABC behavioral functional assessment framework, what does 'C' represent?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Consequences that reinforce or maintain the target behavior",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cognitive triads of depression",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Catecholamine synaptic neurotransmitters",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Catatonic waxy flexibility",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "In ABC analysis, C stands for Consequences (reinforcing contingencies that follow the behavior).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q15",
-      "type": "multiple_choice",
-      "question": "Which culturally specific syndrome recognized in Latin America involves trembling, screaming, crying, and dissociative seizures following severe interpersonal distress?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Ataque de nervios",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Taijin kyofusho",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Koro",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Amok",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Ataque de nervios is a cultural idiom of distress characterized by dramatic emotional and motor discharge.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q16",
-      "type": "multiple_choice",
-      "question": "The MMPI-2 personality inventory was constructed using which psychometric development methodology?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Empirical criterion keying",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Pure psychodynamic dream analysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Phrenological skull palpation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Unstructured projective inkblot scoring",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Empirical criterion keying selects test items based on their statistical ability to discriminate clinical groups from controls.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q17",
-      "type": "multiple_choice",
-      "question": "On the MMPI-2, what does an abnormally elevated 'L' (Lie) scale score indicate?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The respondent is presenting themselves in an unrealistically virtuous, flawless light ('faking good')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The respondent is experiencing active auditory command hallucinations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The respondent is severely depressed and suicidal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The respondent is faking severe psychotic symptoms ('faking bad')",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The L scale detects naive defensiveness and denial of universal human moral shortcomings.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q18",
-      "type": "multiple_choice",
-      "question": "What is the foundational premise of the 'Projective Hypothesis' underlying tests like the Rorschach and TAT?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Individuals project their unconscious conflicts, fears, and motives onto ambiguous, unstructured stimuli",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Personality can only be measured by assessing heart rate variability",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Inkblots emit electromagnetic radiation that stimulates the pineal gland",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Patients with high intelligence cannot see visual colors",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The projective hypothesis posits that ambiguous stimuli prompt individuals to project latent psychological dynamics.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q19",
-      "type": "multiple_choice",
-      "question": "Which major index score of the WAIS-IV intellectual battery evaluates temporary active manipulation of mental information?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Working Memory Index (WMI)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Verbal Comprehension Index (VCI)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Processing Speed Index (PSI)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Perceptual Reasoning Index (PRI)",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Working Memory Index measures short-term retention and mental manipulation of verbal and numeric data.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q20",
-      "type": "multiple_choice",
-      "question": "What biological signal does Functional Magnetic Resonance Imaging (fMRI) detect to map regional brain activity during clinical tasks?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Blood Oxygen Level Dependent (BOLD) hemodynamic signals",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Electrochemical spinal tap pressure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Surface skin conductance and galvanic sweating",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Serum cortisol concentration in the bloodstream",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "fMRI tracks regional oxygenated blood flow changes (the BOLD response) associated with localized neural firing.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q21",
-      "type": "multiple_choice",
-      "question": "Why is high comorbidity across DSM disorders considered a scientific challenge to the categorical model?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It suggests that distinct categories may share common transdiagnostic dimensions rather than separate disease entities",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It proves that clinical psychology is completely non-scientific",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It indicates that patients are lying during assessment interviews",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It demonstrates that medication is 100 percent ineffective",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "High co-occurrence indicates shared underlying vulnerability dimensions (e.g., negative emotionality/neuroticism).",
+      "explanation": "Wakefield bridges objective evolutionary/functional breakdown with social value judgments of harm.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q22",
+      "id": "q_ab_ch1_4",
       "type": "multiple_choice",
-      "question": "What is the 'Triangulation Principle' in comprehensive psychological assessment?",
+      "question": "Who pioneered 18th/19th-century 'moral treatment'—unchaining asylum patients and advocating humane, respectful care?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Synthesizing data across clinical interviews, standardized objective testing, and behavioral/collateral observation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Administering the same test three times on three consecutive days",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Interviewing the patient, their spouse, and their attorney simultaneously",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Using three separate brain scanners on the same afternoon",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Philippe Pinel, William Tuke, and Dorothea Dix", "isCorrect": true },
+        { "id": "b", "text": "Sigmund Freud and Carl Jung", "isCorrect": false },
+        { "id": "c", "text": "Hans Eysenck and Raymond Cattell", "isCorrect": false },
+        { "id": "d", "text": "Walter Mischel and Albert Bandura", "isCorrect": false }
       ],
-      "explanation": "Triangulation integrates multiple independent data sources to arrive at an accurate, robust clinical formulation.",
+      "explanation": "Moral treatment replaced chains and dungeons with humane dignity and structured community care.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch1_5",
+      "type": "true_false",
+      "question": "Epidemiological evidence shows that the vast majority of individuals with mental disorders are violent.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False! Most people with mental illness are nonviolent and are actually at higher risk of being victims of violence.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch1_6",
+      "type": "multiple_choice",
+      "question": "What does George Engel's Biopsychosocial Model emphasize?",
+      "options": [
+        { "id": "a", "text": "Psychological disorders emerge from dynamic interactions among biological, psychological, and sociocultural factors", "isCorrect": true },
+        { "id": "b", "text": "Every disorder has a single simple brain-chemical cause", "isCorrect": false },
+        { "id": "c", "text": "Social context never influences mental health", "isCorrect": false },
+        { "id": "d", "text": "Biology plays zero role in schizophrenia", "isCorrect": false }
+      ],
+      "explanation": "Integrating genes/circuits, thought/coping habits, and social environment avoids reductionism.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch1_7",
+      "type": "multiple_choice",
+      "question": "In the diathesis-stress model, what is a 'diathesis'?",
+      "options": [
+        { "id": "a", "text": "A pre-existing vulnerability (genetic, neurobiological, or cognitive) that increases susceptibility when stress occurs", "isCorrect": true },
+        { "id": "b", "text": "An acute job layoff or car crash", "isCorrect": false },
+        { "id": "c", "text": "A type of medication", "isCorrect": false },
+        { "id": "d", "text": "A DSM billing code", "isCorrect": false }
+      ],
+      "explanation": "Diatheses interact with life stressors to cross symptom thresholds.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch1_8",
+      "type": "multiple_choice",
+      "question": "In developmental psychopathology, what does 'equifinality' mean?",
+      "options": [
+        { "id": "a", "text": "Different causal pathways and experiences can lead to the same clinical outcome (e.g., depression)", "isCorrect": true },
+        { "id": "b", "text": "One risk factor leads to diverse outcomes", "isCorrect": false },
+        { "id": "c", "text": "Everyone has identical childhoods", "isCorrect": false },
+        { "id": "d", "text": "Disorders never improve", "isCorrect": false }
+      ],
+      "explanation": "Equifinality = many roads to one destination; multifinality = one starting point branching into many outcomes.",
       "xpReward": 10,
       "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch1_9",
+      "type": "true_false",
+      "question": "Epigenetic mechanisms allow chronic stress or nurturing caregiving to alter gene expression (turning genes up or down) without changing the underlying DNA sequence.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Epigenetics illustrates how environment and biology literally talk to each other.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch1_10",
+      "type": "multiple_choice",
+      "question": "What major improvement did DSM-III (1980) introduce that carried through to DSM-5-TR?",
+      "options": [
+        { "id": "a", "text": "Explicit, observable diagnostic criteria and duration rules that greatly improved inter-rater diagnostic reliability", "isCorrect": true },
+        { "id": "b", "text": "Eliminating all diagnostic criteria", "isCorrect": false },
+        { "id": "c", "text": "Relying solely on Freudian dream symbols", "isCorrect": false },
+        { "id": "d", "text": "Replacing therapy with brain surgery", "isCorrect": false }
+      ],
+      "explanation": "Standardized criteria gave clinicians and researchers a shared, reliable language.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch1_11",
+      "type": "multiple_choice",
+      "question": "What does 'comorbidity' mean in clinical diagnosis?",
+      "options": [
+        { "id": "a", "text": "The simultaneous presence of two or more diagnosed disorders in the same individual", "isCorrect": true },
+        { "id": "b", "text": "Complete absence of symptoms", "isCorrect": false },
+        { "id": "c", "text": "Two clinicians disagreeing on a diagnosis", "isCorrect": false },
+        { "id": "d", "text": "A disorder caused only by grief", "isCorrect": false }
+      ],
+      "explanation": "High comorbidity across DSM categories motivated dimensional frameworks like HiTOP.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch1_12",
+      "type": "multiple_choice",
+      "question": "Why do critics worry about arbitrary 'polythetic' cutoffs in the DSM (e.g., needing 5 of 9 symptoms for MDD)?",
+      "options": [
+        { "id": "a", "text": "Someone with 4 severe symptoms may still suffer and need care, while two people with 5+ symptoms may share almost no identical symptoms", "isCorrect": true },
+        { "id": "b", "text": "Because 5 is too easy to count", "isCorrect": false },
+        { "id": "c", "text": "Because depression only has 1 symptom", "isCorrect": false },
+        { "id": "d", "text": "Because cutoffs never change across DSM editions", "isCorrect": false }
+      ],
+      "explanation": "Rigid binary cutoffs obscure continuous severity and within-category heterogeneity.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch1_13",
+      "type": "multiple_choice",
+      "question": "Which international manual published by the World Health Organization parallels the DSM-5-TR globally?",
+      "options": [
+        { "id": "a", "text": "ICD-11 (International Classification of Diseases, 11th Revision)", "isCorrect": true },
+        { "id": "b", "text": "MMPI-3", "isCorrect": false },
+        { "id": "c", "text": "NEO-PI-R", "isCorrect": false },
+        { "id": "d", "text": "R-PAS", "isCorrect": false }
+      ],
+      "explanation": "The ICD-11 harmonizes global medical and mental health coding.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch1_14",
+      "type": "multiple_choice",
+      "question": "In the NIMH Research Domain Criteria (RDoC) matrix, how are mental health mechanisms studied?",
+      "options": [
+        { "id": "a", "text": "Across six transdiagnostic functional domains (like Negative Valence & Positive Valence) measured from genes and circuits up to behavior", "isCorrect": true },
+        { "id": "b", "text": "Strictly within isolated DSM-5-TR billing boxes", "isCorrect": false },
+        { "id": "c", "text": "Using only inkblots", "isCorrect": false },
+        { "id": "d", "text": "Ignoring brain circuitry completely", "isCorrect": false }
+      ],
+      "explanation": "RDoC links neurobiology to dimensional psychological processes across traditional diagnoses.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch1_15",
+      "type": "multiple_choice",
+      "question": "In the HiTOP (Hierarchical Taxonomy of Psychopathology) model, which broad spectrum encompasses depression, generalized anxiety, panic, and PTSD?",
+      "options": [
+        { "id": "a", "text": "Internalizing spectrum", "isCorrect": true },
+        { "id": "b", "text": "Externalizing spectrum", "isCorrect": false },
+        { "id": "c", "text": "Thought Disorder spectrum", "isCorrect": false },
+        { "id": "d", "text": "Somatoform spectrum exclusively", "isCorrect": false }
+      ],
+      "explanation": "Internalizing distress explains why mood, anxiety, and trauma symptoms cluster so strongly.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch1_16",
+      "type": "multiple_choice",
+      "question": "What does the 'p-factor' represent in HiTOP and developmental psychopathology?",
+      "options": [
+        { "id": "a", "text": "A general, overarching vulnerability factor to experience psychopathology across multiple spectra", "isCorrect": true },
+        { "id": "b", "text": "A specific phobia of pigeons", "isCorrect": false },
+        { "id": "c", "text": "Physical pain threshold only", "isCorrect": false },
+        { "id": "d", "text": "Personality perfectionism", "isCorrect": false }
+      ],
+      "explanation": "Analogous to 'g' in intelligence, 'p' reflects shared transdiagnostic vulnerability (such as emotion dysregulation).",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch1_17",
+      "type": "true_false",
+      "question": "David Barlow's Unified Protocol (UP) is a transdiagnostic CBT treatment targeting shared emotion-regulation deficits across anxiety, depression, and related disorders.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Transdiagnostic therapies streamline care for comorbid presentations.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch1_18",
+      "type": "multiple_choice",
+      "question": "Why do clinicians use 'person-first' or respectful language (e.g., 'a person with bipolar disorder' rather than 'a bipolar')?",
+      "options": [
+        { "id": "a", "text": "To recognize the person's full humanity and avoid reducing their identity to a diagnostic label", "isCorrect": true },
+        { "id": "b", "text": "Because DSM forbids mentioning diagnoses", "isCorrect": false },
+        { "id": "c", "text": "To make clinical notes longer", "isCorrect": false },
+        { "id": "d", "text": "Because labels never carry stigma", "isCorrect": false }
+      ],
+      "explanation": "Respectful language reduces stigma and supports recovery identity.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch1_19",
+      "type": "multiple_choice",
+      "question": "Why is ruling out medical conditions (like hypothyroidism or medication side effects) required in DSM-5-TR before diagnosing Major Depressive Disorder?",
+      "options": [
+        { "id": "a", "text": "Because treatable medical or substance conditions can directly mimic psychiatric symptoms", "isCorrect": true },
+        { "id": "b", "text": "Because thyroid disorders never affect mood", "isCorrect": false },
+        { "id": "c", "text": "To delay treatment needlessly", "isCorrect": false },
+        { "id": "d", "text": "Because RDoC forbids medical exams", "isCorrect": false }
+      ],
+      "explanation": "Differential medical screening prevents missing reversible physical causes.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch1_20",
+      "type": "multiple_choice",
+      "question": "If two siblings grow up in the same home, yet one has high genetic vulnerability for bipolar disorder and stays well until severe college sleep deprivation, which model explains this?",
+      "options": [
+        { "id": "a", "text": "Diathesis-stress model", "isCorrect": true },
+        { "id": "b", "text": "Pure demonological model", "isCorrect": false },
+        { "id": "c", "text": "Deinstitutionalization model", "isCorrect": false },
+        { "id": "d", "text": "Moral treatment model", "isCorrect": false }
+      ],
+      "explanation": "Underlying biological vulnerability interacted with acute circadian/sleep stress to trigger symptoms.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

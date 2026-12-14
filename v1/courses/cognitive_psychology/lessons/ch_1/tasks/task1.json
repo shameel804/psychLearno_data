@@ -1,12 +1,13 @@
 {
   "id": "task1",
   "chapterId": "ch_1",
-  "title": "Deconstructing Donders' Subtraction Method: Chronometric Experiment Analysis",
-  "description": "Analyze raw millisecond response latency datasets across simple, go/no-go, and choice reaction tasks to quantify human decision and discrimination processing stages.",
-  "estimatedMinutes": 12,
-  "problemStatement": "A cognitive psychology laboratory collects reaction time data on 100 healthy young adults across three chronometric conditions:\n\n* **Condition A (Simple RT)**: Mean latency = 195 ms (SD = 18 ms).\n* **Condition B (Choice RT - 2 Stimuli / 2 Responses)**: Mean latency = 345 ms (SD = 32 ms).\n* **Condition C (Go/No-Go Discrimination)**: Mean latency = 270 ms (SD = 25 ms).\n\n### Your Analytical Mission:\n1. **Stage Isolation**: Apply Donders' subtraction method to calculate the exact estimated duration of:\n   * *Stimulus Discrimination Time* (Condition C minus Condition A).\n   * *Response Selection Time* (Condition B minus Condition C).\n2. **Assumption of Pure Insertion**: Critically evaluate the core assumption underlying Donders' method: *Pure Insertion* (the belief that adding a processing stage does not alter the execution duration of existing baseline stages). Provide one empirical reason why this assumption might be violated in human neural networks.\n3. **Practical Application**: Predict how an increase in stimulus degradation (e.g., presenting low-contrast stimuli) would alter Condition A versus Condition C according to Sternberg's Additive Factors Logic.",
+  "title": "Donders Subtraction Design",
+  "description": "Design a reaction-time experiment to isolate the duration of a single mental decision step.",
+  "estimatedMinutes": 15,
+  "problemStatement": "Suppose you want to measure how long it takes a reader to decide whether a word is an animal or a piece of furniture. Using Franciscus Donders's subtraction logic, describe two tasks—one baseline task and one decision task—whose reaction-time difference isolates semantic categorization.",
   "hints": [
-    "Hint 1: Recall that Stimulus Discrimination = Condition C (270 ms) - Condition A (195 ms).",
-    "Hint 2: Pure insertion assumes that introducing a choice does not disrupt or accelerate the basic sensory detection or motor execution components."
+    "Task A (baseline): Press a key as soon as ANY word flashes on screen (simple detection + motor press).",
+    "Task B (choice): Press Left for animal, Right for furniture (detection + categorization + motor choice).",
+    "Subtracting Task A from Task B estimates categorization + response-selection time."
   ]
 }

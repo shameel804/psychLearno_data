@@ -1,189 +1,77 @@
 {
   "id": "sq_personality_psychology_2",
-  "title": "The Dynamic Crucible: Neurobiology, Psychodynamics & Humanistic Strivings",
-  "triggerChapterIndex": 4,
+  "title": "Freud, Humanism & CAPS Clinic",
+  "triggerChapterIndex": 5,
   "metadata": {
     "type": "scenario_analysis"
   },
   "questions": [
     {
-      "id": "sq2_q1",
+      "id": "sq_pp_2_q1",
       "type": "multiple_choice",
-      "question": "Scenario 1: Nathan is easily startled by sudden changes, experiences acute social avoidance, and freezes when critiqued. According to Jeffrey Gray's Reinforcement Sensitivity Theory (RST), which neural system is predominantly hyperactive?",
+      "question": "An angry employee gets yelled at by her boss, bites her tongue at work, and then snaps irritably at her dog when she gets home. Which Freudian defense mechanism is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Behavioral Approach System (BAS)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Behavioral Inhibition System (BIS) and Fight-Flight-Freeze System (FFFS)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The Ventral Tegmental Dopaminergic Loop",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Default Mode Self-Actualization Network",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Displacement", "isCorrect": true },
+        { "id": "b", "text": "Sublimation", "isCorrect": false },
+        { "id": "c", "text": "Reaction formation", "isCorrect": false },
+        { "id": "d", "text": "Self-actualization", "isCorrect": false }
       ],
-      "explanation": "Gray's RST posits that the BIS manages conflict and anxiety, while the FFFS mediates defensive avoidance and freeze reactions to threat.",
-      "xpReward": 20,
+      "explanation": "Displacement redirects an impulse from a threatening target (the boss) onto a safer substitute target.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_pp_2_q2",
+      "type": "multiple_choice",
+      "question": "In Carl Rogers's humanistic theory, what happens when parents offer love and approval ONLY when a child hides real feelings and obeys rigid expectations?",
+      "options": [
+        { "id": "a", "text": "Conditions of worth create incongruence between the real self and ideal self", "isCorrect": true },
+        { "id": "b", "text": "Unconditional positive regard guarantees immediate self-actualization", "isCorrect": false },
+        { "id": "c", "text": "The child develops a strong BAS", "isCorrect": false },
+        { "id": "d", "text": "Projection disappears completely", "isCorrect": false }
+      ],
+      "explanation": "Conditions of worth teach people to disown authentic feelings in order to earn conditional acceptance.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq2_q2",
+      "id": "sq_pp_2_q3",
       "type": "multiple_choice",
-      "question": "Scenario 2: An aggressive corporate raider channels intense competitive and hostile urges into building an ultra-successful non-profit boxing gym for at-risk youth. In psychodynamic theory, which mature defense mechanism is operating?",
+      "question": "How did Walter Mischel and Yuichi Shoda resolve the 'person-situation debate' with their CAPS model?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Projection",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Sublimation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Reaction Formation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Repression",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Stability lies in stable 'if [situation] → then [behavior]' signatures, not acting identically in every situation", "isCorrect": true },
+        { "id": "b", "text": "Traits don't exist at all; only random luck exists", "isCorrect": false },
+        { "id": "c", "text": "People behave identically at funerals and parties", "isCorrect": false },
+        { "id": "d", "text": "Only projective tests measure situations", "isCorrect": false }
       ],
-      "explanation": "Sublimation is the transformation of socially unacceptable aggressive or sexual impulses into constructive, culturally valued achievements.",
-      "xpReward": 20,
+      "explanation": "CAPS bridges traits and situations via stable contextual behavioral profiles.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq2_q3",
-      "type": "multiple_choice",
-      "question": "Scenario 3: Behavioral genetics studies of monozygotic (identical) twins reared apart versus together consistently reveal an average personality trait heritability estimate of approximately:",
+      "id": "sq_pp_2_q4",
+      "type": "true_false",
+      "question": "Alfred Adler emphasized 'striving for superiority' (overcoming inferiority feelings and developing social interest) rather than solely sexual instincts.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "0.05 to 0.10 (almost purely environmental)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "0.40 to 0.50 (roughly 40-50% of variance explained by genetics)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "0.95 to 0.99 (almost purely genetic)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "0.00 (traits have no biological component)",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Replicated twin studies across diverse cultures establish that Big Five personality traits exhibit roughly 40% to 50% heritability.",
-      "xpReward": 20,
-      "difficulty": 2
+      "explanation": "True. Adler's Individual Psychology pioneered social interest, inferiority/compensation, and early holistic lifestyle goals.",
+      "xpReward": 15,
+      "difficulty": 1
     },
     {
-      "id": "sq2_q4",
+      "id": "sq_pp_2_q5",
       "type": "multiple_choice",
-      "question": "Scenario 4: A college student passionately loves playing acoustic guitar for hours in private, but when signed to a commercial contract that pays her per streamed hour with mandatory production quotas, her intrinsic enjoyment collapses. Which Self-Determination Theory (SDT) principle explains this phenomenon?",
+      "question": "In Dan McAdams's narrative identity research, what is a 'redemption sequence' in a person's life story?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Overjustification Effect undermining perceived Autonomy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Superego Cathexis Failure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Ascending Reticular Activating System Fatigue",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Ego Fixation at the Oral Stage",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Framing a painful negative event as leading to personal growth, wisdom, or renewed purpose", "isCorrect": true },
+        { "id": "b", "text": "Turning a joyful memory into tragic despair (contamination)", "isCorrect": false },
+        { "id": "c", "text": "Forgetting childhood completely", "isCorrect": false },
+        { "id": "d", "text": "Scoring high on Neuroticism", "isCorrect": false }
       ],
-      "explanation": "Deci and Ryan's SDT demonstrates that external tangible rewards tied to performance quotas can shift the perceived locus of causality from internal to external, damaging autonomy.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q5",
-      "type": "multiple_choice",
-      "question": "Scenario 5: In Carl Rogers' Person-Centered Theory, what is the primary consequence of experiencing severe 'Conditions of Worth' during childhood?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Immediate regression to infant motor reflexes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Incongruence between the Real Self and the Ideal Self, generating psychological distress",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "A permanent drop in baseline extraversion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The complete eradication of unconscious archetypes",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Conditions of worth teach children that they are only acceptable when meeting specific standards, creating incongruence between their authentic experience and their self-concept.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q6",
-      "type": "multiple_choice",
-      "question": "Scenario 6: Viktor Frankl argued that when individuals fail to discover meaningful purpose in their lives, they experience a profound void characterized by apathy, boredom, and existential despair. Frankl labeled this state the:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Oedipal Complex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Existential Vacuum",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Thanatos Drive",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Shadow Projection",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Frankl described the existential vacuum as the inner emptiness arising from lack of meaning, often manifesting as depression, aggression, or addiction.",
-      "xpReward": 20,
+      "explanation": "Redemption narratives strongly correlate with generativity, resilience, and psychological well-being.",
+      "xpReward": 15,
       "difficulty": 2
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "sq_anxiety_and_mood_disorders_1",
-  "title": "The Diagnostic Detective: Foundations & Phobic Loops",
-  "triggerChapterIndex": 1,
+  "title": "Panic vs. Medical Mimics Triage",
+  "triggerChapterIndex": 2,
   "metadata": {
     "type": "case_study"
   },
@@ -9,212 +9,70 @@
     {
       "id": "sq1_q1",
       "type": "multiple_choice",
-      "question": "Case 1: A 27-year-old teacher jumps and screams when an eraser drops behind her, experiencing heart palpitations and sweating before realizing what made the noise. Which neural highway was engaged first?",
+      "question": "To diagnose DSM-5 Panic Disorder, what must follow at least one unexpected panic attack for ≥ 1 month?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The subcortical 'Low Road' (Thalamus directly to Lateral Amygdala)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The cortical 'High Road' via the prefrontal association cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The corticospinal voluntary motor tract exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The spinothalamic temperature pathway",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Persistent worry about additional attacks/consequences OR significant maladaptive behavioral change", "isCorrect": true },
+        { "id": "b", "text": "At least 10 nocturnal attacks per week", "isCorrect": false },
+        { "id": "c", "text": "Complete loss of consciousness during every attack", "isCorrect": false },
+        { "id": "d", "text": "Presence of visual hallucinations", "isCorrect": false }
       ],
-      "explanation": "The subcortical low road transmits crude, rapid threat signals directly from the thalamus to the amygdala in ~12 ms, before conscious recognition.",
-      "xpReward": 20,
+      "explanation": "Panic Disorder requires recurrent unexpected panic attacks plus ≥ 1 month of persistent concern/worry about future attacks or maladaptive avoidance.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
       "id": "sq1_q2",
       "type": "multiple_choice",
-      "question": "Case 2: A 32-year-old accountant has spent 8 months worrying uncontrollably about potential IRS audits, family health, and minor traffic delays, experiencing chronic neck tension and insomnia. What is the most appropriate DSM-5-TR diagnosis?",
+      "question": "Which medical condition most closely mimics panic attacks and must be ruled out with TSH screening?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Generalized Anxiety Disorder (GAD)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Acute Stress Disorder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Blood-Injection-Injury Phobia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Delusional Disorder",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Hyperthyroidism", "isCorrect": true },
+        { "id": "b", "text": "Osteoarthritis", "isCorrect": false },
+        { "id": "c", "text": "Iron-deficiency anemia alone", "isCorrect": false },
+        { "id": "d", "text": "Cataracts", "isCorrect": false }
       ],
-      "explanation": "Uncontrollable worry across multiple domains for at least 6 months with motor tension and sleep disturbance meets criteria for GAD.",
-      "xpReward": 20,
-      "difficulty": 1
+      "explanation": "Hyperthyroidism elevates sympathetic tone, causing tachycardia, tremor, sweating, and anxiety that mimic panic.",
+      "xpReward": 15,
+      "difficulty": 2
     },
     {
       "id": "sq1_q3",
       "type": "multiple_choice",
-      "question": "Case 3: A patient reports that whenever they encounter a dog (CS), their heart races and they run across the street (avoidance), feeling immediate relief. In Mowrer's Two-Factor model, what maintains this avoidance?",
+      "question": "In Clark's cognitive model of panic, what transforms benign bodily sensations (e.g., skipped heartbeat) into a full panic attack?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Negative reinforcement: immediate reduction of distress reinforces the avoidance habit and prevents extinction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Positive punishment delivered by bystanders",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Spontaneous decay of hippocampal acetylcholine",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Classical conditioning of the vagus nerve",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Catastrophic misinterpretation of the sensation as an imminent catastrophe (e.g., heart attack, suffocation)", "isCorrect": true },
+        { "id": "b", "text": "Excessive parasympathetic vagal tone", "isCorrect": false },
+        { "id": "c", "text": "Suppression of norepinephrine in the locus coeruleus", "isCorrect": false },
+        { "id": "d", "text": "Complete absence of interoceptive awareness", "isCorrect": false }
       ],
-      "explanation": "Escaping or avoiding removes the aversive emotional state, providing negative reinforcement that strengthens future avoidance.",
-      "xpReward": 20,
+      "explanation": "Catastrophic misinterpretation triggers sympathetic arousal, which amplifies the very physical sensations the person fears.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
       "id": "sq1_q4",
-      "type": "multiple_choice",
-      "question": "Case 4: An engineer presents with resting tachycardia, bilateral hand tremors, and weight loss. Laboratory panels reveal TSH is suppressed at 0.04 mIU/L and free T4 is elevated. What clinical action is mandated?",
+      "type": "true_false",
+      "question": "True or False: Agoraphobia in DSM-5 can be diagnosed independently even if the individual does not meet full criteria for Panic Disorder.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Referral to endocrinology for hyperthyroidism treatment; rule out secondary anxiety attributable to a medical condition",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Immediate initiation of exposure therapy for specific phobia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Prescribing high-dose benzodiazepines without medical workup",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Diagnosing agoraphobia without panic disorder",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "True", "isCorrect": true },
+        { "id": "b", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Thyrotoxicosis directly accelerates metabolic and adrenergic physiology, mimicking anxiety; medical etiologies must be addressed first.",
-      "xpReward": 20,
+      "explanation": "DSM-5 separated Agoraphobia from Panic Disorder; if both criteria are met, both diagnoses are assigned.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
       "id": "sq1_q5",
       "type": "multiple_choice",
-      "question": "Case 5: A client with severe Social Anxiety Disorder grips a pen tightly with both hands during staff meetings and rehearses sentences in his head before speaking. How are these actions categorized?",
+      "question": "Which exercise is a classic interoceptive exposure used in CBT for Panic Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Overt and covert safety behaviors that maintain anxiety by preventing disconfirmation of catastrophic beliefs",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Adaptive executive functioning tools recommended by DSM-5-TR",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Motor tics indicating a basal ganglia movement disorder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Evidence of full clinical remission",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Breathing through a narrow coffee straw for 60–90 seconds to induce dyspnea", "isCorrect": true },
+        { "id": "b", "text": "Carrying a benzodiazepine pill in every pocket for reassurance", "isCorrect": false },
+        { "id": "c", "text": "Checking pulse every 5 minutes to ensure heart rate stays under 80 bpm", "isCorrect": false },
+        { "id": "d", "text": "Avoiding all caffeine and aerobic exercise permanently", "isCorrect": false }
       ],
-      "explanation": "Clutching the pen and mental rehearsal are safety behaviors that prevent the client from realizing social situations are inherently safe.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q6",
-      "type": "multiple_choice",
-      "question": "Case 6: A phobic patient faints in doctor's offices whenever an intravenous needle is inserted, showing an initial brief heart rate spike followed by bradycardia and hypotension. Which phobia subtype is this?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Blood-Injection-Injury (BII) Phobia with vasovagal syncope",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Situational Phobia with hypertensive crisis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Natural Environment Phobia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Agoraphobia with catatonia",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "BII phobia features a distinct biphasic vasovagal response that drops heart rate and cerebral perfusion, causing fainting.",
-      "xpReward": 20,
+      "explanation": "Straw breathing safely elicits breathlessness so the client learns the sensation is uncomfortable rather than fatal.",
+      "xpReward": 15,
       "difficulty": 1
-    },
-    {
-      "id": "sq1_q7",
-      "type": "multiple_choice",
-      "question": "Case 7: Chronic unmitigated stress leads to sustained hypercortisolemia. What structural impact does this exert on the patient's hippocampus?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Dendritic retraction, loss of synaptic spines, and suppressed adult neurogenesis in the dentate gyrus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hypertrophy and three-fold enlargement of the hippocampus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Conversion of pyramidal cells into bone tissue",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total elimination of all blood vessels in the brainstem",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Glucocorticoid neurotoxicity from chronic high cortisol damages hippocampal pyramidal neurons and impairs HPA negative feedback shutoff.",
-      "xpReward": 20,
-      "difficulty": 2
     }
   ]
 }

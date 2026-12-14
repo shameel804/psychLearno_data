@@ -1,668 +1,282 @@
 {
   "id": "quiz_ch_5",
   "chapterId": "ch_5",
-  "title": "Chapter 5 Mastery Quiz: Memory Distortion, Eyewitness Testimony & Metacognition",
-  "description": "Assess your mastery of reconstructive memory, Bartlett's schemas, the misinformation effect, DRM false memory, flashbulb memory, and metamemory monitoring.",
+  "title": "Chapter 5 Mastery Quiz",
+  "description": "Assess your understanding of long-term memory systems, encoding, retrieval, interference, and distortion.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch5_q1",
       "type": "multiple_choice",
-      "question": "What core conclusion did Sir Frederic Bartlett draw from his 1932 'War of the Ghosts' repeated reproduction experiments?",
+      "question": "Remembering the exact taste of the birthday cake and who sat next to you at your 10th birthday party relies on:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Memory is an active, reconstructive process influenced by cultural schemas, rather than an exact reproductive recording",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Human memory never drops below 95% accuracy regardless of time delay",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "British participants had superior acoustic memory for native languages",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All memories are erased after 30 days unless reinforced with electric shocks",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Episodic memory", "isCorrect": true },
+        { "id": "opt2", "text": "Procedural memory", "isCorrect": false },
+        { "id": "opt3", "text": "Iconic memory", "isCorrect": false },
+        { "id": "opt4", "text": "Repetition priming", "isCorrect": false }
       ],
-      "explanation": "Bartlett proved that memory retrieval is an imaginative reconstruction where people use schematic frameworks to fill in missing details.",
+      "explanation": "Episodic memory stores autobiographical events tied to personal time and place.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q2",
       "type": "multiple_choice",
-      "question": "In Bartlett's schema theory, what term refers to modifying unfamiliar cultural details into familiar, culturally acceptable concepts (such as transforming 'canoes' into 'boats')?",
+      "question": "Which type of long-term memory enables you to ride a bicycle or tie your shoes smoothly without consciously reciting verbal rules?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Assimilation (Rationalization)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Leveling",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pure insertion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Serial exhaustion",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Procedural (implicit) memory", "isCorrect": true },
+        { "id": "opt2", "text": "Episodic memory", "isCorrect": false },
+        { "id": "opt3", "text": "Semantic memory", "isCorrect": false },
+        { "id": "opt4", "text": "Echoic memory", "isCorrect": false }
       ],
-      "explanation": "Assimilation or rationalization is the reconstructive distortion where unfamiliar or anomalous story elements are changed to conform with existing cultural schemas.",
+      "explanation": "Procedural memory is an implicit, nondeclarative system for motor and cognitive skills.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q3",
       "type": "multiple_choice",
-      "question": "In Brewer and Treyens' (1981) classic 'office memory' study, what unexpected false memory was reported by nearly a third of the participants?",
+      "question": "Why could Patient H.M. improve at mirror-drawing motor tasks across days despite having zero conscious memory of ever seeing the apparatus?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Falsely remembering seeing books on the shelves when none were present",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Falsely reporting that a fire broke out during the test",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Falsely believing the office was inside a submarine",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Falsely remembering seeing an elephant under the desk",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Hippocampal damage impaired explicit episodic encoding while sparing basal ganglia/cerebellar implicit procedural memory", "isCorrect": true },
+        { "id": "opt2", "text": "His iconic memory lasted 4 days", "isCorrect": false },
+        { "id": "opt3", "text": "He faked amnesia", "isCorrect": false },
+        { "id": "opt4", "text": "Mirror drawing relies solely on semantic memory", "isCorrect": false }
       ],
-      "explanation": "Because books are strongly expected in an academic office schema, participants falsely inferred their presence during reconstructive recall.",
+      "explanation": "H.M. demonstrated a classic dissociation between explicit and implicit memory systems.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q4",
       "type": "multiple_choice",
-      "question": "In Loftus and Palmer's (1974) car crash experiment, which verb in the post-event question generated the highest estimated vehicular speed (40.5 mph)?",
+      "question": "According to Craik and Lockhart's levels-of-processing framework, which question about the word 'TIGER' produces the best later recall?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'Smashed'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "'Hit'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "'Contacted'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "'Bumped'",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "'Does a tiger fit into the sentence: The ___ stalked through the tall grass?' (semantic)", "isCorrect": true },
+        { "id": "opt2", "text": "'Is the word printed in capital letters?' (structural)", "isCorrect": false },
+        { "id": "opt3", "text": "'Does the word rhyme with LIGER?' (phonemic)", "isCorrect": false },
+        { "id": "opt4", "text": "'How many vowels are in the word?' (orthographic)", "isCorrect": false }
       ],
-      "explanation": "The verb 'smashed' implies intense kinetic violence, causing participants to estimate significantly higher vehicle speeds than verbs like 'contacted' (31.8 mph).",
+      "explanation": "Deep semantic processing builds richer associative links than shallow visual or sound checks.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q5",
       "type": "multiple_choice",
-      "question": "When participants in the Loftus & Palmer study were asked one week later if they saw broken glass, what did the results demonstrate?",
+      "question": "What is the 'self-reference effect' in memory?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Significantly more participants in the 'smashed' group falsely recalled broken glass, proving that post-event wording alters the memory trace",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Every participant correctly remembered that there was no broken glass",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Only participants with brain damage reported broken glass",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Participants in the 'contacted' group saw more glass than the 'smashed' group",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Information related personally to yourself is remembered noticeably better than general semantic information", "isCorrect": true },
+        { "id": "opt2", "text": "People only remember their own names", "isCorrect": false },
+        { "id": "opt3", "text": "Egocentric children cannot form episodic memories", "isCorrect": false },
+        { "id": "opt4", "text": "Self-testing hurts exam scores", "isCorrect": false }
       ],
-      "explanation": "Misleading post-event information altered participants' episodic memory representation, implanting false details like broken glass.",
+      "explanation": "Connecting new concepts to personal self-schemas provides exceptionally rich retrieval cues.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q6",
       "type": "multiple_choice",
-      "question": "What is the 'Misinformation Effect' in cognitive psychology?",
+      "question": "Why does Robert Bjork call spacing, interleaving, and self-testing 'desirable difficulties'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The distortion of an episodic memory by misleading information introduced after the event has occurred",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The inability to understand foreign languages without subtitles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Deliberately lying to police officers during an interrogation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A total loss of autobiographical memory caused by physical trauma",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "They feel more effortful during study yet dramatically strengthen durable long-term retention and transfer", "isCorrect": true },
+        { "id": "opt2", "text": "They guarantee immediate 100% scores on Day 1", "isCorrect": false },
+        { "id": "opt3", "text": "They make studying feel effortless like rereading", "isCorrect": false },
+        { "id": "opt4", "text": "They prevent sleep consolidation", "isCorrect": false }
       ],
-      "explanation": "The misinformation effect occurs when erroneous post-event information impairs memory accuracy for the original observed event.",
+      "explanation": "Rereading creates a misleading 'illusion of competence', whereas effortful retrieval builds lasting memory.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch5_q7",
-      "type": "multiple_choice",
-      "question": "According to Marcia Johnson's Source Monitoring Framework, what is 'Source Misattribution'?",
+      "type": "true_false",
+      "question": "In Roediger and Karpicke's testing-effect studies, students who reread material four times felt MORE confident than students who practiced retrieval—even though the retrieval group remembered much more a week later.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Recalling information accurately while mistakenly attributing it to the wrong source or origin",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Forgetting the meaning of common vocabulary words",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Failing to recognize one's own reflection in a mirror",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Assigning credit to an author correctly without hesitation",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Source misattribution happens when someone remembers content but confuses whether it came from personal experience, a photograph, a suggestion, or a dream.",
+      "explanation": "Processing fluency during rereading tricks metacognition into overconfidence.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q8",
       "type": "multiple_choice",
-      "question": "What cognitive phenomenon describes 'unconscious plagiarism', where an individual generates an idea believing it is their own original thought when they actually heard it earlier?",
+      "question": "What does Tulving's encoding specificity principle predict?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Cryptomnesia",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Perseveration",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Prosopagnosia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Optic ataxia",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Memory retrieval improves when cues present at test match the context or mental cues encoded during learning", "isCorrect": true },
+        { "id": "opt2", "text": "Cues never affect recall", "isCorrect": false },
+        { "id": "opt3", "text": "Underwater study always beats classroom study", "isCorrect": false },
+        { "id": "opt4", "text": "Only visual cues work in memory", "isCorrect": false }
       ],
-      "explanation": "Cryptomnesia is a source monitoring failure where a retrieved memory is mistakenly experienced as a newly created, original thought.",
+      "explanation": "Matching external environment (context) or internal physiological/mood state aids retrieval.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q9",
       "type": "multiple_choice",
-      "question": "In forensic psychology, which of the following is categorized as an 'estimator variable' in an eyewitness identification scenario?",
+      "question": "In transfer-appropriate processing, if your final exam consists of applying concepts to solve novel case problems, what is the best way to prepare?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The presence of a visible gun creating the weapon focus effect during the crime",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The layout of photographs in a police lineup binder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The specific instructions read by the lineup detective",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Whether the lineup administrator is blind to the suspect's identity",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Practice solving and diagnosing novel case scenarios rather than memorizing isolated definitions", "isCorrect": true },
+        { "id": "opt2", "text": "Memorize the page numbers of the textbook", "isCorrect": false },
+        { "id": "opt3", "text": "Count rhyming words in the chapter", "isCorrect": false },
+        { "id": "opt4", "text": "Highlight definitions in yellow ink", "isCorrect": false }
       ],
-      "explanation": "Estimator variables are uncontrollable factors inherent to the crime scene and witness (such as weapon presence, lighting, and stress).",
+      "explanation": "Study processes should match the cognitive demands of the retrieval task.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q10",
       "type": "multiple_choice",
-      "question": "Why does presenting photos sequentially (one at a time) reduce false identifications compared to presenting them simultaneously (all at once)?",
+      "question": "Every January, you accidentally write last year's date on forms instead of the new year. This is an example of:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Sequential presentation forces absolute judgments against memory, whereas simultaneous presentation encourages relative judgments (picking the person who looks most like the perpetrator)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sequential lineups take less than 5 seconds to complete",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Simultaneous lineups destroy iconic sensory traces",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sequential lineups require the witness to be under hypnosis",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Proactive interference", "isCorrect": true },
+        { "id": "opt2", "text": "Retroactive interference", "isCorrect": false },
+        { "id": "opt3", "text": "Source monitoring", "isCorrect": false },
+        { "id": "opt4", "text": "Anterograde amnesia", "isCorrect": false }
       ],
-      "explanation": "Simultaneous lineups cause witnesses to make 'relative judgments' (selecting the best match among the photos). Sequential lineups promote absolute judgment against memory.",
+      "explanation": "Older well-learned habits interfere forward with newly updated information.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q11",
       "type": "multiple_choice",
-      "question": "In the Deese-Roediger-McDermott (DRM) paradigm, why do participants falsely remember hearing the word 'sleep' after studying words like 'bed, awake, tired, snore, dream'?",
+      "question": "What is 'retrograde amnesia' vs. 'anterograde amnesia'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Converging semantic spreading activation across the associative network hyper-activates the non-presented critical lure node",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The word 'sleep' is flashed subliminally on the projector screen",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Participants fall asleep during the experiment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The phonological loop refuses to rehearse words with more than four letters",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Retrograde impairs recalling memories from BEFORE brain injury; anterograde impairs forming NEW explicit memories after injury", "isCorrect": true },
+        { "id": "opt2", "text": "Retrograde affects only procedural skills; anterograde affects only childhood", "isCorrect": false },
+        { "id": "opt3", "text": "Both terms mean permanent loss of language", "isCorrect": false },
+        { "id": "opt4", "text": "Anterograde amnesia only lasts 3 seconds", "isCorrect": false }
       ],
-      "explanation": "Spreading activation from all presented semantic neighbors converges on the central unstated lure ('sleep'), triggering false recall and recognition.",
+      "explanation": "Patient H.M. had profound anterograde amnesia (unable to consolidate new explicit memories) plus mild graded retrograde loss.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q12",
       "type": "multiple_choice",
-      "question": "According to Fuzzy Trace Theory (Brainerd & Reyna), why is false memory in the DRM paradigm so persistent and accompanied by high confidence?",
+      "question": "Temporarily knowing you know a person's name—perhaps even its first letter or syllable count—yet being unable to retrieve it right now is:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The critical lure strongly matches the durable 'gist trace' of the list's meaning, even as the specific 'verbatim trace' fades",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Gist traces only last for 200 milliseconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Verbatim traces can only store acoustic rhymes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The hippocampus deletes all verbatim traces during daytime hours",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Tip-of-the-tongue phenomenon (blocking)", "isCorrect": true },
+        { "id": "opt2", "text": "Iconic decay", "isCorrect": false },
+        { "id": "opt3", "text": "Misattribution", "isCorrect": false },
+        { "id": "opt4", "text": "Procedural priming", "isCorrect": false }
       ],
-      "explanation": "Fuzzy Trace Theory argues that false memories occur when retrieval relies on the semantic gist trace, which the critical lure matches perfectly.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q13",
-      "type": "multiple_choice",
-      "question": "What proportion of adult participants in Loftus and Pickrell's (1995) 'Lost in the Mall' study came to falsely remember getting lost in a shopping center as a child?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Approximately 25%",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Exactly 100%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "0% (no one believed it)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Roughly 85%",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "About 25% of participants developed rich, detailed false autobiographical memories of being lost in a mall after suggestive familial prompting.",
+      "explanation": "Blocking occurs when a retrieval cue is temporarily inaccessible or shadowed by a competing neighbor.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
+      "id": "ch5_q13",
+      "type": "multiple_choice",
+      "question": "In Daniel Schacter's seven sins of memory, mistakenly believing a dream or movie scene actually happened to you is:",
+      "options": [
+        { "id": "opt1", "text": "Misattribution (source monitoring error)", "isCorrect": true },
+        { "id": "opt2", "text": "Transience", "isCorrect": false },
+        { "id": "opt3", "text": "Absent-mindedness", "isCorrect": false },
+        { "id": "opt4", "text": "Persistence", "isCorrect": false }
+      ],
+      "explanation": "Misattribution assigns a memory to the wrong time, place, or source.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
       "id": "ch5_q14",
       "type": "multiple_choice",
-      "question": "What is the defining characteristic of 'Flashbulb Memories' as originally proposed by Roger Brown and James Kulik (1977)?",
+      "question": "In Elizabeth Loftus's misinformation studies, why do leading post-event questions distort eyewitness reports?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Extremely vivid, detailed, photograph-like memories for learning of unexpected, emotionally shocking national events",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Memories created when a flashbulb goes off during photography",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Instantaneous loss of memory following head trauma",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Recalling strings of random digits after an electrical shock",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Post-event suggestions blend into reconstructive memory traces, especially when source tags fade", "isCorrect": true },
+        { "id": "opt2", "text": "Witnesses deliberately lie on every trial", "isCorrect": false },
+        { "id": "opt3", "text": "Visual memory is stored as an uneditable photograph", "isCorrect": false },
+        { "id": "opt4", "text": "Questions erase procedural memory", "isCorrect": false }
       ],
-      "explanation": "Brown and Kulik suggested that highly shocking, consequential events trigger a unique neurobiological mechanism creating permanent, indelible flashbulb memories.",
+      "explanation": "Reconstructive retrieval merges original impressions with misleading post-event details.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q15",
-      "type": "multiple_choice",
-      "question": "What did Talarico and Rubin's (2003) study of 9/11 memories prove regarding the accuracy versus confidence of flashbulb memories?",
+      "type": "true_false",
+      "question": "In the DRM false-memory paradigm, people frequently falsely 'remember' an unpresented theme word (like 'sleep' after hearing 'bed, rest, dream, blanket') with high confidence.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Flashbulb memories decay in factual accuracy just like ordinary memories, but subjective confidence in their accuracy remains uniquely elevated",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Flashbulb memories were 100% accurate even after two years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Participants forgot about 9/11 completely within three weeks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Confidence dropped to zero while accuracy remained perfect",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Talarico and Rubin showed that flashbulb memories lose factual accuracy over time at the same rate as ordinary memories; what is unique is our inflated subjective confidence.",
+      "explanation": "Spreading semantic activation and gist memory produce compelling false recognition of critical lures.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q16",
       "type": "multiple_choice",
-      "question": "In Thomas Nelson and Louis Narens' metacognitive framework, what term describes an individual's prediction during study about future test recall?",
+      "question": "Why does 'absent-mindedness' cause us to misplace keys or forget why we walked into a room?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Judgment of Learning (JOL)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Feeling of Knowing (FOK)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Ease of Learning (EOL)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Tip-of-the-Tongue (TOT)",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Divided or shallow attention at encoding prevented forming a distinct memory trace in the first place", "isCorrect": true },
+        { "id": "opt2", "text": "The hippocampus shrank overnight", "isCorrect": false },
+        { "id": "opt3", "text": "Procedural memory failed", "isCorrect": false },
+        { "id": "opt4", "text": "Semantic priming erased the room", "isCorrect": false }
       ],
-      "explanation": "A Judgment of Learning (JOL) is an explicit metacognitive assessment made during acquisition predicting how likely an item will be remembered later.",
+      "explanation": "Without attention during encoding, automatic habits leave weak episodic records.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q17",
       "type": "multiple_choice",
-      "question": "What is the 'Delayed JOL Effect' documented by Dunlosky and Nelson (1992)?",
+      "question": "What does 'mood-congruent memory' mean?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Making a Judgment of Learning after a brief delay produces dramatically higher predictive accuracy than judging immediately after study",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Delaying judgments causes students to panic and drop out of school",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Immediate judgments are 100% accurate because working memory is full",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Delaying test predictions erases the hippocampal memory trace",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "When feeling sad (or happy), people more readily recall past memories that match that emotional tone", "isCorrect": true },
+        { "id": "opt2", "text": "People only remember things when completely emotionless", "isCorrect": false },
+        { "id": "opt3", "text": "Sadness improves math speed", "isCorrect": false },
+        { "id": "opt4", "text": "Moods only affect procedural typing", "isCorrect": false }
       ],
-      "explanation": "Immediate JOLs are misled by working memory fluency. Delayed JOLs require an active test of long-term retrieval, yielding accurate metacognitive calibration.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q18",
-      "type": "multiple_choice",
-      "question": "In Roger Brown and David McNeill's (1966) classic study on Tip-of-the-Tongue (TOT) states, what could participants reliably report even when they could not recall the target word?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The first letter of the word, number of syllables, and words with similar sounds or meanings",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The chemical molecular formula of the target concept",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The exact day of the week they first learned the word",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Nothing at all (they were completely guessing)",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Brown and McNeill proved that lexical retrieval has stages: semantic and partial phonological features (first letter, syllable count) can be accessed even when the full phonological form is blocked.",
+      "explanation": "Current mood acts as a retrieval cue priming emotionally congruent memories.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
+      "id": "ch5_q18",
+      "type": "multiple_choice",
+      "question": "In eyewitness lineup reform, why should police record a witness's confidence statement immediately during the initial lineup BEFORE any feedback?",
+      "options": [
+        { "id": "opt1", "text": "Post-identification confirming feedback artificially inflates later courtroom confidence even in mistaken witnesses", "isCorrect": true },
+        { "id": "opt2", "text": "Confidence grows more accurate after 6 months", "isCorrect": false },
+        { "id": "opt3", "text": "Feedback erases echoic memory", "isCorrect": false },
+        { "id": "opt4", "text": "Witnesses cannot speak before feedback", "isCorrect": false }
+      ],
+      "explanation": "Wells and Bradfield showed confirming feedback ('You got the guy!') distorts retrospective confidence.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
       "id": "ch5_q19",
       "type": "multiple_choice",
-      "question": "What cognitive bias leads students to mistakenly believe they have mastered a textbook chapter simply because rereading the text feels smooth and easy?",
+      "question": "What is 'repetition priming' as an implicit memory phenomenon?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Processing Fluency Heuristic (Illusion of Competence)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Stroop interference effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Apperceptive visual agnosia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Retrograde amnesia",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Prior exposure to a word or image speeds up or biases its later identification even without conscious recall of seeing it", "isCorrect": true },
+        { "id": "opt2", "text": "Repeating a phone number aloud 20 times", "isCorrect": false },
+        { "id": "opt3", "text": "Forgetting older words after new learning", "isCorrect": false },
+        { "id": "opt4", "text": "Confusing two eyewitnesses", "isCorrect": false }
       ],
-      "explanation": "When text is familiar, it processes smoothly (fluency). Learners mistakenly interpret this ease of comprehension as evidence of strong long-term storage, creating an illusion of competence.",
+      "explanation": "Priming operates implicitly via residual perceptual or semantic activation.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q20",
-      "type": "multiple_choice",
-      "question": "How does Geiselman and Fisher's Cognitive Interview help eyewitnesses retrieve more factual details?",
+      "type": "true_false",
+      "question": "Testing yourself on material (retrieval practice) works even when you fail to retrieve an answer at first, as long as corrective feedback follows.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By mentally reinstating environmental and personal context, reporting everything, and recounting events in reverse order",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "By hypnotizing the witness and administering truth serum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "By showing the witness mugshots repeatedly until they agree on a suspect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By administering mild electric shocks for incorrect statements",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The Cognitive Interview leverages encoding specificity, cognitive branching, and varied retrieval paths (reverse order, varied perspectives) to maximize accurate detail retrieval.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q21",
-      "type": "multiple_choice",
-      "question": "What is the 'Weapon Focus Effect' in eyewitness perception?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Witnesses fixate visual attention on the perpetrator's weapon, impairing their ability to encode the perpetrator's facial features",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Police officers shoot more accurately when holding laser sights",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Witnesses become temporarily blind to all weapons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Guns emit ultrasonic waves that disrupt episodic consolidation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Because a weapon is highly salient, threatening, and unexpected, visual attention is drawn to it, leaving insufficient attentional resources to encode the suspect's facial features.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q22",
-      "type": "multiple_choice",
-      "question": "What did Wells and Bradfield's (1998) research reveal about post-identification confirmatory feedback (e.g., 'Good, you identified our suspect') given to eyewitnesses?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It dramatically inflates the witness's subjective confidence and retrospective belief in how clear their view was, without improving accuracy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It has zero impact on witness confidence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It causes witnesses to retract their identification immediately",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It makes witnesses forget the perpetrator's gender",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Confirmatory feedback distorts the witness's memory of their own confidence at the time of the lineup, creating falsely bulletproof courtroom testimony.",
+      "explanation": "Failed retrieval attempts followed by feedback enhance subsequent encoding compared to passive reading.",
       "xpReward": 10,
       "difficulty": 2
     }

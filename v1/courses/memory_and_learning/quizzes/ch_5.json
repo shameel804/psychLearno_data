@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_5",
   "chapterId": "ch_5",
-  "title": "Chapter 5 Mastery Quiz: Long-Term Memory Systems",
-  "description": "Assess your understanding of Squire's memory taxonomy, episodic vs semantic systems, Tulving's mental time travel, Patient K.C., Collins & Quillian networks, spreading activation, and implicit procedural circuitry.",
+  "title": "Chapter 5 Mastery Quiz",
+  "description": "Assess your understanding of long-term memory systems, LTP, systems consolidation, and prospective memory.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch5_q1",
       "type": "multiple_choice",
-      "question": "According to Larry Squire's taxonomy of long-term memory, what are the two primary overarching branches of human memory?",
+      "question": "In Larry Squire's taxonomy, which two subtypes make up declarative (explicit) memory?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Declarative (Explicit) Memory and Non-Declarative (Implicit) Memory",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Short-Term Memory and Working Memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Iconic Memory and Echoic Memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Classical Memory and Operant Memory",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Episodic memory and semantic memory", "isCorrect": true },
+        { "id": "opt2", "text": "Procedural memory and priming", "isCorrect": false },
+        { "id": "opt3", "text": "Iconic and echoic memory", "isCorrect": false },
+        { "id": "opt4", "text": "Classical and operant conditioning", "isCorrect": false }
       ],
-      "explanation": "Squire's framework bisects long-term memory into declarative (conscious explicit) and non-declarative (unconscious implicit) systems.",
+      "explanation": "Declarative memory encompasses consciously accessible personal episodes and general facts.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q2",
       "type": "multiple_choice",
-      "question": "Which of the following is categorized as a declarative memory?",
+      "question": "What does Endel Tulving's term 'autonoetic consciousness' refer to?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Remembering that your first car was a blue sedan",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Swinging a baseball bat smoothly",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Blinking in response to an air-puff tone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Feeling startled by a loud noise due to sensitization",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The subjective sense of mentally traveling back in time to re-experience a personal episodic memory", "isCorrect": true },
+        { "id": "opt2", "text": "Automatic motor cycling without thinking", "isCorrect": false },
+        { "id": "opt3", "text": "Unconscious perceptual priming", "isCorrect": false },
+        { "id": "opt4", "text": "Knowing a dictionary definition without personal context", "isCorrect": false }
       ],
-      "explanation": "Autobiographical episodic recollections are conscious, propositionally reportable declarative memories.",
+      "explanation": "Episodic retrieval involves autonoetic ('self-knowing') mental time travel.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch5_q3",
       "type": "multiple_choice",
-      "question": "What major brain structure was bilaterally excised in Patient H.M. (Henry Molaison), destroying his ability to form new declarative memories while sparing his procedural learning?",
+      "question": "Patient K.C. lost episodic autobiographical memories after brain trauma yet kept general factual knowledge (semantic memory). Together with semantic dementia patients (who lose semantic concepts while keeping recent episodic events), this forms a:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Hippocampus (Medial Temporal Lobe)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Cerebellar interpositus nucleus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Occipital visual cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Medulla oblongata",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Double dissociation between episodic and semantic memory systems", "isCorrect": true },
+        { "id": "opt2", "text": "Single dissociation with no meaning", "isCorrect": false },
+        { "id": "opt3", "text": "Proof that both are identical", "isCorrect": false },
+        { "id": "opt4", "text": "Demonstration of iconic decay", "isCorrect": false }
       ],
-      "explanation": "H.M.'s bilateral medial temporal lobectomy removed the hippocampi, causing profound anterograde declarative amnesia.",
+      "explanation": "Each system can be impaired independently while sparing the other.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch5_q4",
       "type": "multiple_choice",
-      "question": "In Brenda Milner's (1962) mirror-drawing experiments with Patient H.M., what surprising result was observed across three consecutive days of training?",
+      "question": "Why does Parkinson's disease impair probabilistic habit learning (weather prediction task) while initially sparing explicit declarative recall?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "H.M. showed a completely normal motor learning curve with near-zero errors by Day 3, yet had no conscious recollection of ever performing the task",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "H.M. showed zero improvement and could never learn the motor task",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "H.M. regained full episodic memory of his childhood",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "H.M. developed permanent paralysis in his right hand",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Degeneration of nigrostriatal dopamine disrupts basal ganglia procedural/habit learning while sparing the hippocampus", "isCorrect": true },
+        { "id": "opt2", "text": "Parkinson's destroys the hippocampus first", "isCorrect": false },
+        { "id": "opt3", "text": "Habit learning relies solely on iconic memory", "isCorrect": false },
+        { "id": "opt4", "text": "Dopamine blocks declarative recall", "isCorrect": false }
       ],
-      "explanation": "H.M. mastered the procedural motor skill flawlessly, providing dramatic empirical evidence for the independence of implicit procedural memory.",
+      "explanation": "Knowlton et al. showed a double dissociation between basal ganglia habit learning and hippocampal declarative memory.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q5",
       "type": "multiple_choice",
-      "question": "How did Endel Tulving define 'Episodic Memory' compared to 'Semantic Memory'?",
+      "question": "Who discovered long-term potentiation (LTP) in the rabbit hippocampus in 1973?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Episodic memory stores personally experienced events tied to specific temporal and spatial contexts, while semantic memory stores decontextualized factual knowledge",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Episodic memory is stored in the feet, while semantic memory is in the hands",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Episodic memory only lasts 15 seconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no functional distinction between them",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Tim Bliss and Terje Lømo", "isCorrect": true },
+        { "id": "opt2", "text": "Alan Baddeley and Graham Hitch", "isCorrect": false },
+        { "id": "opt3", "text": "Ivan Pavlov and B. F. Skinner", "isCorrect": false },
+        { "id": "opt4", "text": "Karl Lashley and Donald Hebb", "isCorrect": false }
       ],
-      "explanation": "Episodic memory captures 'what, where, and when' of autobiographical events, whereas semantic memory holds general world knowledge.",
+      "explanation": "Bliss and Lømo demonstrated lasting synaptic strengthening after brief high-frequency stimulation.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch5_q6",
       "type": "multiple_choice",
-      "question": "What type of conscious awareness is uniquely associated with episodic memory according to Tulving's framework?",
+      "question": "Why is the NMDA glutamate receptor called a 'coincidence detector' during LTP induction?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Autonoetic consciousness (self-knowing)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Noetic consciousness (knowing facts without reliving)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Anoetic consciousness (non-knowing procedural reflex)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Catatonic stupor",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It opens to admit Ca²⁺ only when presynaptic glutamate binds AND postsynaptic depolarization expels its Mg²⁺ plug simultaneously", "isCorrect": true },
+        { "id": "opt2", "text": "It opens randomly without glutamate", "isCorrect": false },
+        { "id": "opt3", "text": "It detects two identical birthdays", "isCorrect": false },
+        { "id": "opt4", "text": "It only admits Cl⁻ ions", "isCorrect": false }
       ],
-      "explanation": "Autonoetic consciousness provides the subjective feeling of personal time travel and self-recollection in episodic memory.",
+      "explanation": "Dual requirement of ligand + voltage implements Hebb's rule ('fire together, wire together') at the molecular level.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q7",
       "type": "multiple_choice",
-      "question": "What is 'Chronesthesia'?",
+      "question": "Which transcription factor is activated by intracellular Ca²⁺/cAMP cascades to drive protein synthesis for late-phase LTP?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The subjective capacity for mental time travel: mentally projecting oneself into the remembered past or the imagined future",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A neurological disorder where a person hears colors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The biological circadian rhythm of liver cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The timing of heart muscle contractions",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "CREB", "isCorrect": true },
+        { "id": "opt2", "text": "AChE", "isCorrect": false },
+        { "id": "opt3", "text": "Ghrelin", "isCorrect": false },
+        { "id": "opt4", "text": "Melatonin", "isCorrect": false }
       ],
-      "explanation": "Chronesthesia is the cognitive ability to mentally project the self across subjective time.",
+      "explanation": "CREB switches on genes needed for structural synaptic remodeling and durable memory.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q8",
-      "type": "multiple_choice",
-      "question": "What striking clinical profile was exhibited by Patient K.C. (Kent Cochrane) following his severe motorcycle accident?",
+      "type": "true_false",
+      "question": "In Karl Lashley's maze-lesion experiments searching for the 'engram', memory impairment depended more on how much cortex was removed (mass action) than on one tiny spot.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Complete absence of personal episodic memories alongside preserved general semantic factual knowledge and vocabulary",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete loss of all English words with vivid recall of every childhood party",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total loss of sensory vision",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Inability to habituate to sound stimuli",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Patient K.C. presented a pristine dissociation: intact semantic world knowledge but zero episodic memory across his past or future.",
+      "explanation": "Lashley concluded complex memories are distributed across widespread cortical networks rather than stored in a single spot.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q9",
       "type": "multiple_choice",
-      "question": "When Patient K.C. was asked by Endel Tulving to imagine what he would be doing tomorrow, how did K.C. respond?",
+      "question": "How does Multiple-Trace Theory (Nadel & Moscovitch) differ from Standard Consolidation Theory regarding very old memories?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "He reported that his mind was a complete blank, demonstrating that episodic future simulation relies on the same neural system as past episodic recall",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "He described an elaborate fictional space mission",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "He gave an exact, accurate minute-by-minute itinerary",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "He spoke fluently in ancient Latin",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Multiple-Trace Theory argues richly detailed episodic memories continue to depend on the hippocampus indefinitely, whereas semantic gist becomes cortical", "isCorrect": true },
+        { "id": "opt2", "text": "Multiple-Trace Theory claims the hippocampus erases all memories after 1 day", "isCorrect": false },
+        { "id": "opt3", "text": "Standard Consolidation claims childhood memories stay forever in the hippocampus alone", "isCorrect": false },
+        { "id": "opt4", "text": "They make identical predictions", "isCorrect": false }
       ],
-      "explanation": "K.C.'s inability to envision future personal events established that episodic memory is a prospective engine for simulation, not just a retrospective record.",
+      "explanation": "Detailed vivid autobiographical reliving still recruits hippocampus even decades later, whereas semantic facts do not.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": "ch5_q10",
       "type": "multiple_choice",
-      "question": "In Collins and Quillian's (1969) Hierarchical Semantic Network Model, what does the principle of 'cognitive economy' stipulate?",
+      "question": "During deep NREM slow-wave sleep, which two coordinated brain oscillations replay recent experiences from hippocampus to neocortex?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Properties common to a category are stored at the highest superordinate node rather than duplicated under every subordinate member",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Brains only store memories when paid money",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Neurons stop consuming oxygen during semantic processing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Every single concept has its own private cerebral lobe",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Hippocampal sharp-wave ripples and thalamocortical sleep spindles", "isCorrect": true },
+        { "id": "opt2", "text": "Beta waves and saccadic eye movements", "isCorrect": false },
+        { "id": "opt3", "text": "P600 and N400 waves", "isCorrect": false },
+        { "id": "opt4", "text": "Alpha waves and muscle atonia", "isCorrect": false }
       ],
-      "explanation": "Cognitive economy avoids redundancy by attaching properties to the broadest category node to which they apply.",
+      "explanation": "Slow oscillations, sleep spindles, and sharp-wave ripples synchronize hippocampal-cortical transfer.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q11",
       "type": "multiple_choice",
-      "question": "Which of the following sentence verification statements should yield the FASTEST reaction time according to Collins and Quillian's hierarchical model?",
+      "question": "What did 'targeted memory reactivation' (Rasch & Born) show when participants smelled a rose scent while studying object locations and smelled the same scent again during slow-wave sleep?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'A canary is a canary' (0 node traversals)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "'A canary is an animal' (2 node traversals)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "'A canary is a living organism' (3 node traversals)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "'A canary is a physical entity' (4 node traversals)",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Morning recall improved selectively for the locations learned with the scent compared to uncued sleep", "isCorrect": true },
+        { "id": "opt2", "text": "Participants woke up and forgot everything", "isCorrect": false },
+        { "id": "opt3", "text": "Scent cues during REM sleep erased procedural skills", "isCorrect": false },
+        { "id": "opt4", "text": "Smell has no link to the hippocampus", "isCorrect": false }
       ],
-      "explanation": "Traversing zero nodes produces the fastest response latency; each additional category step adds processing time.",
+      "explanation": "Re-presenting encoding cues during slow-wave sleep biases replay and strengthens consolidation.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q12",
       "type": "multiple_choice",
-      "question": "What is the 'Typicality Effect' in semantic memory research?",
+      "question": "Which memory system is responsible for remembering to attach the PDF *before* clicking 'Send' on an email?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Highly representative category members (e.g., robin for bird) are verified significantly faster than atypical members (e.g., penguin for bird)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "All animals run at typical speeds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Every person has typical brain scans",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Words with typical spelling errors are impossible to read",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Prospective memory", "isCorrect": true },
+        { "id": "opt2", "text": "Retrospective semantic memory", "isCorrect": false },
+        { "id": "opt3", "text": "Iconic memory", "isCorrect": false },
+        { "id": "opt4", "text": "Classical conditioning", "isCorrect": false }
       ],
-      "explanation": "The typicality effect proved that categories are graded rather than rigid logical hierarchies, defying Collins & Quillian.",
+      "explanation": "Remembering to execute a delayed intention in the future is prospective memory.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q13",
       "type": "multiple_choice",
-      "question": "How did Collins and Loftus's (1975) Spreading Activation Model modify semantic network theory to explain the typicality effect?",
+      "question": "What are 'implementation intentions' (Peter Gollwitzer) and why do they boost prospective memory?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They abandoned rigid hierarchies, using link length to represent semantic distance: shorter links carry activation faster",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They removed all connections between concepts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They claimed semantic memory operates only in the spinal cord",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They restricted networks to four total words",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "'If-Then' plans ('When I pour morning coffee, I will take my vitamin') that bind an action to a concrete situational cue", "isCorrect": true },
+        { "id": "opt2", "text": "Vague wishes ('I will try harder next month')", "isCorrect": false },
+        { "id": "opt3", "text": "Relying solely on mental clock-watching", "isCorrect": false },
+        { "id": "opt4", "text": "Avoiding external reminders", "isCorrect": false }
       ],
-      "explanation": "Collins & Loftus represented associative relatedness through link distance, with activation spreading faster across shorter connections.",
+      "explanation": "Implementation intentions convert effortful time-based intentions into automatic cue-triggered responses.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q14",
       "type": "multiple_choice",
-      "question": "In Meyer and Schvaneveldt's (1971) seminal lexical decision experiment, what was observed when participants judged target words preceded by semantically related primes (e.g., BREAD followed by BUTTER)?",
+      "question": "Why does emotional arousal enhance consolidation of central emotional details?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Significantly faster and more accurate lexical identification compared to unrelated word pairs (e.g., NURSE - BUTTER)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Severe cognitive interference and slower responses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete inability to recognize the second word",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Zero measurable difference in reaction time",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Stress hormones and norepinephrine activate the basolateral amygdala, which modulates hippocampal synaptic plasticity", "isCorrect": true },
+        { "id": "opt2", "text": "Emotion shuts down the hippocampus completely", "isCorrect": false },
+        { "id": "opt3", "text": "Adrenaline converts episodic memory into iconic memory", "isCorrect": false },
+        { "id": "opt4", "text": "Emotional events require zero protein synthesis", "isCorrect": false }
       ],
-      "explanation": "The semantic prime pre-activated the target node via spreading activation, lowering its recognition threshold.",
+      "explanation": "McGaugh and Cahill showed amygdala beta-adrenergic activation boosts hippocampal consolidation.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q15",
       "type": "multiple_choice",
-      "question": "According to Eleanor Rosch's Prototype Theory, how do people determine whether an unfamiliar creature is a 'dog'?",
+      "question": "What does 'synaptic tagging and capture' (behavioral tagging) explain?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By comparing the creature to an abstract mental average (prototype) embodying the central tendencies of known dogs",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "By testing its DNA in a laboratory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "By checking if it can recite human speech",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By counting the exact number of hairs on its tail",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Weakly encoded everyday events can become long-lasting memories if a novel or emotional event nearby in time supplies plasticity proteins", "isCorrect": true },
+        { "id": "opt2", "text": "Why only trauma can ever be remembered", "isCorrect": false },
+        { "id": "opt3", "text": "How iconic memory decays in 0.3 seconds", "isCorrect": false },
+        { "id": "opt4", "text": "Why blocking happens in Pavlovian conditioning", "isCorrect": false }
       ],
-      "explanation": "Prototype theory posits that categorization relies on similarity comparisons to an idealized summary representation.",
+      "explanation": "Weakly stimulated synapses set a temporary 'tag' that captures plasticity-related proteins triggered by novelty.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q16",
-      "type": "multiple_choice",
-      "question": "What brain structures are essential for the acquisition and execution of procedural motor skills and habits?",
+      "type": "true_false",
+      "question": "Blocking norepinephrine beta-receptors (e.g., with propranolol) right after an emotional story selectively blunts the extra memory boost for the emotional parts while sparing neutral parts.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Basal Ganglia (Striatum) and Cerebellum",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Hippocampus and Amygdala exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Primary Visual Cortex (V1)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Corpus Callosum alone",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The basal ganglia (caudate and putamen) and cerebellum coordinate motor programs and habit automation.",
+      "explanation": "Cahill et al. (1994) proved noradrenergic amygdala signaling drives emotional memory enhancement.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q17",
       "type": "multiple_choice",
-      "question": "In Fitts and Posner's three-stage model of motor skill learning, what characterizes the initial 'Cognitive Stage'?",
+      "question": "What does the 'weapon focus effect' demonstrate about extreme stress or threat during a crime?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Deliberate, conscious verbal mediation with heavy prefrontal cortex engagement and clumsy, error-prone execution",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Effortless, automatic motor execution",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total independence from visual feedback",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Zero cognitive load in working memory",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "High arousal narrows attention onto central threat details (the weapon) at the expense of peripheral details (perpetrator's clothing or face)", "isCorrect": true },
+        { "id": "opt2", "text": "Stress gives eyewitnesses 100% photographic recall of every background detail", "isCorrect": false },
+        { "id": "opt3", "text": "Witnesses ignore weapons completely", "isCorrect": false },
+        { "id": "opt4", "text": "Arousal improves peripheral visual acuity", "isCorrect": false }
       ],
-      "explanation": "Beginners in the cognitive stage rely on step-by-step verbal rules and active conscious attention.",
+      "explanation": "Tunnel memory concentrates encoding on the central threat while starving peripheral context.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q18",
       "type": "multiple_choice",
-      "question": "What is 'Repetition Priming'?",
+      "question": "Which brain area is heavily recruited when actively maintaining prospective intentions ('remember to press spacebar whenever an animal word appears')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Enhanced processing, identification, or generation of a stimulus resulting from recent prior perceptual exposure to that exact stimulus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Repeating an insult to make someone angry",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Memorizing a list by repeating it 1,000 times aloud",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An unconditioned salivary reflex",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Anterior (rostral) prefrontal cortex (Brodmann area 10)", "isCorrect": true },
+        { "id": "opt2", "text": "Primary visual cortex V1", "isCorrect": false },
+        { "id": "opt3", "text": "Medulla oblongata", "isCorrect": false },
+        { "id": "opt4", "text": "Cochlear nucleus", "isCorrect": false }
       ],
-      "explanation": "Repetition priming facilitates perception of a stimulus upon re-exposure without requiring conscious retrieval.",
+      "explanation": "Rostrolateral PFC coordinates delayed intentions alongside ongoing tasks.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 3
     },
     {
       "id": "ch5_q19",
       "type": "multiple_choice",
-      "question": "What neuroimaging phenomenon explains why primed stimuli are processed faster in neocortical sensory regions?",
+      "question": "What happens in 'infantile amnesia'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Repetition Suppression: neural firing becomes sharpened and more efficient, firing fewer spikes to process the familiar stimulus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Massive cortical swelling and localized fever",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A 100-fold surge in dopamine across the entire cerebrum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Complete cessation of blood flow to the brainstem",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Adults rarely recall episodic events from before age ~3–4, partly due to immature hippocampal/prefrontal circuits, rapid neurogenesis remodeling, and developing language/self-schemas", "isCorrect": true },
+        { "id": "opt2", "text": "Infants cannot learn any classical conditioning or motor skills", "isCorrect": false },
+        { "id": "opt3", "text": "Infants lack implicit memory completely", "isCorrect": false },
+        { "id": "opt4", "text": "Adults forget everything learned before age 18", "isCorrect": false }
       ],
-      "explanation": "Repetition suppression reflects neural sharpening: the brain requires less neural energy to process primed information.",
+      "explanation": "Infants learn rapidly implicitly and show brief retention, yet durable adult-accessible episodic autobiography emerges later.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 1
     },
     {
       "id": "ch5_q20",
-      "type": "multiple_choice",
-      "question": "In the 'Weather Prediction Task' (a probabilistic habit learning task), what dissociation is observed between amnesic patients and Parkinson's disease patients?",
+      "type": "true_false",
+      "question": "Pulling an all-nighter right after studying deprives the brain of slow-wave and REM sleep consolidation, significantly reducing retention compared to sleeping normally.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Amnesic patients learn the probabilistic habit normally but cannot remember the testing room; Parkinson's patients remember the room but fail to learn the habit",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Both groups perform identically on all tests",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Neither group can see the cards",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Parkinson's patients show superior habit learning than healthy controls",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Knowlton et al. (1996) demonstrated this double dissociation: basal ganglia damage (Parkinson's) impairs habit learning; medial temporal damage (amnesia) impairs declarative recall.",
+      "explanation": "Sleep after learning stabilizes both declarative facts and procedural skills.",
       "xpReward": 10,
-      "difficulty": 3
-    },
-    {
-      "id": "ch5_q21",
-      "type": "multiple_choice",
-      "question": "What is the phenomenon of 'semantic dementia'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A progressive neurodegenerative disorder caused by anterior temporal lobe atrophy, leading to loss of concept meanings and word knowledge while episodic memory remains relatively preserved",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "An inability to tell time on a clock",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Loss of all motor reflexes in the legs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A psychological state induced by lack of sleep",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Semantic dementia causes focal loss of conceptual knowledge and word meanings due to anterior temporal lobe degeneration.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q22",
-      "type": "multiple_choice",
-      "question": "Why does attempting to consciously analyze the individual micro-movements of a well-practiced motor skill (such as a golf swing or piano arpeggio) frequently lead to performance degradation ('choking')?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Conscious prefrontal intervention disrupts the automated, integrated motor chunking stored in the basal ganglia and cerebellum",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The muscles in the arms suffer immediate lactic acid toxicity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The auditory cortex overrides the optic nerve",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Working memory runs out of dopamine",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Re-investing conscious explicit attention into an autonomous procedural skill breaks the automated routine into fragmented, clumsy steps.",
-      "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

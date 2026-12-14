@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_3",
   "chapterId": "ch_3",
-  "title": "Chapter 3 Mastery Quiz: Cognitive Aging & Memory Architecture",
-  "description": "Assess your understanding of cognitive mechanics vs. pragmatics, Salthouse's processing-speed theory, Hasher & Zacks' inhibitory deficit hypothesis, memory subsystems, and cognitive reserve.",
+  "title": "Chapter 3 Mastery Quiz",
+  "description": "Test your mastery of fluid vs. crystallized intelligence, processing speed, memory systems, prospective memory, and cognitive training.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch3_q1",
+      "id": "q_ap_ch3_1",
       "type": "multiple_choice",
-      "question": "In Paul Baltes' dual-component model of intellectual development, what biological substrate primarily underlies 'cognitive mechanics'?",
+      "question": "Which pattern best describes fluid vs. crystallized intelligence across healthy adulthood?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The neurobiological hardware of the brain, including myelination, synaptic density, and vascular supply",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Formal university degrees and cultural library access",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The legal tax codes of industrialized nations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The length of the spinal vertebrae",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Fluid intelligence gradually declines from young adulthood, whereas crystallized intelligence stays stable or grows into late adulthood", "isCorrect": true },
+        { "id": "b", "text": "Crystallized intelligence peaks at age 18 and vanishes by 50", "isCorrect": false },
+        { "id": "c", "text": "Fluid intelligence doubles after age 75", "isCorrect": false },
+        { "id": "d", "text": "Both decline identically starting at age 30", "isCorrect": false }
       ],
-      "explanation": "Cognitive mechanics represents the basic neurobiological hardware of the central nervous system, driving fluid processing speed and novel reasoning.",
+      "explanation": "Cognitive mechanics (fluid speed/novel reasoning) slow gradually, while cognitive pragmatics (crystallized knowledge/vocabulary) remain robust.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q2",
+      "id": "q_ap_ch3_2",
       "type": "multiple_choice",
-      "question": "Which cognitive ability represents a classic example of 'cognitive pragmatics' (crystallized intelligence)?",
+      "question": "According to Timothy Salthouse, why do slower neural processing speeds impair performance on complex reasoning tasks?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Professional domain expertise, vocabulary knowledge, and practical social judgment",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Rapid mental rotation of 3D geometrical cubes under a 10-second timer",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Simple reaction time to a flashing red light",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Recalling a string of 9 random numbers in reverse order",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Early mental products fade before later steps can be integrated (simultaneity and limited-time mechanisms)", "isCorrect": true },
+        { "id": "b", "text": "Older adults forget how to read words", "isCorrect": false },
+        { "id": "c", "text": "Slower speed eliminates all procedural habits", "isCorrect": false },
+        { "id": "d", "text": "Processing speed only affects visual acuity", "isCorrect": false }
       ],
-      "explanation": "Cognitive pragmatics encompasses culturally acquired software—knowledge, language, expertise, and wisdom—which remains stable or grows into late life.",
+      "explanation": "General slowing cascades across multi-step reasoning because earlier intermediate results decay before computation finishes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch3_3",
+      "type": "multiple_choice",
+      "question": "What does Hasher and Zacks's Inhibitory Deficit Theory propose?",
+      "options": [
+        { "id": "a", "text": "Aging weakens the attentional gatekeeper that blocks irrelevant information and clears outdated thoughts from working memory", "isCorrect": true },
+        { "id": "b", "text": "Older adults inhibit too much information and cannot notice anything new", "isCorrect": false },
+        { "id": "c", "text": "Inhibition improves linearly until age 95", "isCorrect": false },
+        { "id": "d", "text": "Older adults lose all semantic knowledge", "isCorrect": false }
+      ],
+      "explanation": "Reduced inhibitory filtering lets irrelevant distractors clutter working memory, though it can occasionally aid remote-association creativity.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch3_4",
+      "type": "true_false",
+      "question": "Testing older adults during their preferred morning peak rather than late afternoon often narrows age differences on inhibitory and working-memory tasks.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Circadian synchrony (testing at optimal time of day) improves executive control in both younger and older adults.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q3",
+      "id": "q_ap_ch3_5",
       "type": "multiple_choice",
-      "question": "According to the Seattle Longitudinal Study, which of the following cognitive abilities shows the earliest and steepest decline across the adult lifespan?",
+      "question": "Under which attentional condition do healthy older adults typically show the LARGEST age-related drop?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Perceptual processing speed",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Verbal vocabulary meaning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Inductive reasoning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Number computation ability",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Divided attention (performing two demanding tasks simultaneously)", "isCorrect": true },
+        { "id": "b", "text": "Simple sustained vigilance with clear targets", "isCorrect": false },
+        { "id": "c", "text": "Recognizing a familiar single word", "isCorrect": false },
+        { "id": "d", "text": "Following a quiet one-on-one conversation", "isCorrect": false }
       ],
-      "explanation": "Perceptual speed begins a linear decline starting in young adulthood (20s), whereas verbal comprehension and reasoning peak in midlife.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q4",
-      "type": "multiple_choice",
-      "question": "How do older expert typists maintain equal words-per-minute typing speeds compared to younger typists despite having slower individual finger-tapping speeds?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They use compensatory perceptual anticipation, looking farther ahead in the text to prepare upcoming motor keystrokes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They skip every other word in the manuscript",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They have double the number of motor neurons in their hands",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They hallucinate the manuscript from memory",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Expertise compensates for slowing mechanics: older typists look farther ahead in the manuscript, preparing keystrokes before fingers strike keys.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q5",
-      "type": "multiple_choice",
-      "question": "What occurs during the 'Limited Time Mechanism' proposed in Timothy Salthouse's processing-speed theory?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Later operations in a cognitive sequence cannot be successfully executed because earlier processing steps consumed the entire available time window",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The patient falls asleep after 5 minutes of testing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The human heart stops beating if a math puzzle is not solved in 10 seconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The eye closes involuntarily during reading",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "In Salthouse's Limited Time Mechanism, slow execution of early operations prevents later, higher-order operations from being reached in time.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q6",
-      "type": "multiple_choice",
-      "question": "How does Salthouse's 'Simultaneity Mechanism' cause multi-step mental calculation errors in older adults?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Products of early processing decay from working memory before later processing operations can be completed to integrate them",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Both eyes send identical images to the cerebellum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The brain stops processing sensory stimuli when numbers exceed 100",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It forces people to speak two languages at the exact same millisecond",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Simultaneity failure means intermediate results held in working memory decay or are overwritten because downstream processing is too sluggish.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q7",
-      "type": "multiple_choice",
-      "question": "Which of the following functions describes the 'Restraint' component in Hasher & Zacks' Inhibitory Deficit Hypothesis?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Suppressing habitual, prepotent automatic responses that conflict with the current goal (e.g., Stroop ink-naming)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Restricting physical movements with leather straps",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Preventing any new memories from ever being encoded",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Blocking auditory signals from entering the cochlea",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Restraint prevents prepotent, automatic responses (like reading a word rather than naming its ink color) from overriding goal-directed actions.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q8",
-      "type": "multiple_choice",
-      "question": "Why does 'mental clutter' accumulate in working memory according to Hasher and Zacks?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Failure of the 'access' and 'deletion' inhibitory gates allows task-irrelevant environmental distractions and outdated thoughts to flood working memory",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Physical dust particles cross the blood-brain barrier",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Older adults have twice as many working memory storage slots as young adults",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Neurons physically detach from synapses and accumulate in the ventricles",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Weakened inhibitory gating allows extraneous stimuli and irrelevant thoughts to enter and linger in working memory, creating attentional clutter.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q9",
-      "type": "multiple_choice",
-      "question": "What is the clinical significance of 'dual-task cost' when an older adult walks while engaging in a complex conversation?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Competition for frontal executive resources slows gait speed or causes postural freezing ('stop walking when talking'), elevating acute fall risk",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It instantly cures arthritis in the legs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It doubles the speed of walking",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It has no impact on motor or cognitive performance",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "When balance and complex cognition compete for prefrontal executive control, gait instability skyrockets, often precipitating trips and falls.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q10",
-      "type": "multiple_choice",
-      "question": "Which long-term memory subsystem exhibits the most pronounced, normative age-related decline across late adulthood?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Episodic memory (remembering personally experienced events bound to specific temporal and spatial contexts)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Semantic memory for general world knowledge",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Procedural motor memory for riding a bicycle",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Implicit perceptual priming",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Episodic memory requires autonoetic consciousness and hippocampal-prefrontal binding, making it the most vulnerable memory system to normative aging.",
+      "explanation": "Divided attention taxes executive switching and working memory, producing clearer age differences than focused single-task vigilance.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q11",
+      "id": "q_ap_ch3_6",
       "type": "multiple_choice",
-      "question": "What is the 'Tip-of-the-Tongue' (TOT) phenomenon frequently experienced by older adults?",
+      "question": "Which best contrasts short-term memory span vs. working memory in healthy aging?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A temporary phonological transmission deficit where semantic meaning is fully known, but the acoustic word-form cannot be retrieved",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A physical paralysis of the tongue muscles caused by stroke",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The complete deletion of a concept from long-term memory storage",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A sensory illusion that sweet food tastes sour",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Passive forward span shows minimal decline, whereas active working memory (manipulating/updating information) shows clearer decline", "isCorrect": true },
+        { "id": "b", "text": "Forward digit span disappears by age 60 while backward span doubles", "isCorrect": false },
+        { "id": "c", "text": "Both collapse identically in every 65-year-old", "isCorrect": false },
+        { "id": "d", "text": "Working memory requires no prefrontal involvement", "isCorrect": false }
       ],
-      "explanation": "In TOT states, semantic knowledge is intact; the temporary glitch is a retrieval access block to the specific phonological phonemes of the word.",
+      "explanation": "Active manipulation and executive updating show stronger age effects than passive maintenance.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q12",
+      "id": "q_ap_ch3_7",
       "type": "multiple_choice",
-      "question": "Which memory system is mediated by subcortical basal ganglia and cerebellar circuits and remains remarkably spared in healthy aging?",
+      "question": "According to Fergus Craik's Environmental Support Hypothesis, why do older adults perform much better on recognition tests than on unassisted free-recall tests?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Procedural and implicit motor skill memory",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Episodic source memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Working memory central executive manipulation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Time-based prospective monitoring",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Recognition provides external retrieval cues, reducing the need for effortful self-initiated processing", "isCorrect": true },
+        { "id": "b", "text": "Recognition tests are always shorter than free-recall tests", "isCorrect": false },
+        { "id": "c", "text": "Free recall relies solely on procedural motor memory", "isCorrect": false },
+        { "id": "d", "text": "Older adults guess randomly on recognition tests", "isCorrect": false }
       ],
-      "explanation": "Procedural motor habits (riding a bike, swimming, musical muscle memory) rely on subcortical circuits that resist normative age-related decay.",
+      "explanation": "Environmental support scaffolds retrieval so age-related executive retrieval demands shrink.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch3_8",
+      "type": "multiple_choice",
+      "question": "Which memory system shows the clearest normative decline in healthy aging?",
+      "options": [
+        { "id": "a", "text": "Episodic memory (especially free recall of recent events and source context)", "isCorrect": true },
+        { "id": "b", "text": "Procedural memory (well-learned motor skills)", "isCorrect": false },
+        { "id": "c", "text": "Semantic memory (general world knowledge and vocabulary)", "isCorrect": false },
+        { "id": "d", "text": "Implicit perceptual priming", "isCorrect": false }
+      ],
+      "explanation": "Episodic memory is more sensitive to prefrontal/hippocampal aging than semantic, procedural, or implicit systems.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q13",
+      "id": "q_ap_ch3_9",
       "type": "multiple_choice",
-      "question": "Why is 'time-based prospective memory' significantly more vulnerable to aging than 'event-based prospective memory'?",
+      "question": "What does Naveh-Benjamin's Associative Deficit Hypothesis explain?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Time-based tasks require demanding, self-initiated internal monitoring without external cues, whereas event-based tasks are triggered by external perceptual reminders",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Older adults have no concept of clocks or hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Event-based memory is only present in young children",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Time-based tasks damage the frontal lobes directly",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Why older adults struggle more to bind separate elements together (e.g., face + name, fact + source) than to recognize single items", "isCorrect": true },
+        { "id": "b", "text": "Why older adults forget how to ride a bicycle", "isCorrect": false },
+        { "id": "c", "text": "Why vocabulary expands in middle age", "isCorrect": false },
+        { "id": "d", "text": "Why presbyopia occurs around age 45", "isCorrect": false }
       ],
-      "explanation": "Event-based cues (e.g., seeing a coffee pot) prompt automatic retrieval, whereas time-based tasks (e.g., 'at 3:00 PM') require exhausting self-initiated clock tracking.",
+      "explanation": "Associative binding of item-to-item or item-to-context links is disproportionately vulnerable in aging.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q14",
+      "id": "q_ap_ch3_10",
       "type": "multiple_choice",
-      "question": "What is a 'cognitive prosthetic' in geropsychological rehabilitation?",
+      "question": "How does Deborah Burke's Transmission Deficit Hypothesis explain increased tip-of-the-tongue (TOT) states in older adults?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "An external environmental tool or scaffold (e.g., automated pill dispensers, calendar alarms) that offloads cognitive demand",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A surgical titanium rod implanted into the cerebral cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "An artificial eye that replaces the optic nerve",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A pharmaceutical drug that forces 24-hour wakefulness",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Conceptual meaning stays intact, but weakened connections to phonological word forms temporarily delay sound retrieval", "isCorrect": true },
+        { "id": "b", "text": "Older adults lose all semantic knowledge of people they know", "isCorrect": false },
+        { "id": "c", "text": "Tongue muscles weaken so words cannot be pronounced", "isCorrect": false },
+        { "id": "d", "text": "TOT states indicate immediate onset of Alzheimer's disease", "isCorrect": false }
       ],
-      "explanation": "Cognitive prosthetics are environmental adaptations and tools that substitute for weakened cognitive mechanics, preserving functional independence.",
+      "explanation": "Weakened priming transmission from semantic nodes to phonological nodes causes temporary blocking—especially for low-frequency proper names.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch3_11",
+      "type": "multiple_choice",
+      "question": "Which type of prospective memory task is typically EASIER for older adults?",
+      "options": [
+        { "id": "a", "text": "Event-based prospective memory ('Give Maya the letter when you see her')", "isCorrect": true },
+        { "id": "b", "text": "Unassisted time-based prospective memory ('Check the oven in exactly 17 minutes with no timer')", "isCorrect": false },
+        { "id": "c", "text": "Remembering 12 unrelated errands with zero written list", "isCorrect": false },
+        { "id": "d", "text": "Dual-task prospective memory during loud distraction", "isCorrect": false }
+      ],
+      "explanation": "Event-based tasks provide an external environmental cue (seeing Maya), whereas unassisted time-based tasks demand continuous internal clock-monitoring.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch3_12",
+      "type": "true_false",
+      "question": "In everyday life with real calendars and routines, older adults often match or outperform busy young adults on naturalistic prospective memory tasks.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. High motivation, structured routines, and smart use of external reminders often compensate fully in real-world settings (the age-prospective memory paradox).",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch3_13",
+      "type": "multiple_choice",
+      "question": "What is the 'reminiscence bump' in autobiographical memory?",
+      "options": [
+        { "id": "a", "text": "Older adults recall disproportionately many vivid personal memories from adolescence and young adulthood (roughly ages 15–30)", "isCorrect": true },
+        { "id": "b", "text": "Complete amnesia for everything before age 40", "isCorrect": false },
+        { "id": "c", "text": "Remembering only events from the past 24 hours", "isCorrect": false },
+        { "id": "d", "text": "A physical bump on the temporal bone", "isCorrect": false }
+      ],
+      "explanation": "Identity-defining transitions in late adolescence and early adulthood create richly encoded, repeatedly shared memories.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q15",
+      "id": "q_ap_ch3_14",
       "type": "multiple_choice",
-      "question": "What paradoxical finding in David Snowdon's famous 'Nun Study' catalyzed Yaakov Stern's formulation of the Cognitive Reserve Hypothesis?",
+      "question": "What distinguishes 'near transfer' from 'far transfer' in cognitive training studies?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Several elderly nuns had brains full of severe Alzheimer's pathology at autopsy, yet demonstrated flawless cognitive sharpness in life",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Nuns had zero biological aging across 100 years of life",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "All participants developed clinical dementia by age 40 regardless of pathology",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Dietary sugar was discovered to be the sole cause of Alzheimer's disease",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Near transfer means improving on the practiced task or similar tests; far transfer means broad gains in unrelated everyday abilities", "isCorrect": true },
+        { "id": "b", "text": "Near transfer occurs only in children; far transfer occurs only in animals", "isCorrect": false },
+        { "id": "c", "text": "Near transfer lasts 1 day; far transfer lasts 1 hour", "isCorrect": false },
+        { "id": "d", "text": "They mean the exact same thing", "isCorrect": false }
       ],
-      "explanation": "The Nun Study revealed that neuropathological lesions do not always translate into clinical dementia if individuals possess high cognitive reserve.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q16",
-      "type": "multiple_choice",
-      "question": "How does Yaakov Stern distinguish 'Brain Reserve' from 'Cognitive Reserve'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Brain Reserve is passive structural capacity (brain size, neuronal count); Cognitive Reserve is active functional network efficiency and problem-solving flexibility",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Brain Reserve is learned in school; Cognitive Reserve is genetic DNA",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Brain Reserve only exists in men; Cognitive Reserve only in women",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no difference; they are identical synonyms",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Brain reserve is passive biological hardware (head circumference, synaptic count); cognitive reserve is active software flexibility and neural improvisation.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q17",
-      "type": "multiple_choice",
-      "question": "Which of the following lifestyle factors serves as a powerful empirical proxy for building high cognitive reserve?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Lifelong educational attainment, occupational complexity, bilingualism, and active social engagement",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Living in complete silence with no intellectual stimulation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Watching 12 hours of passive television daily",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Avoiding all foreign language learning",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Intellectual enrichment, complex occupational tasks, bilingualism, and social engagement build redundant neural networks that buffer against neurodegeneration.",
+      "explanation": "Brain games reliably produce near transfer to practiced tasks, whereas broad far transfer to general IQ or unrelated daily memory is much harder to achieve.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q18",
+      "id": "q_ap_ch3_15",
       "type": "multiple_choice",
-      "question": "What is the crucial limitation of commercial computerized 'brain-training' games highlighted by cognitive psychologists?",
+      "question": "What did the landmark ACTIVE randomized trial demonstrate about cognitive training in older adults?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They produce narrow 'near transfer' (becoming better at the specific computer game) with almost zero 'far transfer' to real-world daily functioning",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They cause physical fractures in the skull bones",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They cost more money than building a space shuttle",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They permanently erase language skills",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Targeted training produced durable improvements in the trained cognitive domain lasting 5–10 years, though cross-domain transfer was limited", "isCorrect": true },
+        { "id": "b", "text": "Older adults cannot learn any new memory strategies", "isCorrect": false },
+        { "id": "c", "text": "Memory training cured Alzheimer's disease completely", "isCorrect": false },
+        { "id": "d", "text": "All participants lost IQ points after training", "isCorrect": false }
       ],
-      "explanation": "Brain games lack far transfer; practicing dot-memorization games improves performance on dot games, but fails to improve everyday memory or driving safety.",
+      "explanation": "ACTIVE proved that older adults retain durable learning plasticity, especially within the trained domain (and speed training aided daily function).",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q19",
+      "id": "q_ap_ch3_16",
       "type": "multiple_choice",
-      "question": "What was the landmark finding of Kirk Erickson and Arthur Kramer's randomized clinical trial on aerobic walking in older adults?",
+      "question": "Why did participants learning digital photography or quilting in Denise Park's Synapse Project gain more memory improvement than those doing familiar puzzles or watching movies?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "12 months of moderate aerobic walking increased anterior hippocampal volume by 2%, reversing 1 to 2 years of age-related atrophy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Aerobic walking caused the hippocampus to shrink by 50%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Exercise had zero impact on any neurobiological biomarker",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Walking caused irreversible loss of working memory",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Learning unfamiliar, complex real-world skills imposed sustained novel cognitive challenge", "isCorrect": true },
+        { "id": "b", "text": "Camera flashes directly stimulated the hippocampus", "isCorrect": false },
+        { "id": "c", "text": "Watching movies causes rapid brain shrinkage", "isCorrect": false },
+        { "id": "d", "text": "Quilting requires zero working memory", "isCorrect": false }
       ],
-      "explanation": "Erickson & Kramer proved that aerobic exercise stimulates neurogenesis and BDNF, increasing hippocampal volume and boosting spatial memory.",
+      "explanation": "Stepping outside comfortable automatic routines into demanding, novel skill learning drives adaptive neuroplasticity.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q20",
-      "type": "multiple_choice",
-      "question": "What type of physical activity is recognized in geropsychology as combining aerobic exertion, motor-balance challenge, and social-cognitive coordination?",
+      "id": "q_ap_ch3_17",
+      "type": "true_false",
+      "question": "Procedural memories (such as playing a well-practiced instrument or riding a bike) typically remain highly resilient in healthy aging.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Partner ballroom or folk dancing",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Staring at a blank wall while sitting in an armchair",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Lifting a single finger once per day",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sleeping in a hyperbaric oxygen chamber for 24 hours",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Dancing requires complex motor choreography, balance, musical auditory processing, and social coordination, providing multidomain neuroprotection.",
+      "explanation": "True. Basal ganglia and cerebellar motor-habit circuits age far more gently than hippocampal episodic binding.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q21",
+      "id": "q_ap_ch3_18",
       "type": "multiple_choice",
-      "question": "In the Stroop Color-Word test, why do older adults take significantly longer on the incongruent condition (the word 'RED' printed in green ink)?",
+      "question": "What did Finland's FINGER multidomain trial show about protecting cognition in older adults at risk of decline?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Because prefrontal inhibitory control must suppress the automatic, overlearned impulse to read the printed word rather than name the ink color",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Because older adults lose the ability to see the color green",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Because reading words destroys the occipital lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because young adults cannot read words",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Combining exercise, diet, vascular control, social activity, and cognitive training improved executive function and processing speed", "isCorrect": true },
+        { "id": "b", "text": "Only taking a single vitamin pill mattered", "isCorrect": false },
+        { "id": "c", "text": "Multidomain interventions worsened cognitive scores", "isCorrect": false },
+        { "id": "d", "text": "Social isolation improved processing speed", "isCorrect": false }
       ],
-      "explanation": "Incongruent Stroop performance measures frontal inhibitory restraint; age-related inhibitory weakening allows word-reading to interfere with ink-naming.",
+      "explanation": "Multidomain lifestyle synergy targets multiple aging pathways simultaneously.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q22",
+      "id": "q_ap_ch3_19",
       "type": "multiple_choice",
-      "question": "How does the 'use it or lose it' hypothesis apply to late-life cognitive engagement?",
+      "question": "Using a weekly pill organizer next to the morning coffee mug is an example of:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Sustained engagement in novel, cognitively challenging activities preserves synaptic integrity and slows the rate of cognitive decline",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Using your brain wears it out like an old car tire",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Thinking hard causes brain fever and stroke",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cognitive engagement only works if started before age 5",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Converting a fragile time-based task into an environmental event-based cue", "isCorrect": true },
+        { "id": "b", "text": "Stereotype threat", "isCorrect": false },
+        { "id": "c", "text": "Inhibitory deficit", "isCorrect": false },
+        { "id": "d", "text": "Selective attrition", "isCorrect": false }
       ],
-      "explanation": "Active engagement in novel, complex activities promotes neuroplastic remodeling and maintains synaptic connections into late life.",
+      "explanation": "Pairing medication with a salient daily habit supplies strong environmental support.",
       "xpReward": 10,
       "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch3_20",
+      "type": "multiple_choice",
+      "question": "If an older adult fails to recall a word on a free-recall test, yet immediately picks it out accurately on a multiple-choice recognition test, what does this suggest?",
+      "options": [
+        { "id": "a", "text": "The memory was encoded and stored, but unassisted retrieval struggled without cues", "isCorrect": true },
+        { "id": "b", "text": "The word was never perceived by the eyes or ears", "isCorrect": false },
+        { "id": "c", "text": "Semantic memory is completely destroyed", "isCorrect": false },
+        { "id": "d", "text": "Procedural memory has failed", "isCorrect": false }
+      ],
+      "explanation": "A large gap between free recall and cued recognition points to retrieval/executive access difficulty rather than total storage failure.",
+      "xpReward": 10,
+      "difficulty": 2
     }
   ]
 }

@@ -1,99 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_1",
-  "title": "Primary, Secondary, and Tertiary Aging",
-  "description": "Differentiate universal biological senescence from disease-mediated decline, terminal drop, and James Fries' compression of morbidity hypothesis.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Foundations & Paradigms",
+  "title": "Research Designs & Cohort Effects",
+  "description": "Compare cross-sectional, longitudinal, and sequential designs to separate age from generational cohorts.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Gerontology Methods",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Three Tiers of Aging ⚡",
-      "content": "# Disentangling the Aging Process\n\nWhen an 82-year-old complains of stiff joints or slower reaction times, is this normal biological aging, or is it a clinical disease? Gerontologists divide the aging trajectory into three distinct categories:\n\n### 1. Primary Aging (Senescence)\n* **Definition**: The universal, intrinsic, progressive, and genetically influenced biological processes that occur in all members of a species, regardless of health, socioeconomic status, or environmental privilege.\n* **Examples**: Gradual loss of lens flexibility in the eye (presbyopia), slow decline in maximum aerobic capacity (VO2 max), grey hair, and gradual cellular slowdown.\n\n### 2. Secondary Aging (Pathological Decline)\n* **Definition**: Physical and cognitive declines that are the product of environmental damage, chronic lifestyle risks (smoking, poor nutrition, physical inactivity), or disease states (type 2 diabetes, atherosclerosis, chronic obstructive pulmonary disease).\n* **Key Feature**: Secondary aging is **neither universal nor inevitable**; it can be prevented, delayed, or in some cases reversed with medical and behavioral interventions.\n\n### 3. Tertiary Aging (Terminal Drop)\n* **Definition**: The rapid, steep acceleration of physical and cognitive deterioration that occurs in the final months or 1–2 years immediately preceding biological death.\n* **Phenomenon**: Psychologists observe a dramatic 'terminal drop' in verbal intelligence, psychomotor speed, and executive function when vital systemic reserves collapse."
+      "title": "The Cross-Sectional Trap",
+      "content": "If you test 20-year-olds and 70-year-olds in the same year and find 70-year-olds score lower on a test, did aging cause the drop? Not necessarily! Cross-sectional studies compare different birth cohorts at one point in time. People born in 1955 vs. 2005 grew up with different nutrition, childhood infectious diseases, schooling quality, and digital technology—creating cohort effects that can mimic age decline."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Quick Check: Primary vs. Secondary Aging 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "Which of the following conditions represents an example of secondary aging rather than primary aging?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The universal stiffening of the ocular lens causing difficulty focusing on close text (presbyopia)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Cardiovascular atherosclerosis resulting from chronic hypertension and smoking",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The gradual reduction in peak cardiac output observed across all aging mammals",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Natural thinning of hair follicles across late adulthood",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Atherosclerosis is secondary aging because it results from disease processes and behavioral/environmental factors rather than species-wide, universal senescence.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Lifespan vs. Life Expectancy & Morbidity 📊",
-      "content": "## Maximum Lifespan vs. Average Life Expectancy\n\n* **Maximum Lifespan**: The theoretical biological upper limit of survival for a species under optimal conditions. For humans, the documented ceiling is approximately **122 years** (exemplified by Jeanne Calment). This ceiling has remained essentially fixed for millennia.\n* **Life Expectancy**: The statistical average number of years a person born in a specific cohort is expected to live, based on current age-specific mortality rates. Global life expectancy has nearly doubled over the past century.\n\n### James Fries' Compression of Morbidity Hypothesis\nIn 1980, Dr. James Fries posed a foundational question: If we keep extending life expectancy, are we just adding extra years of miserable chronic illness and dementia to human life?\n\nFries proposed the ideal of **Compression of Morbidity**:\n* **The Goal**: Postpone the age of onset of chronic illness, functional limitation, and disability closer to the biological end of life.\n* **The Outcome**: Instead of spending 20 years living with debilitating secondary disease, an individual remains vibrant, mobile, and intellectually sharp until age 88, experiencing only a brief 6-month period of decline before death.\n\n| Aging Trajectory | Years of Vibrant Health | Years of Chronic Disability | Quality of Life Profile |\n| :--- | :--- | :--- | :--- |\n| **Expansion of Morbidity** | 0 to 65 years | 65 to 85 years (20 years) | Prolonged suffering, heavy dependency |\n| **Compressed Morbidity** | 0 to 85 years | 85 to 87 years (2 years) | High vitality, minimal dependency window |"
+      "title": "Longitudinal Studies & Their Own Biases",
+      "content": "Longitudinal studies follow the SAME individuals repeatedly across decades, eliminating cohort differences. Yet they face three challenges: (1) practice/retest effects from taking the same test repeatedly, (2) selective attrition—healthier, wealthier, and higher-scoring participants stay in the study while sicker ones drop out or die, making survivors look artificially strong, and (3) time-of-measurement effects (historical events occurring during a specific test wave)."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Compression of Morbidity 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "What is the central objective of the Compression of Morbidity model formulated by James Fries?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "To extend the maximum human lifespan to over 200 years regardless of disease presence",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "To delay the onset of chronic disease and functional disability so that infirmity occupies only a tiny window at the very end of life",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "To eliminate the need for healthcare services in early childhood",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "To force all adults over age 65 into clinical retirement homes",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Compression of morbidity aims to squeeze the period of functional disability and disease into the shortest possible window before death, maximizing active healthspan.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Geropsychology Warning: Diagnostic Overshadowing ⚠️",
-      "content": "## Never Attribute Curable Pathology to 'Old Age'\n\nA dangerous clinical pitfall in healthcare and geropsychology is **diagnostic overshadowing**—falsely dismissing treatable symptoms of illness (e.g., severe lethargy, acute confusion, depressive withdrawal) as 'just normal aging'.\n\n* **Fact**: Severe clinical depression is NOT a normal part of aging.\n* **Fact**: Sudden cognitive disorientation is often an acute, reversible delirium triggered by an untreated urinary tract infection or medication toxicity, not inevitable dementia.\n* Always rigorously investigate whether a symptom stems from reversible secondary pathology before assuming it is unmodifiable primary senescence!"
+      "title": "Schaie's Sequential Designs",
+      "content": "K. Warner Schaie pioneered the Seattle Longitudinal Study using sequential designs—following multiple birth cohorts repeatedly over time. By comparing 60-year-olds tested in 1970 with 60-year-olds tested in 2000, sequential designs directly separate true age changes from generational cohort shifts!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Selective Attrition",
+      "content": "Identify how participant dropout distorts longitudinal data.",
+      "quizData": {
+        "id": "q_ap_ch1_l2_1",
+        "type": "multiple_choice",
+        "question": "In a 20-year longitudinal study of cognitive aging, participants who develop severe illness or low motivation drop out early, leaving healthier peers at year 20. How does this 'selective attrition' bias the results?",
+        "options": [
+          { "id": "a", "text": "It makes average aging look more optimistic and stable than it truly is in the full population", "isCorrect": true },
+          { "id": "b", "text": "It makes healthy survivors look artificially demented", "isCorrect": false },
+          { "id": "c", "text": "It creates generational cohort differences inside a single birth year", "isCorrect": false },
+          { "id": "d", "text": "It eliminates all practice effects", "isCorrect": false }
+        ],
+        "explanation": "Because healthier, higher-functioning individuals disproportionately remain in longitudinal samples, selective attrition can underestimate true population-level decline.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "What the Seattle Longitudinal Study Revealed",
+      "content": "Schaie's landmark sequential data showed that most intellectual abilities (verbal meaning, spatial orientation, inductive reasoning) actually stay remarkably stable or improve into the 50s and early 60s, with broad declines typically appearing only in the late 60s and 70s—far later than early cross-sectional intelligence studies had claimed!"
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Measurement Equivalence Across Ages",
+      "content": "Researchers must also check measurement equivalence: a timed mouse-click test may measure computer fluency in 80-year-olds rather than pure reasoning, and depression checklists weighted toward somatic fatigue can misclassify normal physical aging."
     }
   ]
 }

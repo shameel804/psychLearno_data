@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_2",
   "chapterId": "ch_2",
-  "title": "Chapter 2 Mastery Quiz: Anxiety, Panic & OCD",
-  "description": "Test your mastery of Mowrer's two-factor model, Clark's panic loop, interoceptive exposure, and CSTC neurobiology.",
+  "title": "Chapter 2 Mastery Quiz",
+  "description": "Test your knowledge of structured interviews, the MSE, measurement-based care, neuroimaging limits, Cultural Formulation, and stigma reduction.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch2_q1",
+      "id": "q_ab_ch2_1",
       "type": "multiple_choice",
-      "question": "What fundamental temporal characteristic distinguishes Anxiety from Fear?",
+      "question": "Why do semi-structured clinical interviews (such as the SCID-5) improve diagnostic accuracy over unstructured interviews?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Anxiety is future-oriented apprehension regarding anticipated threat; Fear is an immediate alarm to present danger",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Fear only occurs in adults, while Anxiety only occurs in infants",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Anxiety involves sympathetic fight-or-flight, while Fear is purely cognitive",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Fear lasts for at least 6 months, while Anxiety lasts for 30 seconds",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "They ensure standardized coverage of DSM criteria and comorbidity while still allowing empathetic clinical follow-up", "isCorrect": true },
+        { "id": "b", "text": "They forbid clinicians from listening to clients", "isCorrect": false },
+        { "id": "c", "text": "They take 2 minutes to finish", "isCorrect": false },
+        { "id": "d", "text": "They ignore symptom duration", "isCorrect": false }
       ],
-      "explanation": "Anxiety is a future-oriented, anticipatory emotional state; fear is an immediate acute alarm to present threat.",
+      "explanation": "Structured probes prevent clinicians from anchoring prematurely on the first dramatic symptom.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q2",
+      "id": "q_ab_ch2_2",
       "type": "multiple_choice",
-      "question": "To meet DSM-5-TR criteria for Generalized Anxiety Disorder, excessive worry must occur more days than not for at least:",
+      "question": "In a Mental Status Exam (MSE), how does 'mood' differ from 'affect'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "6 months",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "2 weeks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "1 month",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "2 continuous years",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Mood is the client's sustained subjective report ('I feel empty'), whereas affect is the clinician's observation of outward emotional expression", "isCorrect": true },
+        { "id": "b", "text": "Mood is observed by the doctor; affect is written on a survey", "isCorrect": false },
+        { "id": "c", "text": "Affect measures memory only", "isCorrect": false },
+        { "id": "d", "text": "They are strictly identical", "isCorrect": false }
       ],
-      "explanation": "GAD requires excessive, uncontrollable worry across multiple domains persisting for at least 6 months.",
+      "explanation": "Checking congruence between subjective mood and observable affect gives valuable clinical insight.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q3",
+      "id": "q_ab_ch2_3",
       "type": "multiple_choice",
-      "question": "According to Mowrer's Two-Factor Model for phobias, how is the phobic avoidance response maintained over time?",
+      "question": "During an MSE, jumping rapidly from one unrelated topic to another ('flight of ideas' or 'loose associations') belongs to which domain?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Through Operant Conditioning: avoidance produces negative reinforcement by terminating acute fear",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Through Classical Conditioning: the unconditioned stimulus is paired with a conditioned response",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Through biological atrophy of the motor cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Through positive reinforcement via praise from coworkers",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Thought process", "isCorrect": true },
+        { "id": "b", "text": "Thought content", "isCorrect": false },
+        { "id": "c", "text": "Perception", "isCorrect": false },
+        { "id": "d", "text": "Appearance", "isCorrect": false }
       ],
-      "explanation": "Avoidance terminates distressing anxiety, which negatively reinforces and strengthens the avoidance behavior.",
+      "explanation": "Thought process describes how ideas flow and connect; thought content describes specific beliefs or preoccupations.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q4",
+      "id": "q_ab_ch2_4",
       "type": "multiple_choice",
-      "question": "Seligman's evolutionary 'Preparedness Theory' explains why human phobias are overwhelmingly concentrated on which stimuli?",
+      "question": "Believing that radio announcers are sending secret coded messages directly to you belongs to which MSE domain?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Ancestral survival threats such as snakes, spiders, heights, and darkness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Modern technological dangers such as high-voltage electrical outlets and automobiles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Geometric shapes such as squares and rectangles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Written alphabets and mathematical symbols",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Thought content (delusion of reference)", "isCorrect": true },
+        { "id": "b", "text": "Speech rate", "isCorrect": false },
+        { "id": "c", "text": "Psychomotor speed", "isCorrect": false },
+        { "id": "d", "text": "Memory span", "isCorrect": false }
       ],
-      "explanation": "Preparedness theory posits that humans evolved biological priming to rapidly fear ancestral hazards.",
+      "explanation": "Delusions are fixed false beliefs assessed under Thought Content.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch2_q5",
+      "id": "q_ab_ch2_5",
       "type": "multiple_choice",
-      "question": "In Michelle Craske's modern Inhibitory Learning model, what is the primary clinical objective of exposure therapy?",
+      "question": "In behavioral ABC functional assessment, what maintains avoidance behaviors (e.g., leaving a crowded mall during panic)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Maximizing expectancy violation to establish a new competitive safety memory in the prefrontal cortex",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Waiting until autonomic habituation drops heart rate to zero",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Erasing the original fear memory from the amygdala completely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Teaching deep muscle trance relaxation during the fear encounter",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Consequences—specifically negative reinforcement via rapid drop in anxiety", "isCorrect": true },
+        { "id": "b", "text": "Unconscious childhood dreams", "isCorrect": false },
+        { "id": "c", "text": "Positive praise from strangers", "isCorrect": false },
+        { "id": "d", "text": "High Conscientiousness", "isCorrect": false }
       ],
-      "explanation": "Inhibitory learning focuses on violating threat expectancies to build strong prefrontal inhibitory control over fear.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q6",
-      "type": "multiple_choice",
-      "question": "What is the defining cognitive mechanism in David M. Clark's cognitive model of Panic Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Catastrophic misinterpretation of benign internal bodily sensations",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Intolerable guilt regarding unresolved Oedipal conflicts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Repressed memories of extraterrestrial abduction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A total lack of sympathetic nervous system activation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Clark demonstrated that misinterpreting harmless somatic sensations (e.g., racing pulse) as emergencies sparks panic.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q7",
-      "type": "multiple_choice",
-      "question": "Which brainstem nucleus serves as the primary noradrenergic center of the brain and fires intensely during acute panic attacks?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Locus Coeruleus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Substantia Nigra",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Raphe Nuclei",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Suprachiasmatic Nucleus",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The locus coeruleus is the principal site of norepinephrine synthesis, heavily implicated in panic surges.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q8",
-      "type": "multiple_choice",
-      "question": "What core fear characterizes Agoraphobia under DSM-5-TR?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Fear that escape might be difficult or help unavailable if panic or incapacitating symptoms occur",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Specific fear of contracting fungal skin infections from dirt",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Dread of being criticized by restaurant waitstaff",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Phobia of entering academic university libraries",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Agoraphobia is driven by the dread of being trapped in places where escape or rescue is impossible during panic.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q9",
-      "type": "multiple_choice",
-      "question": "Having a panic patient hyperventilate, breathe through a narrow straw, or spin in an office chair in session is known as:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Interoceptive Exposure",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "In Vivo Desensitization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Aversion Conditioning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Somatic Amplification",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Interoceptive exposure deliberately induces feared bodily sensations to disconfirm catastrophic beliefs.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q10",
-      "type": "multiple_choice",
-      "question": "Why are as-needed (PRN) benzodiazepines (e.g., alprazolam) considered counterproductive in the long-term treatment of panic disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They act as safety behaviors that prevent extinction learning and undermine self-efficacy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They permanently destroy all peripheral motor neurons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They cause immediate full-scale manic switching in 100 percent of patients",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They eliminate the patient's capacity to produce bile",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Benzodiazepines prevent patients from discovering that panic subsides naturally, reinforcing pill-reliance as a safety prop.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q11",
-      "type": "multiple_choice",
-      "question": "In the Clark & Wells cognitive model of Social Anxiety Disorder, what attentional shift occurs when a patient enters a social setting?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Attention shifts inward to self-focused monitoring and construction of a distorted observer perspective",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Attention focuses intensely on the shoes of all participants in the room",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Attention shifts entirely to culinary menus and food presentation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The patient experiences complete visual cortical blindness",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Socially anxious individuals shift attention inward, monitoring internal sensations to gauge perceived social inadequacy.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q12",
-      "type": "multiple_choice",
-      "question": "What is the clinical term for the repetitive, agonizing mental review of past social interactions commonly seen in Social Anxiety Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Post-event processing ('the post-mortem')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Catatonic perseveration",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Retrograde amnesia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Delusional insertion",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Post-event processing involves rumination on past social encounters, selectively recalling flaws and fueling embarrassment.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q13",
-      "type": "multiple_choice",
-      "question": "Gripping a coffee mug tightly with both hands to hide finger tremors in a meeting is a classic example of:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A safety behavior",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A compulsion in Tourette syndrome",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "An interoceptive exposure exercise",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A somatic symptom conversion",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Safety behaviors are subtle maneuvers designed to prevent catastrophic social blunders that inadvertently maintain fear.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q14",
-      "type": "multiple_choice",
-      "question": "To meet criteria for Selective Mutism, a child's consistent failure to speak in specific social situations must persist for at least:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "1 month (not limited to the first month of school)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "6 continuous years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "48 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "2 weeks during summer vacation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Selective Mutism requires consistent failure to speak where expected for at least 1 month (excluding the first month of school).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q15",
-      "type": "multiple_choice",
-      "question": "In Obsessive-Compulsive Disorder, how are obsessions clinically distinguished from compulsions?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Obsessions are intrusive, distressing thoughts/images; Compulsions are repetitive behaviors performed to neutralize the anxiety",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Obsessions are physical actions; Compulsions are internal genetic codes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Obsessions only occur in elderly adults; Compulsions only occur in infants",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Obsessions are always enjoyable; Compulsions are always painful",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Obsessions are intrusive mental intrusions that create anxiety; compulsions are neutralizing behavioral or mental rituals.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q16",
-      "type": "multiple_choice",
-      "question": "Which neural circuit—often termed the 'brain lock' loop—exhibits hyperactivation in Obsessive-Compulsive Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Cortico-Striato-Thalamo-Cortical (CSTC) circuit",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Spinothalamic pathway",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Reticulospinal tract",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Hypothalamic-Pituitary-Thyroid axis",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The CSTC loop (linking orbitofrontal cortex, anterior cingulate, caudate, and thalamus) is hyperactive in OCD.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q17",
-      "type": "multiple_choice",
-      "question": "Which striatal brain structure normally acts as an inhibitory filter/brake, but fails to gate intrusive alarms in OCD?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Caudate nucleus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Primary auditory cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cerebellar vermis",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Striatal dysfunction in the caudate nucleus impairs the brain's ability to filter out intrusive error signals from the OFC.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q18",
-      "type": "multiple_choice",
-      "question": "What is the gold-standard behavioral psychotherapy for Obsessive-Compulsive Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Exposure and Response Prevention (ERP)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hypnotic age regression",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Supportive nondirective counseling",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Aversive electric shock therapy",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "ERP directly exposes the patient to the obsession while strictly prohibiting the compulsive neutralizing ritual.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q19",
-      "type": "multiple_choice",
-      "question": "A patient who spends 6 hours a day inspecting slight skin imperfections in the mirror and undergoing unnecessary cosmetic surgeries most likely has:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Body Dysmorphic Disorder (BDD)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Agoraphobia with panic",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Specific Phobia, blood-injection type",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Conversion Disorder",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "BDD involves preoccupation with perceived flaws in physical appearance that are imperceptible or slight to others.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q20",
-      "type": "multiple_choice",
-      "question": "Believing that having an intrusive, immoral thought is morally equivalent to carrying out the sinful action is known as:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Thought-Action Fusion (Moral TAF)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Catastrophic misinterpretation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Depersonalization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Diathesis-stress thresholding",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Thought-Action Fusion is a cognitive distortion where having an unwanted thought is equated with acting upon it.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q21",
-      "type": "multiple_choice",
-      "question": "Why does the Blood-Injection-Injury (BII) phobia exhibit a unique physiological response compared to all other phobias?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It involves a biphasic response: initial sympathetic spike followed by massive vasovagal bradycardia, drop in blood pressure, and fainting",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It never triggers any physiological change whatsoever",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It causes spontaneous hyperpyrexia with body temperature reaching 108 degrees",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It only occurs in patients who lack a heart",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "BII phobia features a vasovagal syncope response with rapid drop in blood pressure, frequently causing fainting.",
+      "explanation": "Immediate relief rewards escape, strengthening future avoidance.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch2_q22",
+      "id": "q_ab_ch2_6",
       "type": "multiple_choice",
-      "question": "What is the critical therapeutic difference between 'habituation' and 'inhibitory learning' in modern exposure therapy?",
+      "question": "Why is 'measurement-based care' (administering brief scales like PHQ-9 and GAD-7 regularly) recommended in modern clinics?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Habituation aims to reduce fear during the session; Inhibitory learning aims to build durable non-threat safety memories regardless of in-session distress",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Habituation requires surgical anesthesia; Inhibitory learning requires diet pills",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Habituation is only used in animal laboratories; Inhibitory learning is only used in schools",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is zero scientific difference between the two terms",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "It tracks symptom trajectories objectively and alerts clinicians early if a treatment isn't working", "isCorrect": true },
+        { "id": "b", "text": "It replaces talking with the client entirely", "isCorrect": false },
+        { "id": "c", "text": "It guarantees instant cure in 1 day", "isCorrect": false },
+        { "id": "d", "text": "It detects brain tumors", "isCorrect": false }
       ],
-      "explanation": "Inhibitory learning prioritizes expectancy violation and long-term prefrontal safety memory consolidation over immediate in-session calming.",
+      "explanation": "Routine outcome monitoring improves therapy effectiveness and prevents silent dropout.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch2_7",
+      "type": "true_false",
+      "question": "Currently, fMRI and SPECT brain scans can reliably replace clinical interviews to diagnose ADHD, depression, or schizophrenia in individual patients.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False! Neuroimaging is vital for research and ruling out tumors/strokes/dementia, yet lacks individual diagnostic specificity for primary psychiatric disorders.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch2_8",
+      "type": "multiple_choice",
+      "question": "What does Ecological Momentary Assessment (EMA) improve compared with standard retrospective questionnaires?",
+      "options": [
+        { "id": "a", "text": "It captures real-time moods, triggers, and behaviors in daily life, reducing memory-recall distortion", "isCorrect": true },
+        { "id": "b", "text": "It measures only childhood memories", "isCorrect": false },
+        { "id": "c", "text": "It replaces medical blood tests", "isCorrect": false },
+        { "id": "d", "text": "It eliminates all need for consent", "isCorrect": false }
+      ],
+      "explanation": "In-the-moment smartphone prompts reveal dynamic patterns missed by 'how did you feel last month?' questions.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch2_9",
+      "type": "multiple_choice",
+      "question": "What is 'taijin kyofusho,' a cultural concept of distress described in DSM-5-TR?",
+      "options": [
+        { "id": "a", "text": "Intense social anxiety centered on fearing one's body, gaze, or behavior might offend or embarrass OTHER people (noted in Japanese/East Asian contexts)", "isCorrect": true },
+        { "id": "b", "text": "A fear of high bridges", "isCorrect": false },
+        { "id": "c", "text": "A manic shopping spree", "isCorrect": false },
+        { "id": "d", "text": "Memory loss from vitamin B12 deficiency", "isCorrect": false }
+      ],
+      "explanation": "Unlike Western social anxiety's focus on embarrassing ONESELF, taijin kyofusho reflects interdependent concern about offending others.",
       "xpReward": 10,
       "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch2_10",
+      "type": "multiple_choice",
+      "question": "What bias has been repeatedly documented in U.S. clinical studies comparing Black vs. White patients presenting with identical mood/affective symptoms?",
+      "options": [
+        { "id": "a", "text": "Black patients have historically been over-diagnosed with schizophrenia and under-diagnosed with mood disorders", "isCorrect": true },
+        { "id": "b", "text": "Black patients are never diagnosed with schizophrenia", "isCorrect": false },
+        { "id": "c", "text": "Clinicians show zero racial or gender bias", "isCorrect": false },
+        { "id": "d", "text": "White patients are never diagnosed with depression", "isCorrect": false }
+      ],
+      "explanation": "Structured interviews and cultural humility help counteract clinician stereotyping.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch2_11",
+      "type": "multiple_choice",
+      "question": "How does the DSM-5-TR Cultural Formulation Interview (CFI) support accurate diagnosis?",
+      "options": [
+        { "id": "a", "text": "It explores the client's own cultural framing, idioms of distress, perceived causes, and preferred supports", "isCorrect": true },
+        { "id": "b", "text": "It assigns diagnoses strictly by nationality", "isCorrect": false },
+        { "id": "c", "text": "It ignores family context", "isCorrect": false },
+        { "id": "d", "text": "It translates every symptom into Latin", "isCorrect": false }
+      ],
+      "explanation": "The CFI prevents mistaking culturally normative expression or spiritual bereavement for psychosis.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch2_12",
+      "type": "multiple_choice",
+      "question": "What did David Rosenhan's 1973 pseudopatient study illustrate even after later historical debates about its records?",
+      "options": [
+        { "id": "a", "text": "Once a psychiatric label ('schizophrenia') is applied, staff can interpret ordinary behaviors (like note-taking) as symptoms—a labeling bias", "isCorrect": true },
+        { "id": "b", "text": "Hospitals always discharge fake patients in 10 minutes", "isCorrect": false },
+        { "id": "c", "text": "Diagnostic labels never influence perception", "isCorrect": false },
+        { "id": "d", "text": "Schizophrenia does not exist", "isCorrect": false }
+      ],
+      "explanation": "Confirmation bias around diagnostic labels underscores the need for humble, ongoing reassessment.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch2_13",
+      "type": "multiple_choice",
+      "question": "In Patrick Corrigan's stigma framework, what is the 'why try?' effect of self-stigma?",
+      "options": [
+        { "id": "a", "text": "Internalizing negative stereotypes ('I'm broken/incompetent') erodes self-efficacy so people give up on work, dating, or recovery goals", "isCorrect": true },
+        { "id": "b", "text": "Refusing to take a structured interview", "isCorrect": false },
+        { "id": "c", "text": "Clinicians forgetting to run thyroid labs", "isCorrect": false },
+        { "id": "d", "text": "Asking too many questions at intake", "isCorrect": false }
+      ],
+      "explanation": "Self-stigma turns external prejudice into internal hopelessness.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch2_14",
+      "type": "true_false",
+      "question": "Purely framing mental illness as a 'genetic brain disease' without emphasizing recovery can unintentionally increase public pessimism and desire for social distance.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True! Corrigan and Pescosolido found 'essentialist' brain-defect framing lowers blame yet can raise fatalism unless paired with recovery stories.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch2_15",
+      "type": "multiple_choice",
+      "question": "What is 'diagnostic overshadowing' in healthcare?",
+      "options": [
+        { "id": "a", "text": "Mistakenly attributing a patient's real physical medical symptoms (like chest pain or infection) to their existing psychiatric diagnosis", "isCorrect": true },
+        { "id": "b", "text": "Using too many structured interviews", "isCorrect": false },
+        { "id": "c", "text": "Shading an fMRI scan", "isCorrect": false },
+        { "id": "d", "text": "Checking vitamin B12 levels", "isCorrect": false }
+      ],
+      "explanation": "Diagnostic overshadowing delays life-saving medical care for people with psychiatric histories.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch2_16",
+      "type": "multiple_choice",
+      "question": "If a client says, 'Nothing is wrong with me, the neighbors just hired spies to watch me,' which MSE domain is impaired?",
+      "options": [
+        { "id": "a", "text": "Insight (and Thought Content)", "isCorrect": true },
+        { "id": "b", "text": "Appearance", "isCorrect": false },
+        { "id": "c", "text": "Speech volume", "isCorrect": false },
+        { "id": "d", "text": "Orientation to day of week", "isCorrect": false }
+      ],
+      "explanation": "Insight assesses whether the client recognizes they are experiencing an illness or symptom.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch2_17",
+      "type": "multiple_choice",
+      "question": "Why can receiving an accurate, compassionate diagnosis sometimes REDUCE a client's shame?",
+      "options": [
+        { "id": "a", "text": "It replaces vague moral self-blame ('I'm lazy') with an understandable, treatable condition and clear evidence-based roadmap", "isCorrect": true },
+        { "id": "b", "text": "Because diagnoses erase all symptoms instantly", "isCorrect": false },
+        { "id": "c", "text": "Because labels force people to quit work", "isCorrect": false },
+        { "id": "d", "text": "Because structured interviews forbid recovery", "isCorrect": false }
+      ],
+      "explanation": "Naming a pattern accurately unlocks validation, community, and targeted treatment.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch2_18",
+      "type": "true_false",
+      "question": "Standardized neuropsychological testing is valuable for mapping memory, attention, and executive deficits after traumatic brain injury or suspected dementia.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Behavioral cognitive batteries objectively quantify functional brain-behavior strengths and weaknesses.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch2_19",
+      "type": "multiple_choice",
+      "question": "Which anti-stigma approach should a university choose to encourage students to use counseling?",
+      "options": [
+        { "id": "a", "text": "Peer-led storytelling panels featuring relatable students thriving in recovery alongside clear, welcoming access info", "isCorrect": true },
+        { "id": "b", "text": "Scolding posters accusing students of ignorance", "isCorrect": false },
+        { "id": "c", "text": "Requiring mandatory brain scans before intake", "isCorrect": false },
+        { "id": "d", "text": "Eliminating confidential intake", "isCorrect": false }
+      ],
+      "explanation": "Equal-status peer contact normalizes help-seeking and counters self-stigma.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch2_20",
+      "type": "multiple_choice",
+      "question": "What should a thorough initial clinical assessment always combine?",
+      "options": [
+        { "id": "a", "text": "Warm rapport, structured diagnostic criteria, MSE, medical/substance rule-outs, cultural formulation, and ongoing symptom tracking", "isCorrect": true },
+        { "id": "b", "text": "A 3-minute snap judgment based on appearance alone", "isCorrect": false },
+        { "id": "c", "text": "A commercial SPECT scan without talking to the client", "isCorrect": false },
+        { "id": "d", "text": "Ignoring cultural background completely", "isCorrect": false }
+      ],
+      "explanation": "Comprehensive, culturally humble assessment is the bedrock of ethical clinical care.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

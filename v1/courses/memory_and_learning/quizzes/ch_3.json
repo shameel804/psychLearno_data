@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_3",
   "chapterId": "ch_3",
-  "title": "Chapter 3 Mastery Quiz: Cognitive & Observational Learning",
-  "description": "Assess your understanding of Tolman's latent learning and cognitive maps, Bandura's social learning experiments, mediational processes, self-efficacy, learned helplessness, and mirror neurons.",
+  "title": "Chapter 3 Mastery Quiz",
+  "description": "Assess your understanding of observational learning, mirror systems, skill stages, and deliberate practice.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch3_q1",
       "type": "multiple_choice",
-      "question": "What was the critical finding of Edward Tolman and Honzik's 1930 latent learning experiment with rats?",
+      "question": "What did Albert Bandura's 1961 Bobo doll experiment demonstrate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Rats introduced to food reinforcement on Day 11 exhibited an immediate, dramatic drop in errors, matching or surpassing rats reinforced daily",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Rats never learn unless given electric shocks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Food rewards actually impaired maze navigation performance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Unreinforced rats died of starvation within 3 days",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Children can learn novel aggressive behaviors purely by observing an adult model without receiving direct reinforcement themselves", "isCorrect": true },
+        { "id": "opt2", "text": "Children only learn behaviors after receiving food rewards", "isCorrect": false },
+        { "id": "opt3", "text": "Observational learning happens only in adults", "isCorrect": false },
+        { "id": "opt4", "text": "Plastic dolls cause instinctive drift", "isCorrect": false }
       ],
-      "explanation": "Day 11 unreinforced rats demonstrated that they had acquired extensive latent spatial learning during the unreinforced days that only needed motivation to be expressed.",
+      "explanation": "Bandura showed social modeling drives rapid behavioral acquisition without direct operant reinforcement.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q2",
       "type": "multiple_choice",
-      "question": "How did Tolman define a 'cognitive map'?",
+      "question": "Which four processes did Bandura identify as essential for observational learning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "An internal mental representation of the spatial layout and relationships within the physical environment",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A printed paper map glued to the rat's cage",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A sequence of fixed motor muscle twitches",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A classical Pavlovian conditioned response to light",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Attention, retention, motor reproduction, and motivation", "isCorrect": true },
+        { "id": "opt2", "text": "Sensory, short-term, long-term, and iconic", "isCorrect": false },
+        { "id": "opt3", "text": "Acquisition, extinction, renewal, and blocking", "isCorrect": false },
+        { "id": "opt4", "text": "Alarm, resistance, exhaustion, and recovery", "isCorrect": false }
       ],
-      "explanation": "A cognitive map is an internal mental representation of spatial layout that allows flexible detour planning.",
+      "explanation": "A learner must attend to the model, remember the behavior, be able to reproduce it, and be motivated to perform it.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q3",
       "type": "multiple_choice",
-      "question": "In his 'Sunburst Maze' experiment, what did Tolman prove regarding rodent spatial navigation?",
+      "question": "Watching a classmate get praised for asking thoughtful questions makes you more likely to raise your hand too. What is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Rats selected the novel direct radial pathway toward the food, demonstrating genuine directional cognitive mapping rather than blind turn-habits",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Rats could only navigate if they retraced their exact previous muscle movements",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Rats are terrified of circular arenas",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Rats navigate purely through ultrasonic vocalizations",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Vicarious reinforcement", "isCorrect": true },
+        { "id": "opt2", "text": "Negative punishment", "isCorrect": false },
+        { "id": "opt3", "text": "Latent inhibition", "isCorrect": false },
+        { "id": "opt4", "text": "Overimitation", "isCorrect": false }
       ],
-      "explanation": "The rats chose the novel radial arm pointing directly at the food goal, proving spatial cognitive navigation over blind S-R habit sequences.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q4",
-      "type": "multiple_choice",
-      "question": "What Nobel Prize-winning neurological discovery confirmed the physical basis of Tolman's cognitive maps in mammalian brains?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Hippocampal place cells (O'Keefe) and entorhinal grid cells (Moser & Moser)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Auditory hair cells in the cochlea",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Retinal cone cells in the fovea",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spinal motor neurons in the ventral horn",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "O'Keefe and the Mosers discovered place and grid cells that physically construct internal coordinate maps in the hippocampal-entorhinal system.",
-      "xpReward": 10,
-      "difficulty": 3
-    },
-    {
-      "id": "ch3_q5",
-      "type": "multiple_choice",
-      "question": "What primary psychological dogma was directly refuted by Albert Bandura's 1961 Bobo Doll experiment?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The behaviorist assumption that learning requires direct personal reinforcement and physical trial-and-error execution",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The idea that vision is processed in the occipital lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The claim that children can speak English",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The belief that toys are enjoyable for children",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Bandura proved that children could acquire complex novel behaviors through observational modeling without any direct personal reinforcement.",
+      "explanation": "Vicarious reinforcement occurs when observing another person's reward increases your own motivation to perform the behavior.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q6",
+      "id": "ch3_q4",
       "type": "multiple_choice",
-      "question": "In the 1961 Bobo doll experiment, what did children exposed to an aggressive adult model do compared to children in the non-aggressive condition?",
+      "question": "Which characteristics make a model MORE likely to be attended to and imitated?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They precisely imitated novel physical strikes and verbal abuse, and exhibited more novel weapons play with a mallet",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They quietly played with Tinkertoys",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They burst into tears and ran out of the room",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They experienced complete emotional catharsis and became peaceful",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "High perceived competence, status, warmth, or similarity to the observer", "isCorrect": true },
+        { "id": "opt2", "text": "Complete invisibility and irrelevance", "isCorrect": false },
+        { "id": "opt3", "text": "Constant failure and punishment", "isCorrect": false },
+        { "id": "opt4", "text": "Speaking in an unknown language softly", "isCorrect": false }
       ],
-      "explanation": "Children exposed to the aggressive model displayed striking imitative physical and verbal aggression, debunking catharsis hypotheses.",
+      "explanation": "Observers attend closely to prestigious, competent, relatable models.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch3_q5",
+      "type": "multiple_choice",
+      "question": "How does 'emulation' differ from 'true imitation'?",
+      "options": [
+        { "id": "opt1", "text": "Emulation copies the end goal/outcome using one's own method, whereas true imitation copies the model's specific behavioral technique", "isCorrect": true },
+        { "id": "opt2", "text": "Emulation happens only in humans; imitation happens only in birds", "isCorrect": false },
+        { "id": "opt3", "text": "Imitation ignores the model's actions", "isCorrect": false },
+        { "id": "opt4", "text": "They mean the exact same thing", "isCorrect": false }
+      ],
+      "explanation": "Chimpanzees often emulate food-getting goals, whereas human children readily imitate exact methods.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "ch3_q6",
+      "type": "true_false",
+      "question": "Human children often 'overimitate'—copying even obviously unnecessary steps of an adult's demonstration—more than chimpanzees do.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Horner and Whiten showed chimpanzees skip irrelevant steps on transparent puzzle boxes while children copy them faithfully.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q7",
       "type": "multiple_choice",
-      "question": "In Bandura's 1965 study manipulating vicarious consequences (Model-Rewarded, Model-Punished, No-Consequence), what happened when children were offered an attractive incentive (stickers/juice) to demonstrate what the model had done?",
+      "question": "What is 'participant modeling' in clinical psychology?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Children in all three groups reproduced the model's aggressive actions with equal, high accuracy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Children who saw the model punished were completely unable to remember any actions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Only boys could remember the aggressive acts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Children attacked the experimenter instead",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "A therapist demonstrates calmly interacting with a feared stimulus and then guides the client step by step to do the same", "isCorrect": true },
+        { "id": "opt2", "text": "Having clients watch horror films", "isCorrect": false },
+        { "id": "opt3", "text": "Punishing avoidance with loud buzzers", "isCorrect": false },
+        { "id": "opt4", "text": "Practicing mirror drawing in amnesia", "isCorrect": false }
       ],
-      "explanation": "The incentive revealed that all children had acquired the behavior; punishment merely suppressed spontaneous performance, proving the acquisition-performance distinction.",
+      "explanation": "Bandura showed live modeling + guided participation rapidly builds self-efficacy and reduces phobias.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q8",
       "type": "multiple_choice",
-      "question": "What is 'vicarious punishment'?",
+      "question": "In Fitts and Posner's three stages of skill acquisition, what characterizes the FIRST (cognitive) stage?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A reduction in the observer's likelihood of emitting a behavior after seeing a model experience negative consequences for that behavior",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Punishing oneself in a mirror",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Being shocked by an experimenter directly",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Receiving a monetary fine by mail",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Conscious, effortful attention to explicit rules and frequent errors", "isCorrect": true },
+        { "id": "opt2", "text": "Effortless automatic performance while chatting", "isCorrect": false },
+        { "id": "opt3", "text": "Complete forgetting of instructions", "isCorrect": false },
+        { "id": "opt4", "text": "Zero prefrontal cortex involvement", "isCorrect": false }
       ],
-      "explanation": "Vicarious punishment inhibits the observer's behavior after witnessing someone else being penalized for that action.",
+      "explanation": "Beginners rely heavily on declarative rules and working memory during the cognitive stage.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q9",
       "type": "multiple_choice",
-      "question": "Which of the following is NOT one of Bandura's four mediational subprocesses in observational learning?",
+      "question": "As a motor skill transitions from the cognitive stage to the autonomous stage, how does brain activity typically shift?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Habituation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Attentional processes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Retention processes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Motor reproduction processes",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "From broad prefrontal-parietal control networks toward streamlined basal ganglia, cerebellar, and motor-cortex circuits", "isCorrect": true },
+        { "id": "opt2", "text": "From the cerebellum into the occipital visual cortex", "isCorrect": false },
+        { "id": "opt3", "text": "Prefrontal activation triples", "isCorrect": false },
+        { "id": "opt4", "text": "The basal ganglia shut down completely", "isCorrect": false }
       ],
-      "explanation": "Bandura's four mediational processes are: Attention, Retention, Motor Reproduction, and Motivation. Habituation is non-associative learning.",
+      "explanation": "Automatization reduces executive PFC load as subcortical procedural circuits take over.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q10",
       "type": "multiple_choice",
-      "question": "In Bandura's model, what does the 'Retention' process primarily rely upon?",
+      "question": "What does the 'power law of practice' describe?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Verbal coding and imaginal mental representations that can be cognitively rehearsed",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Continuous physical muscle flexing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Electrophysiological stimulation of the retina",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Immediate monetary payment",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Performance time drops steeply during early practice trials and then improves more gradually with diminishing returns", "isCorrect": true },
+        { "id": "opt2", "text": "Speed improves linearly forever at the exact same rate", "isCorrect": false },
+        { "id": "opt3", "text": "Practice makes performance slower", "isCorrect": false },
+        { "id": "opt4", "text": "Only experts follow mathematical curves", "isCorrect": false }
       ],
-      "explanation": "Retention requires transforming sensory input into symbolic verbal codes and visual mental imagery.",
+      "explanation": "Newell and Rosenbloom showed log-log linear gains across diverse perceptual-motor and cognitive tasks.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q11",
       "type": "multiple_choice",
-      "question": "A medical student watches a surgeon perform a delicate suture, understands every step, but lacks the fine manual dexterity to tie the micro-knot. This limitation occurs in:",
+      "question": "According to Sian Beilock's research on 'choking under pressure', why can an expert golfer or violinist suddenly miss an easy routine shot in a championship?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Motor reproduction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Attention",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Motivation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sensitization",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Self-conscious anxiety causes them to explicitly monitor automated step-by-step mechanics, disrupting smooth autonomous execution", "isCorrect": true },
+        { "id": "opt2", "text": "They forgot the cognitive rules of the sport", "isCorrect": false },
+        { "id": "opt3", "text": "Their cerebellum temporarily vanished", "isCorrect": false },
+        { "id": "opt4", "text": "They practiced too little", "isCorrect": false }
       ],
-      "explanation": "Motor reproduction governs the biomechanical translation of mental symbolic codes into actual physical motor action.",
+      "explanation": "Explicit monitoring ('paralysis by analysis') regresses an autonomous skill back to clunky step-by-step control.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q12",
       "type": "multiple_choice",
-      "question": "How does 'self-efficacy' differ from general 'self-esteem' in Bandura's social cognitive framework?",
+      "question": "Which element distinguishes Anders Ericsson's 'deliberate practice' from ordinary casual experience?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Self-efficacy is domain-specific belief in one's ability to execute specific tasks, whereas self-esteem is global emotional self-worth",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Self-efficacy is an unconditioned reflex, whereas self-esteem is operant",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Self-efficacy only exists in children",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is zero theoretical difference between them",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Focused effort just beyond current comfort level, targeting specific weaknesses with immediate feedback", "isCorrect": true },
+        { "id": "opt2", "text": "Mindlessly repeating what you already do well", "isCorrect": false },
+        { "id": "opt3", "text": "Avoiding any coaching or error correction", "isCorrect": false },
+        { "id": "opt4", "text": "Practicing only when completely relaxed and distracted", "isCorrect": false }
       ],
-      "explanation": "Self-efficacy relates strictly to confidence in executing actions to achieve particular performance goals in a specific domain.",
+      "explanation": "Deliberate practice is structured, effortful, feedback-driven, and aimed at overcoming specific bottlenecks.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q13",
       "type": "multiple_choice",
-      "question": "What is the most potent, influential source for developing high self-efficacy in an individual?",
+      "question": "In motor learning, what is 'knowledge of results' (KR) vs. 'knowledge of performance' (KP)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Personal mastery experiences (authentic past performance successes)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Verbal pep talks from strangers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Physiological arousal from energy drinks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Watching cartoons",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "KR tells you the outcome (hit/miss, time), whereas KP gives feedback on movement form/mechanics (elbow angle)", "isCorrect": true },
+        { "id": "opt2", "text": "KR is for verbal tasks only; KP is for sleep", "isCorrect": false },
+        { "id": "opt3", "text": "KP ignores technique completely", "isCorrect": false },
+        { "id": "opt4", "text": "They are identical terms", "isCorrect": false }
       ],
-      "explanation": "Past successful mastery experiences provide direct, undeniable empirical proof of one's competence.",
+      "explanation": "Both outcome feedback (KR) and kinematic form feedback (KP) guide associative-stage refinement.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q14",
       "type": "multiple_choice",
-      "question": "In Martin Seligman and Steven Maier's (1967) triadic learned helplessness experiments, what happened to dogs that had experienced inescapable, uncontrollable shock?",
+      "question": "Why does 'faded feedback' (giving feedback frequently at first, then less often) produce better long-term motor retention than 100% constant feedback?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "When placed in a shuttle box with an easily escapable low barrier, they lay down passively and whimpered, failing to escape",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They leaped over the barrier faster than any other dogs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They attacked the experimenters immediately",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They developed super-human visual acuity",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It prevents learners from relying on external crutches and forces them to develop internal error-detection skills", "isCorrect": true },
+        { "id": "opt2", "text": "Feedback hurts memory if given more than once", "isCorrect": false },
+        { "id": "opt3", "text": "Learners stop paying attention when given zero feedback ever", "isCorrect": false },
+        { "id": "opt4", "text": "Faded feedback erases the power law", "isCorrect": false }
       ],
-      "explanation": "The dogs learned that their actions had zero effect on shock termination, resulting in profound passive resignation.",
+      "explanation": "Guidance hypothesis: constant external feedback masks intrinsic proprioceptive error monitoring.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q15",
       "type": "multiple_choice",
-      "question": "What core cognitive belief underpins the state of learned helplessness?",
+      "question": "In motor skill training, practicing basketball free throws from varied distances (variable practice) rather than one fixed spot generally improves:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The belief that environmental outcomes are completely independent of one's voluntary actions",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The belief that one is physically invincible",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The belief that all shocks are caused by thunder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The belief that classical conditioning is superior to operant conditioning",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Transfer and adaptability to novel game distances", "isCorrect": true },
+        { "id": "opt2", "text": "Only sleeping posture", "isCorrect": false },
+        { "id": "opt3", "text": "Choking under pressure", "isCorrect": false },
+        { "id": "opt4", "text": "Overimitation", "isCorrect": false }
       ],
-      "explanation": "Learned helplessness is driven by the cognitive expectation that one's behavior has no contingency or control over outcomes.",
+      "explanation": "Richard Schmidt's schema theory showed variable practice builds flexible generalized motor programs.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q16",
-      "type": "multiple_choice",
-      "question": "According to the reformulated learned helplessness theory of depression (Abramson, Seligman, & Teasdale), which explanatory attribution style poses the greatest vulnerability to clinical depression?",
+      "type": "true_false",
+      "question": "Mental imagery practice (vividly rehearsing movements in mind) activates overlapping motor and premotor brain circuits and improves real performance when paired with physical practice.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Internal, Stable, and Global attributions for negative life events",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "External, Unstable, and Specific attributions for failure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Internal attributions exclusively for positive events",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Optimistic reframing of all stressors",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Blaming negative events on internal ('it's me'), stable ('it will never change'), and global ('it ruins everything') factors generates depression.",
+      "explanation": "Mental practice strengthens motor planning and timing, especially alongside physical execution.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q17",
       "type": "multiple_choice",
-      "question": "How did Wolfgang Köhler define 'insight learning' based on his studies with chimpanzees on Tenerife?",
+      "question": "What does 'near transfer' vs. 'far transfer' mean in skill learning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A sudden mental restructuring of the problem elements resulting in an immediate solution without overt trial-and-error",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A gradual strengthening of S-R connections across 1,000 trials",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Copying another animal through direct imitation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A reflexive Pavlovian reaction to fruit odor",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Near transfer applies a skill to a very similar task/context; far transfer applies principles to a quite different domain", "isCorrect": true },
+        { "id": "opt2", "text": "Near transfer happens within 5 feet of a teacher", "isCorrect": false },
+        { "id": "opt3", "text": "Far transfer requires traveling abroad", "isCorrect": false },
+        { "id": "opt4", "text": "Near transfer is impossible in humans", "isCorrect": false }
       ],
-      "explanation": "Insight learning involves an 'Aha!' moment where the perceptual relationships between tools and goals are suddenly synthesized.",
+      "explanation": "Most training yields strong near transfer, while far transfer requires abstracting deep principles across varied contexts.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q18",
       "type": "multiple_choice",
-      "question": "In Köhler's experiments, what did the chimpanzee Sultan do to reach bananas suspended outside his cage when single bamboo sticks were too short?",
+      "question": "Which concept describes a learner's belief in their own capability to execute a specific task successfully—strongly shaped by mastery experiences and vicarious modeling?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "After a period of contemplation, he slotted two hollow bamboo sticks together to form one long pole and retrieved the fruit",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "He chewed the iron bars until they broke",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "He fell into learned helplessness and refused to eat",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "He waited for an operant trainer to shape his arm movements",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Self-efficacy (Albert Bandura)", "isCorrect": true },
+        { "id": "opt2", "text": "Instinctive drift", "isCorrect": false },
+        { "id": "opt3", "text": "Latent inhibition", "isCorrect": false },
+        { "id": "opt4", "text": "Backward chaining", "isCorrect": false }
       ],
-      "explanation": "Sultan demonstrated sudden insight by joining the two interlocking bamboo sticks without prior trial-and-error shaping.",
+      "explanation": "Bandura showed self-efficacy drives persistence, effort, and resilience after setbacks.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q19",
       "type": "multiple_choice",
-      "question": "Where in the primate brain were mirror neurons originally discovered by Giacomo Rizzolatti and colleagues?",
+      "question": "In 'whole vs. part practice', when is it best to practice a skill in separate parts before combining them?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Ventral premotor cortex (Area F5)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Primary visual cortex (V1)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The pineal gland",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spinal cord reflex arcs",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "When the skill is high in complexity and low in tight timing interdependence between parts (e.g., separate piano hands before combining)", "isCorrect": true },
+        { "id": "opt2", "text": "Never—every skill must always be practiced whole", "isCorrect": false },
+        { "id": "opt3", "text": "Only for 1-second reflexes", "isCorrect": false },
+        { "id": "opt4", "text": "When parts depend completely on continuous momentum (like a backflip)", "isCorrect": false }
       ],
-      "explanation": "Rizzolatti recorded mirror neurons in macaque Area F5 of the ventral premotor cortex, which codes goal-directed motor actions.",
+      "explanation": "Low-organization serial skills benefit from part practice, whereas continuous high-organization skills need whole practice.",
       "xpReward": 10,
       "difficulty": 3
     },
     {
       "id": "ch3_q20",
-      "type": "multiple_choice",
-      "question": "What is the unique physiological firing property of a mirror neuron?",
+      "type": "true_false",
+      "question": "Sleep between motor-practice sessions produces measurable 'offline' gains in speed and accuracy on finger-tapping and musical sequences.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It discharges both when an individual executes a specific motor action and when they simply observe another execute that same action",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It only fires during deep delta sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It fires continuously at 5,000 Hz without stopping",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It fires exclusively in response to sweet tastes",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Mirror neurons fire during both personal motor execution and passive observation of another individual's action.",
+      "explanation": "Matthew Walker and colleagues demonstrated sleep-dependent motor memory consolidation.",
       "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q21",
-      "type": "multiple_choice",
-      "question": "Cognitive neuroscientists believe the mirror neuron system provides the neurological scaffolding for which human psychological capabilities?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Action understanding, observational learning, empathy, and theory of mind",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Auditory pitch discrimination in the ear canal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pupillary dilation in the dark",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Digestive enzyme secretion",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mirror neurons are hypothesized to facilitate internal motor simulation, enabling observational learning, empathy, and mindreading.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q22",
-      "type": "multiple_choice",
-      "question": "A tennis coach tells an athlete: 'Notice how you kept your wrist firm during that backhand? That is why the ball stayed in court.' This coaching technique optimizes observational learning by enhancing:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Proprioceptive feedback calibration in the motor reproduction phase",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Non-associative habituation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Trace classical fear conditioning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Negative punishment",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Providing precise feedback on motor mechanics refines the motor reproduction subprocess, connecting execution to outcome.",
-      "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

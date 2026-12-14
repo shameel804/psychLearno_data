@@ -1,189 +1,77 @@
 {
   "id": "sq_aging_psychology_2",
-  "title": "The Multigenerational Crossroad: Cognitive Reserve, Socioemotional Priorities & Caregiver Stress",
+  "title": "The Positivity Effect & Wisdom Lab",
   "triggerChapterIndex": 4,
   "metadata": {
     "type": "scenario_analysis"
   },
   "questions": [
     {
-      "id": "sq2_q1",
+      "id": "sq_ap_2_q1",
       "type": "multiple_choice",
-      "question": "Scenario: 74-year-old retired architect Elena frequently forgets where she put her car keys (episodic retrieval lapse) but effortlessly calculates complex structural geometry when consulting for her granddaughter's engineering project. What lifespan intelligence model explains this contrast?",
+      "question": "According to Laura Carstensen's Socioemotional Selectivity Theory, why do older adults prioritize emotionally meaningful close relationships over meeting many new acquaintances?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Baltes' dual-component model: preserved cognitive pragmatics (crystallized expertise) coexisting with normal slowing in cognitive mechanics (episodic memory)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Total amnesia for all spatial and mathematical concepts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Severe vascular dementia requiring full nursing home placement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Childhood regression into adolescent problem-solving",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Perceiving future time as limited shifts motivation toward present emotional well-being", "isCorrect": true },
+        { "id": "b", "text": "Older adults lose the ability to recognize unfamiliar faces", "isCorrect": false },
+        { "id": "c", "text": "Cognitive decline prevents forming any social preferences", "isCorrect": false },
+        { "id": "d", "text": "Older adults experience higher rates of panic attacks in groups", "isCorrect": false }
       ],
-      "explanation": "Crystallized pragmatics (engineering expertise) remain deeply preserved in late life, even as fluid mechanics show mild age-related slowing.",
-      "xpReward": 20,
+      "explanation": "When time horizons feel open-ended, people pursue knowledge and broad exploration; when time feels limited, emotionally gratifying goals take priority.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_ap_2_q2",
+      "type": "multiple_choice",
+      "question": "What is the 'age-related positivity effect' in attention and memory?",
+      "options": [
+        { "id": "a", "text": "Older adults tend to attend to and remember relatively more positive than negative information compared with younger adults", "isCorrect": true },
+        { "id": "b", "text": "Older adults forget all negative life events completely", "isCorrect": false },
+        { "id": "c", "text": "Younger adults are happier than older adults on every measure", "isCorrect": false },
+        { "id": "d", "text": "Older adults cannot detect angry facial expressions", "isCorrect": false }
+      ],
+      "explanation": "Older adults shift cognitive resources toward positive stimuli and away from gratuitous negativity to support emotional regulation.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq2_q2",
-      "type": "multiple_choice",
-      "question": "Elena's daughter, 48-year-old Sarah, is overwhelmed. Sarah is coordinating Elena's medical appointments, working full-time, and helping her own teenage son through college applications. Which developmental role stressor is Sarah experiencing?",
+      "id": "sq_ap_2_q3",
+      "type": "true_false",
+      "question": "Chronological age alone automatically guarantees wisdom.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Sandwich Generation squeeze, creating acute filial strain and caregiver burden",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Robert Atchley's Disenchantment phase of retirement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Tertiary terminal drop",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Marcia's identity foreclosure",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Midlife adults simultaneously supporting dependent children and frail aging parents experience the classic sandwich generation burden.",
-      "xpReward": 20,
-      "difficulty": 2
+      "explanation": "False. Berlin Wisdom Paradigm studies show wisdom correlates with openness, life-experience reflection, and mentorship—not age by itself.",
+      "xpReward": 15,
+      "difficulty": 1
     },
     {
-      "id": "sq2_q3",
+      "id": "sq_ap_2_q4",
       "type": "multiple_choice",
-      "question": "When Sarah suggests that Elena attend a large networking mixer with 100 strangers to 'make new friends', Elena refuses, stating: 'I would rather have a quiet tea with my two lifelong friends.' How does Laura Carstensen's Socioemotional Selectivity Theory interpret Elena's choice?",
+      "question": "In Erik Erikson's psychosocial stages, what is the primary developmental task of late adulthood?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "As an adaptive, deliberate pruning of peripheral contacts to prioritize emotionally meaningful inner-circle connections under a constrained time horizon",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "As pathological social phobia and antisocial personality disorder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "As proof of severe cognitive confusion and language loss",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "As involuntary social neglect by her community",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Ego integrity vs. despair", "isCorrect": true },
+        { "id": "b", "text": "Identity vs. role confusion", "isCorrect": false },
+        { "id": "c", "text": "Intimacy vs. isolation", "isCorrect": false },
+        { "id": "d", "text": "Autonomy vs. shame and doubt", "isCorrect": false }
       ],
-      "explanation": "Under SST, constrained time horizons motivate individuals to invest in emotionally gratifying close relationships rather than superficial networking.",
-      "xpReward": 20,
-      "difficulty": 2
+      "explanation": "Late adulthood centers on reviewing one's life with acceptance and meaning (ego integrity) rather than bitter regret (despair).",
+      "xpReward": 15,
+      "difficulty": 1
     },
     {
-      "id": "sq2_q4",
+      "id": "sq_ap_2_q5",
       "type": "multiple_choice",
-      "question": "Elena is asked to remember to take her cardiac medication at 2:00 PM every day without an alarm, and repeatedly forgets. When her daughter places the pillbox next to her lunchtime teacup, Elena never misses a dose. Why does this intervention succeed?",
+      "question": "How do older expert typists or chess players often maintain high performance despite slower reaction times?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It converts a vulnerable time-based prospective memory task requiring self-initiated monitoring into a resilient event-based task triggered by a perceptual cue",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Because teacups emit electromagnetic waves that stimulate the hippocampus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Because older adults lose the ability to tell time permanently",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because time-based memory only works during sleep",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Through compensatory look-ahead strategies and domain-specific pattern chunking", "isCorrect": true },
+        { "id": "b", "text": "By increasing raw finger-tapping speed beyond young adults", "isCorrect": false },
+        { "id": "c", "text": "By ignoring upcoming text or board positions", "isCorrect": false },
+        { "id": "d", "text": "By relying exclusively on short-term rote rehearsal", "isCorrect": false }
       ],
-      "explanation": "Event-based prospective memory is spared in aging because environmental anchors trigger automatic retrieval, bypassing frontal monitoring load.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q5",
-      "type": "multiple_choice",
-      "question": "Elena reviews her architectural career, feeling deep satisfaction that her school and hospital buildings continue serving the public, while peacefully accepting past career setbacks. Which psychosocial crisis has Elena successfully resolved?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Erikson's Ego Integrity vs. Despair, achieving the virtue of Wisdom",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Identity vs. Role Confusion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Industry vs. Inferiority",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Initiative vs. Guilt",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Ego integrity is the synthesis and acceptance of one's lived journey, recognizing meaning and facing mortality with peaceful wisdom.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q6",
-      "type": "multiple_choice",
-      "question": "Sarah fears that Elena is developing Alzheimer's disease because Elena occasionally experiences 'tip-of-the-tongue' retrieval blocks for colleagues' names. What neuropsychological test pattern would confirm that this is normal cognitive aging rather than dementia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Elena recognizes the name immediately when provided with a phonological or multiple-choice cue, proving semantic storage is intact",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Elena forgets who her own daughter is and confabulates answers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cues provide zero benefit on delayed recall",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Elena exhibits spontaneous visual hallucinations of animals",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "TOT states represent temporary phonological retrieval blocks; instant recognition upon cueing proves that underlying semantic memory is intact.",
-      "xpReward": 20,
+      "explanation": "Salthouse showed older expert typists read further ahead in the text to offset slower individual keystrokes.",
+      "xpReward": 15,
       "difficulty": 2
     }
   ]

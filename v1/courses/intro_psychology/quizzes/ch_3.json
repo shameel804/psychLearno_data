@@ -1,650 +1,278 @@
 {
   "id": "quiz_ch_3",
   "chapterId": "ch_3",
-  "title": "Chapter 3 Mastery Quiz: Sensation, Perception & Consciousness",
-  "description": "Evaluate your understanding of sensory thresholds, perceptual laws, sleep physiology, and altered states.",
+  "title": "Chapter 3 Mastery Quiz",
+  "description": "Test your knowledge of sensation, perception, Gestalt principles, depth cues, and selective attention.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch3_q1",
+      "id": "tp_ip_ch3_q1",
       "type": "multiple_choice",
-      "question": "What is the term for the minimum stimulus intensity that an organism can detect 50% of the time?",
+      "question": "How do sensation and perception differ?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Absolute Threshold",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Difference Threshold",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Signal Bias",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sensory Adaptation Point",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Sensation detects raw physical energy; perception organizes and interprets those signals into meaning", "isCorrect": true },
+        { "id": "opt2", "text": "They mean the exact same thing", "isCorrect": false },
+        { "id": "opt3", "text": "Perception happens in the ears only", "isCorrect": false },
+        { "id": "opt4", "text": "Sensation uses expectations to guess", "isCorrect": false }
       ],
-      "explanation": "The absolute threshold is the lowest boundary of stimulus energy detected at least half the time.",
+      "explanation": "Sensation gathers physical input; perception builds our conscious experience.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q2",
+      "id": "tp_ip_ch3_q2",
       "type": "multiple_choice",
-      "question": "According to Weber's Law, the just noticeable difference (JND) is proportional to what?",
+      "question": "What is 'transduction'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A constant minimum percentage or proportion of the original stimulus intensity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A fixed physical quantity regardless of initial magnitude",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The observer's chronological age",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The speed of light in vacuum",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Converting light, sound, or touch energy into neural action potentials", "isCorrect": true },
+        { "id": "opt2", "text": "Ignoring a steady smell", "isCorrect": false },
+        { "id": "opt3", "text": "Filling in a dashed line", "isCorrect": false },
+        { "id": "opt4", "text": "Switching attention rapidly", "isCorrect": false }
       ],
-      "explanation": "Weber's law states that the JND is a constant ratio/percentage of the original stimulus magnitude.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q3",
-      "type": "multiple_choice",
-      "question": "When an observer fails to detect a faint radar blip that was actually present on the screen, this is classified as a:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Miss",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "False Alarm",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Hit",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Correct Rejection",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "In signal detection theory, failing to detect an actually present target is a Miss.",
+      "explanation": "Receptor cells translate environmental energy into the brain's electrical language.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q4",
-      "type": "multiple_choice",
-      "question": "Why do humans not notice the constant tactile sensation of their socks after wearing them for several minutes?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Sensory Adaptation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Visual Agnosia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Signal Transduction failure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Receptive Field atrophy",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Sensory adaptation reduces receptor firing rate when exposed to constant, unchanging sensory input.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q5",
-      "type": "multiple_choice",
-      "question": "Which visual photoreceptors are responsible for vision in low-light environments and peripheral visual fields?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Rods",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cones",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Hair cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Foveal pits",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Rods are highly light-sensitive and populate the peripheral retina for nighttime vision.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q6",
-      "type": "multiple_choice",
-      "question": "Where on the human retina are cone photoreceptors concentrated in their highest density?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Fovea Centralis",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Optic Disc (Blind spot)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Outer Ciliary margins",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Cornea surface",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The fovea is the tiny central focal region packed exclusively with cones for sharp color vision.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q7",
-      "type": "multiple_choice",
-      "question": "Which theory best explains the visual phenomenon of seeing a green afterimage after staring at a red circle?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Opponent-Process Theory",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Trichromatic Theory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Place Theory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Signal Detection Theory",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Opponent-process theory posits antagonistic pairs (red-green, blue-yellow). Fatiguing red produces an opponent green afterimage.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q8",
-      "type": "multiple_choice",
-      "question": "Which part of the inner ear contains the fluid-filled basilar membrane with auditory hair cells?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Cochlea",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Tympanic membrane",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Incus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pinna",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The snail-shaped cochlea transduces sound waves into neural nerve signals via basilar hair cells.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q9",
-      "type": "multiple_choice",
-      "question": "The Gestalt law stating that humans visually group elements that lie near to each other is:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Proximity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Similarity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Closure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Continuity",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Proximity states that objects positioned close together are perceptually perceived as belonging to a single group.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q10",
-      "type": "multiple_choice",
-      "question": "Retinal disparity is classified as which type of depth perception cue?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Binocular cue",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Monocular cue",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pictorial cue",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Acoustic cue",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Retinal disparity requires both eyes, as each eye captures a slightly different angle of the visual world.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q11",
-      "type": "multiple_choice",
-      "question": "Which hormone, secreted by the pineal gland, signals the body to prepare for nighttime sleep?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Melatonin",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Insulin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Thyroxine",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cortisol",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Melatonin release increases in darkness, helping promote sleepiness and regulating circadian cycles.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q12",
-      "type": "multiple_choice",
-      "question": "What brain structure in the hypothalamus serves as the primary master clock regulating circadian rhythms?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Suprachiasmatic Nucleus (SCN)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Substantia Nigra",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Nucleus Accumbens",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Inferior Colliculus",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The SCN synchronizes biological rhythms based on light-dark cues received directly from the retina.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q13",
-      "type": "multiple_choice",
-      "question": "Sleep spindles and K-complexes on an electroencephalogram (EEG) are hallmarks of which sleep stage?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "NREM-2 Sleep",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "NREM-1 Sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "REM Sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Awake state",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "NREM-2 is characterized by bursts of rhythmic brainwave activity known as sleep spindles and K-complexes.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q14",
-      "type": "multiple_choice",
-      "question": "Which sleep stage is often referred to as 'paradoxical sleep' because brain activity is elevated while voluntary muscles are paralyzed?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "REM Sleep",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "NREM-3 Slow-wave sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "NREM-1 Hypnagogic state",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cataleptic stupor",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "REM sleep exhibits an active brain resembling wakefulness alongside muscular atonia (paralysis).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q15",
-      "type": "multiple_choice",
-      "question": "Deep physical restoration and growth hormone secretion primarily occur during which sleep stage?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "NREM-3 (Delta wave slow-wave sleep)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "NREM-1",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "REM Sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Presleep drowsiness",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Slow-wave NREM-3 sleep produces high-voltage delta waves and supports bodily tissue restoration.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q16",
-      "type": "multiple_choice",
-      "question": "In Sigmund Freud's theory of dream interpretation, what is the 'latent content' of a dream?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The hidden, unconscious psychological meaning and disguised desires",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The literal storyline and events remembered upon waking",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The random electrical noise produced by the brainstem",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The auditory sounds heard in the bedroom during sleep",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Freud termed the remembered surface story 'manifest content' and the repressed unconscious meaning 'latent content'.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q17",
-      "type": "multiple_choice",
-      "question": "According to the Activation-Synthesis hypothesis, what is the role of the cerebral cortex during dreaming?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "To synthesize and construct a narrative out of chaotic brainstem signals",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "To shut down all cognitive processing entirely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "To decode prophetic messages regarding the future",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "To manually steer eye muscles",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The cortex weaves random neural activity initiated by the brainstem into a cohesive dream story.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q18",
-      "type": "multiple_choice",
-      "question": "A sudden episode where an individual collapses into complete muscle paralysis triggered by intense laughter or anger is called:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Cataplexy (associated with narcolepsy)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sleep Apnea",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Night Terror",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Somnambulism",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Cataplexy is the sudden loss of voluntary muscle tone seen in narcolepsy, often provoked by intense emotion.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q19",
-      "type": "multiple_choice",
-      "question": "Somnambulism (sleepwalking) typically occurs during which phase of the sleep cycle?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Deep NREM-3 slow-wave sleep",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Vivid REM sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Early NREM-1 drowsiness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "During morning awakening",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Sleepwalking happens during deep NREM-3 sleep when muscle tone is intact, unlike REM paralysis.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q20",
-      "type": "multiple_choice",
-      "question": "Ernest Hilgard's 'hidden observer' concept supports which theoretical explanation of hypnosis?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Dissociation Theory",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Social Role-Playing Theory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Placebo Expectancy Theory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Psychoanalytic Catharsis",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Hilgard argued hypnosis splits consciousness into an open stream and a dissociated 'hidden observer'.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q21",
+      "id": "tp_ip_ch3_q3",
       "type": "true_false",
-      "question": "The blind spot in the human eye exists because there are no photoreceptor cells where the optic nerve exits the retina.",
+      "question": "Sensory adaptation explains why you quickly stop noticing the feeling of socks on your feet or a steady hum in a room.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "True. The optic disc lacks rods and cones, creating a physiological blind spot in each eye.",
+      "explanation": "Diminished response to constant stimuli frees attention for meaningful changes.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q22",
-      "type": "true_false",
-      "question": "Night terrors occur during active REM dreaming and are easily remembered in vivid detail the next morning.",
+      "id": "tp_ip_ch3_q4",
+      "type": "multiple_choice",
+      "question": "What does Weber's Law state about difference thresholds?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": true
-        }
+        { "id": "opt1", "text": "To notice a change, two stimuli must differ by a constant proportion rather than a fixed absolute amount", "isCorrect": true },
+        { "id": "opt2", "text": "Adding 1 gram feels identical on a feather and a dumbbell", "isCorrect": false },
+        { "id": "opt3", "text": "Humans can never notice changes", "isCorrect": false },
+        { "id": "opt4", "text": "Only vision has thresholds", "isCorrect": false }
       ],
-      "explanation": "False. Night terrors occur during deep NREM-3 sleep and individuals usually awaken with amnesia for the event.",
+      "explanation": "You easily notice 1 extra spoon of sugar in tea, yet barely notice 1 spoon added to a giant pot.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "tp_ip_ch3_q5",
+      "type": "multiple_choice",
+      "question": "Which type of processing starts with raw sensory features and builds upward?",
+      "options": [
+        { "id": "opt1", "text": "Bottom-up processing", "isCorrect": true },
+        { "id": "opt2", "text": "Top-down processing", "isCorrect": false },
+        { "id": "opt3", "text": "Perceptual set", "isCorrect": false },
+        { "id": "opt4", "text": "Placebo processing", "isCorrect": false }
+      ],
+      "explanation": "Bottom-up analysis constructs perception from incoming sensory details.",
       "xpReward": 10,
       "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q6",
+      "type": "true_false",
+      "question": "Top-down processing uses expectations, context, and prior knowledge to interpret sensory input.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Context helps us read messy handwriting and also causes occasional expectation errors.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q7",
+      "type": "multiple_choice",
+      "question": "What is a 'perceptual set'?",
+      "options": [
+        { "id": "opt1", "text": "A mental predisposition that influences what you notice or how you interpret ambiguous cues", "isCorrect": true },
+        { "id": "opt2", "text": "A pair of reading glasses", "isCorrect": false },
+        { "id": "opt3", "text": "A type of neurotransmitter", "isCorrect": false },
+        { "id": "opt4", "text": "The blind spot on the retina", "isCorrect": false }
+      ],
+      "explanation": "Expectations prime us to see one interpretation faster than another.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q8",
+      "type": "multiple_choice",
+      "question": "Which Gestalt rule explains why dots placed close together look like distinct groups?",
+      "options": [
+        { "id": "opt1", "text": "Proximity", "isCorrect": true },
+        { "id": "opt2", "text": "Closure", "isCorrect": false },
+        { "id": "opt3", "text": "Retinal disparity", "isCorrect": false },
+        { "id": "opt4", "text": "Sensory adaptation", "isCorrect": false }
+      ],
+      "explanation": "Our visual system automatically groups nearby objects together.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q9",
+      "type": "true_false",
+      "question": "Figure-ground organization lets you separate a person's face (figure) from the wall behind them (ground).",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Distinguishing an object from its background is the first step in visual organization.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q10",
+      "type": "multiple_choice",
+      "question": "Why is 'retinal disparity' classified as a binocular depth cue?",
+      "options": [
+        { "id": "opt1", "text": "It relies on comparing slightly different images from both left and right eyes", "isCorrect": true },
+        { "id": "opt2", "text": "It works with only one eye closed", "isCorrect": false },
+        { "id": "opt3", "text": "It uses ears", "isCorrect": false },
+        { "id": "opt4", "text": "It measures color brightness only", "isCorrect": false }
+      ],
+      "explanation": "Your brain calculates nearby depth from the small horizontal offset between both eyes.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "tp_ip_ch3_q11",
+      "type": "multiple_choice",
+      "question": "Which monocular depth cue explains why train tracks appear to converge toward the horizon?",
+      "options": [
+        { "id": "opt1", "text": "Linear perspective", "isCorrect": true },
+        { "id": "opt2", "text": "Retinal disparity", "isCorrect": false },
+        { "id": "opt3", "text": "Cocktail party effect", "isCorrect": false },
+        { "id": "opt4", "text": "Transduction", "isCorrect": false }
+      ],
+      "explanation": "Parallel lines appearing to meet in the distance signal great depth.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q12",
+      "type": "true_false",
+      "question": "Size constancy helps you know a distant car is full-sized rather than toy-sized even though its retinal image is tiny.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Perceptual constancy stabilizes object size, shape, and color despite shifting viewing angles.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q13",
+      "type": "multiple_choice",
+      "question": "What does the 'cocktail party effect' demonstrate?",
+      "options": [
+        { "id": "opt1", "text": "Selective attention can tune into one voice in noise while still catching personally salient cues like your name", "isCorrect": true },
+        { "id": "opt2", "text": "People lose all hearing at parties", "isCorrect": false },
+        { "id": "opt3", "text": "We can consciously follow 10 conversations equally", "isCorrect": false },
+        { "id": "opt4", "text": "Sensory adaptation stops working", "isCorrect": false }
+      ],
+      "explanation": "Attention filters out competing chatter while monitoring key personal triggers.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q14",
+      "type": "multiple_choice",
+      "question": "What is 'inattentional blindness'?",
+      "options": [
+        { "id": "opt1", "text": "Failing to notice a clearly visible object or event because your attention is focused elsewhere", "isCorrect": true },
+        { "id": "opt2", "text": "Damage to the occipital lobe", "isCorrect": false },
+        { "id": "opt3", "text": "Color blindness", "isCorrect": false },
+        { "id": "opt4", "text": "Wearing sunglasses indoors", "isCorrect": false }
+      ],
+      "explanation": "Attention acts like a narrow spotlight—things outside it can go unseen.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q15",
+      "type": "true_false",
+      "question": "Trying to text while driving relies on rapid attention switching that increases inattentional blindness to road hazards.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Divided attention degrades reaction speed and situational awareness.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q16",
+      "type": "multiple_choice",
+      "question": "In the eye, which photoreceptors handle sharp color vision in bright light?",
+      "options": [
+        { "id": "opt1", "text": "Cones", "isCorrect": true },
+        { "id": "opt2", "text": "Rods", "isCorrect": false },
+        { "id": "opt3", "text": "Hair cells", "isCorrect": false },
+        { "id": "opt4", "text": "Eardrums", "isCorrect": false }
+      ],
+      "explanation": "Cones cluster in the fovea for daylight color and detail; rods excel in dim light.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "tp_ip_ch3_q17",
+      "type": "multiple_choice",
+      "question": "If one building partially blocks your view of a mountain behind it, which depth cue tells you the building is closer?",
+      "options": [
+        { "id": "opt1", "text": "Interposition (overlap)", "isCorrect": true },
+        { "id": "opt2", "text": "Closure", "isCorrect": false },
+        { "id": "opt3", "text": "Cocktail party effect", "isCorrect": false },
+        { "id": "opt4", "text": "Weber's Law", "isCorrect": false }
+      ],
+      "explanation": "An object that overlaps another is perceived as nearer.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q18",
+      "type": "true_false",
+      "question": "Change blindness happens when people fail to notice major visual changes (such as a swapped person or shirt) across brief visual interruptions.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Unless attention is directed to the specific feature, big scene swaps often go unnoticed.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "tp_ip_ch3_q19",
+      "type": "multiple_choice",
+      "question": "Why do people sometimes hear lyrics they expect in noisy audio clips?",
+      "options": [
+        { "id": "opt1", "text": "Top-down expectations shape interpretation of ambiguous sound", "isCorrect": true },
+        { "id": "opt2", "text": "Ears do not transduce sound", "isCorrect": false },
+        { "id": "opt3", "text": "Bottom-up processing always overrides expectations", "isCorrect": false },
+        { "id": "opt4", "text": "Sound waves reverse direction", "isCorrect": false }
+      ],
+      "explanation": "Prior suggestions guide how our auditory cortex resolves noisy sounds.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "tp_ip_ch3_q20",
+      "type": "multiple_choice",
+      "question": "Which statement best summarizes sensation, perception, and attention?",
+      "options": [
+        { "id": "opt1", "text": "Receptors transduce physical energy, top-down and Gestalt processes construct meaning, and selective attention filters what enters awareness", "isCorrect": true },
+        { "id": "opt2", "text": "Eyes record an exact unedited video and attention can multitask infinitely", "isCorrect": false },
+        { "id": "opt3", "text": "Sensory adaptation makes us notice constant stimuli more over time", "isCorrect": false },
+        { "id": "opt4", "text": "Top-down processing never uses prior knowledge", "isCorrect": false }
+      ],
+      "explanation": "Perception is an active, selective construction blending sensory input with expectation.",
+      "xpReward": 10,
+      "difficulty": 3
     }
   ]
 }

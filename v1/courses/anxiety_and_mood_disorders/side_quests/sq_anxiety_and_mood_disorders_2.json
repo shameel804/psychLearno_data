@@ -1,7 +1,7 @@
 {
   "id": "sq_anxiety_and_mood_disorders_2",
-  "title": "Clinical Crossroads: Panic, Compulsions & Catastrophic Loops",
-  "triggerChapterIndex": 3,
+  "title": "Mood Episode Timeline Challenge",
+  "triggerChapterIndex": 5,
   "metadata": {
     "type": "scenario_analysis"
   },
@@ -9,212 +9,70 @@
     {
       "id": "sq2_q1",
       "type": "multiple_choice",
-      "question": "Scenario 1: While walking up three flights of stairs, a 29-year-old notices her heart beating at 130 bpm. She thinks: 'My heart is failing; I am having a massive heart attack.' In David M. Clark's cognitive model, what is this thought node?",
+      "question": "A patient experiences 10 days of elevated mood, pressured speech, grandiosity, and psychotic delusions requiring psychiatric hospitalization, with no history of depression. What is the diagnosis?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Catastrophic misinterpretation of a benign physiological sensation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A subcortical low-road visual appraisal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A dissociative fugue state",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An interoceptive auditory hallucination",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Bipolar I Disorder", "isCorrect": true },
+        { "id": "b", "text": "Bipolar II Disorder", "isCorrect": false },
+        { "id": "c", "text": "Cyclothymic Disorder", "isCorrect": false },
+        { "id": "d", "text": "Major Depressive Disorder", "isCorrect": false }
       ],
-      "explanation": "Misinterpreting normal physical arousal as imminent medical catastrophe is the central cognitive trigger that sparks the panic cycle.",
-      "xpReward": 20,
+      "explanation": "A single lifetime manic episode (even without a depressive episode) is sufficient to diagnose Bipolar I Disorder.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
       "id": "sq2_q2",
       "type": "multiple_choice",
-      "question": "Scenario 2: A patient abruptly awakens at 2:30 AM during deep non-REM slow-wave sleep in a state of autonomic terror, tachycardia, and dyspnea without nightmare imagery. What phenomenon is this?",
+      "question": "Which combination defines Bipolar II Disorder in DSM-5?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A nocturnal panic attack",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A classic REM nightmare disorder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sleep paralysis with hypnagogic hallucinations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Somnambulism",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "At least one Major Depressive Episode AND at least one Hypomanic Episode, with NO lifetime Manic Episode", "isCorrect": true },
+        { "id": "b", "text": "At least one Manic Episode AND at least one Hypomanic Episode", "isCorrect": false },
+        { "id": "c", "text": "Two years of subthreshold hypomanic and depressive symptoms only", "isCorrect": false },
+        { "id": "d", "text": "Recurrent major depressive episodes without any elevated mood", "isCorrect": false }
       ],
-      "explanation": "Nocturnal panic attacks occur during Stage 3 delta sleep, presenting with acute autonomic surge without narrative dream content.",
-      "xpReward": 20,
+      "explanation": "Bipolar II requires both ≥ 1 MDE and ≥ 1 hypomanic episode (≥ 4 days), and never a full manic episode.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
       "id": "sq2_q3",
       "type": "multiple_choice",
-      "question": "Scenario 3: A 34-year-old mother experiences an intrusive mental image of dropping her newborn down the stairs. She feels horrified, guilty, and repulsed by the thought. Why is this obsession described as 'ego-dystonic'?",
+      "question": "What does 'rapid cycling' specify in Bipolar I or II Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The thought directly contradicts her core moral character, values, and deep love for her child",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "She secretly desires to carry out the behavior",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The thought only occurs when she is asleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The thought was caused by a bacterial ear infection",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "At least 4 distinct mood episodes (mania, hypomania, or major depression) within 12 months", "isCorrect": true },
+        { "id": "b", "text": "Mood shifts every 15 minutes within a single afternoon", "isCorrect": false },
+        { "id": "c", "text": "Two episodes in 5 years", "isCorrect": false },
+        { "id": "d", "text": "Panic attacks occurring twice daily", "isCorrect": false }
       ],
-      "explanation": "Ego-dystonic thoughts feel abhorrent and alien because they clash with the person's true values, causing intense distress.",
-      "xpReward": 20,
-      "difficulty": 1
+      "explanation": "Rapid cycling requires ≥ 4 full mood episodes in a 12-month period, demarcated by partial/full remission for ≥ 2 months or a switch to the opposite polarity.",
+      "xpReward": 15,
+      "difficulty": 2
     },
     {
       "id": "sq2_q4",
-      "type": "multiple_choice",
-      "question": "Scenario 4: A patient with OCD believes that having an intrusive mental image of a church desecration makes them just as morally reprehensible as someone who vandalized a cathedral. What cognitive distortion is operating?",
+      "type": "true_false",
+      "question": "True or False: By DSM-5 definition, the presence of psychotic features during an elevated mood episode automatically upgrades the episode from hypomania to mania.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Moral Thought-Action Fusion (Moral TAF)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Likelihood Thought-Action Fusion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Interoceptive conditioning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Emotional blunting",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "True", "isCorrect": true },
+        { "id": "b", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Moral TAF is the belief that experiencing an immoral intrusive thought is morally equivalent to committing the physical action.",
-      "xpReward": 20,
+      "explanation": "Psychosis or need for hospitalization automatically classifies an elevated mood episode as mania (Bipolar I), regardless of duration.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
       "id": "sq2_q5",
       "type": "multiple_choice",
-      "question": "Scenario 5: In an ERP session, a patient with contamination OCD touches a public bathroom floor and is forbidden from washing hands or using sanitizer for 3 hours. What is the behavioral mechanism facilitating recovery?",
+      "question": "For Cyclothymic Disorder in adults, how long must fluctuating subthreshold hypomanic and depressive symptoms persist?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Inhibitory learning: violating the catastrophic expectancy of infection and building distress tolerance without compulsive neutralization",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Permanent chemical alteration of the skin microbiome",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Exhausting all physical energy until the patient falls asleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Positive reinforcement of avoidance behaviors",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "At least 2 years (1 year in children/adolescents)", "isCorrect": true },
+        { "id": "b", "text": "At least 2 weeks", "isCorrect": false },
+        { "id": "c", "text": "At least 6 months", "isCorrect": false },
+        { "id": "d", "text": "At least 5 years", "isCorrect": false }
       ],
-      "explanation": "ERP blocks the ritual, disconfirming the catastrophic prediction and allowing new inhibitory safety associations to form.",
-      "xpReward": 20,
+      "explanation": "Cyclothymic Disorder requires ≥ 2 years in adults (≥ 1 year in youth) with symptoms present at least half the time and never absent for > 2 months.",
+      "xpReward": 15,
       "difficulty": 2
-    },
-    {
-      "id": "sq2_q6",
-      "type": "multiple_choice",
-      "question": "Scenario 6: Functional neuroimaging of a client with severe checking OCD reveals hyperactivity in the orbitofrontal cortex, anterior cingulate cortex, and a striatal gating deficit in the caudate nucleus. What circuit is this?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Cortico-Striato-Thalamo-Cortical (CSTC) loop ('brain lock')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Spinothalamic pain tract",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Reticulospinal motor pathway",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Tuberoinfundibular endocrine circuit",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Hyperactivity and impaired caudate filtering in the fronto-striatal CSTC loop is the neurobiological circuit underlying OCD.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q7",
-      "type": "multiple_choice",
-      "question": "Scenario 7: A patient with panic disorder avoids drinking coffee, working out at the gym, and taking hot showers because these activities trigger sweating and elevated heart rate. What is this clinical behavior?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Interoceptive avoidance targeting benign internal visceral cues",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "An overt compulsion to prevent contamination",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Specific animal phobia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Malingering for secondary insurance gain",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Interoceptive avoidance involves evading benign physical activities that elicit visceral sensations resembling panic.",
-      "xpReward": 20,
-      "difficulty": 1
     }
   ]
 }

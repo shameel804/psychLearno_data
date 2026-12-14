@@ -1,140 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_1",
-  "title": "Clinical Assessment & Behavioral Observation",
-  "description": "Conduct structured and unstructured clinical interviews, perform a full Mental Status Examination (MSE), and apply the ABC functional behavior model.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Clinical Assessment",
+  "title": "The DSM-5-TR: Strengths & Controversies",
+  "description": "Understand how the DSM organizes diagnoses and examine debates over comorbidity and cutoffs.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Diagnostic Classification",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Clinical Interview & The Mental Status Exam 📋",
-      "content": "# Gathering the Clinical Picture\n\nClinical assessment is the systematic evaluation of an individual's psychological, biological, and social functioning to reach a diagnosis and formulate an effective treatment plan.\n\n### Formats of Clinical Interviews:\n* **Unstructured**: Open-ended conversation led by patient presentation. Builds strong rapport, but suffers from low inter-rater reliability.\n* **Structured (e.g., SCID-5)**: Standardized questions administered in an invariant sequence. Maximizes diagnostic validity and reliability at the cost of clinical spontaneity.\n* **Semi-Structured**: Structured core questions combined with flexible clinical probes.\n\n### The Mental Status Examination (MSE)\nThe MSE is the psychiatric equivalent of a physical exam, providing an objective cross-sectional snapshot of the patient's current psychological functioning:\n\n| MSE Domain | What Clinicians Evaluate | Clinical Indicators / Flags |\n| :--- | :--- | :--- |\n| **Appearance & Behavior** | Grooming, posture, motor activity, facial expression | Psychomotor agitation, waxy flexibility, disheveled self-neglect |\n| **Speech** | Rate, rhythm, volume, prosody, spontaneity | Pressured speech (mania), poverty of speech/alogia (schizophrenia) |\n| **Mood & Affect** | Mood = internal climate (patient-reported); Affect = observable weather | Flat affect, labile affect, blunted affect, inappropriate laughing |\n| **Thought Process** | Organization and flow of verbalized ideas | Flight of ideas, circumstantiality, tangentiality, loose associations |\n| **Thought Content** | What the patient is thinking about | Delusions, suicidal ideation, obsessions, phobic avoidance |\n| **Perception** | Sensory experiences without external stimuli | Auditory hallucinations, olfactory auras, derealization |\n| **Cognition & Sensorium**| Orientation to person, place, time, situation; memory | Delirium, dementia, intellectual disability |\n| **Insight & Judgment** | Awareness of illness; ability to make realistic decisions | Complete anosognosia (lack of insight into psychotic state) |"
+      "title": "What Is the DSM-5-TR?",
+      "content": "Published by the American Psychiatric Association (alongside the WHO's global ICD-11), the Diagnostic and Statistical Manual of Mental Disorders (DSM-5-TR, 2022) provides standardized symptom criteria, duration rules, and exclusion checks (e.g., ruling out thyroid disease or substance intoxication). Before DSM-III (1980), two psychiatrists interviewing the same patient often gave totally different diagnoses!"
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Strengths of Standardized Criteria",
+      "content": "Explicit checklists dramatically boosted inter-rater reliability, allowed researchers worldwide to study matched clinical groups, guided insurance reimbursement, and connected patients with evidence-based treatments."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Four Major Critiques of the DSM",
+      "content": "Even DSM architects acknowledge serious limitations:\n1. High comorbidity: patients rarely fit one neat box; ~50%+ meet criteria for two or more diagnoses simultaneously.\n2. Heterogeneity: two people with 'Major Depressive Disorder' might share almost NO identical symptoms (one sleeps 12h and overeats; another sleeps 3h and loses appetite!).\n3. Arbitrary cutoffs: meeting 5 of 9 symptoms = 'disordered,' while 4 of 9 = 'healthy'?\n4. Medicalization risk: critics worry normal grief or everyday sadness can be over-pathologized."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Mood vs. Affect 🎭",
-      "content": "",
+      "title": "Quick Check: DSM Critiques",
+      "content": "Identify a core limitation of categorical DSM diagnoses.",
       "quizData": {
-        "id": "q_ch1_l3_1",
+        "id": "q_ab_ch1_l3_1",
         "type": "multiple_choice",
-        "question": "A patient reports feeling 'deeply depressed and hopeless' for weeks, yet smiles broadly and giggles incongruously throughout the interview. In MSE terminology, this reflects:",
+        "question": "Why does 'symptom heterogeneity' pose a challenge for categorical DSM-5-TR diagnoses like Major Depressive Disorder?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Depressed subjective mood with incongruent, inappropriate affect",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Euthymic mood with hyper-reactive motor catatonia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Waxy flexibility with circumstantial thought content",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Impaired orientation to place and time",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Two patients receiving the exact same diagnostic label can present with opposite symptoms (e.g., insomnia vs. hypersomnia, weight loss vs. weight gain)", "isCorrect": true },
+          { "id": "b", "text": "Every patient with MDD has 100% identical symptoms", "isCorrect": false },
+          { "id": "c", "text": "The DSM refuses to list any symptoms at all", "isCorrect": false },
+          { "id": "d", "text": "Comorbidity never occurs in clinical practice", "isCorrect": false }
         ],
-        "explanation": "Mood is the patient's sustained internal emotional state (depressed), while affect is the external, observable emotional expression (smiling/giggling), which here is incongruent.",
+        "explanation": "Polythetic 'pick any 5 of 9' criteria group diverse clinical presentations under one umbrella.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l3_3",
+      "id": "s5",
       "type": "text",
-      "title": "Behavioral Assessment & The ABC Model 🔍",
-      "content": "## Functional Analysis of Behavior\n\nWhen assessing observable patterns—especially in children, individuals with intellectual disabilities, or addiction—behavioral psychologists conduct a **Functional Analysis** using the **ABC Model**.\n\n```\n[ Antecedent (A) ] ---> [ Behavior (B) ] ---> [ Consequence (C) ]\n```\n\n### 1. Antecedents (Triggers)\n* What environmental stimuli, interpersonal interactions, or internal physiological sensations immediately preceded the behavior?\n* *Example*: A loud classroom announcement instructs students to read aloud.\n\n### 2. Behavior (Target Action)\n* The specific, objectively defined, measurable action.\n* *Example*: An 8-year-old child throws a book on the floor and screams.\n\n### 3. Consequences (Maintaining Contingency)\n* What occurs immediately after the behavior that reinforces or punishes it?\n* *Example*: The teacher sends the child to sit in the quiet hallway outside.\n* **Mechanism**: The behavior is maintained by **Negative Reinforcement** (escaping the feared task of reading aloud in public)."
+      "title": "Prolonged Grief Disorder in DSM-5-TR",
+      "content": "DSM-5-TR added Prolonged Grief Disorder (for disabling, unremitting yearning >12 months after loss) while removing the old bereavement exclusion for MDD—sparking debate between helping stuck mourners vs. pathologizing normal grief."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Functional Analysis 🧩",
-      "content": "",
-      "quizData": {
-        "id": "q_ch1_l3_2",
-        "type": "multiple_choice",
-        "question": "In the ABC functional behavior model, how does negative reinforcement maintain a maladaptive behavior?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The behavior successfully removes or avoids an aversive, distressing stimulus",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The individual is physically punished by an authority figure every time",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The behavior is reinforced only on a fixed-ratio reward lottery schedule",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The antecedent is permanently erased from long-term memory",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Negative reinforcement increases the frequency of a behavior by removing an unpleasant state (e.g., avoidance of panic or avoidance of embarrassment).",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "text",
-      "title": "Cultural Formulation & Diagnostic Humility 🌍",
-      "content": "## Culture in Psychopathology\n\nPsychological symptoms do not occur in a cultural vacuum. What appears pathological in one culture may represent a normative coping strategy or spiritual practice in another.\n\n### The DSM-5 Cultural Formulation Interview (CFI)\nA 16-question semi-structured tool that explores:\n1. **Cultural Definition of the Problem**: How the patient and their community describe the condition.\n2. **Cultural Explanations & Causes**: Folk etiologies, spiritual beliefs, or social stressors.\n3. **Cultural Factors Affecting Coping & Help-Seeking**: Community healers, stigma, family expectations.\n\n### Cultural Idioms of Distress:\n* **Ataque de nervios** (Latin America): Trembling, crying, shouting, and dissociative episodes triggered by severe interpersonal stress.\n* **Taijin Kyofusho** (Japan): Intense dread that one's gaze, body odor, or facial expressions will offend, embarrass, or displease others (contrasting with Western social anxiety, which fears personal humiliation)."
-    },
-    {
-      "id": "s_l3_6",
-      "type": "quiz",
-      "title": "Quick Check: Cultural Variations 🌐",
-      "content": "",
-      "quizData": {
-        "id": "q_ch1_l3_3",
-        "type": "multiple_choice",
-        "question": "How does the Japanese condition 'Taijin Kyofusho' differ from Western Social Anxiety Disorder?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The primary fear is offending or displeasing others, rather than personally being evaluated or embarrassed",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "It is an organic genetic disorder that only strikes infants under 12 months",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "It involves visual hallucinations of mythical ancestors",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It responds exclusively to antibiotic medications",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Taijin Kyofusho reflects an allocentric (other-focused) cultural orientation where the core anxiety is causing discomfort to others.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_7",
-      "type": "exercise",
-      "title": "Clinical Exercise: Conducting an MSE Scan 🩺",
-      "content": "## Practice Your Observational Acuity\n\nNext time you watch a cinematic or documentary portrayal of someone in emotional turmoil:\n1. **Track Motor Behavior**: Are they exhibiting psychomotor agitation (foot-tapping, hand-wringing) or retardation (slowed cadence)?\n2. **Evaluate Speech**: Is it pressured, monotone, or hesitant?\n3. **Identify Affect**: Is their emotional display congruent with the topic being discussed?\n4. **Note Insight**: Do they recognize that their perspective may be distorted by distress?"
+      "id": "s6",
+      "type": "warning",
+      "title": "A Diagnosis Is a Map, Not the Person",
+      "content": "Always use person-first or respectful language ('a person living with schizophrenia' rather than 'a schizophrenic')—a DSM code summarizes symptoms, not human identity."
     }
   ]
 }

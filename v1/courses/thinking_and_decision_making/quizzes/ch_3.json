@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_3",
   "chapterId": "ch_3",
-  "title": "Chapter 3 Mastery Quiz: Dual-Process Architecture",
-  "description": "Assess your comprehensive mastery of System 1 vs System 2, Cognitive Reflection Test dynamics, pupillometry, default-interventionism, conflict monitoring in the ACC, and the science of ego depletion.",
+  "title": "Chapter 3 Mastery Quiz",
+  "description": "Assess your understanding of conditional logic, syllogisms, belief bias, Wason's task, and informal fallacies.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch3_q1",
       "type": "multiple_choice",
-      "question": "Which of the following operational characteristics is an exclusive hallmark of System 1 processing?",
+      "question": "Given 'If an alarm rings (P), everyone evacuates (Q),' which inference is an example of valid MODUS TOLLENS?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Slow, serial, voluntary computation requiring deliberate effort",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Fast, automatic, implicit processing that operates with little or no conscious effort",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Strict dependence on verbal working memory capacity limits (7±2 chunks)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Exclusive localization to the dorsolateral prefrontal cortex",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Not everyone evacuated (not-Q), therefore the alarm did not ring (not-P)", "isCorrect": true },
+        { "id": "opt2", "text": "Everyone evacuated (Q), therefore the alarm rang (P)", "isCorrect": false },
+        { "id": "opt3", "text": "The alarm did not ring (not-P), therefore nobody evacuated (not-Q)", "isCorrect": false },
+        { "id": "opt4", "text": "The alarm rang (P), therefore nobody evacuated (not-Q)", "isCorrect": false }
       ],
-      "explanation": "System 1 is characterized by fast, automatic, parallel, and effortless processing that operates largely outside conscious voluntary control.",
+      "explanation": "Modus tollens validly denies the consequent (not-Q) to conclude not-P.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q2",
       "type": "multiple_choice",
-      "question": "Which cognitive task is primarily driven by System 2 deliberate processing?",
+      "question": "Rule: 'If you live in Paris (P), you live in France (Q).' Observation: 'Claire does NOT live in Paris (not-P).' Conclusion: 'Therefore Claire does not live in France (not-Q).' What fallacy is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Detecting an angry facial expression across the room",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Calculating 17 × 24 in your head without paper",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Ducking involuntarily when a baseball flies toward your head",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Recognizing your native language being spoken on a podcast",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Denying the antecedent", "isCorrect": true },
+        { "id": "opt2", "text": "Affirming the consequent", "isCorrect": false },
+        { "id": "opt3", "text": "Modus ponens", "isCorrect": false },
+        { "id": "opt4", "text": "Modus tollens", "isCorrect": false }
       ],
-      "explanation": "Mental multiplication of double-digit numbers requires serial, effortful, conscious steps that fully recruit System 2 working memory resources.",
+      "explanation": "Claire could live in Lyon or Marseille—denying P does not rule out Q.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q3",
       "type": "multiple_choice",
-      "question": "Why did Daniel Kahneman describe System 2 as 'cognitively lazy' in Thinking, Fast and Slow?",
+      "question": "Why is 'affirming the consequent' (If P then Q; Q is true; therefore P) logically invalid?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Because it refuses to activate during daytime hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Because the brain economizes energy by passively endorsing System 1 intuitions unless an explicit error or demand mobilizes it",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Because it has no access to long-term memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because System 2 is only an illusion and does not exist",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Q could be caused by other factors besides P", "isCorrect": true },
+        { "id": "opt2", "text": "P can never cause Q", "isCorrect": false },
+        { "id": "opt3", "text": "Modus ponens is also invalid", "isCorrect": false },
+        { "id": "opt4", "text": "Conditional rules are always false", "isCorrect": false }
       ],
-      "explanation": "To minimize biological and cognitive expenditure, System 2 typically acts as a passive monitor, defaulting to accepting effortless System 1 suggestions.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q4",
-      "type": "multiple_choice",
-      "question": "In the famous Bat-and-Ball problem from Shane Frederick's Cognitive Reflection Test (CRT), what is the intuitive answer versus the correct mathematical solution?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Intuitive: 5 cents; Correct: 10 cents",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Intuitive: 10 cents; Correct: 5 cents",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Intuitive: $1.00; Correct: 10 cents",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Intuitive: 1 cent; Correct: 5 cents",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "System 1 intuitively latches onto $0.10 ($1.10 - $1.00). But if the ball is $0.10, the bat is $1.10, totaling $1.20. The correct answer is 5 cents ($0.05 + $1.05 = $1.10).",
+      "explanation": "Knowing an effect occurred doesn't guarantee which specific cause produced it.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q5",
+      "id": "ch3_q4",
       "type": "multiple_choice",
-      "question": "In the CRT widget problem: 'If 5 machines take 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?' What is the correct answer?",
+      "question": "In deductive logic, what is the difference between a 'valid' argument and a 'sound' argument?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "100 minutes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "5 minutes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "500 minutes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "1 minute",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "A valid argument has a structure where true premises guarantee the conclusion; a sound argument is BOTH valid AND has factually true premises", "isCorrect": true },
+        { "id": "opt2", "text": "A sound argument is louder when spoken", "isCorrect": false },
+        { "id": "opt3", "text": "Valid arguments must always have factually true premises", "isCorrect": false },
+        { "id": "opt4", "text": "There is no difference", "isCorrect": false }
       ],
-      "explanation": "Each individual machine takes 5 minutes to make 1 widget. Therefore, 100 machines running concurrently will produce 100 widgets in exactly 5 minutes.",
+      "explanation": "Validity is purely structural; soundness adds factual truth of premises.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch3_q5",
+      "type": "multiple_choice",
+      "question": "What does 'belief bias' in syllogistic reasoning refer to?",
+      "options": [
+        { "id": "opt1", "text": "Judging an argument's logical validity by whether its conclusion agrees with your real-world beliefs rather than its logical form", "isCorrect": true },
+        { "id": "opt2", "text": "Checking every counterexample systematically", "isCorrect": false },
+        { "id": "opt3", "text": "Using modus tollens accurately", "isCorrect": false },
+        { "id": "opt4", "text": "Refusing to believe any premises", "isCorrect": false }
+      ],
+      "explanation": "Believable conclusions disguise invalid syllogisms; unbelievable conclusions make valid syllogisms look wrong.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch3_q6",
       "type": "multiple_choice",
-      "question": "What physiological metric was shown by Kahneman and Beatty (1966) to serve as a reliable, direct index of System 2 cognitive effort and working memory load?",
+      "question": "According to Philip Johnson-Laird's Mental Models Theory, why are some syllogisms much harder than others?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Body temperature drops in extremities",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Pupil dilation (pupillometry)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Salivary cortisol surges",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Galvanic skin resistance increases",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Harder syllogisms require constructing and checking multiple alternative mental models in working memory to search for counterexamples", "isCorrect": true },
+        { "id": "opt2", "text": "Harder syllogisms contain longer words", "isCorrect": false },
+        { "id": "opt3", "text": "Mental models are stored in the cerebellum", "isCorrect": false },
+        { "id": "opt4", "text": "Humans can only build models of animals", "isCorrect": false }
       ],
-      "explanation": "Pupil dilation linearly tracks the mental effort and working memory capacity allocated to complex System 2 computations.",
+      "explanation": "Working-memory limits make multi-model counterexample search error-prone.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q7",
-      "type": "multiple_choice",
-      "question": "What is 'inattentional deafness' or 'inattentional blindness' in the context of high cognitive load?",
+      "type": "true_false",
+      "question": "In Wason's abstract four-card selection task ('If vowel, then even': E, K, 4, 7), picking 'E and 4' reflects matching bias/confirmatory search rather than falsification.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Physical damage to the cochlea or retina caused by mental calculations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The complete failure to perceive conspicuous sensory events because System 2 attention is fully monopolized by a demanding task",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "A sleep disorder occurring exclusively during cognitive testing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The intentional refusal to listen to experimental instructions",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "When System 2 concentrates heavily on an effortful problem, perceptual bandwidth is constrained, rendering prominent visual or auditory stimuli completely unnoticed.",
+      "explanation": "Finding a consonant behind '4' does not violate 'If vowel → even'; only '7' (odd) with a vowel behind it can violate the rule.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q8",
       "type": "multiple_choice",
-      "question": "In the Default-Interventionist model of reasoning (Evans & Stanovich), what role does System 2 serve relative to System 1?",
+      "question": "What is 'deontic reasoning'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It acts as a primary reflex that generates initial impulses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "It monitors the intuitive default output from System 1 and intervenes to inhibit and override it when errors or conflicts arise",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It only operates when the eyes are closed",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It permanently deactivates after adolescence",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Reasoning about rules of permission, obligation, and social prohibition ('must', 'allowed to')", "isCorrect": true },
+        { "id": "opt2", "text": "Reasoning purely about abstract prime numbers", "isCorrect": false },
+        { "id": "opt3", "text": "Calculating expected monetary value", "isCorrect": false },
+        { "id": "opt4", "text": "Testing iconic memory decay", "isCorrect": false }
       ],
-      "explanation": "Default-interventionism holds that System 1 rapidly produces an intuitive default response, which System 2 supervises and can intervene to correct if necessary.",
+      "explanation": "Humans excel at spotting rule violations in deontic social-contract contexts.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q9",
       "type": "multiple_choice",
-      "question": "What major empirical discovery did Wim De Neys make regarding cognitive conflict detection in reasoning biases?",
+      "question": "'Either we cut all arts funding or our city goes bankrupt.' Which informal fallacy is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Biased participants show no brain response whatsoever to logical violations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Even when people give biased intuitive responses, their Anterior Cingulate Cortex (ACC) activates and skin conductance spikes, indicating subconscious conflict detection",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "System 1 and System 2 are located in separate hemispheres with no anatomical communication",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cognitive conflict only occurs in individuals with high mathematical training",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "False dilemma (false dichotomy)", "isCorrect": true },
+        { "id": "opt2", "text": "Ad hominem", "isCorrect": false },
+        { "id": "opt3", "text": "Post hoc", "isCorrect": false },
+        { "id": "opt4", "text": "Appeal to ignorance", "isCorrect": false }
       ],
-      "explanation": "De Neys proved that the human brain detects cognitive conflict at a subconscious level via the ACC, even when the person ultimately commits the intuitive heuristic error.",
+      "explanation": "Presenting only two extreme options hides realistic middle-ground alternatives.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 1
     },
     {
       "id": "ch3_q10",
       "type": "multiple_choice",
-      "question": "What anatomical structure in the medial prefrontal cortex is recognized as the brain's critical hub for monitoring cognitive conflict and signaling the need for executive control?",
+      "question": "'You can't trust Dr. Patel's climate graph because she flew on an airplane last year!' Which fallacy is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hippocampal dentate gyrus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Anterior Cingulate Cortex (ACC)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Primary somatosensory cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Inferior olivary nucleus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Ad hominem (specifically 'tu quoque' / hypocrisy attack)", "isCorrect": true },
+        { "id": "opt2", "text": "Straw man", "isCorrect": false },
+        { "id": "opt3", "text": "Slippery slope", "isCorrect": false },
+        { "id": "opt4", "text": "Denying the antecedent", "isCorrect": false }
       ],
-      "explanation": "The Anterior Cingulate Cortex (ACC) monitors conflicts between competing computational streams (e.g., intuitive defaults vs logical rules) and calls upon executive dlPFC resources.",
+      "explanation": "Personal hypocrisy does not invalidate objective data or mathematical evidence.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q11",
       "type": "multiple_choice",
-      "question": "According to Keith Stanovich's tripartite model of mind, what is 'mindware'?",
+      "question": "'I wore my lucky green socks and our team finally won; therefore green socks caused the victory.' Which fallacy is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The physical hardware of the skull and meninges",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The stored rules, strategies, procedures, and knowledge (e.g., probability logic) retrieved by System 2 to override biased intuitions",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Involuntary autonomic nervous reflexes like the patellar kick",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A commercial brand of electroencephalography headsets",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Post hoc ergo propter hoc (after this, therefore because of this)", "isCorrect": true },
+        { "id": "opt2", "text": "False dilemma", "isCorrect": false },
+        { "id": "opt3", "text": "Circular reasoning", "isCorrect": false },
+        { "id": "opt4", "text": "Straw man", "isCorrect": false }
       ],
-      "explanation": "Stanovich coined 'mindware' to designate the learned knowledge structures, heuristics, and algorithmic tools (like Bayesian probability or formal logic) that enable rational overrides.",
+      "explanation": "Temporal sequence alone does not establish causation.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q12",
       "type": "multiple_choice",
-      "question": "What is a 'mindware gap' in Stanovich's taxonomy of rational thinking failures?",
+      "question": "Which fallacy argues that a small, reasonable first step will inevitably trigger an extreme chain reaction of disasters without providing causal evidence for each link?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The absence of the necessary declarative knowledge or formal reasoning tools required to solve a problem correctly",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A physical tear in the blood-brain barrier",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The temporary loss of consciousness during general anesthesia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Having high intelligence but low emotional empathy",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Slippery slope fallacy", "isCorrect": true },
+        { "id": "opt2", "text": "Appeal to authority", "isCorrect": false },
+        { "id": "opt3", "text": "Modus tollens", "isCorrect": false },
+        { "id": "opt4", "text": "Steel-manning", "isCorrect": false }
       ],
-      "explanation": "A mindware gap occurs when an individual fails to think rationally simply because they have never learned the appropriate rules or principles (e.g., base-rate logic).",
+      "explanation": "An unsupported chain-reaction claim ignores stopping points and probabilities.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q13",
       "type": "multiple_choice",
-      "question": "What did Roy Baumeister's (1998) 'Radish Experiment' ostensibly demonstrate about human willpower?",
+      "question": "'Nobody has proven aliens DON'T visit Earth every Tuesday, so they definitely do!' Which fallacy is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Consuming radishes increases spatial reasoning ability by 50%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Exerting self-control to resist temptation (cookies) depleted a finite psychological resource, reducing persistence on subsequent difficult puzzles",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Hunger eliminates all System 2 cognitive processing entirely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Participants who ate chocolate became clinically hyperactive",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Appeal to ignorance (argumentum ad ignorantiam)", "isCorrect": true },
+        { "id": "opt2", "text": "Ad hominem", "isCorrect": false },
+        { "id": "opt3", "text": "Straw man", "isCorrect": false },
+        { "id": "opt4", "text": "False dilemma", "isCorrect": false }
       ],
-      "explanation": "Baumeister argued that resisting cookies depleted a finite ego resource, leading participants to give up on unsolvable puzzles significantly sooner than controls.",
+      "explanation": "Absence of disproof is not proof of truth.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q14",
       "type": "multiple_choice",
-      "question": "What was the outcome of the massive 2016 Registered Replication Report (RRR) on ego depletion led by Martin Hagger across 24 laboratories?",
+      "question": "What does 'circular reasoning' (begging the question) do?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It confirmed the original ego depletion effect with overwhelming statistical power",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The ego depletion effect failed to replicate, producing an effect size indistinguishable from zero",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It proved that only participants over age 60 exhibit ego depletion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All 24 laboratories withdrew their participation due to technical failures",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Assumes the very conclusion to be proved inside one of its own premises ('This policy is fair because it treats everyone fairly')", "isCorrect": true },
+        { "id": "opt2", "text": "Draws conclusions from double-blind trials", "isCorrect": false },
+        { "id": "opt3", "text": "Uses mental models to find counterexamples", "isCorrect": false },
+        { "id": "opt4", "text": "Applies modus tollens", "isCorrect": false }
       ],
-      "explanation": "The 2016 multi-lab replication crisis study found that the classic ego depletion paradigm produced a null effect size, sparking a major theoretical overhaul of willpower science.",
+      "explanation": "Restating the claim in different words provides zero independent support.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 1
     },
     {
       "id": "ch3_q15",
       "type": "multiple_choice",
-      "question": "In Michael Inzlicht's 'Process Model' of self-control, what actually occurs when people feel mentally fatigued after prolonged effort?",
+      "question": "What is 'steel-manning' in constructive debate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Brain glucose drops to dangerous physiological hypoglycemia levels",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The brain executes an adaptive motivational shift from 'have-to' duty goals toward 'want-to' leisure and reward exploration",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Neurons in the prefrontal cortex undergo temporary apoptosis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "System 1 permanently takes over all conscious decision making",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Articulating the strongest, most charitable version of an opponent's argument before responding to it", "isCorrect": true },
+        { "id": "opt2", "text": "Mocking the weakest phrasing of an opponent's view", "isCorrect": false },
+        { "id": "opt3", "text": "Refusing to change your mind ever", "isCorrect": false },
+        { "id": "opt4", "text": "Using ad hominem insults", "isCorrect": false }
       ],
-      "explanation": "Inzlicht's Process Model argues that perceived cognitive fatigue reflects an evolutionary motivational shift prioritizing pleasurable, rewarding tasks over tedious labor.",
+      "explanation": "Steel-manning is the opposite of straw-manning and builds intellectual honesty.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 1
     },
     {
       "id": "ch3_q16",
-      "type": "multiple_choice",
-      "question": "What did Carol Dweck and colleagues discover regarding individual lay theories of willpower?",
+      "type": "true_false",
+      "question": "The 'fallacy fallacy' occurs when someone assumes that because an opponent's argument contains a fallacy, the conclusion itself must automatically be false.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "People who view willpower as self-renewing and non-limited do not experience ego depletion after demanding tasks",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Willpower beliefs have zero influence on actual behavioral endurance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Belief in unlimited willpower leads to immediate physical collapse",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Only individuals with high blood sugar can maintain an unlimited willpower mindset",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Dweck demonstrated that believing willpower is an unlimited resource inoculates individuals against the classic performance drops associated with ego depletion.",
+      "explanation": "A true conclusion can still be argued poorly; rejecting the bad reasoning doesn't disprove the claim itself.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q17",
       "type": "multiple_choice",
-      "question": "Under a heavy working memory load (e.g., memorizing a 7-digit number), what happens to human decision-making behavior?",
+      "question": "Why does 'equivocation' mislead listeners in an argument?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Decision makers become hyper-rational and impervious to bias",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "System 2 capacity is tied up, making people significantly more prone to impulsive choices, cognitive biases, and emotional defaults",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Participants become unable to speak their native language",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "System 1 completely shuts down to prioritize the digits",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It shifts the meaning of an ambiguous key word halfway through the argument (e.g., two senses of 'law' or 'natural')", "isCorrect": true },
+        { "id": "opt2", "text": "It compares two equal numbers", "isCorrect": false },
+        { "id": "opt3", "text": "It presents natural frequencies", "isCorrect": false },
+        { "id": "opt4", "text": "It uses steel-manning", "isCorrect": false }
       ],
-      "explanation": "High working memory load drains System 2 resources, preventing it from monitoring and correcting System 1's impulsive, biased heuristic suggestions.",
+      "explanation": "Sliding between two definitions of a word creates an illusion of logical connection.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q18",
       "type": "multiple_choice",
-      "question": "What is 'belief bias' in syllogistic reasoning?",
+      "question": "In 'motivated reasoning' (Ziva Kunda), why do people scrutinize studies they disagree with far more harshly than studies confirming their views?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The tendency to accept an invalid conclusion simply because it aligns with one's real-world prior beliefs",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The refusal to believe any scientific claim without photographic evidence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The belief that all logical arguments must be false",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A psychological disorder characterized by religious mania",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Directional goals ask 'Must I believe this?' for unwelcome data vs. 'Can I believe this?' for welcome data", "isCorrect": true },
+        { "id": "opt2", "text": "People cannot read unwelcome charts", "isCorrect": false },
+        { "id": "opt3", "text": "Motivated reasoning uses modus ponens only", "isCorrect": false },
+        { "id": "opt4", "text": "Welcome studies have zero flaws", "isCorrect": false }
       ],
-      "explanation": "Belief bias occurs when System 1 evaluates the real-world plausibility of a conclusion rather than verifying whether it logically follows from the premises.",
+      "explanation": "Asymmetric skepticism applies higher evidentiary bars to threatening conclusions.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q19",
       "type": "multiple_choice",
-      "question": "Which brain region provides the primary neural basis for deliberate working memory operations, hypothetical mental simulation, and cognitive rule following?",
+      "question": "Which mental habit best prevents 'motivated skepticism' when reading a study?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Dorsolateral Prefrontal Cortex (dlPFC)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Primary visual cortex (V1)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Medulla oblongata",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Substantia nigra pars compacta",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Evaluate the study's sample size, control group, and methods BEFORE looking at which way the conclusion points—or mentally flip the result", "isCorrect": true },
+        { "id": "opt2", "text": "Check only the headline", "isCorrect": false },
+        { "id": "opt3", "text": "Attack the author's personal life", "isCorrect": false },
+        { "id": "opt4", "text": "Accept any claim that feels intuitive", "isCorrect": false }
       ],
-      "explanation": "The dorsolateral prefrontal cortex (dlPFC) is the key cortical seat for executive control, working memory maintenance, and deliberate System 2 computations.",
+      "explanation": "Evaluating methodology blindly ('would I accept this method if the result were opposite?') enforces even-handed standards.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q20",
-      "type": "multiple_choice",
-      "question": "What is the relationship between Cognitive Reflection Test (CRT) scores and temporal discounting (time preference)?",
+      "type": "true_false",
+      "question": "All A are B, and all B are C, guarantees that all A are C—regardless of what words A, B, and C stand for.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "High CRT scorers display greater patience, showing lower temporal discounting and preferring larger delayed rewards over smaller immediate rewards",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "High CRT scorers show extreme impulsivity, always choosing immediate cash",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "There is zero statistical correlation between CRT and time preference",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Low CRT scorers refuse all monetary rewards",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Higher cognitive reflection reflects stronger executive override of immediate gratification, leading to lower temporal discounting rates.",
+      "explanation": "Transitive inclusion (Barbara syllogism) is universally valid by logical form.",
       "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q21",
-      "type": "multiple_choice",
-      "question": "How does emotional arousal (e.g., acute stress or fear) impact the balance between System 1 and System 2?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It shuts off System 1 and activates deep analytical System 2 reflection",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "It activates amygdala and sympathetic responses, shifting cognitive control toward fast System 1 heuristic reflexes while impairing System 2 deliberative capacity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It causes immediate retrograde amnesia for mathematical symbols",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It has no measurable influence on prefrontal cognitive circuits",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Acute stress triggers catecholamine surges that suppress dorsolateral prefrontal cortex functioning, delegating behavioral control to habitual System 1 circuits.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q22",
-      "type": "multiple_choice",
-      "question": "Why is 'cognitive fluency' (the ease with which information is processed) a primary trigger for System 1 endorsement?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "High fluency signals to the brain that the situation is familiar and safe, leading System 2 to remain dormant and accept the information as true",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Fluency causes temporary blindness in the left visual field",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Fluent text is impossible for System 1 to process",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Fluency increases pupil dilation to maximum thresholds",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Information that is cognitively fluent feels effortless and familiar, leading the brain to assume accuracy and truth without engaging System 2 verification.",
-      "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

@@ -1,91 +1,62 @@
 {
   "id": "l3",
   "chapterId": "ch_1",
-  "title": "The Stress Response & The HPA Axis",
-  "description": "Track the hormonal cascade of the Hypothalamic-Pituitary-Adrenal (HPA) axis, allostatic overload, and cortisol's impact on hippocampal neurogenesis.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Endocrine Stress Systems",
+  "title": "Mowrer's Two-Factor Theory & Learning Mechanisms",
+  "description": "Trace how classical conditioning acquires fear and operant avoidance maintains anxiety.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Learning & Maintenance",
   "slides": [
     {
-      "id": "s_ch1_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Neuroendocrine Cascade: The HPA Axis 🧬",
-      "content": "# The Hypothalamic-Pituitary-Adrenal (HPA) Axis\n\nWhile the sympathetic nervous system triggers instant milliseconds-fast neural reactions, the **HPA axis** orchestrates the prolonged hormonal endocrine response to sustained stress.\n\n```text\nPerceived Stressor\n       │\n       ▼\n[Hypothalamus (PVN)]  ──> Releases CRH (Corticotropin-Releasing Hormone)\n       │\n       ▼\n[Anterior Pituitary]   ──> Releases ACTH (Adrenocorticotropic Hormone)\n       │\n       ▼\n[Adrenal Cortex]       ──> Secretes Cortisol (Glucocorticoid)\n```\n\n### Systemic Actions of Cortisol:\n1. **Metabolic Mobilization**: Stimulates gluconeogenesis in the liver and breaks down glycogen to ensure constant glucose supply to the brain.\n2. **Anti-Inflammatory Modulation**: Suppresses non-essential immune responses, preventing hyper-inflammatory tissue damage in the short term.\n3. **Inhibition of Growth & Digestion**: Shuts down energy-expensive maintenance processes like reproductive signaling and cellular repair."
+      "title": "Factor 1: Classical Conditioning & Vicarious Acquisition",
+      "content": "O. Hobart Mowrer's Two-Factor Theory explains why fears are both acquired and stubbornly persistent:\n• Factor 1 (Classical Conditioning): A neutral stimulus (NS, e.g., a dog or bridge) is paired with an aversive unconditioned stimulus (UCS, e.g., a bite or panic attack), transforming the NS into a conditioned stimulus (CS) that elicits a conditioned fear response (CR).\n\nRachman expanded acquisition pathways to include two non-direct routes: vicarious learning (observing another person's terror) and informational transmission (repeated warnings from parents or media)."
     },
     {
-      "id": "s_ch1_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Factor 2: Operant Negative Reinforcement",
+      "content": "Why doesn't conditioned fear naturally extinguish when the person later encounters safe dogs or safe bridges? Because of Factor 2 (Operant Conditioning):\n\nAvoiding or escaping the CS produces an immediate drop in anxiety. Removing an aversive state (anxiety) negatively reinforces the avoidance behavior, making avoidance much more likely in the future. Crucially, avoidance prevents the individual from experiencing the CS in the absence of the UCS — blocking extinction and expectancy violation."
+    },
+    {
+      "id": "s3",
+      "type": "warning",
+      "title": "The Hidden Trap of Subtle Safety Behaviors",
+      "content": "Even when anxious individuals do not physically flee, they often use subtle safety behaviors — clutching a water bottle, sitting near an exit, rehearsing sentences silently, or checking a pulse oximeter. Safety behaviors maintain anxiety because the person attributes survival to the safety crutch ('I only survived because I had my rescue pill') rather than learning the situation itself is safe."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: HPA Hormonal Cascade 🎯",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of Mowrer's two-factor theory.",
       "quizData": {
         "id": "q_ch1_l3_1",
         "type": "multiple_choice",
-        "question": "Which hormone is directly secreted by the anterior pituitary gland to stimulate glucocorticoid synthesis in the adrenal cortex?",
+        "question": "According to Mowrer's Two-Factor Theory, what maintains a phobia over many years after the initial conditioning event?",
         "options": [
           {
-            "id": "opt1",
-            "text": "Adrenocorticotropic Hormone (ACTH)",
+            "id": "a",
+            "text": "Negative reinforcement of avoidance behavior, which prevents exposure and fear extinction",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "Corticotropin-Releasing Hormone (CRH)",
+            "id": "b",
+            "text": "Positive punishment of relaxation",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "Thyroid-Stimulating Hormone (TSH)",
+            "id": "c",
+            "text": "Spontaneous recovery of unconditioned reflexes without reinforcement",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "Dehydroepiandrosterone (DHEA)",
+            "id": "d",
+            "text": "Habituation to the feared stimulus",
             "isCorrect": false
           }
         ],
-        "explanation": "CRH is released by the paraventricular nucleus of the hypothalamus, prompting the anterior pituitary to secrete ACTH into the bloodstream, which then stimulates the adrenal cortex to release cortisol.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch1_l3_3",
-      "type": "text",
-      "title": "Allostatic Load & Glucocorticoid Neurotoxicity 📉",
-      "content": "## When Adaptation Becomes Pathology\n\nBiologist Bruce McEwen coined the term **Allostatic Load** to describe the cumulative systemic wear-and-tear imposed on tissues and neurocircuits by chronic, unrelenting stress activation.\n\n### The Cortisol Negative Feedback Loop\n* In a healthy brain, circulating cortisol crosses the blood-brain barrier and binds to **glucocorticoid receptors (GR)** in the **hippocampus** and prefrontal cortex.\n* The hippocampus acts as the HPA axis shutoff valve, sending inhibitory signals to the hypothalamus to cease CRH production.\n\n### The Neurotoxic Downward Spiral:\n* **Sustained Hypercortisolemia**: Prolonged stress inundates hippocampal neurons with excess glucocorticoids.\n* **Dendritic Retraction & Excitotoxicity**: Hippocampal pyramidal neurons exhibit dendritic atrophy and loss of synaptic spines, accompanied by diminished **Brain-Derived Neurotrophic Factor (BDNF)**.\n* **Loss of Feedback Inhibition**: As the damaged hippocampus loses receptor density, it can no longer effectively shut off the hypothalamus, locking the HPA axis into a chronic state of uninhibited hyperactivity."
-    },
-    {
-      "id": "s_ch1_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Chronic Stress & The Hippocampus 🔬",
-      "content": "",
-      "quizData": {
-        "id": "q_ch1_l3_2",
-        "type": "multiple_choice",
-        "question": "What is the structural consequence in the hippocampus when an individual experiences chronic, unremitting hypercortisolemia?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Dendritic atrophy, reduced neurogenesis, and impaired negative feedback shutoff of the HPA axis",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Massive hypertrophy of hippocampal pyramidal cells and enhanced episodic memory recall",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Permanent conversion of hippocampal astrocytes into GABAergic interneurons",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Complete cessation of sympathetic nervous system adrenaline secretion",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Chronic high cortisol levels exert neurotoxic effects on the hippocampus, causing dendritic shrinkage, suppression of adult neurogenesis in the dentate gyrus, and failure of the HPA brake.",
+        "explanation": "Avoidance reduces immediate distress (negative reinforcement) and deprives the person of disconfirming experiences needed for extinction.",
         "xpReward": 10
       }
     }

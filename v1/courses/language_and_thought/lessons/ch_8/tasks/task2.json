@@ -1,12 +1,13 @@
 {
   "id": "task2",
   "chapterId": "ch_8",
-  "title": "Dual-Route Reading Model Auditing: Phonological vs. Surface Dyslexia Error Classification",
-  "description": "Analyze psycholinguistic reading test batteries across regular words, irregular exception words, and novel pseudowords to isolate specific route lesions.",
+  "title": "Evaluating Animal Communication & LLMs Against Human Language",
+  "description": "Compare bonobo lexigram use, vervet alarm calls, and Large Language Models using Hockett's design features and grounding.",
   "estimatedMinutes": 15,
-  "problemStatement": "A clinical psycholinguistics clinic administers the Johns Hopkins Dyslexia Battery to two adult patients with acquired alexia following traumatic brain injury:\n\n### Psycholinguistic Word Battery Results:\n* **List 1 (Familiar Regular Words)**: `CAT`, `TRAIN`, `DESK`, `BASKET`\n* **List 2 (Irregular Exception Words)**: `YACHT`, `COLONEL`, `PINT`, `ISLAND`, `BOUQUET`\n* **List 3 (Novel Pseudowords / Non-Words)**: `BLONK`, `SLINT`, `PHELK`, `DREEM`\n\n### Patient Performance Data:\n* **Patient X**: List 1 = 98% correct; List 2 = 96% correct; List 3 = 12% correct (reads `SLINT` as *'silent'*, `BLONK` as *'blank'*).\n* **Patient Y**: List 1 = 100% correct; List 2 = 18% correct (reads `YACHT` as *'yatched'*, `PINT` as rhyming with *'mint'*, `COLONEL` as *'koll-o-nell'*); List 3 = 96% correct.\n\n### Your Analytical Mission:\n1. **Subtype Classification**: Classify Patient X and Patient Y as presenting with either Phonological Dyslexia or Surface Dyslexia.\n2. **Dual-Route Pathway Deconstruction**: Within Coltheart's Dual-Route Cascaded (DRC) model, identify the exact damaged vs intact route (Sublexical GPC Route vs Direct Lexical-Orthographic Route) for each patient.\n3. **Mechanistic Explanation of Errors**: Explain why Patient X produces visual-lexical approximations on non-words, while Patient Y produces regularization errors on exception words.",
+  "problemStatement": "Compare three communication systems against human natural language:\n1. Wild vervet monkey alarm calls (distinct calls for leopard, eagle, and snake)\n2. Kanzi the bonobo using a 300+ symbol lexigram keyboard\n3. A modern Large Language Model (LLM) trained on text via next-token prediction\n\nEvaluate each system on (a) semanticity and displacement, (b) hierarchical productivity/recursion, and (c) sensorimotor/communicative grounding.",
   "hints": [
-    "Hint 1: Inability to sound out novel pseudowords (List 3) indicates damage to the sublexical GPC route (Phonological Dyslexia).",
-    "Hint 2: Regularization of irregular exception words (List 2) with intact non-word reading indicates reliance on the sublexical route due to a damaged lexical route (Surface Dyslexia)."
+    "Vervet calls are referential in context (semanticity) but lack displacement and open-ended syntactic combination.",
+    "Kanzi acquired impressive receptive comprehension and pragmatic requests, yet rarely progressed beyond short two- to three-symbol combinations.",
+    "LLMs show striking distributional syntax and fluent productivity, but lack biological sensorimotor grounding and autonomous communicative intent."
   ]
 }

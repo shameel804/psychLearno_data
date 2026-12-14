@@ -1,99 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_8",
-  "title": "Death Anxiety & Terror Management Across the Lifespan",
-  "description": "Explore Terror Management Theory, lifespan death anxiety trajectories, ego transcendence, and why older adults fear death less than midlife adults.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Existential Geropsychology",
+  "title": "Bereavement, Widowhood & Modern Grief Models",
+  "description": "Move beyond linear stage myths to the Dual Process Model, Bonanno's resilience, and prolonged grief.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Grief & Bereavement",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Lifespan Curve of Death Anxiety ⏳",
-      "content": "# Who Fears Death Most?\n\nPopular culture assumes that as people approach the end of life, their terror of death must escalate into absolute panic. Empirical developmental psychology reveals the exact opposite:\n\n### The Curvilinear Trajectory of Death Anxiety:\n* **Young Adulthood**: Moderate death anxiety. Death feels remote and abstract, though sudden mortality salience triggers intense defensiveness.\n* **Midlife (Ages 40–55)**: **Peak Death Anxiety**! Midlife adults realize their time is half over; parents are passing away, children are growing up, and the 'invulnerability illusion' shatters.\n* **Late Adulthood (Ages 65+)**: **Lowest Death Anxiety** of any adult age group!\n\n### Why Does Death Anxiety Decline in Late Life?\n1. **Completed Developmental Tasks**: Older adults have raised families, completed careers, and lived full biographies.\n2. **Habituation & Social Normalization**: Peers, siblings, and spouses pass away, normalizing mortality as part of the natural order.\n3. **Ego Transcendence (Robert Peck)**: Older adults shift focus from preserving the physical self to investing in children, culture, and enduring contributions that outlast them.\n4. **What Older Adults Actually Fear**: They rarely fear *death itself* (the state of non-existence); they fear **the process of dying**—specifically pain, loss of dignity, being a financial burden, or suffering prolonged institutionalization."
+      "title": "Beyond the 'Five Stages' Myth",
+      "content": "Elisabeth Kübler-Ross's five stages (denial, anger, bargaining, depression, acceptance) were originally observations of terminally ill patients—not a rigid prescription for grieving! Empirical bereavement research shows grief does NOT march through five neat, mandatory steps. People experience waves of yearning, relief, numbness, and warmth in highly individual rhythms."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: Death Anxiety Trajectory 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "Which developmental age group exhibits the highest statistical levels of conscious death anxiety?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Middle-aged adults (ages 40 to 55), who confront the halfway point of life and the mortality of their own aging parents",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Centenarians over age 100",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Toddlers in preschool",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Healthy 85-year-old retirees",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Death anxiety peaks during midlife transitions when mortality awareness surges, but decreases in late life as individuals achieve life synthesis.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Terror Management Theory (TMT) 🛡️",
-      "content": "## Buffering the Existential Void\n\nFormulated by **Jeff Greenberg, Sheldon Solomon, and Tom Pyszczynski** based on Ernest Becker's Pulitzer-winning work *The Denial of Death*, **Terror Management Theory (TMT)** explains how humans manage the terrifying awareness of their inevitable mortality.\n\n### The Dual-Buffer System:\n1. **Cultural Worldview**: Imbuing reality with meaning, stability, and enduring cultural value (religion, national identity, artistic legacy, science).\n2. **Self-Esteem**: The belief that one is a valuable, meaningful participant within that cultural worldview.\n\n### Mortality Salience Effects:\nWhen researchers subtly remind young people of death, they cling defensively to in-group prejudices, punish moral transgressors, and strive frantically for material wealth. Older adults, however, display **blunted mortality salience reactivity**—their self-worth is already synthesized, their time horizons are curated, and they experience existential tranquility."
+      "title": "Stroebe & Schut's Dual Process Model",
+      "content": "Margaret Stroebe and Henk Schut proposed the Dual Process Model of Coping with Bereavement. Healthy grieving involves oscillating naturally between two modes:\n- Loss-oriented coping: crying, yearning, sorting photos, confronting the reality of the death.\n- Restoration-oriented coping: learning new household/financial skills, rebuilding routines, taking a break from grief to enjoy a meal or friend.\nTaking breaks from active mourning is healthy regulation, not disloyalty!"
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Terror Management Theory 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "According to Terror Management Theory, what two primary psychological mechanisms buffer human beings against existential death terror?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Faith in a meaningful cultural worldview and high self-esteem derived from living up to that worldview's standards",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Consuming caffeine and avoiding exercise",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Physical muscle mass and sprint speed",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Total denial of language and communication",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "TMT posits that cultural worldviews and individual self-esteem provide symbolic immortality that buffers the conscious mind against mortality terror.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Existential Pro Tip: Open Dialogues Bring Relief 🚀",
-      "content": "## Do Not Avoid Talking About Death\n\nFamily members and healthcare workers often avoid discussing mortality with older adults, fearing it will 'upset' them:\n* Research shows that older adults welcome frank, compassionate conversations about dying, burial preferences, and life review!\n* Silence from loved ones leaves older adults feeling isolated with their practical end-of-life wishes. Open dialogue brings immense psychological comfort and relief."
+      "title": "Widowhood & Mortality Risk ('The Widowhood Effect')",
+      "content": "Losing a long-term spouse is one of life's hardest transitions—especially in the first 3 to 6 months, when surviving spouses show elevated cardiovascular, immune, and mortality risk (the 'widowhood effect'), particularly for men who relied heavily on their wives as primary social-emotional links. Strong family/friend support buffers this risk."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Dual Process Model",
+      "content": "Classify loss-oriented vs. restoration-oriented coping.",
+      "quizData": {
+        "id": "q_ap_ch8_l1_1",
+        "type": "multiple_choice",
+        "question": "A recently widowed 74-year-old spends the morning crying over old letters, then spends the afternoon learning how to manage online utility bills and having tea with a neighbor. In Stroebe and Schut's Dual Process Model, this afternoon activity represents:",
+        "options": [
+          { "id": "a", "text": "Healthy oscillation into restoration-oriented coping", "isCorrect": true },
+          { "id": "b", "text": "Pathological denial that requires psychiatric hospitalization", "isCorrect": false },
+          { "id": "c", "text": "Prolonged Grief Disorder", "isCorrect": false },
+          { "id": "d", "text": "Failure to complete stage 2 of Kübler-Ross", "isCorrect": false }
+        ],
+        "explanation": "Oscillating between confronting the loss and adapting to changed practical/social roles is the hallmark of healthy bereavement adaptation.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Prolonged Grief Disorder",
+      "content": "While most bereaved older adults adapt gradually, roughly 7–10% experience Prolonged Grief Disorder (included in DSM-5-TR): intense, disabling yearning and preoccupation with the deceased persisting beyond 12 months that stalls daily life. Targeted Prolonged Grief Therapy (Katherine Shear) helps unstick avoidance and rebuild meaning."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Disenfranchised Grief",
+      "content": "Kenneth Doka coined 'disenfranchised grief' for losses society overlooks—such as losing an ex-spouse, an unmarried partner, a close friend, or even a beloved pet. Validating these losses matters deeply in late life."
     }
   ]
 }

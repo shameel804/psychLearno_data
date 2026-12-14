@@ -1,105 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_7",
-  "title": "Theories of Leadership: From Great Man to Contingency",
-  "description": "Explore Kurt Lewin's classic leadership styles, Fiedler's Contingency Model and LPC scale, and situational leadership frameworks.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Leadership & Minority Influence",
+  "title": "Styles, Traits & Contingency Leadership",
+  "description": "Compare Lewin's leadership climates, task vs. relationship focus, and Fiedler's Contingency Model.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Classical Leadership",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Evolution of Leadership Science 👑",
-      "content": "# Are Leaders Born or Made?\n\n19th-century historian Thomas Carlyle championed the **'Great Man Theory'**: history is shaped by unique heroic individuals endowed at birth with divine charisma and intelligence.\n\nHowever, decades of empirical psychometrics shattered this notion. In 1948, **Ralph Stogdill** conducted a massive review of 124 trait studies and concluded that no universal set of personality traits guarantees leadership success. Leadership is not a static trait; it is a **dynamic social relationship**.\n\n### Kurt Lewin's Iowa Leadership Experiments (1939):\nLewin, Lippitt, and White assigned adult leaders to guide boys' after-school hobby clubs crafting theatrical masks across three distinct leadership styles:\n\n| Leadership Style | Leader Behavior | Group Atmosphere & Productivity |\n| :--- | :--- | :--- |\n| **Autocratic** | Makes all decisions, dictates work steps, remains aloof and critical. | High productivity *only* when leader was in the room; high aggression, scapegoating, and hostility among boys. |\n| **Democratic** | Facilitates group discussions, encourages member choices, provides objective feedback. | Slightly lower immediate output, but high quality, high creativity, and high morale; work continued smoothly when leader left! |\n| **Laissez-Faire** | Complete passivity; gives materials with zero guidance or feedback. | Lowest productivity, poor quality, chaos, and frustration. |"
+      "title": "Lewin's Three Leadership Climates",
+      "content": "In 1939, Kurt Lewin, Ronald Lippitt, and Ralph White tested three styles with boys' hobby clubs:\n- Autocratic: leader dictated every task step alone → high output while watched, yet resentment, aggression, and immediate slacking when the leader stepped out.\n- Democratic: leader invited group input and shared decisions → highest morale, creativity, and steady work even when the leader left the room.\n- Laissez-faire: leader stayed completely hands-off → lowest output, confusion, and frustration."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: Lewin's Leadership Styles 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "In Kurt Lewin's 1939 leadership studies with hobby clubs, what happened in the autocratic condition when the leader temporarily stepped out of the room?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Work productivity collapsed immediately and boys directed pent-up hostility toward peer scapegoats",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Productivity doubled because the boys felt liberated",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The boys held a peaceful democratic election",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The boys cleaned the laboratory spotless",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Autocratic leadership produced compliance solely under active surveillance; without monitoring, productivity vanished and aggression erupted.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Fred Fiedler's Contingency Model (1967) ⚖️",
-      "content": "## Matching the Leader to the Situation\n\nIs democratic leadership always superior? Not necessarily! In 1967, **Fred Fiedler** proposed the first comprehensive **Contingency Theory of Leadership**:\n\n> *Team performance depends on the interaction between the leader's psychological orientation and the degree to which the situation gives the leader control and influence.*\n\n### The Least Preferred Coworker (LPC) Scale:\nLeaders rate the one person in their career with whom they worked *worst* on 18 bipolar adjective pairs (e.g., Pleasant/Unpleasant, Friendly/Unfriendly):\n* **Low LPC Leaders (Task-Oriented)**: Rate their least preferred coworker very harshly. They derive self-esteem from objective task completion.\n* **High LPC Leaders (Relationship-Oriented)**: Even when someone was difficult to work with, they rate them with warmth and generosity. They derive satisfaction from interpersonal relationships.\n\n### The Situational Favorability Match:\nFiedler evaluated situations across: (1) Leader-Member Relations, (2) Task Structure, and (3) Position Power:\n* **Extremes (Highly Favorable or Highly Unfavorable)**: **Low LPC (Task-Oriented)** leaders excel! (e.g., during military combat or firefighting crises, decisive command is vital).\n* **Moderate Favorability**: **High LPC (Relationship-Oriented)** leaders excel! When tasks are ambiguous and interpersonal diplomacy is needed to build consensus."
+      "title": "Traits vs. Situations",
+      "content": "Early 'Great Man' theories hunted for magic inherited traits. Meta-analyses (Timothy Judge) show traits like extraversion, conscientiousness, openness, and emotional stability modestly predict leader emergence—yet no single trait guarantees effectiveness across every setting! Two core behavioral dimensions matter most: Initiating Structure (task clarity, deadlines) and Consideration (warmth, trust, relationship care)."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Fiedler's LPC Model 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "According to Fred Fiedler's Contingency Model, under which situational conditions do Low LPC (Task-Oriented) leaders achieve their best performance?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Under extreme conditions: either highly favorable or highly unfavorable situations",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Exclusively in moderate, ambiguous situations",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Task-oriented leaders never succeed under any condition",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Only when working completely alone without subordinates",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Fiedler showed task-oriented leaders thrive in extreme situations (high control or crisis), while relationship leaders thrive in moderate conditions.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
-      "type": "text",
-      "title": "Hersey & Blanchard's Situational Leadership 📈",
-      "content": "## Follower Readiness (Maturity)\n\nIn 1969, **Paul Hersey and Ken Blanchard** introduced another influential situational framework based on **Follower Readiness** (competence and commitment):\n\n```\nFollower Readiness (R1 → R4)\n  R1: Low Competence, High Commitment (Enthusiastic Novice) → DIRECTING (Telling)\n  R2: Some Competence, Low Commitment (Disillusioned Learner) → COACHING (Selling)\n  R3: High Competence, Variable Commitment (Reluctant Performer) → SUPPORTING (Participating)\n  R4: High Competence, High Commitment (Peak Pro) → DELEGATING (Hands-off)\n```\n\nA great leader diagnoses follower development and matches their style accordingly!"
-    },
-    {
-      "id": "s_l1_6",
+      "id": "s3",
       "type": "tip",
-      "title": "Psychology Pro Tip: Avoid Micromanaging Peak Performers 🚀",
-      "content": "## The Trap of Mismatched Leadership\n\nThe most common managerial disaster is using **Directing (Telling)** with an **R4 (Peak Pro)** subordinate:\n* It feels like insulting micromanagement, crushing intrinsic motivation.\n\nConversely, using **Delegating** with an **R1 novice** leads to abandonment and panic.\n\nDiagnose readiness before choosing your intervention style!"
+      "title": "Fiedler's Contingency Model",
+      "content": "Fred Fiedler argued leadership effectiveness depends on MATCHING style to situational control (leader-member trust, task structure, and formal authority):\n- Task-oriented leaders excel at the EXTREMES: either very favorable high-control settings OR chaotic low-control crises needing decisive structure.\n- Relationship-oriented leaders excel in MODERATE-control situations where diplomacy, trust-building, and persuasion unlock team synergy."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Lewin's Leadership Climates",
+      "content": "Predict how groups behave when the leader leaves the room.",
+      "quizData": {
+        "id": "q_gb_ch7_l1_1",
+        "type": "multiple_choice",
+        "question": "In Lewin, Lippitt, and White's classic club experiments, what happened when the autocratic leader stepped out of the room?",
+        "options": [
+          { "id": "a", "text": "Work output dropped sharply as members slacked off or expressed pent-up frustration, whereas democratic groups kept working steadily", "isCorrect": true },
+          { "id": "b", "text": "Autocratic groups worked twice as hard when unwatched", "isCorrect": false },
+          { "id": "c", "text": "Laissez-faire groups suddenly outperformed everyone", "isCorrect": false },
+          { "id": "d", "text": "Democratic groups immediately stopped working", "isCorrect": false }
+        ],
+        "explanation": "Democratic participation builds intrinsic ownership that persists without constant surveillance.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Situational Leadership (Hersey & Blanchard)",
+      "content": "Paul Hersey and Kenneth Blanchard noted great leaders also flex to follower readiness: new beginners need clear coaching and structure, whereas seasoned experts thrive under supportive delegation."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Beware Confusing Emergence with Effectiveness",
+      "content": "Dominant, loud talkers often EMERGE as leaders quickly in new groups ('babble hypothesis'), yet quiet, conscientious listeners frequently prove far more EFFECTIVE long-term."
     }
   ]
 }

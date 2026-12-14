@@ -1,140 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_1",
-  "title": "The Science of Geropsychology & Demographic Shifts",
-  "description": "Explore the history of geropsychology, global demographic rectangularization, the four dimensions of age, and Robert Butler's concept of ageism.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Foundations & Paradigms",
+  "title": "Demographics & the Life-Span Perspective",
+  "description": "Distinguish primary from secondary aging and explore Baltes's principles of lifelong development.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Life-Span Foundations",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Global Longevity Revolution 🌱",
-      "content": "# The Rise of Geropsychology\n\n**Geropsychology** is the specialized subfield of psychology dedicated to understanding the cognitive, emotional, biological, and social changes that occur as humans grow older. Throughout most of human history, living past age 60 was an exceptional anomaly. Today, humanity is experiencing an unprecedented demographic transformation.\n\n### The Rectangularization of the Population Pyramid\nHistorically, demographic pyramids resembled an actual triangle: a broad base of newborns and children tapering rapidly to a tiny apex of elders who survived infections, famine, and maternal mortality. In the 21st century, due to public sanitation, antibiotic medicine, vaccines, and declining birth rates, this pyramid has morphed into a **demographic rectangle**—where nearly as many individuals live at age 70 or 80 as at age 10.\n\n| Demographic Era | Shape of Population | Median Life Expectancy | Primary Causes of Mortality |\n| :--- | :--- | :--- | :--- |\n| **Pre-20th Century** | Broad Triangle | 35–45 Years | Acute infectious diseases, sepsis, infant mortality |\n| **Mid-20th Century** | Transitioning Bell | 65–70 Years | Cardiovascular diseases, early-onset strokes |\n| **21st Century** | Structural Rectangle | 78–84+ Years | Chronic non-communicable illnesses, neurocognitive conditions |\n\n> **Analogy**: Imagine a marathon where initially 95% of runners drop out before mile 10. That was ancient human survival. In modern society, almost the entire field finishes the full 26 miles, creating a huge pack of runners crossing the finish line together!"
+      "title": "A Graying World",
+      "content": "Humanity is experiencing an unprecedented demographic shift. Declining fertility and rising life expectancy have transformed population pyramids into pillars: in many countries, adults over 65 will soon outnumber children under 5. Gerontologists distinguish chronological age from biological, psychological, and social age, and often group later life into the young-old (65–74), old-old (75–84), and oldest-old (85+), recognizing vast diversity across individuals."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: Demographic Rectangularization 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "What primary epidemiological shift converted the historical population pyramid into a modern demographic rectangle?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "A sudden surge in global infant birth rates combined with lowered adult survival",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "The combination of decreased birth rates with dramatic increases in late-life survival due to public health improvements",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The complete elimination of all chronic medical disorders in adults over 65",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "A worldwide decline in life expectancy caused by urbanization",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Rectangularization occurs because fewer infants are born (narrowing the base) while vastly more adults survive into their 70s, 80s, and 90s (broadening the upper tiers).",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Four Dimensions of Age 🧭",
-      "content": "## Why Chronological Age Tells an Incomplete Story\n\nWhen someone says 'I am 72 years old', they are citing their **chronological age**—the exact number of calendar orbits the Earth made around the sun since their birth. In geropsychology, chronological age is merely an index variable, not a causal mechanism. Two 72-year-olds can possess vastly divergent capacities.\n\nTo understand older adults accurately, psychologists evaluate four interrelated dimensions:\n\n1. **Chronological Age**: Time elapsed since birth. A crude administrative metric.\n2. **Biological Age**: The physiological condition of vital organs, cellular integrity, biomarkers (e.g., blood pressure, telomere length, arterial compliance), and cardiovascular endurance.\n3. **Psychological Age**: An individual's adaptive capacity, executive functioning, emotional regulation, cognitive agility, and subjective self-efficacy.\n4. **Social Age**: The societal roles, behavioral expectations, and institutional statuses an individual occupies (e.g., retired worker, grandparent, caregiver, community elder).\n\n> **Analogy**: Consider two classic 1968 muscle cars. Both have an identical 'chronological age' of over 50 years. However, one was kept in a climate-controlled garage with regular oil changes and pristine engine compression (low biological age), while the other rusted in a rainy barn (high biological age)!"
+      "title": "Primary vs. Secondary Aging",
+      "content": "Not every change in later life is inevitable!\n- Primary aging (senescence): universal, intrinsic biological changes that unfold with age even in optimal health (e.g., presbyopia—stiffening of the eye's lens, gradual slowing of nerve conduction).\n- Secondary aging: changes driven by disease, lifestyle, or environmental exposure—such as smoking, chronic hypertension, sedentary habits, or sun damage—which are partially preventable or treatable."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Dimensions of Age 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "An 80-year-old retired professor volunteers daily, manages complex research projects, and displays flexible problem-solving, yet experiences mild osteoarthritis. How would a geropsychologist describe her profile?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Her chronological age is high, but her psychological age reflects robust adaptive capacity and low functional impairment",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Her biological age is zero because psychological age completely overrides physical health",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Her social age is obsolete because retirement strips away all social dimensions",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Her profile indicates terminal drop because she is older than 75",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Psychological age measures cognitive agility, resilience, and adaptive coping, which can remain exceptionally high even when chronological age is advanced.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
-      "type": "text",
-      "title": "Ageism & Stereotype Embodiment ⚠️",
-      "content": "## Robert Butler's Paradigm & Modern Ageism\n\nIn 1969, psychiatrist and founding director of the National Institute on Aging **Robert Butler** coined the term **ageism**: systematic stereotyping, prejudice, and institutional discrimination against individuals solely on the basis of their chronological age.\n\n### Becca Levy's Stereotype Embodiment Theory\nDr. Becca Levy's groundbreaking research demonstrates that ageism is not just an interpersonal offense; it physically alters the biology of aging through **internalized stereotypes**:\n\n* **Childhood Assimilation**: Stereotypes about older adults ('slow', 'forgetful', 'incompetent') are absorbed from media and culture from early childhood, long before they apply to the self.\n* **Self-Relevance Activation**: When an individual reaches late adulthood, these negative cultural stereotypes transform into self-stereotypes.\n* **Physiological Cascades**: Older adults who harbor negative age stereotypes show heightened cardiovascular stress responses, elevated cortisol, increased hippocampal tau deposition, and diminished willingness to engage in preventative health behaviors.\n* **Longevity Differential**: Levy's famous longitudinal studies revealed that individuals holding positive perceptions of aging live an average of **7.5 years longer** than those holding negative age stereotypes!"
-    },
-    {
-      "id": "s_l1_6",
-      "type": "quiz",
-      "title": "Quick Check: Stereotype Embodiment Theory 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_3",
-        "type": "multiple_choice",
-        "question": "According to Becca Levy's Stereotype Embodiment Theory, how do negative age stereotypes reduce longevity?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They alter genetic sequences directly by deleting entire chromosomes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "They are internalized over the lifespan and trigger chronic cardiovascular reactivity, elevated neuroendocrine stress, and reduced health self-efficacy",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "They cause instantaneous memory wipeout upon reaching the 65th birthday",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They only affect older adults who have no formal education",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Internalized age stereotypes operate unconsciously, elevating autonomic stress reactivity and degrading self-efficacy, which directly accelerates physical decline.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_7",
+      "id": "s3",
       "type": "tip",
-      "title": "Geropsychology Pro Tip: Deficit vs. Asset Frameworks 🚀",
-      "content": "## Rejecting the Inevitable Decline Narrative\n\nHistoric psychology treated late adulthood as a period of inevitable decay, loss, and passive disengagement. Modern geropsychology operates from a **lifespan developmental paradigm**:\n\n* Growth and decline coexist simultaneously at every developmental stage.\n* While neurobiological speed and sensory sharpness decrease, emotional regulation, holistic pattern recognition, crystallized vocabulary, and life perspective frequently peak in older adulthood.\n* By adopting an asset-based lens, clinicians and learners empower older adults to mobilize their emotional strengths rather than viewing them as 'broken younger adults'."
+      "title": "Baltes's Life-Span Principles",
+      "content": "Paul Baltes revolutionized developmental psychology by showing development does not stop at age 20. According to his life-span perspective, development is lifelong, multidimensional, multidirectional (some abilities decline while others—like emotional regulation and vocabulary—grow), plastic (modifiable with training), historically embedded, and always involves a shifting balance of gains and losses."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Primary vs. Secondary Aging",
+      "content": "Distinguish intrinsic senescence from disease- or lifestyle-driven aging.",
+      "quizData": {
+        "id": "q_ap_ch1_l1_1",
+        "type": "multiple_choice",
+        "question": "Which example best illustrates secondary aging rather than primary aging?",
+        "options": [
+          { "id": "a", "text": "Type 2 diabetes and vascular stiffness worsened by decades of physical inactivity", "isCorrect": true },
+          { "id": "b", "text": "Gradual loss of near-focus lens flexibility (presbyopia) around age 45–50", "isCorrect": false },
+          { "id": "c", "text": "Natural graying of hair follicles over time", "isCorrect": false },
+          { "id": "d", "text": "Modest age-related decline in maximal heart rate", "isCorrect": false }
+        ],
+        "explanation": "Secondary aging stems from modifiable diseases, habits, and environmental exposures rather than universal intrinsic senescence.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Normative vs. Non-Normative Influences",
+      "content": "Baltes also distinguished three forces shaping adult trajectories: normative age-graded influences (menopause, retirement eligibility), normative history-graded influences (living through a pandemic, economic depression, or digital revolution), and non-normative life events (unexpected illness, lottery win, or sudden bereavement)."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Heterogeneity Increases with Age",
+      "content": "A classic gerontology maxim states: 'We grow more different from one another as we grow older.' A group of 80-year-olds varies far more in physical mobility, memory, and financial security than a group of 8-year-olds, making blanket generalizations about 'the elderly' scientifically misleading."
     }
   ]
 }

@@ -1,140 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_4",
-  "title": "Major Depressive Disorder & Dysthymia",
-  "description": "Master diagnostic criteria for Major Depressive Disorder, Beck's cognitive triad, learned helplessness, and neurogenesis hypotheses.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Unipolar Depression",
+  "title": "Major Depressive & Persistent Depressive Disorders",
+  "description": "Distinguish MDD, Persistent Depressive Disorder, and key clinical specifiers beyond everyday sadness.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Depressive Disorders",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Major Depressive Disorder (MDD): Diagnostic Criteria 🌧️",
-      "content": "# The Darkness of Unipolar Depression\n\nMajor Depressive Disorder is not transient sadness or everyday disappointment. It is a severe, multi-system syndrome that disrupts emotional, cognitive, motivational, and neurovegetative functioning.\n\n### DSM-5-TR Diagnostic Thresholds:\nTo receive a diagnosis of a **Major Depressive Episode (MDE)**, a patient must present with **at least 5 of 9 symptoms** during the **same 2-week period**, representing a clear change from previous functioning.\n* **Mandatory Rule**: At least ONE of the symptoms must be either:\n  1. **Depressed Mood** most of the day, nearly every day.\n  2. **Anhedonia**: Markedly diminished interest or pleasure in all, or almost all, activities.\n\n### The 'SIG E CAPS' Clinical Mnemonic:\n* **S**leep: Insomnia (especially early morning terminal awakening) or hypersomnia.\n* **I**nterest: Loss of pleasure (Anhedonia).\n* **G**uilt: Excessive, inappropriate feelings of worthlessness or guilt.\n* **E**nergy: Fatigue or loss of vitality nearly every day.\n* **C**oncentration: Diminished ability to think, concentrate, or make decisions.\n* **A**ppetite: Significant weight loss/gain (>5% in a month) or appetite changes.\n* **P**sychomotor: Observable agitation or psychomotor retardation.\n* **S**uicide: Recurrent thoughts of death, suicidal ideation, plan, or attempt.\n\n| Condition | Core Symptom Requirement | Minimum Duration Requirement |\n| :--- | :--- | :--- |\n| **Major Depressive Disorder (MDD)** | $\\ge 5$ of 9 symptoms including depressed mood or anhedonia | **2 consecutive weeks** |\n| **Persistent Depressive Disorder (Dysthymia)** | Depressed mood plus $\\ge 2$ additional depressive symptoms | **2 continuous years** (1 year in children) |"
+      "title": "Beyond Ordinary Sadness",
+      "content": "Everyone feels sad after disappointment or loss. Major Depressive Disorder (MDD) is a pervasive syndrome lasting at least 2 WEEKS featuring 5 or more symptoms—including at least one core symptom: depressed mood OR anhedonia (loss of interest or pleasure in nearly everything)—plus shifts in sleep, appetite/weight, energy, psychomotor agitation/slowing, concentration, worthlessness/guilt, or suicidal thoughts."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: MDD Cardinal Criteria 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch4_l1_1",
-        "type": "multiple_choice",
-        "question": "Which of the following is an absolute requirement for meeting the diagnostic criteria for a Major Depressive Episode under DSM-5-TR?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "At least one of the 5 required symptoms must be either depressed mood or marked anhedonia (loss of interest/pleasure)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The patient must have a documented family history of schizophrenia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Symptoms must last for at least 14 continuous months",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The patient must have previously experienced an episode of full mania",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "DSM-5 requires that among the 5 symptoms, at least one must be depressed mood or anhedonia.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Cognitive Theories: Beck's Triad & Learned Helplessness 📉",
-      "content": "## The Mind's Distorted Lens\n\nCognitive psychology views depression not simply as a chemical deficit, but as a systematic disorder of information processing:\n\n### 1. Aaron Beck's Cognitive Triad\nDepressed individuals possess entrenched, rigid negative schemas that filter all experience through a three-part lens:\n* **Negative View of Self**: *'I am incompetent, defective, and unlovable.'*\n* **Negative View of the World (Experiences)**: *'The world makes impossible demands and treats me unfairly.'*\n* **Negative View of the Future**: *'Nothing will ever improve; agony is permanent.'*\n\n### 2. Seligman & Abramson: Learned Helplessness & Attributional Style\n* **Learned Helplessness**: When animals or humans endure inescapable aversive shocks, they cease attempting to escape even when an exit is subsequently provided.\n* **The Depressogenic Attributional Style**: Attributing negative life events to causes that are:\n  * **Internal**: *'It is entirely my fault.'*\n  * **Stable**: *'This defect will never change.'*\n  * **Global**: *'This failure ruins every single area of my life.'*"
+      "title": "Persistent Depressive Disorder (Dysthymia)",
+      "content": "While MDD hits in distinct acute episodes, Persistent Depressive Disorder (PDD) involves chronic low-grade depressed mood lasting at least 2 YEARS in adults (1 year in youth), never lifting for more than 2 months at a time—often leading sufferers to mistakenly think 'This is just my personality.' Some people experience 'double depression' (an acute MDD episode on top of chronic PDD)."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Beck's Cognitive Triad 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_ch4_l1_2",
-        "type": "multiple_choice",
-        "question": "What three domains constitute Aaron Beck's negative cognitive triad in depression?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Negative, distorted views of the Self, the World (experiences), and the Future",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Negative views of the Id, Ego, and Superego",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Negative evaluations of the Heart, Lungs, and Liver",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Negative attitudes toward Math, Science, and Literature",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Beck's cognitive triad posits automatic negative cognitive distortions regarding the self, current experiences/world, and the future.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
-      "type": "text",
-      "title": "Neurobiology: Beyond the Monoamine Hypothesis 🔬",
-      "content": "## From Chemical Imbalance to Neuroplasticity\n\nFor 40 years, commercial medicine popularized the *'Serotonin Deficit Hypothesis'*. Contemporary neuroscience recognizes that this model is vastly oversimplified:\n\n### The Temporal Paradox of Antidepressants:\n* SSRIs (e.g., fluoxetine, sertraline) block serotonin reuptake transporters, raising synaptic serotonin concentrations within **hours** of the first dose.\n* Yet, clinical mood improvement requires **4 to 6 weeks** of daily administration! Why?\n\n### The Modern Neurogenesis & BDNF Model:\n1. **Hippocampal Atrophy**: Chronic sustained stress floods the brain with cortisol, downregulating **Brain-Derived Neurotrophic Factor (BDNF)**. This leads to dendritic pruning and shrinkage of the hippocampus.\n2. **Neurogenesis**: Long-term antidepressant administration triggers a cascade of intracellular signaling (cAMP, CREB) that upregulates BDNF gene expression, promoting **adult neurogenesis** (growth of new neurons in the dentate gyrus).\n3. **Timeline Alignment**: The time it takes for newborn neurons to mature and integrate into functional neural circuits ($\\sim 4$ weeks) matches the clinical latency of antidepressant efficacy!"
-    },
-    {
-      "id": "s_l1_6",
-      "type": "quiz",
-      "title": "Quick Check: The Neurogenesis Hypothesis 🧬",
-      "content": "",
-      "quizData": {
-        "id": "q_ch4_l1_3",
-        "type": "multiple_choice",
-        "question": "Why does the modern neuroplasticity model explain the 4-to-6-week therapeutic delay of SSRI antidepressants better than the simple monoamine hypothesis?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "BDNF upregulation and adult hippocampal neurogenesis take weeks to grow and integrate new functional neural connections",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "SSRIs take 6 weeks to physically cross the stomach lining into the blood",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Serotonin is only synthesized in the human body on weekend evenings",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The patient must memorize 5,000 biological medical textbooks before the drug activates",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Synaptic monoamine levels rise immediately, but clinical recovery depends on neurotrophic signaling (BDNF) and hippocampal neurogenesis, which requires weeks.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_7",
+      "id": "s3",
       "type": "tip",
-      "title": "Pro Tip: Behavioral Activation (BA) ⚡",
-      "content": "## Action Precedes Motivation\n\nDepression tricks the brain into believing: *'I will go for a walk when I feel motivated.'*\n* **The Trap**: Because depression actively drains energy and pleasure, motivation will never spontaneously appear.\n* **Behavioral Activation Principle**: **Action comes before motivation!** Scheduling small, graded activities that provide **Mastery** (sense of accomplishment, like paying a bill) and **Pleasure** (calling a friend, sitting in sunlight) jump-starts dopamine circuits from the outside in."
+      "title": "Important Specifiers: Seasonal & Peripartum",
+      "content": "DSM-5-TR specifiers sharpen care:\n- Seasonal pattern (often winter 'SAD'): linked to shorter daylight and circadian/melatonin shifts—responding well to bright morning light therapy!\n- Peripartum onset: depression during pregnancy or within 4 weeks postpartum (far more severe and lasting than common transient 'baby blues')."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: MDD vs. PDD",
+      "content": "Distinguish Major Depressive Disorder from Persistent Depressive Disorder.",
+      "quizData": {
+        "id": "q_ab_ch4_l1_1",
+        "type": "multiple_choice",
+        "question": "A 32-year-old has felt chronically low, tired, and self-critical most days for the past 4 years without ever feeling normal for more than a couple weeks, yet meets only 3 symptoms at a time. Which diagnosis fits best?",
+        "options": [
+          { "id": "a", "text": "Persistent Depressive Disorder (PDD)", "isCorrect": true },
+          { "id": "b", "text": "Bipolar I Disorder", "isCorrect": false },
+          { "id": "c", "text": "Normal brief sadness", "isCorrect": false },
+          { "id": "d", "text": "Panic Disorder", "isCorrect": false }
+        ],
+        "explanation": "Chronic depressed mood lasting >=2 years with fewer than 5 acute symptoms defines Persistent Depressive Disorder.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Anhedonia: More Than Sadness",
+      "content": "Many depressed clients don't cry—they feel flat, numb, and disconnected from things they used to love (anhedonia), reflecting blunted reward anticipation."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Gender Gap & Under-Detection in Men",
+      "content": "Women are diagnosed with MDD roughly twice as often as men, yet men may mask depression through irritability, anger, overwork, or alcohol—leading to under-recognition."
     }
   ]
 }

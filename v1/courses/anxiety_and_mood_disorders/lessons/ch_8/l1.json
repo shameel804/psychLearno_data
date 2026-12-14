@@ -1,91 +1,56 @@
 {
   "id": "l1",
   "chapterId": "ch_8",
-  "title": "Cognitive Behavioral Therapy: Behavioral Activation & Restructuring",
-  "description": "Master behavioral activation (TRAP/TRAC framework), activity scheduling balancing mastery and pleasure, and core Socratic cognitive restructuring.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Cognitive-Behavioral Frameworks",
+  "title": "CBT & Behavioral Activation for Depression",
+  "description": "Apply cognitive restructuring (thought records) and Martell/Jacobson's Behavioral Activation to break depressive inertia.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Cognitive & Behavioral Therapies",
   "slides": [
     {
-      "id": "s_ch8_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Behavioral Activation (BA): Breaking the Depressive Trap 🔄",
-      "content": "# Behavioral Activation (BA)\n\nIn landmark research by Neil Jacobson and colleagues, component analyses demonstrated that **Behavioral Activation alone is just as effective as full Cognitive Behavioral Therapy**, even for severe depression.\n\n### The Depressive Avoidance Loop:\nDepressed individuals experience anhedonia and low energy, which leads them to withdraw from life, isolate in bed, and cancel commitments. While staying in bed provides brief negative reinforcement by avoiding stress, it eliminates all sources of positive environmental reward, worsening depression.\n\n```text\nDepression / Low Energy ──> Withdrawal & Inactivity ──> Loss of Environmental Rewards ──> Deepened Depression\n```\n\n### The TRAP to TRAC Framework:\n* **TRAP**: Trigger $\\rightarrow$ Response (sadness/hopelessness) $\\rightarrow$ **Avoidance Pattern** (staying in bed, scrolling phone).\n* **TRAC**: Trigger $\\rightarrow$ Response $\\rightarrow$ **Alternative Coping** (engaging in value-aligned action despite feeling unmotivated).\n* **The Golden Rule**: *'Action precedes motivation, not the other way around.'*"
+      "title": "Beck's Cognitive Behavioral Therapy (CBT) for Depression",
+      "content": "CBT for depression targets both behavioral withdrawal and distorted negative cognitions through collaborative empiricism:\n1. Thought Records & Socratic Questioning: Clients track situations, automatic thoughts, and emotion ratings (0–100%), examine evidence for and against the thought, identify cognitive distortions, and generate balanced alternative appraisals.\n2. Behavioral Experiments: Testing negative predictions in real life (e.g., calling a friend after predicting 'They will ignore me') to gather disconfirming evidence.\n3. Core Schema Work: Identifying and modifying deep conditional rules ('If I'm not perfect, I'm worthless')."
     },
     {
-      "id": "s_ch8_l1_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Behavioral Activation (BA): Working from the 'Outside In'",
+      "content": "Neil Jacobson's landmark dismantling study proved that Behavioral Activation alone performed as well as full CBT for acute MDD — and even outperformed cognitive restructuring for severe depression. BA treats avoidance and withdrawal as the engine maintaining depression:\n• 'Outside-In' Principle: Waiting until you FEEL motivated before acting keeps you stuck; scheduling values-aligned Mastery (sense of accomplishment) and Pleasure activities first generates energy and positive reinforcement.\n• TRAP → TRAC: Clients map Triggers, emotional Responses, and Avoidance Patterns (TRAP), then replace avoidance with Alternative Coping (TRAC)."
+    },
+    {
+      "id": "s3",
       "type": "quiz",
-      "title": "Quick Check: The Core Principle of Behavioral Activation ⚡",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of CBT and Behavioral Activation.",
       "quizData": {
         "id": "q_ch8_l1_1",
         "type": "multiple_choice",
-        "question": "What core clinical maxim governs Behavioral Activation in the treatment of Major Depressive Disorder?",
+        "question": "In Behavioral Activation (BA), what does the 'outside-in' principle mean?",
         "options": [
           {
-            "id": "opt1",
-            "text": "Action must precede motivation; engaging in structured behavior generates emotional reinforcement rather than waiting to feel motivated first",
+            "id": "a",
+            "text": "Scheduling values-based, rewarding activities BEFORE waiting for motivation or mood to improve",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "Patients must wait until all depressive feelings disappear before undertaking any physical task",
+            "id": "b",
+            "text": "Waiting in bed until internal motivation spontaneously returns",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "Inactivity is encouraged as the primary biological cure for low dopamine",
+            "id": "c",
+            "text": "Analyzing unconscious childhood dreams for 5 years",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "Cognitive thoughts can never be influenced by physical actions",
+            "id": "d",
+            "text": "Avoiding all social contact until euthymic",
             "isCorrect": false
           }
         ],
-        "explanation": "Depressed patients wait to 'feel like' doing something; BA teaches that action stimulates positive neurochemical and environmental feedback, generating motivation after the fact.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch8_l1_3",
-      "type": "text",
-      "title": "Activity Scheduling: Balancing Mastery & Pleasure 📈",
-      "content": "## Structuring the Day for Dopaminergic Reward\n\nBehavioral activation organizes daily life around two distinct functional categories of activity, rated on a 0-10 scale:\n\n1. **Mastery Activities**: Tasks that provide a sense of achievement, competence, or control (e.g., filing taxes, cleaning the kitchen, finishing a work report, organizing a closet).\n2. **Pleasure Activities**: Tasks that provide direct sensory enjoyment, social connection, or relaxation (e.g., walking in a park, cooking a favorite meal, listening to music, having coffee with a friend).\n\n### Graded Task Assignment\n* Severe depression paralyzes executive planning. If *'clean the entire house'* feels impossible, the therapist guides the client to break it down into micro-steps: *'Put 3 dirty mugs into the dishwasher.'*\n* Achieving the micro-step creates a tangible win, restoring perceived self-efficacy."
-    },
-    {
-      "id": "s_ch8_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Mastery vs. Pleasure Ratings 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l1_2",
-        "type": "multiple_choice",
-        "question": "Why is it clinically critical to ensure a depressed patient's weekly schedule contains a balance of both 'Mastery' and 'Pleasure' activities?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Mastery restores feelings of competence and self-efficacy, while pleasure restores hedonic tone and reward processing",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Mastery activities destroy serotonin, so pleasure is needed to replace it",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Pleasure activities are only permitted once per calendar year",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It guarantees that the patient never experiences normal sadness again",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "A balanced schedule prevents one-sided burnout from chores alone while combating the learned helplessness of anhedonia through competence and reward.",
+        "explanation": "BA restores contact with environmental positive reinforcement by acting according to a plan rather than mood.",
         "xpReward": 10
       }
     }

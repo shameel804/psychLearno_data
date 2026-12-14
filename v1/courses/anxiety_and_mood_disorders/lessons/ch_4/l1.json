@@ -1,91 +1,56 @@
 {
   "id": "l1",
   "chapterId": "ch_4",
-  "title": "Deconstructing OCD: Obsessions vs. Compulsions",
-  "description": "Distinguish intrusive ego-dystonic obsessions from neutralizing compulsions, overt behaviors from covert mental rituals, and primary symptom subtypes.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "OCD Phenomenology",
+  "title": "Major Depressive Disorder (MDD): Criteria & Specifiers",
+  "description": "Master the 9 SIGECAPS symptoms, 2-week threshold, and melancholic, atypical, seasonal, and peripartum specifiers.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Major Depression",
   "slides": [
     {
-      "id": "s_ch4_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Obsessions vs. Compulsions: The Fundamental Divide 🔄",
-      "content": "# Obsessive-Compulsive Disorder (OCD)\n\nIn the DSM-5-TR, OCD is classified in its own dedicated diagnostic chapter, separated from anxiety disorders due to distinct neurobiology and treatment responsiveness.\n\n### 1. Obsessions (The Cognitive Distress Engine)\n* Recurrent, persistent, and intrusive **thoughts, urges, or mental images** that cause marked anxiety or distress.\n* Crucially, obsessions are **Ego-Dystonic**: they feel alien, repulsive, and completely antithetical to the individual's core moral values and identity (e.g., a devoted parent suddenly experiencing an intrusive image of stabbing their child).\n\n### 2. Compulsions (The Neutralizing Behavioral Crutch)\n* Repetitive behaviors (e.g., hand washing, ordering, checking) or **mental acts** (e.g., praying, counting, repeating words silently) that the individual feels driven to perform in response to an obsession or according to rigid rules.\n* **The Function**: Geared toward preventing or reducing anxiety, or preventing a dreaded catastrophe, though not realistically connected or clearly excessive."
+      "title": "Major Depressive Episode (MDE): The 5-of-9 Rule",
+      "content": "A Major Depressive Episode requires at least 5 of 9 symptoms present during the same 2-week period, representing a change from previous functioning. At least ONE of the five must be either (1) depressed mood most of the day, nearly every day (irritable mood can substitute in children/adolescents) OR (2) markedly diminished interest or pleasure (anhedonia).\n\nThe mnemonic SIGECAPS captures the remaining symptoms alongside depressed mood:\n• S — Sleep disturbance (insomnia or hypersomnia)\n• I — Interest loss (anhedonia)\n• G — Guilt or worthlessness (excessive or inappropriate)\n• E — Energy loss or fatigue\n• C — Concentration difficulties or indecisiveness\n• A — Appetite or weight change (≥ 5% in a month, up or down)\n• P — Psychomotor agitation or retardation (observable by others)\n• S — Suicidal ideation, plan, or attempt\n\nTo diagnose MDD, there must be NO history of a manic or hypomanic episode."
     },
     {
-      "id": "s_ch4_l1_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Key MDD Specifiers",
+      "content": "• With Melancholic Features: Near-complete loss of pleasure AND lack of mood reactivity to positive events, plus early morning awakening (≥ 2 hours earlier), mood worse in the morning, marked psychomotor change, anorexia/weight loss, and excessive guilt.\n• With Atypical Features: Mood reactivity (mood brightens temporarily in response to positive events) PLUS ≥ 2 of: significant weight gain/increased appetite, hypersomnia, leaden paralysis (heavy arms/legs), and long-standing interpersonal rejection sensitivity.\n• With Seasonal Pattern: Regular temporal onset (typically fall/winter) and remission (spring/summer) across ≥ 2 consecutive years.\n• With Peripartum Onset: Onset during pregnancy or within 4 weeks following delivery.\n• With Mixed Features: Full MDE alongside ≥ 3 manic/hypomanic symptoms (signals higher bipolar risk)."
+    },
+    {
+      "id": "s3",
       "type": "quiz",
-      "title": "Quick Check: Ego-Dystonic Nature of Obsessions 🧠",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your grasp of MDE criteria and specifiers.",
       "quizData": {
         "id": "q_ch4_l1_1",
         "type": "multiple_choice",
-        "question": "What does it mean clinically when an intrusive obsession in OCD is described as 'ego-dystonic'?",
+        "question": "Which combination of symptoms is most characteristic of Major Depressive Disorder with Atypical Features?",
         "options": [
           {
-            "id": "opt1",
-            "text": "The content of the thought feels alien, horrific, and fundamentally contrary to the person's true moral character and desires",
+            "id": "a",
+            "text": "Mood reactivity (brightens to good news), hypersomnia, weight gain, leaden paralysis, and rejection sensitivity",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "The person enjoys the thoughts and derives significant pleasure from contemplating them",
+            "id": "b",
+            "text": "Complete lack of mood reactivity, early morning awakening, and morning worsening",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "The thought is shared by the majority of the person's cultural peer group",
+            "id": "c",
+            "text": "Grandiosity and decreased need for sleep for 7 days",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "The thought originates exclusively from a traumatic childhood brain concussion",
+            "id": "d",
+            "text": "Symptoms occurring exclusively in July and August",
             "isCorrect": false
           }
         ],
-        "explanation": "Ego-dystonic thoughts are perceived as unacceptable, abhorrent, and inconsistent with one's self-concept, causing intense guilt and an urgent drive to neutralize them.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch4_l1_3",
-      "type": "text",
-      "title": "Symptom Subtypes: Overt vs. Covert Rituals 🧼",
-      "content": "## The Major Clinical OCD Presentations\n\n| Symptom Dimension | Core Obsessive Theme | Compulsive Ritual (Overt or Covert) |\n| :--- | :--- | :--- |\n| **Contamination** | Fear of germs, toxins, radiation, or biological fluids | Excessive repetitive hand washing, scalding showers, bleaching possessions |\n| **Pathological Doubting / Harm** | Fear of causing catastrophic fires, burglary, or vehicular manslaughter | Checking door locks 20 times, circling back to check crosswalks for hit-and-run |\n| **Symmetry & Exactness** | Distress when objects are asymmetrical or misaligned ('not just right') | Arranging items in exact geometric patterns, touching objects with both hands |\n| **Taboo Intrusions ('Pure O')** | Unwanted sexual, blasphemous religious, or aggressive violent thoughts | **Covert Mental Rituals**: Silent mental prayers, repeating neutralizing phrases, mental review |"
-    },
-    {
-      "id": "s_ch4_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Covert Mental Compulsions 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch4_l1_2",
-        "type": "multiple_choice",
-        "question": "Which of the following represents a covert (mental) compulsion rather than an overt behavioral compulsion?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Silently repeating a specific religious prayer backward four times to cancel an unwanted intrusive blasphemous thought",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Washing hands with antibacterial soap for 15 minutes until skin bleeds",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Checking that the stove burners are turned off 10 consecutive times",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Arranging office pens in ascending order of height",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Mental compulsions occur entirely within the patient's mind (e.g. silent neutralizing words, counting, mental replay) and function identically to overt rituals by temporarily neutralizing anxiety.",
+        "explanation": "Atypical depression is defined by mood reactivity paired with hypersomnia, hyperphagia/weight gain, leaden paralysis, and rejection sensitivity.",
         "xpReward": 10
       }
     }

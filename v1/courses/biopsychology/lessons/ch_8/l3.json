@@ -1,91 +1,46 @@
 {
   "id": "l3",
   "chapterId": "ch_8",
-  "title": "Neurobiology of Mental Illness: Neural Circuitry of Depression, Anxiety, & Schizophrenia",
-  "description": "Deconstruct psychiatric pathophysiology: monoamine and BDNF models of depression, prefrontal-amygdala decoupling in anxiety, and dopamine/NMDA models of schizophrenia.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Psychopathology",
+  "title": "Neurobiology of Emotion & Executive Control",
+  "description": "Trace amygdala-prefrontal emotion regulation, insula interoception, and reward circuits.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Affective Neuroscience",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Major Depressive Disorder: Beyond the Monoamine Hypothesis \ud83c\udf27\ufe0f",
-      "content": "# Re-evaluating the Chemical Imbalance Theory\n\n* **The Classic Monoamine Hypothesis**: Proposed in the 1960s; argued that depression stems from a simple deficiency of serotonin (5-HT) or norepinephrine (NE).\n* **The Fatal Therapeutic Lag Paradox**: SSRIs elevate synaptic serotonin within *hours*, yet clinical therapeutic improvement requires **3 to 6 weeks** of treatment! Why?\n\n### The Neurogenic & Synaptogenic Hypothesis:\n* Depression is characterized by decreased **Brain-Derived Neurotrophic Factor (BDNF)**, impaired neurogenesis, and synaptic loss in the hippocampus and PFC.\n* Chronic SSRI administration stimulates intracellular cAMP-PKA-CREB signaling cascades that boost BDNF transcription and restore hippocampal neurogenesis over several weeks.\n* **Ketamine Revolution**: Low-dose sub-anesthetic infusions of **Ketamine** (an NMDA receptor antagonist) trigger a rapid glutamate surge, activating AMPA and mTOR pathways to stimulate new dendritic spine synaptogenesis within **hours**, relieving treatment-resistant depression rapidly!"
+      "title": "Dual Routes to Fear & Salience",
+      "content": "Joseph LeDoux described two pathways for threat processing: a fast **'low road'** (thalamus → amygdala) triggering rapid physiological startle in milliseconds, and a slower **'high road'** (thalamus → sensory cortex → prefrontal cortex → amygdala) that evaluates context so you realize a curved stick is not a snake."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Check: Depression & BDNF \ud83e\uddec",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "What pharmacological paradox challenged the simplistic monoamine hypothesis of depression?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Antidepressants raise synaptic serotonin levels within hours, yet clinical symptom relief takes several weeks",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Serotonin cannot cross the blood-brain barrier under any circumstances",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Patients with depression have higher serotonin than healthy controls",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Dopamine antagonists cure depression immediately",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The therapeutic lag between immediate monoamine reuptake inhibition and delayed clinical response prompted neurotrophic and synaptic plasticity models.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Schizophrenia: Dopamine & Glutamate Hypotheses \ud83e\udde9",
-      "content": "## Neural Circuitry of Psychosis\n\nSchizophrenia affects ~1% of the global population, presenting with positive symptoms (hallucinations, delusions), negative symptoms (avolition, flat affect), and cognitive deficits.\n\n### 1. The Dopamine Hypothesis (Dual Pathway Model):\n* **Mesolimbic Pathway (Hyperactivity)**: Excessive D2 dopamine stimulation in the ventral striatum drives **positive symptoms** (hallucinations/delusions). All effective antipsychotics block D2 receptors.\n* **Mesocortical Pathway (Hypoactivity)**: Deficient D1 dopamine signaling in the dorsolateral prefrontal cortex underlies **negative and cognitive symptoms**.\n\n### 2. The NMDA Receptor Hypofunction Model:\n* Anesthetic drugs like **PCP (phencyclidine)** and **ketamine** block NMDA receptors in healthy humans, producing both positive AND negative/cognitive symptoms indistinguishable from schizophrenia.\n* Post-mortem studies show hypofunction of NMDA receptors on parvalbumin-positive GABAergic interneurons in the cortex, causing cortical disinhibition and dysregulated gamma oscillations."
+      "title": "Insula, Prefrontal Regulation & Reward",
+      "content": "Affective neuroscience highlights key network hubs:\n\n- **Anterior Insula:** Tracks **interoception** (heartbeat, gut feelings, disgust, and empathy for pain).\n- **Ventromedial & Dorsolateral PFC:** Exert top-down inhibition over the amygdala during **cognitive reappraisal** and fear extinction.\n- **VTA & Nucleus Accumbens:** Encode **reward prediction error**—firing most when rewards are *better* than expected."
     },
     {
-      "id": "s_l3_4",
+      "id": "s3",
+      "type": "tip",
+      "title": "Emotion Supports Rational Decisions",
+      "content": "Antonio Damasio's somatic marker research showed patients with ventromedial PFC damage often struggle with real-life decisions—proving emotional signals help guide wise choices rather than merely interfering with logic."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check: Schizophrenia Neurobiology \ud83d\udd2c",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your grasp of affective neuroscience circuits.",
       "quizData": {
-        "id": "q_l3_2",
+        "id": "l3_q1",
         "type": "multiple_choice",
-        "question": "Which dopaminergic pathway is characterized by hyperactivity that drives positive psychotic symptoms (hallucinations and delusions) in schizophrenia?",
+        "question": "Which cortical region is central to interoception—sensing internal bodily states like heartbeat, disgust, and visceral feelings?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Mesolimbic pathway projecting to the ventral striatum",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Nigrostriatal pathway to the putamen",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Tuberoinfundibular pathway to the pituitary",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Reticulospinal pathway to the legs",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Insular cortex (insula)", "isCorrect": true },
+          { "id": "opt2", "text": "Primary visual cortex", "isCorrect": false },
+          { "id": "opt3", "text": "Superior colliculus", "isCorrect": false },
+          { "id": "opt4", "text": "Pineal gland", "isCorrect": false }
         ],
-        "explanation": "Mesolimbic hyperdopaminergia drives positive symptoms (hallucinations/delusions), which are treated by D2 receptor antagonists.",
+        "explanation": "The anterior insula integrates visceral bodily feedback into conscious emotional awareness.",
         "xpReward": 10
       }
     }

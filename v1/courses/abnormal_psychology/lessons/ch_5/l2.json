@@ -1,140 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_5",
-  "title": "Negative & Cognitive Symptoms of Schizophrenia",
-  "description": "Examine the 5 A's (avolition, alogia, anhedonia, asociality, affective flattening), cognitive deficits, and primary vs secondary negative symptoms.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Deficit Syndrome",
+  "title": "The Schizophrenia Spectrum & Differential Timelines",
+  "description": "Compare Brief Psychotic, Schizophreniform, Schizophrenia, Schizoaffective, and Delusional Disorders.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Spectrum Classification",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The 5 A's of Negative Symptoms 📉",
-      "content": "# The Deficit Syndrome\n\nWhile positive symptoms represent an **excess or distortion** of normal functioning (adding hallucinations or delusions), **negative symptoms** represent a **loss or diminution** of normal emotional and behavioral capabilities.\n\n### The Five Cardinal Negative Domains (The 5 A's):\n1. **Avolition (Apathy)**: Inability to initiate and persist in goal-directed activities. A patient may sit in a chair for 12 hours staring at a wall with no desire to dress, bathe, or prepare food.\n2. **Alogia (Poverty of Speech)**: Marked reduction in the quantity or semantic content of speech. Responses are brief, monosyllabic, and hollow (*'Yes'*, *'No'*, *'Fine'*).\n3. **Anhedonia**: Inability to anticipate or experience pleasure. Clinicians distinguish **anticipatory anhedonia** (inability to look forward to future rewarding events—heavily impaired in schizophrenia) from **consummatory anhedonia** (pleasure experienced in the moment—often relatively preserved).\n4. **Asociality**: Severe lack of motivation or interest in social relationships and interactions.\n5. **Affective Flattening (Blunted Affect)**: Marked reduction in the intensity and range of emotional expression. Monotone voice (flat prosody), immobile facial mask, absent eye contact, and diminished communicative gestures."
+      "title": "Time Course Separates Three Key Diagnoses",
+      "content": "DSM-5-TR distinguishes psychotic conditions partly by duration:\n- Brief Psychotic Disorder: sudden psychosis lasting 1 day to <1 month, followed by full return to baseline.\n- Schizophreniform Disorder: same core symptoms as schizophrenia lasting 1 to 6 months.\n- Schizophrenia: continuous signs of disturbance for at least 6 months (including >=1 month of active-phase hallucinations, delusions, or disorganized speech)."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Schizoaffective Disorder vs. Mood Disorder with Psychosis",
+      "content": "How do clinicians distinguish Bipolar/MDD with psychotic features from Schizoaffective Disorder? Look for whether psychosis happens ONLY during mood episodes or ALSO without them:\n- In MDD/Bipolar with psychosis, delusions or voices appear EXCLUSIVELY during depressed or manic episodes.\n- In Schizoaffective Disorder, major mood episodes occur alongside schizophrenia symptoms, PLUS at least 2 weeks of delusions or hallucinations when mood symptoms are ABSENT."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Delusional Disorder",
+      "content": "In Delusional Disorder, a person holds one or more persistent delusions (>=1 month) without prominent hallucinations, disorganized speech, or flat affect—and often functions fairly normally outside the specific delusional belief (e.g., believing a celebrity secretly loves them)."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: The 5 A's 🎭",
-      "content": "",
+      "title": "Quick Check: Spectrum Differential",
+      "content": "Apply DSM-5-TR duration and mood rules.",
       "quizData": {
-        "id": "q_ch5_l2_1",
+        "id": "q_ab_ch5_l2_1",
         "type": "multiple_choice",
-        "question": "What is the clinical term for an inability to initiate and persist in basic goal-directed activities such as grooming, cooking, or work?",
+        "question": "A 23-year-old develops persecutory delusions and disorganized speech that last for 10 weeks before improving with treatment. Assuming symptoms haven't reached 6 months, which diagnosis fits?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Avolition",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Alogia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Anhedonia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Asociality",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Schizophreniform Disorder", "isCorrect": true },
+          { "id": "b", "text": "Brief Psychotic Disorder", "isCorrect": false },
+          { "id": "c", "text": "Schizophrenia", "isCorrect": false },
+          { "id": "d", "text": "Delusional Disorder", "isCorrect": false }
         ],
-        "explanation": "Avolition refers specifically to the profound deficit in volition, drive, and initiation of purposeful actions.",
+        "explanation": "Duration between 1 and 6 months maps to Schizophreniform Disorder; <1 month is Brief Psychotic, and >=6 months is Schizophrenia.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l2_3",
+      "id": "s5",
       "type": "text",
-      "title": "Cognitive Symptoms: The Core Functional Predictor 🧩",
-      "content": "## The Hidden Engine of Disability\n\nFor decades, psychiatric classification focused on bizarre positive symptoms. Modern clinical neuropsychology proves that **cognitive deficits are the true determinants of long-term disability** in schizophrenia:\n\n### Core Neuropsychological Deficits:\n* **Working Memory**: Severe impairment in the **Dorsolateral Prefrontal Cortex (DLPFC)**; inability to hold and manipulate information in mind across delay periods (tested via N-back or digit span backward).\n* **Executive Function**: Impairments in abstract reasoning, cognitive flexibility, and rule-shifting (tested via the Wisconsin Card Sorting Test—patients display high perseverative errors).\n* **Processing Speed**: Profound slowing in the speed of neural computation, visible years before the onset of the first psychotic break.\n* **Social Cognition**: Deficits in **Theory of Mind (ToM)**—the ability to infer the mental states, beliefs, and emotional intentions of other people.\n\n*Prognostic Truth*: An antipsychotic may stop hallucinations, but if cognitive deficits remain unaddressed, the patient remains unable to manage money, hold employment, or maintain independent housing."
+      "title": "Prodromal & Attenuated Psychosis Risk",
+      "content": "Before a first full episode, many young people experience a 'prodromal' phase—mild perceptual oddities, social withdrawal, and falling grades—offering a vital window for early preventive support."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Cognitive Symptoms & Prognosis 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch5_l2_2",
-        "type": "multiple_choice",
-        "question": "Which symptom dimension in schizophrenia is the strongest empirical predictor of real-world vocational success and independent living capability?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Cognitive deficits (working memory, executive function, and processing speed)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The loudness of auditory hallucinations",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The presence of waxy flexibility",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The patient's physical height",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Cognitive deficits are the primary drivers of functional and occupational disability in schizophrenia, far outstripping positive symptoms.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
-      "type": "text",
-      "title": "Primary vs. Secondary Negative Symptoms 🔬",
-      "content": "## Unraveling the Etiology of the Deficit\n\nWhen evaluating a patient presenting with blunted affect and social withdrawal, clinicians must disentangle two distinct origins:\n\n| Classification | Underlying Cause | Treatment Strategy |\n| :--- | :--- | :--- |\n| **Primary Negative Symptoms (The Deficit Syndrome)** | Intrinsic to the core neurobiological disease pathophysiology (mesocortical dopamine deficiency, prefrontal gray matter loss) | Highly resistant to current medications; requires cognitive remediation and psychosocial support |\n| **Secondary Negative Symptoms** | **Iatrogenic / External Factors**: \n1. High-dose D2 antipsychotic sedation and Parkinsonian rigidity.\n2. Comorbid major depressive episode.\n3. Social withdrawal driven by paranoid delusions.\n4. Institutional under-stimulation. | **Treat the Underlying Cause**: \n1. Lower antipsychotic dose or switch to atypical agent.\n2. Add antidepressant.\n3. Target delusions with CBT for psychosis. |"
-    },
-    {
-      "id": "s_l2_6",
-      "type": "quiz",
-      "title": "Quick Check: Primary vs. Secondary Deficits 🔍",
-      "content": "",
-      "quizData": {
-        "id": "q_ch5_l2_3",
-        "type": "multiple_choice",
-        "question": "A patient with schizophrenia appears completely motionless with an expressionless face after being started on 20mg of haloperidol. Which secondary factor must the clinician immediately evaluate?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Medication-induced parkinsonism and extrapyramidal side effects mimicking primary blunted affect",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A sudden genetic deletion occurring after medication ingestion",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Late-onset Tay-Sachs disease",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Total cure of all psychotic pathology",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "First-generation antipsychotics like haloperidol can produce severe extrapyramidal motor rigidity and blunted facial expression that masquerade as primary negative symptoms.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_7",
+      "id": "s6",
       "type": "warning",
-      "title": "Clinical Warning: The Treatment Gap in Negative Symptoms ⚠️",
-      "content": "## The Unsolved Challenge of Modern Psychiatry\n\n* While first- and second-generation antipsychotic medications effectively suppress positive hallucinations and delusions in up to 70% of patients, **they have virtually zero therapeutic efficacy for primary negative symptoms**.\n* Developing novel pharmacological agents that enhance prefrontal NMDA, nicotinic, and dopaminergic signaling to alleviate negative deficits remains psychiatry's holy grail."
+      "title": "Always Screen Substance-Induced Psychosis",
+      "content": "High-dose methamphetamine, cocaine, hallucinogens, or heavy high-potency cannabis can trigger acute psychosis that looks identical to schizophrenia initially."
     }
   ]
 }

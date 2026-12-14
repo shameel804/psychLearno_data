@@ -1,99 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_3",
-  "title": "Memory Architecture: What Declines and What Endures",
-  "description": "Differentiate vulnerable episodic memory from resilient semantic and procedural systems, and dissect time-based vs. event-based prospective memory.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Memory Systems",
+  "title": "Memory Systems Across the Lifespan",
+  "description": "Contrast episodic recall, recognition, semantic knowledge, procedural skills, and prospective memory.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Memory Profiles",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Memory Taxonomy: Vulnerable vs. Resilient 🧩",
-      "content": "# Memory Is Not a Monolith\n\nWhen older adults worry, 'My memory is fading', they are usually experiencing changes in one specific memory system while other memory stores remain completely intact. Neuropsychologists divide long-term memory into distinct functional subsystems:\n\n### 1. Episodic Memory (Vulnerable)\n* **Nature**: Memory for personally experienced events situated in a specific time and place (e.g., 'What did you eat for breakfast yesterday?' or 'Where did you park the car this morning?').\n* **Characteristics**: Requires **autonoetic (self-knowing) consciousness** and robust hippocampal-prefrontal binding.\n* **Aging Profile**: Exhibits the most pronounced, earliest normative decline across adulthood.\n\n### 2. Semantic Memory (Resilient / Spared)\n* **Nature**: Decontextualized conceptual knowledge, vocabulary, historical facts, and rules of grammar (e.g., 'Paris is the capital of France' or 'What is the function of a carburetor?').\n* **Aging Profile**: Highly preserved and often superior in older adults compared to younger cohorts!\n* **Common Glitch**: The **Tip-of-the-Tongue (TOT) phenomenon**—a retrieval access block for proper names where the semantic concept is known, but the phonological word-form cannot be retrieved.\n\n### 3. Procedural & Implicit Memory (Fully Spared)\n* **Nature**: Motor skills, learned physical habits, and non-conscious perceptual priming (e.g., riding a bicycle, swimming, playing a musical instrument, typing).\n* **Substrate**: Dependent on basal ganglia and cerebellum, which are exceptionally resilient to normal aging."
+      "title": "Memory Is Not One Single System",
+      "content": "Ask an older adult 'How is your memory?' and they may say it's slipping—yet memory is actually multiple systems with very different aging curves:\n- Episodic memory (personally experienced events, 'what, where, when'): shows the clearest normative decline, especially on unassisted free recall.\n- Semantic memory (facts, word meanings, world knowledge): remains remarkably intact.\n- Procedural memory (motor habits like swimming, knitting, typing): remains highly preserved.\n- Implicit memory (priming): shows little to no age decline."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Episodic vs. Semantic Memory 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "An older adult remembers the detailed historical causes of the 1929 stock market crash, but struggles to recall what room she stayed in during a hotel trip last weekend. What memory pattern does this reflect?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Preserved semantic memory paired with normative age-related decline in context-rich episodic memory",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Complete retrograde amnesia with preserved working memory",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Destruction of all procedural memory circuits",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Normal episodic memory paired with impaired semantic storage",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Semantic memory (factual knowledge) remains robust into late life, whereas episodic memory (recalling specific personal events and contexts) shows normal age-related vulnerability.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Prospective Memory: Remembering to Do 📅",
-      "content": "## Remembering the Future\n\nWhile retrospective memory involves recalling past information, **prospective memory** is the ability to remember to execute an intended action at some point in the future (e.g., 'Remember to take your cardiac medication' or 'Remember to turn off the stove').\n\nGerontologists differentiate two types of prospective memory:\n\n### 1. Time-Based Prospective Memory (Age-Vulnerable)\n* **Trigger**: Performing an action at a specific time or after an elapsed interval (e.g., 'Take medication at exactly 2:00 PM' or 'Call the doctor in 45 minutes').\n* **Cognitive Demand**: Demands heavy **self-initiated monitoring** and frontal executive time-tracking. Older adults show substantial deficits because there are no external environmental cues.\n\n### 2. Event-Based Prospective Memory (Spared / Resilient)\n* **Trigger**: Performing an action when an external environmental cue appears (e.g., 'Take pills when the breakfast alarm chimes' or 'Give Sarah the letter when she walks through the door').\n* **Cognitive Demand**: The external cue automatically triggers retrieval with minimal self-initiated cognitive burden. Age differences are minimal or non-existent!\n\n| Prospective Type | Trigger Mechanism | Cognitive Load | Age Difference |\n| :--- | :--- | :--- | :--- |\n| **Time-Based** | Clock time / Elapsed duration | High self-initiated tracking | Substantial age-related decline |\n| **Event-Based** | Environmental perceptual cue | Low (automatic retrieval pop) | Spared / minimal age difference |"
+      "title": "Why Episodic Memory Slips: The Associative Deficit",
+      "content": "Moshe Naveh-Benjamin's Associative Deficit Hypothesis explains why older adults often recognize a person's face ('I know you!') yet forget their name or where they met them. Aging selectively impairs binding separate elements together (face + name, fact + source context)—leading to source-memory errors ('Did I read that in the paper or hear it from a neighbor?')."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Prospective Memory Triggers 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "Why do older adults perform significantly better on event-based prospective memory tasks than on time-based prospective memory tasks?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Event-based tasks provide external perceptual cues that trigger automatic retrieval, bypassing the need for demanding self-initiated mental monitoring",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Older adults have lost the concept of time due to brain atrophy",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Time-based tasks only utilize procedural motor reflexes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Event-based tasks are only tested in children",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Event-based triggers rely on external environmental reminders that alleviate frontal working memory strain, whereas time-based triggers require continuous internal clock checking.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Geropsychology Scaffolding Tip: Cognitive Prosthetics 🛠️",
-      "content": "## Turning Time-Based Tasks into Event-Based Routines\n\nGeropsychologists train older adults to implement **cognitive prosthetics**—external environmental scaffolds that transform vulnerable time-based intentions into robust event-based cues:\n\n* Never rely on: 'I will remember to take my blood pressure pill at 8:00 PM.'\n* Instead: Place the pillbox directly adjacent to the evening toothbrush. The physical act of picking up the toothbrush becomes the salient environmental cue that automatically triggers medication intake!"
+      "title": "Tip-of-the-Tongue & Prospective Memory",
+      "content": "Two everyday complaints deserve special attention:\n1. Tip-of-the-tongue (TOT) states increase with age due to Deborah Burke's Transmission Deficit Hypothesis: semantic links stay intact, but weakened connections to phonological word forms temporarily stall name retrieval.\n2. Prospective memory (remembering to do something in the future) declines on self-initiated time-based tasks ('call at 3 PM') yet performs much better on event-based tasks ('give Sam the keys when you see him')."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Associative Deficit",
+      "content": "Explain why source memory and name-face binding are vulnerable.",
+      "quizData": {
+        "id": "q_ap_ch3_l3_1",
+        "type": "multiple_choice",
+        "question": "An older adult remembers seeing a neighbor's face and remembers hearing a funny joke yesterday, but cannot recall which neighbor told the joke. Which hypothesis best explains this?",
+        "options": [
+          { "id": "a", "text": "Naveh-Benjamin's Associative Deficit Hypothesis (difficulty binding items to their source context)", "isCorrect": true },
+          { "id": "b", "text": "Total loss of procedural memory", "isCorrect": false },
+          { "id": "c", "text": "Complete erasure of semantic vocabulary", "isCorrect": false },
+          { "id": "d", "text": "Loss of implicit perceptual priming", "isCorrect": false }
+        ],
+        "explanation": "Item memory often remains stronger than associative binding between an item and its source, name, or spatial context.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Autobiographical Memory & the Reminiscence Bump",
+      "content": "When adults over 60 recall memories from across their entire lives, they recall disproportionally many vivid events from ages 15 to 30—the reminiscence bump—when identity formation, first jobs, and major life transitions created deeply encoded, frequently rehearsed stories."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Normal TOT vs. Pathological Anomia",
+      "content": "Temporarily blanking on an acquaintance's name and remembering it 20 minutes later (or recognizing it immediately when cued) is normal phonological retrieval lag—not dementia."
     }
   ]
 }

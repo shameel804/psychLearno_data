@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_1",
   "chapterId": "ch_1",
-  "title": "Chapter 1 Mastery Quiz: Group Dynamics & Social Facilitation",
-  "description": "Test your mastery of group entitativity, the evolutionary need to belong, Triplett's experiments, Zajonc's drive theory, and internal group architecture.",
+  "title": "Chapter 1 Mastery Quiz",
+  "description": "Test your understanding of group structure, Tuckman's stages, social norms, conformity, and minority influence.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch1_q1",
+      "id": "q_gb_ch1_1",
       "type": "multiple_choice",
-      "question": "How did Marvin Shaw (1981) define a psychological group in contrast to a casual collection of individuals?",
+      "question": "What transforms a random collection of strangers into a psychological group?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Two or more people who interact and exert mutual influence upon one another",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Any gathering of more than twenty people in a shared public space",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A demographic category that shares identical legal citizenship",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A collective where all members share identical personality traits",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Mutual interdependence, interaction, shared goals, and perceived entitativity", "isCorrect": true },
+        { "id": "b", "text": "Standing within 10 feet of each other silently at a crosswalk", "isCorrect": false },
+        { "id": "c", "text": "Wearing the same color jacket by pure coincidence", "isCorrect": false },
+        { "id": "d", "text": "Having identical birth months", "isCorrect": false }
       ],
-      "explanation": "Shaw emphasized mutual interaction and reciprocal influence as the fundamental criteria separating a psychological group from a social aggregate.",
+      "explanation": "True groups involve interdependence and shared social structure rather than mere physical proximity.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q2",
+      "id": "q_gb_ch1_2",
       "type": "multiple_choice",
-      "question": "Which term was introduced by Donald T. Campbell in 1958 to describe the extent to which an aggregate is perceived as having the nature of an entity or real group?",
+      "question": "In Bruce Tuckman's five-stage model, what happens during the 'Norming' stage?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Entitativity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Individualism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Catharsis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sociometry",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Group cohesion strengthens, roles stabilize, and shared expectations replace earlier storming conflicts", "isCorrect": true },
+        { "id": "b", "text": "Members meet for the very first time awkwardly", "isCorrect": false },
+        { "id": "c", "text": "The group disbands after finishing its project", "isCorrect": false },
+        { "id": "d", "text": "Members argue bitterly over leadership", "isCorrect": false }
       ],
-      "explanation": "Entitativity refers to the perceived realness, unity, and coherence of a social group as judged by observers.",
+      "explanation": "Norming consolidates trust and shared rules after Storming, paving the way for Performing.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q3",
+      "id": "q_gb_ch1_3",
       "type": "multiple_choice",
-      "question": "Which of Campbell's entitativity cues occurs when group members move together, succeed or fail collectively, and share correlated outcomes?",
+      "question": "What did Connie Gersick's 'punctuated equilibrium' model reveal about deadlined project teams?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Common Fate",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Diffuse Proximity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Selective Inattention",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Evaluation Apprehension",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Teams often maintain early habits until hitting a sharp midpoint reorganization halfway to their deadline", "isCorrect": true },
+        { "id": "b", "text": "Teams never change strategies once formed", "isCorrect": false },
+        { "id": "c", "text": "Teams finish 90% of work in the first 2 days", "isCorrect": false },
+        { "id": "d", "text": "Deadlines eliminate all group conflict", "isCorrect": false }
       ],
-      "explanation": "Common Fate is established when individuals experience linked outcomes and collective trajectories.",
+      "explanation": "At roughly the halfway mark, teams experience urgency that triggers rapid structural re-alignment.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch1_4",
+      "type": "true_false",
+      "question": "High interpersonal cohesion always guarantees high team productivity.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False. Cohesion amplifies whichever productivity norm the group holds—if norms favor slacking or uncritical agreement, output suffers.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q4",
+      "id": "q_gb_ch1_5",
       "type": "multiple_choice",
-      "question": "According to Roy Baumeister and Mark Leary's (1995) Need to Belong hypothesis, why do humans possess an innate drive to form lasting social attachments?",
+      "question": "Why did Muzafir Sherif use the autokinetic illusion (a stationary pinpoint of light in total darkness) to study norm formation?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Evolutionary adaptations where group inclusion was vital for ancestral survival, defense, and resource sharing",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A modern cultural invention brought about by industrial urbanization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A learned neurosis resulting from authoritarian parenting practices",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Solely an economic transaction to maximize financial wealth",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Because the stimulus is genuinely ambiguous, allowing researchers to watch how groups invent and internalize shared standards", "isCorrect": true },
+        { "id": "b", "text": "Because bright sunlight made participants conform", "isCorrect": false },
+        { "id": "c", "text": "To test visual acuity in older adults", "isCorrect": false },
+        { "id": "d", "text": "To measure social loafing in rope pulling", "isCorrect": false }
       ],
-      "explanation": "Baumeister and Leary demonstrated that belongingness is an evolved, fundamental human motivation essential for survival and reproductive success.",
+      "explanation": "Under ambiguity, group estimates converge and persist even when members are later tested alone.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q5",
+      "id": "q_gb_ch1_6",
       "type": "multiple_choice",
-      "question": "In Cyberball neuroimaging studies conducted by Naomi Eisenberger and colleagues (2003), which brain region showed heightened activation during social exclusion?",
+      "question": "What did Jacobs and Campbell's multi-generational follow-up to Sherif's autokinetic study show?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Dorsal anterior cingulate cortex (dACC)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Occipital primary visual cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cerebellar vermis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pons",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "An arbitrary group norm persisted across several waves of complete member turnover before gradually fading", "isCorrect": true },
+        { "id": "b", "text": "Newcomers immediately rejected the group norm on every trial", "isCorrect": false },
+        { "id": "c", "text": "Norms vanished the moment one person left", "isCorrect": false },
+        { "id": "d", "text": "Lights stopped appearing to move in round 2", "isCorrect": false }
       ],
-      "explanation": "The dorsal anterior cingulate cortex (dACC), central to physical pain processing, is activated when experiencing social ostracism.",
+      "explanation": "Cultural norms can outlive the original founders through social transmission to newcomers.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q6",
+      "id": "q_gb_ch1_7",
       "type": "multiple_choice",
-      "question": "What is the core premise of Mark Leary's Sociometer Theory regarding human self-esteem?",
+      "question": "According to Robert Cialdini, what is the difference between a descriptive norm and an injunctive norm?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Self-esteem acts as an internal gauge monitoring the degree to which an individual is socially accepted vs. rejected by others",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Self-esteem is an objective measure of genetic intelligence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Self-esteem is completely invariant across different social settings",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Self-esteem is determined exclusively by financial net worth",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Descriptive norms reflect what people commonly do; injunctive norms reflect what people approve or disapprove of", "isCorrect": true },
+        { "id": "b", "text": "Descriptive norms are written laws; injunctive norms are illegal habits", "isCorrect": false },
+        { "id": "c", "text": "Descriptive norms apply only to strangers; injunctive norms apply only to twins", "isCorrect": false },
+        { "id": "d", "text": "They mean the exact same thing", "isCorrect": false }
       ],
-      "explanation": "Sociometer Theory posits that self-esteem is an internal monitor alerting individuals to shifts in their relational value and acceptance within their social group.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q7",
-      "type": "multiple_choice",
-      "question": "Norman Triplett's 1898 laboratory experiment with 40 children utilized which physical apparatus?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Fishing reels winding silk line across a miniature track",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Electric shock generators with voltage dials",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Prism goggles distorting optical angles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Card-sorting decks with tachistoscopic timers",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Triplett constructed competition fishing reels to measure how rapidly children wound line when working alone vs. in co-action pairs.",
+      "explanation": "Distinguishing 'what is done' from 'what ought to be done' prevents norm-boomerang campaigns.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q8",
+      "id": "q_gb_ch1_8",
       "type": "multiple_choice",
-      "question": "What did Norman Triplett term the nervous energy stimulated by the presence of a co-acting rival?",
+      "question": "In Schultz and Cialdini's home-energy study, how was the 'boomerang effect' (low-energy users increasing usage after seeing the neighborhood average) prevented?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The dynamogenic factor",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The cathartic discharge",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The cybernetic loop",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The deindividuation threshold",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "By adding an injunctive approval cue (a smiley face) for conserving energy", "isCorrect": true },
+        { "id": "b", "text": "By doubling electricity prices overnight", "isCorrect": false },
+        { "id": "c", "text": "By hiding all usage feedback", "isCorrect": false },
+        { "id": "d", "text": "By telling households everyone wastes power", "isCorrect": false }
       ],
-      "explanation": "Triplett coined 'dynamogenic factors' to describe how competitive co-action arouses latent physical energy.",
+      "explanation": "Aligning injunctive approval with descriptive feedback kept efficient households from drifting upward toward the mean.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q9",
+      "id": "q_gb_ch1_9",
       "type": "multiple_choice",
-      "question": "Who coined the formal psychological term 'Social Facilitation' in 1920?",
+      "question": "In Solomon Asch's line-judgment studies, roughly what percentage of critical trials produced conformity to the clearly wrong majority?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Floyd Allport",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sigmund Freud",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "B.F. Skinner",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Edward Titchener",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "About 37% overall (with ~75% of participants conforming at least once)", "isCorrect": true },
+        { "id": "b", "text": "0%—nobody ever conformed to a wrong line", "isCorrect": false },
+        { "id": "c", "text": "100% on every single trial", "isCorrect": false },
+        { "id": "d", "text": "Only 1% of participants ever conformed", "isCorrect": false }
       ],
-      "explanation": "Floyd Allport coined 'social facilitation' to refer to an increase in response frequency or intensity resulting from the sight or sound of others performing the same movement.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q10",
-      "type": "multiple_choice",
-      "question": "In early 20th-century studies (e.g., Pessin, 1933), what happened when participants attempted to memorize complex nonsense syllables in the presence of an audience?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They took significantly more trials and committed far more errors than when learning alone (Social Inhibition)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They demonstrated photographic recall and mastered the list instantaneously",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Their performance was completely indistinguishable from the solo condition",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Their physiological heart rate dropped to sleeping levels",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Pessin and other early researchers found that complex learning was impaired by the presence of others, exposing the facilitation paradox.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q11",
-      "type": "multiple_choice",
-      "question": "What core mechanism did Robert Zajonc (1965) identify as the mediating link between social presence and behavioral performance?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Physiological arousal strengthening the organism's dominant response",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cognitive dissonance reduction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Repression of unconscious trauma",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Selective sensory adaptation of the auditory nerve",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Zajonc showed that social presence raises drive/arousal, which automatically enhances the dominant response tendency.",
+      "explanation": "Even when the physical answer was obvious, unanimous social pressure produced striking public conformity.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q12",
+      "id": "q_gb_ch1_10",
       "type": "multiple_choice",
-      "question": "Under Zajonc's Drive Theory, why does the presence of an audience impair performance on a novel or intellectually complex task?",
+      "question": "In Asch's paradigm, what happened when participants wrote their answers privately rather than speaking aloud in front of the group?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Because on complex tasks, the dominant response is usually incorrect or unmastered, and arousal amplifies errors",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Because audiences cause physical exhaustion in the participant's muscles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Because arousal eliminates all neural activity in the motor cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because the audience provides contradictory verbal advice",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Conformity dropped sharply (by roughly two-thirds), showing much of it was normative pressure", "isCorrect": true },
+        { "id": "b", "text": "Conformity rose to 95%", "isCorrect": false },
+        { "id": "c", "text": "Participants forgot which line was longer", "isCorrect": false },
+        { "id": "d", "text": "Privacy had zero effect", "isCorrect": false }
       ],
-      "explanation": "On novel or difficult tasks, incorrect responses are dominant; heightened arousal increases the likelihood of emitting these incorrect responses.",
+      "explanation": "Removing public surveillance eliminated fear of rejection, leaving participants free to report what they actually saw.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q13",
+      "id": "q_gb_ch1_11",
       "type": "multiple_choice",
-      "question": "In Zajonc, Heingartner, and Herman's (1969) study with cockroaches, what happened when roaches ran through the complex maze with a cockroach audience?",
+      "question": "Which motive drives 'normative social influence'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They took significantly longer to locate the dark goal box compared to running alone",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They set record escape times and outperformed solo roaches",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They attacked the spectator boxes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They showed no sensitivity to the spectator boxes whatsoever",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Desire to be accepted, liked, and avoid social rejection", "isCorrect": true },
+        { "id": "b", "text": "Desire to obtain accurate factual information in an emergency", "isCorrect": false },
+        { "id": "c", "text": "Desire to reduce physical muscle fatigue", "isCorrect": false },
+        { "id": "d", "text": "Desire to maximize individual anonymity", "isCorrect": false }
       ],
-      "explanation": "On the complex maze where turning a corner was non-dominant, roaches with an audience showed social inhibition, taking longer to escape.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q14",
-      "type": "multiple_choice",
-      "question": "How did Nickolas Cottrell's (1968) Evaluation Apprehension Theory modify Zajonc's 'Mere Presence' assumption?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Cottrell argued that arousal is produced by the learned expectation of positive or negative social evaluation, not mere physical presence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cottrell claimed that social facilitation only occurs in domesticated mammals",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cottrell denied that physiological arousal plays any role in human behavior",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cottrell proved that blindfolded observers create higher arousal than attentive observers",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Cottrell demonstrated that when an audience is blindfolded and incapable of evaluating the participant, facilitation disappears, supporting evaluation apprehension.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q15",
-      "type": "multiple_choice",
-      "question": "What is the central claim of Robert Baron's (1986) Distraction-Conflict Theory?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The presence of others creates an attentional conflict between attending to the task vs. attending to social stimuli, overloading working memory and increasing arousal",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "People are completely unable to multitask under any circumstance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Distraction always causes immediate narcolepsy in laboratory subjects",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Social presence reduces physical heart rate through sensory habituation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Distraction-Conflict Theory attributes social arousal to the cognitive conflict of dividing attentional resources between the task and human observers.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q16",
-      "type": "multiple_choice",
-      "question": "What distinguishes prescriptive norms from proscriptive norms in group dynamics?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Prescriptive norms dictate expected behaviors (what to do); proscriptive norms dictate forbidden behaviors (what not to do)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Prescriptive norms apply only to leaders; proscriptive norms apply only to newcomers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Prescriptive norms are illegal; proscriptive norms are universally celebrated",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no difference between them",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Prescriptive norms encourage positive enactments, whereas proscriptive norms explicitly prohibit unacceptable actions.",
+      "explanation": "Normative influence stems from belonging and social approval; informational influence stems from accuracy.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q17",
-      "type": "multiple_choice",
-      "question": "According to Robert Bales' Interaction Process Analysis (IPA), what are the two core functional roles that emerge in task groups?",
+      "id": "q_gb_ch1_12",
+      "type": "true_false",
+      "question": "In Asch's line experiments, adding a second dissenter who gave a DIFFERENT wrong answer still dramatically reduced the participant's conformity to the majority.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Task Specialist and Socio-Emotional Specialist",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Authoritarian Tyrant and Submissive Follower",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Extroverted Speaker and Silent Introvert",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Financial Controller and Administrative Clerk",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Bales identified that groups require both task specialists (driving instrumental progress) and socio-emotional specialists (maintaining interpersonal harmony).",
+      "explanation": "True. Breaking majority unanimity—even with a non-matching wrong answer—empowers independent judgment.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch1_13",
+      "type": "multiple_choice",
+      "question": "How does conformity change as the size of a unanimous Asch majority grows from 1 to 3 to 15 confederates?",
+      "options": [
+        { "id": "a", "text": "Conformity rises sharply up to 3–4 confederates and then levels off", "isCorrect": true },
+        { "id": "b", "text": "Conformity is 0% until 12 confederates are present", "isCorrect": false },
+        { "id": "c", "text": "Conformity drops to zero at 4 confederates", "isCorrect": false },
+        { "id": "d", "text": "Conformity increases linearly to 100% at 15", "isCorrect": false }
+      ],
+      "explanation": "Social impact shows diminishing marginal returns beyond 3–4 independent sources.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch1_14",
+      "type": "multiple_choice",
+      "question": "According to Serge Moscovici, how does minority influence typically differ from majority influence?",
+      "options": [
+        { "id": "a", "text": "Minorities spark deeper cognitive conflict and private conversion, whereas majorities often produce quick public compliance", "isCorrect": true },
+        { "id": "b", "text": "Minorities rely on brute numerical force to demand public obedience", "isCorrect": false },
+        { "id": "c", "text": "Minorities never influence private attitudes", "isCorrect": false },
+        { "id": "d", "text": "Majorities always produce deeper divergent creativity", "isCorrect": false }
+      ],
+      "explanation": "Lacking normative power, consistent minorities provoke thoughtful re-evaluation.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch1_15",
+      "type": "multiple_choice",
+      "question": "In Charlan Nemeth's problem-solving experiments, what cognitive benefit occurs when a group includes a consistent minority dissenter?",
+      "options": [
+        { "id": "a", "text": "Divergent thinking—majority members explore more perspectives and find more creative solutions", "isCorrect": true },
+        { "id": "b", "text": "Convergent conformity—members stop thinking altogether", "isCorrect": false },
+        { "id": "c", "text": "Social loafing doubles immediately", "isCorrect": false },
+        { "id": "d", "text": "Groupthink becomes guaranteed", "isCorrect": false }
+      ],
+      "explanation": "Even when outvoted, minority dissent widens attentional search and improves decision quality.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch1_16",
+      "type": "multiple_choice",
+      "question": "What are Edwin Hollander's 'idiosyncrasy credits'?",
+      "options": [
+        { "id": "a", "text": "Trust and goodwill earned by initially conforming and contributing competently, which later allow a member to challenge group norms safely", "isCorrect": true },
+        { "id": "b", "text": "Financial bonuses paid for breaking company rules on day one", "isCorrect": false },
+        { "id": "c", "text": "Demerits given to silent group members", "isCorrect": false },
+        { "id": "d", "text": "Points deducted during social loafing", "isCorrect": false }
+      ],
+      "explanation": "Building credibility first makes subsequent principled dissent far more persuasive.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch1_17",
+      "type": "true_false",
+      "question": "In Michele Gelfand's cross-cultural framework, 'tight' cultures enforce social norms strictly with low tolerance for deviance, whereas 'loose' cultures allow wider behavioral latitude.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Ecological and historical threats often shape whether societies lean tighter or looser.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q18",
+      "id": "q_gb_ch1_18",
       "type": "multiple_choice",
-      "question": "In Status Characteristics Theory (Berger et al., 1977), what is the difference between specific and diffuse status characteristics?",
+      "question": "What did Gregory Berns's fMRI version of Asch's task suggest happens in the brain when people conform to peers' perceptual judgments?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Specific status characteristics relate directly to task competence; diffuse status characteristics are broad societal attributes (e.g., age, gender, prestige) that carry general expectations of competence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Specific status is assigned by lottery; diffuse status is earned through exams",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Specific status is permanent; diffuse status expires after 24 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Specific status only applies to children",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Peer consensus altered activation in posterior visual-spatial networks, not just emotional conflict regions", "isCorrect": true },
+        { "id": "b", "text": "Only motor finger muscles activated", "isCorrect": false },
+        { "id": "c", "text": "The brain showed zero difference between independent and conformed trials", "isCorrect": false },
+        { "id": "d", "text": "Visual cortex shut down completely", "isCorrect": false }
       ],
-      "explanation": "Specific characteristics are task-relevant skills, whereas diffuse characteristics are cultural social categories that unreflectively shape competence expectations.",
+      "explanation": "Social consensus can shape early perceptual interpretation as well as social-decision circuits.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
-      "id": "ch1_q19",
+      "id": "q_gb_ch1_19",
       "type": "multiple_choice",
-      "question": "What did Mullen and Copper's (1994) meta-analysis conclude about the relationship between group cohesion and group performance?",
+      "question": "Which group feature refers to the degree to which members and observers perceive a collection of people as a single, real, cohesive unit?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Task cohesion is a far stronger and more reliable predictor of high team performance than interpersonal social cohesion",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Social cohesion guarantees high performance regardless of task focus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cohesion has a zero correlation with performance outcomes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "High cohesion always causes an immediate collapse in performance",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Entitativity", "isCorrect": true },
+        { "id": "b", "text": "Autokinesis", "isCorrect": false },
+        { "id": "c", "text": "Social loafing", "isCorrect": false },
+        { "id": "d", "text": "Adjourning", "isCorrect": false }
       ],
-      "explanation": "Mullen & Copper found that task cohesion (commitment to shared goals) strongly enhances performance, while social cohesion alone does not guarantee productivity.",
+      "explanation": "High entitativity groups (sports teams, families) are seen as unified and intentional compared with bus-stop crowds.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
-      "id": "ch1_q20",
+      "id": "q_gb_ch1_20",
       "type": "multiple_choice",
-      "question": "What is the psychological term for the tension an individual experiences when occupying two incompatible roles simultaneously (e.g., a manager conducting a performance review of their best friend)?",
+      "question": "Why does an inconsistent minority (changing its position randomly) fail to persuade the majority?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Inter-role conflict",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Diffusion of responsibility",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Social compensation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pluralistic ignorance",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The majority attributes inconsistency to confusion or error rather than principled conviction", "isCorrect": true },
+        { "id": "b", "text": "Consistency is forbidden by Tuckman's stages", "isCorrect": false },
+        { "id": "c", "text": "Majorities only listen to random guesses", "isCorrect": false },
+        { "id": "d", "text": "Inconsistent minorities earn too many idiosyncrasy credits", "isCorrect": false }
       ],
-      "explanation": "Inter-role conflict occurs when the demands of two distinct roles occupied by the same person clash directly.",
+      "explanation": "Behavioral consistency signals certainty and forces the majority to take the alternative viewpoint seriously.",
       "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q21",
-      "type": "multiple_choice",
-      "question": "In Hazel Markus's (1978) social facilitation study, participants took longer to dress and undress in which condition when an audience was present?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "When putting on unfamiliar laboratory clothing (oversized socks and lab coats tied in back)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "When putting on their own familiar street clothes and tying their own shoelaces",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They performed identically on both clothing types",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "When dressing in total darkness alone",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Markus found that the presence of an observer accelerated dressing in familiar personal clothes (facilitation) but delayed dressing in unfamiliar laboratory garments (inhibition).",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q22",
-      "type": "multiple_choice",
-      "question": "Which of the following describes the first stage in Moreland and Levine's (1982) Model of Group Socialization?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Investigation (prospective member explores the group while the group scouts prospective members)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Remembrance and post-departure reflection",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Resocialization after marginalization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Maintenance and role negotiation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "In Moreland and Levine's model, the entry phase is Investigation, where both party and group assess fit before commitment.",
-      "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

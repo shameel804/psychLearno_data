@@ -1,91 +1,46 @@
 {
   "id": "l1",
   "chapterId": "ch_2",
-  "title": "Generalized Anxiety Disorder: The Cycle of Chronic Worry",
-  "description": "Examine DSM-5-TR diagnostic criteria for GAD, Borkovec's cognitive avoidance theory of worry, and intolerance of uncertainty.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
+  "title": "Generalized Anxiety Disorder (GAD): Chronic Worry",
+  "description": "Analyze DSM-5 criteria for GAD, somatic symptoms, and Borkovec's cognitive avoidance model of worry.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
   "section": "Generalized Anxiety",
   "slides": [
     {
-      "id": "s_ch2_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Deconstructing GAD: DSM-5-TR Diagnostic Criteria 🌀",
-      "content": "# Generalized Anxiety Disorder (GAD)\n\nIndividuals with **Generalized Anxiety Disorder** experience persistent, diffuse, and uncontrollable worry across multiple domains of daily life (e.g., finances, family health, minor schedule delays, work performance).\n\n### Core DSM-5-TR Diagnostic Criteria:\n* **A. Excessive Anxiety & Worry**: Occurring more days than not for **at least 6 months**, about a number of events or activities.\n* **B. Difficulty Controlling Worry**: The individual finds it difficult to dismiss or control the worry chain.\n* **C. Associated Somatic Symptoms**: Accompanied by **at least 3 of the following 6 symptoms** (only 1 required in children):\n  1. Restlessness or feeling keyed up / on edge\n  2. Being easily fatigued\n  3. Difficulty concentrating or mind going blank\n  4. Irritability\n  5. Muscle tension (the hallmark somatic feature)\n  6. Sleep disturbance (difficulty falling or staying asleep, restless sleep)\n* **D. Clinically Significant Distress/Impairment**: Causes measurable impairment in occupational, social, or academic domains."
+      "title": "DSM-5 Criteria for Generalized Anxiety Disorder",
+      "content": "Generalized Anxiety Disorder (GAD) is characterized by excessive, difficult-to-control anxiety and worry about multiple everyday domains (work, health, finances, family, minor matters) occurring more days than not for at least 6 months.\n\nIn adults, the worry must be accompanied by at least 3 of 6 somatic/cognitive symptoms (only 1 required in children):\n1. Restlessness or feeling keyed up / on edge\n2. Being easily fatigued\n3. Difficulty concentrating or mind going blank\n4. Irritability\n5. Muscle tension\n6. Sleep disturbance (difficulty falling/staying asleep, or restless unsatisfying sleep)"
     },
     {
-      "id": "s_ch2_l1_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Borkovec's Cognitive Avoidance Theory of Worry",
+      "content": "Why do people with GAD keep worrying even though worry feels exhausting? Thomas Borkovec discovered that worry is primarily verbal-linguistic ('What if X happens? Then Y...') rather than vivid visual imagery.\n\nBecause verbal thoughts evoke weaker cardiovascular and emotional arousal than vivid threat imagery, worrying temporarily suppresses painful emotional imagery and acute autonomic spikes. Thus, worry is negatively reinforced as a cognitive avoidance strategy — preventing full emotional processing of underlying fears."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Wells's Metacognitive Model (Type 1 vs. Type 2 Worry)",
+      "content": "Adrian Wells distinguishes two levels of worry in GAD:\n• Type 1 Worry: Worry about external events ('What if I lose my job?'), often fueled by positive metacognitive beliefs ('Worrying keeps me prepared and prevents bad outcomes').\n• Type 2 Worry (Meta-Worry): Worry about worrying itself ('My worry is uncontrollable and will make me go crazy or have a breakdown'), fueled by negative metacognitive beliefs. Type 2 worry transforms everyday stress into chronic GAD."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: GAD Diagnostic Thresholds 🎯",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your grasp of GAD criteria and worry models.",
       "quizData": {
         "id": "q_ch2_l1_1",
         "type": "multiple_choice",
-        "question": "What is the minimum symptom duration required under DSM-5-TR guidelines to establish a diagnosis of Generalized Anxiety Disorder?",
+        "question": "How many of the six associated symptoms (restlessness, fatigue, concentration trouble, irritability, muscle tension, sleep disturbance) are required for an adult DSM-5 GAD diagnosis?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "At least 6 months of excessive anxiety occurring more days than not",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "At least 2 weeks of continuous panic attacks",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "At least 1 month following an identifiable psychosocial stressor",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "At least 12 months with documented autonomic fainting",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "At least 3 symptoms for ≥ 6 months", "isCorrect": true },
+          { "id": "b", "text": "At least 1 symptom for ≥ 2 weeks", "isCorrect": false },
+          { "id": "c", "text": "All 6 symptoms for ≥ 1 year", "isCorrect": false },
+          { "id": "d", "text": "At least 5 symptoms for ≥ 1 month", "isCorrect": false }
         ],
-        "explanation": "Criterion A specifies that excessive anxiety and worry must occur more days than not for at least 6 months regarding a variety of events or activities.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch2_l1_3",
-      "type": "text",
-      "title": "Cognitive Models: Borkovec & Intolerance of Uncertainty 🔍",
-      "content": "## Why Do People Worry? Two Major Cognitive Models\n\n### 1. Borkovec's Cognitive Avoidance Theory\nPsychologist Thomas Borkovec demonstrated that worry is primarily a **verbal-linguistic cognitive process** rather than an imagery-based process.\n* Vivid mental imagery triggers intense autonomic arousal (heart racing, sweating).\n* By rapidly shifting into verbal-linguistic self-talk (*'What if X happens? Then I must do Y, but what if Z happens?'*), the worrier **dampens their physiological arousal**.\n* **The Paradoxical Trap**: Because the catastrophic event almost never happens, the brain falsely attributes the non-catastrophe to the worry (*'Because I worried, my child stayed safe'*). This provides **negative reinforcement**, cementing worry as a chronic habit.\n\n### 2. Dugas' Intolerance of Uncertainty (IU) Model\n* Individuals with GAD view ambiguous situations as inherently threatening and unacceptable.\n* They treat 99% certainty as equivalent to 100% danger, engaging in endless checking, reassurance-seeking, or paralyzing procrastination in a futile effort to achieve absolute certainty."
-    },
-    {
-      "id": "s_ch2_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Cognitive Avoidance Theory 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_ch2_l1_2",
-        "type": "multiple_choice",
-        "question": "According to Thomas Borkovec's Cognitive Avoidance Theory, what is the primary functional payoff that reinforces chronic worry?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Verbal-linguistic worry suppresses vivid threatening imagery and temporarily blunts intense autonomic arousal",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Worry permanently reorganizes the brain's hippocampus to prevent future memory recall",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Worry triggers massive dopamine surges identical to chemical addiction pathways",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Worry directly eliminates all statistical risk of real-world negative events",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Borkovec showed that verbal 'what-if' rumination acts as a cognitive shield that dampens visceral somatic arousal and distressing mental images, negatively reinforcing the worry loop.",
+        "explanation": "Adults require ≥ 3 of the 6 symptoms (whereas children require only 1) alongside excessive uncontrollable worry for ≥ 6 months.",
         "xpReward": 10
       }
     }

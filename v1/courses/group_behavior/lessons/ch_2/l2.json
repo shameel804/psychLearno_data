@@ -1,105 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_2",
-  "title": "Causes, Countermeasures & The Sucker Effect",
-  "description": "Deconstruct identifiability, Norbert Kerr's free-rider and sucker effects, social compensation, and cultural variations in collective effort.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Loafing & Deindividuation",
+  "title": "Social Loafing & the Collective Effort Model",
+  "description": "Trace the Ringelmann effect, diffusion of effort, and how meaningful identifiability prevents loafing.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Group Motivation",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Why Do People Loaf? Identifiability 📉",
-      "content": "# The Root Causes of Social Loafing\n\nWhy do capable individuals slack off in teams? Social psychologist **Stephen Harkins (1987)** discovered that the linchpin of social loafing is **Identifiability**.\n\n* When an individual works alone, their performance is 100% identifiable. They feel **Evaluation Apprehension**—they know their competence is visible, so they exert effort to look competent.\n* When work is pooled into a collective score, personal accountability dissolves. Individuals feel **anonymity within the crowd**, allowing them to conserve cognitive and metabolic energy without suffering social embarrassment.\n\n### Harkins & Szymanski (1989):\nWhen experimenters told participants that their individual contributions to a collective brainstorming task could be tracked and compared against a performance standard, **social loafing vanished entirely**, even while working in large groups!"
+      "title": "The Ringelmann Effect & Social Loafing",
+      "content": "In the 1880s, French agricultural engineer Max Ringelmann asked men to pull a rope alone or in groups of 2, 3, or 8. Instead of 8 men pulling 8× as hard, total force grew far less per person! Later, Alan Ingham and Bibb Latané separated physical coordination loss from pure motivation loss: even when blindfolded participants merely THOUGHT 5 others were pulling or shouting with them, they exerted ~25–30% less effort—a phenomenon Latané named social loafing."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Why Do People Loaf in Groups?",
+      "content": "Steven Karau and Kipling Williams's Collective Effort Model explains social loafing through expectancy-value logic: people exert effort in a group only to the extent they believe their personal effort is (1) identifiable/needed for group success, and (2) linked to outcomes they personally value. When individual effort is pooled invisibly, people feel dispensable or fear being a 'sucker' while others coast."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "How to Eliminate Social Loafing",
+      "content": "Research shows social loafing shrinks or disappears when:\n- Individual contributions are identifiable and evaluated.\n- The task is meaningful, challenging, or personally valued.\n- Each member brings unique, non-redundant skills.\n- The group is cohesive and consists of friends or teammates who care about each other's outcomes."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Identifiability 🧠",
-      "content": "",
+      "title": "Quick Check: Separating Coordination vs. Loafing",
+      "content": "Understand how Latané isolated pure motivational loafing.",
       "quizData": {
-        "id": "q_l2_1",
+        "id": "q_gb_ch2_l2_1",
         "type": "multiple_choice",
-        "question": "According to Stephen Harkins, what single procedural intervention consistently eliminates social loafing in group tasks?",
+        "question": "In Latané, Williams, and Harkins's (1979) shouting/clapping experiment, how did researchers prove that lower group output was NOT just physical sound cancellation or coordination error?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Making individual contributions individually identifiable and evaluated against a benchmark",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Increasing the group size to at least 25 members",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Turning off all lighting in the meeting room",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Promising that no one will ever see the final product",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Blindfolded participants wearing headphones shouted LESS loudly even when they merely BELIEVED they were shouting in a group of 6 rather than alone", "isCorrect": true },
+          { "id": "b", "text": "They measured rope thickness only", "isCorrect": false },
+          { "id": "c", "text": "They prevented participants from hearing anything at all", "isCorrect": false },
+          { "id": "d", "text": "Groups actually shouted louder per person than individuals", "isCorrect": false }
         ],
-        "explanation": "Identifiability reintroduces personal accountability and evaluation potential, which compels individuals to exert full effort.",
+        "explanation": "Because the participant was actually shouting solo while believing others were shouting, any drop in decibels had to be pure motivational loafing.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l2_3",
+      "id": "s5",
       "type": "text",
-      "title": "The Free-Rider vs. The Sucker Effect 🃏",
-      "content": "## Norbert Kerr's Behavioral Paradigms\n\nIn 1983, social psychologist **Norbert Kerr** identified two distinct psychological dynamics that accelerate collective collapse:\n\n### 1. The Free-Rider Effect:\nWhen an individual perceives that the group will succeed without their specific input (dispensability of effort), they rationally choose to 'free-ride'—enjoying the group's collective reward without paying the personal cost of effort.\n\n### 2. The Sucker Effect:\nNow imagine you are a diligent worker on that team. You notice a teammate scrolling on social media while you do all the heavy lifting. How do you feel? You feel like a **'sucker'**!\n\n> *The Sucker Effect occurs when productive members deliberately withhold their own effort to avoid playing the role of the exploited dupe who carries lazy teammates.*\n\nThis triggers a vicious downward spiral: Member A loafs → Member B withholds effort to avoid being a sucker → Member C notices both slacking and gives up → Total collective breakdown!"
+      "title": "Social Compensation: Working Harder for Weak Teammates",
+      "content": "The opposite of loafing also occurs! When a group goal truly matters to you AND you expect a teammate to underperform, you often exert EXTRA effort—social compensation—to carry the team over the finish line."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: The Sucker Effect 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "A hardworking software engineer realizes two peers on her sprint team are barely doing any work. Rather than continuing to work overtime, she scales back her effort to a bare minimum because she refuses to be exploited. What psychological phenomenon does this demonstrate?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The Sucker Effect",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Social Facilitation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Social Compensation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Group Polarization",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The Sucker Effect happens when capable group members reduce their output specifically to prevent free-riders from exploiting their labor.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
-      "type": "text",
-      "title": "Social Compensation & Cultural Differences 🌍",
-      "content": "## When Do People Work Harder in Groups?\n\nCan working with others ever make someone work *harder* than they would alone? Yes! **Steven Karau and Kipling Williams (1993)** formulated the **Collective Effort Model (CEM)** and discovered **Social Compensation**:\n\n* **Social Compensation**: An individual exerts *greater* effort in a collective group than when alone. This happens when two conditions are met:\n  1. The task outcome is personally vital and meaningful to the individual.\n  2. The individual expects their teammates to be incompetent, unmotivated, or physically incapable of doing the work.\n\n### Cultural Differences in Social Loafing:\nIn a groundbreaking cross-cultural study, **P. Christopher Earley (1989)** compared managers from the United States (individualistic culture) and the People's Republic of China (collectivistic culture):\n* **American Managers**: Exhibited substantial social loafing when working in anonymous groups vs. working individually.\n* **Chinese Managers**: Exhibited **zero social loafing** in groups—in fact, they performed significantly *better* when working collectively for the group's honor than when working alone!"
-    },
-    {
-      "id": "s_l2_6",
-      "type": "exercise",
-      "title": "Practical Exercise: Crafting an Anti-Loafing Contract 📋",
-      "content": "## The Anti-Loafing Team Charter\n\nWhenever you launch a new group project, draft an explicit team contract containing these 4 evidence-based pillars:\n1. **Granular Work Breakdown**: Deconstruct large goals into single-owner milestones with clear deliverables.\n2. **Public Dashboard**: Track task progress on a shared board (e.g., Trello, Jira) so individual output is transparent.\n3. **Peer Evaluation Audits**: Establish midway and final peer feedback rounds that directly impact individual grades/evaluations.\n4. **Task Meaningfulness**: Ensure every member understands how their specific slice connects to the group's overarching mission."
+      "id": "s6",
+      "type": "warning",
+      "title": "Cultural & Gender Moderators",
+      "content": "Meta-analyses find social loafing occurs worldwide, though it tends to be slightly smaller in collectivist cultures and among women—especially when working in close, cohesive teams."
     }
   ]
 }

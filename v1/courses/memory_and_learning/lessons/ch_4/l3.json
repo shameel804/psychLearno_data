@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_4",
-  "title": "Baddeley's Multi-Component Working Memory Model",
-  "description": "Master the dynamic working memory engine: Central Executive, Phonological Loop, Visuospatial Sketchpad, and Episodic Buffer.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Working Memory Systems",
+  "title": "Baddeley's Multi-Component Working Memory",
+  "description": "Master the phonological loop, visuospatial sketchpad, central executive, and episodic buffer.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Working Memory",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Beyond Passive Storage: Working Memory 🛠️",
-      "content": "# The Death of Unitary STM\n\nThe Atkinson-Shiffrin model viewed STM as a single, passive storage bucket. But in daily life, humans don't just hold information; we **actively manipulate** it (calculating a tip, mentally translating a sentence, following complex driving directions).\n\nIn 1974, British psychologists **Alan Baddeley and Graham Hitch** replaced the passive short-term store with a dynamic, multi-component cognitive workbench: **Working Memory (WM)**.\n\n### The Four Core Components of Baddeley's Model:\n1. **The Central Executive**: The supervisory attentional controller (localized in the **Dorsolateral Prefrontal Cortex**). It coordinates slave systems, directs focal attention, switches tasks, and inhibits irrelevant distractions.\n2. **The Phonological Loop**: Dedicated to speech-based and acoustic information:\n   * *Phonological Store (\"Inner Ear\")*: Holds speech sounds for ~1.5-2 seconds before decay.\n   * *Articulatory Rehearsal Loop (\"Inner Voice\")*: Subvocal repetition mechanism that refreshes decaying traces.\n3. **The Visuospatial Sketchpad (\"Inner Eye\")**: Specialized for visual mental imagery and spatial coordinates (e.g., navigating a mental map of your home).\n4. **The Episodic Buffer (Added in 2000)**: A temporary multimodal workspace that integrates information from the loop, sketchpad, and LTM into coherent, chronological conscious representations."
+      "title": "Working Memory as an Active Mental Workbench",
+      "content": "Alan Baddeley and Graham Hitch showed people can hold a 6-digit number in mind while still solving simple logic puzzles—proving short-term cognition isn't one single cramped box, but a multi-component **working memory** system."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Check: Baddeley's Architecture 🏗️",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "Which component of Baddeley's working memory model acts as the attentional supervisor, allocating cognitive resources and switching tasks without having its own storage capacity?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The Central Executive",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The Phonological Store",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The Inner Scribe",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The Sensory Register",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The Central Executive is an attentional control system that manages the slave systems, sets goals, and resolves cognitive conflict.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Phonological Loop Phenomena 🗣️",
-      "content": "## Empirical Signatures of the Inner Voice\n\nCognitive psychologists verified the independent existence of the Phonological Loop through three classic experimental phenomena:\n\n### 1. The Phonological Similarity Effect\n* Memory span is significantly worse for lists of words that sound alike (`cat, map, bat, tap, fat`) than for words that sound distinct (`pit, day, cow, pen, rig`).\n* *Why?*: Because verbal items are encoded acoustically; similar sound representations cause interference in the phonological store.\n\n### 2. The Word Length Effect\n* People can remember significantly more short, one-syllable words (`wit, sum, harm, bag`) than long, multi-syllable words (`university, tuberculosis, representative`).\n* *Why?*: The articulatory rehearsal loop can hold about **as much as you can speak aloud in 2 seconds**! Longer words take longer to articulate subvocalized cycles, allowing earlier traces to decay.\n\n### 3. Articulatory Suppression\n* If you force a subject to repeat an irrelevant sound aloud (e.g., saying \"the, the, the...\" or \"cola, cola...\") while trying to memorize a list of printed words, the word length effect and phonological similarity effect disappear, because the articulatory rehearsal loop is completely blocked!"
+      "title": "Four Coordinated Subsystems",
+      "content": "- **Central Executive:** Directs attention, inhibits distractors, and switches strategies.\n- **Phonological Loop:** Holds ~2 seconds of speech sounds via inner voice rehearsal (shows phonological similarity & word-length effects).\n- **Visuospatial Sketchpad:** Holds and manipulates visual images and spatial layouts.\n- **Episodic Buffer:** Integrates verbal, visual, and sequential info with long-term memory."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: Word Length Effect 📏",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "Why do native English speakers typically have larger digit spans in short-term memory than native Welsh or Hebrew speakers?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "English number words have shorter pronunciation durations, allowing more digits to be subvocally rehearsed within the 2-second phonological window",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "English speakers possess larger parietal lobes on average",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Welsh numbers are stored exclusively in the visuospatial sketchpad",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Digit span is entirely independent of vocal articulation speed",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Ellis & Hennelly (1980) demonstrated that Welsh digits take longer to pronounce than English digits, filling up the 2-second articulatory rehearsal loop with fewer items.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Dual-Task Independence 🎯",
-      "content": "## Why You Can Listen to an Audiobook While Cooking, But Not While Reading\n\nBaddeley's model explains dual-task interference:\n* Tasks sharing the **same slave system** collide (e.g., reading an email while listening to a podcast both demand the Phonological Loop -> severe performance breakdown!).\n* Tasks utilizing **separate slave systems** operate with minimal interference (e.g., listening to a podcast [phonological] while sketching a portrait or driving on an open highway [visuospatial])."
+      "title": "Reading Span & Comprehension",
+      "content": "Daneman and Carpenter showed **reading span** (holding the last word of several sentences while reading new ones) predicts reading comprehension far better than passive digit span."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Identify Baddeley's working-memory subsystems.",
+      "quizData": {
+        "id": "l3_q1",
+        "type": "multiple_choice",
+        "question": "Why can people recall 'pen, dog, cup, hat, map' in exact order more accurately than 'hippopotamus, university, refrigerator, opportunity, electricity'?",
+        "options": [
+          { "id": "opt1", "text": "The word-length effect: shorter words take less time to rehearse inside the ~2-second phonological loop", "isCorrect": true },
+          { "id": "opt2", "text": "Longer words are stored in iconic memory", "isCorrect": false },
+          { "id": "opt3", "text": "Short words skip the central executive", "isCorrect": false },
+          { "id": "opt4", "text": "Long words cause prosopagnosia", "isCorrect": false }
+        ],
+        "explanation": "Rehearsal capacity in the phonological loop is time-limited (~2 seconds of spoken articulation).",
+        "xpReward": 10
+      }
     }
   ]
 }

@@ -1,99 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_1",
-  "title": "What is Personality? Traits & The Person-Situation Debate",
-  "description": "Define psychological personality, explore enduring behavioral patterns, and evaluate Walter Mischel's critique versus the aggregation principle.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Foundations",
+  "title": "What Is Personality? Three Levels of Analysis",
+  "description": "Define personality and explore Dan McAdams's three-level framework: traits, adaptations, and life stories.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Conceptual Foundations",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Defining the Architecture of Personality \ud83e\udde0",
-      "content": "# What Exactly is Personality?\n\nIn everyday conversation, people often say someone 'has a lot of personality' or 'has no personality.' In psychological science, however, **everyone has a personality**.\n\n* **Personality**: An individual's characteristic, enduring patterns of thought, emotion, and behavior, together with the psychological mechanisms\u2014hidden or explicit\u2014behind those patterns.\n* **The Climate vs. Weather Analogy**: Think of personality as **climate** and a single behavior as **weather**. A single rainy afternoon in July does not prove that Miami is an Arctic tundra. Likewise, an extraverted person who remains quiet during a somber funeral has not lost their extraversion; the immediate situation temporarily suppresses the trait.\n\n### Core Properties of Traits:\n| Property | Description | Real-World Example |\n| :--- | :--- | :--- |\n| **Consistency** | Similar behavioral tendencies across diverse contexts | Being orderly at work, at home, and in personal finances |\n| **Stability** | Enduring behavioral patterns across time | An energetic, inquisitive child remaining an active adult |\n| **Individual Differences** | Quantifiable psychological variations between people | Distinct baselines of emotional reactivity under pressure |"
+      "title": "Defining Personality",
+      "content": "David Funder defines personality as an individual's characteristic patterns of thought, emotion, and behavior—together with the psychological mechanisms (hidden or not) behind those patterns. Clyde Kluckhohn and Henry Murray captured its three-tiered mystery in 1948: 'Every person is in certain respects (a) like all other people [human nature], (b) like some other people [individual & group differences], and (c) like no other person [unique individuality].'"
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: The Climate Analogy \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_ch1_l1_1",
-        "type": "multiple_choice",
-        "question": "In the 'Climate vs. Weather' analogy of personality psychology, what does 'weather' represent?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "An individual's underlying genetic genome",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "A momentary, context-specific behavior or emotional state",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "A permanent clinical personality disorder",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The long-term average disposition of a population",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Climate represents enduring, long-term traits, whereas weather represents momentary, situational behavior influenced by immediate circumstances.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Person-Situation Debate & Walter Mischel \u2694\ufe0f",
-      "content": "## The Crisis That Shook Personality Psychology\n\nIn 1968, psychologist **Walter Mischel** published a provocative monograph that ignited the famous **Person-Situation Debate**.\n\n### Mischel's Skepticism:\n1. **The 'Personality Coefficient'**: Mischel reviewed dozens of studies and argued that the correlation between self-reported personality traits and actual behavior rarely exceeded **r = 0.30 to 0.40** (accounting for under 10-15% of behavioral variance).\n2. **Situational Primacy (Situationism)**: Situationists claimed that situations, not internal dispositions, dictate behavior. For example, almost anyone stays silent in a library and screams on a rollercoaster.\n\n### The Resolution: The Aggregation Principle\nPsychologist **Seymour Epstein** (1979) demonstrated how trait psychologists had been measuring behavior incorrectly:\n* Measuring behavior on a **single occasion** is noisy and unpredictable (low reliability).\n* When you **aggregate** observations across multiple days, occasions, and environments, the correlation between traits and aggregated behavior jumps to **r = 0.60 to 0.80**!\n\n> Trait theory predicts aggregate behavioral trends over time, not whether someone will donate $5 to a specific charity on Tuesday at 3:15 PM."
+      "title": "Dan McAdams's Three Levels of Personality",
+      "content": "To avoid reducing a whole human being to five numbers, Dan McAdams proposed three complementary levels:\n1. Dispositional Traits (the 'actor'): broad, relatively stable tendencies like Extraversion or Conscientiousness.\n2. Characteristic Adaptations (the 'agent'): motivational goals, personal values, defense mechanisms, and coping strategies shaped by roles and culture.\n3. Narrative Identity (the 'author'): the evolving internalized life story weaving past, present, and future into meaning."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: The Aggregation Solution \ud83d\udcca",
-      "content": "",
-      "quizData": {
-        "id": "q_ch1_l1_2",
-        "type": "multiple_choice",
-        "question": "How did Seymour Epstein's Aggregation Principle resolve Walter Mischel's critique of trait consistency?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "By proving traits only exist in animals under laboratory confinement",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "By showing that averaging behaviors across multiple occasions and contexts reveals strong, stable trait consistency",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "By abolishing all self-report psychological questionnaires",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "By demonstrating that situations have zero statistical impact on human conduct",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Aggregation cancels out momentary situational noise, revealing the robust underlying influence of personality dispositions over time.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Psychology Insight: Interactionism \ud83d\ude80",
-      "content": "### Modern Resolution: Interactionism\nToday, psychologists agree on **Interactionism**: Behavior is a joint function of the Person and the Situation (B = f(P, S)).\n\n* **Strong Situations**: Highly structured contexts with strict rules (e.g., a military drill or a funeral) where situational pressures suppress individual differences.\n* **Weak Situations**: Unstructured, permissive contexts (e.g., an open weekend or an empty canvas) where personality traits freely express themselves!"
+      "title": "No Single Grand Theory Explains Everything",
+      "content": "Biological, trait, psychodynamic, humanistic, and social-cognitive approaches each illuminate a different piece of the elephant. Modern personality science integrates all three McAdams levels rather than treating them as warring camps."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: McAdams's Three Levels",
+      "content": "Classify a psychological feature onto McAdams's levels.",
+      "quizData": {
+        "id": "q_pp_ch1_l1_1",
+        "type": "multiple_choice",
+        "question": "In Dan McAdams's three-level model, a 30-year-old's goal of becoming a pediatric nurse and her habit of journaling when stressed belong to which level?",
+        "options": [
+          { "id": "a", "text": "Level 2: Characteristic adaptations (contextual goals, values, and coping strategies)", "isCorrect": true },
+          { "id": "b", "text": "Level 1: Broad decontextualized traits", "isCorrect": false },
+          { "id": "c", "text": "Level 0: Genetic chromosomes only", "isCorrect": false },
+          { "id": "d", "text": "Purely random behavior", "isCorrect": false }
+        ],
+        "explanation": "Characteristic adaptations capture specific motives, coping styles, and values situated in time, roles, and culture.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Personality vs. Mood",
+      "content": "A passing bad mood after missing a train is a temporary state; personality describes enduring baseline patterns and predictable ways you react across time."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Avoid Fundamental Attribution Overreach",
+      "content": "Even strong personality traits interact with situations—knowing someone is introverted doesn't mean they never speak up passionately in a small, safe book club."
     }
   ]
 }

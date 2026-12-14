@@ -1,12 +1,13 @@
 {
   "id": "task1",
   "chapterId": "ch_6",
-  "title": "Deconstructing Lexical Decision and Semantic Spreading Activation Latency Datasets",
-  "description": "Analyze millisecond lexical decision response latencies across semantic, phonological, and unrelated prime-target pairs to calculate semantic distance.",
-  "estimatedMinutes": 12,
-  "problemStatement": "A cognitive psycholinguistics laboratory measures lexical decision reaction times across 120 subjects exposed to prime-target pairs at a Stimulus Onset Asynchrony (SOA) of 250 ms:\n\n* **Condition 1 (Direct Semantic Category)**: `DOCTOR - NURSE` -> Mean RT = 512 ms (SD = 42 ms).\n* **Condition 2 (Associative Non-Categorical)**: `CRADLE - BABY` -> Mean RT = 528 ms (SD = 45 ms).\n* **Condition 3 (Unrelated Words)**: `BUTTER - DOCTOR` -> Mean RT = 635 ms (SD = 58 ms).\n* **Condition 4 (Nonword Target)**: `DOCTOR - PLINK` -> Mean RT = 710 ms (SD = 64 ms).\n\n### Your Analytical Mission:\n1. **Priming Facilitation Index**: Calculate the exact semantic priming facilitation magnitude (Condition 3 minus Condition 1) in milliseconds.\n2. **Network Model Evaluation**: Contrast how Collins & Quillian's strict hierarchical model versus Collins & Loftus's spreading activation model explains the latency difference between Condition 1 and Condition 2.\n3. **SOA Manipulation Prediction**: Predict what happens to the priming effect if the SOA is increased from 250 ms to 2000 ms, distinguishing between automatic spreading activation and controlled expectancy mechanisms (Neely, 1977).",
+  "title": "Prototype vs. Exemplar Test",
+  "description": "Design a classification example showing how prototype and exemplar theories make different predictions.",
+  "estimatedMinutes": 15,
+  "problemStatement": "Consider how you recognize an unusual dog breed—like a hairless Chinese Crested—versus an average golden retriever. Compare how Prototype Theory and Exemplar Theory explain categorizing both dogs, and note one advantage of keeping specific exemplars in memory.",
   "hints": [
-    "Hint 1: Priming facilitation = Unrelated RT (635 ms) - Related RT (512 ms) = 123 ms.",
-    "Hint 2: Short SOAs (< 300 ms) reflect automatic, unconscious spreading activation, whereas long SOAs (> 700 ms) recruit strategic, controlled expectancy."
+    "Prototype theory compares candidates to a single abstracted average of the category.",
+    "Exemplar theory compares candidates to stored memories of individual examples you have actually met.",
+    "Exemplars help preserve within-category variability (such as tiny Chihuahuas vs. giant Great Danes)."
   ]
 }

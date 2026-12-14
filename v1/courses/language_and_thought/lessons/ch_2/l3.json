@@ -1,132 +1,46 @@
 {
   "id": "l3",
   "chapterId": "ch_2",
-  "title": "Hemispheric Lateralization & Split-Brain Discoveries",
-  "description": "Analyze left-hemisphere specialization for grammar, right-hemisphere mastery of prosody and pragmatics, the Wada test, and Sperry & Gazzaniga's split-brain experiments.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Cerebral Asymmetry",
+  "title": "From Telegraphic Speech to Productive Grammar",
+  "description": "Examine overregularization, Wug testing, and child-directed speech (parentese).",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Grammar Emergence",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Hemispheric Dominance & The Wada Test \ud83e\uddea",
-      "content": "# Cerebral Asymmetry in Language\n\nIn roughly **95% of right-handed individuals** and approximately **70% of left-handed individuals**, the left hemisphere is dominant for core language functions (syntax, morphology, phonology, and speech articulation).\n\n### The Wada Test (Intracarotid Sodium Amytal Procedure):\nBefore neurosurgeons resect brain tissue for intractable epilepsy or brain tumors, they must identify which hemisphere controls language to prevent catastrophic postsurgical aphasia.\n\nDeveloped by Juhn Wada in 1949, the **Wada Test** involves injecting a short-acting anesthetic (sodium amobarbital) into one internal carotid artery:\n* Inactivating the left hemisphere in a left-dominant patient causes instant right-sided hemiplegia and complete temporary mutism and aphasia.\n* Inactivating the right hemisphere causes left-sided paralysis, but the patient continues counting or speaking normally (often with an altered emotional tone)."
+      "title": "Two-Word Telegraphic Speech & Brown's Morphemes",
+      "content": "Around 18–24 months, toddlers combine two words in **telegraphic speech** (*'Mommy sock', 'More juice'*), preserving correct native word order while omitting function words. Soon they acquire grammatical morphemes in a remarkably consistent order (Roger Brown: *-ing* before *plural -s* before *past -ed*)."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: The Wada Test \ud83d\udc89",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "What is the primary clinical objective of performing the Wada test prior to epilepsy brain surgery?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "To definitively establish which cerebral hemisphere is dominant for language and memory",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "To stimulate neurogenesis in the hippocampus",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "To permanently eliminate epileptic seizure foci with chemical cauterization",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "To test the strength of peripheral acoustic reflexes in the ear",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The Wada test temporarily anesthetizes one hemisphere at a time, allowing neuropsychologists to map language dominance and memory lateralization with surgical precision.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Split-Brain Research: Sperry & Gazzaniga \u2702\ufe0f",
-      "content": "## Severing the Great Cerebral Bridge\n\nIn the 1960s, **Roger Sperry** (who won the 1981 Nobel Prize) and **Michael Gazzaniga** conducted seminal research on patients who underwent **corpus callosotomy** (surgical transection of the 200 million nerve fibers connecting the hemispheres) to treat intractable grand mal epilepsy.\n\nBecause the visual pathways are crossed:\n* Stimuli presented in the **Right Visual Field (RVF)** travel exclusively to the **Left Hemisphere**.\n* Stimuli presented in the **Left Visual Field (LVF)** travel exclusively to the **Right Hemisphere**.\n\n### The Classic Split-Brain Finding:\n1. When the word `'RING'` is flashed to the RVF (Left Hemisphere), the patient effortlessly says: *'I saw the word RING.'*\n2. When the word `'KEY'` is flashed to the LVF (Right Hemisphere), the patient claims: *'I saw nothing at all!'*\n3. However, if asked to reach under a blind screen with their **left hand** (controlled by the Right Hemisphere), they effortlessly pick up the physical key among dozens of objects!\n\nThe mute right hemisphere understood the word and recognized the physical object, but could not transmit that information to the verbal left hemisphere."
+      "title": "U-Shaped Overregularization & Recasts",
+      "content": "Interestingly, 2-year-olds often say '*went*' and '*feet*' correctly by rote at first, then temporarily say '*goed*' and '*foots*' at age 3 (**U-shaped overregularization**) as they generalize regular rules—before re-learning irregular exceptions. Rather than harsh grammar lectures, parents naturally help via **recasts** (Child: *'Doggy goed!'* → Parent: *'Yes, the doggy went outside!'*)."
     },
     {
-      "id": "s_l3_4",
+      "id": "s3",
+      "type": "tip",
+      "title": "Comprehension Precedes Production",
+      "content": "Even 16-month-olds who speak only single words can tell the difference in preferential-looking tasks between '*Big Bird is tickling Cookie Monster*' and '*Cookie Monster is tickling Big Bird*'!"
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Split-Brain Experiments \ud83d\udc41\ufe0f",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Review grammatical development.",
       "quizData": {
-        "id": "q_l3_2",
+        "id": "l3_q1",
         "type": "multiple_choice",
-        "question": "A split-brain patient is briefly shown a picture of a spoon in their Left Visual Field. When asked what they saw, what is their response?",
+        "question": "Why does a 3-year-old who previously said 'went' start saying 'goed' before eventually returning to 'went'?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "They verbally state they saw nothing, but their left hand can tactilely pick out the spoon from a concealed bag",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "They loudly announce 'I saw a spoon' and write the word with their right hand",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "They suffer an immediate bilateral absence seizure",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They draw a fork with their right hand",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "They extracted the regular '-ed' past-tense rule and temporarily overapplied it to irregular verbs", "isCorrect": true },
+          { "id": "opt2", "text": "Parents taught them to say 'goed'", "isCorrect": false },
+          { "id": "opt3", "text": "They suffered a stroke in Broca's area", "isCorrect": false },
+          { "id": "opt4", "text": "They lost statistical learning", "isCorrect": false }
         ],
-        "explanation": "Information in the Left Visual Field reaches only the mute Right Hemisphere; lacking callosal transfer, the Left Hemisphere cannot verbalize it, yet the Right Hemisphere guides the left hand to select the object.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "exercise",
-      "title": "The Right Hemisphere: Master of Prosody & Nuance \ud83c\udfad",
-      "content": "## What Does the Right Hemisphere Do in Language?\n\nWhile the left hemisphere is the syntactic and phonetic engine, the **right hemisphere** is indispensable for complete human communication:\n\n* **Emotional Prosody**: Decoding the melody, cadence, pitch contour, and emotional coloration of speech (distinguishing an angry command from an affectionate question).\n* **Pragmatics & Non-Literal Language**: Comprehending irony, sarcasm, metaphors, humor, and indirect speech acts (e.g., recognizing that 'Can you pass the salt?' is a request, not a physical inquiry).\n* **Discourse & Coherence**: Integrating multi-sentence stories into a cohesive narrative context.\n\nPatients with right-hemisphere damage often exhibit **aprosodia** (speaking in a robotic, monotonic voice or failing to detect sarcasm in others), taking all metaphors literally."
-    },
-    {
-      "id": "s_l3_6",
-      "type": "quiz",
-      "title": "Quick Check: Right Hemisphere Pragmatics \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_3",
-        "type": "multiple_choice",
-        "question": "A patient with a right-hemisphere stroke interprets the idiom 'He kicked the bucket' as someone literally striking a metal pail with their foot. What deficit does this illustrate?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Impaired processing of non-literal, metaphorical language typically mediated by right-hemisphere associative networks",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Wernicke's sensory aphasia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Phonological surface dyslexia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Broca's agrammatism",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The right hemisphere plays a vital role in resolving figurative language, idioms, and pragmatic conversational nuance.",
+        "explanation": "This U-shaped curve is classic proof of active rule generalization.",
         "xpReward": 10
       }
     }

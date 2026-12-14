@@ -1,668 +1,286 @@
 {
   "id": "quiz_ch_7",
   "chapterId": "ch_7",
-  "title": "Chapter 7 Mastery Quiz: Trauma, Stressor-Related Disorders & Crisis Management",
-  "description": "Assess your knowledge of Criterion A trauma, 4 PTSD clusters, dissociative subtypes, Prolonged Grief, C-SSRS, and Stanley-Brown safety planning.",
+  "title": "Chapter 7 Mastery Quiz",
+  "description": "Assess your mastery of antidepressants, anxiolytics, neuromodulation, and bipolar mood stabilizers.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch7_q1",
+      "id": "q1",
       "type": "multiple_choice",
-      "question": "What constitutes a qualifying traumatic stressor under DSM-5-TR Criterion A for PTSD?",
+      "question": "Which class of medications is considered first-line pharmacotherapy for BOTH Major Depressive Disorder and most anxiety disorders (GAD, Panic, SAD)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Exposure to actual or threatened death, serious injury, or sexual violence through direct experience, witnessing, or occupational exposure",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Failing a final exam or experiencing a routine business setback",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Watching a scary fictional horror movie on television",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Having an argument with a neighbor over property lines",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "SSRIs and SNRIs", "isCorrect": true },
+        { "id": "b", "text": "Benzodiazepine monotherapy", "isCorrect": false },
+        { "id": "c", "text": "MAOIs", "isCorrect": false },
+        { "id": "d", "text": "First-generation antipsychotics", "isCorrect": false }
       ],
-      "explanation": "Criterion A requires catastrophic events involving actual or threatened death, serious bodily injury, or sexual violence.",
+      "explanation": "SSRIs and SNRIs combine broad efficacy across depression and anxiety with favorable safety and zero dependence potential.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q2",
+      "id": "q2",
       "type": "multiple_choice",
-      "question": "How many symptom clusters are established by DSM-5-TR for the diagnosis of PTSD?",
+      "question": "What is 'antidepressant discontinuation syndrome' and which agents most commonly trigger it if stopped abruptly?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Four clusters: Intrusion (B), Avoidance (C), Negative Cognitions/Mood (D), and Arousal/Reactivity (E)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Two clusters: Anxiety and Depression",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Six clusters: Fear, Rage, Grief, Shame, Guilt, Terror",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Only one cluster: Flashbacks",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Dizziness, 'brain zaps,' nausea, and irritability upon abrupt cessation — especially with short-half-life agents like paroxetine and venlafaxine", "isCorrect": true },
+        { "id": "b", "text": "Life-threatening grand mal seizures in 90% of patients", "isCorrect": false },
+        { "id": "c", "text": "Permanent serotonin syndrome", "isCorrect": false },
+        { "id": "d", "text": "Immediate onset of Stevens-Johnson syndrome", "isCorrect": false }
       ],
-      "explanation": "PTSD criteria comprise four distinct clusters: Intrusion, Avoidance, Negative Alterations in Cognition/Mood, and Hyperarousal.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q3",
-      "type": "multiple_choice",
-      "question": "What is the primary duration criterion distinguishing Acute Stress Disorder (ASD) from PTSD?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "ASD symptoms persist between 3 days and 1 month post-trauma; PTSD requires symptoms persisting for greater than 1 month",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "ASD lasts for 5 years, while PTSD lasts for 2 weeks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "ASD only occurs in military combatants, while PTSD only occurs in children",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no temporal difference between ASD and PTSD",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "ASD captures immediate post-trauma reactions lasting 3 days to 1 month; symptoms persisting beyond 1 month are classified as PTSD.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q4",
-      "type": "multiple_choice",
-      "question": "What dissociative symptoms define the 'With Dissociative Symptoms' specifier for PTSD?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Persistent or recurrent depersonalization (feeling detached from one's body) and/or derealization (unreality of surroundings)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Visual hallucinations of angels and demons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Permanent anterograde amnesia for all future memories",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Conversion motor paralysis of both vocal cords",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The dissociative subtype features clinically significant depersonalization or derealization alongside standard PTSD criteria.",
+      "explanation": "Short-half-life SSRIs/SNRIs (paroxetine, venlafaxine) require gradual tapering to avoid uncomfortable discontinuation symptoms.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q5",
+      "id": "q3",
       "type": "multiple_choice",
-      "question": "How does Complex PTSD (C-PTSD in ICD-11) differ from classic single-incident PTSD?",
+      "question": "Which antidepressant works via norepinephrine-dopamine reuptake inhibition (NDRI) and avoids serotonergic sexual side effects?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "C-PTSD arises from prolonged, inescapable trauma and includes severe disturbances in self-organization (affect dysregulation, persistent shame, relational difficulties)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "C-PTSD has zero intrusion symptoms or nightmares",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "C-PTSD only occurs following natural disasters like earthquakes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "C-PTSD resolves spontaneously within 48 hours",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Bupropion", "isCorrect": true },
+        { "id": "b", "text": "Fluoxetine", "isCorrect": false },
+        { "id": "c", "text": "Paroxetine", "isCorrect": false },
+        { "id": "d", "text": "Venlafaxine", "isCorrect": false }
       ],
-      "explanation": "C-PTSD adds severe disturbances in self-organization (affective storminess, chronic worthlessness, relational failure) to core PTSD.",
+      "explanation": "Bupropion spares serotonin receptors, avoiding sexual dysfunction and weight gain.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "question": "Which antidepressant is most useful for a depressed patient with severe insomnia and unintended weight loss due to its antihistaminergic sedation and appetite stimulation?",
+      "options": [
+        { "id": "a", "text": "Mirtazapine", "isCorrect": true },
+        { "id": "b", "text": "Bupropion", "isCorrect": false },
+        { "id": "c", "text": "Fluoxetine", "isCorrect": false },
+        { "id": "d", "text": "Phenelzine", "isCorrect": false }
+      ],
+      "explanation": "Mirtazapine potently blocks H1 histamine and 5-HT2/5-HT3 receptors, aiding sleep and weight restoration.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q6",
+      "id": "q5",
       "type": "multiple_choice",
-      "question": "What neurobiological abnormality is consistently observed in functional neuroimaging of patients with PTSD during trauma trigger exposure?",
+      "question": "Which clinical triad characterizes life-threatening Serotonin Syndrome?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hyperactivity in the amygdala paired with hypoactivity in the ventromedial prefrontal cortex (vmPFC) and anterior cingulate",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete destruction of the sensory occipital cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total absence of electrical activity throughout the cerebellum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Massive hypertrophy of the motor cortex",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Autonomic instability (hyperthermia, tachycardia), neuromuscular hyperexcitability (clonus, hyperreflexia), and altered mental status", "isCorrect": true },
+        { "id": "b", "text": "Hypothermia, bradycardia, and flaccid paralysis", "isCorrect": false },
+        { "id": "c", "text": "Rash, hair loss, and joint pain", "isCorrect": false },
+        { "id": "d", "text": "Hypoglycemia, jaundice, and tinnitus", "isCorrect": false }
       ],
-      "explanation": "PTSD is characterized by an over-reactive limbic amygdala alarm combined with impaired top-down cortical inhibition from the vmPFC.",
+      "explanation": "Excessive serotonin (often from combining an SSRI with an MAOI) produces autonomic, neuromuscular (clonus), and mental status changes.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q7",
+      "id": "q6",
       "type": "multiple_choice",
-      "question": "Why do traumatic flashbacks in PTSD feel as though they are happening in the present moment rather than the past?",
+      "question": "What is the primary life-threatening risk of Tricyclic Antidepressants (TCAs) in acute overdose?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Stress neurochemistry disrupts hippocampal memory consolidation, preventing sensory fragments from being bound with a temporal context tag",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Flashbacks are fictional dramatizations created by the patient",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The retina permanently stores images on the cornea",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The auditory nerve plays audio recordings on a 24-hour loop",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Cardiac conduction toxicity (QRS widening, fatal arrhythmias) alongside anticholinergic delirium", "isCorrect": true },
+        { "id": "b", "text": "Thyroid storm", "isCorrect": false },
+        { "id": "c", "text": "Stevens-Johnson syndrome", "isCorrect": false },
+        { "id": "d", "text": "Acute renal stone formation", "isCorrect": false }
       ],
-      "explanation": "Hippocampal impairment during trauma leaves memories uncontextualized; triggers reactivate raw sensory fragments as present-tense reliving.",
+      "explanation": "TCAs block cardiac fast sodium channels, making overdose highly lethal without prompt sodium bicarbonate support.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q8",
+      "id": "q7",
       "type": "multiple_choice",
-      "question": "What is the minimum duration following the death of a loved one required before Prolonged Grief Disorder can be diagnosed in adults?",
+      "question": "Why must patients taking Monoamine Oxidase Inhibitors (MAOIs) avoid aged cheeses, cured meats, and fermented soy products?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "At least 12 months post-loss (at least 6 months in children and adolescents)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "At least 2 weeks post-loss",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "At least 3 months post-loss",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "At least 10 years post-loss",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Dietary tyramine enters systemic circulation un-metabolized, triggering massive norepinephrine release and hypertensive crisis", "isCorrect": true },
+        { "id": "b", "text": "Tyramine immediately inactivates kidney function", "isCorrect": false },
+        { "id": "c", "text": "Cheese lowers blood pressure to zero", "isCorrect": false },
+        { "id": "d", "text": "Tyramine causes immediate hair loss", "isCorrect": false }
       ],
-      "explanation": "DSM-5-TR establishes a 12-month minimum duration threshold for adults (6 months for youth) before diagnosing Prolonged Grief Disorder.",
+      "explanation": "MAO-A inhibition prevents gut/liver breakdown of tyramine, producing the dangerous 'cheese effect' hypertensive crisis.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q9",
+      "id": "q8",
       "type": "multiple_choice",
-      "question": "What is the defining clinical feature of Prolonged Grief Disorder in DSM-5-TR?",
+      "question": "How long must a patient typically wait after stopping an SSRI like sertraline before starting an MAOI (and how long after fluoxetine)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Intense yearning or longing for the deceased person, and/or persistent preoccupation with thoughts of the deceased, causing severe functional impairment",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Immediate legal litigation against the attending physician",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total amnesia for the name of the deceased",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Refusal to eat solid food for 2 years",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "2 weeks for most SSRIs; 5 weeks after fluoxetine (due to its long-acting metabolite norfluoxetine)", "isCorrect": true },
+        { "id": "b", "text": "24 hours for all SSRIs", "isCorrect": false },
+        { "id": "c", "text": "6 months for all SSRIs", "isCorrect": false },
+        { "id": "d", "text": "No washout is needed", "isCorrect": false }
       ],
-      "explanation": "Prolonged Grief Disorder centers on pervasive, incapacitating yearning and intense emotional pain persisting beyond 12 months.",
+      "explanation": "A 2-week washout (5 weeks for fluoxetine) prevents fatal Serotonin Syndrome.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "q9",
+      "type": "multiple_choice",
+      "question": "Which neuromodulation treatment stimulates the left dorsolateral prefrontal cortex non-invasively using magnetic pulses without requiring anesthesia?",
+      "options": [
+        { "id": "a", "text": "Repetitive Transcranial Magnetic Stimulation (rTMS)", "isCorrect": true },
+        { "id": "b", "text": "Electroconvulsive Therapy (ECT)", "isCorrect": false },
+        { "id": "c", "text": "Deep Brain Stimulation", "isCorrect": false },
+        { "id": "d", "text": "Vagus Nerve Stimulation", "isCorrect": false }
+      ],
+      "explanation": "rTMS is an outpatient, non-convulsive treatment targeting the left dlPFC without anesthesia or memory side effects.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q10",
+      "type": "multiple_choice",
+      "question": "What is the most common cognitive side effect of Electroconvulsive Therapy (ECT)?",
+      "options": [
+        { "id": "a", "text": "Transient retrograde and anterograde memory disturbance around the treatment period", "isCorrect": true },
+        { "id": "b", "text": "Permanent expressive aphasia", "isCorrect": false },
+        { "id": "c", "text": "Complete loss of procedural motor skills", "isCorrect": false },
+        { "id": "d", "text": "Progressive Alzheimer's dementia", "isCorrect": false }
+      ],
+      "explanation": "Modern unilateral/brief-pulse ECT minimizes cognitive effects, though transient peritreatment memory gaps can occur.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q10",
+      "id": "q11",
       "type": "multiple_choice",
-      "question": "What is the required timeline for the onset and resolution of an Adjustment Disorder?",
+      "question": "By what mechanism do benzodiazepines rapidly reduce acute anxiety?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Symptoms develop within 3 months of an identifiable stressor and must resolve within 6 months once the stressor and its consequences terminate",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Symptoms develop within 24 hours and last for the rest of life",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Symptoms develop only after 10 years of stress",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Symptoms must never improve under any circumstances",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Positive allosteric modulation of GABA-A receptors, increasing chloride channel opening frequency", "isCorrect": true },
+        { "id": "b", "text": "Blocking serotonin reuptake transporters", "isCorrect": false },
+        { "id": "c", "text": "Activating NMDA glutamate receptors", "isCorrect": false },
+        { "id": "d", "text": "Inhibiting monoamine oxidase", "isCorrect": false }
       ],
-      "explanation": "Adjustment disorders are time-limited: emerging within 3 months of a stressor and remitting within 6 months of stressor resolution.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q11",
-      "type": "multiple_choice",
-      "question": "Which of the following is considered a STATIC (non-modifiable) suicide risk factor?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "History of prior suicide attempts and family history of suicide",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Acute sleep deprivation over the past 3 days",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Severe subjective psychic agony and hopelessness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Unsecured firearms stored in the bedside drawer",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Historical factors like prior attempts, male sex, and family history are static and non-modifiable.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q12",
-      "type": "multiple_choice",
-      "question": "Which of the following is considered a DYNAMIC (modifiable) suicide risk factor that can be immediately targeted in crisis intervention?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Immediate access to lethal means (e.g. unsecured firearms, medication stockpiles) and acute agitation/intoxication",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The patient's chronological age",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The patient's biological sex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The death of a grandparent 20 years ago",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Dynamic factors are acute, fluctuating, and modifiable targets: means restriction, intoxication, insomnia, and acute agitation.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q13",
-      "type": "multiple_choice",
-      "question": "What standardized clinician-administered interview is the global standard for assessing the full spectrum of suicidal ideation and behavior?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Columbia-Suicide Severity Rating Scale (C-SSRS)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The MMPI-2 Personality Inventory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Wechsler Adult Intelligence Scale (WAIS)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Stroop Color-Word Test",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The C-SSRS is the empirically validated standard for screening suicidal ideation, intent, plan, and preparatory behaviors.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q14",
-      "type": "multiple_choice",
-      "question": "What is Step 1 of the evidence-based Stanley-Brown Safety Planning Intervention (SPI)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Recognizing personal early warning signs (thoughts, images, moods, or behaviors signaling an approaching crisis)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Calling 911 emergency services immediately",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Taking high-dose sedatives",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Writing a goodbye letter to coworkers",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Step 1 of the safety plan focuses on identifying the patient's idiosyncratic warning signs that indicate a crisis is brewing.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q15",
-      "type": "multiple_choice",
-      "question": "In the Stanley-Brown Safety Plan, how does Step 2 (Internal Coping Strategies) differ from Step 3 (Social Distraction)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Step 2 involves actions the patient does completely on their own without contacting others, while Step 3 involves people and social settings for distraction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Step 2 requires admitting oneself to a hospital",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Step 3 involves telling everyone that you are in a suicidal crisis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no difference between Step 2 and Step 3",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Step 2 focuses on autonomous self-soothing (running, music); Step 3 engages social environments (coffee shop, visiting friends) for distraction.",
+      "explanation": "Benzodiazepines enhance inhibitory GABAergic transmission, producing rapid anxiolysis and sedation.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q16",
-      "type": "multiple_choice",
-      "question": "What is Step 6 of the Stanley-Brown Safety Plan, considered one of the single most effective public health suicide prevention measures?",
+      "id": "q12",
+      "type": "true_false",
+      "question": "True or False: Chronic daily benzodiazepine use during exposure-based CBT can interfere with long-term fear extinction and increase post-treatment relapse.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Making the environment safe through Lethal Means Restriction (e.g. securing firearms, locking medications)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Checking into a long-term asylum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Signing a legally binding contract promising not to die",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Deleting all social media accounts permanently",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "True", "isCorrect": true },
+        { "id": "b", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Lethal means restriction puts time and distance between an acute impulsive suicidal wave and highly lethal methods.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q17",
-      "type": "multiple_choice",
-      "question": "Why have outdated 'No-Suicide Contracts' (contracts for safety) been abandoned by evidence-based psychiatric guidelines?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They offer zero empirical protection against suicide, give clinicians a false sense of security, and are legally unenforceable",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They are too expensive to print on paper",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Patients always enjoy signing them",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They are required by the Geneva Convention",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Empirical research proved no-suicide contracts are ineffective; collaborative safety planning (SPI) is the evidence-based replacement.",
+      "explanation": "Benzodiazepines act as safety behaviors, cause state-dependent learning, and dampen the arousal needed for inhibitory expectancy violation.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q18",
+      "id": "q13",
       "type": "multiple_choice",
-      "question": "What nationwide 3-digit dialing code was launched in the United States and Canada for the Suicide & Crisis Lifeline?",
+      "question": "What is the target maintenance/acute serum therapeutic range for Lithium in Bipolar Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "988",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "911",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "411",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "211",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "0.6–1.2 mEq/L", "isCorrect": true },
+        { "id": "b", "text": "0.01–0.05 mEq/L", "isCorrect": false },
+        { "id": "c", "text": "5.0–10.0 mEq/L", "isCorrect": false },
+        { "id": "d", "text": "2.5–4.0 mEq/L", "isCorrect": false }
       ],
-      "explanation": "988 is the universal 24/7 telephonic and text crisis resource routing individuals to trained crisis counselors.",
+      "explanation": "Levels above 1.5 mEq/L begin producing toxicity; maintenance typically targets 0.6–0.8 mEq/L and acute mania 0.8–1.2 mEq/L.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q14",
+      "type": "multiple_choice",
+      "question": "Which common over-the-counter pain relievers decrease renal lithium clearance and can precipitate lithium toxicity?",
+      "options": [
+        { "id": "a", "text": "NSAIDs (e.g., ibuprofen, naproxen)", "isCorrect": true },
+        { "id": "b", "text": "Acetaminophen", "isCorrect": false },
+        { "id": "c", "text": "Topical hydrocortisone cream", "isCorrect": false },
+        { "id": "d", "text": "Vitamin D supplements", "isCorrect": false }
+      ],
+      "explanation": "NSAIDs reduce renal prostaglandins and glomerular filtration of lithium, raising serum lithium levels.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "question": "Which two organ systems require routine laboratory monitoring during long-term Lithium therapy?",
+      "options": [
+        { "id": "a", "text": "Renal function (creatinine/eGFR) and Thyroid function (TSH)", "isCorrect": true },
+        { "id": "b", "text": "Pancreatic amylase and visual acuity", "isCorrect": false },
+        { "id": "c", "text": "Pulmonary spirometry and bone marrow biopsy", "isCorrect": false },
+        { "id": "d", "text": "Coagulation INR and audiometry", "isCorrect": false }
+      ],
+      "explanation": "Lithium can cause hypothyroidism and nephrogenic diabetes insipidus / chronic kidney changes, requiring regular TSH and renal checks.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q16",
+      "type": "multiple_choice",
+      "question": "Why is Valproate (Divalproex) generally avoided in women of childbearing potential unless no alternative exists?",
+      "options": [
+        { "id": "a", "text": "High teratogenic risk of neural tube defects (e.g., spina bifida) and neurodevelopmental impairment", "isCorrect": true },
+        { "id": "b", "text": "It causes irreversible blindness in 50% of adults", "isCorrect": false },
+        { "id": "c", "text": "It only works in males", "isCorrect": false },
+        { "id": "d", "text": "It induces immediate mania", "isCorrect": false }
+      ],
+      "explanation": "Valproate carries the highest teratogenicity among mood stabilizers and requires strict contraception or alternative agents.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q17",
+      "type": "multiple_choice",
+      "question": "Which mood stabilizer is most effective for preventing and treating Bipolar Depression (rather than acute mania)?",
+      "options": [
+        { "id": "a", "text": "Lamotrigine", "isCorrect": true },
+        { "id": "b", "text": "Propranolol", "isCorrect": false },
+        { "id": "c", "text": "Buspirone", "isCorrect": false },
+        { "id": "d", "text": "Haloperidol", "isCorrect": false }
+      ],
+      "explanation": "Lamotrigine excels in Bipolar Depression maintenance alongside atypical antipsychotics like quetiapine or lurasidone.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q18",
+      "type": "multiple_choice",
+      "question": "Which atypical antipsychotics have strong FDA-approved evidence for treating acute Bipolar Depression?",
+      "options": [
+        { "id": "a", "text": "Quetiapine, lurasidone, and cariprazine", "isCorrect": true },
+        { "id": "b", "text": "Haloperidol and chlorpromazine", "isCorrect": false },
+        { "id": "c", "text": "Lorazepam and alprazolam", "isCorrect": false },
+        { "id": "d", "text": "Disulfiram and naltrexone", "isCorrect": false }
+      ],
+      "explanation": "Quetiapine, lurasidone, cariprazine, and olanzapine-fluoxetine are evidence-based first-line options for Bipolar Depression.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "question": "What does the FDA black-box warning on antidepressants state regarding youth and young adults (under age 25)?",
+      "options": [
+        { "id": "a", "text": "Increased risk of suicidal thinking and behavior during initial weeks of treatment, warranting close monitoring", "isCorrect": true },
+        { "id": "b", "text": "Antidepressants are banned for anyone under 25", "isCorrect": false },
+        { "id": "c", "text": "Antidepressants cause immediate psychosis in 80% of teens", "isCorrect": false },
+        { "id": "d", "text": "Only placebo pills should be given to adolescents", "isCorrect": false }
+      ],
+      "explanation": "The warning emphasizes close clinical monitoring during initiation and dose adjustments rather than withholding needed treatment.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q19",
+      "id": "q20",
       "type": "multiple_choice",
-      "question": "Which evidence-based trauma-focused psychotherapy utilizes in vivo and imaginal exposure to extinguish conditioned trauma memories in PTSD?",
+      "question": "When starting an SSRI for Panic Disorder, why do clinicians use a 'start low, go slow' dosing strategy?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Prolonged Exposure (PE) Therapy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Supportive Rogerian Counseling",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Jungian Archetypal Analysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Transactional Analysis",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "To minimize initial serotonergic activation/jitteriness that panic patients may catastrophically misinterpret", "isCorrect": true },
+        { "id": "b", "text": "Because high initial doses cause Stevens-Johnson syndrome", "isCorrect": false },
+        { "id": "c", "text": "Because SSRIs work within 10 minutes at low doses", "isCorrect": false },
+        { "id": "d", "text": "To prevent renal lithium toxicity", "isCorrect": false }
       ],
-      "explanation": "Prolonged Exposure (developed by Edna Foa) systematically processes trauma memories and real-world triggers to promote extinction.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q20",
-      "type": "multiple_choice",
-      "question": "What cognitive therapy, developed by Patricia Resick, targets 'stuck points' and distorted trauma-related beliefs of blame, trust, and safety?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Cognitive Processing Therapy (CPT)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dialectical Dream Therapy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Primal Rebirth Therapy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Neurolinguistic Programming",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "CPT is a manualized cognitive therapy that systematically challenges distorted post-trauma appraisals and assimilated stuck points.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q21",
-      "type": "multiple_choice",
-      "question": "A combat veteran feels intense emotional numbing and cannot feel affection when hugging his spouse, feeling like an outside observer detached from his body. What specifier is demonstrated?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "PTSD With Dissociative Symptoms (Depersonalization)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "PTSD With Melancholic Catatonia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Adjustment Disorder With Conduct Disturbance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Acute Malingering",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Feeling detached from one's body as an outside observer is depersonalization, qualifying for the dissociative specifier.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q22",
-      "type": "multiple_choice",
-      "question": "Why is the presence of severe insomnia and physical psychomotor agitation considered a high-risk red flag in an acutely depressed patient?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Agitation and sleep deprivation break down impulse control, dramatically increasing the risk of impulsive suicide attempts",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Insomnia proves that the patient is faking depression",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Agitation is only seen in pediatric populations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sleep deprivation cures all underlying mood disorders",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Severe agitation combined with sleep loss creates unbearable psychic agony and executive failure, driving acute suicidal action.",
+      "explanation": "Panic patients have high anxiety sensitivity and easily misread early SSRI jitteriness as an impending panic attack.",
       "xpReward": 10,
       "difficulty": 2
     }

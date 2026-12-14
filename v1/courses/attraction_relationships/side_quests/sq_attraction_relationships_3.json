@@ -1,220 +1,78 @@
 {
   "id": "sq_attraction_relationships_3",
-  "title": "Attraction & Relationship Science Speed Gauntlet",
+  "title": "Four Horsemen & Breakup Science Blitz",
   "triggerChapterIndex": 6,
   "metadata": {
     "type": "speed"
   },
   "questions": [
     {
-      "id": "sq3_q1",
+      "id": "sq_ar_3_q1",
       "type": "multiple_choice",
-      "question": "Rapid Check 1: In Festinger's Westgate study, which factor was the primary predictor of friendship formation?",
+      "question": "Which of John Gottman's 'Four Horsemen of the Apocalypse' is the single strongest predictor of divorce?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Physical and functional distance (propinquity)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dietary preferences",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Astrological compatibility",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Political donations",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Contempt (mockery, eye-rolling, disgust, superiority)", "isCorrect": true },
+        { "id": "b", "text": "Gentle complaint about a specific chore", "isCorrect": false },
+        { "id": "c", "text": "Taking a 20-minute calm break during an argument", "isCorrect": false },
+        { "id": "d", "text": "Disagreeing politely on vacation plans", "isCorrect": false }
       ],
-      "explanation": "Propinquity and functional distance dictated who crossed paths most frequently.",
+      "explanation": "Contempt communicates disgust and superiority, eroding respect faster than any other behavior.",
       "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq3_q2",
+      "id": "sq_ar_3_q2",
       "type": "multiple_choice",
-      "question": "Rapid Check 2: What female waist-to-hip ratio did Devendra Singh establish as cross-culturally most attractive?",
+      "question": "What is Gottman's recommended 'magic ratio' of positive to negative interactions during conflict discussions in stable, happy couples?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "0.70",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "0.95",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "1.20",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "0.40",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "At least 5 positive interactions for every 1 negative interaction (5:1)", "isCorrect": true },
+        { "id": "b", "text": "1:1 equal positive and negative", "isCorrect": false },
+        { "id": "c", "text": "Zero disagreements ever (0:0)", "isCorrect": false },
+        { "id": "d", "text": "1 positive for every 5 negative", "isCorrect": false }
       ],
-      "explanation": "A WHR of 0.70 signals health, estrogen balance, and fertility across diverse human populations.",
+      "explanation": "Even happily married couples argue, yet maintain warmth, humor, and repair at roughly a 5:1 ratio.",
       "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq3_q3",
+      "id": "sq_ar_3_q3",
       "type": "multiple_choice",
-      "question": "Rapid Check 3: Which vertex is present in Consummate Love along with Intimacy and Commitment in Sternberg's model?",
+      "question": "When a partner experiences physiological flooding (heart rate >100 bpm) and begins stonewalling, what is Gottman's antidote?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Passion",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Deindividuation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Mere exposure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Stonewalling",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Call a structured 20+ minute self-soothing break with a clear promise to return and resume calmly", "isCorrect": true },
+        { "id": "b", "text": "Follow them into the hallway and demand they answer immediately", "isCorrect": false },
+        { "id": "c", "text": "Use sarcasm to snap them out of it", "isCorrect": false },
+        { "id": "d", "text": "Never discuss the issue ever again", "isCorrect": false }
       ],
-      "explanation": "Consummate Love requires all three vertices: Intimacy, Passion, and Commitment.",
+      "explanation": "Self-soothing allows stress hormones to settle so rational empathy can return.",
       "xpReward": 15,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "sq3_q4",
-      "type": "multiple_choice",
-      "question": "Rapid Check 4: Which adult attachment style is defined by a Negative Model of Self and Positive Model of Other?",
+      "id": "sq_ar_3_q4",
+      "type": "true_false",
+      "question": "In Steve Duck's model of relationship dissolution, couples usually announce a breakup publicly BEFORE any private intrapsychic dissatisfaction or dyadic confrontation occurs.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Anxious-Preoccupied",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dismissive-Avoidant",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Secure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pragma",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Anxious-preoccupied individuals seek self-worth through external partner validation (-Self, +Other).",
+      "explanation": "False. Dissolution unfolds from private intrapsychic brooding → dyadic confrontation → social announcement → grave-dressing narrative.",
       "xpReward": 15,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "sq3_q5",
+      "id": "sq_ar_3_q5",
       "type": "multiple_choice",
-      "question": "Rapid Check 5: In Thibaut and Kelley's theory, what does Comparison Level for Alternatives (CLalt) determine?",
+      "question": "What does 'emotional forecasting bias' (Eastwick et al.) reveal about breakups?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Dependence (whether a person stays or leaves)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Immediate momentary happiness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Physical symmetry",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Childhood attachment security",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "People overestimate how devastated they will feel months after a breakup and underestimate their emotional resilience", "isCorrect": true },
+        { "id": "b", "text": "Breakup pain always worsens steadily for 10 years", "isCorrect": false },
+        { "id": "c", "text": "Nobody ever feels sad after a breakup", "isCorrect": false },
+        { "id": "d", "text": "Stalking an ex's social media speeds up recovery", "isCorrect": false }
       ],
-      "explanation": "CLalt determines dependence on the relationship by benchmarking against available outside options.",
+      "explanation": "People consistently bounce back faster than they predict, especially when limiting digital surveillance of an ex.",
       "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q6",
-      "type": "multiple_choice",
-      "question": "Rapid Check 6: What single conversational behavior did John Gottman isolate as the #1 predictor of divorce?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Contempt (mockery, sarcasm, eye-rolling)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Polite disagreement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Saying 'I feel sad'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Asking for clarification",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Contempt is sulfuric acid to a relationship, communicating disgust and superiority.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q7",
-      "type": "multiple_choice",
-      "question": "Rapid Check 7: What phenomenon describes partners seeing each other's authentic 'ideal self' and helping to sculpt it into reality?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Michelangelo Phenomenon",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Asch Conformity Effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Milgram Obedience Shift",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Halo Effect",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Michelangelo Phenomenon describes mutual affirmative sculpting toward each partner's ideal self.",
-      "xpReward": 15,
-      "difficulty": 1
+      "difficulty": 2
     }
   ]
 }

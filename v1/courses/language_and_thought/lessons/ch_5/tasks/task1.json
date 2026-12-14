@@ -1,12 +1,13 @@
 {
   "id": "task1",
   "chapterId": "ch_5",
-  "title": "Cross-Linguistic Color Discrimination & Categorical Perception Protocol",
-  "description": "Design a 2AFC (Two-Alternative Forced Choice) chronometric color matching experiment comparing Russian and English speakers with verbal vs. spatial interference controls.",
+  "title": "Maxim Flouting & Implicature Audit",
+  "description": "Identify which Gricean maxim is flouted in everyday exchanges and derive the resulting conversational implicature.",
   "estimatedMinutes": 15,
-  "problemStatement": "You are a cognitive psychology researcher testing whether linguistic color categories modulate perceptual reaction time using a 2-Alternative Forced Choice (2AFC) match-to-sample paradigm (Winawer et al., 2007 replication).\n\n### Experimental Design Specification:\n1. **Color Stimulus Spectrum**: Generate a 20-chip color continuum spanning from light blue to dark blue in calibrated CIE L*a*b* color space. Define the subjective category boundary for Russian speakers (*goluboy* vs. *siniy*) and contrast with English speakers (*blue*).\n2. **Condition Matrix**: Detail four experimental conditions in a 2x2 factorial design:\n   * Cross-category vs. Within-category color comparisons.\n   * Dual-task verbal interference (rehearsing 8-digit numbers) vs. spatial interference (remembering a 4x4 spatial grid pattern).\n3. **Hypothesis Formulation**: Formulate specific statistical predictions (Reaction Time in ms and Error Rate %) predicting why verbal interference will selectively abolish the Russian categorical advantage while spatial interference will leave it intact.",
+  "problemStatement": "Consider these three short exchanges:\n1. A asks: 'Did you finish the entire lab report and the statistics appendix?' B replies: 'I finished the lab report.'\n2. A asks: 'How was the restaurant last night?' B replies: 'The water was very cold.'\n3. A asks: 'Where is Maya?' B replies: 'She went to either the library or the café.'\n\nFor each exchange, identify the Gricean maxim most directly involved (Quantity, Quality, Relation, or Manner), explain whether the speaker is observing or flouting the maxim, and state the conversational implicature a listener derives.",
   "hints": [
-    "Hint 1: Within-category trials compare two shades of 'siniy'; cross-category trials compare one 'goluboy' and one 'siniy'.",
-    "Hint 2: If language causes the effect, tying up the verbal working memory buffer with digit rehearsal should eliminate the cross-category acceleration."
+    "In Exchange 1, notice that B answered only part of a two-part question—think about informativeness (Quantity) and scalar/partial implicature.",
+    "In Exchange 2, B appears to give an irrelevant or overly narrow positive detail about a bad dinner—think about Relation and Quantity.",
+    "In Exchange 3, B uses 'either/or' instead of naming a specific location, which implies B does not know which one (Quantity + Quality)."
   ]
 }

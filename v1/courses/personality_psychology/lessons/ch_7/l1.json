@@ -1,99 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_7",
-  "title": "Stability vs. Change Across the Lifespan: Rank-Order & Mean-Level",
-  "description": "Discover how personality matures over the life course, contrasting rank-order stability with the normative Maturity Principle.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Lifespan Development",
+  "title": "Self-Report Inventories: NEO-PI-R & MMPI-3",
+  "description": "Contrast factor-analytic vs. empirical criterion-keyed inventories and learn how validity scales detect faking.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Objective Inventories",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Do People Change? Two Types of Stability \u23f3",
-      "content": "# The Dual Nature of Personality Trajectories\n\nWhen psychologists ask whether personality changes over time, they must distinguish between two fundamentally different mathematical concepts:\n\n### 1. Rank-Order Stability:\n* Refers to whether individuals maintain their relative standing or rank compared to their peers over time.\n* **The Escalator Metaphor**: If everyone on an escalator moves up one floor simultaneously, everyone's absolute height has changed, but their rank order remains identical!\n* **Cumulative Continuity Principle**: Rank-order stability increases systematically with age, starting around $r = 0.30$ in infancy, rising to $r = 0.55$ in college, and peaking around $r = 0.70$ between ages 50 and 70.\n\n### 2. Mean-Level Change:\n* Refers to whether the average trait scores of an entire population increase or decrease as people age from adolescence to late adulthood."
+      "title": "Two Ways to Build a Questionnaire",
+      "content": "How do psychologists write valid personality inventories?\n1. Rational / Factor-Analytic (e.g., NEO-PI-R, Big Five Inventory): write clear items reflecting theoretical traits, then use factor analysis to verify they cluster cleanly.\n2. Empirical Criterion Keying (e.g., MMPI-3): test hundreds of items on clinical vs. control groups and keep whichever items statistically distinguish the groups—even if an item's surface meaning looks subtle or non-obvious!"
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: Rank-Order vs. Mean-Level \ud83d\udcca",
-      "content": "",
-      "quizData": {
-        "id": "q_ch7_l1_1",
-        "type": "multiple_choice",
-        "question": "If a study tracks 500 college freshmen over 20 years and finds that almost everyone increases in Conscientiousness, but the most conscientious freshman is still the most conscientious 40-year-old, what has occurred?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "High mean-level change alongside high rank-order stability",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Zero rank-order stability and zero mean-level change",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Spontaneous projective distortion",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Total cognitive decline",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Average scores increased for the whole cohort (mean-level change), yet their relative rank order remained stable over time.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Maturity Principle & Social Investment Theory \ud83d\udcc8",
-      "content": "## We Grow Wiser With Age\n\nDecades of cross-sectional and longitudinal research across diverse nations confirm the **Maturity Principle of Personality Development**:\n\n### Normative Lifespan Trajectories (Ages 18 to 65):\n* **Conscientiousness**: Increases steadily across adulthood (peaking in the 50s and 60s).\n* **Agreeableness**: Increases substantially, especially during middle adulthood.\n* **Emotional Stability (Low Neuroticism)**: Improves markedly; anxiety and emotional volatility decline.\n* **Openness to Experience**: Rises in young adulthood, remains stable, and shows slight declines in very late life.\n* **Extraversion**: Social dominance/assertiveness increases in young adulthood; social vitality/partying declines slightly.\n\n### Brent Roberts' Social Investment Theory:\nWhy do humans mature this way? Sociologist and psychologist Brent Roberts showed that investing in adult social roles (e.g., career commitments, stable romantic partnerships, parenting, civic engagement) imposes real-world expectations. Being an adult requires showing up on time, cooperating, and regulating tantrums!"
+      "title": "MMPI-3 Validity Scales",
+      "content": "Because test-takers in custody, disability, or forensic evaluations have strong incentives to distort answers, the Minnesota Multiphasic Personality Inventory (MMPI-3) embeds clever validity scales:\n- Inconsistency scales (VRIN/TRIN): catch random clicking or all-True/all-False responding.\n- Infrequency scales (F): catch over-reporting/malingering of rare symptoms.\n- Defensiveness / Uncommon Virtues (L, K): catch 'faking good' (claiming saintly perfection)."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: The Maturity Principle \ud83c\udf1f",
-      "content": "",
-      "quizData": {
-        "id": "q_ch7_l1_2",
-        "type": "multiple_choice",
-        "question": "According to the Maturity Principle, how do personality traits normatively change on average as healthy adults journey from age 18 to 65?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Neuroticism increases while Conscientiousness collapses",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Conscientiousness, Agreeableness, and Emotional Stability increase",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "All personality traits revert to childhood baselines",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Extraversion drops to zero in every adult",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Normative adult development brings greater emotional stability, conscientiousness, and agreeableness as people adapt to adult responsibilities.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Developmental Insight \ud83d\udca1",
-      "content": "### The Plasticity Principle\nWhile personality shows impressive cumulative stability, personality remains open to change across the entire lifespan. Major disruptive life events (divorce, career loss, trauma, or spiritual awakenings) can produce profound individual personality shifts at any age."
+      "title": "Why Norms Matter",
+      "content": "Raw scores mean little without standardized norms! Reporting a T-score (mean = 50, SD = 10) lets clinicians see immediately whether an anxiety score sits at the average (50) or 2 standard deviations above peers (70)."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Empirical Criterion Keying",
+      "content": "Distinguish MMPI construction from face-valid rational questionnaires.",
+      "quizData": {
+        "id": "q_pp_ch7_l1_1",
+        "type": "multiple_choice",
+        "question": "Why is 'empirical criterion keying' (used in the MMPI) harder for test-takers to fake than a purely face-valid questionnaire?",
+        "options": [
+          { "id": "a", "text": "Items are selected based on statistical differentiation of clinical groups rather than obvious surface wording, AND embedded validity scales detect distortion", "isCorrect": true },
+          { "id": "b", "text": "The MMPI uses inkblots instead of sentences", "isCorrect": false },
+          { "id": "c", "text": "Empirical keying eliminates all need for norms", "isCorrect": false },
+          { "id": "d", "text": "Every item asks 'Are you lying right now?'", "isCorrect": false }
+        ],
+        "explanation": "Subtle empirical items plus L/F/K validity scales protect against naive impression management.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "NEO-PI-R Strengths",
+      "content": "For non-clinical personality research, career coaching, and Big Five profiling, Costa and McCrae's NEO-PI-R (and open-access IPIP scales) offer exceptional reliability, 30 facet scores, and strong cross-cultural norms."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Never Interpret Clinical Elevations Without Validity Checks",
+      "content": "If a respondent clicked randomly or exaggerated every symptom on F, high clinical scores reflect the response style—not true psychopathology."
     }
   ]
 }

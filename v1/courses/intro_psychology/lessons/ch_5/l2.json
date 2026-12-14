@@ -1,105 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_5",
-  "title": "Forgetting, Memory Distortion & Eyewitness Fallibility",
-  "description": "Master Ebbinghaus forgetting curve, proactive vs retroactive interference, and Loftus's misinformation effect.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Forgetting & Distortion",
+  "title": "Heuristics & Cognitive Biases",
+  "description": "Recognize mental shortcuts like availability and representativeness and when they mislead judgment.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Judgment & Decision Making",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Why Do We Forget? \ud83d\udcc9",
-      "content": "# The Mechanics of Forgetting\n\n1. **Hermann Ebbinghaus & The Forgetting Curve**: By testing himself on nonsense syllables (e.g., BOK, KAZ), Ebbinghaus discovered that forgetting is rapid initially (losing over 50% within the first hour) before leveling off into a stable plateau.\n2. **Encoding Failure**: Information was never properly processed into long-term memory in the first place (e.g., inability to draw a penny's details).\n3. **Storage Decay**: Physical fading of the neurological memory trace over time.\n4. **Retrieval Failure**: The memory is stored, but you lack the necessary retrieval cues to access it (the 'Tip-of-the-Tongue' phenomenon)."
+      "title": "Fast Shortcuts in Everyday Judgment",
+      "content": "Daniel Kahneman and Amos Tversky showed that human judgment often relies on fast intuitive shortcuts (System 1) rather than slow analytical calculation (System 2). Two classic shortcuts are:\n\n- **Representativeness Heuristic:** Judging likelihood by how well something matches a mental prototype, sometimes ignoring base-rate probabilities.\n- **Availability Heuristic:** Estimating how common or likely an event is based on how easily examples come to mind—vivid, emotional, or recent events feel far more frequent than they statistically are."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Interference Check \ud83d\udd04",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "You enter your old home security passcode instead of your newly assigned passcode. Which form of memory disruption does this demonstrate?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Proactive Interference",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Retroactive Interference",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Retrograde Amnesia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Anterograde Amnesia",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Proactive interference occurs when previously learned old information disrupts the recall of newly acquired information (Old interferes with New).",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Interference: Proactive vs. Retroactive \u2694\ufe0f",
-      "content": "## When Memories Collide\n\n* **Proactive Interference**: **Old** memories interfere with the retrieval of **new** information.\n  * *Example*: Writing the previous year on checks in January.\n* **Retroactive Interference**: **New** information disrupts the recall of **old** memories.\n  * *Example*: Memorizing your new student ID number causes you to forget your previous high school ID.\n\n### Memory Trick: PORN\n* **P**roactive = **O**ld information causes interference.\n* **R**etroactive = **N**ew information causes interference."
+      "title": "Confirmation Bias, Anchoring & Framing",
+      "content": "Even when we try to be objective, systematic biases skew our conclusions:\n\n- **Confirmation Bias:** Seeking, interpreting, and remembering evidence that supports our existing beliefs while discounting contradicting data.\n- **Anchoring Bias:** Relying too heavily on an initial piece of information (the 'anchor') when making subsequent numerical or value estimates.\n- **Framing Effects:** Reaching different decisions depending on whether identical odds are framed as gains ('90% survival rate') or losses ('10% mortality rate')."
     },
     {
-      "id": "s_l2_4",
-      "type": "warning",
-      "title": "Memory is Constructive, Not a Recording \u26a0\ufe0f",
-      "content": "### Elizabeth Loftus & The Misinformation Effect\n\nMemory does not function like a mental camcorder. Instead, each time a memory is recalled, it is dynamically **reconstructed** and vulnerable to alteration.\n\nIn Loftus's classic 1974 study, participants viewed a film of a traffic collision. When asked:\n* *'How fast were the cars going when they **smashed** into each other?'* -> Participants estimated significantly higher speeds and falsely remembered seeing broken glass.\n* When asked *'when they **hit** each other?'* -> Estimates were lower and no broken glass was reported!"
-    },
-    {
-      "id": "s_l2_5",
-      "type": "quiz",
-      "title": "Memory Reconstruction Check \ud83d\ude97",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "Elizabeth Loftus's experiments on eyewitness testimony demonstrated that:",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Human memory is perfectly permanent once consolidated",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Subtle post-event misinformation and leading questions can alter eyewitness memories",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Hypnosis reliably restores 100% accurate memories",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Adults never produce false memories under any circumstance",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The misinformation effect shows that misleading post-event information reconstructs and distorts episodic memory.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_6",
+      "id": "s3",
       "type": "tip",
-      "title": "Encoding Specificity Principle \ud83c\udfdb\ufe0f",
-      "content": "## Context-Dependent and State-Dependent Memory\n\nRecall is significantly enhanced when the context (physical environment) or internal state (mood, physiological state) during retrieval matches the state during initial encoding. Scuba divers who memorized words underwater recalled them substantially better underwater than on dry land!"
+      "title": "Debiasing Your Decisions",
+      "content": "To counter intuitive traps, pause before major decisions and ask three questions: What is the statistical base rate? What evidence would prove my favorite hypothesis wrong? How would I view this choice if it were framed in the opposite way?"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Identify the heuristic illustrated below.",
+      "quizData": {
+        "id": "l2_q1",
+        "type": "multiple_choice",
+        "question": "After watching several dramatic news reports about shark attacks, a traveler fears swimming at the beach far more than driving to the airport, even though driving carries a much higher statistical risk. Which heuristic explains this?",
+        "options": [
+          { "id": "opt1", "text": "Availability heuristic", "isCorrect": true },
+          { "id": "opt2", "text": "Functional fixedness", "isCorrect": false },
+          { "id": "opt3", "text": "Mental set", "isCorrect": false },
+          { "id": "opt4", "text": "Divergent framing", "isCorrect": false }
+        ],
+        "explanation": "Vivid, easily recalled media images inflate perceived probability via the availability heuristic.",
+        "xpReward": 10
+      }
     }
   ]
 }

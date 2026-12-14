@@ -1,0 +1,97 @@
+{
+  "id": "sq_talking_with_colleagues_1",
+  "title": "Safety, Assertiveness & Feedback Quest",
+  "description": "Review Chapters 1–3 on psychological safety, workplace boundaries, and SBI peer feedback.",
+  "triggerChapterIndex": 2,
+  "xpReward": 120,
+  "estimatedMinutes": 10,
+  "metadata": {
+    "type": "scenario_analysis",
+    "chaptersCovered": ["ch_1", "ch_2", "ch_3"],
+    "questionCount": 6
+  },
+  "questions": [
+    {
+      "id": "sq_tcol_1_q1",
+      "type": "multiple_choice",
+      "question": "According to Harvard researcher Amy Edmondson, what is 'psychological safety' at work?",
+      "options": [
+        { "id": "opt1", "text": "A shared belief that you can ask questions, admit mistakes, or share ideas without being humiliated or punished", "isCorrect": true },
+        { "id": "opt2", "text": "Never disagreeing with any teammate", "isCorrect": false },
+        { "id": "opt3", "text": "Having zero performance standards", "isCorrect": false },
+        { "id": "opt4", "text": "Working completely alone", "isCorrect": false }
+      ],
+      "explanation": "Psychological safety pairs high candor with mutual respect.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_tcol_1_q2",
+      "type": "multiple_choice",
+      "question": "A teammate asks you to take on an urgent unscheduled task while you're already at capacity. What is the strongest assertive response?",
+      "options": [
+        { "id": "opt1", "text": "Say yes silently and pull an all-nighter in resentment", "isCorrect": false },
+        { "id": "opt2", "text": "'I'd love to help! Right now I'm locked into Friday's launch, so I can either tackle this Monday or trade off Priority B—which works best?'", "isCorrect": true },
+        { "id": "opt3", "text": "'Stop dumping your work on me!'", "isCorrect": false },
+        { "id": "opt4", "text": "Ignore their message for a week", "isCorrect": false }
+      ],
+      "explanation": "Offering realistic trade-offs protects your focus while staying collaborative.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_tcol_1_q3",
+      "type": "multiple_choice",
+      "question": "What does the 'SBI' peer feedback framework stand for?",
+      "options": [
+        { "id": "opt1", "text": "Situation, Behavior, Impact", "isCorrect": true },
+        { "id": "opt2", "text": "Speed, Blame, Intensity", "isCorrect": false },
+        { "id": "opt3", "text": "Silence, Bias, Interruption", "isCorrect": false },
+        { "id": "opt4", "text": "Strategy, Budget, Income", "isCorrect": false }
+      ],
+      "explanation": "SBI anchors feedback in a specific moment, observable behavior, and objective impact.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_tcol_1_q4",
+      "type": "multiple_choice",
+      "question": "In Kim Scott's 'Radical Candor' model, what two qualities combine for effective peer feedback?",
+      "options": [
+        { "id": "opt1", "text": "Caring Personally AND Challenging Directly", "isCorrect": true },
+        { "id": "opt2", "text": "Being Nice AND Avoiding Conflict (Ruinous Empathy)", "isCorrect": false },
+        { "id": "opt3", "text": "Being Blunt AND Not Caring (Obnoxious Aggression)", "isCorrect": false },
+        { "id": "opt4", "text": "Gossiping behind backs", "isCorrect": false }
+      ],
+      "explanation": "Radical Candor pairs genuine care with honest, direct clarity.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_tcol_1_q5",
+      "type": "true_false",
+      "question": "The 'feedback sandwich' (hiding criticism between two forced compliments) often confuses colleagues and erodes trust in your praise.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Direct, respectful SBI feedback lands much more cleanly than a scripted sandwich.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_tcol_1_q6",
+      "type": "multiple_choice",
+      "question": "What is the best first response when a colleague gives you constructive feedback you initially disagree with?",
+      "options": [
+        { "id": "opt1", "text": "'Thank you for sharing that—let me make sure I understand what you noticed.'", "isCorrect": true },
+        { "id": "opt2", "text": "Immediately list five mistakes they made last month", "isCorrect": false },
+        { "id": "opt3", "text": "Say 'That's completely false' before they finish", "isCorrect": false },
+        { "id": "opt4", "text": "Walk out of the room", "isCorrect": false }
+      ],
+      "explanation": "Asking a clarifying question first lowers defensiveness and lets you evaluate accurately.",
+      "xpReward": 15,
+      "difficulty": 1
+    }
+  ]
+}

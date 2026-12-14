@@ -1,730 +1,282 @@
 {
   "id": "quiz_ch_6",
   "chapterId": "ch_6",
-  "title": "Chapter 6 Mastery Quiz: Mental Health, Coping & Neurocognitive Disorders",
-  "description": "Demonstrate mastery of late-onset depression, the vascular depression hypothesis, pseudodementia, suicide assessment, MCI subtypes, Alzheimer's pathology, and validation therapy.",
+  "title": "Chapter 6 Mastery Quiz",
+  "description": "Test your understanding of Atchley's retirement phases, Continuity Theory, generativity, Experience Corps, and purpose in life.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch6_q1",
+      "id": "q_ap_ch6_1",
       "type": "multiple_choice",
-      "question": "What is the core clinical difference between early-onset recurrent depression and late-onset depression (LOD)?",
+      "question": "In Robert Atchley's model of retirement adjustment, which phase immediately follows the initial 'honeymoon' when novelty fades and lack of structure sets in?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Late-onset depression often presents with prominent executive dysfunction, psychomotor slowing, apathy, and subcortical ischemic lesions, with less subjective guilt",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Early-onset depression is an imaginary condition that only occurs in dreams",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Late-onset depression only occurs in individuals with no history of physical illness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There are zero clinical differences between the two presentations",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Disenchantment phase", "isCorrect": true },
+        { "id": "b", "text": "Preretirement phase", "isCorrect": false },
+        { "id": "c", "text": "Stability phase", "isCorrect": false },
+        { "id": "d", "text": "Termination phase", "isCorrect": false }
       ],
-      "explanation": "Late-onset depression has distinct neuropathological underpinnings, presenting with frontostriatal slowing and executive apathy rather than overt affective guilt.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q2",
-      "type": "multiple_choice",
-      "question": "What vascular pathology underlies the 'Vascular Depression Hypothesis' formulated by George Alexopoulos?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Subcortical ischemic white matter hyperintensities (WMHs) disrupting frontostriatal neural circuits that regulate mood and motivation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A sudden rupture of the carotid artery",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Bacterial inflammation of the heart valves",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An allergic reaction to blood pressure medications",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Deep white matter ischemic lesions sever the tracts connecting the basal ganglia to the prefrontal cortex, disrupting mood regulation.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q3",
-      "type": "multiple_choice",
-      "question": "What is 'somatic masking' in the presentation of late-life depression?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Depression manifesting primarily as vague physical complaints (gastrointestinal distress, insomnia, fatigue, joint aches) rather than verbalized sadness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Wearing physical surgical masks during psychological therapy sessions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Applying cosmetic makeup to hide wrinkles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A physical rash that erupts on the hands when feeling happy",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Older adults frequently express affective distress through somatic complaints, leading to extensive medical testing while depression remains untreated.",
+      "explanation": "After initial euphoria, some retirees experience a disenchantment dip before reorienting into sustainable routines.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q4",
+      "id": "q_ap_ch6_2",
       "type": "multiple_choice",
-      "question": "How does a patient with 'pseudodementia' (depressive cognitive impairment) characteristically respond during neuropsychological memory testing?",
+      "question": "Which factor most strongly predicts poor psychological adjustment and depression after retirement?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They give quick 'I don't know' responses with little effort, express severe distress over memory slips, and show marked recall improvement when given cues",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They confabulate wild stories, deny having any memory trouble, and fail to benefit from cues",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They speak in fluent ancient Greek",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They score 100% on every test without hesitation",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Involuntary/forced retirement due to layoffs, poor health, or caregiving", "isCorrect": true },
+        { "id": "b", "text": "Planning hobbies before leaving work", "isCorrect": false },
+        { "id": "c", "text": "Taking part-time bridge employment by choice", "isCorrect": false },
+        { "id": "d", "text": "Retiring voluntarily with adequate savings", "isCorrect": false }
       ],
-      "explanation": "Pseudodementia is characterized by retrieval apathy ('I don't know') and high distress; memory traces are intact and accessed when cues are provided.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q5",
-      "type": "multiple_choice",
-      "question": "Which demographic group exhibits the highest rate of completed suicide in the United States and globally?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Older Caucasian men aged 75 and older",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Adolescent females aged 12 to 14",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Young adults in their 20s attending college",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Preschool children",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Older men (75+) have the highest suicide mortality rates, driven by high intent, low ambivalence, and lethal means.",
+      "explanation": "Lack of personal control (involuntary exit) drives much of the distress often misattributed to retirement itself.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q6",
+      "id": "q_ap_ch6_3",
       "type": "multiple_choice",
-      "question": "In Thomas Joiner's Interpersonal Theory of Suicide, what two psychological constructs drive the desire for suicide in older adults?",
+      "question": "What does Mo Wang's research on voluntary 'bridge employment' show?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Perceived Burdensomeness ('I am a drain on my family') and Thwarted Belongingness ('I am completely disconnected and alone')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Excessive wealth and extreme social fame",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "High athletic endurance and physical flexibility",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Having too many supportive family members",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Gradual transition via interest-aligned part-time work is linked to better mental and physical health than abrupt total exit", "isCorrect": true },
+        { "id": "b", "text": "Bridge employment always doubles mortality risk", "isCorrect": false },
+        { "id": "c", "text": "Only full-time 60-hour weeks protect mental health", "isCorrect": false },
+        { "id": "d", "text": "Bridge employment erases Social Security benefits automatically", "isCorrect": false }
       ],
-      "explanation": "Joiner showed that the dangerous convergence of feeling like an intolerable burden and experiencing deep social disconnectedness fuels late-life suicidality.",
+      "explanation": "Voluntary bridge work preserves structure, social contact, and autonomy while easing workload.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q7",
-      "type": "multiple_choice",
-      "question": "What is the defining boundary condition in the Petersen criteria that differentiates Mild Cognitive Impairment (MCI) from Major Neurocognitive Disorder (Dementia)?",
+      "id": "q_ap_ch6_4",
+      "type": "true_false",
+      "question": "Financial planning alone guarantees a smooth psychological transition into retirement even if a worker has no social or daily-routine plans.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Preserved independence in basic and instrumental activities of daily living (ADLs/IADLs)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The patient must be under 40 years of age",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total loss of language comprehension",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A zero score on the Mini-Mental State Examination",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Independence in daily functioning is the core clinical dividing line: MCI patients manage daily life despite objective cognitive test drops.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q8",
-      "type": "multiple_choice",
-      "question": "Which subtype of Mild Cognitive Impairment carries the highest statistical risk of progressing to Alzheimer's Disease?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Amnestic MCI (aMCI), characterized by predominant objective memory encoding deficits",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Non-amnestic single-domain language MCI",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Childhood ADHD persisting into adulthood",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sensory visual cataracts",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Amnestic MCI involves hippocampal memory encoding deficits, converting to Alzheimer's disease at roughly 10% to 15% per year.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q9",
-      "type": "multiple_choice",
-      "question": "What is the approximate annual rate of conversion from Amnestic MCI to Alzheimer's Disease, compared to healthy older adults?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "10% to 15% per year (compared to 1% to 2% per year in healthy older adults)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "100% conversion within 2 weeks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Zero percent; MCI never progresses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "50% conversion every 24 hours",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Individuals with amnestic MCI progress to Alzheimer's disease at approximately 10–15% annually, compared to 1–2% in age-matched healthy controls.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q10",
-      "type": "multiple_choice",
-      "question": "Which biomarker pattern in CSF or plasma strongly signals underlying Alzheimer's disease neuropathology in an MCI patient?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Elevated phosphorylated tau (p-tau181 / p-tau217) and decreased amyloid-beta-42 (Aβ42)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Elevated red blood cell count and low potassium",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total absence of white blood cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "High blood glucose after eating a meal",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Elevated p-tau reflects active neurofibrillary tangles; low CSF Aβ42 reflects amyloid sequestration into cortical plaques in brain tissue.",
-      "xpReward": 10,
-      "difficulty": 3
-    },
-    {
-      "id": "ch6_q11",
-      "type": "multiple_choice",
-      "question": "What are the two signature neuropathological lesions defining Alzheimer's Disease?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Extracellular beta-amyloid neuritic plaques and intracellular neurofibrillary tangles of hyperphosphorylated tau",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bacterial biofilms in the sinuses and calcium kidney stones",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Dopamine receptor crystals and muscle tears",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Lipofuscin deposits in the fingernails",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Beta-amyloid plaques (extracellular) and hyperphosphorylated tau tangles (intracellular) are the pathognomonic hallmarks of Alzheimer's.",
+      "explanation": "False. Beyond income, work supplies structure, identity, and social ties that must be intentionally replaced.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q12",
+      "id": "q_ap_ch6_5",
       "type": "multiple_choice",
-      "question": "Which genetic allele on chromosome 19 is the strongest known genetic risk factor for late-onset sporadic Alzheimer's Disease?",
+      "question": "What is the central claim of Robert Atchley's Continuity Theory?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The APOE-ε4 allele (Apolipoprotein E4)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Huntington gene on chromosome 4",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The CFTR cystic fibrosis gene",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The ABO blood type gene",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Older adults adapt best by preserving core internal values and external interests/relationships in evolved forms", "isCorrect": true },
+        { "id": "b", "text": "Retirees must completely reinvent a brand-new personality at age 65", "isCorrect": false },
+        { "id": "c", "text": "Older adults should withdraw from all social roles", "isCorrect": false },
+        { "id": "d", "text": "People stop having personal preferences after leaving work", "isCorrect": false }
       ],
-      "explanation": "Carrying one APOE-ε4 allele increases AD risk roughly 3-fold; carrying two copies increases risk 8- to 12-fold.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q13",
-      "type": "multiple_choice",
-      "question": "What neurotransmitter system suffers catastrophic depletion in Alzheimer's disease due to degeneration of the nucleus basalis of Meynert?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The cholinergic system (Acetylcholine / ACh)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The insulin signaling pathway in pancreatic islets",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Epinephrine in the adrenal medulla",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Histamine in the stomach lining",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Destruction of cholinergic neurons in the basal forebrain depletes acetylcholine, impairing memory encoding and prompting the use of cholinesterase inhibitors.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q14",
-      "type": "multiple_choice",
-      "question": "What clinical trajectory distinguishes Vascular Dementia (VaD) from Alzheimer's Disease?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A stepwise deterioration pattern (sudden drops followed by plateaus) and early executive dysfunction rather than smooth, insidious decline",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Vascular dementia causes instant death within 24 hours of onset",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Alzheimer's causes visual hallucinations of animals in 100% of cases",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Vascular dementia only affects children under age 10",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Vascular dementia reflects cumulative ischemic infarctions, creating a distinct stepwise decline with early executive and gait dysfunction.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q15",
-      "type": "multiple_choice",
-      "question": "Which diagnostic triad characterizes Dementia with Lewy Bodies (DLB)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Recurrent vivid visual hallucinations, spontaneous parkinsonian motor signs, and pronounced fluctuations in attention and alertness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Severe amnesia, high fever, and sudden muscle hypertrophy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Loss of vision, loss of smell, and excessive appetite",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Violent coughing, chest pain, and high blood pressure",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "DLB is defined by alpha-synuclein pathology causing visual hallucinations, parkinsonism, and fluctuating cognitive alertness.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q16",
-      "type": "multiple_choice",
-      "question": "Why is prescribing typical antipsychotic medications (neuroleptics) dangerous in patients with Dementia with Lewy Bodies?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They have extreme neuroleptic sensitivity that can trigger irreversible, life-threatening parkinsonian rigidity and autonomic collapse",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They cause hair to fall out within 5 minutes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They cure the condition completely, leaving no research subjects",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They turn brain tissue into bone",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Patients with DLB have profound neuroleptic sensitivity; typical antipsychotics block striatal D2 receptors, inducing lethal rigidity.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q17",
-      "type": "multiple_choice",
-      "question": "What early symptom profile distinguishes the behavioral variant of Frontotemporal Dementia (bvFTD) from early Alzheimer's disease?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Profound early social disinhibition, loss of empathy, and apathy, with relatively spared spatial navigation and memory",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Severe early amnesia with preserved social tact and manners",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Instant loss of motor balance and walking",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Inability to hear high-frequency acoustic tones",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "bvFTD targets frontal and anterior temporal lobes early, eroding social judgment and empathy while spatial parietal circuits remain intact.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q18",
-      "type": "multiple_choice",
-      "question": "Why does Reality Orientation (RO)—repeatedly confronting confused dementia patients with factual truth—often trigger catastrophic reactions?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It repeatedly forces the patient to re-experience the acute trauma of grief and disorientation, triggering terror, shame, and combative agitation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It cures dementia too quickly, shocking the family",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It forces patients to do high-intensity cardiovascular sprints",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It lowers body temperature to freezing",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Confronting someone with dementia with harsh reality invalidates their internal experience and repeatedly traumatizes them with lost reality.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q19",
-      "type": "multiple_choice",
-      "question": "What is the core therapeutic premise of Naomi Feil's Validation Therapy in dementia care?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Empathizing with and validating the emotional meaning behind the patient's delusion rather than arguing over factual accuracy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Administering high-dose sedatives whenever a patient speaks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Forcing the patient to sign a legal contract agreeing with the nurse",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Teaching the patient to memorize the names of all world capitals",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Validation therapy meets the patient in their emotional reality, acknowledging feelings (grief, pride, fear) to restore calm and dignity.",
+      "explanation": "Continuity Theory emphasizes adaptive persistence of self-concept and familiar patterns across transitions.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q20",
+      "id": "q_ap_ch6_6",
       "type": "multiple_choice",
-      "question": "How does a Snoezelen multisensory environment reduce behavioral agitation in moderate-to-severe dementia?",
+      "question": "Which retiree is most vulnerable to identity crisis after leaving work?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By providing gentle, unhurried sensory stimulation (fiber optics, tactile textures, soothing music) that bypasses damaged verbal centers to calm the limbic system",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "By subjecting the patient to loud sirens and strobe lights to shock the nervous system",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "By locking the patient in total pitch-black isolation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By forcing the patient to read medical textbooks",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Someone whose entire self-worth and social life were exclusively fused to one job title", "isCorrect": true },
+        { "id": "b", "text": "Someone with diverse hobbies, close friends, and volunteer roles outside work", "isCorrect": false },
+        { "id": "c", "text": "Someone who mentors junior colleagues part-time", "isCorrect": false },
+        { "id": "d", "text": "Someone who planned retirement with their spouse", "isCorrect": false }
       ],
-      "explanation": "Snoezelen stimulates residual non-verbal sensory pathways, soothing limbic anxiety and alleviating agitation without chemical restraint.",
+      "explanation": "Diversifying identity across multiple roles before retirement buffers against post-career role loss.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch6_7",
+      "type": "multiple_choice",
+      "question": "How do couples typically maintain high marital satisfaction after both partners retire?",
+      "options": [
+        { "id": "a", "text": "By explicitly renegotiating household chores, shared activities, and each partner's need for independent personal space", "isCorrect": true },
+        { "id": "b", "text": "By spending every single waking minute together without solo hobbies", "isCorrect": false },
+        { "id": "c", "text": "By avoiding any conversation about retirement expectations", "isCorrect": false },
+        { "id": "d", "text": "By keeping unequal chore loads unchanged without discussion", "isCorrect": false }
+      ],
+      "explanation": "Balancing togetherness with autonomy and clear household expectations prevents 'underfoot' friction.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q21",
-      "type": "multiple_choice",
-      "question": "What is 'sundowning' in neurocognitive disorders, and what environmental modification helps alleviate it?",
+      "id": "q_ap_ch6_8",
+      "type": "true_false",
+      "question": "Generativity—guiding and contributing to future generations—frequently remains strong well into the 60s, 70s, and 80s.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Late-afternoon/early-evening surges in confusion and agitation; turning on high-lumen, glare-free lights before dusk eliminates frightening shadows",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sleeping exclusively during daylight hours; solved by wearing sunglasses at midnight",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "An allergic reaction to sunset; cured by moving underground",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A sudden boost in cognitive IQ that occurs at sunset",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Sundowning is exacerbated by circadian disruption and fading twilight shadows; turning on high-contrast, glare-free illumination prevents visual illusions.",
+      "explanation": "True. Mentoring, caregiving, and civic stewardship sustain generativity throughout late life.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch6_9",
+      "type": "multiple_choice",
+      "question": "What made the Experience Corps program uniquely valuable as a public-health intervention?",
+      "options": [
+        { "id": "a", "text": "It simultaneously boosted elementary students' literacy while improving older volunteers' physical activity, executive function, and brain volume", "isCorrect": true },
+        { "id": "b", "text": "It paid retirees to watch educational videos alone at home", "isCorrect": false },
+        { "id": "c", "text": "It barred volunteers over age 65 from interacting with children", "isCorrect": false },
+        { "id": "d", "text": "It focused solely on crossword puzzles", "isCorrect": false }
+      ],
+      "explanation": "Experience Corps demonstrated reciprocal, intergenerational benefits for both youth and older adults.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q22",
+      "id": "q_ap_ch6_10",
       "type": "multiple_choice",
-      "question": "Why is installing a high-contrast colored toilet seat (e.g., navy blue on white porcelain) an effective environmental modification for older adults with dementia?",
+      "question": "What is an 'encore career'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Age-related contrast sensitivity loss causes white toilet bowls to blend invisibly into white floors, causing disorientation and falls",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Blue plastic emits magnetic waves that cure memory loss",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It prevents the bathroom door from closing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It forces older adults to undergo physical therapy",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "A purposeful second-act role in midlife or retirement focused on social impact, education, or community service", "isCorrect": true },
+        { "id": "b", "text": "Returning unwillingly to a hated assembly-line job at age 85", "isCorrect": false },
+        { "id": "c", "text": "Attending a second symphony concert in one week", "isCorrect": false },
+        { "id": "d", "text": "Complete withdrawal from all productive activity", "isCorrect": false }
       ],
-      "explanation": "Loss of contrast sensitivity makes white-on-white fixtures invisible; high contrast visual boundaries guide safe and independent toileting.",
+      "explanation": "Encore careers combine personal fulfillment, social contribution, and often modest income.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch6_11",
+      "type": "multiple_choice",
+      "question": "In the Rush Memory and Aging Project (Boyle et al.), how was high 'purpose in life' linked to late-life cognition?",
+      "options": [
+        { "id": "a", "text": "People with higher purpose showed better cognitive resilience even with comparable Alzheimer's brain pathology", "isCorrect": true },
+        { "id": "b", "text": "High purpose caused faster memory decline", "isCorrect": false },
+        { "id": "c", "text": "Purpose had zero association with health or longevity", "isCorrect": false },
+        { "id": "d", "text": "Purpose only mattered for people with PhDs", "isCorrect": false }
+      ],
+      "explanation": "Purpose in life predicts lower mortality, reduced stroke risk, and stronger cognitive reserve.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q23",
+      "id": "q_ap_ch6_12",
       "type": "multiple_choice",
-      "question": "What is 'mirror agnosia' in advanced Alzheimer's disease, and how should it be managed environmentally?",
+      "question": "What distinguishes Robert Stebbins's 'serious leisure' from passive leisure?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The inability to recognize one's own reflection, fearing a strange intruder is watching them; managed by removing or covering mirrors",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The ability to read text backwards with photographic memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "An eye disease causing glass to melt upon contact",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A delusion that one has turned into a glass window",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Serious leisure involves systematic skill building, perseverance, personal identity, and social worlds (e.g., choir, gardening, woodworking)", "isCorrect": true },
+        { "id": "b", "text": "Serious leisure means never smiling while doing a hobby", "isCorrect": false },
+        { "id": "c", "text": "Passive leisure requires intense physical and mental effort", "isCorrect": false },
+        { "id": "d", "text": "Watching 6 hours of reruns daily is serious leisure", "isCorrect": false }
       ],
-      "explanation": "Patients may perceive their aged reflection as an unfamiliar stranger; covering mirrors eliminates frightening delusions of intrusion.",
+      "explanation": "Serious leisure delivers mastery, flow, and social community comparable to rewarding work.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q24",
-      "type": "multiple_choice",
-      "question": "What is the primary mechanism of action of cholinesterase inhibitor medications (e.g., donepezil, rivastigmine) in early-to-moderate Alzheimer's disease?",
+      "id": "q_ap_ch6_13",
+      "type": "true_false",
+      "question": "Moderate, self-chosen volunteering (roughly 2–4 hours per week) is associated with lower hypertension, reduced depression, and lower mortality in older adults.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Inhibiting acetylcholinesterase to increase the concentration and duration of acetylcholine neurotransmission in surviving synapses",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dissolving all amyloid plaques within 48 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Stimulating the regrowth of 100 billion new cortical neurons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sedating the prefrontal cortex completely to stop all brain activity",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Cholinesterase inhibitors slow acetylcholine breakdown, offering modest temporary symptomatic stabilization of memory and attention.",
+      "explanation": "True. Meaningful, non-coerced volunteering consistently predicts better physical and psychological health.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch6_14",
+      "type": "multiple_choice",
+      "question": "What does the Okinawan concept of 'ikigai' refer to?",
+      "options": [
+        { "id": "a", "text": "A daily reason for living—blending personal joy, social connection, and usefulness", "isCorrect": true },
+        { "id": "b", "text": "Mandatory retirement at age 55", "isCorrect": false },
+        { "id": "c", "text": "Avoiding all neighborhood social groups", "isCorrect": false },
+        { "id": "d", "text": "A type of dementia medication", "isCorrect": false }
+      ],
+      "explanation": "Ikigai captures everyday purpose and social belonging across later adulthood.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch6_15",
+      "type": "multiple_choice",
+      "question": "In Atchley's retirement model, what happens during the 'reorientation' phase?",
+      "options": [
+        { "id": "a", "text": "The retiree takes stock of reality after disenchantment and builds sustainable new routines, hobbies, and social roles", "isCorrect": true },
+        { "id": "b", "text": "The retiree starts their very first childhood job", "isCorrect": false },
+        { "id": "c", "text": "The retiree experiences initial vacation-like euphoria", "isCorrect": false },
+        { "id": "d", "text": "The retiree refuses to leave the house permanently", "isCorrect": false }
+      ],
+      "explanation": "Reorientation is the constructive rebuilding phase leading into long-term stability.",
       "xpReward": 10,
       "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch6_16",
+      "type": "multiple_choice",
+      "question": "Why did Hill and Turiano's MIDUS study conclude that purpose in life protects longevity across ALL adult age groups—not just retirees?",
+      "options": [
+        { "id": "a", "text": "Higher purpose predicted lower mortality across young, middle-aged, and older adults alike over 14 years", "isCorrect": true },
+        { "id": "b", "text": "Purpose only helped people over age 90", "isCorrect": false },
+        { "id": "c", "text": "Purpose only mattered for retired CEOs", "isCorrect": false },
+        { "id": "d", "text": "MIDUS measured only physical height", "isCorrect": false }
+      ],
+      "explanation": "Having clear direction and meaningful engagement benefits survival across the entire adult lifespan.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch6_17",
+      "type": "true_false",
+      "question": "Programs like Osher Lifelong Learning Institutes (OLLI) show that older adults remain eager and capable learners when freed from rigid exam anxiety.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Discussion-rich, curiosity-driven learning thrives in late adulthood.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch6_18",
+      "type": "multiple_choice",
+      "question": "How can spirituality or religious community involvement support well-being in later life?",
+      "options": [
+        { "id": "a", "text": "By providing existential meaning, comforting rituals, and steady intergenerational social support", "isCorrect": true },
+        { "id": "b", "text": "By eliminating all physical aging", "isCorrect": false },
+        { "id": "c", "text": "By forcing social isolation", "isCorrect": false },
+        { "id": "d", "text": "By preventing any experience of grief", "isCorrect": false }
+      ],
+      "explanation": "Meaning-making frameworks and supportive faith/community networks buffer stress and loneliness.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch6_19",
+      "type": "multiple_choice",
+      "question": "If an older adult in a physically strenuous construction job retires at 64, what immediate change is commonly observed?",
+      "options": [
+        { "id": "a", "text": "Often an improvement in physical comfort and sleep once heavy bodily strain stops", "isCorrect": true },
+        { "id": "b", "text": "Instant severe cognitive collapse within 48 hours", "isCorrect": false },
+        { "id": "c", "text": "Permanent inability to walk", "isCorrect": false },
+        { "id": "d", "text": "Loss of all crystallized vocabulary", "isCorrect": false }
+      ],
+      "explanation": "Retirement's health impact depends heavily on the physical and psychological demands of the prior job.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch6_20",
+      "type": "multiple_choice",
+      "question": "Which everyday habit best reflects healthy retirement pacing?",
+      "options": [
+        { "id": "a", "text": "Combining structured meaningful commitments (e.g., mentoring, fitness, hobbies) with unhurried personal rest", "isCorrect": true },
+        { "id": "b", "text": "Packing every hour with stressful obligations so there is no downtime", "isCorrect": false },
+        { "id": "c", "text": "Spending 10 hours daily watching passive television alone", "isCorrect": false },
+        { "id": "d", "text": "Cutting off former coworkers immediately", "isCorrect": false }
+      ],
+      "explanation": "Balanced structure plus autonomy supports both mental vitality and relaxation.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

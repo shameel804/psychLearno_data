@@ -1,134 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_6",
-  "title": "Figurative Language: Irony, Sarcasm & Idiom Processing",
-  "description": "Evaluate how the brain parses non-literal meaning, contrasting the Standard Pragmatic Model with Gibbs' Direct Access Hypothesis and Theory of Mind circuits.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Figurative Meaning",
+  "title": "Grammatical Gender, Motion & Agency",
+  "description": "Test how obligatory grammar highlights object traits, motion paths, and causal responsibility.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Grammatical Framing",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Decoding Figurative Language \ud83c\udfad",
-      "content": "# The Non-Literal Brain\n\nEvery day, human discourse is saturated with non-literal language: metaphors, idioms, irony, and sarcasm. When someone says, *'Oh, fantastic weather!'* during a torrential downpour, how does our cognitive architecture extract the opposite meaning from the literal words?\n\nCognitive psycholinguists debate two competing architectures:\n\n### 1. The Standard Pragmatic Model (Grice & Searle):\n* **Serial Three-Stage Process**:\n  1. The listener first computes the literal meaning of the utterance.\n  2. The listener evaluates the literal meaning against the conversational context.\n  3. If the literal meaning is semantically or contextually anomalous (violating a Gricean maxim), the literal parse is discarded, and the listener computes the figurative interpretation.\n* **Prediction**: Figurative language should always take longer to process than literal language.\n\n### 2. The Direct Access Hypothesis (Raymond Gibbs):\n* When rich supportive context is present, listeners do **NOT** compute and reject a full literal interpretation first. Instead, contextual pragmatic expectations allow the brain to access the figurative meaning **immediately and directly** in parallel!\n* **Empirical Finding**: In rich contexts, reading times for sarcastic phrases are just as fast as literal sentences."
+      "title": "Thinking for Speaking",
+      "content": "Psycholinguist Dan Slobin proposed 'thinking for speaking': even if two languages can express the same ideas in principle, each grammar forces speakers to pay habitual attention to certain details every time they form a sentence. English forces you to mark tense ('walked' vs. 'walks'), Turkish forces evidentiality (whether you witnessed the event directly or heard about it), and Spanish or German forces grammatical gender on every noun."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Models of Figurative Processing \u23f1\ufe0f",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "What does Raymond Gibbs' Direct Access Hypothesis predict regarding the speed of figurative language comprehension?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "In supportive conversational contexts, figurative interpretations can be accessed immediately without a mandatory prior literal analysis",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Figurative language always takes exactly 5 seconds longer to process than literal text",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Literal meaning must always be rejected before any figurative thought occurs",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Human brains cannot understand sarcasm until age 40",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The Direct Access Hypothesis argues that rich pragmatic context bypasses a serial literal-first check, enabling immediate figurative comprehension.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Neurobiology of Sarcasm & Theory of Mind \ud83e\udde0\ud83d\udc65",
-      "content": "## Sarcasm Requires Mind-Reading\n\nSarcasm is not merely flouting the Maxim of Quality (stating the opposite of the truth); it is an intentional social attitude expressing mockery, disdain, or skepticism.\n\nTo understand sarcasm, the listener must engage **Theory of Mind (ToM)**\u2014mentalizing about the speaker's true internal beliefs, intentions, and social attitudes. Neuropsychological studies show that patients with lesions to the **ventromedial prefrontal cortex (vmPFC)** or individuals with Autism Spectrum Disorder (ASD) often struggle to decode sarcasm, taking sarcastic statements literally.\n\n### Hemispheric Division of Labor:\n* **Left Hemisphere**: Rapidly activates literal semantics.\n* **Right Hemisphere & Right Temporoparietal Junction (rTPJ)**: Evaluates speaker intent, emotional prosody, and contextual coherence to resolve the ironic twist."
+      "title": "Grammatical Gender & Object Associations",
+      "content": "In Spanish, 'bridge' ('el puente') is grammatically masculine, whereas in German ('die Brücke') it is feminine; conversely, 'key' is feminine in Spanish ('la llave') and masculine in German ('der Schlüssel'). Lera Boroditsky and colleagues asked Spanish and German speakers—tested entirely in English—to list adjectives for bridges and keys: German speakers described bridges as 'beautiful, elegant, fragile,' while Spanish speakers described them as 'big, dangerous, strong' (and vice versa for keys)."
     },
     {
-      "id": "s_l3_4",
+      "id": "s3",
+      "type": "tip",
+      "title": "Verb-Framed vs. Satellite-Framed Motion",
+      "content": "Leonard Talmy distinguished two ways languages package motion events. Satellite-framed languages like English pack manner into the verb and path into a particle ('She tiptoed out of the room'). Verb-framed languages like Spanish pack path into the main verb ('Salió de la habitación de puntillas' — 'She exited the room on tiptoes'), often omitting manner unless emphasized. Consequently, English speakers remember and gesture more about manner of motion."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Neurobiology of Sarcasm \ud83e\udde9",
-      "content": "",
+      "title": "Quick Check: Causal Agency Framing",
+      "content": "Examine how accidental events are remembered across languages.",
       "quizData": {
-        "id": "q_l3_2",
+        "id": "q_ch6_l3_1",
         "type": "multiple_choice",
-        "question": "Which brain networks are critically recruited to comprehend sarcastic utterances compared to literal statements?",
+        "question": "In Fausey and Boroditsky's studies of accidental events (e.g., accidentally spilling coffee), how did English speakers differ from Spanish and Japanese speakers on a subsequent memory test?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Theory of Mind networks, including the ventromedial prefrontal cortex and right temporoparietal junction, to infer speaker intentions",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Only the spinal motor reflexes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Primary visual cortex exclusively",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The cochlear hair cells of the left ear only",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "English speakers remembered WHO caused the accident better, whereas all groups remembered intentional agents equally well", "isCorrect": true },
+          { "id": "b", "text": "English speakers forgot intentional agents completely", "isCorrect": false },
+          { "id": "c", "text": "Spanish speakers could not see the person in the video", "isCorrect": false },
+          { "id": "d", "text": "Japanese speakers blamed inanimate objects for intentional crimes", "isCorrect": false }
         ],
-        "explanation": "Comprehending sarcasm requires mentalizing\u2014inferring that the speaker believes the opposite of what they stated\u2014recruiting ToM circuits in the vmPFC and rTPJ.",
+        "explanation": "English tends to use agentive phrasing even for accidents ('John broke the vase'), whereas Spanish and Japanese prefer non-agentive phrasing ('Se rompió el florero'). This habitual framing selectively boosted English speakers' memory for accidental agents.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l3_5",
-      "type": "exercise",
-      "title": "Idiom Processing: Hybrid Models \ud83d\udce6",
-      "content": "## How Does the Brain Store Idioms?\n\nHow do we process frozen idiomatic expressions like *'kick the bucket'* or *'spill the beans'*?\n\n* **Lexical Representation Hypothesis**: Idioms are stored as gigantic, multi-word lexical entries (like big words) retrieved holistically from the mental lexicon.\n* **Configuration Hypothesis (Cacciari & Glucksberg)**: The brain processes an idiom word-by-word literally until it hits the **idiom key** (the point where the figurative configuration is recognized, e.g., 'spill the...' -> 'beans!'), which triggers immediate figurative retrieval.\n\nModern eye-tracking shows that familiar idioms are read faster than literal controls, confirming that idioms enjoy privileged, accelerated lexical access."
+      "id": "s5",
+      "type": "text",
+      "title": "Real-World Consequences of Framing",
+      "content": "Causal agency framing extends even within a single language. When participants read a news report using agentive language ('Justin Timberlake ripped the bodice') vs. non-agentive language ('The bodice ripped'), readers assigned significantly greater financial blame and punishment to the person in the agentive condition—even when watching the exact same video!"
     },
     {
-      "id": "s_l3_6",
-      "type": "quiz",
-      "title": "Quick Check: Idiom Comprehension \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_3",
-        "type": "multiple_choice",
-        "question": "What eye-tracking pattern is observed when skilled readers encounter highly familiar idioms (e.g., 'bite the bullet') compared to matched literal phrases?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Significantly shorter fixation durations and fewer regressions, reflecting accelerated retrieval of stored idiomatic configurations",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Massive reading slowdown with confusion lasting 20 seconds",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Complete inability to read the following sentence",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Identical eye fixation patterns down to the microsecond",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Highly familiar idioms are processed with remarkable efficiency, showing shorter gaze durations due to holistic lexicalized activation.",
-        "xpReward": 10
-      }
+      "id": "s6",
+      "type": "warning",
+      "title": "Replication & Nuance in Gender Studies",
+      "content": "Not all grammatical gender findings replicate uniformly across every task; effects are strongest when tasks invite semantic elaboration or when grammatical gender is salient, and weaker on purely speeded low-level visual tasks. Modern cognitive science treats grammatical framing as an attentional bias, not an iron cage."
     }
   ]
 }

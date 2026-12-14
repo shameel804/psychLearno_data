@@ -1,670 +1,282 @@
 {
   "id": "quiz_ch_1",
   "chapterId": "ch_1",
-  "title": "Chapter 1 Mastery Quiz: Foundations of Interpersonal Attraction",
-  "description": "Test your mastery of propinquity, mere exposure, similarity-attraction law, and reciprocal liking dynamics.",
+  "title": "Chapter 1 Mastery Quiz",
+  "description": "Test your knowledge of proximity, mere exposure, similarity vs. complementarity, attractiveness halos, matching, and reciprocity.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch1_q1",
+      "id": "q_ar_ch1_1",
       "type": "multiple_choice",
-      "question": "What did Festinger, Schachter, and Back (1950) discover about residents living near stairwells in Westgate West?",
+      "question": "What did Festinger, Schachter, and Back's Westgate West housing study show about 'functional distance'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They had the fewest friends due to excessive noise",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "They developed significantly more friends on upper floors due to functional distance",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "They were more likely to drop out of university",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They exhibited severe deindividuation",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Architectural layouts that cause people to cross paths frequently (next-door units, stairways, mailboxes) strongly predict friendship formation", "isCorrect": true },
+        { "id": "b", "text": "Only people living miles apart become close friends", "isCorrect": false },
+        { "id": "c", "text": "Physical layout has zero effect on social ties", "isCorrect": false },
+        { "id": "d", "text": "Corner apartments had the most friends", "isCorrect": false }
       ],
-      "explanation": "Functional distance—architectural design that dictates everyday traffic—led residents near stairwells to encounter upper-floor residents constantly, catalyzing friendships.",
+      "explanation": "Repeated unplanned encounters make interaction effortless and spark familiarity.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q2",
+      "id": "q_ar_ch1_2",
       "type": "multiple_choice",
-      "question": "Which term refers to physical or spatial closeness between individuals?",
+      "question": "Why does Robert Zajonc's 'mere exposure effect' increase liking for familiar stimuli?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Homophily",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Propinquity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Entitativity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Consensual validation",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Repeated neutral exposure enhances perceptual fluency and signals safety, generating positive affect", "isCorrect": true },
+        { "id": "b", "text": "Familiarity triggers anxious uncertainty", "isCorrect": false },
+        { "id": "c", "text": "People prefer total strangers they have never seen", "isCorrect": false },
+        { "id": "d", "text": "Exposure works only when people argue loudly", "isCorrect": false }
       ],
-      "explanation": "Propinquity is the technical psychological term for physical or geographical proximity.",
+      "explanation": "Smooth cognitive processing feels subtly pleasant unless the initial stimulus is already disliked.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q3",
+      "id": "q_ar_ch1_3",
       "type": "multiple_choice",
-      "question": "What did Robert Zajonc's (1968) experiments with Turkish words and Chinese ideographs prove?",
+      "question": "In Theodore Mita's mirror-vs.-camera photo study, why did participants prefer their mirror-reversed photo while their friends preferred their unreversed camera photo?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Repetition causes cognitive fatigue and hatred",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Mere repeated exposure to a neutral stimulus increases positive evaluation of it",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "People only like words they can translate",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Subliminal perception is a myth",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Each group preferred the version they were most familiar with through repeated exposure", "isCorrect": true },
+        { "id": "b", "text": "Friends disliked the participant's real face", "isCorrect": false },
+        { "id": "c", "text": "Mirrors always make noses look smaller", "isCorrect": false },
+        { "id": "d", "text": "Camera lenses reverse lighting", "isCorrect": false }
       ],
-      "explanation": "Zajonc demonstrated the Mere Exposure Effect: repeated encounter increases familiarity and positive affective appraisal.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q4",
-      "type": "multiple_choice",
-      "question": "Why does perceptual fluency increase attraction toward familiar faces?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It increases pupil dilation by 50%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The brain processes familiar stimuli with cognitive ease, which produces a subtle positive affect",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It forces the amygdala to shut down entirely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It stimulates immediate testosterone release",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Familiar stimuli require less neural energy to process; this subjective ease is experienced as pleasant and misattributed as liking.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q5",
-      "type": "multiple_choice",
-      "question": "Under what condition does repeated exposure to a person AMPLIFY dislike rather than fondness?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "When the initial impression is neutral",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "When the initial impression is strongly negative",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "When the person wears blue clothing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "When the person is from another country",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mere exposure only increases liking when the baseline is neutral or positive. If initial interaction is hostile or aversive, repetition intensifies hatred.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q6",
-      "type": "multiple_choice",
-      "question": "In Mita et al. (1977), why did participants prefer their own mirror image while their friends preferred their true photograph?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Mirror images are objectively more symmetrical",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Each party preferred the specific perspective they had the highest repeated exposure to",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Friends deliberately chose the worse photograph",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "True photographs cause retina distortion",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The mirror study is a classic demonstration of mere exposure: individuals see their mirror reflection daily, while external friends see their true perspective.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q7",
-      "type": "multiple_choice",
-      "question": "What did Donn Byrne's (1971) 'phantom other' experiments demonstrate?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Opposites attract across all attitude dimensions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Attraction is a positive linear function of the proportion of shared attitudes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Attitude similarity only matters for identical twins",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Attraction drops once similarity exceeds 40%",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Byrne's Law of Attraction proved that attraction scales directly with the proportion of similar attitudes shared with the target.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q8",
-      "type": "multiple_choice",
-      "question": "What is the sociological and psychological term for the tendency to associate with similar others?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Heterophily",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Homophily",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Koinophilia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Entitativity",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Homophily (literally 'love of the same') is the universal tendency to form social ties with people similar in attitudes, background, and traits.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q9",
-      "type": "multiple_choice",
-      "question": "According to Heider's Balance Theory, why is attitude similarity with a partner psychologically rewarding?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It preserves psychological harmony and cognitive consistency",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It proves our parents were mistaken",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It causes sensory adaptation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It creates sudden misattribution of arousal",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Balance Theory posits that agreeing with someone we like creates a balanced, harmonious cognitive triad with zero dissonance.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q10",
-      "type": "multiple_choice",
-      "question": "Which psychological mechanism explains why someone sharing our philosophical beliefs boosts our self-esteem?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Consensual validation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Social loafing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Deindividuation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Bystander apathy",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Consensual validation occurs when another person's agreement confirms our perspective, validating our competence and reality.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q11",
-      "type": "multiple_choice",
-      "question": "What does the Matching Hypothesis (Walster et al., 1966) predict about long-term romantic pairings?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "People marry those with diametrically opposite physical looks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "People pair with partners whose perceived physical attractiveness roughly equals their own",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Men always marry women 10 years older",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Physical attractiveness plays zero role in partner selection",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Matching Hypothesis states that despite desiring the most attractive individuals, people realistically pair with partners of similar attractiveness to avoid rejection.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q12",
-      "type": "multiple_choice",
-      "question": "What did Curtis and Miller (1986) find when they led Person A to falsely believe Person B liked them?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Person A became arrogant and insulted Person B",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Person A acted warmer and more agreeable, which caused Person B to genuinely like them back",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Person B became suspicious and ran away",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Both partners developed severe anxiety",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "This confirmed the self-fulfilling prophecy of reciprocal liking: expecting to be liked prompts warmer behavior, eliciting genuine affection.",
+      "explanation": "You see your mirror reflection daily; friends see your unreversed face daily—pure mere exposure!",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q13",
-      "type": "multiple_choice",
-      "question": "In Aronson and Linder's (1965) gain-loss experiment, which condition elicited the HIGHEST attraction toward the evaluator?",
+      "id": "q_ar_ch1_4",
+      "type": "true_false",
+      "question": "If you strongly dislike an irritating neighbor on day one, seeing them repeatedly every morning will reliably make you fall in love with them.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Consistently positive evaluations across all sessions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Initially critical evaluations that gradually shifted to highly positive (Gain)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Consistently negative evaluations throughout",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Initially positive evaluations that became critical (Loss)",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "The Gain condition produced the highest liking because earning the praise of an initial skeptic provides cathartic anxiety relief and feels authentic.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q14",
-      "type": "multiple_choice",
-      "question": "In Aronson and Linder's study, which condition produced the LOWEST liking (greatest hostility)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Consistently negative feedback",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Loss condition (initially high praise that deteriorated into criticism)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Consistently neutral feedback",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Immediate silence",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Loss condition is experienced as a stinging betrayal; losing someone's approval hurts more than continuous disapproval.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q15",
-      "type": "multiple_choice",
-      "question": "How does anticipated future interaction affect our evaluation of a stranger (Darley & Berscheid, 1967)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "We proactively search for their faults",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "We prime ourselves to like them and rate them more favorably before ever meeting",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "We ignore them completely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "We experience intense deindividuation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "To minimize anticipated awkwardness and cognitive dissonance, people spontaneously find reasons to like prospective interaction partners.",
+      "explanation": "False. Mere exposure amplifies neutral or mildly positive stimuli; repeated exposure to negative/annoying stimuli often increases irritation.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q16",
+      "id": "q_ar_ch1_5",
       "type": "multiple_choice",
-      "question": "In digital environments, what acts as the modern functional equivalent of architectural propinquity?",
+      "question": "What did Donn Byrne's attraction experiments demonstrate about shared attitudes?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Algorithmic visibility in shared group chats, Discord servers, and recurring social feeds",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Owning the exact same brand of computer hardware",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sending automated email spam",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Deleting one's social media accounts",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Attraction increases linearly with the proportion of attitudes two people share", "isCorrect": true },
+        { "id": "b", "text": "People like strangers best when they share 0% of attitudes", "isCorrect": false },
+        { "id": "c", "text": "Attitude similarity lowers liking", "isCorrect": false },
+        { "id": "d", "text": "Only height similarity matters", "isCorrect": false }
       ],
-      "explanation": "Frequent incidental digital appearances in group chats or mutual feeds recreate functional distance online.",
+      "explanation": "Similarity validates our worldview and predicts smooth, rewarding companionship.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q17",
+      "id": "q_ar_ch1_6",
       "type": "multiple_choice",
-      "question": "In what specific domain does behavioral complementarity (opposites attracting) sometimes work successfully in a couple?",
+      "question": "What is Milton Rosenbaum's 'repulsion hypothesis'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Core moral and religious values",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Fundamental political convictions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Task roles and daily household chore preferences (e.g., cook vs. cleaner)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt4",
-          "text": "Life goals and financial philosophies",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Rather than simply seeking similarity, people actively dislike and avoid discovering sharp attitude dissimilarity", "isCorrect": true },
+        { "id": "b", "text": "Opposites attract magnetically in every domain", "isCorrect": false },
+        { "id": "c", "text": "Physical proximity repels neighbors", "isCorrect": false },
+        { "id": "d", "text": "Attractive people are always rejected", "isCorrect": false }
       ],
-      "explanation": "Complementarity is functional in behavioral tasks, but similarity is paramount in core values and personality.",
+      "explanation": "Discovering jarring disagreement often triggers swift avoidance before deeper bonding occurs.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q18",
+      "id": "q_ar_ch1_7",
       "type": "multiple_choice",
-      "question": "What did Back, Schmukle, and Egloff (2008) discover during random university seat assignments?",
+      "question": "What did Diane Felmlee mean by 'fatal attractions' in dating?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Students who sat in the same row were significantly more likely to become friends one year later",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Seat location had zero impact on friendship",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Students preferred friends sitting across the room",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Front-row students were universally despised",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Traits that seem excitingly opposite early on (e.g., 'wildly spontaneous') often become the exact traits that drive later breakups ('unreliable')", "isCorrect": true },
+        { "id": "b", "text": "Falling in love at a dangerous cliff", "isCorrect": false },
+        { "id": "c", "text": "Liking someone with identical values", "isCorrect": false },
+        { "id": "d", "text": "Meeting through mutual friends", "isCorrect": false }
       ],
-      "explanation": "Even arbitrary classroom seating creates micro-propinquity that predicts long-term friendship formation.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q19",
-      "type": "multiple_choice",
-      "question": "Why does uncalibrated, constant flattery sometimes backfire in building attraction?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It triggers the mere exposure effect prematurely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "It is perceived as ingratiation, lacking credibility and discernment",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It raises blood cortisol levels to lethal amounts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It causes facial fluctuating asymmetry",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Indiscriminate flattery lacks informational value and is viewed with suspicion as manipulative ingratiation.",
+      "explanation": "Extreme differences that feel novel in month one frequently create friction in year two.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q20",
-      "type": "multiple_choice",
-      "question": "What role does evolutionary safety play in the Mere Exposure Effect?",
+      "id": "q_ar_ch1_8",
+      "type": "true_false",
+      "question": "Assortative mating research shows long-term couples tend to be more similar than random pairs on education, core values, and lifestyle habits—and do not simply represent 'opposites attracting.'",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Novel stimuli signal potential danger; repeated benign exposure signals safety to the primitive limbic system",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Evolution favors mating only with strangers from other continents",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Familiar stimuli trigger adrenaline surges",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Ancestral humans never encountered the same person twice",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "In ancestral environments, unfamiliar stimuli were presumed dangerous until proven harmless through repeated exposure.",
+      "explanation": "True. Similarity is a pervasive foundation of assortative mating.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch1_q21",
+      "id": "q_ar_ch1_9",
       "type": "multiple_choice",
-      "question": "If a couple has an extreme mismatch in physical attractiveness, how is relationship stability typically maintained?",
+      "question": "What does Karen Dion's 'what is beautiful is good' stereotype (attractiveness halo effect) describe?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It is never maintained; they always divorce within a week",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Through compensatory assets such as high wealth, social status, or extraordinary charisma",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "By forcing the more attractive partner to wear a mask",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Through legal court mandates",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Automatically assuming physically attractive people also possess positive traits like warmth, competence, and social skill", "isCorrect": true },
+        { "id": "b", "text": "Believing attractive people are always dishonest", "isCorrect": false },
+        { "id": "c", "text": "Ignoring physical appearance completely", "isCorrect": false },
+        { "id": "d", "text": "Preferring asymmetrical distorted faces", "isCorrect": false }
       ],
-      "explanation": "Social exchange theory shows that severe discrepancies in physical attractiveness are balanced by compensatory status, wealth, or warmth.",
+      "explanation": "Physical attractiveness biases snap personality judgments across social, hiring, and courtroom settings.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ar_ch1_10",
+      "type": "multiple_choice",
+      "question": "What did Judith Langlois's infant-gaze and composite-face experiments reveal?",
+      "options": [
+        { "id": "a", "text": "Even young infants look longer at attractive faces, and mathematically averaged composite faces are rated more attractive than most individual faces", "isCorrect": true },
+        { "id": "b", "text": "Infants prefer scrambled cartoons over human faces", "isCorrect": false },
+        { "id": "c", "text": "Averaged faces look bizarre and unattractive", "isCorrect": false },
+        { "id": "d", "text": "Only adults aged 30+ notice facial symmetry", "isCorrect": false }
+      ],
+      "explanation": "Averageness (prototypicality) and symmetry are processed fluently and rated attractive early in life.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch1_q22",
+      "id": "q_ar_ch1_11",
       "type": "multiple_choice",
-      "question": "Which famous social psychologist conducted the Westgate housing study on propinquity alongside Schachter and Back?",
+      "question": "What does the 'matching hypothesis' predict about real-world romantic couples?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Leon Festinger",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "B.F. Skinner",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Carl Jung",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sigmund Freud",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "People tend to end up with partners similar to their own overall level of social desirability, balancing appeal against rejection risk", "isCorrect": true },
+        { "id": "b", "text": "Everyone refuses to date anyone unless they look like a supermodel", "isCorrect": false },
+        { "id": "c", "text": "Couples always match on exact shoe size", "isCorrect": false },
+        { "id": "d", "text": "Rejection fear plays zero role in partner choice", "isCorrect": false }
       ],
-      "explanation": "Leon Festinger, Stanley Schachter, and Kurt Back published the seminal 1950 Westgate propinquity research.",
+      "explanation": "Realistic choice balances ideal preferences with mutual reciprocation likelihood.",
       "xpReward": 10,
       "difficulty": 1
+    },
+    {
+      "id": "q_ar_ch1_12",
+      "type": "multiple_choice",
+      "question": "How did Douglas Kenrick's contrast-effect experiments show media affects relationship perception?",
+      "options": [
+        { "id": "a", "text": "Viewing idealized models temporarily lowered ratings of ordinary partners' attractiveness", "isCorrect": true },
+        { "id": "b", "text": "Viewing models made people rate ordinary partners higher", "isCorrect": false },
+        { "id": "c", "text": "Media images had zero effect on judgments", "isCorrect": false },
+        { "id": "d", "text": "Contrast effects lasted 20 years permanently", "isCorrect": false }
+      ],
+      "explanation": "Unrealistic social comparisons shift reference standards downward for real-world partners and oneself.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ar_ch1_13",
+      "type": "true_false",
+      "question": "Getting to know someone's kindness, humor, and trustworthiness can measurably increase how physically attractive their peers rate them.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Kniffin and Wilson's studies show prosocial character creates a reverse halo on physical attractiveness.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ar_ch1_14",
+      "type": "multiple_choice",
+      "question": "What did Curtis and Miller's (1986) reciprocity-of-liking experiment show?",
+      "options": [
+        { "id": "a", "text": "Merely believing a partner liked you caused you to act warmer, leading the partner to genuinely like you more (self-fulfilling prophecy)", "isCorrect": true },
+        { "id": "b", "text": "Believing someone likes you makes you act rude", "isCorrect": false },
+        { "id": "c", "text": "Reciprocity works only with strangers you never meet", "isCorrect": false },
+        { "id": "d", "text": "People dislike anyone who likes them", "isCorrect": false }
+      ],
+      "explanation": "Expecting warmth elicits warm behavior in return, creating genuine mutual liking.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ar_ch1_15",
+      "type": "multiple_choice",
+      "question": "In Aronson and Linder's gain-loss theory of attraction, which pattern produced the LOWEST liking (worst reaction)?",
+      "options": [
+        { "id": "a", "text": "Loss: starting out warmly praising and then turning cold and critical", "isCorrect": true },
+        { "id": "b", "text": "Gain: starting mildly critical and warming up to praise", "isCorrect": false },
+        { "id": "c", "text": "Constant mild positivity", "isCorrect": false },
+        { "id": "d", "text": "Constant polite neutrality", "isCorrect": false }
+      ],
+      "explanation": "Losing someone's initial affection hurts even more than consistent mild negativity.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ar_ch1_16",
+      "type": "multiple_choice",
+      "question": "According to Elaine Walster's experiments, who was rated MOST desirable in dating?",
+      "options": [
+        { "id": "a", "text": "Someone who is 'selectively hard to get'—discerning with most people, yet clearly warm and interested in YOU", "isCorrect": true },
+        { "id": "b", "text": "Someone who acts uniformly cold and rejecting to everyone", "isCorrect": false },
+        { "id": "c", "text": "Someone who expresses identical romantic eagerness to every stranger indiscriminately", "isCorrect": false },
+        { "id": "d", "text": "Someone who never responds at all", "isCorrect": false }
+      ],
+      "explanation": "Selective warmth combines perceived high standards with genuine personal reciprocity.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ar_ch1_17",
+      "type": "multiple_choice",
+      "question": "Why did physical attractiveness predict second-date desire so strongly in Walster's 1966 Computer Dance study?",
+      "options": [
+        { "id": "a", "text": "In brief first-impression settings with little time to learn deeper character, visual cues dominate snap judgments", "isCorrect": true },
+        { "id": "b", "text": "Participants were forbidden from talking", "isCorrect": false },
+        { "id": "c", "text": "Personality never matters after date one", "isCorrect": false },
+        { "id": "d", "text": "Computer matching used random birthdays", "isCorrect": false }
+      ],
+      "explanation": "Initial screening leans heavily on visible cues, whereas long-term bonding shifts toward warmth, similarity, and responsiveness.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ar_ch1_18",
+      "type": "true_false",
+      "question": "Perceived similarity with a partner early in dating can be even higher than objective similarity—and feeling understood strongly boosts early satisfaction.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Early idealization often inflates perceived alignment.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ar_ch1_19",
+      "type": "multiple_choice",
+      "question": "How can an apartment building encourage natural friendships among new residents?",
+      "options": [
+        { "id": "a", "text": "Create shared mailboxes, inviting courtyard seating, and central laundry/coffee spaces along common walking routes", "isCorrect": true },
+        { "id": "b", "text": "Build separate private elevators for every unit", "isCorrect": false },
+        { "id": "c", "text": "Eliminate all common hallways and lounges", "isCorrect": false },
+        { "id": "d", "text": "Forbid neighbors from making eye contact", "isCorrect": false }
+      ],
+      "explanation": "Reducing functional distance creates effortless repeated exposure.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ar_ch1_20",
+      "type": "multiple_choice",
+      "question": "Why does 'love-bombing' (overwhelming flattery in week one) carry relational risk?",
+      "options": [
+        { "id": "a", "text": "Unrealistic early idealization is hard to sustain and often sets up a painful 'loss' drop later when everyday flaws appear", "isCorrect": true },
+        { "id": "b", "text": "Compliments are illegal on first dates", "isCorrect": false },
+        { "id": "c", "text": "It eliminates all mere exposure", "isCorrect": false },
+        { "id": "d", "text": "It guarantees 50-year marital bliss", "isCorrect": false }
+      ],
+      "explanation": "Steady, grounded warmth builds durable trust without whiplash.",
+      "xpReward": 10,
+      "difficulty": 2
     }
   ]
 }

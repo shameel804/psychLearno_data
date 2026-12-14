@@ -1,7 +1,7 @@
 {
   "id": "sq_anxiety_and_mood_disorders_3",
-  "title": "The Master Clinician Speed Gauntlet: From Mood Cycles to Bipolar States",
-  "triggerChapterIndex": 5,
+  "title": "Psychopharmacology & CBT Rapid Sprint",
+  "triggerChapterIndex": 7,
   "metadata": {
     "type": "speed"
   },
@@ -9,211 +9,69 @@
     {
       "id": "sq3_q1",
       "type": "multiple_choice",
-      "question": "True or False: Under DSM-5-TR, a Major Depressive Episode strictly requires at least 2 consecutive weeks of symptoms, with at least one symptom being depressed mood or anhedonia.",
+      "question": "Why are SSRIs preferred over benzodiazepines for long-term maintenance treatment of Generalized Anxiety Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Only true in geriatric patients",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Only true if accompanied by panic attacks",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "SSRIs treat comorbid depression and lack tolerance, physical dependence, and withdrawal seizure risks", "isCorrect": true },
+        { "id": "b", "text": "SSRIs eliminate anxiety within 30 minutes of the first pill", "isCorrect": false },
+        { "id": "c", "text": "Benzodiazepines are ineffective for acute panic", "isCorrect": false },
+        { "id": "d", "text": "SSRIs require zero dose titration", "isCorrect": false }
       ],
-      "explanation": "True: DSM-5-TR mandates at least 2 weeks of at least 5 of 9 symptoms, including depressed mood or anhedonia.",
-      "xpReward": 20,
+      "explanation": "SSRIs/SNRIs provide safe long-term anxiolytic efficacy without the dependence, cognitive slowing, or withdrawal risks of chronic benzodiazepines.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
       "id": "sq3_q2",
       "type": "multiple_choice",
-      "question": "In Aaron Beck's Negative Cognitive Triad of Depression, which three domains are target to negative automated schemas?",
+      "question": "Which mood stabilizer is uniquely documented to reduce suicide mortality in Bipolar Disorder and requires regular monitoring of serum levels, renal function, and thyroid function?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Self, the World (experiences), and the Future",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Parents, Siblings, and Peers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Memory, Attention, and Perception",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Money, Status, and Power",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Lithium", "isCorrect": true },
+        { "id": "b", "text": "Buspirone", "isCorrect": false },
+        { "id": "c", "text": "Propranolol", "isCorrect": false },
+        { "id": "d", "text": "Hydroxyzine", "isCorrect": false }
       ],
-      "explanation": "Beck's triad consists of pervasive negative automated schemas regarding the Self, the World, and the Future.",
-      "xpReward": 20,
-      "difficulty": 1
+      "explanation": "Lithium has a narrow therapeutic index (0.6–1.2 mEq/L) and strong anti-suicidal evidence, requiring renal and thyroid monitoring.",
+      "xpReward": 15,
+      "difficulty": 2
     },
     {
       "id": "sq3_q3",
       "type": "multiple_choice",
-      "question": "What clinical phenomenon explains why SSRIs increase synaptic serotonin within hours, yet clinical depression relief requires 3 to 6 weeks?",
+      "question": "Dietary tyramine (aged cheeses, cured meats, tap beer) can trigger a hypertensive crisis when combined with which antidepressant class?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Therapeutic Lag Paradox (delayed downstream neuroplastic remodeling, BDNF release, and receptor sensitivity changes)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Serotonin is instantly destroyed by liver enzymes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "SSRIs are completely inactive until 30 days have passed",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Depression is caused by a bacterial virus",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Monoamine Oxidase Inhibitors (MAOIs)", "isCorrect": true },
+        { "id": "b", "text": "SSRIs", "isCorrect": false },
+        { "id": "c", "text": "SNRIs", "isCorrect": false },
+        { "id": "d", "text": "Bupropion", "isCorrect": false }
       ],
-      "explanation": "The therapeutic lag demonstrates that depression recovery requires neuroplastic adaptations and BDNF-mediated synaptogenesis, not just neurotransmitter availability.",
-      "xpReward": 20,
+      "explanation": "MAOIs block intestinal and hepatic breakdown of dietary tyramine, causing massive norepinephrine release and dangerous blood pressure spikes.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
       "id": "sq3_q4",
       "type": "multiple_choice",
-      "question": "What diagnostic duration separates Persistent Depressive Disorder (Dysthymia) from an acute Major Depressive Episode in adults?",
+      "question": "Which antidepressant uniquely inhibits dopamine and norepinephrine reuptake (NDRI), avoids sexual side effects, and is contraindicated in eating disorders/seizure disorders?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "PDD requires chronic low-grade depressed mood for at least 2 years without gaps exceeding 2 months",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "PDD only lasts for 3 days",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "PDD requires 10 consecutive years of hospitalization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "PDD only occurs after age 70",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Bupropion", "isCorrect": true },
+        { "id": "b", "text": "Fluoxetine", "isCorrect": false },
+        { "id": "c", "text": "Venlafaxine", "isCorrect": false },
+        { "id": "d", "text": "Amitriptyline", "isCorrect": false }
       ],
-      "explanation": "Persistent Depressive Disorder is defined by chronic depressed mood for at least 2 years in adults (1 year in children/adolescents).",
-      "xpReward": 20,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q5",
-      "type": "multiple_choice",
-      "question": "A patient with chronic dysthymia experiences an acute, severe plunge into a Major Depressive Episode. What is the clinical term for this presentation?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Double Depression",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cyclothymic Shock",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Bipolar I Mania",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Catatonic Schizophrenia",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Double depression is the superposition of an acute major depressive episode onto a baseline of persistent depressive disorder.",
-      "xpReward": 20,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q6",
-      "type": "multiple_choice",
-      "question": "According to Lyn Abramson's Reformulated Learned Helplessness model, what attributional style creates high vulnerability to depression following failure?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Attributing negative events to Internal, Stable, and Global causes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Attributing negative events to External, Unstable, and Specific causes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Self-serving optimistic bias",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Blaming statistical probability exclusively",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Internal ('My fault'), Stable ('Never change'), and Global ('Ruins everything') attributions generate pervasive hopelessness.",
-      "xpReward": 20,
+      "explanation": "Bupropion spares serotonin (avoiding sexual dysfunction) but lowers the seizure threshold, making it contraindicated in bulimia/anorexia and epilepsy.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq3_q7",
-      "type": "multiple_choice",
-      "question": "A depressed patient reports feeling lead-like heaviness in her arms and legs, sleeps 11 hours a day, gains 10 pounds from carbohydrate cravings, but smiles when visited by her sister. What specifier applies?",
+      "id": "sq3_q5",
+      "type": "true_false",
+      "question": "True or False: Combining an MAOI with an SSRI can trigger life-threatening Serotonin Syndrome.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Major Depressive Disorder, With Atypical Features",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Major Depressive Disorder, With Melancholic Features",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Major Depressive Disorder, With Catatonia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Adjustment Disorder With Depressed Mood",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "True", "isCorrect": true },
+        { "id": "b", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Preserved mood reactivity paired with leaden paralysis, hypersomnia, and hyperphagia defines the Atypical Features specifier.",
-      "xpReward": 20,
+      "explanation": "Dual serotonergic blockade and MAO inhibition causes dangerous serotonin excess (autonomic instability, hyperthermia, clonus, agitation).",
+      "xpReward": 15,
       "difficulty": 1
     }
   ]

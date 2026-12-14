@@ -1,99 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_6",
-  "title": "The Serial Position Effect: Primacy & Recency Mechanisms",
-  "description": "Analyze Glanzer & Cunitz's classic dissociation proving separate short-term and long-term stores via serial position curves.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Serial Dynamics",
+  "title": "Theories of Forgetting & Motivated Suppression",
+  "description": "Compare decay, interference, cue failure, and Anderson's Think/No-Think active suppression.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Forgetting Mechanisms",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "The U-Shaped Serial Position Curve 📈",
-      "content": "# Why Order Dictates Memory\n\nWhen people are asked to recall an unstructured list of 20 to 30 words in any order (**free recall**), the probability of recalling any given word follows a classic, universal **U-shaped serial position curve** (Murdock, 1962):\n\n### The Two Asymmetric Peaks:\n1. **The Primacy Effect**: Items presented at the very beginning of the list are recalled with high probability.\n2. **The Recency Effect**: Items presented at the very end of the list are recalled with the highest probability of all.\n3. **The Asymptote (Middle Trough)**: Items presented in the middle of the list suffer dismal recall rates (often dropping below 25%).\n\n| Curve Component | Position in List | Primary Memory System Responsible | Experimental Manipulation That Abolishes It |\n| :--- | :--- | :--- | :--- |\n| **Primacy Effect** | Beginning items | **Long-Term Memory (LTM)** via extra rehearsal | Faster presentation rate (e.g., 0.5 sec/word) |\n| **Middle Items** | Intermediate items | Suffer proactive AND retroactive interference | None (unless rendered distinct) |\n| **Recency Effect** | Final items | **Short-Term Memory (STM)** buffer freshness | 30-second filled arithmetic delay before recall |"
+      "title": "Why We Forget: Decay vs. Interference",
+      "content": "Early theories blamed passive **trace decay** over time. Yet Jenkins and Dallenbach (1924) showed people forget *far less* during 8 hours of sleep than 8 hours awake—proving **interference** from intervening mental activity, not mere clock time, drives much forgetting."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Check: Serial Position Anatomy 📊",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "What cognitive mechanism is responsible for the 'Primacy Effect' in free recall?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Early items receive more dedicated maintenance rehearsal cycles without competition, facilitating transfer into Long-Term Memory",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Early items remain stored in the visual iconic register for 20 minutes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Early items are processed exclusively in the cerebellum",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The primacy effect is an optical illusion",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Early items arrive in an empty short-term memory, allowing uninterrupted rehearsal that encodes them into long-term memory.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Glanzer & Cunitz (1966): The Double Dissociation 🔬",
-      "content": "## Proving Two Stores in a Single Paradigm\n\nIn 1966, **Murray Glanzer and Anita Cunitz** executed one of the most elegant double dissociation experiments in psychology:\n\n### Experiment 1: Abolishing the Recency Effect\n* Participants heard a 15-word list.\n* **Condition A (Immediate Recall)**: Strong primacy and robust recency.\n* **Condition B (30-second Delay with Counting)**: Participants counted backwards by threes for 30 seconds before recall.\n* **Result**: The **recency effect vanished completely**, while the primacy effect was **100% unaffected**! Counting backwards displaced items from the finite short-term memory buffer.\n\n### Experiment 2: Abolishing the Primacy Effect\n* Glanzer & Cunitz increased the speed of word presentation from 3 seconds per word to **1 word per second**.\n* **Result**: The **primacy effect dropped drastically** (because participants had no time to rehearse early items into LTM), while the **recency effect remained completely intact**!\n\n*Scientific Triumph*: This double dissociation proved beyond doubt that STM and LTM are distinct cognitive systems governed by independent mechanisms!"
+      "title": "Motivated Forgetting: Think/No-Think",
+      "content": "Can people intentionally suppress unwanted memories? Michael Anderson's **Think/No-Think** paradigm showed that repeatedly stopping retrieval when shown a cue recruits **dorsolateral prefrontal cortex** to downregulate **hippocampal** activity—measurably reducing later recall of suppressed items (**retrieval suppression**)."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Check: Glanzer & Cunitz Dissociation 🧪",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "In Glanzer and Cunitz's experiment, what happened to the serial position curve when participants were forced to count backwards for 30 seconds prior to recall?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The recency effect was completely eliminated, while the primacy effect remained entirely intact",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Both primacy and recency were completely eliminated",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The primacy effect disappeared, leaving only recency",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Recall accuracy across all positions rose to 100%",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The 30-second distractor task flushed the short-term working memory buffer, eliminating recency without altering LTM consolidation of primacy items.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "The Von Restorff Isolation Effect 🦄",
-      "content": "## Breaking the Serial Curve!\n\nHow can you make a middle item stick out in memory?\n* **The Von Restorff Effect (Isolation Effect)**: An item that is radically distinct from surrounding items (e.g., printing the word `KANGAROO` in bright neon green among 20 black-and-white tools) exhibits a dramatic spike in recall, defying the middle-trough slump!"
+      "title": "Adaptive Forgetting",
+      "content": "Forgetting outdated passwords, old parking spots, and irrelevant clutter is not a bug—it keeps working retrieval fast and focused on what matters today."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Evaluate theories of forgetting.",
+      "quizData": {
+        "id": "l4_q1",
+        "type": "multiple_choice",
+        "question": "In Jenkins and Dallenbach's classic 1924 study, participants remembered nonsense syllables significantly better after 8 hours of sleep than 8 hours of normal waking activity. What did this support?",
+        "options": [
+          { "id": "opt1", "text": "Interference theory (waking activity interferes retroactively) over pure passive time-decay", "isCorrect": true },
+          { "id": "opt2", "text": "Pure passive trace decay", "isCorrect": false },
+          { "id": "opt3", "text": "Motivated repression", "isCorrect": false },
+          { "id": "opt4", "text": "Iconic persistence", "isCorrect": false }
+        ],
+        "explanation": "Equal clock time passed in both conditions, yet waking interference caused steeper forgetting.",
+        "xpReward": 10
+      }
     }
   ]
 }

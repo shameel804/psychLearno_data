@@ -1,99 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_1",
-  "title": "Cognitive Architectures: Symbolic Models vs. Connectionism",
-  "description": "Compare classical symbolic production systems like ACT-R with parallel distributed processing (PDP) connectionist neural networks.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Computational Modeling",
+  "title": "Cognitive Neuropsychology & Dissociations",
+  "description": "Understand single vs. double dissociations, neuroimaging, and converging evidence.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Brain & Cognition",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Symbolic Architectures: Production Systems & ACT-R \u2699\ufe0f",
-      "content": "# Computational Cognitive Architectures\n\nA **cognitive architecture** is a unified theoretical blueprint of the human mind instantiated in software, specifying how memory, perception, and action interface.\n\n### Classical Symbolic Models: ACT-R\nDeveloped by John R. Anderson, **ACT-R (Adaptive Control of Thought-Rational)** organizes cognition into two distinct knowledge representations:\n1. **Declarative Knowledge**: Facts, concepts, and episodic memories represented as discrete symbolic units called **chunks** (e.g., `\"Paris is the capital of France\"`).\n2. **Procedural Knowledge**: Skills and decision rules represented as **production rules** using conditional IF-THEN logic:\n   * *IF* the goal is to drive through an intersection AND the traffic signal is red,\n   * *THEN* apply the brake pedal and halt the vehicle.\n\nSymbolic models excel at explicit logical reasoning, mathematical problem-solving, and rule-governed cognitive tasks."
+      "title": "Single vs. Double Dissociations",
+      "content": "Cognitive neuropsychologists study brain-injured patients to test whether two cognitive abilities rely on separate systems:\n\n- **Single Dissociation:** Patient 1 impairs Task A but spares Task B (could just mean Task A is harder).\n- **Double Dissociation:** Patient 1 impairs A (spares B), while Patient 2 impairs B (spares A)—strong evidence for **two functionally distinct systems** (such as Broca's vs. Wernicke's aphasia)."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Check: ACT-R Knowledge Types \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "In John Anderson's ACT-R cognitive architecture, how is procedural knowledge represented?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Continuous analog images",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Conditional IF-THEN production rules",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Unstructured sensory buffers",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Declarative semantic chunks",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "ACT-R represents procedural skills and habits through production rules consisting of condition-action (IF-THEN) sequences.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Connectionism & Parallel Distributed Processing (PDP) \ud83d\udd78\ufe0f",
-      "content": "## The Connectionist Alternative\n\nIn 1986, David Rumelhart and James McClelland challenged symbolic models with **Connectionism (Parallel Distributed Processing / PDP)**. Instead of discrete symbol manipulation, PDP models emulate biological neural networks:\n\n* **Nodes & Weights**: Cognitive processing occurs across layers of simple interconnected units (input, hidden, output) connected by numerical synaptic weights.\n* **Distributed Representations**: A concept (e.g., \"canary\") is not stored in a single localized chunk; it is distributed across an entire pattern of network activation.\n* **Graceful Degradation**: If a few artificial nodes or connections are destroyed, performance declines gradually rather than suffering catastrophic system failure, mirroring human brain damage.\n\n| Dimension | Classical Symbolic (ACT-R) | Connectionist / PDP |\n| :--- | :--- | :--- |\n| **Core Unit** | Explicit symbols and rules | Numerical weights and activation patterns |\n| **Processing Mode** | Serial or modular discrete steps | Massively parallel distributed processing |\n| **Brain Plausibility** | Abstract computer software analog | Biologically inspired neural architecture |\n| **Damage Tolerance** | Fragile (rule syntax errors crash system) | **Graceful degradation** (gradual decline) |"
+      "title": "Converging Tools in Cognitive Neuroscience",
+      "content": "Today's cognitive researchers combine behavioral reaction times with **ERP/EEG** (tracking when cognitive steps occur, e.g., the N400 wave for semantic surprises), **fMRI** (where networks activate), and **TMS** (testing causal necessity)."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Check: Connectionist Architecture \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "What property describes the ability of connectionist neural networks to maintain partial functionality when damaged, resembling biological brains?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Catastrophic interference",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Graceful degradation",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Exhaustive serial scanning",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Symbolic production matching",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Graceful degradation refers to a connectionist network's ability to maintain functional capability despite localized damage, directly mirroring how human brains survive minor neural damage.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: Modern Hybrid Models \ud83d\ude80",
-      "content": "## The Modern Synthesis: Neuro-Symbolic AI\n\nToday, cognitive science and AI recognize that human cognition is neither purely symbolic nor purely sub-symbolic connectionist. Fast perception and intuition resemble deep neural network activations, while deliberate multi-step reasoning resembles symbolic production rule execution."
+      "title": "Ecological Validity Matters",
+      "content": "Following Ulric Neisser's advice, strong cognitive research tests whether laboratory effects—like memory biases or attentional capture—hold up in real classrooms, cockpits, and courtrooms."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Apply dissociation logic in cognitive neuropsychology.",
+      "quizData": {
+        "id": "l4_q1",
+        "type": "multiple_choice",
+        "question": "Patient X can recognize objects visually yet cannot reach accurately for them; Patient Y can reach accurately yet cannot recognize objects. What does this pattern establish?",
+        "options": [
+          { "id": "opt1", "text": "A double dissociation supporting separate neural systems for object recognition and visually guided action", "isCorrect": true },
+          { "id": "opt2", "text": "That both tasks use the exact same single brain module", "isCorrect": false },
+          { "id": "opt3", "text": "That reaching is simply harder than naming", "isCorrect": false },
+          { "id": "opt4", "text": "A single dissociation with no causal interpretation", "isCorrect": false }
+        ],
+        "explanation": "Double dissociations rule out simple task-difficulty explanations and reveal distinct functional pathways.",
+        "xpReward": 10
+      }
     }
   ]
 }

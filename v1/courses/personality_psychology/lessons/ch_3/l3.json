@@ -1,99 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_3",
-  "title": "Cortical Arousal & The Nervous System: Eysenck's Biological Model",
-  "description": "Discover Hans Eysenck's Ascending Reticular Activating System (ARAS), baseline cortical arousal, and the famous Lemon Drop Test.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Physiological Models",
+  "title": "Brain Arousal, Dopamine & Gray's BAS/BIS",
+  "description": "Compare Eysenck's ARAS arousal theory with Gray's Reinforcement Sensitivity Theory.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Neurobiology of Traits",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Brainstem Gatekeeper: Eysenck's ARAS Theory \ud83d\udeaa",
-      "content": "# Why Do Introverts Seek Quiet?\n\nPioneering psychologist **Hans Eysenck** was one of the first to propose a direct physiological mechanism for personality, locating it in the brainstem: the **Ascending Reticular Activating System (ARAS)**.\n\n* **The Function of ARAS**: The ARAS acts as a neural gatekeeper, regulating the flow of sensory sensory stimulation from the body up into the cerebral cortex.\n\n### The Arousal Hypothesis:\n| Dimension | Baseline Cortical Arousal | Behavioral Response | Environmental Preference |\n| :--- | :--- | :--- | :--- |\n| **Introverts** | **Naturally High** (ARAS gate is wide open) | Easily overstimulated; seeks to dampen arousal | Quiet libraries, small gatherings, solitary hobbies |\n| **Extraverts** | **Naturally Low** (ARAS gate is constricted) | Chronically understimulated; seeks to elevate arousal | Loud music, crowded parties, extreme sports, social buzz |\n\n> **Yerkes-Dodson Law**: Human performance follows an inverted-U curve. Because introverts start at high baseline arousal, a modest amount of stimulation pushes them into uncomfortable over-arousal. Extraverts start low, so they require intense stimulation to reach their optimal performance zone."
+      "title": "Eysenck's Cortical Arousal Theory",
+      "content": "Hans Eysenck proposed that Extraversion reflects baseline activity in the brain's Ascending Reticular Activating System (ARAS): introverts have HIGHER resting cortical arousal (so loud parties overstimulate them), whereas extraverts have LOWER resting arousal (so they seek lively stimulation to hit their 'sweet spot'!). Classic evidence: on the Lemon Juice Drop test, introverts salivated MORE to 4 drops of sour juice—and preferred quieter study noise!"
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Eysenck's Cortical Arousal Theory \u26a1",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l3_1",
-        "type": "multiple_choice",
-        "question": "According to Hans Eysenck, why do introverts typically avoid loud, chaotic parties?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They possess damaged sensory auditory nerves",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "They already have high baseline cortical arousal, so external chaos quickly causes unpleasant overstimulation",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "They lack the genetic capacity to experience dopamine",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They possess an underdeveloped cerebral cortex",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Introverts have higher baseline cortical arousal; additional sensory stimulation easily pushes them past their optimal zone into sensory overload.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Famous Lemon Drop Test \ud83c\udf4b",
-      "content": "## Saliva as a Personality Metric\n\nCan four drops of pure lemon juice reveal your personality? In 1965, Hans and Sybil Eysenck demonstrated this with the famous **Lemon Drop Test**.\n\n### The Experiment:\n1. A cotton swab is placed on the participant's tongue to establish a baseline saliva weight.\n2. Exactly four drops of pure lemon juice are applied to the tongue.\n3. The amount of salivation is precisely measured.\n\n### The Result:\n* **Introverts salivated significantly more** than extraverts!\n* Why? The ARAS controls autonomic nervous system reactivity. Because introverts possess a more excitable, sensitive central nervous system, identical acidic sensory stimulation triggers a dramatically stronger reflex response.\n\nThis simple physiological test provided early empirical proof that introversion-extraversion is anchored in autonomic biology rather than mere social learning."
+      "title": "Gray's Reinforcement Sensitivity Theory (BAS & BIS)",
+      "content": "Neuropsychologist Jeffrey Gray refined biological personality into three motivational brain circuits:\n1. Behavioral Approach System (BAS): 'Go!' accelerator sensitive to rewards and incentives (dopaminergic mesolimbic pathways → Extraversion & impulsivity).\n2. Behavioral Inhibition System (BIS): 'Wait/Check!' conflict detector sensitive to threat, uncertainty, and punishment (septo-hippocampal & amygdala circuits → Neuroticism & anxiety).\n3. Fight-Flight-Freeze System (FFFS): acute fear escape."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: The Lemon Drop Test \ud83e\uddea",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l3_2",
-        "type": "multiple_choice",
-        "question": "What physiological result consistently occurs when administering the Lemon Drop Test to extreme introverts versus extraverts?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Extraverts produce 10 times more saliva due to higher tastebud counts",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Introverts salivate substantially more due to higher central and autonomic nervous system reactivity",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Both groups produce identical salivation with zero individual variance",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Introverts experience temporary vocal paralysis",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Introverts show greater autonomic and sensory reactivity, producing significantly more saliva in response to acidic stimulation.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Geen's Noise Experiment (1984) \ud83c\udfa7",
-      "content": "### The Headphone Study\nResearcher Russell Geen allowed introverts and extraverts to choose the volume of background noise while completing a learning task. Extraverts chose an average volume of **72 decibels**; introverts chose **55 decibels**. When forced to work at the other's preferred noise level, their task performance deteriorated significantly!"
+      "title": "Reward Sensitivity vs. Arousal",
+      "content": "Modern fMRI studies by Richard Depue and Colin DeYoung support Gray's BAS link: high-Extraversion individuals show stronger ventral striatum / nucleus accumbens activation to monetary and social rewards—not just generic noise stimulation!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Eysenck & Gray",
+      "content": "Contrast cortical arousal with BAS/BIS motivational systems.",
+      "quizData": {
+        "id": "q_pp_ch3_l3_1",
+        "type": "multiple_choice",
+        "question": "According to Jeffrey Gray's Reinforcement Sensitivity Theory, a person who is strongly motivated by potential prizes, excitement, and positive incentives—even while overlooking minor risks—has a highly active:",
+        "options": [
+          { "id": "a", "text": "Behavioral Approach System (BAS)", "isCorrect": true },
+          { "id": "b", "text": "Behavioral Inhibition System (BIS)", "isCorrect": false },
+          { "id": "c", "text": "Fight-Flight-Freeze System (FFFS)", "isCorrect": false },
+          { "id": "d", "text": "Barnum effect", "isCorrect": false }
+        ],
+        "explanation": "BAS governs reward sensitivity and approach motivation, whereas BIS governs threat sensitivity and anxiety.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Personality Neuroscience & Brain Structure",
+      "content": "Colin DeYoung's personality neuroscience links Conscientiousness to lateral prefrontal planning networks, Neuroticism to amygdala/cingulate threat reactivity, and Openness to frontoparietal default-mode and dopaminergic exploration networks."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "No Single 'Neurotransmitter = Trait' Formula",
+      "content": "Pop articles call dopamine 'the extraversion chemical' or serotonin 'the happiness chemical,' yet traits arise from distributed multi-transmitter networks interacting with life experience."
     }
   ]
 }

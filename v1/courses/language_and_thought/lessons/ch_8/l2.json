@@ -1,134 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_8",
-  "title": "Developmental Language Disorders: DLD & Childhood Apraxia",
-  "description": "Deconstruct Developmental Language Disorder (DLD/SLI), the debate between auditory processing vs grammatical deficits, and Childhood Apraxia of Speech.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Developmental Disorders",
+  "title": "Distributed Brain Networks, ERPs & Prosody",
+  "description": "Explore semantic hubs, N400/P600 brainwaves, and right-hemisphere contributions to discourse.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Modern Brain Mapping",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Developmental Language Disorder (DLD) \ud83e\udde9\ud83d\udc76",
-      "content": "# When Language Fails to Develop Normally\n\nApproximately **7% of kindergarten children** suffer from **Developmental Language Disorder (DLD)**\u2014historically termed **Specific Language Impairment (SLI)**. DLD is diagnosed when a child fails to develop spoken language normally despite having:\n* Normal non-verbal intelligence (normal IQ).\n* Normal peripheral hearing acuity.\n* No overt neurological trauma or cerebral palsy.\n* An adequate socio-emotional home environment.\n\n### The Grammatical Clinical Marker:\nChildren with DLD show a profound, persistent deficit in **grammatical morphology**, particularly finite verb inflections:\n* Omission of past-tense '-ed' (*'Yesterday he walk home'*).\n* Omission of third-person singular '-s' (*'She like ice cream'*).\n* Omission of auxiliary verbs and copulas (*'The boy running'* instead of *'The boy is running'*)."
+      "title": "The Semantic Hub-and-Spoke Network",
+      "content": "Where are word meanings stored in the brain? Studies of semantic dementia—a progressive degeneration of the bilateral anterior temporal lobes (ATL)—show that patients lose conceptual knowledge across all modalities (words, pictures, sounds) simultaneously. Ralph and Patterson's Hub-and-Spoke model proposes that modality-specific 'spokes' (visual features in occipital cortex, motor affordances in motor cortex, sounds in auditory cortex) converge on an amodal semantic hub in the ATL."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Real-Time Brainwaves: N400 & P600",
+      "content": "Event-related potentials (ERPs) track comprehension millisecond by millisecond:\n- N400 (a negative deflection peaking around 400 ms): grows larger whenever a word is semantically unexpected or harder to integrate with context ('He spread the warm bread with socks' vs. 'butter').\n- P600 (a positive deflection around 600 ms): spikes when listeners encounter syntactic violations, agreement errors, or garden-path reanalyses ('The cat won't eating...')."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "What the Right Hemisphere Adds to Language",
+      "content": "Although syntax and phonology are strongly left-lateralized in most right-handed people, the right hemisphere plays a crucial role in pragmatics and discourse! Right-hemisphere stroke patients often speak grammatically yet speak in flat monotone (aprosodia), miss sarcastic tone, struggle with novel metaphors, and fail to draw discourse-level inferences."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: DLD Clinical Profile \ud83d\udccb",
-      "content": "",
+      "title": "Quick Check: N400 vs. P600",
+      "content": "Predict the ERP signature of semantic vs. syntactic anomalies.",
       "quizData": {
-        "id": "q_l2_1",
+        "id": "q_ch8_l2_1",
         "type": "multiple_choice",
-        "question": "What is the defining clinical diagnostic criteria for Developmental Language Disorder (DLD/SLI)?",
+        "question": "A participant reads: 'I take my coffee with cream and dog.' Which ERP component will show a sharp amplitude increase at the word 'dog'?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Significant language impairment in the presence of normal non-verbal intelligence and normal peripheral hearing",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Profound intellectual disability across all cognitive domains",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Sensorineural hearing loss in both ears",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Severe physical vocal cord paralysis",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "The N400", "isCorrect": true },
+          { "id": "b", "text": "Only the early visual P1", "isCorrect": false },
+          { "id": "c", "text": "Exclusively a motor readiness potential", "isCorrect": false },
+          { "id": "d", "text": "No brain response occurs for unexpected words", "isCorrect": false }
         ],
-        "explanation": "DLD is characterized by selective linguistic impairment despite preserved non-verbal IQ and normal sensory hearing.",
+        "explanation": "Marta Kutas and Steven Hillyard famously discovered that semantically incongruous words ('coffee with cream and dog') elicit a large N400 peaking around 400 ms.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l2_3",
+      "id": "s5",
       "type": "text",
-      "title": "The Theoretical Debate: Tallal vs. Domain-Specific Grammar \ud83e\udd4a",
-      "content": "## What Causes DLD?\n\nTwo prominent theoretical camps compete to explain DLD:\n\n### 1. The Auditory Temporal Processing Deficit Hypothesis (Paula Tallal):\n* Tallal argues DLD is caused by a low-level, domain-general impairment in processing **rapid acoustic transitions** (stimuli occurring within 10-40 ms, such as consonant formant transitions like /b/ vs /d/).\n* Because rapid acoustic cues are blurred, the child's brain cannot accurately extract subtle grammatical suffixes (like '-ed' or '-s', which are brief and acoustically unstressed).\n* Supported by computer training software (Fast ForWord) that artificially elongates acoustic speech transitions.\n\n### 2. The Domain-Specific Grammatical Deficit Hypothesis (Myrna Gopnik, Rice & Wexler):\n* Argues that DLD is a specialized deficit in the innate computational mechanisms of Universal Grammar (e.g., the **Extended Optional Infinitive** stage, where the child treats grammatical tense marking as optional into late childhood)."
+      "title": "Predictive Processing in the Language Network",
+      "content": "Modern fMRI and intracranial recordings reveal that the brain does not passively wait for each word to arrive—it continuously predicts upcoming semantics, syntax, and even exact word forms, explaining why predictable words produce tiny N400 responses and fast reading times."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Tallal's Hypothesis \u23f1\ufe0f",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "According to Paula Tallal's auditory temporal processing hypothesis, what primary sensory deficit underlies Developmental Language Disorder?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "An impairment in rapidly discriminating acoustic transitions occurring within tens of milliseconds, blurring brief unstressed grammatical inflections",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Complete deafness to all low-frequency bass sounds",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Visual blindness for printed text",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "An inability to perceive human faces",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Tallal's framework links DLD to a low-level temporal processing bottleneck that hinders discrimination of rapid phonetic formant transitions.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s6",
       "type": "warning",
-      "title": "Childhood Apraxia of Speech (CAS) \ud83d\udde3\ufe0f\u26a0\ufe0f",
-      "content": "## Childhood Apraxia of Speech (CAS)\n\nUnlike DLD (a linguistic and grammatical disorder), **Childhood Apraxia of Speech (CAS)** is a neurological **motor speech planning disorder**:\n* The child knows what they want to say, but the brain struggles to coordinate and program the precise motor sequences of the articulators (lips, tongue, vocal folds).\n* **Core Clinical Signs**:\n  1. Inconsistent speech sound errors across repeated productions of the exact same word.\n  2. Disrupted coarticulatory transitions between sounds and syllables (groping articulatory movements).\n  3. Inappropriate prosody (equal and excess stress on all syllables, monotonic cadence)."
-    },
-    {
-      "id": "s_l2_6",
-      "type": "quiz",
-      "title": "Quick Check: Childhood Apraxia of Speech \ud83d\udc44",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_3",
-        "type": "multiple_choice",
-        "question": "What is the primary neurological deficit in Childhood Apraxia of Speech (CAS)?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "A motor planning and programming disorder that impairs the coordination of articulatory movements needed to sequence speech sounds",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A failure of long-term episodic memory",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Total peripheral paralysis of the facial muscles",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "A loss of semantic knowledge for animals",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "CAS is a motor speech programming impairment affecting the planning of rapid, coordinated articulatory movements.",
-        "xpReward": 10
-      }
+      "title": "Individual Variability & Left-Handedness",
+      "content": "While roughly 90–95% of right-handers are left-hemisphere dominant for language, about 70% of left-handers are also left-dominant, with the remaining ~30% showing bilateral or right-hemisphere dominance. Lateralization is a biological bias, not an absolute rule."
     }
   ]
 }

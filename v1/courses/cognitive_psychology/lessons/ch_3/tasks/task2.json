@@ -1,12 +1,13 @@
 {
   "id": "task2",
   "chapterId": "ch_3",
-  "title": "Designing a Dual-Task Working Memory Experiment: Dissociating Phonological Loop and Visuospatial Sketchpad",
-  "description": "Formulate a dual-task paradigm using Brooks' spatial matrix and articulatory suppression to prove behavioral independence between verbal and spatial working memory.",
+  "title": "Filter Model Comparison",
+  "description": "Test Broadbent's early filter vs. Treisman's attenuator on hearing your own name in an unattended ear.",
   "estimatedMinutes": 15,
-  "problemStatement": "You are designing an experimental cognitive study to test whether visual-spatial navigation and verbal acoustic processing rely on distinct, non-overlapping working memory buffers.\n\n### Your Experimental Protocol:\n1. **Primary Tasks**:\n   * *Task V (Verbal)*: Memorizing an 8-word sentence and classifying each word as a noun or non-noun.\n   * *Task S (Spatial)*: Mentally traversing the perimeter of a block letter 'F' and classifying each corner as an extreme top/bottom point or an interior point.\n2. **Interference Manipulations**:\n   * *Interference Condition 1 (Verbal Response)*: Saying \"Yes\" or \"No\" out loud.\n   * *Interference Condition 2 (Spatial Pointing Response)*: Pointing with a stylus to printed columns of \"Y\" and \"N\" on a sheet of paper.\n3. **Predicted Interaction Matrix**: Construct the 2x2 interaction table showing where selective interference will occur (e.g., Task S + Pointing vs. Task S + Vocal).\n4. **Theoretical Defense**: Explain how Baddeley's multicomponent model accounts for the selective cross-modal interference pattern.",
+  "problemStatement": "In a dichotic listening study, participants shadow a story in the right ear and ignore the left ear—yet ~30% notice their own name whispered in the left ear. Explain why Donald Broadbent's strict early filter cannot explain this, and how Anne Treisman's attenuation model accounts for it.",
   "hints": [
-    "Hint 1: When primary task modality matches response modality (Spatial + Pointing or Verbal + Vocal), performance collapses due to intra-buffer competition.",
-    "Hint 2: When primary task modality contrasts with response modality (Spatial + Vocal or Verbal + Pointing), performance remains swift and accurate."
+    "Broadbent proposed an all-or-nothing early physical filter blocking semantic analysis of unattended channels.",
+    "Treisman proposed an attenuator that turns down unattended input rather than deleting it completely.",
+    "Personally salient words like your own name have a very low activation threshold in the dictionary unit."
   ]
 }

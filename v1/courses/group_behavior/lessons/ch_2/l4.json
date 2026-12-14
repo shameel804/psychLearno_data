@@ -1,105 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_2",
-  "title": "The SIDE Model & Online Disinhibition",
-  "description": "Master the Social Identity Model of Deindividuation Effects (SIDE), Johnson & Downing's costume study, and Suler's online disinhibition dimensions.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Loafing & Deindividuation",
+  "title": "Transactive Memory & Psychological Safety",
+  "description": "Understand shared cognitive division of labor and why psychological safety unlocks team learning.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "High-Performing Teams",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Does Anonymity Always Breed Cruelty? 🩺",
-      "content": "# Beyond Zimbardo: The SIDE Model\n\nEarly theories assumed deindividuation automatically turns humans into mindless monsters. But is that true? Does anonymity always produce anti-social violence?\n\nIn 1979, **Robert Johnson and Leslie Downing** challenged this assumption with a brilliant twist on Zimbardo's costume paradigm:\n* Female participants delivered shocks to a confederate while wearing either:\n  1. **Ku Klux Klan-style robes** (salient anti-social, aggressive cues).\n  2. **Nurse uniforms** (salient pro-social, caring cues).\n  3. Normal street clothes (identifiable control).\n\n### The Astonishing Outcome:\n* Participants in **KKK robes** increased shock levels, especially when anonymous.\n* But participants in **Nurse uniforms** actually **DECREASED shock levels**—and anonymous nurses delivered the **lowest shocks of all**!\n\nAnonymity didn't unleash savage animal instincts; it made participants hyper-attuned to the **specific social role** signaled by their uniform!"
+      "title": "Transactive Memory Systems (Wegner)",
+      "content": "How can a team remember far more than any single brain? Daniel Wegner discovered Transactive Memory Systems (TMS): a shared cognitive division of labor where each member specializes in certain domains AND everyone knows 'who knows what.' In Richard Moreland's radio-assembly experiments, teams trained TOGETHER outperformed teams whose members were trained individually for equal hours—because shared training built transactive trust!"
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: Johnson & Downing's Nurse Study 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "What did Johnson and Downing (1979) discover when participants wore nurse uniforms instead of KKK-style robes in a deindividuation paradigm?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Participants in nurse uniforms significantly decreased shock levels, demonstrating that deindividuation conforms to situational group norms rather than raw aggression",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Nurses delivered the maximum possible voltage because of medical detachment",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Costume had absolutely no impact on shock levels",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "All participants refused to put on the nurse uniform",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Johnson and Downing proved that anonymity sensitizes people to the salient social norms of the group identity (compassion for nurses, violence for KKK) rather than causing indiscriminate malice.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "The SIDE Model Explained 🌐",
-      "content": "## Social Identity Model of Deindividuation Effects\n\nDeveloped by **Stephen Reicher, Russell Spears, and Tom Postmes (1995)**, the **SIDE Model** transformed modern group psychology:\n\n* **Identity Doesn't Disappear**: Deindividuation does not eradicate selfhood; rather, it shifts the focus of selfhood from **Personal Identity** ('I', 'me', my personal quirks) to **Social Identity** ('we', 'us', our group values).\n* **Norm Salience**: When personal cues are hidden (e.g., in a crowd or behind an online avatar), the group's shared norms become hyper-salient.\n  * If the group norm is hostile (e.g., a football hooligan mob), individuals become exceptionally hostile.\n  * If the group norm is compassionate (e.g., volunteers rescuing disaster victims in identical yellow vests), individuals become exceptionally altruistic!\n\nDeindividuation is an **amplifier of group norms**, not a destroyer of morals."
+      "title": "Amy Edmondson's Psychological Safety",
+      "content": "In a landmark hospital study, Amy Edmondson expected the best nursing units to report FEWER medication errors—yet they reported MORE! Why? Not because they made more mistakes, but because they had high psychological safety: a shared belief that the team is safe for interpersonal risk-taking, admitting errors, asking naive questions, and speaking up without humiliation."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: The Core of the SIDE Model 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "According to the SIDE model (Reicher, Spears, & Postmes), what actually happens to an individual's psychological identity during deindividuation?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Self-conception shifts from personal identity to collective social identity, magnifying adherence to local group norms",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The ego completely shatters into permanent clinical psychosis",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "People lose all awareness of group expectations and act randomly",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Individuals become immune to all forms of social influence",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The SIDE model explains that deindividuation represents a cognitive shift from personal identity to group identity, leading people to strictly align with prevailing collective norms.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
-      "type": "text",
-      "title": "Suler's Online Disinhibition Effect 💻",
-      "content": "## Why People Become Monsters on the Internet\n\nIn 2004, psychologist **John Suler** introduced the **Online Disinhibition Effect**—explaining why people say and do things online that they would never dream of doing face-to-face:\n\n| Disinhibition Factor | Psychological Mechanism | Real-World manifestation |\n| :--- | :--- | :--- |\n| **Dissociative Anonymity** | 'You don't know me.' The online persona feels severed from real-world offline identity. | Throwaway Reddit handles or burner accounts |\n| **Invisibility** | 'You can't see me.' Lack of facial feedback or body language shields the user from witnessing the victim's emotional pain. | Text-only comment sections |\n| **Asynchronicity** | 'See you later.' Communication is not real-time, removing immediate emotional confrontation. | Leaving hateful comments and closing the browser tab |\n| **Solipsistic Introjection** | 'It's all in my head.' Reading text without voice makes the reader imagine the other person's voice as an internal monologue. | Re-imagining the commenter as an exaggerated cartoon enemy |\n| **Dissociative Imagination** | 'It's just a game.' Viewing online spaces as fantasy worlds separate from real moral consequences. | Trolling gaming lobbies |\n| **Minimization of Authority** | 'We're all peers here.' Traditional offline status markers (uniforms, age, badges) are invisible online. | Verbally abusing corporate executives on X (Twitter) |\n\nSuler distinguished **Benign Disinhibition** (sharing deep emotional vulnerabilities, finding support) from **Toxic Disinhibition** (cyberbullying, hate speech, mob harassment)."
-    },
-    {
-      "id": "s_l4_6",
+      "id": "s3",
       "type": "tip",
-      "title": "Psychology Pro Tip: Designing Healthy Digital Spaces 🚀",
-      "content": "## Reversing Toxic Online Disinhibition\n\nIf you manage an online platform, community, or company Slack, build in **re-individuation cues**:\n1. **Humanizing Avatars**: Encourage real profile pictures and verified real names.\n2. **Synchronous Friction**: Introduce a 5-second pause before posting with the prompt: *'How would you feel hearing this spoken aloud?'*\n3. **Pro-Social Priming**: Prominently display community norms of constructive critique at the top of reply boxes (invoking the SIDE model's positive norm alignment)!"
+      "title": "Google's Project Aristotle & Team Synergy",
+      "content": "When Google studied 180+ internal teams to find what separated top performers from struggling ones, individual IQ or seniority mattered far less than two group-norm ingredients: (1) Psychological safety, and (2) Conversational turn-taking equality—everyone got roughly equal air time instead of one or two voices dominating."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Transactive Memory",
+      "content": "Identify how shared training boosts team performance.",
+      "quizData": {
+        "id": "q_gb_ch2_l4_1",
+        "type": "multiple_choice",
+        "question": "In Richard Moreland's radio-assembly experiments, why did teams trained TOGETHER make far fewer assembly errors a week later than teams of equally skilled people trained individually?",
+        "options": [
+          { "id": "a", "text": "They developed a Transactive Memory System—knowing who specialized in which step and trusting each other's expertise", "isCorrect": true },
+          { "id": "b", "text": "They used social loafing to finish faster", "isCorrect": false },
+          { "id": "c", "text": "They had higher average individual IQ scores", "isCorrect": false },
+          { "id": "d", "text": "They refused to speak to one another during assembly", "isCorrect": false }
+        ],
+        "explanation": "Training together builds shared awareness of each member's knowledge and smooths coordination.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Richard Hackman's Five Team Conditions",
+      "content": "Organizational psychologist J. Richard Hackman found great teams need: (1) a real bounded team, (2) a compelling shared direction, (3) an enabling structure (right size—typically 4–6—and clear roles), (4) supportive organizational context, and (5) expert coaching."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Psychological Safety Is NOT 'Being Nice' or Lowering Standards",
+      "content": "Psychological safety pairs high candor and support with high accountability—it means you can challenge an idea or admit an error openly so the team fixes problems fast."
     }
   ]
 }

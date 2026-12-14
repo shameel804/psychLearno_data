@@ -1,105 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_3",
-  "title": "Muzafer Sherif & Norm Emergence in the Autokinetic Effect",
-  "description": "Discover how ambiguous reality triggers informational social influence, Sherif's 1936 autokinetic study, and generational transmission of norms.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Conformity & Influence",
+  "title": "Group Polarization & Echo Chambers",
+  "description": "Understand why group discussion pushes like-minded members toward more extreme positions.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Group Extremity",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Conformity & Kelman's Three Levels 📐",
-      "content": "# When the Crowd Bends Our Mind\n\nWhat is **Conformity**? In social psychology, conformity is defined as:\n\n> *A change in belief, attitude, or behavior in response to real or imagined group pressure.*\n\nIn 1958, Harvard psychologist **Herbert Kelman** identified three distinct psychological levels of conformity:\n\n| Level of Conformity | Psychological Mechanism | Longevity & Sincerity | Real-World Example |\n| :--- | :--- | :--- | :--- |\n| **Compliance** | Superficial public conformity to gain rewards or avoid social rejection; private beliefs remain unchanged. | Fleeting; disappears once group surveillance ends. | Laughing at a boss's terrible joke to stay in good standing. |\n| **Identification** | Conforming to maintain a desirable, self-defining relationship with an admired individual or group. | Lasts as long as group membership is valued. | Dressing in band merchandise to belong to a music subculture. |\n| **Internalization** | Deepest form; genuine cognitive acceptance where the group's belief is adopted into one's own permanent value system. | Highly stable; persists even in total isolation. | Adopting a plant-based diet after becoming convinced by scientific nutrition evidence. |"
+      "title": "From 'Risky Shift' to Group Polarization",
+      "content": "Early researchers (James Stoner, 1961) noticed groups often chose riskier bets than individuals alone—calling it the 'risky shift.' Yet later studies found that cautious groups became EVEN MORE cautious after talking! Serge Moscovici and Marisa Zavalloni unified these findings as group polarization: group discussion strengthens the members' pre-existing average inclination, pushing the group toward a more extreme pole."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: Kelman's Levels 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "An employee agrees verbally with a manager's questionable budget decision during a staff meeting to avoid conflict, but privately complains to his spouse that the decision was disastrous. Which level of Kelman's conformity does this represent?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Compliance",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Internalization",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Identification",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Deindividuation",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Compliance involves outward public agreement while maintaining private disagreement.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Muzafer Sherif's Autokinetic Illusion (1936) 🔦",
-      "content": "## Norm Formation in an Ambiguous World\n\nHow do social norms emerge when there is no objective truth? In 1936, Turkish-American psychologist **Muzafer Sherif** leveraged a perceptual optical illusion: the **Autokinetic Effect**.\n\n* **The Illusion**: If you sit in a completely pitch-black room and stare at a tiny, stationary pinpoint of light 15 feet away, the light will appear to drift and jump erratically. (This happens because of involuntary micro-saccadic eye movements without an external frame of reference).\n* **Phase 1 (Alone)**: Sherif brought participants in alone. Each developed an individualized stable personal norm of movement (e.g., Person A said 2 inches; Person B said 8 inches).\n* **Phase 2 (In Groups)**: Sherif seated two or three participants together in the dark and asked them to call out their estimates aloud.\n\n### The Convergence:\nWithin just three sessions, individual estimates rapidly converged toward a shared **Group Norm** (e.g., everyone agreeing on roughly 4 inches)! When later tested alone again, participants continued to use the group norm—demonstrating true **internalization**."
+      "title": "Why Do Groups Polarize?",
+      "content": "Two complementary mechanisms drive polarization:\n1. Persuasive Arguments Theory (informational): in a like-minded group, most spoken arguments favor the majority direction—including novel supporting points you hadn't thought of yet, shifting you further.\n2. Social Comparison Theory (normative): people want to be 'better than average' on valued traits; once you see peers lean strongly one way, you nudge your stance slightly further to shine as a loyal prototype."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Sherif's Findings 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "What did Muzafer Sherif discover when participants estimated the apparent movement of a stationary pinpoint of light together in groups?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Participants' disparate individual estimates rapidly converged into a shared group norm that persisted even when tested alone later",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Participants fought violently over who had superior vision",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Estimates diverged further and further apart until no consensus was reached",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Everyone realized the light was stationary within five seconds",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Sherif proved that when physical reality is ambiguous, individuals rely on others as a source of information, creating an internalized group norm.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
-      "type": "text",
-      "title": "Generational Norm Transmission ⏳",
-      "content": "## How Arbitrary Traditions Survive Generations\n\nIn 1961, **Robert Jacobs and Donald Campbell** pushed Sherif's paradigm into evolutionary territory:\n\n1. They seeded a group with confederates who called out an absurdly inflated estimate (e.g., 15 inches for a stationary dot).\n2. A naive participant conformed to this inflated group norm.\n3. In subsequent rounds, the researchers gradually replaced one confederate at a time with a new naive participant, like generations of humans entering a society.\n\n### The Result:\nThe absurdly inflated norm survived for **four to five full generations** after all original confederates had departed!\n\nThis provided empirical proof of how cultural dogmas, hazing rituals, and arbitrary organizational habits perpetuate themselves over decades: new members adopt the existing norm as objective reality because *'that's just how we do things here.'*"
-    },
-    {
-      "id": "s_l1_6",
+      "id": "s3",
       "type": "tip",
-      "title": "Psychology Pro Tip: Questioning Institutional 'Autokinetics' 🚀",
-      "content": "## Auditing Unwritten Traditions\n\nWhenever you join a new organization or company and hear: *'We've always done it this way,'* ask yourself:\n* Is this practice based on clear, verified data (objective reality)?\n* Or is it an autokinetic tradition—an arbitrary estimate passed down across five generations of employees who never checked if the dot was actually moving?\n\nChallenging inherited ambiguity is the first step toward genuine innovation!"
+      "title": "Real-World Polarization: Juries & Online Echo Chambers",
+      "content": "David Myers and George Bishop showed that discussing racial attitudes with like-minded peers widened the gap between mildly prejudiced and mildly egalitarian students. Online algorithmic echo chambers amplify this exact dynamic by sorting people into homogeneous feeds where counterarguments rarely appear."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Group Polarization",
+      "content": "Predict the direction of polarization in a cautious vs. risk-leaning group.",
+      "quizData": {
+        "id": "q_gb_ch3_l1_1",
+        "type": "multiple_choice",
+        "question": "Before a meeting, five city planners slightly favor a cautious, low-budget transit pilot over a bold expensive rail line. After 45 minutes of discussion among themselves, what does group polarization predict?",
+        "options": [
+          { "id": "a", "text": "The group will become EVEN MORE strongly committed to the cautious low-budget option", "isCorrect": true },
+          { "id": "b", "text": "The group will automatically shift to the risky expensive rail line", "isCorrect": false },
+          { "id": "c", "text": "Members' attitudes will become completely neutral", "isCorrect": false },
+          { "id": "d", "text": "Discussion eliminates all shared arguments", "isCorrect": false }
+        ],
+        "explanation": "Group polarization amplifies the pre-existing directional lean—whether cautious or risky.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Self-Categorization & Outgroup Contrast",
+      "content": "Social Identity researchers add a third accelerator: when an outgroup is salient ('us vs. them'), members shift toward the extreme ingroup prototype that maximizes contrast with the rival group."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Polarization Is Not Always Harmful",
+      "content": "Polarization can also mobilize courageous civic action, climate advocacy, or charitable giving—but in insulated juries, boards, or partisan bubbles, unchecked extremity breeds overconfidence."
     }
   ]
 }

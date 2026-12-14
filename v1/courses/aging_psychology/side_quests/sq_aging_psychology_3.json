@@ -1,210 +1,78 @@
 {
   "id": "sq_aging_psychology_3",
-  "title": "Geropsychology Speed Gauntlet: From Telomeres to Dignity Therapy",
-  "triggerChapterIndex": 6,
+  "title": "Differential Diagnosis: Normal, MCI, Delirium & Dementia",
+  "triggerChapterIndex": 7,
   "metadata": {
     "type": "speed"
   },
   "questions": [
     {
-      "id": "sq3_q1",
+      "id": "sq_ap_3_q1",
       "type": "multiple_choice",
-      "question": "Rapid Fire: What is the biological upper limit of normal human cellular divisions discovered by Leonard Hayflick?",
+      "question": "Which clinical feature most strongly distinguishes delirium from Alzheimer's disease?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Approximately 50 divisions (±10)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "5,000 divisions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Infinite divisions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Exactly 2 divisions",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Acute onset over hours to days with fluctuating attention and consciousness", "isCorrect": true },
+        { "id": "b", "text": "Gradual, steady decline over several years", "isCorrect": false },
+        { "id": "c", "text": "Occasional tip-of-the-tongue name retrieval", "isCorrect": false },
+        { "id": "d", "text": "Preserved orientation to time and place", "isCorrect": false }
       ],
-      "explanation": "Normal somatic human fibroblasts arrest after roughly 50 divisions due to telomere shortening.",
+      "explanation": "Delirium is an acute, often reversible medical emergency marked by rapid onset and fluctuating attention.",
       "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq3_q2",
+      "id": "sq_ap_3_q2",
       "type": "multiple_choice",
-      "question": "Rapid Fire: Which neurocognitive compensation model describes older adults displaying bilateral prefrontal cortex activation during memory tasks?",
+      "question": "What defines Mild Cognitive Impairment (MCI)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The HAROLD model",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Flynn effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Hayflick limit",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Kübler-Ross model",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Objective cognitive decline beyond normal aging that does NOT yet substantially impair daily independence", "isCorrect": true },
+        { "id": "b", "text": "Severe inability to dress, bathe, or recognize close family", "isCorrect": false },
+        { "id": "c", "text": "Normal age-related slowing with average test scores", "isCorrect": false },
+        { "id": "d", "text": "A temporary side effect of caffeine withdrawal", "isCorrect": false }
       ],
-      "explanation": "HAROLD: Hemispheric Asymmetry Reduction in Older Adults.",
+      "explanation": "MCI sits between normal aging and dementia: measurable cognitive deficits are present, but instrumental daily functioning remains largely intact.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_ap_3_q3",
+      "type": "true_false",
+      "question": "Forgetting where you parked your car once in a while—and retracing your steps to find it—is a normal age-related lapse rather than a sign of dementia.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Normative forgetfulness responds to cues and retracing, whereas dementia involves progressive loss of recent episodic encoding and functional independence.",
       "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq3_q3",
+      "id": "sq_ap_3_q4",
       "type": "multiple_choice",
-      "question": "Rapid Fire: True or False: Episodic memory shows greater normative age-related decline than semantic memory.",
+      "question": "Why is severe late-life depression sometimes misdiagnosed as dementia ('pseudodementia')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "True",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "False",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Depression can cause slowed thinking, poor concentration, and apathy, though patients often say 'I don't know' rather than confabulating", "isCorrect": true },
+        { "id": "b", "text": "Depression produces identical amyloid plaques on PET scans", "isCorrect": false },
+        { "id": "c", "text": "Depression causes sudden aphasia within 10 minutes", "isCorrect": false },
+        { "id": "d", "text": "Older adults never experience sadness during depression", "isCorrect": false }
       ],
-      "explanation": "Episodic memory (personal events in time/space) declines significantly; semantic memory (conceptual knowledge) remains preserved.",
+      "explanation": "Late-life depression can mimic cognitive impairment, yet treating the mood disorder often restores cognitive performance.",
       "xpReward": 15,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "sq3_q4",
+      "id": "sq_ap_3_q5",
       "type": "multiple_choice",
-      "question": "Rapid Fire: What adaptive strategy in the SOC model involves using alternative tools or prosthetics when capacity declines?",
+      "question": "Which dementia subtype is classically associated with stepwise cognitive decline tied to strokes or small-vessel cerebrovascular disease?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Compensation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Selection",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Optimization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Denial",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Vascular dementia", "isCorrect": true },
+        { "id": "b", "text": "Huntington's disease", "isCorrect": false },
+        { "id": "c", "text": "Normal pressure hydrocephalus", "isCorrect": false },
+        { "id": "d", "text": "Primary progressive aphasia only", "isCorrect": false }
       ],
-      "explanation": "Compensation is activating alternative means or assistive devices to counter lost functional abilities.",
+      "explanation": "Vascular dementia often progresses in noticeable steps following ischemic events or chronic microvascular damage.",
       "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q5",
-      "type": "multiple_choice",
-      "question": "Rapid Fire: Which neuropathological lesions define Alzheimer's Disease?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Beta-amyloid plaques and hyperphosphorylated tau neurofibrillary tangles",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Alpha-synuclein Lewy bodies exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pick bodies in the occipital lobe only",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Dopamine crystal deposits",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Extracellular amyloid plaques and intracellular tau tangles are the dual neuropathological hallmarks of Alzheimer's.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q6",
-      "type": "multiple_choice",
-      "question": "Rapid Fire: Which coping control mode involves modifying internal cognitive appraisals to accept unchangeable losses?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Secondary control (accommodative coping)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Primary control (assimilative pursuit)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pathological disengagement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sensory miosis",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Secondary control adjusts internal standards and positive meaning to maintain emotional stability amidst irreversible losses.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q7",
-      "type": "multiple_choice",
-      "question": "Rapid Fire: What non-pharmacological communication approach developed by Naomi Feil replaces harsh reality orientation in dementia care?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Validation Therapy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cognitive Electroconvulsive Shock",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Classical Conditioning Exposure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Hypnotic Regression",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Validation therapy connects with the underlying emotion behind dementia expressions, avoiding traumatic confrontation.",
-      "xpReward": 15,
-      "difficulty": 1
+      "difficulty": 2
     }
   ]
 }

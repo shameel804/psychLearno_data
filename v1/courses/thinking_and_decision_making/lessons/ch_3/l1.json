@@ -1,99 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_3",
-  "title": "The Two Minds: System 1 (Fast) vs. System 2 (Slow)",
-  "description": "Master Kahneman and Tversky's dual-process architecture, contrasting fast, autonomous, associative intuition with slow, deliberative, rule-governed cognition.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Dual-Process Foundations",
+  "title": "Conditional Logic & Modus Tollens",
+  "description": "Distinguish valid modus ponens/tollens from affirming the consequent and denying the antecedent.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Deductive Logic",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Two Modes of Thought ⚡",
-      "content": "# The Dual-Process Revolution\n\nWhen you see a photograph of an enraged face, you instantly perceive the person's mood, predict potential aggression, and feel an involuntary emotional twinge—all within a fraction of a second without conscious intention. But when asked to calculate **17 × 24**, your mind feels heavy, your pupils dilate, your heartbeat speeds up slightly, and you systematically perform mental arithmetic step by step.\n\nPsychologists **Keith Stanovich and Richard West (2000)** and Nobel laureate **Daniel Kahneman (2011)** formalized this profound division of cognitive labor into two generic modes:\n\n* **System 1 (The Intuitive Mind)**: Operates automatically, fast, with little or no effort, and no sense of voluntary control.\n  * *Examples*: Detecting that one object is farther than another, orienting to a sudden loud sound, completing the phrase 'bread and...', driving a car on an empty highway, detecting hostility in a voice.\n* **System 2 (The Deliberative Mind)**: Allocates attention to effortful mental operations, including complex computations, critical thinking, and conscious agency.\n  * *Examples*: Focusing on the voice of a particular person in a noisy crowded room, searching memory to identify an unexpected sound, maintaining a faster walking speed than natural, calculating 17 × 24, checking the validity of a complex logical argument.\n\n| Dimension | System 1 (Intuitive) | System 2 (Deliberative) |\n| :--- | :--- | :--- |\n| **Processing Speed** | Extremely fast (milliseconds) | Slow, methodical (seconds to minutes) |\n| **Cognitive Effort** | Effortless, automatic, involuntary | High mental effort, requires voluntary focus |\n| **Conscious Awareness** | Subconscious / implicit | Conscious / explicit working memory |\n| **Processing Mode** | Massive parallel processing | Serial (one operation at a time) |\n| **Evolutionary Age** | Ancient; shared with animals | Evolutionarily recent; unique to humans/primates |\n| **Working Memory** | Independent of working memory limits | Strictly constrained by working memory (7±2) |\n| **Neural Correlates** | Amygdala, basal ganglia, sensory cortices | Dorsolateral PFC, anterior cingulate cortex (ACC) |\n| **Error Vulnerability** | Vulnerable to cognitive illusions & biases | Vulnerable to cognitive fatigue & distraction |"
+      "title": "Four Conditional Inferences",
+      "content": "Given a conditional rule **If P, then Q**, two inferences are **valid** and two are **invalid fallacies**:\n\n- **Modus Ponens (Valid):** P is true → Q must be true.\n- **Modus Tollens (Valid):** Q is false → P must be false.\n- **Affirming the Consequent (Invalid):** Q is true → therefore P is true (ignores other causes of Q!).\n- **Denying the Antecedent (Invalid):** P is false → therefore Q is false."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: System 1 vs System 2 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "Which of the following cognitive activities is primarily executed by System 2 rather than System 1?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Instantly wincing at a horrific graphic photograph",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Comparing two laptops across price, battery longevity, CPU benchmarks, and warranty clauses before purchasing",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Turning your head toward the location of a gunshot sound",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Completing the phrase 'peanut butter and...'",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Weighing multidimensional trade-offs across price, specifications, and terms requires effortful, serial, conscious computation characteristic of System 2.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Division of Labor: Automatic Pilot & Copilot ✈️",
-      "content": "## How the Two Systems Interact\n\nMost people identify themselves with **System 2**—the conscious, reasoning self that has beliefs, makes choices, and decides what to do. However, Kahneman revealed that the real hero (and villain) of our cognitive lives is **System 1**:\n\n* **The Default State**: System 1 runs continuously in the background, generating continuous impressions, intuitions, feelings, and impulses.\n* **The Endorsement**: If endorsed by System 2, these impressions turn into conscious beliefs, and impulses turn into intentional actions.\n* **The Lazy Monitor**: System 2 is inherently **cognitively lazy (economical)**. It conserves energy and usually accepts the effortless suggestions of System 1 without checking.\n* **When Mobilized**: System 2 is only mobilized when System 1 detects an anomaly, encounters an obstacle, or faces an explicit mathematical or logical demand.\n\n> [!NOTE]\n> System 1 cannot be turned off at will. You cannot decide *not* to understand a sentence spoken in your native tongue, or decide *not* to see the visual optical illusion of the Müller-Lyer arrows!"
+      "title": "Why Modus Tollens Feels Harder",
+      "content": "People breeze through *modus ponens* (~97% accuracy) yet miss *modus tollens* ~30%–40% of the time—because negating Q requires generating a **contradiction** in working memory rather than following a forward arrow."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Check: The Cognitive Division 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "Why did Daniel Kahneman describe System 2 as 'lazy'?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "It completely shuts down whenever a person consumes carbohydrates",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "To conserve biological glucose and mental energy, it defaults to accepting System 1's effortless intuitions without rigorous verification",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "It lacks connections to the motor nervous system",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It is only active during dream sleep",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because deliberative thinking is biologically expensive, the human brain minimizes cognitive load by defaulting to effortless System 1 suggestions unless an explicit conflict triggers System 2.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Protocol: Awakening System 2 🚀",
-      "content": "## Spotting the Intuitive Trap\n\nWhenever a high-stakes decision feels 'obviously true' within 2 seconds:\n* Treat that immediate certainty as a signal that **System 1 has delivered an intuitive heuristic**.\n* Force an artificial 10-second pause and write down the problem numerically or on paper.\n* Externalizing the problem forces the physical engagement of the prefrontal cortex, recruiting System 2 to audit the intuition before acting!"
+      "title": "Counterexamples Break Conditional Traps",
+      "content": "Whenever someone argues 'If X, then Y; Y happened, so X caused it,' ask immediately: 'Could Y happen *without* X?'"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Evaluate conditional arguments.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "Rule: 'If a student studies 20 hours, they pass the exam.' Observation: 'Maya passed the exam.' Conclusion: 'Therefore, Maya studied 20 hours.' What logical error is this?",
+        "options": [
+          { "id": "opt1", "text": "Affirming the consequent", "isCorrect": true },
+          { "id": "opt2", "text": "Modus tollens", "isCorrect": false },
+          { "id": "opt3", "text": "Modus ponens", "isCorrect": false },
+          { "id": "opt4", "text": "Gambler's fallacy", "isCorrect": false }
+        ],
+        "explanation": "Maya might have passed by studying 10 hours or already knowing the material—affirming Q does not prove P.",
+        "xpReward": 10
+      }
     }
   ]
 }

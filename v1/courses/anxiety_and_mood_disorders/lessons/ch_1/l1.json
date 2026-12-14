@@ -1,99 +1,64 @@
 {
   "id": "l1",
   "chapterId": "ch_1",
-  "title": "Fear vs. Anxiety: The Evolutionary Alarm System",
-  "description": "Distinguish acute primal fear from future-oriented anxiety, understand the fight-flight-freeze autonomic cascade, and explore the Yerkes-Dodson arousal law.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Evolutionary Foundations",
+  "title": "Fear vs. Anxiety: Adaptive Defense vs. Pathology",
+  "description": "Differentiate immediate fear responses from future-oriented anxiety and DSM-5 impairment thresholds.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Core Concepts",
   "slides": [
     {
-      "id": "s_ch1_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Fear vs. Anxiety: Two Distinct Survival States 🚨",
-      "content": "# The Evolutionary Alarm System\n\nAlthough everyday conversation often uses **fear** and **anxiety** interchangeably, clinical psychology draws a fundamental scientific distinction between these two emotional states.\n\n* **Fear** is an immediate, alarm-like neurobiological reaction to an *imminent, concrete, and present threat*. When a predator leaps from the brush or a car swerves across your lane, fear triggers rapid physiological mobilization.\n* **Anxiety** is a future-oriented, anticipatory mood state characterized by *apprehension, muscular tension, and hypervigilance* regarding potential, unpredictable, or distant threats.\n\n| Dimension | Acute Fear | Anticipatory Anxiety |\n| :--- | :--- | :--- |\n| **Temporal Focus** | Present moment (immediate) | Future-oriented (hours, weeks, years) |\n| **Trigger** | Specific, identifiable, imminent danger | Diffuse, ambiguous, or hypothetical challenge |\n| **Autonomic Tone** | Massive sympathetic surge (epinephrine flood) | Sustained moderate arousal (muscular tension) |\n| **Behavioral Drive** | Immediate escape (flight), combat (fight), or freezing | Vigilant scanning, avoidance, cognitive rumination |\n| **Survival Benefit** | Prevents acute mortality | Promotes foresight, planning, and risk reduction |"
+      "title": "Adaptive Fear vs. Future-Oriented Anxiety",
+      "content": "Fear and anxiety are evolutionarily conserved survival systems, not flaws:\n• Fear is an immediate emotional alarm response to a real or perceived imminent threat. It activates the sympathetic nervous system (fight-or-flight), accelerating heart rate, dilating pupils, and mobilizing muscles for rapid escape.\n• Anxiety is a future-oriented mood state characterized by anticipation of potential threat, muscle tension, vigilance, and cautious or avoidant behavior.\n\nFollowing the Yerkes-Dodson inverted-U principle, mild-to-moderate arousal sharpens focus and performance, whereas excessive chronic arousal impairs working memory and functioning."
     },
     {
-      "id": "s_ch1_l1_2",
+      "id": "s2",
+      "type": "text",
+      "title": "When Does Normal Anxiety Become a Disorder?",
+      "content": "Anxiety disorders are among the most prevalent psychiatric conditions worldwide (~28–30% lifetime prevalence). DSM-5 distinguishes clinical anxiety disorders from normative stress using four criteria:\n1. Disproportionality: The fear or anxiety is out of proportion to the actual danger posed by the situation or context.\n2. Persistence: Symptoms persist beyond normative developmental phases (typically ≥ 6 months for most anxiety disorders in adults; ≥ 1 month for panic disorder).\n3. Pervasive Avoidance or Distress: The person endures situations with intense dread or systematically avoids them.\n4. Functional Impairment: Symptoms cause clinically significant distress or impairment in social, occupational, or academic domains, and are not better explained by substances or medical conditions."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Three-System Model of Anxiety (Lang)",
+      "content": "Peter Lang's tripartite model describes anxiety across three loosely coupled channels:\n• Physiological: Heart palpitations, sweating, dyspnea, muscle tension, gastrointestinal distress.\n• Cognitive: Catastrophic appraisals ('I am going to faint,' 'Everyone thinks I'm incompetent'), hypervigilance.\n• Behavioral: Escape, avoidance, freezing, and subtle safety behaviors."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Fear vs. Anxiety 🧠",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Distinguish fear from anxiety.",
       "quizData": {
         "id": "q_ch1_l1_1",
         "type": "multiple_choice",
-        "question": "Which of the following clinical scenarios best illustrates anticipatory anxiety rather than acute fear?",
+        "question": "Which distinction accurately contrasts fear and anxiety in clinical psychology?",
         "options": [
           {
-            "id": "opt1",
-            "text": "A student spends three weeks ruminating and losing sleep over failing a comprehensive final exam",
+            "id": "a",
+            "text": "Fear is an immediate alarm response to imminent threat, whereas anxiety is future-oriented anticipation of potential threat",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "A hiker jumps backward onto a boulder when a rattlesnake coils and rattles 12 inches away",
+            "id": "b",
+            "text": "Fear is purely cognitive, whereas anxiety has no physiological component",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "A driver slams on the anti-lock brakes when a truck suddenly runs a red light",
+            "id": "c",
+            "text": "Anxiety is always pathological, whereas fear is never adaptive",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "A swimmer paddles frantically to shore after spotting a shark fin nearby",
+            "id": "d",
+            "text": "Fear activates the parasympathetic system exclusively",
             "isCorrect": false
           }
         ],
-        "explanation": "Anticipatory anxiety is future-oriented, diffuse, and marked by sustained worry and muscle tension rather than an emergency reaction to an immediate physical threat.",
+        "explanation": "Fear mobilizes immediate fight-or-flight defense against present danger, while anxiety prepares the organism for uncertain future threats through vigilance and muscle tension.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_ch1_l1_3",
-      "type": "text",
-      "title": "The Autonomic Nervous System & The Yerkes-Dodson Law ⚖️",
-      "content": "## Autonomic Orchestration\n\nThe bodily sensations of fear and anxiety are governed by the two branches of the **Autonomic Nervous System (ANS)**:\n\n1. **Sympathetic Nervous System (SNS)**: Operates as the body's accelerator. Originating in the thoracolumbar spinal cord, it activates the adrenal medulla to flood the bloodstream with adrenaline and noradrenaline. Pupils dilate, bronchial passages expand, heart rate accelerates, and blood flow is shunted from digestive organs to skeletal muscles.\n2. **Parasympathetic Nervous System (PNS)**: Operates as the body's brake. Mediated predominantly by the **vagus nerve**, it promotes 'rest, digest, and restore', decreasing heart rate and returning visceral homeostasis.\n\n### The Yerkes-Dodson Law\nAnxiety is not inherently pathological. In 1908, psychologists Robert Yerkes and John Dodson demonstrated the empirical relationship between physiological arousal and performance:\n\n* **Low Arousal**: Results in sluggishness, poor attention, and demotivation.\n* **Optimal Arousal**: Enhances focus, cognitive processing speed, and motor precision.\n* **Excessive Arousal**: Severe distress impairs working memory, causes cognitive paralysis, and precipitously degrades performance."
-    },
-    {
-      "id": "s_ch1_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Yerkes-Dodson Law 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch1_l1_2",
-        "type": "multiple_choice",
-        "question": "According to the Yerkes-Dodson law, what happens to performance on a complex cognitive task when physiological arousal climbs from moderate to extremely high levels?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Performance deteriorates significantly due to impaired working memory and attentional overload",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Performance continues to improve linearly until absolute exhaustion is reached",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Performance remains completely static regardless of autonomic nervous system activation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Performance becomes entirely dependent on parasympathetic vagal stimulation alone",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The Yerkes-Dodson relationship forms an inverted-U curve: moderate arousal optimizes performance, whereas extreme arousal causes cognitive disruption and functional breakdown.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch1_l1_5",
-      "type": "tip",
-      "title": "Clinical Insight: Normalizing Anxiety 💡",
-      "content": "## Psychoeducation in Clinical Practice\n\nWhen treating clients with anxiety disorders, psychoeducation is the first therapeutic intervention:\n\n* **Normalize the biology**: Remind clients that their racing heart, sweaty palms, and hyperventilation are ancient, life-saving evolutionary programs—their internal smoke detector is simply miscalibrated, not broken.\n* **Language matters**: Shifting from *'I am dying'* to *'My sympathetic nervous system is testing its emergency sirens'* dampens catastrophic cognitive escalation."
     }
   ]
 }

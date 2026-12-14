@@ -1,105 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_2",
-  "title": "Max Ringelmann & The Mechanics of Social Loafing",
-  "description": "Examine Ringelmann's 1913 rope-pulling discoveries, Ingham's pseudo-groups, and Latané's seminal clapping experiments.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Loafing & Deindividuation",
+  "title": "Social Facilitation: Arousal, Evaluation & Distraction",
+  "description": "Explore when an audience boosts performance vs. triggers choking using Zajonc, Cottrell, and Baron.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Social Presence",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The 1913 Rope-Pulling Mystery 🪢",
-      "content": "# The Ringelmann Effect\n\nIn 1913, French agricultural engineer **Maximilien Ringelmann** published an eye-opening study on the mechanical efficiency of humans, oxen, and horses pulling heavy loads.\n\nRingelmann attached a dynamometer (a spring-scale measuring pulling force in kilograms) to a heavy rope and asked young men to pull as hard as they could:\n* **Solo Pullers**: An average individual exerted **63 kg** of force.\n* **Pairs (2 Men)**: Total force reached **118 kg** (only 93% of their expected combined capability).\n* **Trios (3 Men)**: Exerted **160 kg** (85% of expected capacity).\n* **Groups of 8 Men**: Exerted **248 kg**—a staggering **49%** of their potential capacity!\n\nAs group size increased, each individual's relative contribution steadily dropped. This inverse relationship between group size and individual effort is known as the **Ringelmann Effect**."
+      "title": "The Puzzle of Social Facilitation",
+      "content": "In 1898, Norman Triplett noticed cyclists raced faster against live pacers than against the clock—launching experimental social psychology. Yet later studies found audiences sometimes MADE performance worse! Why would spectators help you run faster or type a familiar password, yet make you fumble a brand-new piano piece?"
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: Ringelmann's Data 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "What central phenomenon did Max Ringelmann discover when measuring pulling force across increasingly larger groups?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Individual pulling force decreased progressively as more people were added to the rope",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Individual effort tripled due to intense peer competition",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Groups of eight pulled with 100% of their theoretical cumulative strength",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Pulling force remained strictly identical regardless of group size",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Ringelmann demonstrated that as group size grew, the average force exerted per individual declined substantially.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Ingham's Blindfolded 'Pseudo-Groups' 🙈",
-      "content": "## Coordination Loss vs. Motivation Loss\n\nFor decades, scientists debated Ringelmann's findings: Did pullers exert less force because of **Coordination Loss** (people pulling in slightly different directions at slightly different milliseconds) or genuine **Motivation Loss** (people deliberately slacking off)?\n\nIn 1974, social psychologist **Alan Ingham and colleagues** designed an ingenious experiment to isolate motivation from coordination:\n\n1. Participants were blindfolded and fitted with headphones playing loud masking noise so they could neither see nor hear their surroundings.\n2. In the crucial **'Pseudo-Group' Condition**, the participant was positioned at the front of the rope. Several experimental confederates lined up behind them and pretended to pull, grunting and shouting, but exerted zero actual force on the rope.\n3. The blindfolded participant believed they were pulling with a team of 2 to 6 people—yet because only the participant was pulling, coordination loss was mathematically zero!\n\n### The Result:\nParticipants pulled significantly harder when told they were pulling alone than when they believed they were pulling with a team. Ingham proved that **nearly half of the Ringelmann effect is pure motivation loss**!"
+      "title": "Zajonc's Drive Theory Solution",
+      "content": "In 1965, Robert Zajonc solved the paradox elegantly:\n1. The mere presence of others increases physiological arousal.\n2. Heightened arousal energizes the 'dominant response'—whichever habit or reaction is strongest and most practiced in that situation.\n3. Therefore, on EASY or well-learned tasks (where the correct move is dominant), an audience IMPROVES performance; on COMPLEX or novel tasks (where mistakes are still dominant), an audience IMPAIRS performance!"
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Isolating Motivation Loss 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "How did Alan Ingham's 1974 blindfolded 'pseudo-group' experiment prove that social loafing is driven by psychological motivation loss rather than physical coordination loss?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Only the participant actually pulled the rope while believing others were pulling alongside them, eliminating physical coordination errors",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "By measuring participants' brain activity using fMRI during the tug-of-war",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "By offering large financial incentives to the strongest pullers",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "By testing only professional Olympic weightlifters",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because confederates did not pull at all, any drop in the participant's effort when believing they were with a group was purely psychological motivation loss.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
-      "type": "text",
-      "title": "Latané, Williams & Harkins (1979) 👏",
-      "content": "## Coining 'Social Loafing'\n\nIn 1979, **Bibb Latané, Kipling Williams, and Stephen Harkins** formally introduced the term **Social Loafing**:\n\n> *A reduction in individual effort when working on a collective task compared to when working alone.*\n\n### The Clapping and Cheering Experiment:\nLatané and his team placed undergraduate students in a semi-circle, blindfolded them, and gave them headphones playing continuous loud noise (100 dB) to prevent auditory feedback.\n* Students were instructed to cheer and clap as loudly as possible.\n* They performed either alone, in real groups of 2, 4, or 6, or in **pseudo-groups** where they believed others were shouting with them.\n\n### Findings:\n* Shouting in real groups of six produced sound pressure only **one-third** of what six people produced when shouting individually!\n* Even in pseudo-groups, noise production dropped by **16% in pairs** and **32% in groups of six**.\n\nLatané characterized social loafing as a **'social disease'** that infects collective human endeavors, reducing productivity in classrooms, factories, and boardrooms across the globe."
-    },
-    {
-      "id": "s_l1_6",
+      "id": "s3",
       "type": "tip",
-      "title": "Psychology Pro Tip: Spotting Social Loafing 🚀",
-      "content": "## The Three Hallmarks of Loafing\n\nWhen a team underperforms, check for these three conditions:\n1. **Pooled Output**: All work goes into a single collective bucket (e.g., a shared Google Doc or team presentation with no bylines).\n2. **Lack of Individual Identifiability**: No one knows who contributed which paragraph or slide.\n3. **Equal Reward Distribution**: Every member receives the exact same grade or bonus regardless of actual hours invested.\n\nEliminate these three conditions, and social loafing evaporates!"
+      "title": "Evaluation Apprehension & Distraction-Conflict",
+      "content": "Two complementary mechanisms refine Zajonc's drive:\n- Nickolas Cottrell's Evaluation Apprehension: human audiences trigger arousal largely because we worry about being judged (a blindfolded audience creates much less effect).\n- Robert Baron's Distraction-Conflict Theory: splitting attention between the task and watching the audience creates cognitive overload—helping simple automated tasks via narrowing focus, while hurting complex tasks needing wide working memory."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Zajonc's Prediction",
+      "content": "Predict how spectators affect experts vs. beginners.",
+      "quizData": {
+        "id": "q_gb_ch2_l1_1",
+        "type": "multiple_choice",
+        "question": "In Michaels et al.'s real-world pool-hall study, how did having 4 spectators watch affect skilled players vs. novice players?",
+        "options": [
+          { "id": "a", "text": "Skilled players' shot accuracy IMPROVED (71% → 80%), whereas novice players' accuracy DROPPED (36% → 25%)", "isCorrect": true },
+          { "id": "b", "text": "Both skilled and novice players improved equally", "isCorrect": false },
+          { "id": "c", "text": "Skilled players choked while novices became experts", "isCorrect": false },
+          { "id": "d", "text": "Spectators had zero measurable effect", "isCorrect": false }
+        ],
+        "explanation": "Arousal strengthened the dominant response—accurate shots for experts, inaccurate shots for novices.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Even Cockroaches Show Mere-Presence Arousal!",
+      "content": "Zajonc famously tested cockroaches running simple straight runways vs. complex mazes with or without an 'audience' of fellow roaches in clear boxes: roaches ran straightaways faster and mazes slower—showing basic biological arousal operates even without human embarrassment!"
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Practice Alone, Perform Publicly",
+      "content": "Because audiences impair unmastered skills, students and musicians should drill difficult passages privately until correct responses become dominant before performing in public."
     }
   ]
 }

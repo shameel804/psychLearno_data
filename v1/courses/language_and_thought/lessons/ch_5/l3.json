@@ -1,134 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_5",
-  "title": "Grammatical Gender, Number & Object Categorization",
-  "description": "Examine how arbitrary grammatical gender influences object concepts (Boroditsky's studies) and how the absence of number terms impacts numerical cognition in the Pirah\u00e3.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Grammatical Effects",
+  "title": "Metaphor, Irony & Politeness Theory",
+  "description": "Examine how listeners process nonliteral language and how speakers manage face and social distance.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Nonliteral & Social Meaning",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Power of Grammatical Gender \ud83d\udddd\ufe0f\ud83c\udf09",
-      "content": "# Gender in Grammar & Mind\n\nIn many languages, nouns are arbitrarily assigned grammatical gender (masculine, feminine, or neuter). Does assigning a feminine or masculine article to an inanimate object like a bridge or a key influence how speakers unconsciously conceptualize that object?\n\nCognitive scientist **Lera Boroditsky and colleagues** investigated German and Spanish native speakers in English-language experiments:\n\n* **'Bridge'**:\n  * In German, bridge is feminine (*die Br\u00fccke*). German speakers described bridges with adjectives like *'beautiful'*, *'elegant'*, *'fragile'*, *'peaceful'*, *'slender'*.\n  * In Spanish, bridge is masculine (*el puente*). Spanish speakers described bridges with adjectives like *'big'*, *'dangerous'*, *'strong'*, *'sturdy'*, *'towering'*.\n* **'Key'**:\n  * In German, key is masculine (*der Schl\u00fcssel*). Germans described keys as *'hard'*, *'heavy'*, *'jagged'*, *'metal'*, *'useful'*.\n  * In Spanish, key is feminine (*la llave*). Spaniards described keys as *'golden'*, *'intricate'*, *'little'*, *'lovely'*, *'shiny'*.\n\nEven when tested in English (which has no grammatical gender for inanimate objects), native language gender categories unconsciously colored conceptual descriptions!"
+      "title": "Understanding Metaphor in Real Time",
+      "content": "Everyday speech is saturated with metaphor: 'time is running out,' 'we hit a dead end,' 'she defended her argument.' Early theories assumed listeners first compute a literal meaning, detect an absurdity, and then search for a figurative meaning. However, reading-time and ERP studies show that in supportive contexts, familiar metaphors are understood just as quickly as literal expressions—listeners do not wait for literal failure before activating metaphorical mapping."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Grammatical Gender Effects \ud83c\udf09",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "What did Lera Boroditsky's experiments on German and Spanish speakers' descriptions of objects (like bridges and keys) demonstrate?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Grammatical gender unconsciously biases speakers toward attributing stereotypically gendered properties to inanimate objects",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Speakers only remember words that match their biological sex",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Grammatical gender has zero influence on non-linguistic thinking",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "German and Spanish speakers cannot see bridges",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Arbitrary grammatical gender systematically biases the descriptive adjectives and cognitive qualities speakers associate with inanimate objects.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Numerical Cognition: The Pirah\u00e3 & Exact Quantities \ud83d\udd22",
-      "content": "## Can You Count Without Number Words?\n\nIn the Amazon rainforest of Brazil, linguist **Daniel Everett** studied the **Pirah\u00e3**, an indigenous hunter-gatherer group whose language has no words for exact numbers (no words for 'one', 'two', 'five', or 'ten')\u2014possessing only relative approximate quantifiers roughly meaning 'a small amount' (*h\u00f3i*) and 'a larger amount' (*ho\u00ed*).\n\nIn 2004, cognitive scientist **Peter Gordon** tested whether Pirah\u00e3 adults could perform exact numerical matching tasks:\n* When asked to match a row of 2 or 3 batteries with an equal row of nuts, Pirah\u00e3 performed accurately.\n* But when numbers exceeded **3 or 4 items**, their accuracy dropped precipitously!\n* They showed intact analog estimation (approximating that 8 was more than 4), but could not maintain exact cardinal representations (e.g., distinguishing 7 from 8).\n\nThis suggests that while humans share an innate, approximate **Analog Number System (ANS)** with animals, exact digital arithmetic requires linguistic counting words as cognitive scaffolding!"
+      "title": "Conceptual Metaphor & Categorization",
+      "content": "George Lakoff and Mark Johnson argued that metaphors are not mere poetic ornaments; they reflect systematic conceptual mappings (e.g., ARGUMENT IS WAR, TIME IS MONEY, MORE IS UP). Meanwhile, Sam Glucksberg proposed a class-inclusion view: in 'My job is a jail,' 'jail' functions as an ad hoc superordinate category of confining, unpleasant situations rather than an explicit comparison."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: The Pirah\u00e3 Number Paradigm \ud83c\udf30",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "What did Peter Gordon's experiments with the Pirah\u00e3 demonstrate regarding numerical cognition?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Exact cardinal arithmetic beyond 3-4 items relies on linguistic number words as cognitive tools, though approximate magnitude estimation remains intact",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The Pirah\u00e3 can perform complex differential calculus in their heads",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Number words have no relationship to mathematical cognition",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Pirah\u00e3 adults cannot distinguish between zero and one thousand objects",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Lacking exact number words, the Pirah\u00e3 cannot track exact quantities beyond small subitizing limits (3-4), showing how language scaffolds higher numerical thought.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Language as Cognitive Technology \ud83d\udee0\ufe0f",
-      "content": "## Language as a Tool for Thought\n\nCognitive philosopher Andy Clark and psychologist Michael Tomasello emphasize that language is not merely a transmission cable for pre-existing thoughts. Language is a **cognitive technology**:\n* Number words enable exact mathematics.\n* Spatial terms enable cartography and complex architecture.\n* Syntactic recursion enables nested mental simulation ('She thinks that I believe that he lied').\n\nBy providing symbolic labels, language crystallizes fluid sensory impressions into manipulable mental objects."
+      "title": "Verbal Irony & Sarcasm",
+      "content": "When someone steps into a torrential downpour and says, 'What lovely weather!', they are not simply lying—they are expressing an ironic attitude. Psycholinguistic accounts explain irony as echoic mention (echoing an expected or hoped-for norm while distancing oneself from it) or allusional pretense (pretending to adopt an absurdly positive stance to highlight a contrast with reality)."
     },
     {
-      "id": "s_l3_6",
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Language as Technology \ud83d\udcbb",
-      "content": "",
+      "title": "Quick Check: Metaphor vs. Irony",
+      "content": "Contrast theories of nonliteral language processing.",
       "quizData": {
-        "id": "q_l3_3",
+        "id": "q_ch5_l3_1",
         "type": "multiple_choice",
-        "question": "How does cognitive science view the relationship between linguistic labels and higher-order mental operations?",
+        "question": "Which empirical finding challenges the strict 'literal-first' stage model of figurative language comprehension?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Linguistic symbols act as cognitive scaffolding that stabilizes and expands working memory capacity for complex mental operations",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Language slows down mental computation and impairs problem solving",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Symbols only exist to produce acoustic sound waves",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Animals solve calculus faster than humans because they lack language",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "In supportive contexts, familiar metaphors are read as rapidly as literal sentences", "isCorrect": true },
+          { "id": "b", "text": "Metaphors always produce longer reading times than literal control sentences", "isCorrect": false },
+          { "id": "c", "text": "Listeners cannot understand sarcasm unless it is marked with an exclamation point", "isCorrect": false },
+          { "id": "d", "text": "Children acquire verbal irony before they understand literal requests", "isCorrect": false }
         ],
-        "explanation": "Linguistic symbols serve as cognitive scaffolding, allowing our working memory to freeze, manipulate, and compute complex abstractions.",
+        "explanation": "If listeners always had to compute and reject a literal interpretation first, metaphors would consistently take longer to process. Finding equal speed in rich contexts supports parallel or direct-access models.",
         "xpReward": 10
       }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Brown & Levinson's Politeness Theory",
+      "content": "Why do speakers wrap simple requests in hedges and apologies? Penelope Brown and Stephen Levinson proposed that speakers balance efficiency against 'face'—every person's public self-image. Positive face is the desire to be liked, appreciated, and included. Negative face is the desire to act autonomously without imposition or intrusion."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Choosing a Politeness Strategy",
+      "content": "Because requests, disagreements, and criticisms are Face-Threatening Acts (FTAs), speakers calibrate their phrasing based on social distance, relative power, and the size of the imposition:\n- Bald on-record: 'Give me the pen.' (efficient, high imposition)\n- Positive politeness: 'Hey friend, could you lend me your awesome pen?'\n- Negative politeness: 'I'm so sorry to bother you, might I borrow a pen?'\n- Off-record hint: 'Oh no, I forgot to bring a pen.'"
     }
   ]
 }

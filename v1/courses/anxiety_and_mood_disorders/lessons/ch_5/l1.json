@@ -1,91 +1,40 @@
 {
   "id": "l1",
   "chapterId": "ch_5",
-  "title": "Major Depressive Episode: Clinical Features & Specifiers",
-  "description": "Master DSM-5-TR criteria using the SIGECAPS framework, explore melancholic vs atypical features, and evaluate peripartum and psychotic specifiers.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Depression Phenomenology",
+  "title": "Manic vs. Hypomanic Episodes: DIGFAST & Impairment",
+  "description": "Compare DSM-5 duration, energy/activity requirements, and boundary rules for mania and hypomania.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Episode Architecture",
   "slides": [
     {
-      "id": "s_ch5_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Anatomy of a Major Depressive Episode 🌧️",
-      "content": "# Major Depressive Disorder (MDD)\n\nUnder DSM-5-TR guidelines, a **Major Depressive Episode** requires the presence of **at least 5 of the following 9 symptoms** during the same **2-week period**, representing a clear change from previous functioning.\n\n* **Cardinal Rule**: At least ONE of the symptoms must be either **(1) Depressed Mood** or **(2) Anhedonia** (loss of interest or pleasure in almost all activities).\n\n### The Clinical SIGECAPS Framework:\n| Letter | Diagnostic Symptom | Manifestation |\n| :--- | :--- | :--- |\n| **S** | **Sleep** disturbance | Insomnia (initial, middle, or terminal early-morning awakening) OR Hypersomnia |\n| **I** | **Interest** deficit | Marked anhedonia across hobbies, work, social life, and intimacy |\n| **G** | **Guilt** / Worthlessness | Excessive, inappropriate, or delusional feelings of self-reproach |\n| **E** | **Energy** loss | Pervasive chronic fatigue; even minor tasks require monumental effort |\n| **C** | **Concentration** impairment | Indecisiveness, memory fog, slowed processing speed |\n| **A** | **Appetite** / Weight shift | Unintentional weight loss/gain ($>5\\%$ in a month) or daily appetite change |\n| **P** | **Psychomotor** changes | Observable psychomotor agitation (pacing) OR psychomotor retardation (slowed speech/gait) |\n| **S** | **Suicidal** ideation | Recurrent thoughts of death, passive death wishes, active intent, or suicide attempts |"
+      "title": "Core Gatekeeper & DIGFAST Symptoms",
+      "content": "Both Manic and Hypomanic Episodes require a distinct period of abnormally and persistently elevated, expansive, or irritable mood AND abnormally and persistently increased goal-directed activity or energy (DSM-5 added energy/activity as a co-required Gatekeeper Criterion A alongside mood).\n\nAlongside Criterion A, at least 3 of 7 DIGFAST symptoms must be present (4 if mood is only irritable):\n• D — Distractibility\n• I — Indiscretion / excessive involvement in high-risk pleasurable activities (spending sprees, reckless driving, sexual indiscretions)\n• G — Grandiosity or inflated self-esteem\n• F — Flight of ideas or racing thoughts\n• A — Activity increase (goal-directed) or psychomotor agitation\n• S — Sleep need decreased (feels rested after only 2–3 hours — NOT insomnia)\n• T — Talkativeness / pressured speech"
     },
     {
-      "id": "s_ch5_l1_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Three Rules Separating Mania from Hypomania",
+      "content": "Although mania and hypomania share the same DIGFAST symptom list, three thresholds separate them:\n1. Duration: Mania requires ≥ 7 consecutive days (or ANY duration if hospitalization is required); Hypomania requires ≥ 4 consecutive days.\n2. Severity & Impairment: Mania causes marked impairment in social/occupational functioning; Hypomania produces an unequivocal, observable change in functioning without marked impairment.\n3. Psychosis or Hospitalization: The presence of psychotic features OR need for psychiatric hospitalization automatically upgrades the episode to MANIA — even if it lasted fewer than 7 days."
+    },
+    {
+      "id": "s3",
       "type": "quiz",
-      "title": "Quick Check: Core MDD Criteria 📋",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your grasp of DIGFAST and mania vs. hypomania thresholds.",
       "quizData": {
         "id": "q_ch5_l1_1",
         "type": "multiple_choice",
-        "question": "Which symptom combination is legally and clinically required to meet DSM-5-TR Criterion A for a Major Depressive Episode?",
+        "question": "If an individual presents with elevated mood and irritable energy predominantly rather than euphoria, how many DIGFAST Criterion B symptoms are required?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "At least 5 of 9 SIGECAPS symptoms present for 2 weeks, with at least one being depressed mood or anhedonia",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "All 9 symptoms present continuously for at least 6 months",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Any 3 somatic symptoms occurring after an identifiable grief event",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Documented low serotonin metabolites measured in cerebrospinal fluid",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "At least 4 symptoms (instead of 3)", "isCorrect": true },
+          { "id": "b", "text": "At least 2 symptoms", "isCorrect": false },
+          { "id": "c", "text": "All 7 symptoms", "isCorrect": false },
+          { "id": "d", "text": "1 symptom", "isCorrect": false }
         ],
-        "explanation": "DSM-5-TR requires at least 5 of the 9 SIGECAPS symptoms persisting for at least 2 weeks, and at least one must be depressed mood or loss of interest/pleasure (anhedonia).",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch5_l1_3",
-      "type": "text",
-      "title": "Clinical Specifiers: Melancholic vs. Atypical Features 🎭",
-      "content": "## Diagnostic Specifiers in MDD\n\nDepressive episodes present with distinct phenotypic variations called **specifiers**:\n\n### 1. Melancholic Features (Severe Endogenous Presentation)\n* Complete loss of pleasure in all activities; lack of mood reactivity (does not brighten even temporarily when something good happens).\n* Distinct quality of depressed mood (profound despondency/emptiness), depression regularly worse in the morning, early morning awakening (at least 2 hours before normal), and severe psychomotor retardation.\n\n### 2. Atypical Features (Reactivity & Somatic Heaviness)\n* **Mood Reactivity**: The individual's mood brightens in response to actual or potential positive events.\n* Accompanied by **at least 2 of the following**:\n  1. Significant weight gain or increase in appetite (hyperphagia / carbohydrate craving)\n  2. Hypersomnia (sleeping $>10$ hours/day)\n  3. **Leaden paralysis** (heavy, lead-like feelings in arms or legs)\n  4. Long-standing pattern of interpersonal rejection sensitivity."
-    },
-    {
-      "id": "s_ch5_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Atypical Depressive Specifier 🪶",
-      "content": "",
-      "quizData": {
-        "id": "q_ch5_l1_2",
-        "type": "multiple_choice",
-        "question": "A depressed patient reports that their mood temporarily lifts when visited by friends, but they sleep 12 hours a day, crave sugary foods, and feel their limbs are weighed down by heavy lead. Which specifier applies?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "With Atypical Features",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "With Melancholic Features",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "With Catatonic Features",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "With Seasonal Pattern exclusively",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Atypical features are defined by preserved mood reactivity, hypersomnia, hyperphagia, leaden paralysis in the extremities, and rejection sensitivity.",
+        "explanation": "DSM-5 requires ≥ 3 symptoms when mood is elevated/expansive, and ≥ 4 symptoms when mood is only irritable.",
         "xpReward": 10
       }
     }

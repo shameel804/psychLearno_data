@@ -1,99 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_5",
-  "title": "Procedural Skills, Priming & Classical Conditioning Storage",
-  "description": "Investigate implicit motor habit acquisition, basal ganglia circuitry, repetition priming, and unconscious skill retention.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Implicit Systems",
+  "title": "Prospective Memory & Emotional Tagging",
+  "description": "Explore remembering future intentions, flashbulb vividness, and amygdala-hippocampus synergy.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Prospective & Emotional Memory",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Power of the Unconscious Mind 🚲",
-      "content": "# The Non-Declarative Repertoire\n\nNon-declarative memory encompasses all the learned adaptations, skills, and biases that influence our actions without ever entering conscious awareness.\n\n### 1. Procedural Memory: Motor Skills & Habits\n* Governed by the **Basal Ganglia (Striatum)** and **Cerebellum**.\n* Acquisition occurs through three distinct phases (Fitts & Posner, 1967):\n  1. **Cognitive Stage**: Declarative rules, heavy prefrontal cortical involvement, jerky clumsy movements.\n  2. **Associative Stage**: Elimination of errors, sensory feedback integration.\n  3. **Autonomous Stage**: Skill becomes automatic, fast, fluid, and resistant to interference, requiring zero conscious monitoring!\n\n### 2. Priming: The Neocortical Advantage\n* An improvement in identifying, completing, or detecting a stimulus resulting from recent prior exposure to that stimulus, without conscious memory.\n* **Repetition Priming**: Seeing the word `ELEPHANT` earlier primes you to complete the word stem `ELE____` as `ELEPHANT` rather than `ELEVATOR`.\n* **Neural Substrate**: Characterized by **Repetition Suppression**—the neocortex processes primed stimuli with *less* metabolic energy and fewer active neurons because the neural representation has been \"sharpened\"!"
+      "title": "Prospective Memory: Remembering to Remember",
+      "content": "**Retrospective memory** looks backward at the past; **prospective memory** remembers planned future actions:\n\n- **Event-Based:** Triggered by an external cue ('give Sam this book when I see him') → easier and more reliable.\n- **Time-Based:** Triggered at a clock time ('call clinic at 2:00 PM') → demands prefrontal self-monitoring and fails more often without alarms."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Check: Procedural Stages 🏌️",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "According to Fitts and Posner's three-stage model of motor learning, what is the defining feature of the 'Autonomous Stage'?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The motor skill is executed fluidly with minimal conscious attentional control and high resistance to distraction",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The learner must recite verbal rules out loud before every movement",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The hippocampus is permanently enlarged",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The skill can only be performed while looking in a mirror",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "In the autonomous stage, motor habits are handled automatically by subcortical circuits (basal ganglia/cerebellum) without consuming conscious prefrontal attention.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Neural Mapping of Implicit Memory Systems 🧠",
-      "content": "## Dissociating Brain Structures in Implicit Learning\n\nDifferent non-declarative memory tasks recruit independent subcortical circuits:\n\n* **Basal Ganglia (Caudate Nucleus & Putamen)**: Essential for habit formation and probabilistic classification (e.g., the \"Weather Prediction Task\"). Patients with Parkinson's and Huntington's disease show severe deficits in procedural skill learning, while their declarative episodic recall remains intact!\n* **Cerebellum**: Essential for classical conditioning of discrete motor reflexes (such as the corneal eye-blink response) and motor fine-tuning.\n* **Amygdala**: Essential for conditioned emotional responses (fear conditioning). Bilateral damage to the amygdala (as in Urbach-Wiethe disease) leaves declarative memory intact (the patient remembers that a blue slide was followed by a loud horn) but completely wipes out the autonomic galvanic skin conductance fear response!\n\n| Implicit Branch | Primary Brain Substrate | Classic Experimental Paradigm |\n| :--- | :--- | :--- |\n| **Procedural Skills** | Basal Ganglia & Cerebellum | Mirror tracing, rotary pursuit |\n| **Repetition Priming** | Neocortex (Sensory areas) | Word-stem completion, blurred picture identification |\n| **Motor Conditioning** | Cerebellum (Interpositus) | Eye-blink conditioning |\n| **Emotional Conditioning** | Amygdala (Lateral nucleus) | Conditioned fear GSR response |"
+      "title": "Emotional Arousal & Behavioral Tagging",
+      "content": "Emotionally arousing events trigger norepinephrine and cortisol, activating the **basolateral amygdala** to boost hippocampal consolidation. Under **behavioral tagging** (Frey & Morris's synaptic tagging and capture), even mundane details occurring shortly before or after a surprising emotional event get swept up and consolidated!"
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Check: Implicit Brain Circuits 🔬",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "A patient with bilateral damage confined to the amygdala undergoes a fear conditioning protocol where a blue square is paired with an electric shock. What response pattern will they exhibit?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They consciously state that the blue square predicts shock (intact declarative memory), but show no autonomic skin conductance fear reaction",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "They sweat profusely but cannot remember seeing any colored squares",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "They develop complete retrograde amnesia for all childhood memories",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They lose the ability to speak English",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Bechara et al. (1995) established this classic double dissociation: amygdala damage blocks conditioned emotional autonomic fear responses while preserving explicit knowledge of stimulus contingencies.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "The Perils of Choking Under Pressure 🎾",
-      "content": "## When Thinking Ruins Performance!\n\nWhy do elite athletes \"choke\" in championship finals?\n* An automated motor skill is stored procedurally in the basal ganglia.\n* Under extreme stress, an athlete often attempts to **consciously monitor** their movement using prefrontal explicit control.\n* This \"re-investment of conscious control\" breaks the smooth procedural chain into awkward, cognitive fragments, causing costly errors!"
+      "title": "Why Novelty Boosts Neighboring Learning",
+      "content": "Introducing a brief surprising or novel demonstration right before or after teaching a dry concept releases locus coeruleus dopamine/norepinephrine, enhancing retention of nearby material."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Test prospective memory and emotional modulation.",
+      "quizData": {
+        "id": "l4_q1",
+        "type": "multiple_choice",
+        "question": "Why does 'remember to turn off the oven in 25 minutes' fail more often than 'remember to hand your friend their umbrella when you see them'?",
+        "options": [
+          { "id": "opt1", "text": "Time-based prospective memory lacks a salient external cue and requires self-initiated time monitoring", "isCorrect": true },
+          { "id": "opt2", "text": "Time-based memory is stored in the cerebellum", "isCorrect": false },
+          { "id": "opt3", "text": "Event-based memory uses iconic decay", "isCorrect": false },
+          { "id": "opt4", "text": "Friends always remind you verbally", "isCorrect": false }
+        ],
+        "explanation": "External environmental cues trigger event-based intentions much more reliably than internal clock-watching.",
+        "xpReward": 10
+      }
     }
   ]
 }

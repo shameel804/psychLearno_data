@@ -1,91 +1,46 @@
 {
   "id": "l4",
   "chapterId": "ch_2",
-  "title": "Agoraphobia: The Fear of Trapped Spaces",
-  "description": "Master diagnostic criteria across the five agoraphobic situational domains, the concept of 'fear of fear', and the role of safety companions.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
+  "title": "Agoraphobia & Differential Diagnosis",
+  "description": "Understand DSM-5's independent Agoraphobia diagnosis, five feared situations, and medical mimics.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
   "section": "Agoraphobia",
   "slides": [
     {
-      "id": "s_ch2_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Deconstructing Agoraphobia: The Five Domains 🚪",
-      "content": "# Agoraphobia: More Than Fear of the Outdoors\n\nDerived from the Greek *agora* (marketplace) and *phobos* (fear), **Agoraphobia** is frequently misunderstood as simply being 'afraid of the outdoors'. In clinical reality, it is a disorder centered on the fear of being in places where escape might be difficult or help unavailable should incapacitating or embarrassing panic symptoms develop.\n\n### DSM-5-TR Diagnostic Thresholds:\nMarked fear or anxiety about **2 (or more) of the following 5 situations**:\n1. Using public transportation (buses, trains, planes, subways)\n2. Being in open spaces (parking lots, bridges, large open fields)\n3. Being in enclosed places (shops, cinemas, elevators)\n4. Standing in line or being in a crowd\n5. Being outside of the home alone\n\n* The individual actively avoids these situations, requires the presence of a companion, or endures them with intense distress for **at least 6 months**."
+      "title": "Agoraphobia as an Independent Diagnosis",
+      "content": "In DSM-5, Agoraphobia was decoupled from Panic Disorder and made an independent diagnosis. It requires marked fear or anxiety about TWO OR MORE of five specific situations:\n1. Using public transportation (buses, trains, planes, cars)\n2. Being in open spaces (parking lots, bridges, marketplaces)\n3. Being in enclosed places (shops, theaters, cinemas)\n4. Standing in line or being in a crowd\n5. Being outside of the home alone\n\nThe core cognitive fear is NOT the place itself, but the belief that escape might be difficult or help might not be available if panic-like or incapacitating/embarrassing symptoms (e.g., dizziness, incontinence) occur. Symptoms must persist for ≥ 6 months."
     },
     {
-      "id": "s_ch2_l4_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Essential Differential Diagnosis & Medical Mimics",
+      "content": "Before diagnosing Panic Disorder or GAD, clinicians must rule out medical and substance mimics:\n• Hyperthyroidism: Causes tachycardia, heat intolerance, tremor, weight loss, and anxiety (screen with TSH).\n• Cardiac arrhythmias / Supraventricular tachycardia (SVT): Sudden racing heartbeats unrelated to psychological triggers (evaluate with ECG/Holter monitor).\n• Pheochromocytoma: Rare adrenal tumor secreting catecholamines, causing episodic severe hypertension, sweating, and palpitations.\n• Substances: Caffeine intoxication, stimulants, bronchodilators (albuterol), and alcohol/benzodiazepine withdrawal.\n\nAlso distinguish Panic Disorder from Specific Phobia (attacks only triggered by a single circumscribed cue) and Social Anxiety Disorder (fear focused strictly on negative evaluation by others)."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Why Panic Patients Rarely Faint",
+      "content": "Patients often fear fainting during a panic attack because of dizziness. Clinically, fainting (vasovagal syncope) requires a sudden DROP in blood pressure and heart rate — the exact opposite of a typical panic attack, where sympathetic arousal RAISES blood pressure and heart rate (the exception being Blood-Injection-Injury phobia's diphasic response)."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Agoraphobia Criteria 📋",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your knowledge of Agoraphobia criteria and medical mimics.",
       "quizData": {
         "id": "q_ch2_l4_1",
         "type": "multiple_choice",
-        "question": "How many of the five specific situational domains must an individual fear or avoid to meet DSM-5-TR criteria for Agoraphobia?",
+        "question": "How many of the five situational categories (public transit, open spaces, enclosed spaces, crowds/lines, outside home alone) must be feared for a DSM-5 Agoraphobia diagnosis?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "At least 2 of the 5 situations",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "All 5 situations without exception",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Only 1 situational domain if it involves public transit",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "At least 4 situations accompanied by loss of consciousness",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "At least 2 of the 5 situations for ≥ 6 months", "isCorrect": true },
+          { "id": "b", "text": "Only 1 situation for ≥ 1 month", "isCorrect": false },
+          { "id": "c", "text": "All 5 situations for ≥ 2 years", "isCorrect": false },
+          { "id": "d", "text": "None — Agoraphobia is only a specifier of Panic Disorder", "isCorrect": false }
         ],
-        "explanation": "DSM-5-TR Criterion A requires marked fear or anxiety about at least 2 of the 5 situational categories (public transit, open spaces, enclosed spaces, lines/crowds, or outside home alone).",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch2_l4_3",
-      "type": "text",
-      "title": "'Fear of Fear' & Safety Companions 🚊",
-      "content": "## The Agoraphobic Cognitive Core\n\nThe central engine driving agoraphobia is often described as **Fear of Fear**:\n* The individual does not fear the shopping mall building or the train track itself.\n* They fear **their own catastrophic physiological panic reactions** inside that environment (*'What if I have a panic attack on the expressway bridge and cannot pull over? What if I faint in the cinema aisle and everyone stares?'*).\n\n### The Role of Safety Signals & Companions\n* **Safety Objects**: Carrying a full water bottle, anti-anxiety pills (even if never taken), or staying within 50 feet of an emergency exit.\n* **Safety Persons**: The patient may be completely unable to drive to a supermarket alone, but can walk through the same store if accompanied by their spouse or trusted parent.\n* Over time, the agoraphobic perimeter steadily contracts until the individual's entire life is confined within their home."
-    },
-    {
-      "id": "s_ch2_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: The Core Agoraphobic Belief 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_ch2_l4_2",
-        "type": "multiple_choice",
-        "question": "What core cognitive fear distinguishes agoraphobic avoidance from simple social anxiety or a specific claustrophobia?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The belief that escape would be difficult or medical help unavailable if panic-like or embarrassing incapacitating symptoms arise",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The delusional fear that architectural structures will spontaneously collapse",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A primary fear of being judged as unattractive by store clerks",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "An aversion to fluorescent lights based on sensory processing sensitivity alone",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Agoraphobia is uniquely organized around the perceived inability to safely escape or obtain assistance should panic-like, incapacitating, or embarrassing symptoms occur.",
+        "explanation": "DSM-5 requires marked fear/anxiety in ≥ 2 of the 5 situations for ≥ 6 months, driven by fear that escape or help would be unavailable.",
         "xpReward": 10
       }
     }

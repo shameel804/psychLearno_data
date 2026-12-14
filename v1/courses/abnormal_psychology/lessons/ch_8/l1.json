@@ -1,140 +1,70 @@
 {
   "id": "l1",
   "chapterId": "ch_8",
-  "title": "ADHD & Specific Learning Disorders",
-  "description": "Examine ADHD diagnostic criteria across developmental stages, fronto-striatal circuits, stimulant neurochemistry, and dyslexia models.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Neurodevelopmental",
+  "title": "Neurodevelopmental Disorders: ASD & ADHD",
+  "description": "Analyze core diagnostic domains, developmental onset, executive function, and evidence-based supports.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Neurodevelopmental Conditions",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "ADHD: Diagnostic Architecture & Presentations ⚡",
-      "content": "# The Architecture of Inattention\n\n**Attention-Deficit/Hyperactivity Disorder (ADHD)** is a persistent neurodevelopmental pattern of inattention and/or hyperactivity-impulsivity that interferes with functioning or development.\n\n### Mandatory DSM-5-TR Rules:\n* Several inattentive or hyperactive-impulsive symptoms must be present **prior to age 12 years**.\n* Symptoms must manifest across **two or more settings** (e.g., at home, school, work, with friends).\n* Clear evidence of significant social, academic, or occupational functional impairment.\n* Children require $\\ge 6$ symptoms; adolescents/adults (ages 17+) require $\\ge 5$ symptoms.\n\n### Three Clinical Presentations:\n1. **Combined Presentation**: Fulfills both inattention and hyperactivity-impulsivity criteria for past 6 months.\n2. **Predominantly Inattentive Presentation**: Wandering off task, lack of persistence, difficulty sustaining focus, disorganization, careless mistakes, losing belongings (often underdiagnosed in girls).\n3. **Predominantly Hyperactive / Impulsive Presentation**: Fidgeting, leaving seat, running/climbing inappropriately, inability to play quietly, blurting out answers, interrupting conversations.\n\n*The Adult Phenotype*: Motor hyperactivity attenuates into **internal subjective restlessness**, chronic procrastination, executive disorganization, and emotional impulsivity."
+      "title": "Autism Spectrum Disorder (ASD)",
+      "content": "DSM-5 unified previously separate diagnoses (Autistic Disorder, Asperger's Disorder, PDD-NOS) into a single dimensional diagnosis: Autism Spectrum Disorder (ASD), specified by support level (Level 1: requiring support; Level 2: substantial support; Level 3: very substantial support).\n\nASD requires deficits in TWO core domains with onset in the early developmental period:\n1. Persistent deficits in social communication and social interaction across multiple contexts (social-emotional reciprocity, nonverbal communicative behaviors, and developing/maintaining/understanding relationships).\n2. Restricted, repetitive patterns of behavior, interests, or activities (at least 2 of 4: stereotyped/repetitive motor movements or speech, insistence on sameness/inflexible routines, highly restricted/fixated interests, or hyper-/hyporeactivity to sensory input)."
     },
     {
-      "id": "s_l1_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Attention-Deficit/Hyperactivity Disorder (ADHD)",
+      "content": "ADHD is a neurodevelopmental disorder characterized by a persistent pattern of inattention and/or hyperactivity-impulsivity that interferes with functioning or development. Three presentations are specified: Predominantly Inattentive, Predominantly Hyperactive-Impulsive, and Combined.\n\nDiagnostic requirements:\n• Symptom count: ≥ 6 symptoms in either or both domains for children under 17 (≥ 5 symptoms for adolescents/adults age 17+).\n• Duration: ≥ 6 months.\n• Developmental onset: Several symptoms present prior to age 12.\n• Cross-setting impairment: Several symptoms present in ≥ 2 settings (e.g., home, school, work)."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Executive Function & Neurobiology in ADHD",
+      "content": "ADHD involves delayed cortical maturation and altered catecholamine (dopamine and norepinephrine) signaling in frontostriatal and frontocerebellar networks. Clinically, this manifests as executive function deficits — impaired working memory, response inhibition, sustained attention, and delay aversion (preferring smaller immediate rewards over larger delayed rewards). Evidence-based management combines behavioral parent training/classroom accommodations with stimulant (methylphenidate, amphetamines) or non-stimulant (atomoxetine, guanfacine) medications."
+    },
+    {
+      "id": "s4",
+      "type": "warning",
+      "title": "Myths vs. Evidence in ASD",
+      "content": "ASD has high heritability (roughly 70–90% in twin studies) involving hundreds of common and rare genetic variants affecting synaptic development. Extensive large-scale epidemiological studies have definitively refuted any link between childhood vaccines (such as MMR) and autism. Early, individualized behavioral and developmental supports (e.g., naturalistic developmental behavioral interventions, speech/occupational therapy) substantially improve communication and adaptive functioning."
+    },
+    {
+      "id": "s5",
       "type": "quiz",
-      "title": "Quick Check: ADHD Criteria Across Contexts 🏫",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of ASD and ADHD DSM-5 criteria.",
       "quizData": {
         "id": "q_ch8_l1_1",
         "type": "multiple_choice",
-        "question": "A 9-year-old child exhibits severe impulsivity and inattention at home with parents, but maintains flawless attention, behavior, and academic grades at school and soccer practice. Why does this child not qualify for ADHD?",
+        "question": "According to DSM-5, by what age must several ADHD symptoms be present to establish the diagnosis?",
         "options": [
           {
-            "id": "opt1",
-            "text": "ADHD symptoms must manifest across at least two distinct settings (e.g., home and school)",
+            "id": "a",
+            "text": "Before age 12",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "Children under 10 cannot biologically have dopamine",
+            "id": "b",
+            "text": "Before age 3",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "Soccer players are legally exempt from DSM diagnoses",
+            "id": "c",
+            "text": "Before age 21",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "Inattention must last for 25 continuous years",
+            "id": "d",
+            "text": "Any age, with no developmental onset requirement",
             "isCorrect": false
           }
         ],
-        "explanation": "Pervasiveness across multiple settings (home, school, work) is a mandatory DSM-5 diagnostic rule to rule out context-specific behavioral conflict.",
+        "explanation": "DSM-5 raised the ADHD onset threshold from age 7 (DSM-IV) to age 12, recognizing that inattentive symptoms often become functionally impairing in upper elementary or middle school.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l1_3",
-      "type": "text",
-      "title": "Neurocircuitry & Stimulant Pharmacology 🧠",
-      "content": "## Fronto-Striatal Circuits & Dopamine Transport\n\nADHD is fundamentally a disorder of **executive self-regulation** rooted in structural and functional neurocircuitry delay:\n\n### 1. Structural Maturation Lag\n* Longitudinal MRI studies (Shaw et al., NIH) demonstrated that children with ADHD exhibit a **2 to 3 year developmental lag in cortical maturation**, most pronounced in the **dorsolateral prefrontal cortex** (which coordinates attentional control and impulse suppression).\n* Reduced volume in the caudate nucleus and anterior cingulate.\n\n### 2. Neurochemistry: Dopamine & Norepinephrine\n* Dysregulation of **Dopamine (DA)** (which mediates salience, motivation, and reward anticipation) and **Norepinephrine (NE)** (which tunes attentional signal-to-noise ratio in the prefrontal cortex).\n\n### The Stimulant Paradox Explained:\n* *Layperson Question*: Why give stimulants (amphetamines, methylphenidate) to hyperactive children?\n* *Neurobiological Answer*: Stimulants block **Dopamine Transporters (DAT)** and **Norepinephrine Transporters (NET)**, elevating catecholamine concentrations in the hypoactive prefrontal cortex.\n* By awakening the prefrontal 'executive brake', the brain can finally inhibit distractibility and regulate motor output!"
-    },
-    {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Stimulant Mechanism 💊",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l1_2",
-        "type": "multiple_choice",
-        "question": "How do stimulant medications (e.g., methylphenidate) produce calming and focused behavior in individuals with ADHD?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "By blocking dopamine and norepinephrine reuptake in the prefrontal cortex, strengthening top-down executive self-regulation",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "By paralyzing peripheral motor skeletal muscles",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "By completely putting the hippocampus to sleep",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "By destroying frontal lobe gray matter",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Stimulants enhance catecholamine signaling in the prefrontal cortex, empowering executive control circuits to suppress extraneous noise and impulses.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
-      "type": "text",
-      "title": "Specific Learning Disorders (SLD) 📚",
-      "content": "## When Learning Circuits Falter\n\nA **Specific Learning Disorder** is diagnosed when an individual exhibits persistent difficulties learning and using key academic skills, lasting **at least 6 months** despite targeted interventions.\n\n### Three Core Academic Domains:\n1. **With Impairment in Reading (Dyslexia)**: Inaccurate or slow and effortful word reading, poor decoding, phonological processing deficits, and impaired reading comprehension.\n2. **With Impairment in Written Expression (Dysgraphia)**: Difficulties with spelling accuracy, grammar and punctuation accuracy, and clarity or organization of written expression.\n3. **With Impairment in Mathematics (Dyscalculia)**: Difficulties mastering number sense, number facts, calculation accuracy, or mathematical reasoning.\n\n*Diagnostic Standard*: Academic skills are substantially and quantifiably below those expected for chronological age, causing significant academic interference, confirmed by individually administered standardized achievement batteries (e.g., WIAT) and comprehensive clinical assessment."
-    },
-    {
-      "id": "s_l1_6",
-      "type": "quiz",
-      "title": "Quick Check: Specific Learning Disorders 📖",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l1_3",
-        "type": "multiple_choice",
-        "question": "What is the primary underlying cognitive processing deficit in developmental reading disorder (Dyslexia)?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Deficits in phonological processing (the ability to manipulate and map the sound structure of language onto visual symbols)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Organic blindness of the left eyeball",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A severe lack of intellectual motivation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Physical distortion of computer screens",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Dyslexia is fundamentally rooted in neurocognitive phonological processing deficits, not visual eye motor defects.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_7",
-      "type": "tip",
-      "title": "Pro Tip: Assessing Adult ADHD 📋",
-      "content": "## Verifying the Childhood Thread\n\n* Many adults seek ADHD evaluations for contemporary workplace burnout or executive fatigue.\n* **Clinician Rule**: ADHD cannot spontaneously erupt for the first time in a 35-year-old adult. You must verify childhood presence before age 12 by reviewing elementary school report cards (e.g., *'Talks out of turn'*, *'Disorganized desk'*), interviewing parents, or administering standardized retrospective scales (e.g., Wender Utah Rating Scale)."
     }
   ]
 }

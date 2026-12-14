@@ -1,91 +1,46 @@
 {
   "id": "l2",
   "chapterId": "ch_2",
-  "title": "Specific Phobias: Types & Mowrer's Two-Factor Model",
-  "description": "Explore the five specific phobia subtypes, Mowrer's classical and operant conditioning paradigm, and the unique vasovagal syncope of blood-injection-injury phobia.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Phobic Disorders",
+  "title": "Panic Attacks & Panic Disorder",
+  "description": "Distinguish expected vs. unexpected panic attacks, 13 DSM-5 symptoms, and nocturnal panic.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Panic Physiology",
   "slides": [
     {
-      "id": "s_ch2_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Taxonomy of Specific Phobias 🕷️",
-      "content": "# Specific Phobias\n\nA **Specific Phobia** is marked, persistent, and disproportionate fear or anxiety circumscribed to the presence or anticipation of a specific object or situation.\n\n### The Five DSM-5-TR Subtypes:\n1. **Animal**: Spiders (arachnophobia), dogs (cynophobia), snakes (ophidiophobia).\n2. **Natural Environment**: Heights (acrophobia), storms (astraphobia), deep water (hydrophobia).\n3. **Blood-Injection-Injury (BII)**: Needles, medical procedures, sight of blood or mutilation.\n4. **Situational**: Airplanes (aerophobia), elevators, enclosed spaces (claustrophobia).\n5. **Other**: Choking (pseudodysphagia), vomiting (emetophobia), loud unexpected sounds.\n\n### The BII Exception: The Vasovagal Syncope Response\n* Virtually all phobias produce an immediate sympathetic acceleration in heart rate and blood pressure.\n* **Blood-Injection-Injury phobia exhibits a unique biphasic autonomic response**: an initial brief heart rate surge followed immediately by an abrupt drop in blood pressure and heart rate caused by massive parasympathetic vagal stimulation, resulting in **fainting (syncope)**."
+      "title": "What Is a Panic Attack?",
+      "content": "A panic attack is an abrupt surge of intense fear or intense discomfort that reaches a peak within minutes, accompanied by at least 4 of 13 DSM-5 symptoms:\n• Cardiopulmonary/Autonomic: Palpitations/accelerated heart rate, sweating, trembling/shaking, sensations of shortness of breath or smothering, feelings of choking, chest pain or discomfort.\n• Gastrointestinal/Vestibular: Nausea or abdominal distress, feeling dizzy/unsteady/lightheaded/faint, chills or heat sensations, paresthesias (numbness or tingling).\n• Cognitive/Perceptual: Derealization or depersonalization, fear of losing control or 'going crazy,' fear of dying.\n\nA panic attack itself is NOT a disorder — it is a specifier that can occur in any anxiety, mood, trauma, or medical condition."
     },
     {
-      "id": "s_ch2_l1_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Expected vs. Unexpected Panic Attacks & Panic Disorder",
+      "content": "• Expected (cued) panic attacks have an obvious external trigger (e.g., seeing a spider in spider phobia or giving a speech in social anxiety).\n• Unexpected (uncued) panic attacks occur seemingly 'out of the blue' (even from calm relaxation or non-REM sleep — nocturnal panic).\n\nDSM-5 Panic Disorder requires:\n1. Recurrent unexpected panic attacks.\n2. At least one attack followed by ≥ 1 month of EITHER persistent concern/worry about additional attacks or their consequences ('having a heart attack'), OR a significant maladaptive change in behavior related to the attacks (e.g., avoiding exercise or unfamiliar places)."
+    },
+    {
+      "id": "s3",
+      "type": "warning",
+      "title": "Nocturnal Panic vs. Nightmares",
+      "content": "Nocturnal panic attacks typically awaken the sleeper during non-REM (Stage 2–3) sleep with immediate physiological terror and no dream recall — unlike nightmares, which occur during REM sleep and involve vivid dream narratives."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Blood-Injection-Injury Phobia 💉",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your knowledge of panic attacks and Panic Disorder.",
       "quizData": {
         "id": "q_ch2_l2_1",
         "type": "multiple_choice",
-        "question": "What unique physiological phenomenon distinguishes Blood-Injection-Injury (BII) phobia from all other specific phobia subtypes?",
+        "question": "Which duration of persistent worry about future attacks or maladaptive behavioral change after an unexpected panic attack is required for DSM-5 Panic Disorder?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "A biphasic autonomic response causing abrupt drop in blood pressure, bradycardia, and vasovagal syncope (fainting)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A total lack of any amygdala activation during stimulus exposure",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Sustained hypertensive crisis with stroke-level blood pressure spikes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Immediate muscle flaccidity without any emotional fear appraisal",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "At least 1 month", "isCorrect": true },
+          { "id": "b", "text": "At least 6 months", "isCorrect": false },
+          { "id": "c", "text": "At least 2 weeks", "isCorrect": false },
+          { "id": "d", "text": "At least 2 years", "isCorrect": false }
         ],
-        "explanation": "BII phobia features an initial brief tachycardia followed by a profound vasovagal response that lowers cerebral perfusion, frequently resulting in orthostatic syncope.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch2_l1_3",
-      "type": "text",
-      "title": "Mowrer's Two-Factor Model of Phobia Maintenance ⚙️",
-      "content": "## How Phobias Are Born and Preserved\n\nIn 1947, Orval Hobart Mowrer formulated the **Two-Factor Behavioral Theory**, uniting classical and operant conditioning:\n\n```text\nFACTOR 1: ACQUISITION (Classical Conditioning)\nUnconditioned Stimulus (UCS: Dog Bite)  ──>  Unconditioned Response (UCR: Severe Pain & Terror)\nConditioned Stimulus (CS: Sight of Dog) paired with UCS  ──>  Conditioned Response (CR: Fear)\n\nFACTOR 2: MAINTENANCE (Operant Conditioning)\nEncounter Dog (CS) ──> Distress Surges ──> Escape/Avoidance ──> Anxiety Drops (Negative Reinforcement)\n```\n\n### The Crucial Clinical Implication:\n* Whenever the phobic individual flees or avoids the dog, their immediate anxiety dissipates.\n* This immediate relief serves as a powerful **negative reinforcer**.\n* Because they always avoid the animal, they **never learn that most dogs will not bite**, preventing natural extinction. Exposure therapy works by blocking avoidance, forcing new inhibitory learning."
-    },
-    {
-      "id": "s_ch2_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Mowrer's Two-Factor Theory 🐕",
-      "content": "",
-      "quizData": {
-        "id": "q_ch2_l2_2",
-        "type": "multiple_choice",
-        "question": "In Mowrer's Two-Factor model, what behavioral mechanism is responsible for preventing the natural extinction of a conditioned phobia?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Active avoidance behaviors that are negatively reinforced by immediate reduction of distress",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Positive punishment delivered by community members during exposure",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Spontaneous decay of GABAergic receptors in the sensory cortex",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Over-activation of the parasympathetic vagal complex",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Avoidance prevents the individual from experiencing corrective safety data, and the relief of fleeing negatively reinforces future avoidance behavior.",
+        "explanation": "Unlike most anxiety disorders (6 months), Panic Disorder requires ≥ 1 month of persistent anticipatory concern or maladaptive behavioral change following recurrent unexpected panic attacks.",
         "xpReward": 10
       }
     }

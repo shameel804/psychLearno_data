@@ -1,0 +1,97 @@
+{
+  "id": "sq_talking_with_boss_1",
+  "title": "Managing Up, 1-on-1s & Bad News Quest",
+  "description": "Review Chapters 1–3 on managing up, high-impact 1-on-1s, and escalating problems early.",
+  "triggerChapterIndex": 2,
+  "xpReward": 120,
+  "estimatedMinutes": 10,
+  "metadata": {
+    "type": "scenario_analysis",
+    "chaptersCovered": ["ch_1", "ch_2", "ch_3"],
+    "questionCount": 6
+  },
+  "questions": [
+    {
+      "id": "sq_tb_1_q1",
+      "type": "multiple_choice",
+      "question": "What does 'managing up' truly mean?",
+      "options": [
+        { "id": "opt1", "text": "Proactively aligning with your boss's goals, communication style, and pressures to make both of you more effective", "isCorrect": true },
+        { "id": "opt2", "text": "Flattering your boss falsely with zero honesty", "isCorrect": false },
+        { "id": "opt3", "text": "Trying to get your boss fired", "isCorrect": false },
+        { "id": "opt4", "text": "Doing your boss's entire job silently", "isCorrect": false }
+      ],
+      "explanation": "Managing up is thoughtful partnership that saves your manager's attention and builds your credibility.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_tb_1_q2",
+      "type": "multiple_choice",
+      "question": "Why should you send a 3-bullet async status update *before* your weekly 1-on-1?",
+      "options": [
+        { "id": "opt1", "text": "So live meeting time can focus on decisions, blockers, and career growth instead of reciting routine checklists", "isCorrect": true },
+        { "id": "opt2", "text": "So you can cancel every 1-on-1", "isCorrect": false },
+        { "id": "opt3", "text": "Because managers hate talking", "isCorrect": false },
+        { "id": "opt4", "text": "To hide problems", "isCorrect": false }
+      ],
+      "explanation": "Handling status async unlocks high-value coaching and alignment live.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_tb_1_q3",
+      "type": "multiple_choice",
+      "question": "What is the #1 rule of delivering bad news to your boss?",
+      "options": [
+        { "id": "opt1", "text": "Escalate early with facts and 1–2 recovery options—never wait until a small slip becomes an emergency surprise", "isCorrect": true },
+        { "id": "opt2", "text": "Hide the mistake until after the deadline", "isCorrect": false },
+        { "id": "opt3", "text": "Blame another team before checking the facts", "isCorrect": false },
+        { "id": "opt4", "text": "Send a vague 'Everything is fine!'", "isCorrect": false }
+      ],
+      "explanation": "Bosses can help solve early risks; late surprises destroy trust.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_tb_1_q4",
+      "type": "multiple_choice",
+      "question": "In the 'Reader vs. Listener' distinction (Gretchen Rubin / Peter Drucker), how should you brief a Reader boss?",
+      "options": [
+        { "id": "opt1", "text": "Send a crisp 1-page or 4-bullet written brief ahead of time before discussing live", "isCorrect": true },
+        { "id": "opt2", "text": "Book an unannounced 45-minute monologue", "isCorrect": false },
+        { "id": "opt3", "text": "Never write anything down", "isCorrect": false },
+        { "id": "opt4", "text": "Send 19 separate voice notes", "isCorrect": false }
+      ],
+      "explanation": "Matching your boss's intake style makes your ideas land faster.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_tb_1_q5",
+      "type": "true_false",
+      "question": "Owning your mistake cleanly in one sentence ('I missed the config check—I've fixed it and added a pre-deploy step') builds more credibility than making excuses.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Accountability + prevention proves maturity.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_tb_1_q6",
+      "type": "multiple_choice",
+      "question": "Which question helps you align immediately with a boss's top pressures?",
+      "options": [
+        { "id": "opt1", "text": "'What is the #1 priority on your plate this month that I can help take weight off?'", "isCorrect": true },
+        { "id": "opt2", "text": "'Do I even have to do any work today?'", "isCorrect": false },
+        { "id": "opt3", "text": "'Why are you so stressed?'", "isCorrect": false },
+        { "id": "opt4", "text": "'Tell me every meeting you went to.'", "isCorrect": false }
+      ],
+      "explanation": "Asking how to lighten their load shows strategic partnership.",
+      "xpReward": 15,
+      "difficulty": 1
+    }
+  ]
+}

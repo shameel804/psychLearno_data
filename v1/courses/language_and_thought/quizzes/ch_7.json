@@ -1,610 +1,282 @@
 {
   "id": "quiz_ch_7",
   "chapterId": "ch_7",
-  "title": "Chapter 7 Mastery Quiz: Bilingualism & The Bilingual Mind",
-  "description": "Assess your mastery of bilingual brain architecture, Kim et al.'s fMRI data, BIA+ model, non-selective access, the Simon task, the Paap replication debate, code-switching, and cognitive reserve.",
+  "title": "Chapter 7 Mastery Quiz",
+  "description": "Test your knowledge of parallel co-activation, RHM, inhibitory control, code-switching, cognitive reserve, and bimodal bilingualism.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch7_q1",
+      "id": "q_ch7_1",
       "type": "multiple_choice",
-      "question": "What neuroimaging finding did Karl Kim et al. (1997) discover in Broca's area regarding early simultaneous bilinguals versus late sequential bilinguals?",
+      "question": "What does 'non-selective lexical access' mean in bilingualism research?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Early bilinguals show overlapping cortical representations for both languages, whereas late bilinguals show spatially separated cortical centers in Broca's area",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Both groups show complete segregation in Wernicke's area",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Late bilinguals have no brain activity in the frontal lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Early bilinguals process language exclusively in the cerebellum",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Both of a bilingual's languages are co-activated automatically even when operating in a single-language context", "isCorrect": true },
+        { "id": "b", "text": "Bilinguals randomly forget which language they are speaking", "isCorrect": false },
+        { "id": "c", "text": "Bilinguals only learn nouns and skip verbs", "isCorrect": false },
+        { "id": "d", "text": "Only the first language is ever active during reading", "isCorrect": false }
       ],
-      "explanation": "Kim et al. showed that age of acquisition affects frontal representation: early bilinguals share overlapping Broca's regions, while late bilinguals recruit distinct adjacent patches.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q2",
-      "type": "multiple_choice",
-      "question": "In the Kim et al. (1997) study, what pattern was observed in Wernicke's area across both early and late bilinguals?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Both early and late bilinguals showed overlapping cortical representations for their two languages in Wernicke's area",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Wernicke's area showed complete spatial separation in all participants",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Wernicke's area was completely inactive during silent sentence generation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Late bilinguals showed zero activation in the temporal lobe",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "In Wernicke's area (semantic comprehension), both early and late bilinguals shared overlapping cortical networks.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q3",
-      "type": "multiple_choice",
-      "question": "What structural brain difference was documented by Andrea Mechelli et al. (2004) in proficient bilinguals using voxel-based morphometry?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Increased gray matter density in the left inferior parietal cortex, which correlated with higher L2 proficiency",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Atrophy of the primary auditory cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Loss of white matter in the arcuate fasciculus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A reduction in overall brain volume by 25%",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mechelli et al. showed that bilingualism induces structural neuroplasticity, increasing gray matter density in the left inferior parietal lobe.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q4",
-      "type": "multiple_choice",
-      "question": "What does the Non-Selective Lexical Access hypothesis state regarding bilingual word recognition?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Words from both languages are automatically activated in parallel and compete for recognition, regardless of which language is being used",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Only one language's lexicon can be active at a time",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Bilinguals only recognize words that have identical pronunciations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Lexical access is permanently disabled in multilinguals",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Non-selective access asserts that the mental lexicon is integrated: input activates candidates in both languages concurrently.",
+      "explanation": "Non-selective access means lexical candidates from both languages activate in parallel based on shared orthography or phonology.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q5",
+      "id": "q_ch7_2",
       "type": "multiple_choice",
-      "question": "What is a 'cognate' in bilingual psycholinguistics?",
+      "question": "In Marian and Spivey's visual-world study, Russian-English bilinguals heard English 'marker' and briefly fixated on a stamp ('marka' in Russian). What did this show?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A word that shares both form (spelling/sound) and semantic meaning across two languages (e.g., 'piano' in English and Italian)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A word that has opposite meanings in two languages",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A word that contains no vowels",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A rare grammatical suffix found only in dead languages",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Phonological overlap automatically co-activated Russian vocabulary during an English-only task", "isCorrect": true },
+        { "id": "b", "text": "Participants misunderstood the English word 'marker'", "isCorrect": false },
+        { "id": "c", "text": "Russian speakers cannot distinguish stamps from pens", "isCorrect": false },
+        { "id": "d", "text": "Eye movements occur only when reading printed text", "isCorrect": false }
       ],
-      "explanation": "Cognates share phonological/orthographic form and conceptual meaning across languages, producing robust facilitation effects.",
+      "explanation": "Cross-language phonological competitors attract brief eye fixations even in monolingual experimental sessions.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch7_3",
+      "type": "multiple_choice",
+      "question": "Why are interlingual homographs (e.g., Dutch 'room' = cream vs. English 'room') typically recognized SLOWER than matched control words?",
+      "options": [
+        { "id": "a", "text": "Competing semantic representations from both languages create cross-language interference", "isCorrect": true },
+        { "id": "b", "text": "They have fewer letters than control words", "isCorrect": false },
+        { "id": "c", "text": "Bilinguals have never seen those spellings before", "isCorrect": false },
+        { "id": "d", "text": "They violate English alphabetic rules", "isCorrect": false }
+      ],
+      "explanation": "Unlike cognates (which share meaning and facilitate recognition), interlingual homographs activate conflicting meanings across languages.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch7_4",
+      "type": "multiple_choice",
+      "question": "According to Kroll and Stewart's Revised Hierarchical Model (RHM), how do beginning L2 learners primarily access the meaning of an L2 word?",
+      "options": [
+        { "id": "a", "text": "Indirectly through its L1 translation equivalent", "isCorrect": true },
+        { "id": "b", "text": "Through direct L2-to-concept links stronger than L1 links", "isCorrect": false },
+        { "id": "c", "text": "Without connecting to any conceptual memory", "isCorrect": false },
+        { "id": "d", "text": "Exclusively via sign language", "isCorrect": false }
+      ],
+      "explanation": "In the RHM, early learners rely on strong L2 → L1 lexical links to reach concepts; direct L2 → concept links strengthen with proficiency.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch7_5",
+      "type": "true_false",
+      "question": "In the BIA+ model, word recognition across both languages is integrated and non-selective, while a separate task/decision system selects the appropriate response.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. BIA+ separates bottom-up integrated lexical activation from top-down task/decision control.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch7_6",
+      "type": "multiple_choice",
+      "question": "What mechanism does David Green's Inhibitory Control (IC) model use to prevent the non-target language from intruding during speech?",
+      "options": [
+        { "id": "a", "text": "Reactive suppression of non-target language lemmas proportional to their activation strength", "isCorrect": true },
+        { "id": "b", "text": "Permanent erasure of non-target vocabulary during speech", "isCorrect": false },
+        { "id": "c", "text": "Storing each language in a separate cerebral hemisphere", "isCorrect": false },
+        { "id": "d", "text": "Speaking at half speed in all languages", "isCorrect": false }
+      ],
+      "explanation": "Task schemas apply reactive inhibition to lemmas tagged for the non-target language, suppressing stronger competitors more heavily.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q6",
+      "id": "q_ch7_7",
       "type": "multiple_choice",
-      "question": "What is the 'cognate facilitation effect'?",
+      "question": "In Meuter and Allport's digit-naming task with unbalanced bilinguals, which switch produced the LARGER reaction-time cost?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Bilinguals recognize, read, and name cognates faster than matched non-cognate control words",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bilinguals stutter whenever pronouncing cognates",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cognates take 500 ms longer to read than non-words",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cognates can only be understood by monolinguals",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Switching from weaker L2 back to dominant L1", "isCorrect": true },
+        { "id": "b", "text": "Switching from dominant L1 to weaker L2", "isCorrect": false },
+        { "id": "c", "text": "Repeating L1 on consecutive trials", "isCorrect": false },
+        { "id": "d", "text": "Repeating L2 on consecutive trials", "isCorrect": false }
       ],
-      "explanation": "Because cognates activate converging semantic and form representations in both languages, processing speed is significantly accelerated.",
+      "explanation": "Overcoming the strong inhibition placed on dominant L1 during L2 trials makes switching back into L1 slower.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch7_8",
+      "type": "multiple_choice",
+      "question": "What happens to language-switching costs when bilinguals are allowed to switch languages voluntarily rather than following unpredictable external cues?",
+      "options": [
+        { "id": "a", "text": "Switching costs drop sharply or disappear", "isCorrect": true },
+        { "id": "b", "text": "Switching costs triple in size", "isCorrect": false },
+        { "id": "c", "text": "Bilinguals become unable to produce any words", "isCorrect": false },
+        { "id": "d", "text": "Code-switching violates all grammatical rules", "isCorrect": false }
+      ],
+      "explanation": "Voluntary switching lets speakers follow lexical accessibility rather than fighting externally imposed inhibition.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch7_9",
+      "type": "multiple_choice",
+      "question": "In Carol Myers-Scotton's Matrix Language Frame model of intrasentential code-switching, what role does the 'matrix language' play?",
+      "options": [
+        { "id": "a", "text": "It provides the grammatical structure and system morphemes (inflections/word order) into which embedded words are inserted", "isCorrect": true },
+        { "id": "b", "text": "It is always the speaker's least fluent language", "isCorrect": false },
+        { "id": "c", "text": "It forbids any nouns from the other language", "isCorrect": false },
+        { "id": "d", "text": "It only operates in written poetry", "isCorrect": false }
+      ],
+      "explanation": "The matrix language supplies the syntactic frame and grammatical morphemes, demonstrating that code-switching is systematically structured.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch7_10",
+      "type": "true_false",
+      "question": "Frequent code-switching is a reliable sign that a bilingual speaker lacks grammatical competence in both languages.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False. Fluent intrasentential code-switching requires high sensitivity to the syntactic constraints of both languages.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q7",
+      "id": "q_ch7_11",
       "type": "multiple_choice",
-      "question": "What is an 'interlingual homograph' (false friend)?",
+      "question": "What did large-sample meta-analyses (e.g., Paap, Lehtonen) conclude about the bilingual executive-function advantage in healthy young adults?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A word that shares identical spelling across two languages but carries completely different meanings (e.g., 'COIN' in English vs French)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A grammatical punctuation mark used in Spanish",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A word that is impossible to translate into any language",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A person who pretends to speak two languages but speaks none",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Group differences on standard lab tasks like Stroop/Flanker are often small, null, or context-dependent", "isCorrect": true },
+        { "id": "b", "text": "Bilingual young adults are always 500 ms faster on every cognitive task", "isCorrect": false },
+        { "id": "c", "text": "Monolinguals fail the Stroop task completely", "isCorrect": false },
+        { "id": "d", "text": "Bilingualism impairs working memory in all age groups", "isCorrect": false }
       ],
-      "explanation": "Interlingual homographs share orthography but diverge in semantics, causing cross-linguistic competition and processing slowdowns.",
+      "explanation": "Meta-analyses show that healthy young adults already perform near ceiling on simple lab tasks, making general executive advantages inconsistent.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch7_12",
+      "type": "multiple_choice",
+      "question": "According to Green and Abutalebi's Adaptive Control Hypothesis, which interactional context places the highest demand on interference suppression and task switching?",
+      "options": [
+        { "id": "a", "text": "A dual-language context where two languages are used with different conversational partners in the same setting", "isCorrect": true },
+        { "id": "b", "text": "A strictly monolingual context where only one language is ever heard", "isCorrect": false },
+        { "id": "c", "text": "Silent reading of a single textbook", "isCorrect": false },
+        { "id": "d", "text": "Sleeping after language study", "isCorrect": false }
+      ],
+      "explanation": "Dual-language contexts require constantly monitoring who speaks which language and switching cleanly without mixing.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch7_13",
+      "type": "multiple_choice",
+      "question": "How does lifelong bilingualism relate to dementia onset across epidemiological studies?",
+      "options": [
+        { "id": "a", "text": "Bilinguals tend to manifest clinical dementia symptoms ~4–5 years later than monolinguals with comparable brain pathology", "isCorrect": true },
+        { "id": "b", "text": "Bilinguals develop dementia 10 years earlier than monolinguals", "isCorrect": false },
+        { "id": "c", "text": "Bilingualism prevents all neurodegenerative diseases from occurring biologically", "isCorrect": false },
+        { "id": "d", "text": "Bilinguals lose their L1 years before L2 in every case", "isCorrect": false }
+      ],
+      "explanation": "Lifelong bilingualism contributes to cognitive reserve, delaying clinical symptom expression even when pathology is present.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q8",
+      "id": "q_ch7_14",
       "type": "multiple_choice",
-      "question": "What did Viorica Marian and Michael Spivey's (1999) eye-tracking experiment reveal about Russian-English bilinguals?",
+      "question": "Why can assessing a bilingual child's vocabulary in only ONE language underestimate their true word knowledge?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "When hearing the English word 'marker', their eyes fixated on a stamp (Russian 'marka'), demonstrating automatic parallel phonological activation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They were completely unable to recognize visual objects",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Russian words were never activated in an English experimental context",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They only looked at objects that were painted red",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Their lexical knowledge is distributed across two languages, whereas total conceptual vocabulary typically matches monolinguals", "isCorrect": true },
+        { "id": "b", "text": "Bilingual children cannot learn concrete nouns", "isCorrect": false },
+        { "id": "c", "text": "Bilingual children refuse to name pictures", "isCorrect": false },
+        { "id": "d", "text": "Second languages erase first-language concepts", "isCorrect": false }
       ],
-      "explanation": "Marian and Spivey showed continuous cross-language competition: acoustic input in English automatically activated phonological competitors in Russian.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q9",
-      "type": "multiple_choice",
-      "question": "According to Ellen Bialystok, why does lifelong bilingualism produce enhanced executive functioning?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Constant cognitive demands of monitoring, selecting, and inhibiting non-target languages provide a lifelong workout for prefrontal executive control networks",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bilinguals are born with larger cerebral hemispheres",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Learning vocabulary increases the physical weight of the brain by five pounds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Bilingual individuals have lower blood pressure throughout life",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Constant mental suppression of the non-target language strengthens prefrontal executive networks governing conflict resolution and task switching.",
+      "explanation": "Evaluating total conceptual vocabulary across both languages gives a fair measure of a bilingual child's semantic repertoire.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q10",
+      "id": "q_ch7_15",
       "type": "multiple_choice",
-      "question": "What does the Simon Task measure in cognitive psychology?",
+      "question": "What is 'code-blending' in bimodal (sign + speech) bilinguals?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Inhibitory conflict resolution when an irrelevant stimulus location conflicts with the designated response key",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The maximum number of words a person can repeat from memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Auditory hearing thresholds in decibels",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The speed of facial recognition in crowds",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Producing a spoken word and a sign simultaneously", "isCorrect": true },
+        { "id": "b", "text": "Forgetting both sign and speech under stress", "isCorrect": false },
+        { "id": "c", "text": "Using two spoken languages in alternating sentences", "isCorrect": false },
+        { "id": "d", "text": "Fingerspelling every spoken English word", "isCorrect": false }
       ],
-      "explanation": "The Simon Task isolates spatial conflict resolution, measuring how efficiently a person suppresses automatic motor impulses.",
+      "explanation": "Because hands and voice are separate articulatory channels, bimodal bilinguals frequently produce speech and sign together.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ch7_16",
+      "type": "true_false",
+      "question": "The preference of ASL-English bilinguals for code-blending suggests that bilingual language inhibition is largely driven by competition for a single articulatory output channel.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. When two modalities do not physically collide, speakers often let both languages co-express rather than suppressing one.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q11",
+      "id": "q_ch7_17",
       "type": "multiple_choice",
-      "question": "In studies of children using the Dimensional Change Card Sort (DCCS) task, how do bilingual children typically compare to monolingual children?",
+      "question": "Who are 'heritage speakers'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Bilingual children switch successfully between sorting rules (color vs shape) earlier in development than monolingual children",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bilingual children perseverate on the first rule and fail completely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Monolingual children switch rules 3 years earlier than bilinguals",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Neither group can switch rules until age 12",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Early bilinguals who acquire a minority family language at home before shifting dominance to the majority societal language", "isCorrect": true },
+        { "id": "b", "text": "Adults who study a dead classical language only from textbooks", "isCorrect": false },
+        { "id": "c", "text": "Monolinguals who study abroad for one semester", "isCorrect": false },
+        { "id": "d", "text": "Professional simultaneous interpreters trained in adulthood", "isCorrect": false }
       ],
-      "explanation": "Bilingual children exhibit superior cognitive flexibility, mastering the DCCS rule-switching task roughly a year earlier than monolingual peers.",
+      "explanation": "Heritage speakers have early naturalistic L1 acquisition at home followed by dominant schooling in the broader community language.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ch7_18",
+      "type": "multiple_choice",
+      "question": "How are L1 and L2 typically organized in the brain of a proficient bilingual?",
+      "options": [
+        { "id": "a", "text": "They recruit largely overlapping left-hemisphere perisylvian language networks, with extra frontal control regions when proficiency is lower", "isCorrect": true },
+        { "id": "b", "text": "L1 sits exclusively in the left hemisphere and L2 sits exclusively in the cerebellum", "isCorrect": false },
+        { "id": "c", "text": "L2 overwrites and erases L1 cortical tissue", "isCorrect": false },
+        { "id": "d", "text": "Each language requires its own completely separate visual cortex", "isCorrect": false }
+      ],
+      "explanation": "Converging fMRI evidence shows shared core language circuitry across languages, modulated by proficiency and control demands.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q12",
-      "type": "multiple_choice",
-      "question": "What is the primary argument raised by Kenneth Paap and critics regarding the 'Bilingual Advantage' in executive function?",
+      "id": "q_ch7_19",
+      "type": "true_false",
+      "question": "Research shows that raising a child with two languages causes permanent language confusion and should be avoided if a child has any speech delay.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Large-scale replication studies in healthy young adults consistently produce null findings, suggesting the effect may be overstated or driven by publication bias",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Speaking two languages actively damages the prefrontal cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Monolinguals are genetically superior in executive function",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Executive function cannot be tested on computers",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Paap argues that large empirical studies frequently fail to replicate executive advantages in young adults, pointing to publication bias and confounding variables.",
+      "explanation": "False. Bilingualism does not cause language disorders; maintaining the home language supports social, emotional, and cognitive development.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
-      "id": "ch7_q13",
+      "id": "q_ch7_20",
       "type": "multiple_choice",
-      "question": "At which life stages is the bilingual cognitive advantage most reliably observed according to modern research consensus?",
+      "question": "If an adult English speaker starts learning Japanese, which RHM prediction holds early in learning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "In early childhood (during executive function maturation) and in older adulthood (buffering against age-related cognitive decline)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Only between the ages of 18 and 22 during college",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Exclusively in infancy before language begins",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "In middle age only between 45 and 48",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Translating from Japanese (L2) to English (L1) will be faster than translating from English (L1) to Japanese (L2)", "isCorrect": true },
+        { "id": "b", "text": "Translating from English to Japanese will be effortless and instantaneous", "isCorrect": false },
+        { "id": "c", "text": "Japanese words cannot connect to English words at all", "isCorrect": false },
+        { "id": "d", "text": "Both directions take identical time from day one", "isCorrect": false }
       ],
-      "explanation": "Young adults operate at peak executive capacity (ceiling effect); advantages are clearest when executive systems are developing (childhood) or deteriorating (aging).",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q14",
-      "type": "multiple_choice",
-      "question": "What is Shana Poplack's 'Equivalence Constraint' in conversational code-switching?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Code-switches only occur at syntactic boundaries where the grammatical surface structures of both languages coincide",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Both speakers in a conversation must speak the exact same number of words",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "All code-switched words must begin with the same consonant",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A code-switch is forbidden if it involves nouns",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Equivalence Constraint stipulates that intra-sentential switching occurs only where word order in both languages aligns without grammatical violation.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q15",
-      "type": "multiple_choice",
-      "question": "What is Poplack's 'Free Morpheme Constraint'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A code-switch cannot take place between a bound grammatical morpheme and a lexical root unless the root is phonologically integrated into that language",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "All words in code-switching must be free of charge",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Bound affixes can be attached to any foreign word randomly",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Speakers must pause for two seconds before every morpheme",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Free Morpheme Constraint prohibits switching between a bound affix and an unassimilated foreign root (e.g., *'eat-ando'*).",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q16",
-      "type": "multiple_choice",
-      "question": "Why does switching from a weaker second language (L2) back into a dominant first language (L1) incur a LARGER cognitive switching cost than switching from L1 to L2?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Because speaking L2 requires strong active inhibition of dominant L1; switching back to L1 requires extra time to overcome that heavy inhibition",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Because L1 is permanently forgotten after speaking L2 for ten minutes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Because L2 is spoken at a higher decibel volume",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because the vocal cords must cool down before speaking L1",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Under Green's Inhibitory Control Model, suppressing dominant L1 during L2 production requires massive inhibition, which takes longer to dissipate when returning to L1.",
+      "explanation": "In the RHM, L2 → L1 lexical links are stronger early on than conceptual mediation from L1 → L2, creating translation asymmetry.",
       "xpReward": 10,
       "difficulty": 3
-    },
-    {
-      "id": "ch7_q17",
-      "type": "multiple_choice",
-      "question": "What landmark finding was established by Ellen Bialystok et al. (2007) regarding bilingualism and Alzheimer's disease diagnosis?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Bilingual patients demonstrated clinical onset of Alzheimer's dementia symptoms approximately 4 to 5 years later than monolingual patients",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bilingualism doubles the risk of developing dementia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Bilingual patients develop Alzheimer's symptoms 10 years earlier",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Bilingualism completely cures all genetic forms of dementia",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Bialystok et al. discovered that lifelong bilingualism delays clinical symptom onset of Alzheimer's disease by 4 to 5 years through cognitive reserve.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q18",
-      "type": "multiple_choice",
-      "question": "In the Suvarna Alladi et al. (2013) study conducted in Hyderabad, India, what critical control ruled out education as the driver of delayed dementia in bilinguals?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The 4.5-year delay in dementia onset was equally robust in completely illiterate bilinguals who had never received any formal schooling",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "All participants held doctoral degrees in neuroscience",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The study was conducted exclusively on wealthy aristocrats",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Illiterate bilinguals showed no delay whatsoever",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Alladi et al. proved that cognitive reserve stems from active dual-language usage itself, as illiterate bilinguals experienced the identical 4.5-year delay.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q19",
-      "type": "multiple_choice",
-      "question": "When bilingual and monolingual Alzheimer's patients with identical cognitive symptom severity undergo CT/MRI brain scans, what do the scans show?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Bilingual brains display significantly greater physical cortical atrophy and ventricular enlargement, showing they can tolerate more pathology before failing",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bilingual brains show zero physical atrophy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Monolingual brains have double the gray matter volume of bilingual brains",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Both groups have identical scans down to the micrometer",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Bilinguals exhibit greater cognitive reserve: their compensatory frontoparietal networks allow them to function at equal cognitive levels despite more advanced physical neuropathology.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q20",
-      "type": "multiple_choice",
-      "question": "What is the Bilingual Interactive Activation Plus (BIA+) model designed to explain?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "How orthographic and phonological inputs automatically activate words across an integrated, shared mental lexicon in both languages",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "How vocal cords produce acoustic pitch variations in opera singers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "How infants learn to walk while holding toys",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "How computers translate text using binary machine code",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The BIA+ model represents the architecture of bilingual word recognition, modeling bottom-up activation and executive task schemas across two languages.",
-      "xpReward": 10,
-      "difficulty": 2
     }
   ]
 }

@@ -1,610 +1,284 @@
 {
   "id": "quiz_ch_1",
   "chapterId": "ch_1",
-  "title": "Chapter 1 Mastery Quiz: Structural Foundations of Language",
-  "description": "Assess your mastery of Hockett's design features, acoustic phonetics, phonemes vs. allophones, categorical perception, morphological systems, and generative syntax.",
+  "title": "Chapter 1 Mastery Quiz",
+  "description": "Assess your understanding of Hockett's features, phonology, morphology, syntax, and sign languages.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch1_q1",
       "type": "multiple_choice",
-      "question": "Which design feature identified by Charles Hockett refers to the absence of an inherent, natural connection between a linguistic sound and the object it represents?",
+      "question": "In Charles Hockett's design features, what does 'arbitrariness' mean?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Arbitrariness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Displacement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Duality of patterning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Semanticity",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "There is no inherent physical resemblance between a word's sound/form and its meaning (aside from rare onomatopoeia)", "isCorrect": true },
+        { "id": "opt2", "text": "Speakers can randomly invent any grammar rule mid-sentence", "isCorrect": false },
+        { "id": "opt3", "text": "Words always imitate animal noises", "isCorrect": false },
+        { "id": "opt4", "text": "Language cannot express abstract ideas", "isCorrect": false }
       ],
-      "explanation": "Arbitrariness describes the symbolic property of language where words represent concepts by cultural convention rather than physical resemblance.",
+      "explanation": "Arbitrary symbol-meaning conventions allow languages to label abstract and concrete concepts alike.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q2",
       "type": "multiple_choice",
-      "question": "What is 'displacement' in linguistic science?",
+      "question": "What does 'duality of patterning' refer to in human language?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The ability to speak about events, places, and times removed from the immediate sensory present",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The unintentional substitution of one speech sound for another during slips of the tongue",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The physiological shift of the vocal cords during pitch changes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The loss of native phonetic discrimination in infants",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "A small set of meaningless sounds (phonemes) combine into meaningful units (morphemes/words), which combine into sentences", "isCorrect": true },
+        { "id": "opt2", "text": "Every word has exactly two meanings", "isCorrect": false },
+        { "id": "opt3", "text": "Humans speak two languages simultaneously", "isCorrect": false },
+        { "id": "opt4", "text": "Only visual and auditory cues exist", "isCorrect": false }
       ],
-      "explanation": "Displacement allows humans to discuss past memories, future plans, hypothetical scenarios, and abstract ideas.",
+      "explanation": "Two combinatorial levels (phonological + morphological/syntactic) create vast expressive power.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch1_q3",
       "type": "multiple_choice",
-      "question": "What is the smallest unit of sound in a language that can distinguish one word from another?",
+      "question": "Which animal communication system exhibits limited 'displacement' by signaling direction and distance to a food source back at the hive?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Phoneme",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Morpheme",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Grapheme",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Syllable",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Honeybee waggle dance", "isCorrect": true },
+        { "id": "opt2", "text": "Vervet monkey eagle alarm", "isCorrect": false },
+        { "id": "opt3", "text": "Dog barking at a doorbell", "isCorrect": false },
+        { "id": "opt4", "text": "Frog mating croaks", "isCorrect": false }
       ],
-      "explanation": "A phoneme is the minimal contrastive unit in a phonological system that distinguishes word meanings (e.g., /r/ vs /l/ in 'rake' and 'lake').",
+      "explanation": "Karl von Frisch showed bees encode distant nectar vectors, though without human productivity or syntax.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q4",
       "type": "multiple_choice",
-      "question": "The English words 'pit' and 'spit' contain different physical pronunciations of the sound /p/ (aspirated [p\u02b0] vs unaspirated [p]). These acoustic variants are called:",
+      "question": "How do linguists define a 'minimal pair' (such as 'bat' vs. 'pat')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Allophones of the same phoneme",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Distinct phonemes creating a minimal pair",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Inflectional morphemes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Derivational affixes",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Two words with different meanings that differ in only a single phoneme at the same position", "isCorrect": true },
+        { "id": "opt2", "text": "Two synonyms with identical pronunciation", "isCorrect": false },
+        { "id": "opt3", "text": "Two sentences with structural ambiguity", "isCorrect": false },
+        { "id": "opt4", "text": "Two allophones in free variation", "isCorrect": false }
       ],
-      "explanation": "Allophones are non-contrastive phonetic variations of a single phoneme that do not alter word meaning in a given language.",
+      "explanation": "Minimal pairs prove two sounds function as separate phonemes in a language.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q5",
       "type": "multiple_choice",
-      "question": "In speech science, Voice Onset Time (VOT) measures:",
+      "question": "Why are the aspirated [pʰ] in 'pin' and unaspirated [p] in 'spin' considered allophones of one phoneme /p/ in English?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The time interval between the release of an oral constriction and the onset of vocal cord vibration",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The total duration required for an infant to say their first word",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The reaction latency between hearing a word and repeating it aloud",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The speed at which electrical impulses travel down the arcuate fasciculus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Swapping them never creates a different English word—they are predictable pronunciation variants of the same sound category", "isCorrect": true },
+        { "id": "opt2", "text": "They are physically identical sound waves", "isCorrect": false },
+        { "id": "opt3", "text": "English has no /p/ phoneme", "isCorrect": false },
+        { "id": "opt4", "text": "They represent two different morphemes", "isCorrect": false }
       ],
-      "explanation": "Voice Onset Time is the physical acoustic metric determining whether a stop consonant is perceived as voiced (e.g., /b/, /d/) or voiceless (e.g., /p/, /t/).",
+      "explanation": "Allophones are non-contrastive acoustic variants within a language's phoneme category.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q6",
       "type": "multiple_choice",
-      "question": "When acoustic stimuli varying continuously in Voice Onset Time are presented to human listeners, what perceptual pattern occurs?",
+      "question": "How many morphemes are in the English word 'reheated'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Categorical perception: listeners perceive sharp, all-or-nothing phonetic categories with a distinct perceptual boundary",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Linear analog perception: listeners report a continuous blending of sounds without categories",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Random guessing until the VOT reaches 100 milliseconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Complete deafness to voiced consonants",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "3 (re- + heat + -ed)", "isCorrect": true },
+        { "id": "opt2", "text": "1", "isCorrect": false },
+        { "id": "opt3", "text": "2", "isCorrect": false },
+        { "id": "opt4", "text": "8", "isCorrect": false }
       ],
-      "explanation": "Categorical perception causes continuous physical acoustic changes to be perceived as discrete categorical phonemes across an abrupt perceptual threshold.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch1_q7",
-      "type": "multiple_choice",
-      "question": "What is a morpheme?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The smallest unit of language that carries meaning or grammatical function",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The shortest pronounceable syllable in a dictionary",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The syntactic relationship between subject and predicate",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A sensory illusion occurring during speech perception",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Morphemes are the foundational semantic and grammatical building blocks of words, consisting of roots, prefixes, and suffixes.",
+      "explanation": "'re-' (again), 'heat' (root), and '-ed' (past tense) are three distinct meaningful units.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
+      "id": "ch1_q7",
+      "type": "multiple_choice",
+      "question": "Which affix is an INFLECTIONAL morpheme in English?",
+      "options": [
+        { "id": "opt1", "text": "'-ed' in 'walked' (marks past tense while keeping the word a verb)", "isCorrect": true },
+        { "id": "opt2", "text": "'-ness' in 'kindness' (turns adjective into noun)", "isCorrect": false },
+        { "id": "opt3", "text": "'un-' in 'unhappy' (creates opposite meaning)", "isCorrect": false },
+        { "id": "opt4", "text": "'-ly' in 'quickly' (turns adjective into adverb)", "isCorrect": false }
+      ],
+      "explanation": "Inflectional morphemes express grammatical number, tense, or comparison without deriving a new lexeme.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
       "id": "ch1_q8",
       "type": "multiple_choice",
-      "question": "Which of the following is an example of a bound inflectional morpheme in English?",
+      "question": "Why do native English speakers intuitively accept 'strink' as a plausible new English brand name but reject 'ngink'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The past tense suffix '-ed' in 'jumped'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The prefix 're-' in 'rewrite'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The suffix '-ness' in 'kindness'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The root word 'jump' in 'jumping'",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Implicit phonotactic knowledge—English allows 'str-' at word starts but forbids 'ng-' at word starts", "isCorrect": true },
+        { "id": "opt2", "text": "'strink' is already in every dictionary", "isCorrect": false },
+        { "id": "opt3", "text": "'ng' is impossible for human mouths to pronounce anywhere", "isCorrect": false },
+        { "id": "opt4", "text": "Semantic priming", "isCorrect": false }
       ],
-      "explanation": "Inflectional morphemes like '-ed' mark grammatical properties (tense, number) without creating a new dictionary word or changing grammatical class.",
+      "explanation": "Phonotactic constraints govern allowable sound sequences in specific syllable positions.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q9",
-      "type": "multiple_choice",
-      "question": "How does a derivational morpheme differ fundamentally from an inflectional morpheme?",
+      "type": "true_false",
+      "question": "A sentence like 'The old train left the station' contains lexical ambiguity ('train' as noun vs. verb, 'old' modifying train), whereas 'Visiting relatives can be exhausting' is structurally ambiguous.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Derivational morphemes create new words or alter the word's syntactic category, whereas inflectional morphemes only alter grammatical form",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Derivational morphemes can only appear as independent free words",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Inflectional morphemes are acquired much later in adult second language learning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Derivational morphemes are found exclusively in sign languages",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Derivational affixes (e.g., turning the verb 'create' into the noun 'creation') form new lexical items, whereas inflectional affixes modify tense or plurality.",
+      "explanation": "Structural ambiguity arises from two valid syntactic groupings rather than single-word polysemy.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q10",
       "type": "multiple_choice",
-      "question": "In Jean Berko Gleason's 1958 'Wug Test', young children were shown a picture of a novel creature called a 'wug' and asked to name two of them. What did their responses demonstrate?",
+      "question": "What does 'recursion' in syntax enable?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Children apply systematic, generative morphological rules to words they have never previously encountered",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Children cannot form plurals for words not explicitly reinforced by parents",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Plural formation requires formal elementary school training",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Morphological development is independent of phonological voicing rules",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Embedding clauses or phrases inside phrases of the same category infinitely, generating unbounded sentence length from finite rules", "isCorrect": true },
+        { "id": "opt2", "text": "Repeating the exact same word ten times", "isCorrect": false },
+        { "id": "opt3", "text": "Limiting human language to 500 memorized sentences", "isCorrect": false },
+        { "id": "opt4", "text": "Translating sign language into Braille", "isCorrect": false }
       ],
-      "explanation": "The Wug Test proved that young children internalize productive morphological rules rather than relying solely on rote repetition.",
+      "explanation": "Recursive embedding underlies language's infinite productivity.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q11",
       "type": "multiple_choice",
-      "question": "A 3-year-old child who previously said 'feet' and 'went' begins saying 'foots' and 'goed'. What cognitive phenomenon explains this apparent regression?",
+      "question": "Why is a deeply center-embedded sentence like 'The rat the cat the dog chased killed ate the malt' hard to understand even though it is technically grammatical?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Overregularization: the child has extracted a general grammatical rule and applies it across the lexicon",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Phonological decay due to working memory impairment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Impaired syntactic parsing in Broca's area",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Semantic disorientation",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Performance limits in working memory overload when tracking multiple unfinished nested clauses", "isCorrect": true },
+        { "id": "opt2", "text": "It violates English competence rules", "isCorrect": false },
+        { "id": "opt3", "text": "Rats never eat malt", "isCorrect": false },
+        { "id": "opt4", "text": "It lacks phonemes", "isCorrect": false }
       ],
-      "explanation": "Overregularization is a classic sign of cognitive rule mastery: children move from memorized irregular instances to an abstract rule system, temporarily overapplying it.",
+      "explanation": "Chomsky used center-embedding to illustrate the gap between theoretical competence and working-memory-limited performance.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q12",
       "type": "multiple_choice",
-      "question": "What core conclusion did Noam Chomsky draw from his famous sentence 'Colorless green ideas sleep furiously'?",
+      "question": "In linguistic terminology, what is the difference between 'prescriptive grammar' and 'descriptive grammar'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Syntactic grammar operates independently of semantic meaningfulness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Human thought cannot proceed without mental visual imagery",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sentences must have logical truth-values to be parsed by human grammar",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Language is learned exclusively by statistical word co-occurrence",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Prescriptive grammar sets formal style rules ('don't split infinitives'); descriptive grammar documents how native speakers actually structure language systematically", "isCorrect": true },
+        { "id": "opt2", "text": "Descriptive grammar judges dialects as inferior", "isCorrect": false },
+        { "id": "opt3", "text": "Prescriptive grammar is used by cognitive scientists to study infants", "isCorrect": false },
+        { "id": "opt4", "text": "There is no difference", "isCorrect": false }
       ],
-      "explanation": "Chomsky showed that speakers instantly recognize grammatical phrase structure even when semantic content is completely nonsensical, proving syntax is an autonomous cognitive module.",
+      "explanation": "Linguistics and psycholinguistics study descriptive mental grammar across all dialects.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch1_q13",
       "type": "multiple_choice",
-      "question": "Consider the sentence: 'Flying planes can be dangerous.' What type of ambiguity does it exhibit?",
+      "question": "Who demonstrated in 1960 that American Sign Language (ASL) possesses its own full phonological and grammatical structure?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Structural (syntactic) ambiguity, because 'flying' can function either as a gerund verb or an adjectival participle",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Purely phonemic ambiguity due to acoustic masking",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Allophonic variation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Morphemic suppletion",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "William Stokoe", "isCorrect": true },
+        { "id": "opt2", "text": "B. F. Skinner", "isCorrect": false },
+        { "id": "opt3", "text": "Charles Hockett", "isCorrect": false },
+        { "id": "opt4", "text": "John Locke", "isCorrect": false }
       ],
-      "explanation": "It can mean either 'the act of flying planes is dangerous' or 'planes that are flying in the air can be dangerous' due to distinct hierarchical parse trees.",
+      "explanation": "Stokoe analyzed ASL signs into combinatorial sub-lexical parameters equivalent to spoken phonemes.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q14",
       "type": "multiple_choice",
-      "question": "What is syntactic recursion in generative linguistics?",
+      "question": "What does Chomsky's 'poverty of the stimulus' argument claim?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The nesting of a linguistic constituent inside another constituent of the same category, allowing infinite expressive capacity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The repeating of the same word multiple times for rhetorical emphasis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The habitual stuttering of consonants in early childhood speech",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The translation of spoken sentences into written graphemes",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Children acquire subtle abstract syntactic constraints without being explicitly taught or receiving negative error feedback on every ungrammatical form", "isCorrect": true },
+        { "id": "opt2", "text": "Parents never speak to their children", "isCorrect": false },
+        { "id": "opt3", "text": "Lower-income children cannot learn grammar", "isCorrect": false },
+        { "id": "opt4", "text": "Vocabulary is innate at birth", "isCorrect": false }
       ],
-      "explanation": "Recursion allows sentences to be embedded inside sentences (e.g., 'She thinks that he knows that...'), generating unbounded structural complexity.",
+      "explanation": "Nativists argue innate linguistic constraints bridge the gap between noisy input and rich grammatical knowledge.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q15",
       "type": "multiple_choice",
-      "question": "How do linguists define 'duality of patterning' in human language systems?",
+      "question": "How do 'usage-based' linguists (like Michael Tomasello) challenge Chomsky's Universal Grammar?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Meaningless acoustic units (phonemes) combine at a higher structural level to create meaningful units (words and morphemes)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Language is processed simultaneously in both the left and right cerebral hemispheres",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Speakers use both verbal speech and non-verbal gestures during communication",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Every human sentence possesses both an active voice and a passive voice form",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Children extract constructions gradually from rich social-communicative input using intention-reading and general statistical pattern learning", "isCorrect": true },
+        { "id": "opt2", "text": "Children learn language solely from silent television", "isCorrect": false },
+        { "id": "opt3", "text": "Grammar has no structure at all", "isCorrect": false },
+        { "id": "opt4", "text": "Animals have identical syntax to humans", "isCorrect": false }
       ],
-      "explanation": "Duality of patterning enables an enormous vocabulary: a small inventory of 30-50 meaningless phonemes can generate hundreds of thousands of distinct meaningful words.",
+      "explanation": "Usage-based theories attribute language mastery to socio-cognitive and domain-general learning capacities.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q16",
-      "type": "multiple_choice",
-      "question": "Which of the following animal communication systems exhibits the design feature of displacement?",
+      "type": "true_false",
+      "question": "Deaf children with left-hemisphere strokes show sign-language aphasia patterns (production vs. comprehension deficits) remarkably parallel to spoken-language aphasia.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The honeybee waggle dance, which communicates the distance and direction of distant nectar sources",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The growl of a threatened canine guarding food",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The territorial song of a male robin in his own tree",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The alarm screech of a chimpanzee upon seeing a leopard",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The honeybee waggle dance conveys spatial coordinates about distant food not visible in the immediate sensory environment, showing primitive displacement.",
+      "explanation": "Ursula Bellugi and Gregory Hickok showed left perisylvian language networks process grammar regardless of spoken vs. signed modality.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch1_q17",
       "type": "multiple_choice",
-      "question": "How many morphemes are present in the word 'unbreakable'?",
+      "question": "What is 'prosody' in spoken language?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Three: 'un-' (prefix) + 'break' (root) + '-able' (suffix)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "One: it is a single concept",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Two: 'unbreak' + 'able'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Four: 'un' + 'break' + 'a' + 'ble'",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The rhythm, stress, pitch contour, and intonation patterns that convey emotion, questions vs. statements, and phrase boundaries", "isCorrect": true },
+        { "id": "opt2", "text": "The written spelling rules of a language", "isCorrect": false },
+        { "id": "opt3", "text": "A type of bound derivational prefix", "isCorrect": false },
+        { "id": "opt4", "text": "Inability to read", "isCorrect": false }
       ],
-      "explanation": "'Unbreakable' consists of three morphemes: the derivational prefix 'un-', the free verb root 'break', and the derivational suffix '-able'.",
+      "explanation": "Prosody carries crucial emotional, pragmatic, and syntactic grouping cues.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q18",
       "type": "multiple_choice",
-      "question": "What is the primary difference between phonetics and phonology?",
+      "question": "Which statement accurately describes dialects such as African American English (AAE) or Appalachian English from a linguistic standpoint?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Phonetics studies physical acoustic and articulatory speech properties, while phonology examines the abstract mental organization of speech sounds",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Phonetics applies only to vowels, whereas phonology applies only to consonants",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Phonetics deals with written letters, while phonology deals with spoken words",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Phonetics is universal across all languages, while phonology does not exist in non-Western tongues",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "They are rule-governed, grammatically systematic varieties of English rather than 'sloppy errors'", "isCorrect": true },
+        { "id": "opt2", "text": "They lack syntactic rules completely", "isCorrect": false },
+        { "id": "opt3", "text": "Only one standard textbook dialect has grammar", "isCorrect": false },
+        { "id": "opt4", "text": "They cannot express displacement", "isCorrect": false }
       ],
-      "explanation": "Phonetics focuses on the physical production and acoustic properties of speech sounds, while phonology investigates abstract cognitive sound categories and phonological rules.",
+      "explanation": "For instance, AAE's habitual 'be' ('She be working') encodes a systematic grammatical aspect distinction.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch1_q19",
       "type": "multiple_choice",
-      "question": "Why is the human mental lexicon modeled differently than a standard alphabetical dictionary?",
+      "question": "What is 'productivity' (generativity) in language?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Words in the mental lexicon are structured in interconnected networks based on semantic, phonological, and morphological associations",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The mental lexicon stores words in strict chronological order of acquisition",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Humans can only retrieve words by searching through them one by one in linear alphabetical sequence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The mental lexicon contains only nouns, storing verbs in a separate brain hemisphere",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The ability to create and understand an infinite number of novel utterances never previously heard", "isCorrect": true },
+        { "id": "opt2", "text": "Speaking as many words per minute as possible", "isCorrect": false },
+        { "id": "opt3", "text": "Memorizing 100 idioms verbatim", "isCorrect": false },
+        { "id": "opt4", "text": "Using only one-word commands", "isCorrect": false }
       ],
-      "explanation": "The mental lexicon is organized associatively; hearing 'doctor' automatically primes related concepts like 'nurse' and 'hospital' within milliseconds.",
+      "explanation": "Combinatorial grammar lets speakers express unlimited novel meanings.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch1_q20",
-      "type": "multiple_choice",
-      "question": "Which developmental transition occurs in human infants between 6 and 12 months of age regarding phoneme perception?",
+      "type": "true_false",
+      "question": "All known human languages—spoken or signed—possess systematic phonology/sub-lexical structure, morphology, and syntax capable of expressing displacement.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Infants tune their perceptual boundaries to their native language, losing sensitivity to non-native phonetic contrasts",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Infants completely lose the ability to categorize speech sounds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Infants gain the ability to perceive every phonetic contrast in all world languages",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Infants cease babbling and begin speaking fluent multi-clause sentences",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Through perceptual narrowing, infants transition from universal phonetic discriminators to specialized native-language listeners.",
+      "explanation": "There is no such thing as a 'primitive' human language without full expressive grammar.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

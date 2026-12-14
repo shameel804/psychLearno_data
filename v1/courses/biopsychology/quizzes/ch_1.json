@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_1",
   "chapterId": "ch_1",
-  "title": "Chapter 1 Mastery Quiz: Neurons, Glia & Neural Communication",
-  "description": "Test your mastery of cellular neuroscience, resting potentials, action potentials, synaptic transmission, and neurotransmitters.",
+  "title": "Chapter 1 Mastery Quiz",
+  "description": "Assess your understanding of biopsychology foundations, genetics, epigenetics, and neuroscience methods.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch1_q1",
       "type": "multiple_choice",
-      "question": "What is the primary function of dendritic spines on a multipolar neuron?",
+      "question": "What is the primary focus of biopsychology (behavioral neuroscience)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "To insulate the axon against electrical leakage",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "To increase surface area and receive synaptic inputs from other neurons",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "To package neurotransmitters into synaptic vesicles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "To synthesize ATP in the mitochondrial matrix",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "How the nervous system, hormones, and genetics interact with experience to produce behavior and mental processes", "isCorrect": true },
+        { "id": "opt2", "text": "Studying philosophical texts without biological data", "isCorrect": false },
+        { "id": "opt3", "text": "Measuring skull contours to infer personality", "isCorrect": false },
+        { "id": "opt4", "text": "Examining only cultural myths", "isCorrect": false }
       ],
-      "explanation": "Dendritic spines provide specialized chemical micro-compartments that vastly expand the receptive surface area for presynaptic inputs.",
+      "explanation": "Biopsychology bridges neural, hormonal, and genetic mechanisms with cognition and behavior.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q2",
-      "type": "multiple_choice",
-      "question": "Which glial cell type forms the protective myelin sheath around axons within the peripheral nervous system (PNS)?",
+      "type": "true_false",
+      "question": "Brain-behavior relationships are strictly one-way: biology shapes behavior, but behavior and experience cannot alter brain structure.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Oligodendrocytes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Schwann cells",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Astrocytes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Ependymal cells",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Schwann cells myelinate individual axonal segments in the PNS, whereas oligodendrocytes myelinate multiple axons in the CNS.",
+      "explanation": "Learning, stress, and environment physically remodel synapses and neurochemistry (bidirectional plasticity).",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q3",
       "type": "multiple_choice",
-      "question": "Microglia are best characterized as:",
+      "question": "Why do twin studies compare monozygotic (identical) twins with dizygotic (fraternal) twins?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The primary electrical insulators of motor nerves",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The resident immune cells and phagocytes of the central nervous system",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Producers of cerebrospinal fluid in brain ventricles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Structural support cells maintaining the blood-brain barrier",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Both twin types typically share similar family environments, while identical twins share ~100% of segregating genes vs. ~50% in fraternal twins", "isCorrect": true },
+        { "id": "opt2", "text": "Fraternal twins share 0% of their DNA", "isCorrect": false },
+        { "id": "opt3", "text": "Identical twins always have identical experiences", "isCorrect": false },
+        { "id": "opt4", "text": "Only identical twins have brains", "isCorrect": false }
       ],
-      "explanation": "Microglia function as specialized phagocytes that engulf cellular debris, pathogens, and prune synapses.",
+      "explanation": "Greater similarity in identical than fraternal twins points toward genetic influence on population variance.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q4",
       "type": "multiple_choice",
-      "question": "What is the typical value of a mammalian neuron's resting membrane potential?",
+      "question": "If a study reports that IQ has a heritability of 0.50 in a population, what does that mean?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "+40 mV",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "0 mV",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "-70 mV",
-          "isCorrect": true
-        },
-        {
-          "id": "opt4",
-          "text": "-55 mV",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "50% of the observed variation among individuals in that specific group is associated with genetic differences", "isCorrect": true },
+        { "id": "opt2", "text": "50% of an individual child's intelligence comes from genes and 50% from school", "isCorrect": false },
+        { "id": "opt3", "text": "Environmental interventions can never change IQ", "isCorrect": false },
+        { "id": "opt4", "text": "Half of all neurons are inherited from one parent only", "isCorrect": false }
       ],
-      "explanation": "The resting membrane potential is typically approximately -70 mV, indicating that the interior of the cell is negative relative to the outside.",
+      "explanation": "Heritability applies to variance across a population in a given environment, never to a single person.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch1_q5",
       "type": "multiple_choice",
-      "question": "The sodium-potassium ATPase pump transports ions in which direction across the cell membrane?",
+      "question": "How does a 'polygenic' trait differ from a single-gene Mendelian trait?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "3 Na+ ions out of the cell for every 2 K+ ions pumped into the cell",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "2 Na+ ions out of the cell for every 3 K+ ions pumped into the cell",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "3 Na+ ions into the cell for every 2 K+ ions pumped out of the cell",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "2 Na+ ions into the cell for every 2 K+ ions pumped out of the cell",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Polygenic traits are shaped by the small combined effects of hundreds or thousands of genetic variants plus environment", "isCorrect": true },
+        { "id": "opt2", "text": "Polygenic traits are controlled by a single dominant allele", "isCorrect": false },
+        { "id": "opt3", "text": "Polygenic traits are never influenced by experience", "isCorrect": false },
+        { "id": "opt4", "text": "Polygenic traits occur only in bacteria", "isCorrect": false }
       ],
-      "explanation": "The sodium-potassium pump moves 3 Na+ ions outward and 2 K+ ions inward against their concentration gradients using ATP.",
+      "explanation": "Complex behavioral traits like temperament, intelligence, and depression risk are highly polygenic.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch1_q6",
       "type": "multiple_choice",
-      "question": "At resting potential (-70 mV), what forces act on Sodium (Na+) ions?",
+      "question": "What is DNA methylation in epigenetics?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Both concentration gradient and electrical gradient push Na+ into the cell",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Concentration gradient pushes Na+ out, but electrical gradient pulls it in",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Concentration gradient pushes Na+ in, but electrical gradient repels it out",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Neither gradient exerts any force on Na+ at rest",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Adding chemical methyl tags to DNA that typically suppress or modulate gene transcription without mutating the sequence", "isCorrect": true },
+        { "id": "opt2", "text": "Deleting entire chromosomes during sleep", "isCorrect": false },
+        { "id": "opt3", "text": "Converting proteins back into RNA", "isCorrect": false },
+        { "id": "opt4", "text": "Replacing neurons with glial cells", "isCorrect": false }
       ],
-      "explanation": "Na+ is at higher concentration outside and the cell interior is negative, so both diffusion and electrostatic pressure drive Na+ inward.",
+      "explanation": "Methylation and histone modifications regulate gene expression in response to environmental signals.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q7",
       "type": "multiple_choice",
-      "question": "What is meant by the 'All-or-None Law' of action potentials?",
+      "question": "What did the 1848 case of Phineas Gage reveal about brain organization?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "All neurons in a tract must fire at the exact same moment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Once threshold is reached, an action potential fires at complete, invariant amplitude",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "A neuron either releases all its neurotransmitter vesicles or none at all",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Action potentials only occur when all glial cells are active",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Prefrontal cortex damage can profoundly alter personality, emotion regulation, and social judgment while sparing basic motor/language skills", "isCorrect": true },
+        { "id": "opt2", "text": "The frontal lobes are unnecessary for human behavior", "isCorrect": false },
+        { "id": "opt3", "text": "Vision is localized in the prefrontal cortex", "isCorrect": false },
+        { "id": "opt4", "text": "Iron rods improve memory consolidation", "isCorrect": false }
       ],
-      "explanation": "The All-or-None Law states that an action potential occurs at full magnitude or not at all; it does not grade in amplitude with stimulus strength.",
+      "explanation": "Gage's injury linked prefrontal circuits to executive control and social-emotional regulation.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q8",
       "type": "multiple_choice",
-      "question": "During which phase of the action potential do voltage-gated potassium (K+) channels open while sodium channels inactivate?",
+      "question": "What is the purpose of a stereotaxic apparatus in animal neuroscience?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Depolarization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Repolarization",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Resting state",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spatial summation",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "To position electrodes, cannulas, or optical fibers accurately into deep brain targets using 3D coordinates", "isCorrect": true },
+        { "id": "opt2", "text": "To measure blood oxygen levels noninvasively in humans", "isCorrect": false },
+        { "id": "opt3", "text": "To sequence DNA from saliva", "isCorrect": false },
+        { "id": "opt4", "text": "To amplify sound waves in the cochlea", "isCorrect": false }
       ],
-      "explanation": "Repolarization occurs when voltage-gated Na+ channels inactivate and voltage-gated K+ channels open, allowing K+ to exit the cell.",
+      "explanation": "Stereotaxic surgery uses skull landmarks and brain atlases for precise 3D targeting.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch1_q9",
       "type": "multiple_choice",
-      "question": "Why is it physiologically impossible to trigger another action potential during the absolute refractory period?",
+      "question": "Why is a 'sham lesion' control group essential in experimental lesion studies?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Voltage-gated sodium channels are locked in an inactivated state",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The cell has completely run out of intracellular ATP",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The myelin sheath has temporarily dissolved",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Neurotransmitter vesicles are completely exhausted",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "To separate effects of anesthesia, surgery, and electrode insertion from damage to the specific target region", "isCorrect": true },
+        { "id": "opt2", "text": "To double the sample size without doing surgery", "isCorrect": false },
+        { "id": "opt3", "text": "To test optical illusions", "isCorrect": false },
+        { "id": "opt4", "text": "To avoid needing statistical analysis", "isCorrect": false }
       ],
-      "explanation": "During the absolute refractory period, voltage-gated Na+ channels are inactivated and cannot reopen until the membrane repolarizes.",
+      "explanation": "Sham controls undergo identical surgical steps except the actual brain lesion, isolating the target effect.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q10",
       "type": "multiple_choice",
-      "question": "How does myelin accelerate the transmission speed of action potentials?",
+      "question": "Which neurosurgeon famously mapped human sensory and motor cortex by delivering mild electrical stimulation to awake epilepsy patients?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By allowing continuous opening of sodium channels at every point on the axon",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "By forcing action potentials to regenerate only at the unmyelinated Nodes of Ranvier (saltatory conduction)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "By increasing the temperature of the axon",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By converting electrical signals into magnetic waves",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Wilder Penfield", "isCorrect": true },
+        { "id": "opt2", "text": "Hermann Ebbinghaus", "isCorrect": false },
+        { "id": "opt3", "text": "B. F. Skinner", "isCorrect": false },
+        { "id": "opt4", "text": "Ivan Pavlov", "isCorrect": false }
       ],
-      "explanation": "Saltatory conduction allows the depolarization to travel passively beneath the myelin sheath, jumping from one node of Ranvier to the next.",
+      "explanation": "Penfield's awake cortical mapping produced the famous sensory and motor homunculus maps.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q11",
       "type": "multiple_choice",
-      "question": "What is the critical ion that triggers the exocytosis of synaptic vesicles at the presynaptic terminal?",
+      "question": "What key advantage does optogenetics offer over traditional electrical brain stimulation?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Chloride (Cl-)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Calcium (Ca2+)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Magnesium (Mg2+)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Potassium (K+)",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It selectively controls genetically defined cell types with millisecond timing instead of exciting all nearby fibers indiscriminately", "isCorrect": true },
+        { "id": "opt2", "text": "It requires no light or opsins", "isCorrect": false },
+        { "id": "opt3", "text": "It can only be used in human fMRI scanners", "isCorrect": false },
+        { "id": "opt4", "text": "It permanently destroys the whole hemisphere", "isCorrect": false }
       ],
-      "explanation": "Depolarization of the presynaptic terminal opens voltage-gated Ca2+ channels; Ca2+ influx triggers SNARE proteins to fuse vesicles with the membrane.",
+      "explanation": "Viral or transgenic targeting restricts light-sensitive opsins to specific neuron populations.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch1_q12",
       "type": "multiple_choice",
-      "question": "In comparison to ionotropic receptors, metabotropic receptors are characterized by:",
+      "question": "Which technique allows electrophysiologists to record ionic currents flowing through a single ion channel on a cell membrane?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Direct ion channel pore opening in under 1 millisecond",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Coupling to intracellular G-proteins that activate secondary messenger cascades",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Resistance to any chemical modulation or drug binding",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Being located exclusively on glial cell membranes",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Patch-clamp recording", "isCorrect": true },
+        { "id": "opt2", "text": "Scalp EEG", "isCorrect": false },
+        { "id": "opt3", "text": "CT scan", "isCorrect": false },
+        { "id": "opt4", "text": "Twin concordance", "isCorrect": false }
       ],
-      "explanation": "Metabotropic receptors operate via G-proteins and second messenger systems, producing slower, longer-lasting, and more widespread modulatory effects.",
+      "explanation": "Erwin Neher and Bert Sakmann developed patch-clamp recording to isolate single-channel currents.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q13",
       "type": "multiple_choice",
-      "question": "An Excitatory Postsynaptic Potential (EPSP) typically results from the opening of which ion channels?",
+      "question": "What did David Hubel and Torsten Wiesel discover using single-unit microelectrode recording in visual cortex?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Sodium (Na+) channels allowing positive ions to enter",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Chloride (Cl-) channels allowing negative ions to enter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Potassium (K+) channels allowing positive ions to leave",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Calcium channels pumping Ca2+ out of the neuron",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Individual cortical neurons act as feature detectors tuned to specific edge orientations and eye inputs", "isCorrect": true },
+        { "id": "opt2", "text": "Visual cortex neurons only respond to sound", "isCorrect": false },
+        { "id": "opt3", "text": "Neurons communicate without action potentials", "isCorrect": false },
+        { "id": "opt4", "text": "The pineal gland controls visual acuity", "isCorrect": false }
       ],
-      "explanation": "EPSPs are depolarizing graded potentials caused primarily by the inward flow of positively charged sodium (Na+) ions.",
+      "explanation": "Hubel and Wiesel won the Nobel Prize for mapping simple and complex cells in primary visual cortex.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q14",
-      "type": "multiple_choice",
-      "question": "An Inhibitory Postsynaptic Potential (IPSP) hyperpolarizes a neuron by which mechanism?",
+      "type": "true_false",
+      "question": "An Institutional Animal Care and Use Committee (IACUC) reviews animal research protocols in the United States to ensure humane care and ethical justification.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Allowing chloride (Cl-) influx or potassium (K+) efflux",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Allowing rapid sodium (Na+) influx",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Inactivating all glial astrocytes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Blocking the sodium-potassium pump",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Entry of negative Cl- ions or exit of positive K+ ions makes the intracellular voltage more negative, driving the neuron further from threshold.",
+      "explanation": "IACUCs enforce animal welfare standards and the 3 Rs before research can proceed.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch1_q15",
       "type": "multiple_choice",
-      "question": "What is spatial summation in neuronal integration?",
+      "question": "Which ethical principle in the '3 Rs' refers to using computer simulations, cell cultures, or invertebrates instead of mammals when scientifically possible?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The addition of post-synaptic potentials from multiple different synapses occurring at the same time",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The addition of potentials triggered in rapid succession at a single synapse",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The growth of new dendritic spines over weeks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The elimination of inactive synapses by microglia",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Replacement", "isCorrect": true },
+        { "id": "opt2", "text": "Reduction", "isCorrect": false },
+        { "id": "opt3", "text": "Refinement", "isCorrect": false },
+        { "id": "opt4", "text": "Replication", "isCorrect": false }
       ],
-      "explanation": "Spatial summation occurs when inputs from multiple distinct synapses across the dendritic arbor converge at the axon hillock simultaneously.",
+      "explanation": "Replacement substitutes non-animal or less-sentient models whenever feasible.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch1_q16",
       "type": "multiple_choice",
-      "question": "What is the primary excitatory neurotransmitter in the mammalian central nervous system?",
+      "question": "In human neuroscience research, what is the role of an Institutional Review Board (IRB)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "GABA",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Glutamate",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Glycine",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Serotonin",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "To review studies for informed consent, participant safety, privacy, and ethical risk-benefit balance", "isCorrect": true },
+        { "id": "opt2", "text": "To calibrate MRI magnets", "isCorrect": false },
+        { "id": "opt3", "text": "To edit journal grammar", "isCorrect": false },
+        { "id": "opt4", "text": "To prescribe psychiatric medication", "isCorrect": false }
       ],
-      "explanation": "Glutamate is the principal excitatory neurotransmitter in the brain, binding to AMPA, NMDA, and kainate receptors.",
+      "explanation": "IRBs protect human participants' rights and welfare.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch1_q17",
       "type": "multiple_choice",
-      "question": "Which neurotransmitter is primarily synthesized in the Substantia Nigra and Ventral Tegmental Area (VTA)?",
+      "question": "Why does 'converging evidence' strengthen conclusions in biopsychology?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Dopamine",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Serotonin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Acetylcholine",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Histamine",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "When independent methods (e.g., lesions, neuroimaging, and pharmacology) point to the same conclusion, methodological blind spots cancel out", "isCorrect": true },
+        { "id": "opt2", "text": "It eliminates the need for control groups", "isCorrect": false },
+        { "id": "opt3", "text": "It relies on a single case study alone", "isCorrect": false },
+        { "id": "opt4", "text": "It guarantees 100% heritability", "isCorrect": false }
       ],
-      "explanation": "Dopaminergic cell bodies are concentrated in the substantia nigra (motor control) and VTA (reward and motivation).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch1_q18",
-      "type": "multiple_choice",
-      "question": "Degeneration of cholinergic neurons originating in the basal forebrain (nucleus basalis of Meynert) is strongly correlated with:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Huntington's chorea",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Alzheimer's disease",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Amyotrophic lateral sclerosis (ALS)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Bipolar disorder",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Acetylcholine loss in the basal forebrain pathways is a prominent neuropathological hallmark of Alzheimer's disease.",
+      "explanation": "Combining correlational and causal tools builds robust neuroscientific explanations.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch1_q18",
+      "type": "multiple_choice",
+      "question": "What does 'gene-environment interaction' mean?",
+      "options": [
+        { "id": "opt1", "text": "The effect of a genetic variant on behavior depends on environmental conditions, and vice versa", "isCorrect": true },
+        { "id": "opt2", "text": "Genes and environments operate in completely separate compartments", "isCorrect": false },
+        { "id": "opt3", "text": "Environment changes DNA into RNA permanently", "isCorrect": false },
+        { "id": "opt4", "text": "Only adopted children show environmental effects", "isCorrect": false }
+      ],
+      "explanation": "Genetic predispositions and environmental stressors or supports modulate each other's impact.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch1_q19",
       "type": "multiple_choice",
-      "question": "What happens when an enzyme inhibitor blocks Acetylcholinesterase (AChE)?",
+      "question": "Which classic staining breakthrough by Camillo Golgi and Santiago Ramón y Cajal showed that the nervous system is made of discrete individual cells (neurons)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Acetylcholine cannot be synthesized",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Acetylcholine accumulates and continuously stimulates postsynaptic receptors",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Axons fail to develop myelin sheaths",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "GABA receptors are permanently locked shut",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The Neuron Doctrine supported by silver-chromate Golgi staining", "isCorrect": true },
+        { "id": "opt2", "text": "The Bell-Magendie law", "isCorrect": false },
+        { "id": "opt3", "text": "Phrenological mapping", "isCorrect": false },
+        { "id": "opt4", "text": "BOLD fMRI", "isCorrect": false }
       ],
-      "explanation": "AChE breaks down acetylcholine; inhibiting it prevents degradation, causing acetylcholine to linger and overstimulate cholinergic receptors.",
+      "explanation": "Cajal used Golgi's stain to prove neurons are separate communicating cells rather than a fused continuous net.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch1_q20",
-      "type": "multiple_choice",
-      "question": "Which of the following describes an 'antagonist' in psychopharmacology?",
+      "type": "true_false",
+      "question": "Adoption studies help separate genetic inheritance from shared family rearing environments.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A drug that binds to a receptor and blocks or diminishes its normal physiological action",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A drug that mimics the endogenous ligand to trigger a maximal response",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A molecule that accelerates the reuptake of neurotransmitters",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A hormone secreted by the pineal gland to induce sleep",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Antagonists bind to receptors with high affinity but lack intrinsic efficacy, thereby preventing endogenous neurotransmitters from binding.",
+      "explanation": "Comparing adoptees with biological vs. adoptive parents disentangles genetic and environmental similarity.",
       "xpReward": 10,
       "difficulty": 1
-    },
-    {
-      "id": "ch1_q21",
-      "type": "multiple_choice",
-      "question": "What is 'excitotoxicity' in the nervous system?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Neuronal injury or death resulting from excessive glutamate stimulation and calcium overload",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Excessive dopamine release causing auditory hallucinations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete absence of action potentials in sensory neurons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The rapid proliferation of cancerous glial cells",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Excessive glutamate overactivates NMDA receptors, allowing toxic amounts of Ca2+ into neurons, which activates destructive catabolic enzymes.",
-      "xpReward": 10,
-      "difficulty": 3
-    },
-    {
-      "id": "ch1_q22",
-      "type": "multiple_choice",
-      "question": "Selective Serotonin Reuptake Inhibitors (SSRIs) increase serotonergic transmission primarily by:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Directly activating postsynaptic 5-HT1A receptors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Blocking the presynaptic serotonin transporter protein (SERT)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Accelerating serotonin enzymatic breakdown by MAO",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Stimulating dopamine synthesis in the substantia nigra",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "SSRIs inhibit SERT, preventing reuptake and keeping serotonin in the synaptic cleft longer to bind postsynaptic receptors.",
-      "xpReward": 10,
-      "difficulty": 2
     }
   ]
 }

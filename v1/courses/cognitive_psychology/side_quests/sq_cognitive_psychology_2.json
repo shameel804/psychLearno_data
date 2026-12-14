@@ -1,189 +1,77 @@
 {
   "id": "sq_cognitive_psychology_2",
-  "title": "The Amnesic Witness: Deconstructing Working Memory, Consolidation & Eyewitness Contamination",
+  "title": "Memory Forensics Investigation",
   "triggerChapterIndex": 4,
   "metadata": {
     "type": "scenario_analysis"
   },
   "questions": [
     {
-      "id": "sq2_q1",
+      "id": "sq_cognitive_psychology_2_q1",
       "type": "multiple_choice",
-      "question": "A bank teller who witnessed an armed robbery can immediately repeat back a 6-digit license plate number for 20 seconds, but 30 minutes later cannot recall whether a robbery occurred at all. What neuropsychological profile does this suggest?",
+      "question": "After witnessing a minor fender-bender, a witness is asked 'How fast were the cars going when they smashed into each other?' A week later she falsely remembers broken glass. What is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Intact short-term/working memory with severe anterograde episodic consolidation failure (medial temporal lobe damage)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete destruction of the phonological loop",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Selective procedural motor amnesia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Apperceptive visual agnosia",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The misinformation effect (Elizabeth Loftus)", "isCorrect": true },
+        { "id": "opt2", "text": "The serial position effect", "isCorrect": false },
+        { "id": "opt3", "text": "Iconic persistence", "isCorrect": false },
+        { "id": "opt4", "text": "Proactive interference", "isCorrect": false }
       ],
-      "explanation": "Intact immediate digit span paired with profound delayed recall failure is the classical dissociation of medial temporal lobe / hippocampal amnesia.",
-      "xpReward": 20,
+      "explanation": "Leading post-event wording ('smashed') alters reconstructive memory details.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_cognitive_psychology_2_q2",
+      "type": "multiple_choice",
+      "question": "In the Deese-Roediger-McDermott (DRM) paradigm, participants hear 'bed, rest, awake, tired, dream, blanket' and confidently claim they heard 'sleep'. Why?",
+      "options": [
+        { "id": "opt1", "text": "Spreading semantic activation and gist-based false memory", "isCorrect": true },
+        { "id": "opt2", "text": "Echoic memory overload", "isCorrect": false },
+        { "id": "opt3", "text": "State-dependent forgetting", "isCorrect": false },
+        { "id": "opt4", "text": "Phonological loop decay", "isCorrect": false }
+      ],
+      "explanation": "Strongly associated semantic neighbors activate the unpresented lure word 'sleep'.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq2_q2",
+      "id": "sq_cognitive_psychology_2_q3",
       "type": "multiple_choice",
-      "question": "Detectives ask a witness: 'Did you notice the mustache on the man who smashed the cashier window?' In reality, the robber had no mustache. One month later, the witness swears in court the robber had a thick mustache. What memory distortion occurred?",
+      "question": "A witness recognizes a man's face from a lineup, not realizing she actually saw him earlier that morning at a coffee shop rather than at the crime scene. Which error occurred?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Misinformation Effect driven by post-event suggestive questioning",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Release from proactive interference",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Word Length Effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Transfer-appropriate processing",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Source monitoring error (unconscious transference)", "isCorrect": true },
+        { "id": "opt2", "text": "Anterograde amnesia", "isCorrect": false },
+        { "id": "opt3", "text": "Tip-of-the-tongue blocking", "isCorrect": false },
+        { "id": "opt4", "text": "Retroactive facilitation", "isCorrect": false }
       ],
-      "explanation": "The misinformation effect occurs when misleading information presented after an event is integrated into the original episodic memory trace.",
-      "xpReward": 20,
-      "difficulty": 1
-    },
-    {
-      "id": "sq2_q3",
-      "type": "multiple_choice",
-      "question": "During trial preparation, a witness studies a list of words: 'nurse, hospital, syringe, clinic, patient, cure'. On a surprise memory test, they swear with 100% confidence they heard the word 'DOCTOR'. What cognitive experimental paradigm replicates this effect?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Deese-Roediger-McDermott (DRM) semantic false memory paradigm",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Sternberg memory scanning task",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Brown-Peterson distraction task",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Wason 4-card selection task",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The DRM paradigm demonstrates that lists of semantic associates produce false recall and recognition of the unstated critical lure ('doctor') with high confidence.",
-      "xpReward": 20,
-      "difficulty": 1
-    },
-    {
-      "id": "sq2_q4",
-      "type": "multiple_choice",
-      "question": "According to Baddeley's Working Memory model, which component is responsible for binding the witness's visual memory of the robber's jacket with their auditory memory of the robber's voice into a unified episodic episode?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Episodic Buffer",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The primary auditory echoic store",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The visual cache only",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The articulatory rehearsal loop",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Baddeley added the Episodic Buffer specifically to account for the temporary multimodal binding of verbal, visual, and spatial components into coherent chunks.",
-      "xpReward": 20,
+      "explanation": "Source monitoring errors misattribute the origin of a familiar memory.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq2_q5",
+      "id": "sq_cognitive_psychology_2_q4",
       "type": "multiple_choice",
-      "question": "Why does having the eyewitness walk through the crime scene or mentally reinstate the sensory environment during a Cognitive Interview significantly boost recall accuracy?",
+      "question": "In Godden and Baddeley's classic scuba-diver experiment, divers who learned word lists underwater recalled them best underwater. What principle does this illustrate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Tulving's Encoding Specificity Principle: reinstating contextual retrieval cues present during encoding facilitates memory access",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Physical movement permanently expands Cowan's 4-chunk limit to 50 chunks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Walking causes instant synaptic LTP across the prefrontal cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It induces hypnotic regression that bypasses all forgetting curves",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Encoding specificity (context-dependent memory)", "isCorrect": true },
+        { "id": "opt2", "text": "Levels of processing", "isCorrect": false },
+        { "id": "opt3", "text": "Chunking", "isCorrect": false },
+        { "id": "opt4", "text": "Shadowing", "isCorrect": false }
       ],
-      "explanation": "Encoding specificity posits that memory retrieval is maximized when internal or external environmental cues match the conditions during initial encoding.",
-      "xpReward": 20,
+      "explanation": "Matching environmental retrieval cues to encoding context boosts recall.",
+      "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq2_q6",
-      "type": "multiple_choice",
-      "question": "A witness swears that their memory of learning about the 9/11 attacks is an unalterable 'flashbulb memory' that cannot contain errors. What does empirical cognitive research (Talarico & Rubin, Neisser) tell us about this claim?",
+      "id": "sq_cognitive_psychology_2_q5",
+      "type": "true_false",
+      "question": "Flashbulb memories—vivid emotional memories of shocking public events—are completely immune to distortion over time.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "While subjective emotional confidence remains near 100%, objective factual accuracy decays at the same rate as ordinary everyday memories",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Flashbulb memories never lose a single factual detail over 50 years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Flashbulb memories are completely erased after 72 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Emotional arousal prevents any form of retroactive interference",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": false },
+        { "id": "opt2", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Longitudinal studies prove that flashbulb memories lose factual accuracy over time just like ordinary memories; only the witness's subjective certainty remains elevated.",
-      "xpReward": 20,
+      "explanation": "Studies (e.g., Neisser & Harsch; Talarico & Rubin) show flashbulb memories feel ultra-confident yet still drift in accuracy over time.",
+      "xpReward": 15,
       "difficulty": 1
     }
   ]

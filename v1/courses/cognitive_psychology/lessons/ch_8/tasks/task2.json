@@ -1,12 +1,13 @@
 {
   "id": "task2",
   "chapterId": "ch_8",
-  "title": "Designing a Behavioral Nudge Architecture Using Prospect Theory and Framing",
-  "description": "Construct a public health or retirement savings choice architecture using default enrollment nudges, loss-framed messaging, and status quo bias mitigation.",
+  "title": "Base-Rate & Framing Debiaser",
+  "description": "Recompute a medical screening probability using natural frequencies rather than confusing percentages.",
   "estimatedMinutes": 15,
-  "problemStatement": "A corporate enterprise seeks to increase employee participation in its matched 401(k) retirement savings program from 38% to over 85%, and increase annual preventative wellness screenings.\n\n### Your Behavioral Architecture Protocol:\n1. **Choice Architecture (Defaults)**: Apply Richard Thaler and Cass Sunstein's *Nudge* theory to redesign the enrollment interface from an opt-in format to an automatic enrollment (opt-out) framework (mitigating Status Quo Bias).\n2. **Prospect Theory Framing Intervention**: Draft two alternative communication messages for annual cancer screenings:\n   * A *Gain-Framed* version (\"If you complete your screening, you will gain peace of mind...\")\n   * A *Loss-Framed* version (\"If you fail to complete your screening, you risk losing early detection...\")\n   * Predict which framing will generate higher clinical screening adherence based on Rothman and Salovey's detection vs. prevention health behavior model.\n3. **Anchoring Architecture**: Structure the suggested monthly savings tier buttons (`$50`, `$200`, `$500`, `$1000`) to leverage anchoring heuristics without triggering decision paralysis.",
+  "problemStatement": "Suppose 10 out of 1,000 people have a condition. A test catches all 10 true cases (100% sensitivity) yet falsely flags 50 healthy people out of 990 (~5% false positive rate). Using Gerd Gigerenzer's natural-frequency approach, calculate how many of the 60 people who test positive actually have the condition, and explain why natural frequencies prevent base-rate neglect.",
   "hints": [
-    "Hint 1: For detection behaviors (like mammograms or colonoscopies that involve potential risk and fear), loss-framed messages are consistently more persuasive.",
-    "Hint 2: Setting a default makes enrollment the passive path of least resistance, leveraging human cognitive inertia."
+    "Total positive tests = 10 true positives + 50 false positives = 60 positives.",
+    "Only 10 out of 60 (~16.7%) actually have the condition—far lower than intuitive guesses near 95%.",
+    "Natural counts ('10 out of 60') make base rates transparent to human intuition."
   ]
 }

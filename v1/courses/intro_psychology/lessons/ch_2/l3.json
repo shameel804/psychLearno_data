@@ -1,105 +1,64 @@
 {
   "id": "l3",
   "chapterId": "ch_2",
-  "title": "The Nervous System & Subcortical Brain Structures",
-  "description": "Examine the central and peripheral nervous systems, the brainstem, cerebellum, and limbic system.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Brain Systems",
+  "title": "Central & Autonomic Nervous System",
+  "description": "See how the sympathetic accelerator and parasympathetic brake balance stress and calm.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Nervous System",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Organizational Architecture \ud83c\udf10",
-      "content": "# The Nervous System Hierarchy\n\n* **Central Nervous System (CNS)**: Brain and Spinal Cord (the central processing core).\n* **Peripheral Nervous System (PNS)**: Connects CNS to the rest of the body.\n  * **Somatic Nervous System**: Controls voluntary skeletal muscles and transmits sensory information to the CNS.\n  * **Autonomic Nervous System**: Governs involuntary vegetative functions (heart rate, digestion, respiration).\n    * **Sympathetic**: Arouses the body ('Fight or Flight'\u2014dilates pupils, accelerates heart, inhibits digestion).\n    * **Parasympathetic**: Calms the body ('Rest and Digest'\u2014contracts pupils, slows heart, stimulates digestion)."
+      "title": "Central vs. Peripheral Divisions",
+      "content": "Your **Central Nervous System (CNS)** consists of the brain and spinal cord. Your **Peripheral Nervous System (PNS)** connects the CNS to the rest of the body through two branches: the **somatic** system (voluntary skeletal muscles) and the **autonomic** system (automatic organs like heart and digestion)."
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "tip",
+      "title": "Sympathetic Accelerator vs. Parasympathetic Brake",
+      "content": "- **Sympathetic division:** Mobilizes fight-or-flight energy (raises heart rate, dilates pupils, pauses digestion).\n- **Parasympathetic division:** Restores rest-and-digest balance (slows heart rate, aids digestion, conserves energy)."
+    },
+    {
+      "id": "s3",
       "type": "quiz",
-      "title": "Autonomic Nervous System Check \ud83e\udec0",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Distinguish divisions of the nervous system.",
       "quizData": {
-        "id": "q_l3_1",
+        "id": "q_tp_ip_ch2_l3_1",
         "type": "multiple_choice",
-        "question": "After narrowly avoiding a highway car collision, your racing heart rate slowly decreases and your breathing normalizes. Which branch of the autonomic nervous system is responsible for this calming effect?",
+        "question": "After giving a scary speech, your heart rate gradually slows down and your stomach starts digesting again. Which branch took over?",
         "options": [
           {
             "id": "opt1",
-            "text": "Sympathetic nervous system",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
             "text": "Parasympathetic nervous system",
             "isCorrect": true
           },
           {
-            "id": "opt3",
-            "text": "Somatic motor division",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Central spinal cord reflex",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The parasympathetic nervous system conserves energy and brings physiological metrics back to resting equilibrium.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
-      "type": "text",
-      "title": "The Brainstem & Cerebellum \ud83e\uddd7",
-      "content": "## Subcortical Survival Centers\n\n* **Medulla Oblongata**: Base of the brainstem; regulates vital autonomic functions: heartbeat, blood pressure, and breathing.\n* **Pons**: Bridges cerebellum and cortex; coordinates movement and regulates sleep/dream states.\n* **Reticular Formation**: Nerve network ascending through the brainstem; controls arousal, alertness, and sleep-wake transitions.\n* **Cerebellum ('Little Brain')**: Rear of brainstem; orchestrates balance, fine motor coordination, posture, and procedural memory."
-    },
-    {
-      "id": "s_l3_4",
-      "type": "text",
-      "title": "The Limbic System: Emotion & Memory \ud83e\udd81",
-      "content": "## The Emotional Core of the Brain\n\nLocated beneath the cerebral cortex, the limbic system mediates emotions and basic survival drives:\n\n* **Thalamus**: The brain's sensory relay station. Directs all sensory signals (vision, hearing, touch, taste) to the cortex, **except smell**.\n* **Hypothalamus**: Governs the endocrine system via the pituitary gland. Regulates homeostatic needs: hunger, thirst, body temperature, sexual behavior, and circadian rhythms (the '4 Fs').\n* **Amygdala**: Two almond-shaped neural clusters linked to emotional processing, particularly fear, threat detection, and aggression.\n* **Hippocampus**: Curved seahorse-shaped structure critical for processing and consolidating new explicit memories into long-term storage."
-    },
-    {
-      "id": "s_l3_5",
-      "type": "quiz",
-      "title": "Limbic Anatomy Check \ud83e\udded",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "Which brain structure acts as the central sensory relay hub, routing incoming signals from vision, hearing, and touch to their respective cortical areas?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Hypothalamus",
-            "isCorrect": false
-          },
-          {
             "id": "opt2",
-            "text": "Thalamus",
-            "isCorrect": true
+            "text": "Sympathetic nervous system",
+            "isCorrect": false
           },
           {
             "id": "opt3",
-            "text": "Medulla",
+            "text": "Somatic motor cortex",
             "isCorrect": false
           },
           {
             "id": "opt4",
-            "text": "Cerebellum",
+            "text": "Visual nerve",
             "isCorrect": false
           }
         ],
-        "explanation": "The thalamus sits atop the brainstem and functions as an auditory, visual, and tactile switchboard for the cortex.",
+        "explanation": "The parasympathetic branch acts as the calming brake after acute stress passes.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l3_6",
-      "type": "tip",
-      "title": "Clinical Vignette: Patient H.M. \ud83e\udde0",
-      "content": "## The Landmark Hippocampus Discovery\n\nIn 1953, patient Henry Molaison (H.M.) underwent bilateral removal of his medial temporal lobes\u2014including both **hippocampi**\u2014to treat severe epilepsy. While his intellect and childhood memories remained intact, he could never form new conscious explicit memories for the rest of his life (anterograde amnesia). This proved the hippocampus is vital for memory consolidation!"
+      "id": "s4",
+      "type": "warning",
+      "title": "Hormones vs. Neurotransmitters",
+      "content": "While neurotransmitters fire across synapses in milliseconds, endocrine **hormones** (such as adrenaline and cortisol) travel through the bloodstream, acting more slowly and lasting longer."
     }
   ]
 }

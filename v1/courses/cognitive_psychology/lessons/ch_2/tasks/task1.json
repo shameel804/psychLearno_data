@@ -1,12 +1,13 @@
 {
   "id": "task1",
   "chapterId": "ch_2",
-  "title": "Auditing Perceptual Organization & Visual Search in Digital Dashboard Interfaces",
-  "description": "Analyze an aviation or medical ICU telemetry dashboard using Gestalt principles and Anne Treisman's Feature Integration Theory to eliminate visual clutter.",
-  "estimatedMinutes": 12,
-  "problemStatement": "An intensive care unit (ICU) hospital telemetry system monitors cardiac waveforms, arterial blood pressure, blood oxygen saturation (SpO2), and ventilator pressure across 16 patients simultaneously. Nurses report cognitive fatigue, alarm desensitization, and slow reaction times when identifying deteriorating patients.\n\n### Your Human Factors Cognitive Audit:\n1. **Gestalt Organization Assessment**: Identify how the visual interface currently risks violating Gestalt principles (Proximity, Similarity, and Common Region) between different patients' vital signs.\n2. **Feature Integration Theory Analysis**: Apply Anne Treisman's Feature Integration Theory (FIT) to explain why search for a critical alarm is fast (\"pop-out\" preattentive feature search) when coded with a unique color, but slow (serial conjunction search) when the alarm shares color with normal vitals and requires combining color and flashing status.\n3. **Interface Redesign Blueprint**: Propose three specific ergonomic redesigns that leverage preattentive visual attributes to guarantee sub-300ms emergency target identification.",
+  "title": "Top-Down Context Demonstration",
+  "description": "Show how expectations resolve ambiguous handwriting or noisy speech.",
+  "estimatedMinutes": 15,
+  "problemStatement": "Consider the classic 'THE CAT' example where the exact same sloppy character is read as 'H' in 'THE' and 'A' in 'CAT'. Explain how bottom-up feature detection and top-down lexical expectations collaborate simultaneously to resolve ambiguity.",
   "hints": [
-    "Hint 1: Preattentive processing occurs automatically in parallel for single features (e.g., bright red vs. green), whereas conjunctions of features (e.g., red AND blinking square) require serial focused attention.",
-    "Hint 2: Grouping patient cards into clearly bordered containers utilizes the Gestalt Law of Common Region."
+    "Bottom-up input provides identical ambiguous strokes in both words.",
+    "Top-down knowledge of valid English words biases interpretation toward 'H' after 'T' and 'A' between 'C' and 'T'.",
+    "This also relates to the word superiority effect and phonemic restoration in noisy speech."
   ]
 }

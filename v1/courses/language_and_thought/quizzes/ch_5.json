@@ -1,608 +1,280 @@
 {
   "id": "quiz_ch_5",
   "chapterId": "ch_5",
-  "title": "Chapter 5 Mastery Quiz: Linguistic Relativity & Thought Framing",
-  "description": "Assess your mastery of the Sapir-Whorf hypothesis, Berlin & Kay's color hierarchy, Russian blues, Guugu Yimithirr space, Pirah\u00e3 numerical limits, and conceptual metaphors.",
+  "title": "Chapter 5 Mastery Quiz",
+  "description": "Test your mastery of speech acts, Gricean pragmatics, nonliteral language, politeness, common ground, and gesture.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch5_q1",
+      "id": "q_ch5_1",
       "type": "multiple_choice",
-      "question": "What is the primary assertion of strong linguistic determinism (the strong Whorfian hypothesis)?",
+      "question": "In Austin's speech act theory, what is the locutionary act?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Language rigidly determines and limits what thoughts a person is capable of conceiving",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Language has no effect on human thought whatsoever",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "All human languages have identical grammatical rules",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Thoughts can only be formed after written literacy is achieved",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The act of producing meaningful sounds, words, and literal grammatical content", "isCorrect": true },
+        { "id": "b", "text": "The emotional reaction triggered in the listener", "isCorrect": false },
+        { "id": "c", "text": "The social institution that validates a marriage", "isCorrect": false },
+        { "id": "d", "text": "The unspoken implication derived from flouting a maxim", "isCorrect": false }
       ],
-      "explanation": "Linguistic determinism claims that language structures and limits the thoughts that can be experienced, a view largely rejected in its extreme form.",
+      "explanation": "The locutionary act is the utterance's literal phonetic and syntactic/semantic form, distinct from illocutionary force and perlocutionary effect.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q2",
+      "id": "q_ch5_2",
       "type": "multiple_choice",
-      "question": "How does weak linguistic relativity differ from strong linguistic determinism?",
+      "question": "If a speaker says 'I promise to return your book tomorrow,' which category in Searle's taxonomy does this belong to?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Weak relativity claims language influences and biases cognitive processes (attention, memory, perception) without completely imprisoning thought",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Weak relativity claims thought determines language but language never affects thought",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Weak relativity applies only to non-human primates",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Weak relativity was disproven by B.F. Skinner in 1957",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Commissives", "isCorrect": true },
+        { "id": "b", "text": "Directives", "isCorrect": false },
+        { "id": "c", "text": "Expressives", "isCorrect": false },
+        { "id": "d", "text": "Assertives", "isCorrect": false }
       ],
-      "explanation": "Weak linguistic relativity posits that linguistic categories habitualize attention and bias cognitive processing, supported by modern experiments.",
+      "explanation": "Commissives commit the speaker to a future course of action (promises, vows, threats).",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q3",
-      "type": "multiple_choice",
-      "question": "What universal pattern did Brent Berlin and Paul Kay (1969) discover across 98 world languages regarding basic color terms?",
+      "id": "q_ch5_3",
+      "type": "true_false",
+      "question": "An indirect speech act occurs when a sentence's grammatical form (such as an interrogative) is used to perform a different illocutionary function (such as a request).",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Languages acquire basic color terms in a universal evolutionary sequence, beginning with Black/White, then Red, then Green/Yellow, then Blue",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Color naming is completely arbitrary and random with zero cross-cultural patterns",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "All languages have exactly eleven basic color terms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "No language has a word for the color Red",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Berlin and Kay discovered that basic color terms evolve in a universal hierarchical order rooted in human retinal neurophysiology.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q4",
-      "type": "multiple_choice",
-      "question": "What distinction exists in the Russian language regarding the color blue that is absent in English?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Russian has two mandatory, non-overlapping basic terms: 'goluboy' (light blue) and 'siniy' (dark blue)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Russian has no word for blue whatsoever",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Russian uses the word for green to describe the sky",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Russian only permits vowels in color names",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Russian obligatorily distinguishes 'goluboy' (light blue) from 'siniy' (dark blue) as two distinct basic color categories.",
+      "explanation": "True. For example, 'Could you lower your voice?' is grammatically a yes/no question used indirectly as a polite directive.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q5",
+      "id": "q_ch5_4",
       "type": "multiple_choice",
-      "question": "What did Jonathan Winawer et al. (2007) discover when comparing Russian and English speakers on blue color discrimination?",
+      "question": "Which Gricean maxim states: 'Do not say what you believe to be false, and do not say that for which you lack adequate evidence'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Russian speakers were significantly faster at discriminating color shades that crossed their linguistic boundary (goluboy vs. siniy)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "English speakers were faster because English is a superior language",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Russian speakers could not perceive dark blue at all",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Both groups had identical reaction times across all color pairs",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Maxim of Quality", "isCorrect": true },
+        { "id": "b", "text": "Maxim of Quantity", "isCorrect": false },
+        { "id": "c", "text": "Maxim of Relation", "isCorrect": false },
+        { "id": "d", "text": "Maxim of Manner", "isCorrect": false }
       ],
-      "explanation": "Russian speakers exhibited an advantage for cross-boundary contrasts, demonstrating categorical perception influenced by native vocabulary.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q6",
-      "type": "multiple_choice",
-      "question": "In the Winawer et al. (2007) study, what happened to the Russian color discrimination advantage under dual-task verbal interference?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The advantage was completely abolished, proving that real-time linguistic access drives the effect",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The advantage remained completely unchanged",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Participants fell asleep instantly",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spatial interference abolished the effect while verbal interference had no effect",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Verbal interference specifically abolished the advantage, showing that language buffers in working memory actively facilitate perceptual decisions.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q7",
-      "type": "multiple_choice",
-      "question": "How do speakers of the Australian Aboriginal language Guugu Yimithirr navigate and describe space?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Using an absolute coordinate system based on cardinal directions (North, South, East, West) rather than relative terms like left and right",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Using egocentric coordinates relative only to their nose and ears",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They communicate spatial locations through telepathy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They use GPS digital devices only",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Guugu Yimithirr uses absolute geographic cardinal directions, fostering an extraordinary mental compass and constant directional awareness.",
+      "explanation": "The Maxim of Quality governs truthfulness and evidential support.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q8",
+      "id": "q_ch5_5",
       "type": "multiple_choice",
-      "question": "How do native speakers of Aymara (an indigenous Andean language) conceptually orient time in space?",
+      "question": "When a speaker says 'I ate some of the cookies,' why do listeners typically infer that the speaker did NOT eat all of them?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The past is in front of them (visible to the eye) and the future is behind them (unseen and unknown)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The future is in front and the past is behind, exactly like English",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Time moves in a spiral downwards toward the center of the Earth",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They have no concept of past or future",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Scalar implicature via the Maxim of Quantity", "isCorrect": true },
+        { "id": "b", "text": "Logical entailment of the word 'some'", "isCorrect": false },
+        { "id": "c", "text": "Violation of the Maxim of Manner", "isCorrect": false },
+        { "id": "d", "text": "Perlocutionary felicity failure", "isCorrect": false }
       ],
-      "explanation": "Aymara speakers gesture in front of them when talking about the past (it is known and seen) and gesture backwards for the future (unknown).",
+      "explanation": "Logically 'some' means 'at least one', which is consistent with 'all', but by Quantity a speaker who meant 'all' would have used the stronger scalar term.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q9",
+      "id": "q_ch5_6",
       "type": "multiple_choice",
-      "question": "How is time frequently conceptualized along a vertical axis in Mandarin Chinese?",
+      "question": "What distinguishes flouting a maxim from covertly violating a maxim?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Earlier events are 'up' (sh\u00e0ng) and later events are 'down' (xi\u00e0)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Future events are 'up' in the sky and past events are buried underground",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Time only moves horizontally from right to left",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Mandarin lacks any spatial metaphors for time",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Flouting is blatant and intended to be recognized by the listener to convey an implicature", "isCorrect": true },
+        { "id": "b", "text": "Flouting happens only in written legal documents", "isCorrect": false },
+        { "id": "c", "text": "Violating a maxim always produces polite sarcasm", "isCorrect": false },
+        { "id": "d", "text": "Flouting breaks grammatical rules whereas violating breaks spelling rules", "isCorrect": false }
       ],
-      "explanation": "In Mandarin, vertical metaphors describe time: the previous month is 'up month' (sh\u00e0ng g\u00e8 yu\u00e8) and the next month is 'down month' (xi\u00e0 g\u00e8 yu\u00e8).",
+      "explanation": "Covert violation (e.g., lying) hides the breach; flouting is overt so the listener infers an extra meaning.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q10",
-      "type": "multiple_choice",
-      "question": "In Lera Boroditsky's research, why did German speakers describe a 'bridge' as 'elegant and slender' while Spanish speakers described it as 'strong and sturdy'?",
+      "id": "q_ch5_7",
+      "type": "true_false",
+      "question": "Conversational implicatures are cancelable—a speaker can add a clarifying clause that negates the implicature without logical contradiction.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'Bridge' is grammatically feminine in German (die Br\u00fccke) and masculine in Spanish (el puente), biasing conceptual adjective associations",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Bridges in Germany are made of glass while Spanish bridges are made of iron",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Spanish speakers dislike architecture",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The German word for bridge literally translates to 'supermodel'",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Grammatical gender in a native language unconsciously biases conceptual properties toward cultural gender associations, even when testing in English.",
+      "explanation": "True. Saying 'Some students passed—in fact, every single one did' cancels the scalar implicature cleanly.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q11",
+      "id": "q_ch5_8",
       "type": "multiple_choice",
-      "question": "What did Peter Gordon's (2004) study with the Amazonian Pirah\u00e3 demonstrate regarding numerical cognition?",
+      "question": "Why does spelling out 'L-O-L-L-I-P-O-P' in front of a toddler or giving an overly convoluted explanation to hide something from a child involve the Maxim of Manner?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Because Pirah\u00e3 lacks words for exact numbers, speakers struggle to match or track exact cardinal quantities beyond 3 or 4 items",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Pirah\u00e3 possess photographic memory for large numbers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Number words are unnecessary for advanced multiplication",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pirah\u00e3 children learn to count to 100 before age 2",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Manner governs clarity, brevity, and avoiding obscurity", "isCorrect": true },
+        { "id": "b", "text": "Manner requires all statements to be strictly false", "isCorrect": false },
+        { "id": "c", "text": "Manner governs turn-taking pauses exclusively", "isCorrect": false },
+        { "id": "d", "text": "Manner defines felicity conditions for declarations", "isCorrect": false }
       ],
-      "explanation": "Without number words, Pirah\u00e3 adults are limited to approximate analog magnitude estimation, failing at exact numerical matches beyond 3-4.",
+      "explanation": "Deliberate obscurity flouts the Maxim of Manner to signal a hidden message to adults while excluding the child.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q12",
+      "id": "q_ch5_9",
       "type": "multiple_choice",
-      "question": "What does Dan Slobin mean by his concept of 'Thinking for Speaking'?",
+      "question": "According to Glucksberg's class-inclusion model of metaphor ('My lawyer is a shark'), how is 'shark' processed?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The process of tailoring one's real-time thoughts to fit the mandatory grammatical categories of one's specific language when preparing to speak",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Silent meditation without moving the lips",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Speaking aloud while asleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Replacing all words with mental pictograms",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "As an ad hoc superordinate category of ruthless, aggressive entities", "isCorrect": true },
+        { "id": "b", "text": "Only after computing a biological taxonomy of marine fish", "isCorrect": false },
+        { "id": "c", "text": "As a literal falsehood that triggers a politeness repair", "isCorrect": false },
+        { "id": "d", "text": "As a phonetic pun with no semantic mapping", "isCorrect": false }
       ],
-      "explanation": "Thinking for speaking refers to how language directs attention toward features that grammar obligates the speaker to mention (e.g., tense, gender, evidentiality).",
+      "explanation": "Glucksberg argued that metaphor vehicles stand for an abstract category ('ruthless predators') rather than merely serving as similes.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q13",
+      "id": "q_ch5_10",
       "type": "multiple_choice",
-      "question": "In Lakoff and Johnson's Conceptual Metaphor Theory, what is the role of a 'source domain'?",
+      "question": "Which theory explains verbal irony ('Oh, brilliant move!') as calling up an expected norm or statement while expressing a critical or mocking attitude toward it?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It provides familiar physical, sensory-motor concepts (like war, journey, money) that are mapped onto abstract target domains",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It is the geographic location where a language originated",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It is the dictionary publisher that approved the word",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It is the auditory frequency of the vocal cords",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Echoic mention theory", "isCorrect": true },
+        { "id": "b", "text": "Motor theory of speech", "isCorrect": false },
+        { "id": "c", "text": "Cohort model of word recognition", "isCorrect": false },
+        { "id": "d", "text": "Dual-route cascade model", "isCorrect": false }
       ],
-      "explanation": "A source domain is grounded in concrete bodily experience (e.g., journey or physical combat) and structures our understanding of an abstract target domain.",
+      "explanation": "Sperber and Wilson's echoic mention theory explains irony as echoing a thought or expectation while signaling disapproval or amusement at its mismatch with reality.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q14",
+      "id": "q_ch5_11",
       "type": "multiple_choice",
-      "question": "Which conceptual metaphor underlies expressions like 'His argument had no foundation' and 'We need to construct a solid framework for our theory'?",
+      "question": "In Brown and Levinson's politeness theory, what is 'negative face'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "THEORIES ARE BUILDINGS",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "TIME IS A RIVER",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "LOVE IS A JOURNEY",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "IDEAS ARE FOOD",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The desire to be autonomous, unimpeded, and free from imposition", "isCorrect": true },
+        { "id": "b", "text": "The desire to insult or criticize others", "isCorrect": false },
+        { "id": "c", "text": "A grumpy facial expression during conversation", "isCorrect": false },
+        { "id": "d", "text": "The desire to be praised and included in a group", "isCorrect": false }
       ],
-      "explanation": "These expressions map physical architectural properties (foundation, construction, framework) onto the abstract target domain of intellectual theories.",
+      "explanation": "Negative face is freedom from imposition; positive face is the desire to be liked and appreciated.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q15",
+      "id": "q_ch5_12",
       "type": "multiple_choice",
-      "question": "In Thibodeau and Boroditsky's (2011) crime framing experiment, how did participants' policy recommendations shift when crime was framed as a 'beast' vs. a 'virus'?",
+      "question": "Saying 'I'm really sorry to trouble you, would it be at all possible to move your bag?' is an example of which politeness strategy?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The 'beast' frame prompted punitive enforcement (police and prisons); the 'virus' frame prompted social reform and prevention (education and healthcare)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Both frames caused participants to ignore crime completely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The 'virus' frame led to calls for mandatory curfews and martial law",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There was no difference between the two conditions",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Negative politeness", "isCorrect": true },
+        { "id": "b", "text": "Bald on-record", "isCorrect": false },
+        { "id": "c", "text": "Off-record ambiguity", "isCorrect": false },
+        { "id": "d", "text": "Positive politeness", "isCorrect": false }
       ],
-      "explanation": "A single metaphorical word established an interpretive frame that systematically guided the logical solutions participants endorsed.",
+      "explanation": "Apologizing for intruding and using hedges ('would it be at all possible') directly addresses the listener's negative face.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q16",
-      "type": "multiple_choice",
-      "question": "In Elizabeth Loftus and John Palmer's (1974) eyewitness study, which verb elicited the highest estimated speed of the colliding automobiles?",
+      "id": "q_ch5_13",
+      "type": "true_false",
+      "question": "A speaker saying 'It sure looks like someone forgot to take out the trash' without naming anyone is using an off-record politeness strategy.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'smashed into'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "'hit'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "'contacted'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "'bumped into'",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The verb 'smashed' elicited an average speed estimate of 40.5 mph, compared to 31.8 mph for 'contacted'.",
+      "explanation": "True. Off-record hints allow both speaker and listener plausible deniability, reducing direct face threat at the cost of explicitness.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ch5_14",
+      "type": "multiple_choice",
+      "question": "What is a 'situation model' in discourse comprehension?",
+      "options": [
+        { "id": "a", "text": "A mental representation of the events, characters, causes, and spatial relations described by a text", "isCorrect": true },
+        { "id": "b", "text": "A word-for-word phonological recording of the exact sentences", "isCorrect": false },
+        { "id": "c", "text": "A list of all irregular verbs in a language", "isCorrect": false },
+        { "id": "d", "text": "A measure of vocal pitch range during reading aloud", "isCorrect": false }
+      ],
+      "explanation": "While surface wording fades quickly, readers retain the situation model—the integrated mental simulation of what the discourse is about.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q17",
+      "id": "q_ch5_15",
       "type": "multiple_choice",
-      "question": "What false memory did Loftus and Palmer induce one week later using the verb 'smashed'?",
+      "question": "In Herbert Clark's framework, what does 'audience design' mean?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Participants falsely remembered seeing broken glass at the crash scene when none was present in the video",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Participants remembered that the car was a bright green truck",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Participants claimed an airplane crashed into the road",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Participants forgot they had ever seen a car accident video",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Tailoring utterances to what the specific listener knows and shares in common ground", "isCorrect": true },
+        { "id": "b", "text": "Arranging chairs in a lecture hall before a talk", "isCorrect": false },
+        { "id": "c", "text": "Using identical formal vocabulary regardless of who is listening", "isCorrect": false },
+        { "id": "d", "text": "Waiting until the listener finishes speaking before planning any words", "isCorrect": false }
       ],
-      "explanation": "Over 32% of participants in the 'smashed' condition falsely remembered seeing broken glass, demonstrating linguistic contamination of memory.",
+      "explanation": "Audience design reflects how speakers adapt referring expressions, background detail, and register to their specific addressee.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q18",
+      "id": "q_ch5_16",
       "type": "multiple_choice",
-      "question": "What is 'embodied cognition' in relation to language comprehension?",
+      "question": "What did Keysar's referential communication eye-tracking studies reveal about perspective-taking in listeners?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Language comprehension involves mental simulations grounded in the brain's sensory, motor, and affective neural systems",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Language is processed purely by an abstract symbolic calculator detached from the physical body",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Words can only be understood while running on a treadmill",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The belief that vocal cords think independently of the brain",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Listeners often show brief egocentric interference from privileged objects before correcting for the speaker's view", "isCorrect": true },
+        { "id": "b", "text": "Listeners never look at objects hidden from the speaker", "isCorrect": false },
+        { "id": "c", "text": "Perspective-taking is completely impossible for adults", "isCorrect": false },
+        { "id": "d", "text": "Common ground eliminates all visual search in the first 50 milliseconds", "isCorrect": false }
       ],
-      "explanation": "Embodied cognition posits that understanding language recruits the same sensorimotor brain areas used to perform the described actions.",
+      "explanation": "Listeners initially consider objects visible only to themselves (egocentric anchoring) and then use common ground to constrain interpretation.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "q_ch5_17",
+      "type": "multiple_choice",
+      "question": "If two speakers agree to call a quirky building 'the spaceship' and later a newcomer joins the conversation, what happens if a speaker says 'Meet me by the spaceship'?",
+      "options": [
+        { "id": "a", "text": "Communication may fail because the lexical entrainment is not in the newcomer's common ground", "isCorrect": true },
+        { "id": "b", "text": "The newcomer will automatically infer the exact building from innate syntax", "isCorrect": false },
+        { "id": "c", "text": "The original partners permanently forget the building's real name", "isCorrect": false },
+        { "id": "d", "text": "The newcomer experiences a perlocutionary declaration", "isCorrect": false }
+      ],
+      "explanation": "Conceptual pacts created through lexical entrainment are partner-specific; speakers must re-ground references for new listeners.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q19",
+      "id": "q_ch5_18",
       "type": "multiple_choice",
-      "question": "Why did George Orwell create 'Newspeak' in his dystopian novel '1984'?",
+      "question": "In McNeill's classification, a hand movement that traces a winding staircase while saying 'She ran up the stairs' is an example of:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "To illustrate extreme linguistic determinism: eliminating words for freedom and rebellion to make rebellious thoughts cognitively impossible",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "To teach children how to write poetry faster",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "To promote international trade through simplified English",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "To replace alphabet letters with mathematical numbers",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "An iconic gesture", "isCorrect": true },
+        { "id": "b", "text": "A beat gesture", "isCorrect": false },
+        { "id": "c", "text": "A scalar implicature", "isCorrect": false },
+        { "id": "d", "text": "A performative declaration", "isCorrect": false }
       ],
-      "explanation": "Orwell's Newspeak was a fictional application of strong linguistic determinism: if the word 'freedom' does not exist, the thought of freedom cannot be conceived.",
+      "explanation": "Iconic gestures visually depict concrete spatial properties or actions related to the accompanying speech.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ch5_19",
+      "type": "true_false",
+      "question": "Preventing speakers from gesturing has no measurable effect on speech fluency or spatial lexical retrieval.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False. Restricting gesture increases disfluencies and slows retrieval of spatial and action-related words, showing gesture aids the speaker as well as the listener.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q20",
+      "id": "q_ch5_20",
       "type": "multiple_choice",
-      "question": "What is the consensus view of contemporary cognitive science on the relationship between language and thought?",
+      "question": "When a speaker says 'I now pronounce you Dr. Patel' during a graduation ceremony, why is this a declaration rather than an assertive?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "While language does not determine thoughts in a rigid prison, linguistic structures habitualize attention, accelerate perceptual categories, and scaffold complex reasoning",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Language has zero impact on human thinking under any circumstances",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Language completely imprisons all human perception into unbreakable cultural boxes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Thought cannot exist without spoken vocal sounds",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Uttering it under the right institutional conditions creates the new social status itself", "isCorrect": true },
+        { "id": "b", "text": "It merely describes a private feeling of happiness", "isCorrect": false },
+        { "id": "c", "text": "It flouts the Maxim of Quality to create irony", "isCorrect": false },
+        { "id": "d", "text": "It is an indirect request to leave the stage", "isCorrect": false }
       ],
-      "explanation": "Modern cognitive science endorses a nuanced, empirical version of linguistic relativity: language serves as a powerful lens shaping attention and cognitive scaffolding.",
+      "explanation": "Declarations bring about the state of affairs they name when performed by an authorized person under valid felicity conditions.",
       "xpReward": 10,
       "difficulty": 2
     }

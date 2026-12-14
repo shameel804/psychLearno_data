@@ -1,99 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_3",
-  "title": "The Neurobiology of Temperament: Gray's Reinforcement Sensitivity Theory",
-  "description": "Examine Jeffrey Gray's neurological model: the Behavioral Approach System (BAS), Behavioral Inhibition System (BIS), and Fight-Flight-Freeze System (FFFS).",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Neurobiology",
+  "title": "Behavioral Genetics: Twins, Heritability & Non-Shared Worlds",
+  "description": "Interpret twin heritability (~40–50%), why non-shared environments loom large, and modern polygenic findings.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Genetics of Personality",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Neurological Engine: Gray's RST Model \ud83e\udde0",
-      "content": "# Wiring Personality into Neural Circuits\n\nBritish neuropsychologist **Jeffrey Gray** proposed that personality differences originate in the sensitivity of fundamental brain motivational circuits. His framework\u2014**Reinforcement Sensitivity Theory (RST)**\u2014identifies three primary systems:\n\n### The Three Brain Circuits:\n1. **The Behavioral Approach System (BAS)**:\n   - **Primary Function**: Sensitivity to reward cues, incentives, and goal attainment.\n   - **Neurochemistry**: Governed by **dopaminergic** pathways linking the ventral tegmental area (VTA) and nucleus accumbens.\n   - **Behavioral Expression**: Drives high Extraversion, optimism, sensation-seeking, and impulsive approach behaviors.\n2. **The Behavioral Inhibition System (BIS)**:\n   - **Primary Function**: Resolution of goal conflict (e.g., approach-avoidance conflict, ambiguity).\n   - **Neurocircuitry**: Anchored in the **septo-hippocampal system** and amygdala.\n   - **Behavioral Expression**: Triggers passive avoidance, hypervigilance, rumination, and trait anxiety (Neuroticism).\n3. **The Fight-Flight-Freeze System (FFFS)**:\n   - **Primary Function**: Mediates responses to immediate, inescapable threat and unconditioned punishment.\n   - **Behavioral Expression**: Panic, immediate flight, or defensive aggression."
+      "title": "What Twin Studies Reveal",
+      "content": "Comparing identical (MZ, ~100% shared genes) vs. fraternal (DZ, ~50% shared genes) twins—including Thomas Bouchard's Minnesota Study of Twins Reared Apart—consistently reveals that roughly 40–50% of population variance in Big Five traits is attributable to genetic differences (heritability)! Remarkably, MZ twins raised in separate homes resemble each other nearly as much as MZ twins raised together."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Quick Check: Reinforcement Sensitivity Systems \ud83c\udfaf",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l2_1",
-        "type": "multiple_choice",
-        "question": "Which neural system in Gray's RST is driven by dopaminergic reward pathways and motivates individuals to seek incentives and social rewards?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The Fight-Flight-Freeze System (FFFS)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "The Behavioral Approach System (BAS)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The Behavioral Inhibition System (BIS)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The Somatosensory Reflex Arc",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The BAS responds to appetitive stimuli and potential rewards, generating forward-moving approach motivation via dopamine.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "When Systems Collide: Approach-Avoidance Conflict \u26a1",
-      "content": "## The BIS as Conflict Arbitrator\n\nImagine walking toward an attractive buffet table, but noticing a hissing snake resting on the fruit platter. What happens in your brain?\n\n* **BAS**: Shouts *'Look at the delicious food! Move forward!'*\n* **FFFS**: Shouts *'Dangerous predator! Run away!'*\n* **BIS Activation**: Because BAS and FFFS are in deadlocked conflict, the **BIS engages**. The BIS halts motor movement (behavioral inhibition), increases autonomic arousal, and focuses attention on scanning for threat cues.\n\n### Neuroticism as Chronic BIS Hyperactivity:\nIndividuals with high clinical Neuroticism suffer from an overactive BIS. Even in safe, benign environments, their septo-hippocampal system detects non-existent conflicts, fueling persistent worry, dread, and cognitive fatigue."
+      "title": "The Surprise of Non-Shared Environment",
+      "content": "Where does the other 50–60% of personality variance come from? Behavioral geneticists split environment into:\n- Shared environment (things siblings share: household income, neighborhood, parents' books) → surprisingly accounts for only ~0–10% of adult trait similarity!\n- Non-shared environment (unique peer friends, different teachers, illnesses, birth order, how parents treat each child differently) → accounts for ~40–50%!"
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: The Role of the BIS \ud83d\uded1",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l2_2",
-        "type": "multiple_choice",
-        "question": "What is the primary evolutionary trigger that activates the Behavioral Inhibition System (BIS)?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Pure physical pleasure and food consumption",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Goal conflict, such as approach-avoidance uncertainty, requiring risk scanning",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Deep REM sleep cycles",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Instantaneous muscular reflexes during free-fall",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The BIS detects conflict between competing motivations (e.g., reward vs. risk), halting behavior to scan the environment for danger.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Biochemical Summary \ud83e\uddea",
-      "content": "### Two Neurotransmitter Pillars\n* **Dopamine = Approach & Plasticity**: Fuels BAS, Extraversion, and Openness (curiosity, exploration).\n* **Serotonin = Stability & Inhibition**: Modulates emotional stability (low Neuroticism), Agreeableness, and Conscientiousness by restraining impulses and dampening negative affect."
+      "title": "Gene-Environment Correlations (rGE)",
+      "content": "Genes and environments aren't separate tug-of-war teams—they dance together! Sandra Scarr identified three gene-environment links:\n- Passive: bookish parents pass both reading genes AND a home library.\n- Evocative: a cheerful baby evokes warmer smiles from caregivers.\n- Active ('niche-picking'): an adventurous teen seeks out debate clubs or mountain biking, amplifying their genetic predisposition!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Shared vs. Non-Shared Environment",
+      "content": "Interpret what twin and adoption studies tell us about family environment.",
+      "quizData": {
+        "id": "q_pp_ch3_l2_1",
+        "type": "multiple_choice",
+        "question": "Why do genetically unrelated adoptive siblings raised in the exact same home often correlate near r = .05 on adult Big Five traits?",
+        "options": [
+          { "id": "a", "text": "Shared family environment explains very little adult personality variance compared with genetics and unique non-shared experiences", "isCorrect": true },
+          { "id": "b", "text": "Adoptive parents never speak to their children", "isCorrect": false },
+          { "id": "c", "text": "Genetics accounts for 0% of personality", "isCorrect": false },
+          { "id": "d", "text": "Big Five tests don't work on siblings", "isCorrect": false }
+        ],
+        "explanation": "This classic finding highlights the huge role of non-shared environments (peers, unique life paths) and genetic individuality.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Polygenic Architecture (GWAS)",
+      "content": "Earlier searches for a single 'extraversion gene' or 'warrior gene' failed to replicate. Modern Genome-Wide Association Studies (GWAS) of hundreds of thousands of people prove personality is massively polygenic—thousands of tiny genetic variants each nudge traits by fractions of a percent!"
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Heritability Is Not Fixed Destiny",
+      "content": "Height is ~80–90% heritable, yet improved nutrition raised average human height by inches in a century. Heritability describes variance in a given population, NOT whether traits can grow or change."
     }
   ]
 }

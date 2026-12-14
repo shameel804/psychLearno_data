@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_7",
-  "title": "Sentence Processing & Syntactic Parsing",
-  "description": "Explore garden-path sentences, Frazier's minimal attachment and late closure heuristics, and constraint-based visual world parsing.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Syntactic Parsing",
+  "title": "Syntactic Parsing & Garden-Path Sentences",
+  "description": "Compare syntax-first heuristics with constraint-based incremental parsing.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Sentence Processing",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Garden-Path Sentences & The Parsing Dilemma \ud83d\udee4\ufe0f",
-      "content": "# When Grammar Leads You Down the Garden Path\n\nAs you read this sentence, your brain does not wait until the final period to calculate meaning. It executes **incremental syntactic parsing**\u2014constructing phrase structure trees word-by-word in real time.\n\n### The Garden-Path Phenomenon:\nRead these sentences:\n* *\"The horse raced past the barn fell.\"*\n* *\"The old man the boat.\"*\n* *\"While the band played the song pleased the audience.\"*\n\nDid your brain stumble on the final words? These are **Garden-Path Sentences**\u2014sentences that induce a temporary syntactic ambiguity, leading the reader into an initial structural interpretation that turns out to be wrong, requiring a sudden, jarring mental reanalysis!\n\nIn *\"The horse raced past the barn fell\"*, you initially parse *\"raced\"* as the main active verb. Upon hitting *\"fell\"*, you realize *\"raced past the barn\"* was actually a passive reduced relative clause modifying the subject (*\"The horse [that was] raced past the barn fell\"*)!"
+      "title": "Incremental Parsing & Garden-Path Traps",
+      "content": "We do not wait for the period at the end of a sentence to compute grammar—we parse word-by-word (**incremental parsing**). In **garden-path sentences** like '*The old man the boat*' or '*The horse raced past the barn fell*', an initially plausible syntactic structure hits a grammatical wall, forcing rapid backtracking (often marked by a **P600 ERP** wave)."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Check: Garden-Path Sentences \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "What is the defining cognitive characteristic of a 'garden-path sentence'?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "It contains a temporary structural ambiguity that biases the reader toward an initial interpretation that fails as subsequent words arrive",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "It consists entirely of unpronounceable nonsense syllables",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "It can only be comprehended when read backwards",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It triggers immediate Broca's aphasia in healthy adults",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Garden-path sentences reveal the rapid, heuristic nature of incremental parsing: the mind commits to the simplest syntactic structure first, stumbling when disambiguating words contradict that parse.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Modular Parsing Heuristics vs. Constraint-Based Models \ud83c\udf32",
-      "content": "## How Does the Parser Choose?\n\nPsycholinguists debate whether syntactic parsing is an autonomous encapsulated module or an interactive constraint satisfaction network:\n\n### 1. Lyn Frazier's Garden-Path Model (Modular):\nParsing relies strictly on syntax first, governed by two universal cognitive heuristics:\n* **Minimal Attachment**: The parser constructs the simplest syntactic tree structure with the fewest possible grammatical nodes.\n* **Late Closure**: When possible, attach new incoming words to the clause or phrase currently being processed.\n* Meaning and context only step in *after* the initial syntactic tree fails, triggering a costly cognitive reanalysis.\n\n### 2. Constraint-Based Models (MacDonald, Trueswell, Tanenhaus):\n* Multiple syntactic interpretations are activated in parallel.\n* Semantic plausibility, word frequency, and real-time visual environment immediately constrain parsing without waiting for reanalysis.\n* **The Visual World Paradigm (Tanenhaus et al., 1995)**: Eye-tracking showed that when participants hear *\"Put the apple on the towel in the box\"*, seeing two apples (one on a towel, one on a napkin) immediately prevents the garden-path misunderstanding! Visual context shapes syntactic parsing from the very first millisecond."
+      "title": "Syntax-First vs. Constraint-Based Models",
+      "content": "- **Syntax-First (Lyn Frazier):** The parser initially builds the simplest syntactic tree (**minimal attachment** and **late closure**) using grammar alone, consulting semantics later if needed.\n- **Constraint-Based (Michael Tanenhaus):** Syntactic, semantic, and visual-world cues interact immediately—knowing whether an object is animate or seeing two apples in a **visual-world eye-tracking** display can prevent garden-path confusion from the start."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: Minimal Attachment & Late Closure \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "In Lyn Frazier's Garden-Path model, what does the heuristic of 'Late Closure' dictate?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Attach new incoming words to the syntactic phrase currently being processed whenever grammatically permissible",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Postpone reading until the entire sentence is completed visually",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Delete all relative clauses from long-term memory",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Always interpret action verbs as passive infinitives",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Late closure states that the parser prefers to incorporate new incoming words into the active current phrase rather than constructing a new clause boundary.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: Eye-Tracking Regressions \ud83d\ude80",
-      "content": "## Eye-Tracking in Reading Research\n\nWhen readers hit the disambiguating word in a garden-path sentence (like *\"fell\"*), their eyes execute immediate **regressive saccades**\u2014snapping back to the ambiguous verb (*\"raced\"*) while pupil dilation expands, indexing cognitive reanalysis and working memory strain!"
+      "title": "Good-Enough Processing",
+      "content": "Fernanda Ferreira showed readers sometimes settle for 'good-enough' shallow parses—misreading '*The dog was bitten by the man*' as the man being bitten if real-world plausibility overrides passive syntax."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Review sentence parsing models.",
+      "quizData": {
+        "id": "l3_q1",
+        "type": "multiple_choice",
+        "question": "In Tanenhaus's visual-world eye-tracking studies, why did seeing TWO apples on a table prevent listeners from falling into a garden-path error on 'Put the apple on the towel in the box'?",
+        "options": [
+          { "id": "opt1", "text": "Visual context immediately guided incremental parsing to treat 'on the towel' as specifying WHICH apple rather than a destination", "isCorrect": true },
+          { "id": "opt2", "text": "Listeners stopped hearing the sentence", "isCorrect": false },
+          { "id": "opt3", "text": "Two apples doubled iconic memory duration", "isCorrect": false },
+          { "id": "opt4", "text": "Visual context works only after a 10-second delay", "isCorrect": false }
+        ],
+        "explanation": "Immediate use of non-linguistic visual context supported constraint-based interactive parsing.",
+        "xpReward": 10
+      }
     }
   ]
 }

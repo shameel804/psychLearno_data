@@ -1,105 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_5",
-  "title": "Debiasing Collective Decisions: Systems of Dissent",
-  "description": "Master structured decision interventions: authentic devil's advocacy, Nominal Group Technique (NGT), Delphi method, and Gary Klein's pre-mortem.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Decision Making & Groupthink",
+  "title": "Upstander Training & Moral Courage",
+  "description": "Practice the 5 D's of bystander intervention and learn how to turn crowds from passive to protective.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Upstander Action",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Architecting Structured Dissent 🛡️",
-      "content": "# Immunizing Groups Against Pathology\n\nNeither intelligence nor good intentions protect teams from groupthink and polarization. The only effective shield is **institutionalized, structured procedural architecture**.\n\n### 1. The Devil's Advocate Technique:\nFormally assigning an individual or sub-team the explicit duty to find flaws, challenge assumptions, and cross-examine the majority proposal.\n* **Authentic vs. Artificial Dissent (Charlan Nemeth, 2001)**: Nemeth discovered that when a person is merely playing a role ('I'm just playing devil's advocate here'), groups easily dismiss them as acting. But when someone expresses **genuine, authentic dissent**, it stimulates complex divergent thinking across the entire room!"
+      "title": "From Bystander to Upstander",
+      "content": "Simply learning about the bystander effect makes people measurably MORE likely to help in later real-life tests (Beaman et al., 1978)! Recognizing pluralistic ignorance and diffusion of responsibility in real time breaks their spell and turns passive observers into active upstanders."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: Authentic Dissent 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "What did Charlan Nemeth's (2001) research reveal about authentic dissent compared to an assigned, role-playing Devil's Advocate?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Authentic dissent stimulates superior divergent cognitive processing and deeper problem-solving than assigned role-play",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Assigned devil's advocacy is five times more effective than authentic dissent",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Dissent of any kind destroys all cognitive functioning",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Participants always physically assault authentic dissenters",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Nemeth proved that authentic dissent forces groups to re-examine facts and generate creative, multi-perspective solutions.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Nominal Group Technique & The Delphi Method 📊",
-      "content": "## Structured Decision Protocols\n\nTo bypass normative social pressure and conversational dominance, psychologists engineered structured alternatives to traditional meetings:\n\n### 1. Nominal Group Technique (NGT - Delbecq & Van de Ven, 1971):\n* **Step 1: Silent Generation**: Members write ideas individually and silently for 10 minutes (eliminating evaluation apprehension and production blocking).\n* **Step 2: Round-Robin Recording**: Each person shares one idea, recorded on a board with zero critique or debate allowed.\n* **Step 3: Group Discussion**: Clarification of ideas without evaluation.\n* **Step 4: Silent Independent Voting**: Members rank-order options on private ballots. The aggregate score determines the decision!\n\n### 2. The Delphi Method (Dalkey & Helmer, 1963):\nUsed for military and technological forecasting:\n* Experts never meet in person. They answer questionnaires anonymously through an independent facilitator.\n* The facilitator compiles summary feedback and sends it back for round 2 of anonymous revisions.\n* Eliminates ego, status hierarchy, and dominant personalities entirely!"
+      "title": "The 5 D's of Safe Bystander Intervention",
+      "content": "Modern campus and workplace programs (like Green Dot and Right To Be) teach five flexible options so helping doesn't require reckless heroics:\n1. Direct: speak up clearly or assist directly if safe.\n2. Distract: interrupt subtly without escalating (drop keys, ask the target for the time or pretend to be an old friend).\n3. Delegate: enlist authority or assign a specific peer ('You in the blue shirt, call 911!').\n4. Delay: check in with the affected person afterward to offer support.\n5. Document: safely record or note details for evidence/support (only if help is already called and filming is helpful)."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: NGT Mechanics 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "What is the crucial first step of the Nominal Group Technique (NGT) that protects against social loafing and conformity?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Silent, independent generation of ideas written down in isolation before any group discussion begins",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "A loud verbal debate led by the most senior executive",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A physical arm-wrestling contest between department leads",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "An anonymous internet smear campaign",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Silent independent idea generation guarantees that every member's ideas are logged before social influence can suppress them.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
-      "type": "text",
-      "title": "Gary Klein's Pre-Mortem Analysis 🔮",
-      "content": "## Prospective Hindsight\n\nDeveloped by cognitive psychologist **Gary Klein (2007)**, the **Pre-Mortem** is one of the most effective debiasing techniques in modern decision science:\n\nUnlike a post-mortem (which investigates why a patient died after the fact), a Pre-Mortem takes place *before* a project is launched:\n\n1. The team sits down right after finalizing a strategic plan.\n2. The leader states: *'Imagine we are looking into a crystal ball five years from today. The plan was launched—and it was an absolute, unmitigated, catastrophic disaster. The company lost millions and our reputation is in ruins.'*\n3. Every member spends 5 minutes in silence writing a detailed story of *exactly how and why it failed*.\n\n### The Psychological Magic of the Pre-Mortem:\n* It reverses the social norm of Groupthink! Instead of appearing 'negative' or 'uncooperative' by pointing out flaws, members compete to be the smartest forecaster of risks.\n* It legitimizes pessimism and removes the taboo against criticizing leadership plans."
-    },
-    {
-      "id": "s_l4_6",
+      "id": "s3",
       "type": "tip",
-      "title": "Psychology Pro Tip: Running a 15-Minute Pre-Mortem 🚀",
-      "content": "## Your Pre-Mortem Checklist\n\nBefore signing off on any major launch, grant, or initiative:\n1. Assume total failure as an established future fact.\n2. Enforce 5 minutes of total silence for individual written failure generation.\n3. Go around the room: every person shares their top catastrophic scenario.\n4. Consolidate vulnerabilities into immediate mitigation work-streams!\n\nThis simple 15-minute protocol has saved billions in prevented corporate catastrophes!"
+      "title": "How One Person Flips a Crowd",
+      "content": "Remember Asch's unanimity rule in reverse! The moment ONE person steps forward to ask 'Are you okay?' or point at someone to call 911, pluralistic ignorance shatters—and other bystanders frequently rush in to hold traffic, fetch water, or back them up!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Safe Upstander Tactics",
+      "content": "Select the most effective tactic for a non-confrontational bystander.",
+      "quizData": {
+        "id": "q_gb_ch5_l4_1",
+        "type": "multiple_choice",
+        "question": "A bystander sees someone being verbally cornered on a bus and wants to help safely without provoking physical confrontation. Pretending to recognize the targeted person ('Hey Maya! Haven't seen you since class—come sit by me!') uses which of the 5 D's?",
+        "options": [
+          { "id": "a", "text": "Distract", "isCorrect": true },
+          { "id": "b", "text": "Diffusion", "isCorrect": false },
+          { "id": "c", "text": "Delay only", "isCorrect": false },
+          { "id": "d", "text": "Pluralistic ignorance", "isCorrect": false }
+        ],
+        "explanation": "Distraction de-escalates and extracts the targeted person smoothly without confronting the aggressor head-on.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Moral Courage & Prosocial Norms",
+      "content": "Ervin Staub's research on rescuers and moral courage highlights that small everyday prosocial habits—speaking up against subtle exclusionary jokes, checking on strangers, and modeling warmth—build 'moral muscle' for high-stakes moments."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Never Record Without Calling Help",
+      "content": "Documenting an incident on a phone without first ensuring emergency services have been called—or posting a victim's trauma online—harms rather than helps."
     }
   ]
 }

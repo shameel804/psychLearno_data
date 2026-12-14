@@ -1,730 +1,282 @@
 {
   "id": "quiz_ch_8",
   "chapterId": "ch_8",
-  "title": "Chapter 8 Mastery Quiz: End-of-Life Psychology, Grief & Transcendence",
-  "description": "Demonstrate mastery of Terror Management Theory, lifespan death anxiety, palliative and dignity therapy, advance care planning ethics, Stroebe & Schut's Dual-Process Model, and continuing bonds.",
+  "title": "Chapter 8 Mastery Quiz",
+  "description": "Test your knowledge of bereavement models, resilience, palliative vs. hospice care, Dignity Therapy, and advance care planning.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch8_q1",
-      "type": "multiple_choice",
-      "question": "Which developmental stage exhibits the highest statistical level of conscious death anxiety?",
+      "id": "q_ap_ch8_1",
+      "type": "true_false",
+      "question": "Empirical bereavement research shows that grieving adults must pass sequentially through Kübler-Ross's five stages in exact order to heal.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Middle adulthood (ages 40 to 55), when the reality of the lifespan halfway mark and the deaths of aging parents shatter the invulnerability illusion",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Older adults over age 80",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Preschool children aged 3 to 5",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Adolescents entering puberty",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Death anxiety peaks during midlife transitions; it decreases significantly in late life as individuals synthesize life meaning.",
+      "explanation": "False. Grief is non-linear and individualized; Kübler-Ross originally described attitudes of dying patients, not a rigid bereavement timetable.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q2",
+      "id": "q_ap_ch8_2",
       "type": "multiple_choice",
-      "question": "Why does death anxiety typically decrease in healthy late adulthood compared to midlife?",
+      "question": "In Stroebe and Schut's Dual Process Model of Coping with Bereavement, what are the two oscillating modes?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Older adults have completed major life tasks, normalized mortality through peer losses, and shifted toward ego transcendence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Older adults have no awareness of mortality",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cognitive decline prevents thinking about death",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Older adults believe they are biologically immortal",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Loss-oriented coping (confronting grief/yearning) and restoration-oriented coping (adapting to practical/social life changes)", "isCorrect": true },
+        { "id": "b", "text": "Denial and anger exclusively", "isCorrect": false },
+        { "id": "c", "text": "Primary aging and secondary aging", "isCorrect": false },
+        { "id": "d", "text": "Fluid intelligence and crystallized intelligence", "isCorrect": false }
       ],
-      "explanation": "Late-life developmental resolution, peer socialization of loss, and ego transcendence buffer against existential death terror.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q3",
-      "type": "multiple_choice",
-      "question": "When older adults express apprehension regarding the end of life, what is their primary fear?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The process of dying—specifically uncontrolled physical pain, loss of cognitive dignity, prolonged dependence, or being a burden",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The abstract concept of non-existence after death",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Losing their smartphone contacts list",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Missing upcoming television sports matches",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Older adults rarely fear death itself; they fear prolonged suffering, loss of autonomy, and dying in impersonal institutional environments.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q4",
-      "type": "multiple_choice",
-      "question": "According to Terror Management Theory (TMT), what is the 'Mortality Salience Effect'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Reminders of death trigger defensive clinging to cultural worldviews, harsher punishment of transgressors, and striving for self-esteem",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Reminders of death cause immediate physical cardiac arrest",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Mortality reminders permanently eliminate all cultural beliefs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It causes individuals to forget their native language",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mortality salience activates existential terror, prompting individuals to reinforce cultural worldview defenses and self-esteem buffers.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q5",
-      "type": "multiple_choice",
-      "question": "What is the primary scientific critique of Elisabeth Kübler-Ross's 1969 five-stage model of dying in modern palliative science?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Empirical research shows that dying is not a linear, universal, or prescriptive sequence of stages; emotions fluctuate unpredictably and uniquely",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dying patients only experience positive emotions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Kübler-Ross was an imaginary pseudonym",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Stage theories are illegal in modern medical practice",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Dying is highly individualized and non-linear; forcing dying patients into a rigid 5-stage progression invalidates their real emotional experience.",
+      "explanation": "Healthy bereavement involves moving back and forth between grieving the loss and rebuilding daily life.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q6",
+      "id": "q_ap_ch8_3",
       "type": "multiple_choice",
-      "question": "Which four task domains comprise Charles Corr's Task-Based Approach to Coping with Dying?",
+      "question": "Why does the Dual Process Model view taking temporary breaks from crying (e.g., enjoying lunch with a friend) as healthy?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Physical tasks (bodily comfort), Psychological tasks (autonomy/security), Social tasks (relationships), and Spiritual tasks (meaning/reconciliation)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Financial, legal, political, and architectural tasks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Athletic, nutritional, surgical, and pharmaceutical tasks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Denial, anger, bargaining, and depression tasks",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Oscillation into restoration-oriented coping prevents emotional exhaustion and helps rebuild life routines", "isCorrect": true },
+        { "id": "b", "text": "It proves the person never loved the deceased", "isCorrect": false },
+        { "id": "c", "text": "It automatically triggers Prolonged Grief Disorder", "isCorrect": false },
+        { "id": "d", "text": "It erases all memories of the spouse", "isCorrect": false }
       ],
-      "explanation": "Corr views dying people as active agents coping with holistic physical, psychological, social, and spiritual tasks.",
+      "explanation": "Respite and practical re-engagement are essential parts of adaptive bereavement.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q7",
+      "id": "q_ap_ch8_4",
       "type": "multiple_choice",
-      "question": "What is the central clinical outcome of Harvey Chochinov's Dignity Therapy in palliative care?",
+      "question": "What is the 'widowhood effect'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It produces a bound 'Generativity Document' detailing the patient's pride, core values, and life lessons, significantly mitigating existential distress",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It administers experimental chemotherapeutic drugs to extend life by 10 years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It liquidates the patient's financial assets into cryptocurrency",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It isolates the dying patient from all family visits",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Elevated physical illness and mortality risk in a surviving spouse during the months immediately following a partner's death", "isCorrect": true },
+        { "id": "b", "text": "Improved cardiovascular health immediately after bereavement", "isCorrect": false },
+        { "id": "c", "text": "Mandatory relocation after losing a spouse", "isCorrect": false },
+        { "id": "d", "text": "Automatic onset of Lewy Body Dementia", "isCorrect": false }
       ],
-      "explanation": "Dignity Therapy preserves personhood and legacy through structured generativity interviews, alleviating demoralization at end of life.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q8",
-      "type": "multiple_choice",
-      "question": "What is the core clinical philosophy of Hospice Care pioneered by Dame Cicely Saunders?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Prioritizing palliative comfort, pain control, and holistic family support rather than curative prolongation of dying",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hastening biological death through active medical intervention",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Conducting aggressive invasive surgeries in the intensive care unit",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Forcing all dying patients to undergo psychiatric institutionalization",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Hospice affirms life and views dying as a normal process, neither hastening death nor prolonging suffering with futile interventions.",
+      "explanation": "Acute bereavement stress and lost daily support raise short-term health vulnerability, especially in the first 3–6 months.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q9",
+      "id": "q_ap_ch8_5",
       "type": "multiple_choice",
-      "question": "What is the legal function of a Living Will in advance care planning?",
+      "question": "Which duration and symptom pattern characterizes Prolonged Grief Disorder in DSM-5-TR?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It documents an individual's explicit preferences regarding specific medical interventions (e.g., CPR, ventilators, feeding tubes) if incapacitated",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It designates who inherits real estate properties and cash",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It appoints a corporate attorney to manage daily groceries",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It legally forces hospitals to keep someone on life support forever",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Persistent, disabling yearning and preoccupation with the deceased lasting beyond 12 months that impairs daily functioning", "isCorrect": true },
+        { "id": "b", "text": "Crying at a funeral 3 days after a death", "isCorrect": false },
+        { "id": "c", "text": "Feeling sad on a wedding anniversary", "isCorrect": false },
+        { "id": "d", "text": "Returning to hobbies after 2 months", "isCorrect": false }
       ],
-      "explanation": "A living will specifies which medical treatments a person accepts or refuses if they reach a terminal or vegetative state.",
+      "explanation": "Prolonged Grief Disorder is a distinct, treatable syndrome seen in roughly 7–10% of bereaved individuals.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch8_6",
+      "type": "multiple_choice",
+      "question": "What does Kenneth Doka's term 'disenfranchised grief' refer to?",
+      "options": [
+        { "id": "a", "text": "Grief over a loss that is not openly acknowledged or socially supported (e.g., ex-spouse, unmarried partner, close friend, or pet)", "isCorrect": true },
+        { "id": "b", "text": "Grief after a large public state funeral", "isCorrect": false },
+        { "id": "c", "text": "Inability to feel any emotion", "isCorrect": false },
+        { "id": "d", "text": "Legal loss of voting rights", "isCorrect": false }
+      ],
+      "explanation": "Lack of social recognition can leave mourners isolated unless friends and clinicians validate the bond.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q10",
+      "id": "q_ap_ch8_7",
       "type": "multiple_choice",
-      "question": "What is the role of a Durable Power of Attorney for Healthcare (Healthcare Proxy)?",
+      "question": "In George Bonanno's longitudinal studies of bereaved older spouses, roughly what percentage showed a 'resilience' trajectory?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Designating a trusted surrogate decision-maker legally authorized to make medical choices if the patient loses decisional capacity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Granting an individual total control over someone's financial stock portfolio",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Appointing a physician to act as an adoption guardian",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A contract that terminates all family inheritance rights",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Roughly 45–55% (the single most common trajectory)", "isCorrect": true },
+        { "id": "b", "text": "Less than 2%", "isCorrect": false },
+        { "id": "c", "text": "0%", "isCorrect": false },
+        { "id": "d", "text": "100% with zero grief waves", "isCorrect": false }
       ],
-      "explanation": "A healthcare proxy designates an authorized human agent empowered to interpret and execute the patient's care wishes during medical crises.",
+      "explanation": "Nearly half or more of bereaved older adults maintain stable core functioning alongside transient grief waves.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch8_8",
+      "type": "multiple_choice",
+      "question": "How does the 'continuing bonds' perspective view ongoing connection to a deceased loved one?",
+      "options": [
+        { "id": "a", "text": "Maintaining an evolving inner bond (honoring memories, values, and stories) is often healthy and comforting rather than pathological", "isCorrect": true },
+        { "id": "b", "text": "Healthy mourners must erase all photos and never mention the deceased again", "isCorrect": false },
+        { "id": "c", "text": "Talking about a deceased spouse is always a sign of psychosis", "isCorrect": false },
+        { "id": "d", "text": "Continuing bonds occur only in childhood", "isCorrect": false }
+      ],
+      "explanation": "Modern grief theory replaces 'detachment' with transforming the relationship into an enduring internal bond.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q11",
-      "type": "multiple_choice",
-      "question": "What is the ethical principle of 'Substituted Judgment' required of a healthcare proxy?",
+      "id": "q_ap_ch8_9",
+      "type": "true_false",
+      "question": "Anticipatory grief can occur while caring for a loved one with advancing dementia or terminal illness long before physical death.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The surrogate must decide what the patient themselves would have chosen based on the patient's known values, prior statements, and beliefs",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The surrogate chooses whatever minimizes their own personal emotional sadness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The surrogate decides whatever costs the least amount of hospital money",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The surrogate allows hospital staff to decide by majority vote",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Substituted judgment commands the surrogate to serve purely as the patient's surrogate voice, channeling what the patient would have chosen.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q12",
-      "type": "multiple_choice",
-      "question": "When is the 'Best Interests Standard' used by a medical surrogate?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Only when the patient's prior wishes, values, and preferences are completely unknown and cannot be determined",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Whenever the surrogate disagrees with the patient's living will",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "In 100% of emergency room cases by default",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "When the hospital wants to test an experimental new pharmaceutical",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Best interests is a secondary fallback standard used only when the patient's authentic wishes cannot be known.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q13",
-      "type": "multiple_choice",
-      "question": "What makes a POLST (Physician Orders for Life-Sustaining Treatment) order uniquely effective in medical emergencies?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It translates patient preferences into actionable, legally binding physician orders immediately recognized by emergency paramedics and ER teams",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It can be filled out on social media with no doctor signature",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It guarantees that no person will ever die",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It automatically cancels all health insurance policies",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "POLST orders turn advance directives into signed medical orders that paramedics and ER physicians must honor in real time.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q14",
-      "type": "multiple_choice",
-      "question": "In Margaret Stroebe and Henk Schut's Dual-Process Model of Coping with Bereavement, what are 'Loss-Oriented Stressors'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Focusing on the emotional pain of the loss itself, yearning for the deceased, weeping, and reviewing painful memories",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Learning how to balance a checkbook or repair household appliances",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Taking up a new hobby like watercolor painting",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Reorganizing the kitchen pantry",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Loss-oriented coping processes the grief, yearning, and affective void created by the death of the attachment figure.",
+      "explanation": "True. Caregivers mourn ongoing losses of shared conversation, personality, and future plans.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q15",
+      "id": "q_ap_ch8_10",
       "type": "multiple_choice",
-      "question": "What are 'Restoration-Oriented Stressors' in Stroebe and Schut's grief framework?",
+      "question": "Which statement accurately distinguishes palliative care from hospice care?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Adapting to secondary life changes: mastering practical daily tasks, redefining social identity, developing new routines, and finding distraction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Looking at the deceased's clothing and crying intensely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Attending the funeral service",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Visiting the cemetery daily for 10 hours",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Palliative care can be provided at any stage of serious illness alongside curative treatment; hospice is comfort-focused care near end of life when curative treatment stops", "isCorrect": true },
+        { "id": "b", "text": "Palliative care is only for the last 48 hours of life", "isCorrect": false },
+        { "id": "c", "text": "Hospice requires aggressive chemotherapy", "isCorrect": false },
+        { "id": "d", "text": "Palliative care refuses to treat physical pain", "isCorrect": false }
       ],
-      "explanation": "Restoration-oriented coping focuses on rebuilding daily life, learning new roles, and engaging in constructive respite from grief.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q16",
-      "type": "multiple_choice",
-      "question": "What is the defining adaptive mechanism in the Dual-Process Model that protects mourners from chronic physical collapse?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Dynamic oscillation between confronting loss-oriented grief and engaging in restoration-oriented life tasks",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Remaining locked in unremitting grief 24 hours a day for 5 years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete emotional numbing with zero expression of sadness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Destroying all physical reminders of the deceased immediately",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Healthy mourning is an oscillating dance between processing grief and taking necessary breathers through restorative daily living.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q17",
-      "type": "multiple_choice",
-      "question": "How did Dennis Klass, Phyllis Silverman, and Steven Nickman revolutionize bereavement theory in 1996?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They introduced Continuing Bonds Theory, proving that maintaining an ongoing internal psychological relationship with the deceased is healthy and adaptive",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They proved that grief is completely cured within 48 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They argued that mourners must legally divorce deceased spouses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They claimed that memory of the deceased causes brain damage",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Continuing bonds theory overturned the psychoanalytic idea of 'breaking attachments', validating enduring internal connection with the deceased.",
+      "explanation": "Palliative care relieves symptoms and supports quality of life at any illness stage.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q18",
+      "id": "q_ap_ch8_11",
       "type": "multiple_choice",
-      "question": "Which of the following behaviors exemplifies a healthy, adaptive 'Continuing Bond' with a deceased spouse?",
+      "question": "What four dimensions make up Cicely Saunders's concept of 'total pain'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Consulting the spouse's internalized values when facing a dilemma: 'What advice would Martha give me right now?'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Believing the deceased spouse is hiding in the closet with a camera",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Leaving the dinner table set for the deceased for 30 years while refusing to speak to the living",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Legally pretending the spouse is still signing tax returns",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Physical, psychological, social, and spiritual/existential pain", "isCorrect": true },
+        { "id": "b", "text": "Acute, chronic, surgical, and dental pain", "isCorrect": false },
+        { "id": "c", "text": "Visual, auditory, olfactory, and tactile pain", "isCorrect": false },
+        { "id": "d", "text": "Financial, legal, nutritional, and muscular pain", "isCorrect": false }
       ],
-      "explanation": "Healthy continuing bonds involve internalizing the loved one's wisdom, values, and memory into one's evolving life narrative.",
+      "explanation": "Saunders emphasized holistic hospice care addressing bodily, emotional, relational, and existential suffering.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q19",
+      "id": "q_ap_ch8_12",
       "type": "multiple_choice",
-      "question": "What is the diagnostic threshold for 'Prolonged Grief Disorder' (PGD) in the DSM-5-TR?",
+      "question": "What is the main goal of Harvey Chochinov's Dignity Therapy?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Severe, incapacitating grief, persistent yearning, and identity disruption that fails to oscillate and impairs functioning for at least 12 months post-loss",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Feeling sad for 3 days following a funeral",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Crying during the viewing of old wedding photographs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Missing a deceased relative on their birthday 20 years later",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Helping seriously ill patients reflect on meaningful roles, values, and messages to create a lasting legacy document for loved ones", "isCorrect": true },
+        { "id": "b", "text": "Testing processing speed under timed pressure", "isCorrect": false },
+        { "id": "c", "text": "Persuading patients to refuse all pain relief", "isCorrect": false },
+        { "id": "d", "text": "Replacing family visits with automated chatbots", "isCorrect": false }
       ],
-      "explanation": "PGD is diagnosed when intense, unremitting grief and functional impairment persist beyond 12 months without healthy restorative oscillation.",
+      "explanation": "Dignity Therapy affirms personhood, generativity, and legacy at the end of life.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch8_13",
+      "type": "multiple_choice",
+      "question": "Which dying trajectory is most typical of advanced heart failure or COPD?",
+      "options": [
+        { "id": "a", "text": "Fluctuating serious crises with partial recoveries and gradual overall decline", "isCorrect": true },
+        { "id": "b", "text": "Instantaneous unexpected cardiac arrest with zero prior illness", "isCorrect": false },
+        { "id": "c", "text": "Complete cure after one week", "isCorrect": false },
+        { "id": "d", "text": "Predictable linear drop over exactly 30 days", "isCorrect": false }
+      ],
+      "explanation": "Organ-failure trajectories oscillate through acute exacerbations and recoveries, making early advance care planning especially important.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q20",
+      "id": "q_ap_ch8_14",
       "type": "multiple_choice",
-      "question": "What is 'disenfranchised grief' in thanatological psychology?",
+      "question": "How does a durable power of attorney for healthcare (healthcare proxy) complement a living will?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A profound loss that cannot be openly acknowledged, socially mourned, or publicly validated (e.g., loss of an ex-spouse, secret relationship, or estranged relative)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Grief that results in losing one's right to vote",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Mourning a corporate business franchise that closed down",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Grief that only occurs in wealthy individuals",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "It names a trusted person to interpret the patient's values in unforeseen clinical situations not covered by a written form", "isCorrect": true },
+        { "id": "b", "text": "It only manages real estate sales after death", "isCorrect": false },
+        { "id": "c", "text": "It lets doctors ignore the patient's wishes", "isCorrect": false },
+        { "id": "d", "text": "It replaces all medical tests", "isCorrect": false }
       ],
-      "explanation": "Disenfranchised grief occurs when society withholds social recognition and empathy from a mourner, compounding psychological distress.",
+      "explanation": "A proxy provides flexible, real-time advocacy aligned with the patient's known values.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch8_15",
+      "type": "multiple_choice",
+      "question": "Under the ethical standard of 'substituted judgment,' how should a healthcare surrogate decide?",
+      "options": [
+        { "id": "a", "text": "Choose what the patient themselves would choose if competent, based on their known values and past statements", "isCorrect": true },
+        { "id": "b", "text": "Choose whatever is cheapest for the hospital", "isCorrect": false },
+        { "id": "c", "text": "Choose based solely on what the surrogate personally wants for themselves", "isCorrect": false },
+        { "id": "d", "text": "Flip a coin to avoid responsibility", "isCorrect": false }
+      ],
+      "explanation": "Substituted judgment prioritizes the patient's autonomous values over the surrogate's personal preferences.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q21",
-      "type": "multiple_choice",
-      "question": "Why is the traditional concept of 'closure' increasingly rejected by contemporary bereavement psychologists?",
+      "id": "q_ap_ch8_16",
+      "type": "true_false",
+      "question": "Research consistently shows that older adults report LOWER overt death anxiety on average than young and middle-aged adults.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Because human love and profound loss do not neatly close like a book; adaptation involves integration and living alongside the loss rather than forgetting",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Because closure is an exclusive legal patent held by funeral homes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Because all human memory is permanently erased after 6 months",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because psychologists believe grief should last for 100 years",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Healthy mourning does not mean slamming the door on grief ('closure'); it means integrating the loss into a rich, ongoing life.",
+      "explanation": "True. Older adults often report greater acceptance of mortality, worrying more about prolonged pain or loss of dignity than death itself.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch8_17",
+      "type": "multiple_choice",
+      "question": "Why can early palliative care alongside active oncology treatment improve outcomes?",
+      "options": [
+        { "id": "a", "text": "Proactive symptom control, emotional support, and goal alignment reduce depression and can even improve survival", "isCorrect": true },
+        { "id": "b", "text": "It forces patients to stop all medications immediately", "isCorrect": false },
+        { "id": "c", "text": "It isolates patients from family", "isCorrect": false },
+        { "id": "d", "text": "It only treats healthy people", "isCorrect": false }
+      ],
+      "explanation": "Temel et al.'s landmark trial showed early palliative care improved quality of life, mood, and median survival.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q22",
+      "id": "q_ap_ch8_18",
       "type": "multiple_choice",
-      "question": "What is 'post-traumatic growth' (PTG) frequently observed in resilient individuals following profound bereavement?",
+      "question": "Why do cultural mourning rituals (such as shiva, memorial services, or Día de los Muertos) support psychological adjustment?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Positive psychological change experienced as a result of struggling with highly challenging life crises, including deeper relationships and enhanced appreciation of life",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Physical growth in height after age 70",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The rapid doubling of heart rate under stress",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The total elimination of all human memories",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "They mobilize community support, structure shared remembrance, and normalize emotional expression", "isCorrect": true },
+        { "id": "b", "text": "They prohibit anyone from speaking about the deceased", "isCorrect": false },
+        { "id": "c", "text": "They eliminate the need for any social ties afterward", "isCorrect": false },
+        { "id": "d", "text": "They guarantee zero sadness", "isCorrect": false }
       ],
-      "explanation": "Post-traumatic growth reflects transformative meaning-making, where confronting tragic loss fosters deeper compassion, spiritual depth, and gratitude.",
+      "explanation": "Communal rituals counter isolation and weave loss into shared meaning.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
-      "id": "ch8_q23",
-      "type": "multiple_choice",
-      "question": "Why do family members often experience severe psychological resistance to completing advance care planning with their aging parents?",
+      "id": "q_ap_ch8_19",
+      "type": "true_false",
+      "question": "Advance care directives should be treated as living documents revisited periodically as health and life circumstances evolve.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Existential death avoidance, magical thinking (fearing that talking about death 'causes' it), and guilt over feeling like they are 'giving up' on parents",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Advance care documents are written in ancient hieroglyphics",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Hospitals legally forbid children from speaking to parents",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Older adults have no opinions about medical treatments",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Magical thinking and guilt create powerful emotional barriers, leaving families unprepared during acute medical emergencies.",
+      "explanation": "True. Ongoing family conversations keep preferences clear and reduce surrogate stress.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
-      "id": "ch8_q24",
+      "id": "q_ap_ch8_20",
       "type": "multiple_choice",
-      "question": "What is the psychological essence of achieving Erik Erikson's final virtue of 'Wisdom' at the end of life?",
+      "question": "Which overarching theme best summarizes the modern psychology of aging?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The detached, informed, and compassionate concern with life itself in the face of death itself",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The ability to control the physical weather with one's mind",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Having amassed the greatest financial fortune in the community",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total indifference to all other human beings",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Later life combines real biological vulnerabilities with remarkable neuroplasticity, emotional wisdom, resilience, and capacity for meaning", "isCorrect": true },
+        { "id": "b", "text": "Aging is purely uniform, irreversible decline starting at age 40", "isCorrect": false },
+        { "id": "c", "text": "Older adults cannot learn new skills or regulate emotions", "isCorrect": false },
+        { "id": "d", "text": "Chronological age predicts every individual's functioning identically", "isCorrect": false }
       ],
-      "explanation": "Erikson defined wisdom as the informed and detached concern with life itself in the face of death, accepting mortality with profound integrity.",
+      "explanation": "Modern geropsychology balances honest recognition of aging challenges with strong evidence of lifelong adaptability and growth.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

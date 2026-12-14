@@ -1,12 +1,12 @@
 {
   "id": "task1",
   "chapterId": "ch_3",
-  "title": "Behavioral Genetics Disentanglement Audit",
-  "description": "Calculate heritability, shared environment, and non-shared environment estimates using empirical twin correlation matrices.",
+  "title": "Interpreting Twin & Non-Shared Environment Data",
+  "description": "Explain why siblings raised in the same home still differ markedly in personality.",
   "estimatedMinutes": 15,
-  "problemStatement": "You are a behavioral genetics researcher evaluating empirical correlation data from a nationwide twin registry tracking 4,000 twin pairs on the Neuroticism scale:\n- Monozygotic Twins Reared Together ($r_{MZT}$): 0.52\n- Monozygotic Twins Reared Apart ($r_{MZA}$): 0.48\n- Dizygotic Twins Reared Together ($r_{DZT}$): 0.24\n\n### Your Objectives:\n1. **Apply Falconer's Formula**:\n   - Calculate Heritability ($h^2 = 2 \times (r_{MZT} - r_{DZT})$).\n   - Calculate Shared Environmental Influence ($c^2 = r_{MZT} - h^2$).\n   - Calculate Non-Shared Environmental Influence plus Error ($e^2 = 1 - r_{MZT}$).\n2. **Interpret the Findings**:\n   - Compare $r_{MZT}$ with $r_{MZA}$. What does the similarity between twins reared apart versus together prove regarding family parenting styles?\n3. **Formulate a Public Science Communication Brief**:\n   - Write a short advisory explaining to adoptive parents why their child's emotional stability cannot be entirely molded by home decoration, parenting philosophy, or family income.",
+  "problemStatement": "In behavioral genetics studies, identical twins reared apart in different adoptive homes correlate around r = .45–.50 on Big Five traits—almost as strongly as identical twins reared together! Meanwhile, non-twin adoptive siblings raised in the exact same home correlate near r = .05.\n\n1. Explain what 'heritability' (~40–50%) means—and why it applies to population variance, NOT an individual's fixed destiny.\n2. Explain why non-shared environments (peer groups, birth-order/differential treatment, random events) shape sibling differences far more than shared home decor.",
   "hints": [
-    "Falconer's formula relies on the difference in correlation between MZ and DZ pairs to isolate genetic variance.",
-    "When $r_{MZA}$ is nearly equal to $r_{MZT}$, shared family environment is demonstrably near zero."
+    "Heritability is a population statistic (proportion of observed variance linked to genetic variation in that environment), not '50% of your personal nose is from Mom.'",
+    "Even inside the same house, siblings experience different friend groups, teachers, illnesses, and gene-environment evocative interactions."
   ]
 }

@@ -1,105 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_3",
-  "title": "Solomon Asch & The Power of Normative Social Influence",
-  "description": "Explore Asch's landmark line judgment studies, the distinction between normative and informational influence, and private acceptance vs. public compliance.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Conformity & Influence",
+  "title": "Irving Janis's Groupthink Model",
+  "description": "Examine the antecedents, 8 symptoms, and historical disasters tied to groupthink.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Consensus Failure",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Solomon Asch's Line Judgment Experiment (1951) 📏",
-      "content": "# Conforming Against the Evidence of Your Own Eyes\n\nSolomon Asch admired Sherif's work but believed that people only conformed in Sherif's study because the stimulus was ambiguous. What would happen if physical reality was **100% obvious and unmistakable**?\n\nTo find out, Asch seated a college student in a room with 6 to 8 peers (who were all experimental confederates):\n* Asch showed two white cards:\n  * Card 1: A single **Standard Line**.\n  * Card 2: Three **Comparison Lines** (A, B, C), where one line matched the Standard Line exactly, and the other two differed visibly by up to several inches.\n* Each person publicly called out which comparison line matched the standard line.\n* On 12 out of 18 trials (the **Critical Trials**), the confederates unanimously gave a **blatantly incorrect answer** (e.g., claiming Line A matched, when Line B was clearly identical)!"
+      "title": "What Is Groupthink?",
+      "content": "Irving Janis (1972) coined 'groupthink' after studying foreign-policy fiascos like the 1961 Bay of Pigs invasion and later the 1986 Challenger space-shuttle disaster: a mode of thinking in cohesive groups where the desire for unanimity overrides realistic appraisal of alternative courses of action."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Antecedent Conditions That Breed Groupthink",
+      "content": "Groupthink is NOT caused by cohesion alone! Janis identified three interacting antecedents:\n1. High group cohesion\n2. Structural faults: insulation from outside experts, a directive leader who states their preference early, homogeneous backgrounds, and lack of impartial decision procedures\n3. Situational stress: high external threat, recent failures, and low hope of finding a better solution than the leader's."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "The Eight Symptoms of Groupthink",
+      "content": "Janis grouped 8 symptoms into three clusters:\n- Overestimation of the group: illusion of invulnerability, unquestioned belief in group morality.\n- Closed-mindedness: collective rationalization, stereotyping of outgroups.\n- Pressures toward uniformity: self-censorship of doubts, illusion of unanimity ('silence = yes'), direct pressure on dissenters, and self-appointed 'mindguards' who filter out bad news."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Asch's Critical Trials 💡",
-      "content": "",
+      "title": "Quick Check: Groupthink Symptoms",
+      "content": "Identify specific symptoms in Janis's framework.",
       "quizData": {
-        "id": "q_l2_1",
+        "id": "q_gb_ch3_l2_1",
         "type": "multiple_choice",
-        "question": "What made Solomon Asch's line judgment experiment fundamentally different from Muzafer Sherif's autokinetic experiment?",
+        "question": "During a board meeting, several members privately doubt a risky merger yet stay silent because everyone else appears enthusiastic—creating a false impression that 100% agree. Which TWO groupthink symptoms are operating?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "The correct answer was completely unambiguous and visually obvious to anyone with normal eyesight",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Participants were given electric shocks whenever they made an error",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The experiment was conducted on wild animals in a zoo",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The confederates were hidden behind a curtain",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Self-censorship and illusion of unanimity", "isCorrect": true },
+          { "id": "b", "text": "Social facilitation and ringelmann loafing", "isCorrect": false },
+          { "id": "c", "text": "Minority conversion and divergent thinking", "isCorrect": false },
+          { "id": "d", "text": "Transactive memory and psychological safety", "isCorrect": false }
         ],
-        "explanation": "Unlike Sherif's optical illusion, Asch's lines had an unmistakable, objectively correct answer (control subjects alone made errors less than 1% of the time).",
+        "explanation": "Self-censorship keeps doubts hidden, while interpreting others' silence as agreement creates the illusion of unanimity.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l2_3",
+      "id": "s5",
       "type": "text",
-      "title": "The Startling Results & Conformity Rates 📊",
-      "content": "## The Asch Statistics\n\nWhen tested completely alone in the control condition, participants chose the correct line **over 99% of the time**.\n\nYet when placed in the unanimous confederate group:\n* **37% overall error rate**: Across all critical trials, participants conformed to the unanimous incorrect majority over one-third of the time!\n* **75% of participants**: Conformed to the incorrect majority on **at least one** critical trial.\n* Only **25% of participants**: Remained completely independent across all trials, resisting the unanimous crowd.\n\nDuring post-experiment interviews, participants described intense physical discomfort: sweating, dry mouth, rapid heartbeat, and overwhelming fear of looking foolish or strange."
+      "title": "How Janis Contrasted Cuban Missile Crisis vs. Bay of Pigs",
+      "content": "The SAME Kennedy administration that fell into groupthink during the Bay of Pigs later prevented nuclear war during the 1962 Cuban Missile Crisis by changing its PROCESS: President Kennedy sometimes stepped out of the room so advisors could debate freely, invited outside skeptics, and split teams into competing subgroups!"
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Asch's Conformity Statistics 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "What percentage of participants in Solomon Asch's baseline experiment conformed to the erroneous majority on at least one critical trial?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Approximately 75%",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Exactly 100%",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Less than 5%",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Only 10%",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Three-quarters (75%) of Asch's participants conformed at least once to the incorrect unanimous majority.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
-      "type": "text",
-      "title": "Deutsch & Gerard's Dual-Process Model ⚡",
-      "content": "## Informational vs. Normative Social Influence\n\nIn 1955, **Morton Deutsch and Harold Gerard** synthesized the work of Sherif and Asch into a dual-process framework that remains foundational today:\n\n### 1. Informational Social Influence (ISI):\n* **Motivation**: The desire to **be right** (accuracy motivation).\n* **Mechanism**: Using other people as a valuable source of evidence about reality.\n* **Trigger**: Ambiguous, novel, or crisis situations (e.g., following fleeing crowds during a fire alarm).\n* **Psychological Outcome**: Genuine **Private Acceptance** (Internalization).\n\n### 2. Normative Social Influence (NSI):\n* **Motivation**: The desire to **be liked, accepted, and avoid rejection** (belonging motivation).\n* **Mechanism**: Conforming to positive expectations of others to avoid social exclusion or ridicule.\n* **Trigger**: Clear, unambiguous situations where group consensus opposes personal judgment.\n* **Psychological Outcome**: Superficial **Public Compliance** without private belief change."
-    },
-    {
-      "id": "s_l2_6",
-      "type": "exercise",
-      "title": "Reflective Exercise: Auditing Your Conformity Drivers 📝",
-      "content": "## Are You Seeking Accuracy or Belonging?\n\nThink about the last two times you agreed with a group decision:\n1. Situation A: You weren't sure of the technical answer, so you deferred to a colleague with specialized experience (**Informational Influence**).\n2. Situation B: You knew a proposed plan had flaws, but everyone else was enthusiastic and you didn't want to be labeled 'difficult' or 'not a team player' (**Normative Influence**).\n\nIdentifying whether your compliance stems from ISI (seeking truth) or NSI (avoiding social friction) empowers you to stand your ground when moral or strategic integrity is at stake."
+      "id": "s6",
+      "type": "warning",
+      "title": "Modern Empirical Nuance on Groupthink",
+      "content": "Laboratory tests (e.g., Marlene Turner, Anthony Pratkanis) find that directive leadership and structural insulation predict bad decisions even more consistently than cohesion alone—cohesion mainly hurts when paired with closed norms."
     }
   ]
 }

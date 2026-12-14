@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_6",
-  "title": "Schemas, Scripts & Embodied Knowledge",
-  "description": "Analyze schema slot architectures, event scripts, and Lawrence Barsalou's theory of grounded, embodied sensorimotor simulations.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Knowledge Representations",
+  "title": "Schemas, Scripts & Mental Models",
+  "description": "Explore how structured expectations guide comprehension, inference, and memory gaps.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Structured Knowledge",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Schema Architectures: Slots & Default Values \ud83d\uddc3\ufe0f",
-      "content": "# The Computational Structure of Schemas\n\nHow are complex generalized knowledge packets instantiated inside human memory? Cognitive scientists model schemas using **frame-and-slot architectures**:\n\n### The Schema Anatomy:\n* **Slots**: Specified attribute categories that belong to a concept.\n* **Default Values**: Standard assumptions assigned to a slot in the absence of explicit contradictory evidence.\n\n### Example: The \"House\" Schema:\n* `[Superordinate]`: Building / Shelter\n* `[Parts Slot]`: Roof, walls, doors, windows, foundation\n* `[Material Slot]`: Brick, wood, concrete, stone (Default: wood/brick)\n* `[Function Slot]`: Human habitation\n\n### Default Assignment in Cognition:\nIf someone says, *\"Mary bought a dog,\"* you automatically assume the dog has four legs, fur, and barks. You don't need Mary to state: *\"The dog has four legs.\"* The schema automatically executes **default assignment** to fill in the missing information!"
+      "title": "Schemas & Default Expectations",
+      "content": "A **schema** is an organized knowledge structure capturing what is typically true about a setting, person, or concept (such as an 'office schema'). In Brewer and Treyens's office experiment, participants waited briefly in a professor's office and later falsely recalled seeing **books** (schema-consistent, though absent) while missing an unusual **skull**."
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Event Scripts (Schank & Abelson)",
+      "content": "A **script** is a schema for a familiar sequence of actions over time—like dining at a restaurant (enter → get seated → read menu → order → eat → pay → tip → leave). Scripts let us understand stories effortlessly even when routine steps are omitted."
+    },
+    {
+      "id": "s3",
+      "type": "warning",
+      "title": "Schemas Speed Comprehension—Yet Bias Recall",
+      "content": "When stories or events are ambiguous, schemas fill in missing slots automatically—boosting comprehension while increasing false-alarm errors for expected but unpresented details."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check: Schema Slots & Defaults \ud83d\udca1",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test schema and script principles.",
       "quizData": {
-        "id": "q_l3_1",
+        "id": "l3_q1",
         "type": "multiple_choice",
-        "question": "What function do 'default values' serve in a cognitive schema architecture?",
+        "question": "In Brewer and Treyens's classic office-waiting experiment, why did many participants falsely recall seeing books in a room that actually had none?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "They allow the cognitive system to automatically infer unstated, typical attributes without requiring explicit sensory input",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "They erase long-term memory traces every night",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "They force people to use simple digit span for all decisions",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They prevent spreading activation between related concepts",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Their 'office schema' included books as a strong default expectation, filling in memory", "isCorrect": true },
+          { "id": "opt2", "text": "They were shown books on a computer screen first", "isCorrect": false },
+          { "id": "opt3", "text": "Iconic memory lasted 45 minutes", "isCorrect": false },
+          { "id": "opt4", "text": "They suffered from prosopagnosia", "isCorrect": false }
         ],
-        "explanation": "Default values provide presumptive baseline features that allow rapid cognitive processing without the speaker having to specify every mundane attribute.",
+        "explanation": "Schemas actively reconstruct expected room contents even when absent.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l3_3",
-      "type": "text",
-      "title": "Embodied & Grounded Cognition (Barsalou) \ud83c\udfc3\u200d\u2642\ufe0f",
-      "content": "## Are Concepts Purely Abstract Symbols?\n\nFor decades, traditional cognitive science assumed that concepts were stored as abstract, amodal symbols disconnected from the body's sensory and motor systems.\n\nIn 1999, **Lawrence Barsalou** proposed the **Embodied (Grounded) Cognition** framework:\n\n* **Re-enactment / Simulation**: When you retrieve the concept of \"hammer\", your brain does not just look up an abstract dictionary definition. It runs a subconscious **sensorimotor simulation** of holding, swinging, and hitting a hammer!\n\n### Neuroimaging Evidence:\n* **Pulverm\u00fcller (2005)**: When participants read action verbs in an fMRI scanner, somatotopic motor cortex activated selectively:\n  * Reading *\"kick\"* activated the motor cortex area controlling the **feet**.\n  * Reading *\"pick\"* activated the motor area controlling the **hands**.\n  * Reading *\"lick\"* activated the motor area controlling the **tongue**!\n\nConcepts are grounded directly in the sensory, motor, and affective neural circuits that interacted with those objects in the physical world."
-    },
-    {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: Embodied Cognition \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "What fMRI finding by Pulverm\u00fcller directly supported the Embodied Cognition theory of semantic knowledge?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Reading action words like 'kick', 'pick', and 'lick' selectively activated the motor cortex regions controlling the feet, hands, and tongue respectively",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The entire brain shuts down when reading verbs",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Only the occipital lobe activated across all linguistic tasks",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Motor skills were found to be stored exclusively in the liver",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Pulverm\u00fcller proved somatotopic motor activation during passive reading of verbs, demonstrating that word meaning involves real-time motor simulation.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "tip",
-      "title": "Cognitive Pro Tip: Embodiment in Daily Life \ud83d\ude80",
-      "content": "## Metaphors Are Grounded in the Body\n\nNotice how we use physical bodily metaphors for abstract social ideas? \"Giving the cold shoulder\", \"a warm personality\", or \"a heavy burden\". Holding a warm cup of coffee actually makes people rate a stranger as socially warmer\u2014proving the deep neural link between physical sensation and social concepts!"
     }
   ]
 }

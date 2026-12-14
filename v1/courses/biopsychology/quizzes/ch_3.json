@@ -1,670 +1,286 @@
 {
   "id": "quiz_ch_3",
   "chapterId": "ch_3",
-  "title": "Chapter 3 Mastery Quiz: Subcortical Systems & The Cerebral Cortex",
-  "description": "Test your mastery of the thalamus, hypothalamus, amygdala, hippocampus, basal ganglia motor loops, and the cerebral lobes.",
+  "title": "Chapter 3 Mastery Quiz",
+  "description": "Assess your understanding of synaptic transmission, receptors, neurotransmitters, and psychopharmacology.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch3_q1",
       "type": "multiple_choice",
-      "question": "Which specific thalamic nucleus receives retinal inputs and projects visual information to the primary visual cortex (V1)?",
+      "question": "How did Otto Loewi prove in 1921 that neurons can communicate chemically across a synapse?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Lateral Geniculate Nucleus (LGN)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Medial Geniculate Nucleus (MGN)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Ventral Posteromedial Nucleus (VPM)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Anterior Nucleus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "He transferred fluid from a vagus-nerve-stimulated frog heart to a second heart, causing the second heart to slow down", "isCorrect": true },
+        { "id": "opt2", "text": "He used an fMRI scanner on human volunteers", "isCorrect": false },
+        { "id": "opt3", "text": "He stained frog brains with silver chromate", "isCorrect": false },
+        { "id": "opt4", "text": "He measured nerve speed in squid", "isCorrect": false }
       ],
-      "explanation": "The LGN is the primary thalamic relay station for visual processing.",
+      "explanation": "Loewi's Vagusstoff (acetylcholine) experiment demonstrated chemical neurotransmission.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q2",
       "type": "multiple_choice",
-      "question": "Which thalamic nucleus relays auditory information from the brainstem to the primary auditory cortex?",
+      "question": "How do electrical synapses (gap junctions) differ from chemical synapses?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Medial Geniculate Nucleus (MGN)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Lateral Geniculate Nucleus (LGN)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Ventral Lateral Nucleus (VL)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pulvinar",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Electrical synapses pass ions directly between connected cells for near-instantaneous synchronization; chemical synapses use neurotransmitters across a cleft", "isCorrect": true },
+        { "id": "opt2", "text": "Electrical synapses require Ca²⁺ vesicle fusion", "isCorrect": false },
+        { "id": "opt3", "text": "Chemical synapses are faster than electrical synapses", "isCorrect": false },
+        { "id": "opt4", "text": "Electrical synapses are the only type found in mammals", "isCorrect": false }
       ],
-      "explanation": "The MGN (Medial = Music/Auditory) relays auditory signals to the primary auditory cortex.",
+      "explanation": "Gap junctions allow direct cytoplasmic ion flow, whereas chemical synapses enable flexible modulation and plasticity.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q3",
       "type": "multiple_choice",
-      "question": "The hypothalamus regulates the endocrine system primarily by controlling secretions from which gland?",
+      "question": "Which proteins mediate the docking and fusion of synaptic vesicles with the presynaptic terminal membrane?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Pituitary gland",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Adrenal cortex directly without hormones",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Thyroid gland directly via cranial nerves",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pineal gland exclusively",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "SNARE proteins", "isCorrect": true },
+        { "id": "opt2", "text": "Myelin basic proteins", "isCorrect": false },
+        { "id": "opt3", "text": "Hemoglobin subunits", "isCorrect": false },
+        { "id": "opt4", "text": "Histone methylases", "isCorrect": false }
       ],
-      "explanation": "The hypothalamus regulates the anterior pituitary via hypophyseal portal hormones and posterior pituitary via direct neurosecretion.",
+      "explanation": "Ca²⁺ binds synaptotagmin and triggers SNARE complexes to pull vesicles open into the synaptic cleft.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q4",
       "type": "multiple_choice",
-      "question": "Stimulation of the Lateral Hypothalamus (LH) in rodents triggers which immediate behavior?",
+      "question": "Which enzyme rapidly breaks down acetylcholine (ACh) in the synaptic cleft to terminate its signal?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Voracious eating (hyperphagia)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Total cessation of feeding (aphagia)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Immediate entry into deep REM sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Suppression of heart rate and respiration",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Acetylcholinesterase (AChE)", "isCorrect": true },
+        { "id": "opt2", "text": "Monoamine oxidase (MAO)", "isCorrect": false },
+        { "id": "opt3", "text": "Tyrosine hydroxylase", "isCorrect": false },
+        { "id": "opt4", "text": "ATP synthase", "isCorrect": false }
       ],
-      "explanation": "The lateral hypothalamus functions as a hunger center; stimulating it induces feeding.",
+      "explanation": "AChE hydrolyzes acetylcholine into acetate and choline inside the cleft.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q5",
       "type": "multiple_choice",
-      "question": "In Pavlovian fear conditioning, an auditory tone paired with an aversive shock converges in which amygdalar region?",
+      "question": "What is 'reuptake' at a chemical synapse?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Basolateral complex (BLA)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dentate gyrus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Mammillary bodies",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Substantia nigra",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Presynaptic transporter proteins pump released neurotransmitter back into the axon terminal for recycling", "isCorrect": true },
+        { "id": "opt2", "text": "Postsynaptic dendrites swallow whole vesicles", "isCorrect": false },
+        { "id": "opt3", "text": "Ca²⁺ ions travel backward to the soma", "isCorrect": false },
+        { "id": "opt4", "text": "Myelin absorbs excess action potentials", "isCorrect": false }
       ],
-      "explanation": "The basolateral amygdala is the primary sensory convergence site where associative fear conditioning occurs.",
+      "explanation": "Transporters like SERT (serotonin) and DAT (dopamine) clear neurotransmitter from the cleft via reuptake.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q6",
       "type": "multiple_choice",
-      "question": "Kl\u00fcver-Bucy syndrome, resulting from bilateral anterior temporal lobe and amygdala lesions, is characterized by:",
+      "question": "How does a metabotropic (G-protein-coupled) receptor differ from an ionotropic receptor?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Profound loss of fear, hyperorality, visual agnosia, and hypersexuality",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Extreme aggression, intense panic attacks, and insomnia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Rigid muscle paralysis and resting pill-rolling tremors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Complete inability to comprehend spoken words",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Metabotropic receptors activate intracellular G-proteins and second messengers for slower, longer-lasting effects", "isCorrect": true },
+        { "id": "opt2", "text": "Metabotropic receptors open their own central pore within 0.5 ms", "isCorrect": false },
+        { "id": "opt3", "text": "Ionotropic receptors never allow ions across the membrane", "isCorrect": false },
+        { "id": "opt4", "text": "Metabotropic receptors exist only in skeletal muscle", "isCorrect": false }
       ],
-      "explanation": "Kl\u00fcver-Bucy syndrome involves loss of fear reactivity (tameness), hyperorality, psychic blindness, and hypersexuality.",
+      "explanation": "GPCRs trigger biochemical cascades inside the cell, modulating channels or gene expression over seconds to minutes.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q7",
       "type": "multiple_choice",
-      "question": "Patient H.M. experienced severe anterograde amnesia following surgical removal of which bilateral structures?",
+      "question": "What is the normal function of presynaptic autoreceptors?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Medial temporal lobes, including the hippocampi",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Prefrontal cortex and anterior cingulate",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Caudate nucleus and putamen",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Occipital lobes bilaterally",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Provide negative feedback to reduce further neurotransmitter release when cleft levels are high", "isCorrect": true },
+        { "id": "opt2", "text": "Amplify every action potential into a seizure", "isCorrect": false },
+        { "id": "opt3", "text": "Destroy postsynaptic dendrites", "isCorrect": false },
+        { "id": "opt4", "text": "Myelinate the synaptic cleft", "isCorrect": false }
       ],
-      "explanation": "H.M. underwent bilateral medial temporal lobe resection to treat epilepsy, losing the hippocampi and adjacent entorhinal/parahippocampal cortices.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q8",
-      "type": "multiple_choice",
-      "question": "What critical distinction in human memory systems was proven by Patient H.M.'s preserved performance on the mirror-tracing task?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Procedural motor memory does not depend on the hippocampus, while conscious episodic memory does",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "All memories are stored permanently in the spinal cord",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Visual memories bypass the brainstem entirely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Short-term working memory lasts up to three hours",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "H.M. mastered motor skills without conscious recall, demonstrating a fundamental dissociation between declarative and non-declarative memory.",
+      "explanation": "Autoreceptors monitor cleft neurotransmitter concentration and regulate presynaptic synthesis and release.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q9",
+      "id": "ch3_q8",
       "type": "multiple_choice",
-      "question": "The Striatum is anatomically comprised of which two subcortical structures?",
+      "question": "Which neurotransmitter is the brain's primary fast EXCITATORY messenger and is crucial for synaptic plasticity (LTP)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Caudate Nucleus and Putamen",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Substantia Nigra and Subthalamic Nucleus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Globus Pallidus and Thalamus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Hippocampus and Amygdala",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Glutamate", "isCorrect": true },
+        { "id": "opt2", "text": "GABA", "isCorrect": false },
+        { "id": "opt3", "text": "Serotonin", "isCorrect": false },
+        { "id": "opt4", "text": "Endorphin", "isCorrect": false }
       ],
-      "explanation": "The striatum is formed by the caudate nucleus and the putamen, which receive cortical glutamatergic inputs.",
+      "explanation": "Glutamate acts on AMPA and NMDA receptors to mediate fast excitation and learning-related plasticity.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
+      "id": "ch3_q9",
+      "type": "multiple_choice",
+      "question": "Excessive, uncontrolled glutamate release (e.g., during stroke) can over-excite neurons to death through Ca²⁺ overload—a process called:",
+      "options": [
+        { "id": "opt1", "text": "Excitotoxicity", "isCorrect": true },
+        { "id": "opt2", "text": "Saltatory conduction", "isCorrect": false },
+        { "id": "opt3", "text": "Counterconditioning", "isCorrect": false },
+        { "id": "opt4", "text": "Downregulation", "isCorrect": false }
+      ],
+      "explanation": "Excitotoxicity occurs when sustained glutamate receptor activation floods neurons with toxic Ca²⁺.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
       "id": "ch3_q10",
       "type": "multiple_choice",
-      "question": "In the basal ganglia direct pathway, dopamine binds to which type of receptor in the striatum to facilitate movement?",
+      "question": "Degeneration of acetylcholine-producing neurons in the basal forebrain is most strongly associated with:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "D1 receptors (excitatory)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "D2 receptors (inhibitory)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "GABA-A receptors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "NMDA receptors",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Alzheimer's disease memory decline", "isCorrect": true },
+        { "id": "opt2", "text": "Narcolepsy alone", "isCorrect": false },
+        { "id": "opt3", "text": "Color blindness", "isCorrect": false },
+        { "id": "opt4", "text": "Wernicke's aphasia", "isCorrect": false }
       ],
-      "explanation": "Dopamine excites direct pathway medium spiny neurons via Gs-coupled D1 dopamine receptors, promoting movement initiation.",
+      "explanation": "Cholinergic loss impairs memory and attention, which is why AChE inhibitors are used in Alzheimer's care.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q11",
       "type": "multiple_choice",
-      "question": "What is the primary neuropathology of Parkinson's disease?",
+      "question": "Loss of dopamine-producing neurons in the substantia nigra (nigrostriatal pathway) produces the motor tremors and rigidity of:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Degeneration of dopaminergic neurons in the substantia nigra pars compacta",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Loss of striatal GABAergic neurons in the indirect pathway",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Demyelination of the optic nerves",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Atrophy of the primary somatosensory cortex",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Parkinson's disease", "isCorrect": true },
+        { "id": "opt2", "text": "Huntington's disease", "isCorrect": false },
+        { "id": "opt3", "text": "Multiple sclerosis", "isCorrect": false },
+        { "id": "opt4", "text": "Generalized anxiety disorder", "isCorrect": false }
       ],
-      "explanation": "Loss of neuromelanin-containing dopaminergic neurons in the substantia nigra pars compacta reduces striatal dopamine, causing Parkinsonism.",
+      "explanation": "Nigrostriatal dopamine loss impairs basal ganglia movement initiation, treated with L-DOPA.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q12",
       "type": "multiple_choice",
-      "question": "Which genetic mutation is responsible for Huntington's disease?",
+      "question": "Which neurotransmitter system is primarily targeted by SSRIs (selective serotonin reuptake inhibitors) to treat depression and anxiety?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "An expanded CAG trinucleotide repeat in the Huntingtin (HTT) gene",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A deletion on chromosome 7",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Duplication of the amyloid precursor protein gene",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Inactivation of the survival motor neuron 1 gene",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Serotonin (5-HT)", "isCorrect": true },
+        { "id": "opt2", "text": "Acetylcholine", "isCorrect": false },
+        { "id": "opt3", "text": "GABA", "isCorrect": false },
+        { "id": "opt4", "text": "Glutamate", "isCorrect": false }
       ],
-      "explanation": "Huntington's disease is an autosomal dominant CAG repeat expansion disorder that causes striatal medium spiny neuron degeneration.",
+      "explanation": "SSRIs block the serotonin transporter (SERT), increasing synaptic serotonin availability.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q13",
       "type": "multiple_choice",
-      "question": "How many histological layers typically compose the mammalian Neocortex?",
+      "question": "How does a benzodiazepine (like diazepam) reduce acute anxiety and seizure risk?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Three layers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Six layers",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Ten layers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "One continuous unlayered sheet",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It binds an allosteric site on GABA-A receptors to boost Cl⁻ influx when GABA is present", "isCorrect": true },
+        { "id": "opt2", "text": "It blocks all GABA receptors", "isCorrect": false },
+        { "id": "opt3", "text": "It floods the cleft with glutamate", "isCorrect": false },
+        { "id": "opt4", "text": "It destroys acetylcholine vesicles", "isCorrect": false }
       ],
-      "explanation": "The neocortex is characterized by its distinct 6-layered cytoarchitectonic structure.",
+      "explanation": "Benzodiazepines act as positive allosteric modulators enhancing GABAergic inhibition.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q14",
       "type": "multiple_choice",
-      "question": "Where is the Primary Motor Cortex located in the human brain?",
+      "question": "How does cocaine act as an indirect dopamine agonist?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Precentral gyrus of the frontal lobe",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Postcentral gyrus of the parietal lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Superior temporal gyrus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Calcarine sulcus of the occipital lobe",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It blocks dopamine reuptake transporters (DAT), prolonging dopamine signaling in the cleft", "isCorrect": true },
+        { "id": "opt2", "text": "It blocks postsynaptic D2 receptors", "isCorrect": false },
+        { "id": "opt3", "text": "It prevents Ca²⁺ from entering axon terminals", "isCorrect": false },
+        { "id": "opt4", "text": "It breaks down serotonin into melatonin", "isCorrect": false }
       ],
-      "explanation": "The primary motor cortex (Brodmann Area 4) sits on the precentral gyrus immediately anterior to the central sulcus.",
+      "explanation": "By inhibiting monoamine reuptake (especially DAT), cocaine leaves more dopamine active at reward synapses.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q15",
       "type": "multiple_choice",
-      "question": "A stroke affecting Broca's Area in the left hemisphere characteristically results in:",
+      "question": "Why are typical antipsychotic drugs (which block postsynaptic dopamine D2 receptors) classified as antagonists?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Expressive aphasia: non-fluent, halting speech with relatively preserved comprehension",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Fluent word salad speech with complete inability to understand words",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete visual blindness in both visual fields",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Severe resting tremor of both hands",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "They occupy the receptor and prevent endogenous dopamine from activating it", "isCorrect": true },
+        { "id": "opt2", "text": "They stimulate D2 receptors stronger than dopamine itself", "isCorrect": false },
+        { "id": "opt3", "text": "They speed up dopamine synthesis", "isCorrect": false },
+        { "id": "opt4", "text": "They block GABA-A channels", "isCorrect": false }
       ],
-      "explanation": "Broca's aphasia impairs motor speech production, leading to telegraphic, non-fluent speech while comprehension remains intact.",
+      "explanation": "Receptor antagonists bind without activating the receptor, dampening downstream signaling.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q16",
-      "type": "multiple_choice",
-      "question": "A stroke affecting Wernicke's Area in the left temporal lobe produces:",
+      "type": "true_false",
+      "question": "Caffeine promotes wakefulness primarily by acting as an adenosine receptor antagonist, blocking sleep-promoting adenosine signals.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Receptive aphasia: fluent, grammatically normal speech that lacks semantic meaning, accompanied by poor comprehension",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Severe stuttering and physical inability to move the vocal cords",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Hemispatial neglect of the left half of visual space",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Complete paralysis of the right arm",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Wernicke's aphasia impairs language comprehension, resulting in fluent, effortless, but semantically nonsensical speech.",
+      "explanation": "Adenosine builds up during waking hours to signal sleep pressure; caffeine blocks A1/A2A adenosine receptors.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q17",
       "type": "multiple_choice",
-      "question": "Damage to the right posterior parietal cortex frequently results in which neuropsychological syndrome?",
+      "question": "What neurobiological adaptation helps explain drug tolerance after repeated heavy use of a receptor agonist?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hemispatial neglect (ignoring stimuli in the contralateral left visual and physical space)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Prosopagnosia (inability to recognize familiar faces)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Retrograde amnesia for events before age ten",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Loss of all color vision",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Postsynaptic receptor downregulation and reduced sensitivity", "isCorrect": true },
+        { "id": "opt2", "text": "Permanent doubling of neuron count", "isCorrect": false },
+        { "id": "opt3", "text": "Complete disappearance of the blood-brain barrier", "isCorrect": false },
+        { "id": "opt4", "text": "Conversion of GABA into glutamate", "isCorrect": false }
       ],
-      "explanation": "Right parietal lesions cause hemispatial neglect, where patients fail to notice, respond, or orient to items in their left environment.",
+      "explanation": "Cells pull receptors inward (downregulation) to compensate for chronic overstimulation, blunting drug response.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q18",
       "type": "multiple_choice",
-      "question": "What primary psychological function was severely disrupted in Phineas Gage following iron rod trauma to his ventromedial prefrontal cortex?",
+      "question": "Which brain pathway—projecting from the ventral tegmental area (VTA) to the nucleus accumbens—is central to reward prediction and addiction?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Social judgment, emotional regulation, and impulse inhibition",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Motor speech articulation and grammatical parsing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Color discrimination and night vision",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Ability to calculate arithmetic sums and recite poetry",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Mesolimbic dopamine pathway", "isCorrect": true },
+        { "id": "opt2", "text": "Dorsal visual stream", "isCorrect": false },
+        { "id": "opt3", "text": "Corticospinal motor tract", "isCorrect": false },
+        { "id": "opt4", "text": "Retinohypothalamic tract", "isCorrect": false }
       ],
-      "explanation": "Gage retained intellectual and motor capacity, but suffered profound deficits in personality, social appropriateness, and impulse control.",
+      "explanation": "The VTA → nucleus accumbens mesolimbic pathway mediates incentive salience and reinforcement.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q19",
       "type": "multiple_choice",
-      "question": "Where is the Primary Visual Cortex (Striate Cortex / V1) located?",
+      "question": "Endorphins reduce pain perception by acting as natural agonists at which receptors?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Occipital lobe along the banks of the calcarine sulcus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Inferior surface of the temporal lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Postcentral gyrus of the parietal lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Anterior prefrontal cortex",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Opioid receptors", "isCorrect": true },
+        { "id": "opt2", "text": "Nicotinic ACh receptors", "isCorrect": false },
+        { "id": "opt3", "text": "NMDA glutamate receptors", "isCorrect": false },
+        { "id": "opt4", "text": "Thyroid hormone receptors", "isCorrect": false }
       ],
-      "explanation": "Primary visual cortex (Brodmann Area 17) is buried inside the calcarine fissure of the occipital lobe.",
+      "explanation": "Endorphins ('endogenous morphines') bind opioid receptors to inhibit pain signaling.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q20",
-      "type": "multiple_choice",
-      "question": "The Fusiform Face Area (FFA), specialized for recognizing human faces, is situated in which region?",
+      "type": "true_false",
+      "question": "Whether a neurotransmitter produces excitation or inhibition depends on the postsynaptic receptor type it binds to, not solely the neurotransmitter molecule itself.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Ventral occipitotemporal cortex (fusiform gyrus)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dorsal superior parietal lobule",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Primary motor precentral gyrus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Anterior insular cortex",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The FFA is located on the lateral fusiform gyrus within the ventral temporal stream; lesions cause prosopagnosia.",
+      "explanation": "For example, acetylcholine excites skeletal muscle (nicotinic) yet inhibits heart muscle (muscarinic M2).",
       "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q21",
-      "type": "multiple_choice",
-      "question": "What happens when the subthalamic nucleus (STN) in the indirect pathway is selectively destroyed (e.g., by lacunar stroke)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Hemiballismus: wild, violent flinging movements of the contralateral limbs",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Total paralysis of all facial expressions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Immediate coma and loss of brainstem reflexes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Loss of taste sensation on the anterior tongue",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "STN lesions remove excitation to GPi/SNr, causing catastrophic disinhibition of the motor thalamus and violent flinging limb movements.",
-      "xpReward": 10,
-      "difficulty": 3
-    },
-    {
-      "id": "ch3_q22",
-      "type": "multiple_choice",
-      "question": "Which neocortical layer contains the massive pyramidal cell bodies that send long-distance efferent motor axons into the corticospinal tract?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Layer V (Internal Pyramidal Layer)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Layer I (Molecular Layer)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Layer IV (Internal Granular Layer)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Layer II (External Granular Layer)",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Layer V houses giant Betz pyramidal cells that project motor commands down through the brainstem and spinal cord.",
-      "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

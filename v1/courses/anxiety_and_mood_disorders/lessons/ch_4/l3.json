@@ -1,91 +1,62 @@
 {
   "id": "l3",
   "chapterId": "ch_4",
-  "title": "Exposure and Response Prevention (ERP)",
-  "description": "Master the gold-standard behavioral protocol: constructing SUDS hierarchies, blocking compulsive neutralization, and inhibitory learning models.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "ERP Intervention",
+  "title": "Bereavement vs. Depression & Prolonged Grief Disorder",
+  "description": "Distinguish normative grief waves from Major Depressive Episodes and DSM-5-TR Prolonged Grief Disorder.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Grief & Loss",
   "slides": [
     {
-      "id": "s_ch4_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Gold Standard: Exposure & Response Prevention (ERP) 🛡️",
-      "content": "# Exposure and Response Prevention (ERP)\n\nPioneered by clinical psychologist Edna Foa, **ERP** is the first-line, evidence-based psychotherapy for OCD.\n\n### The Two Interlocking Pillars:\n1. **Exposure (E)**: Prolonged, repeated, and voluntary contact with the objects, images, or thoughts that provoke obsessive fear (e.g., touching a public bathroom doorknob, imagining a terrible outcome).\n2. **Response Prevention (RP)**: The absolute and voluntary refusal to engage in any overt or covert compulsive ritual, checking behavior, or reassurance-seeking to neutralize the distress.\n\n### Why ERP Works: Inhibitory Learning\n* **Old Model (Habituation)**: Thought that distress must simply drop down during the session.\n* **Modern Model (Inhibitory Learning - Craske)**: ERP creates **new inhibitory neural memories** that compete with the old fear conditioning. The patient learns: *'I can tolerate intense uncertainty and disgust, and my feared catastrophe DOES NOT occur even when I refuse to wash.'*"
+      "title": "Removal of the Bereavement Exclusion in DSM-5",
+      "content": "DSM-IV prevented diagnosing a Major Depressive Episode within 2 months of losing a loved one. DSM-5 removed this 'bereavement exclusion' because bereavement is a severe stressor capable of precipitating a genuine, potentially lethal Major Depressive Episode (especially in vulnerable individuals).\n\nHowever, clinicians must carefully avoid pathologizing normal grief by distinguishing normative bereavement reactions from an MDE."
     },
     {
-      "id": "s_ch4_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Clinical Differences: Grief vs. Major Depressive Episode",
+      "content": "• Core Affect: In grief, the predominant feeling is emptiness and loss; in MDE, it is persistent depressed mood and inability to anticipate happiness.\n• Course: Grief occurs in waves ('pangs of grief') often mixed with positive memories of the deceased; MDE is persistent and unremitting across weeks.\n• Self-Esteem: In grief, self-esteem is generally preserved; in MDE, feelings of worthlessness and self-loathing are common.\n• Thoughts of Death: In grief, thoughts focus on joining the deceased; in MDE, thoughts focus on ending one's life due to feeling worthless, undeserving, or unable to cope with pain."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Prolonged Grief Disorder (DSM-5-TR)",
+      "content": "DSM-5-TR formally added Prolonged Grief Disorder in the Trauma- and Stressor-Related Disorders chapter. It is diagnosed only when intense yearning/preoccupation with the deceased, identity disruption, disbelief, emotional numbness, and inability to reintegrate persist beyond culturally expected norms — at least 12 months after the death in adults (≥ 6 months in children/adolescents)."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: The Two Pillars of ERP 🎯",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your ability to distinguish grief from MDE and Prolonged Grief Disorder.",
       "quizData": {
         "id": "q_ch4_l3_1",
         "type": "multiple_choice",
-        "question": "What happens to the therapeutic efficacy of an ERP trial if a patient touches a contaminated object (Exposure) but then secretly washes their hands for 3 seconds (compulsion)?",
+        "question": "Which feature most reliably distinguishes normative bereavement from a Major Depressive Episode?",
         "options": [
           {
-            "id": "opt1",
-            "text": "The trial fails because the neutralization behavior reinforces the belief that the compulsion was necessary for safety",
+            "id": "a",
+            "text": "Preserved self-esteem and grief coming in waves interspersed with positive memories of the deceased",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "The trial is still 100% successful because the exposure phase was completed",
+            "id": "b",
+            "text": "Pervasive feelings of personal worthlessness and self-hatred",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "It permanently cures the CSTC loop through partial extinction",
+            "id": "c",
+            "text": "Complete inability to feel warmth or humor for 6 months",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "The patient develops instant immunity to obsessive doubting",
+            "id": "d",
+            "text": "Grief always lasts fewer than 48 hours",
             "isCorrect": false
           }
         ],
-        "explanation": "Response prevention must be complete; even brief or subtle compulsions maintain the operant cycle by falsely convincing the brain that disaster was averted by the ritual.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch4_l3_3",
-      "type": "text",
-      "title": "Constructing an ERP Hierarchy: The SUDS Scale 🪜",
-      "content": "## Building the Exposure Ladder\n\nTherapists and clients collaborate to construct a graded exposure hierarchy using the **Subjective Units of Distress Scale (SUDS)**, scored from 0 (complete calm) to 100 (maximum imaginable panic):\n\n| Step | Exposure Task | Feared Obsession / Consequence | Response Prevention Rule | SUDS Rating |\n| :--- | :--- | :--- | :--- | :--- |\n| 1 | Touching clean office desk and eating a chip | Contracting bacterial sickness | No hand sanitizing for 2 hours | 35 |\n| 2 | Touching public library computer keyboard | Becoming contaminated with flu virus | No washing hands before driving home | 55 |\n| 3 | Touching public transit handrail | Spreading disease to family members | No hand washing or clothes changing | 75 |\n| 4 | Touching hospital outpatient waiting room floor | Fatal sepsis contamination | No washing until scheduled bedtime shower | 95 |"
-    },
-    {
-      "id": "s_ch4_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: ERP Hierarchy Principles 📈",
-      "content": "",
-      "quizData": {
-        "id": "q_ch4_l3_2",
-        "type": "multiple_choice",
-        "question": "When designing an ERP hierarchy, why is it critical to explicitly establish the 'Response Prevention Rule' before initiating each exposure step?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "To identify and pre-emptively block both overt and covert rituals that would otherwise neutralize the exposure",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "To guarantee that the patient's blood pressure drops to near-zero levels",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "To allow the patient to negotiate taking extra tranquilizers during the task",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "To prove that the therapist has legal power of attorney",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Without explicit response prevention rules, patients instinctively substitute subtle covert rituals or partial cleaning, which sabotages the inhibitory learning process.",
+        "explanation": "Normal grief preserves self-worth and fluctuates in waves tied to reminders, whereas MDE features pervasive anhedonia and worthlessness.",
         "xpReward": 10
       }
     }

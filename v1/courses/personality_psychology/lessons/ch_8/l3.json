@@ -1,99 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_8",
-  "title": "Culture, Context & The Geography of Personality",
-  "description": "Examine the cross-cultural universality of traits, the WEIRD bias, independent vs. interdependent self-construals, and indigenous traits.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Cross-Cultural Psychology",
+  "title": "The Dark Triad & Dimensional Personality Pathology",
+  "description": "Examine Machiavellianism, grandiose vs. vulnerable narcissism, psychopathy, and dimensional trait extremes.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Dark & Maladaptive Traits",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Is Personality Universal? The WEIRD Dilemma \ud83c\udf0d",
-      "content": "# The Global Landscape of Traits\n\nFor decades, over 90% of personality research was conducted on **WEIRD** samples:\n* **W**estern\n* **E**ducated\n* **I**ndustrialized\n* **R**ich\n* **D**emocratic\n\nCan theories developed on American college sophomores describe humans everywhere? Massive cross-cultural replications across 50+ countries revealed a fascinating split:\n\n### The Universality of the Big Five:\nCosta & McCrae, along with David Buss, found that the Big Five structure replicates across Europe, Asia, Africa, and the Americas! The fundamental human challenges\u2014exploring (O), organizing (C), socializing (E), cooperating (A), and surviving danger (N)\u2014are universal biological realities."
+      "title": "Paulhus & Williams's Dark Triad",
+      "content": "While most traits have bright sides, Delroy Paulhus and Kevin Williams identified three overlapping 'dark' subclinical traits sharing callousness and low Honesty-Humility / Agreeableness:\n1. Machiavellianism: cynical, strategic manipulation of others for personal gain.\n2. Narcissism: grandiose entitlement, superiority, and craving admiration.\n3. Psychopathy: callous lack of empathy/remorse paired with impulsivity and thrill-seeking."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: The WEIRD Acronym \ud83c\udf10",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l3_1",
-        "type": "multiple_choice",
-        "question": "What does the scientific acronym 'WEIRD' represent in cultural psychology critique?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Wild, Eccentric, Introverted, Reactive, Distorted",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Western, Educated, Industrialized, Rich, Democratic",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "White, European, Intelligent, Rational, Dominant",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Wired, Electronic, Internet-based, Rapid, Digital",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "WEIRD highlights the narrow demographic slice (Western, Educated, Industrialized, Rich, Democratic) historically over-represented in psychological science.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Self-Construal & Indigenous Personality Dimensions \u26e9\ufe0f",
-      "content": "## Markus & Kitayama: Independent vs. Interdependent Self\n\nCultural psychologists Hazel Rose Markus and Shinobu Kitayama demonstrated that cultures fundamentally shape self-construal:\n* **Independent Self (Individualist Cultures)**: Self is defined as separate, autonomous, unique, and bounded. Personal traits and achievements drive self-esteem.\n* **Interdependent Self (Collectivist Cultures)**: Self is defined through social roles, family duties, community harmony, and relational obligations.\n\n### Indigenous Personality Traits:\nWhen researchers abandon Western dictionaries and perform lexical studies within non-Western languages, unique **indigenous dimensions** emerge:\n* **Chinese Personality Assessment Inventory (CPAI)**: Discovered **Interpersonal Relatedness** (*Ren Qing*, Harmony, face-saving), which does not map cleanly onto any Big Five factor.\n* **Greek Culture**: Celebrates *Philotimo* (an intense code of honor, duty, and sacrifice for family/community).\n* **African Philosophy**: Encompasses *Ubuntu* (*'I am because we are'*)."
+      "title": "Grandiose vs. Vulnerable Narcissism & Healthy Esteem",
+      "content": "Researchers (Joshua Miller, Eddie Brummelman) distinguish:\n- Healthy self-esteem: 'I am worthy and capable, just like everyone else.'\n- Grandiose narcissism: 'I am superior to others and deserve special treatment' (bold, charming at first—the 'chocolate cake' effect—until arrogance wears off!).\n- Vulnerable narcissism: fragile ego, hypersensitive shame, and bitter resentment when unappreciated."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Independent vs. Interdependent Self \ud83d\udc65",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l3_2",
-        "type": "multiple_choice",
-        "question": "In Markus and Kitayama's cultural framework, how is the self primarily conceptualized in an Interdependent Self-Construal?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "As an isolated island completely detached from all community obligations",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "As embedded within social relationships, familial duties, and group harmony",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "As an unalterable biological genetic algorithm",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "As purely an illusion of language with no neurological activity",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The interdependent self is fundamentally relational, finding identity through social harmony, family duties, and group belonging.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "The Reference-Group Effect \u26a0\ufe0f",
-      "content": "### Cross-Cultural Survey Pitfall\nWhen comparing conscientiousness across countries, Japanese citizens often rate themselves *lower* than citizens of disorganized countries. Why? Because Japanese respondents compare themselves to their exceptionally punctual, high-standard national peers! This is the **Reference-Group Effect**."
+      "title": "Dimensional Personality Disorders (DSM-5 AMPD)",
+      "content": "Modern clinical psychology increasingly views personality disorders not as alien categories separate from normal humans, but as rigid, distressing EXTREMES of normal Big Five traits (the DSM-5 Alternative Model for Personality Disorders: Negative Affectivity, Detachment, Antagonism, Disinhibition, Psychoticism)!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Dark Triad & Narcissism",
+      "content": "Distinguish healthy self-esteem from grandiose narcissism.",
+      "quizData": {
+        "id": "q_pp_ch8_l3_1",
+        "type": "multiple_choice",
+        "question": "How does healthy high self-esteem differ most sharply from grandiose narcissism?",
+        "options": [
+          { "id": "a", "text": "Healthy self-esteem values oneself without needing to feel superior to or exploit others, whereas narcissism hinges on superiority and entitlement", "isCorrect": true },
+          { "id": "b", "text": "Healthy self-esteem involves hating yourself", "isCorrect": false },
+          { "id": "c", "text": "Narcissism predicts lifelong humble generosity", "isCorrect": false },
+          { "id": "d", "text": "They are identical constructs", "isCorrect": false }
+        ],
+        "explanation": "Self-esteem is horizontal self-worth; narcissism is vertical status superiority.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "The 'Chocolate Cake' Trajectory of Narcissism",
+      "content": "Mitja Back and colleagues found grandiose narcissists get rated as charming and exciting on first acquaintance—yet after weeks of teamwork or dating, peers' liking drops sharply as self-centeredness surfaces!"
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Don't Over-Diagnose Friends as 'Narcissists'",
+      "content": "Normal human selfishness on a bad day is not Narcissistic Personality Disorder; clinical diagnosis requires pervasive, rigid impairment across life."
     }
   ]
 }

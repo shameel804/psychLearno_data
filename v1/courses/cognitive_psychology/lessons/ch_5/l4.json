@@ -1,99 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_5",
-  "title": "Metamemory, Monitoring & Self-Regulated Learning",
-  "description": "Analyze Nelson and Narens' metacognitive framework, Judgments of Learning (JOLs), Tip-of-the-Tongue phenomena, and illusions of competence.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Metacognition",
+  "title": "Reconstructive Memory, False Memories & Reconsolidation",
+  "description": "Examine Schacter's seven sins, Loftus's misinformation effect, DRM lures, and source monitoring.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Memory Distortion",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Thinking About Thinking: Metamemory & Monitoring \ud83e\uddd0",
-      "content": "# The Science of Metacognition\n\n**Metacognition** is knowledge and cognition about cognitive phenomena\u2014colloquially defined as \"thinking about thinking\". Thomas Nelson and Louis Narens (1990) established the foundational metacognitive framework:\n\n* **Object-Level**: The actual cognitive processing (encoding, reading, solving math).\n* **Meta-Level**: A mental model of the object-level, exercising two reciprocal functions:\n  1. **Monitoring**: Assessing the current state of learning (bottom-up information flow, e.g., \"Do I understand this concept?\").\n  2. **Control**: Modulating behavior based on monitoring (top-down direction, e.g., allocating more study time or rereading a confusing paragraph).\n\n### Primary Metamemory Monitoring Judgments:\n* **Ease-of-Learning (EOL)**: Judgments before study on how easy material will be to master.\n* **Judgments of Learning (JOL)**: Predictions made during or after study about whether an item will be remembered on a future test.\n* **Feeling of Knowing (FOK)**: Predictions during retrieval failure whether an uncalled item will be recognized on a subsequent multiple-choice test.\n* **Tip-of-the-Tongue (TOT)**: Extreme FOK state where retrieval feels imminent."
+      "title": "Memory Is Reconstruction, Not Playback",
+      "content": "Daniel Schacter described 'seven sins of memory'—forgetting (transience, absent-mindedness, blocking) and distortion (**misattribution**, **suggestibility**, **bias**, persistence). Rather than pulling an untouched file from a drawer, remembering actively rebuilds fragments using schemas and post-event cues."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Check: Nelson & Narens Metacognition \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "In Nelson and Narens' metacognitive architecture, what is the difference between monitoring and control?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Monitoring assesses current learning state; control uses that assessment to modify study behavior and resource allocation",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Monitoring occurs only during sleep; control occurs only when running",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Monitoring is handled by the cerebellum; control is handled by the spinal cord",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "There is no functional distinction in their model",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Monitoring informs the meta-level about learning progress, whereas control issues commands to guide study time allocation and strategy selection.",
-        "xpReward": 10
-      }
+      "id": "s2",
+      "type": "warning",
+      "title": "Misinformation, Source Errors & Reconsolidation",
+      "content": "Elizabeth Loftus showed leading questions alter eyewitness recall (**misinformation effect**), while **source monitoring errors** confuse imagined or heard details with witnessed reality. Moreover, retrieving a memory temporarily returns it to a malleable state requiring **reconsolidation**, during which new details can subtly rewrite it."
     },
     {
-      "id": "s_l4_3",
-      "type": "text",
-      "title": "The Tip-of-the-Tongue State & Illusions of Competence \ud83d\udc45",
-      "content": "## When Memory Retrieval Stalls\n\n### The Tip-of-the-Tongue (TOT) State (Brown & McNeill, 1966):\nYou are trying to recall an actor's name. You cannot produce it, yet you can state the first letter, the number of syllables, and what movies they starred in!\n* *Mechanism*: Roger Brown and David McNeill proved that **semantic access and phonological retrieval are dissociated**. You have successfully accessed the semantic concept node, but phonological word-form retrieval in the mental lexicon is blocked.\n\n### The Illusion of Competence in Learning:\nWhy do students repeatedly reread notes and highlight textbooks despite their low efficacy?\n* **Processing Fluency Heuristic**: When rereading highlighted notes, text flows into the brain effortlessly. Learners confuse **perceptual fluency** (easy to read right now) with **storage strength** (durable memory).\n* **The Delayed JOL Effect (Dunlosky & Nelson, 1992)**: Making a Judgment of Learning immediately after reading yields abysmal predictive accuracy because information is still lingering in working memory. But delaying JOLs by just a few minutes forces learners to test long-term retrieval, dramatically increasing metacognitive accuracy!"
-    },
-    {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Check: The Delayed JOL Effect \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "Why does delaying Judgments of Learning (JOLs) by several minutes dramatically improve a student's prediction of exam performance?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The delay allows working memory to clear, forcing the student to assess genuine long-term retrieval strength",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The delay activates the iconic visual buffer",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Students forget the questions during the delay",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Delaying judgments increases body temperature",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Immediate JOLs are biased by short-term working memory fluency. Delayed JOLs require attempting retrieval from long-term memory, accurately revealing what has truly been retained.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: Metacognitive Calibration \ud83d\ude80",
-      "content": "## Beware of the Fluency Trap\n\nIf studying feels effortless, you are likely suffering from an illusion of competence! Desirable difficulties\u2014such as flashcard testing, generation, and interleaving\u2014feel harder during study, but produce superior metacognitive calibration and permanent long-term retention."
+      "title": "Confidence Does Not Guarantee Accuracy",
+      "content": "Because false memories in the DRM paradigm or distorted flashbulb memories feel vivid and fluent, subjective confidence can be high even when details are wrong."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Review memory distortion mechanisms.",
+      "quizData": {
+        "id": "l4_q1",
+        "type": "multiple_choice",
+        "question": "What happens during memory 'reconsolidation'?",
+        "options": [
+          { "id": "opt1", "text": "Retrieving a consolidated memory briefly makes it labile again so it can be updated—or distorted—before re-stabilizing", "isCorrect": true },
+          { "id": "opt2", "text": "Memories are permanently carved in stone once 24 hours pass", "isCorrect": false },
+          { "id": "opt3", "text": "Procedural skills turn into iconic buffers", "isCorrect": false },
+          { "id": "opt4", "text": "Proactive interference stops forever", "isCorrect": false }
+        ],
+        "explanation": "Reactivating a memory opens a reconsolidation window where updating or interference can occur.",
+        "xpReward": 10
+      }
     }
   ]
 }

@@ -1,99 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_4",
-  "title": "The Affect Heuristic & Gerd Gigerenzer's Fast & Frugal Heuristics",
-  "description": "Contrast Kahneman's heuristics-and-biases view with Paul Slovic's affect heuristic and Gerd Gigerenzer's ecological rationality and recognition heuristics.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Ecological Heuristics",
+  "title": "Analogical Transfer & Cross-Domain Innovation",
+  "description": "Learn surface vs. structural mapping and how experts transfer deep schemas.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Transfer & Innovation",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Deciding with the Gut: Paul Slovic's Affect Heuristic ❤️",
-      "content": "# The Affect Heuristic\n\nWhen evaluating a technology, policy, or investment, people rarely review statistical risk-benefit tables. Instead, risk psychologist **Paul Slovic (2000)** demonstrated that individuals rely on the **Affect Heuristic**: making judgments by consulting an immediate, faint emotional feeling ('good' or 'bad' feeling) attached to the stimulus in memory.\n\n### The Inverse Risk-Benefit Illusion:\n* In the real world, **risk and benefit are positively correlated**: high-return investments carry high risk; powerful medical therapies (like chemotherapy) carry severe toxic side effects.\n* In the human mind, however, **risk and benefit are negatively correlated**:\n  * If people **like** a technology (e.g., solar panels, mobile phones), they instinctively judge its benefits as very high and its risks as negligible.\n  * If people **dislike** a technology (e.g., nuclear power, genetically modified crops), they judge its benefits as trivial and its risks as catastrophic!\n\n| Stimulus Valence | Perceived Benefits | Perceived Risks | Cognitive Mechanism |\n| :--- | :--- | :--- | :--- |\n| **Positive Affect (Like)** | High | Low | Positive emotional halo suppresses risk salience |\n| **Negative Affect (Dislike)** | Low | High | Negative threat arousal magnifies perceived hazard |"
+      "title": "Surface vs. Structural Features in Analogy",
+      "content": "Dedre Gentner's **structure-mapping theory** distinguishes **surface features** (concrete objects/topics, like soldiers vs. laser beams) from **structural relations** (how parts interact, like splitting force and converging on a target). Great analogies align deep causal relations across different surface worlds."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: The Affect Heuristic 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "In Paul Slovic's research on the affect heuristic, what happens when people are exposed to information demonstrating that a technology's benefits are higher than previously believed?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Their perception of the technology's risks spontaneously decreases, even though no new risk data was presented",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "They conclude the technology must be more dangerous due to compensation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "They experience immediate cognitive dissonance leading to apathy",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Their risk ratings remain mathematically unchanged",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because judgments are linked to overall affective valence, elevating perceived benefits makes the technology feel more positive overall, which automatically lowers perceived risks.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Heuristics as Superpowers: Gerd Gigerenzer's Ecological Rationality 🦅",
-      "content": "## Beyond 'Biases': The Fast & Frugal Revolution\n\nWhile Daniel Kahneman and Amos Tversky viewed heuristics as shortcuts that cause cognitive flaws and biases, German psychologist **Gerd Gigerenzer** challenged this paradigm:\n* **Ecological Rationality**: A heuristic is not a flawed approximation of logic; it is an evolutionarily optimized cognitive tool that exploits the environmental structures of the real world.\n* In environments of **uncertainty** (where future probabilities are unknowable), simple heuristics often **outperform complex statistical algorithms**!\n\n### The Recognition Heuristic\n> *'If one of two objects is recognized and the other is not, infer that the recognized object has the higher value on the criterion.'*\n\n* **The San Diego vs. San Antonio Experiment**:\n  * When asked *'Which city has a larger population: San Diego or San Antonio?'*, German college students were **100% correct** (San Diego), outperforming American college students!\n  * Why? American students had heard of both cities and got tangled in irrelevant facts. German students had only heard of San Diego, applied the Recognition Heuristic in 100 ms, and got the right answer effortlessly!"
+      "title": "How Experts Use Analogies in Real Design",
+      "content": "Kevin Dunbar observed real microbiology and engineering labs: scientists rarely solved tough bugs from textbook rules alone—instead, they used **local and regional analogies** from nearby experiments or nature (**biomimicry**, like Velcro from burdock burrs) to generate testable breakthroughs."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Check: The Less-Is-More Effect 🏆",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "How did German students achieve higher accuracy than American students when identifying which American city was larger between San Diego and San Antonio?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They studied United States geography textbooks before testing",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "They utilized the Recognition Heuristic: having only heard of San Diego, they correctly inferred it was larger",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "They deployed complex Bayesian regression algorithms in working memory",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The American students were intentionally misled with deceptive maps",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Gigerenzer demonstrated the 'less-is-more' effect: having partial ignorance allowed German students to use the Recognition Heuristic, outperforming Americans who had too much noisy data.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Applied Decision Framework: Fast & Frugal Trees 🌲",
-      "content": "## Simplifying Emergency Decision Making\n\nIn emergency medicine and disaster response, complex Bayesian calculations collapse under time pressure. Gigerenzer's team designed **Fast and Frugal Trees (FFTs)** for emergency rooms:\n* Instead of evaluating 30 clinical variables, doctors check **3 sequential binary cues**:\n  1. Is systolic blood pressure < 100?\n  2. Is there ST-segment elevation on the ECG?\n  3. Is there chest pain radiating to the jaw?\n* This simple heuristic decision tree saves more lives in cardiac triage than complex regression equations because it is fast, transparent, and impervious to computational overload!"
+      "title": "Comparing Two Cases Unlocks Transfer",
+      "content": "Reading **two** different examples that share the same deep principle and asking 'How are these alike?' extracts an abstract schema—tripling spontaneous transfer to brand-new problems!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Review analogical transfer and structure mapping.",
+      "quizData": {
+        "id": "l4_q1",
+        "type": "multiple_choice",
+        "question": "According to Dedre Gentner's structure-mapping theory, what makes a scientific analogy powerful?",
+        "options": [
+          { "id": "opt1", "text": "Matching deep causal and relational structure between source and target domains even when surface objects differ", "isCorrect": true },
+          { "id": "opt2", "text": "Having identical surface colors and shapes only", "isCorrect": false },
+          { "id": "opt3", "text": "Ignoring causal relationships", "isCorrect": false },
+          { "id": "opt4", "text": "Using functional fixedness", "isCorrect": false }
+        ],
+        "explanation": "Aligning relational systems (e.g., solar system → Rutherford atom) drives productive analogical inference.",
+        "xpReward": 10
+      }
     }
   ]
 }

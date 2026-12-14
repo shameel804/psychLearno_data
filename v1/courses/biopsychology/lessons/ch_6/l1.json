@@ -1,91 +1,46 @@
 {
   "id": "l1",
   "chapterId": "ch_6",
-  "title": "Hormonal Messengers: The Endocrine System & The HPA Stress Axis",
-  "description": "Distinguish peptide vs. steroid hormones, hypothalamic releasing factors, pituitary master control, and the HPA cortisol feedback loop.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Neuroendocrine System",
+  "title": "Visual Pathways: Retina to Dorsal & Ventral Streams",
+  "description": "Trace rods, cones, optic chiasm, LGN, V1, and the 'what' vs. 'where/how' streams.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Vision",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Neurotransmitters vs. Hormones: Wire vs. Broadcast \ud83d\udce1",
-      "content": "# The Body's Chemical Broadcast Network\n\nWhile neurotransmitters deliver rapid, point-to-point signals across nanometer-wide synaptic clefts in milliseconds, **hormones** are chemical messengers released by endocrine glands into the bloodstream, traveling throughout the entire body to coordinate long-term physiological states.\n\n### Major Classes of Hormones:\n* **Peptide & Protein Hormones** (e.g., Insulin, Oxytocin, ACTH): Water-soluble chains of amino acids; bind to cell-surface metabotropic receptors.\n* **Steroid Hormones** (e.g., Cortisol, Testosterone, Estrogen): Lipid-soluble molecules synthesized from cholesterol; pass directly through the cell membrane to bind intracellular and nuclear receptors, altering gene transcription directly!"
+      "title": "Phototransduction in the Retina",
+      "content": "Light enters the eye and strikes **photoreceptors** at the back of the retina: **rods** (high sensitivity, dim light, peripheral vision) and **cones** (bright light, sharp acuity, color vision concentrated in the **fovea**). Signals pass through bipolar cells to **retinal ganglion cells**, whose axons form the optic nerve."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Check: Hormone Classification \ud83e\uddea",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "Why can steroid hormones like cortisol directly diffuse across cell membranes without requiring a surface receptor channel?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They are lipid-soluble molecules derived from cholesterol that cross phospholipid bilayers",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "They are smaller than individual electrons",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "They are actively pumped inside by ependymal cilia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "They dissolve the cell membrane permanently upon contact",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because steroid hormones are lipophilic, they pass freely through lipid membranes to bind intracellular receptors that regulate gene expression.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The HPA Stress Axis: The Cascade of Survival \ud83d\udcc8",
-      "content": "## The Hypothalamic-Pituitary-Adrenal (HPA) Axis\n\nWhen a physical or psychological stressor is perceived, the brain initiates a three-tiered neuroendocrine cascade:\n\n1. **Hypothalamus**: Paraventricular nucleus secretes **Corticotropin-Releasing Hormone (CRH)** into the hypophyseal portal blood supply.\n2. **Anterior Pituitary**: CRH stimulates the release of **Adrenocorticotropic Hormone (ACTH)** into systemic circulation.\n3. **Adrenal Cortex**: ACTH triggers the adrenal glands (atop the kidneys) to release glucocorticoids: primarily **Cortisol** in humans.\n\n### Negative Feedback Homeostasis:\nUnder healthy conditions, rising cortisol levels cross the blood-brain barrier and bind glucocorticoid receptors in the **hippocampus** and hypothalamus, signaling the system to shut off CRH and ACTH production.\n\n*Chronic Stress Pathology*: Prolonged hypercortisolemia damages hippocampal CA3/CA1 neurons, downregulating receptors and destroying the 'off switch', leading to sustained systemic inflammation, cognitive impairment, and mood disorders."
+      "title": "Optic Chiasm, LGN & Primary Visual Cortex",
+      "content": "At the **optic chiasm**, nasal fibers cross so the left visual field projects to the right hemisphere and vice versa. Axons synapse in the thalamic **lateral geniculate nucleus (LGN)** and travel to **primary visual cortex (V1)** in the occipital lobe."
     },
     {
-      "id": "s_l1_4",
+      "id": "s3",
+      "type": "text",
+      "title": "Two Cortical Visual Streams",
+      "content": "From V1, visual processing splits into two major cortical streams (Goodale & Milner):\n\n- **Ventral Stream ('What' Pathway → Temporal Lobe):** Identifies objects, faces, and colors.\n- **Dorsal Stream ('Where/How' Pathway → Parietal Lobe):** Tracks spatial location and guides reaching and grasping."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check: The HPA Axis \ud83e\ude7a",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Follow the visual pathway from retina to cortex.",
       "quizData": {
-        "id": "q_l1_2",
+        "id": "l1_q1",
         "type": "multiple_choice",
-        "question": "What is the primary negative feedback structure in the limbic system that dampens HPA axis activity when cortisol levels rise?",
+        "question": "Which thalamic relay nucleus receives retinal ganglion input and forwards visual signals to primary visual cortex (V1)?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Hippocampus",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Occipital lobe",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Medulla oblongata",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Lateral geniculate nucleus",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Lateral geniculate nucleus (LGN)", "isCorrect": true },
+          { "id": "opt2", "text": "Substantia nigra", "isCorrect": false },
+          { "id": "opt3", "text": "Cochlear nucleus", "isCorrect": false },
+          { "id": "opt4", "text": "Medulla oblongata", "isCorrect": false }
         ],
-        "explanation": "The hippocampus contains dense glucocorticoid receptors; when activated by cortisol, it sends inhibitory GABAergic projections to shut down hypothalamic CRH release.",
+        "explanation": "The LGN of the thalamus relays visual information to occipital cortex V1.",
         "xpReward": 10
       }
     }

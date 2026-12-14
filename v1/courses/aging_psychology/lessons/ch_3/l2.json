@@ -1,99 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_3",
-  "title": "Processing Speed & Inhibitory Control",
-  "description": "Master Timothy Salthouse's processing-speed theory and Hasher & Zacks' inhibitory deficit hypothesis in explaining attentional changes.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Attentional Dynamics",
+  "title": "Attention, Working Memory & Environmental Support",
+  "description": "Explore divided attention, executive updating, and how contextual cues bridge age-related effort.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Attention & Executive Control",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Salthouse's Processing-Speed Theory ⚡",
-      "content": "# The Speed-Mediator Hypothesis\n\nWhy do older adults exhibit modest declines across diverse cognitive tasks like mental arithmetic, reasoning puzzles, and reading comprehension? Cognitive psychologist **Timothy Salthouse** proposed that age-related deficits in higher-order cognition are primarily mediated by a single fundamental driver: **reduction in the speed of processing internal mental operations**.\n\nSalthouse detailed two causal mechanisms:\n\n### 1. The Limited Time Mechanism\n* Complex cognitive tasks require completing a sequence of operations within a finite window of time.\n* If earlier operations (e.g., encoding an initial number) consume too much time, later operations cannot be executed before the task terminates or before mental fatigue intervenes.\n\n### 2. The Simultaneity Mechanism\n* Products of early processing operations must be held simultaneously in working memory while subsequent operations are carried out.\n* When processing speed is slow, early intermediate information **decays or is overwritten** before later processing is finished, making multi-step problem solving fail.\n\n> **Analogy**: Imagine building an intricate sandcastle while the ocean tide rushes in. If you work too slowly, the ocean waves wash away your first towers before you can construct the central palace!"
+      "title": "Selective vs. Divided Attention",
+      "content": "Healthy older adults perform quite well on simple sustained vigilance when targets are clear. Where age differences emerge sharply is divided attention (juggling two demanding tasks simultaneously) and complex visual search amid clutter. Reducing background noise and handling one stream at a time restores high accuracy."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Short-Term Span vs. Working Memory",
+      "content": "Passive short-term storage—such as repeating back a short string of digits forward—shows minimal age change. By contrast, active working memory (holding information while simultaneously transforming, updating, or reordering it, as in backward digit span or mental arithmetic) declines more noticeably due to prefrontal executive demands."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Craik's Environmental Support Hypothesis",
+      "content": "Memory researcher Fergus Craik showed that age-related memory gaps are largest when tasks demand heavy 'self-initiated processing' (like unprompted free recall) and smallest when the environment supplies rich retrieval cues (environmental support)—such as recognition tests, structured checklists, or familiar contexts."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Salthouse's Simultaneity Mechanism 🧠",
-      "content": "",
+      "title": "Quick Check: Working Memory vs. Short-Term Span",
+      "content": "Predict where age differences are largest.",
       "quizData": {
-        "id": "q_l2_1",
+        "id": "q_ap_ch3_l2_1",
         "type": "multiple_choice",
-        "question": "According to Timothy Salthouse's processing-speed theory, what occurs during the 'Simultaneity Mechanism'?",
+        "question": "Which task typically shows a LARGER age difference between healthy 25-year-olds and 75-year-olds?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Earlier intermediate results decay or are forgotten from working memory before later processing steps can be completed due to slow execution speed",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Both hemispheres of the brain fire simultaneously at 100 times normal speed",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The auditory and visual cortices switch sensory inputs",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "An individual experiences simultaneous hallucinations",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Listening to a list of numbers and letters, mentally sorting them alphabetically/numerically, and repeating them", "isCorrect": true },
+          { "id": "b", "text": "Repeating 5 digits in exact forward order", "isCorrect": false },
+          { "id": "c", "text": "Recognizing a familiar family photograph", "isCorrect": false },
+          { "id": "d", "text": "Naming common kitchen tools", "isCorrect": false }
         ],
-        "explanation": "The simultaneity mechanism states that when processing is sluggish, early representations decay from memory before downstream operations can integrate them.",
+        "explanation": "Mental manipulation and reordering tax active working memory (prefrontal executive control), whereas passive forward span remains relatively preserved.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l2_3",
+      "id": "s5",
       "type": "text",
-      "title": "Hasher & Zacks: The Inhibitory Deficit Hypothesis 🛑",
-      "content": "## Mental Clutter and Attentional Filtering\n\nWhile Salthouse focused on processing speed, researchers **Lynn Hasher and Rose Zacks** proposed an alternative framework: **The Inhibitory Deficit Hypothesis**.\n\nEfficient cognition requires not only paying attention to relevant goals, but actively **inhibiting and suppressing task-irrelevant distractions**.\n\n### The Three Inhibitory Functions:\n1. **Access (Gatekeeping)**: Preventing irrelevant environmental stimuli from entering working memory in the first place.\n2. **Deletion (Clearing)**: Purging information that was once relevant but is no longer needed (e.g., updating a phone number).\n3. **Restraint (Impulse Control)**: Suppressing prepotent, automatic responses that conflict with current goals (measured by the Stroop Color-Word test).\n\n### Mental Clutter in the Aging Brain:\n* In older adults, frontostriatal inhibition weakens.\n* Working memory becomes inundated with irrelevant background chatter, intruding personal memories, and environmental distractions.\n* It is not that older adults have a smaller 'memory hard drive'; rather, their mental desktop is cluttered with open, unclosed windows!"
+      "title": "External Scaffolds & Smart Environments",
+      "content": "Using calendars, pill boxes, labeled drawers, and voice reminders is not a sign of 'weakness'—it is adaptive cognitive offloading that frees working memory for higher-level enjoyment and problem solving."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Inhibitory Deficit Hypothesis 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "How do Hasher and Zacks explain working memory difficulties in older adults under the Inhibitory Deficit Hypothesis?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Older adults have an inability to effectively filter out and suppress task-irrelevant environmental distractions, creating mental clutter in working memory",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "All working memory storage capacity is physically deleted by age 60",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Older adults only remember numbers and forget all words",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The auditory nerve fails to send signals to the prefrontal cortex",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Weakened inhibitory control allows extraneous thoughts and external stimuli to invade working memory, crowding out task-relevant operations.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s6",
       "type": "warning",
-      "title": "Attentional Warning: Dual-Task Costs & Multi-Tasking ⚠️",
-      "content": "## The High Price of Divided Attention\n\nWhile focused single-task attention remains relatively intact in healthy older adults, **divided attention** (managing two complex tasks at once) incurs steep **dual-task costs**:\n\n* **Gait and Talking**: When an older adult is walking across an uneven surface while answering complex questions, their gait speed slows dramatically, or they freeze ('stop walking when talking').\n* If an unexpected obstacle appears, the competition for frontal executive resources between motor balance and cognitive conversation triggers a fall.\n* **Clinical Rule**: Never distract an older adult with intricate cognitive inquiries while they are navigating stairs or busy transit crossings!"
+      "title": "Cognitive Load in Digital Interfaces",
+      "content": "Small fonts, hidden menus, timed checkout counters, and multi-step CAPTCHAs disproportionately penalize older users by overloading working memory and processing speed—good UX design benefits all ages."
     }
   ]
 }

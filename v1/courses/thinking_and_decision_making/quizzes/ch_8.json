@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_8",
   "chapterId": "ch_8",
-  "title": "Chapter 8 Mastery Quiz: Creativity & Expertise Acquisition",
-  "description": "Assess your comprehensive mastery of convergent vs divergent thinking, J.P. Guilford's models, Torrance's creativity metrics, Mednick's Remote Associates Test, Wallas's four stages of thought, lateral thinking, Six Thinking Hats, and Chase & Simon's expertise chunking.",
+  "title": "Chapter 8 Mastery Quiz",
+  "description": "Assess your understanding of cognitive debiasing, nudges vs. sludge, decision hygiene, and premortems.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch8_q1",
       "type": "multiple_choice",
-      "question": "How did J.P. Guilford (1950) define 'Convergent Thinking'?",
+      "question": "Why does 'considering the opposite' reliably reduce confirmation bias and anchoring?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The ability to generate multiple wild and unconstrained ideas from an open prompt",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The cognitive process of bringing together different pieces of information to determine the single correct, optimal, or conventional solution to a problem",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The convergence of optical light on the fovea centralis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A clinical state where all thinking ceases completely",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It forces working memory to retrieve counter-evidence and alternative hypotheses rather than confirming only one story", "isCorrect": true },
+        { "id": "opt2", "text": "It relies purely on Type 1 speed", "isCorrect": false },
+        { "id": "opt3", "text": "It increases overprecision", "isCorrect": false },
+        { "id": "opt4", "text": "It erases base rates", "isCorrect": false }
       ],
-      "explanation": "Convergent thinking is the analytical, deductive ability to narrow down multiple data points to find the single correct or established answer (e.g., standard math or IQ tests).",
+      "explanation": "Deliberately generating disconfirming reasons counteracts WYSIATI.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q2",
       "type": "multiple_choice",
-      "question": "What is 'Divergent Thinking' in the psychology of creativity?",
+      "question": "What is 'dialectical bootstrapping' (Herzog & Hertwig)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The cognitive capacity to generate a wide variety of novel, varied, and unconventional ideas or possibilities from a single starting point",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A motor disorder characterized by wandering eye movements",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The ability to memorize encyclopedias word-for-word",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The refusal to obey corporate management directives",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Making a second estimate from a deliberately different perspective or assumption and averaging your two estimates to reduce error", "isCorrect": true },
+        { "id": "opt2", "text": "Never revising your first guess", "isCorrect": false },
+        { "id": "opt3", "text": "Copying a coworker's answer", "isCorrect": false },
+        { "id": "opt4", "text": "Using sunk cost resets", "isCorrect": false }
       ],
-      "explanation": "Divergent thinking moves outward in multiple directions from an open-ended stimulus, generating diverse and original potential solutions.",
+      "explanation": "Creating an internal 'crowd of two' averages out correlated noise and bias.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch8_q3",
       "type": "multiple_choice",
-      "question": "In E. Paul Torrance's Tests of Creative Thinking (TTCT), what does the 'Flexibility' score measure?",
+      "question": "How does keeping a written 'decision journal' help calibrate future judgment?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The total raw number of ideas generated regardless of category",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The number of distinct conceptual categories represented across the generated ideas",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Physical joint mobility during cognitive testing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The time taken to write down the first answer",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It preserves your exact pre-outcome predictions and reasoning so hindsight bias cannot rewrite history", "isCorrect": true },
+        { "id": "opt2", "text": "It guarantees 100% lucky outcomes", "isCorrect": false },
+        { "id": "opt3", "text": "It replaces statistical models", "isCorrect": false },
+        { "id": "opt4", "text": "It increases outcome bias", "isCorrect": false }
       ],
-      "explanation": "Flexibility reflects the thinker's ability to shift across different conceptual categories and paradigms rather than staying fixated in one domain.",
+      "explanation": "Comparing logged forecasts against actual outcomes reveals systematic overconfidence or blind spots.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q4",
       "type": "multiple_choice",
-      "question": "In the Alternative Uses Test for a paperclip, a participant writes: 'Hold papers together, bookmark, hairpin, unlock a door, fishing hook, wire sculpture, toothpick'. How many distinct functional categories are represented?",
+      "question": "In Thaler and Sunstein's 'choice architecture', what defines a 'nudge'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "1 category",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "7 categories (Fastening, Marking, Hair Accessory, Lock-picking, Fishing, Art, Hygiene)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Zero categories because paperclips are stationary",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "4 categories only",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Any aspect of how choices are presented that alters behavior predictably without banning options or drastically changing financial incentives", "isCorrect": true },
+        { "id": "opt2", "text": "Outlawing unhealthy foods completely", "isCorrect": false },
+        { "id": "opt3", "text": "Imposing massive prison fines", "isCorrect": false },
+        { "id": "opt4", "text": "Hiding all choices from citizens", "isCorrect": false }
       ],
-      "explanation": "Each use represents a distinct functional domain, demonstrating high ideational flexibility across 7 separate categories.",
+      "explanation": "Nudges preserve freedom of choice while making beneficial paths easier.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q5",
       "type": "multiple_choice",
-      "question": "In Sarnoff Mednick's Remote Associates Test (RAT), what single unifying word links the triad: 'COTTAGE / SWISS / CAKE'?",
+      "question": "Why does making organ donation an 'opt-out' default rather than an 'opt-in' default dramatically raise donor registration rates across countries?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Chocolate",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Cheese (Cottage cheese / Swiss cheese / Cheesecake)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "House",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Mountain",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Defaults harness status quo inertia, implied endorsement, and reduced effort friction", "isCorrect": true },
+        { "id": "opt2", "text": "Opt-out bans people from opting out", "isCorrect": false },
+        { "id": "opt3", "text": "Opt-out pays donors $10,000", "isCorrect": false },
+        { "id": "opt4", "text": "People hate choosing defaults", "isCorrect": false }
       ],
-      "explanation": "'Cheese' forms valid compound concepts with all three stimulus words, testing the ability to activate distant, remote semantic associates.",
+      "explanation": "Johnson and Goldstein showed default architecture strongly shapes organ-donor consent.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q6",
       "type": "multiple_choice",
-      "question": "What is the 'Threshold Hypothesis' regarding the relationship between general intelligence (IQ) and creativity?",
+      "question": "What distinguishes a 'boost' (Hertwig & Grüne-Yanoff) from a 'nudge'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Creativity is identical to IQ at all levels",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Above an IQ threshold of approximately 120, the correlation between IQ and creative achievement becomes weak or negligible",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "People with low IQ always have the highest artistic creativity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Individuals with IQ over 140 are biologically barred from divergent thinking",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "A boost builds people's own internal cognitive competencies (e.g., teaching natural-frequency literacy or simple rules), whereas a nudge alters the external choice environment", "isCorrect": true },
+        { "id": "opt2", "text": "A boost hides information from users", "isCorrect": false },
+        { "id": "opt3", "text": "A boost is a type of sludge", "isCorrect": false },
+        { "id": "opt4", "text": "Nudges require 10 years of schooling", "isCorrect": false }
       ],
-      "explanation": "The Threshold Hypothesis posits that above average intelligence (IQ ~120) is a prerequisite for high-level creative work, but beyond that, creativity depends on personality and divergent skills.",
+      "explanation": "Boosts empower long-term transferable decision skills.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q7",
-      "type": "multiple_choice",
-      "question": "What are Graham Wallas's (1926) four classic stages of the creative thought process in chronological sequence?",
+      "type": "true_false",
+      "question": "'Sludge' refers to excessive friction, confusing fine print, or obstructive cancellation mazes that make beneficial or desired actions needlessly hard.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hypothesis $\\rightarrow$ Experiment $\\rightarrow$ Data Collection $\\rightarrow$ Publication",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Preparation $\\rightarrow$ Incubation $\\rightarrow$ Illumination $\\rightarrow$ Verification",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Sensitization $\\rightarrow$ Habituation $\\rightarrow$ Conditioning $\\rightarrow$ Extinction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Ideation $\\rightarrow$ Production $\\rightarrow$ Marketing $\\rightarrow$ Monetization",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Wallas defined the four universal creative phases: deliberate preparation, subconscious incubation, insightful illumination, and rigorous verification.",
+      "explanation": "Cass Sunstein coined 'sludge' as the harmful counterpart to helpful nudges.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q8",
       "type": "multiple_choice",
-      "question": "What cognitive mechanism occurs during Graham Wallas's 'Incubation' stage to facilitate creative problem solving?",
+      "question": "What did Paul Meehl's famous 1954 review conclude about clinical judgment vs. actuarial/mechanical formulas?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Working memory expands by taking nutritional vitamins",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Conscious attention is diverted, allowing dominant incorrect mental sets to decay while subconscious spreading activation links remote semantic concepts",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The solver completely forgets the initial problem goal permanently",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The brain enters an artificial coma state",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Simple statistical formulas consistently equaled or outperformed unstructured expert clinical predictions across medicine, parole, and admissions", "isCorrect": true },
+        { "id": "opt2", "text": "Human intuition always beat formulas by 50%", "isCorrect": false },
+        { "id": "opt3", "text": "Formulas never work in psychology", "isCorrect": false },
+        { "id": "opt4", "text": "Clinicians have zero noise", "isCorrect": false }
       ],
-      "explanation": "Incubation relieves working memory fixation, allows misleading primed paths to fade, and lets diffuse associative processing forge novel conceptual connections.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q9",
-      "type": "multiple_choice",
-      "question": "In Wallas's model, what is the 'Illumination' stage?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Turning on laboratory halogen lighting",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The sudden, spontaneous emergence of the core breakthrough insight into conscious awareness (the 'Aha!' or Eureka flash)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The formal mathematical proof written in an academic journal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A hypnotic trance induced by flickering candlelight",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Illumination is the sudden conscious flash of insight when restructured conceptual elements click into a unified solution.",
+      "explanation": "Consistent rules avoid fatigue, mood noise, and broken-leg over-adjustments.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q10",
+      "id": "ch8_q9",
       "type": "multiple_choice",
-      "question": "What occurs during Wallas's fourth stage, 'Verification'?",
+      "question": "In hiring or admissions, what is a 'mediating assessment' (Kahneman et al.)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The solver celebrates with alcohol and ignores flaws",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Conscious, critical logic is deployed to rigorously test, formalize, debug, and validate the raw insight generated during illumination",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The solver submits their idea to a patent office without checking math",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The brain resets all synaptic weights to zero",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Evaluating and scoring each key job criterion independently (and silently) BEFORE forming an overall gut impression or hiring vote", "isCorrect": true },
+        { "id": "opt2", "text": "Deciding in the first 30 seconds of a handshake", "isCorrect": false },
+        { "id": "opt3", "text": "Letting the CEO announce their favorite candidate first", "isCorrect": false },
+        { "id": "opt4", "text": "Using unstructured casual chats only", "isCorrect": false }
       ],
-      "explanation": "Verification is the critical reality check: testing whether the emotional spark of illumination is factually, logically, and practically sound.",
+      "explanation": "Structured independent criteria prevent halo effects and premature WYSIATI closure.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch8_q10",
+      "type": "multiple_choice",
+      "question": "What is the purpose of a 'noise audit' in an organization (such as an insurance firm or court system)?",
+      "options": [
+        { "id": "opt1", "text": "Have multiple professionals independently judge identical benchmark cases to measure how much unwanted variability exists", "isCorrect": true },
+        { "id": "opt2", "text": "Measure office air conditioning volume", "isCorrect": false },
+        { "id": "opt3", "text": "Encourage everyone to guess randomly", "isCorrect": false },
+        { "id": "opt4", "text": "Eliminate all rubrics", "isCorrect": false }
+      ],
+      "explanation": "Measuring noise reveals hidden inconsistency that simple guidelines and calibration can reduce.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch8_q11",
       "type": "multiple_choice",
-      "question": "How did Edward de Bono describe 'Lateral Thinking' compared to traditional vertical thinking?",
+      "question": "Why does Gary Klein's 'premortem' work better than simply asking a team 'Can anyone think of potential risks?'",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Vertical thinking digs the same hole deeper with logic; lateral thinking moves sideways to start digging in a different location entirely",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Lateral thinking is thinking while lying down horizontally",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Vertical thinking is creative, while lateral thinking is purely arithmetic",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is zero functional distinction between the two",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Assuming the project HAS already failed legitimizes surfacing flaws and overcomes optimistic groupthink", "isCorrect": true },
+        { "id": "opt2", "text": "It cancels every project automatically", "isCorrect": false },
+        { "id": "opt3", "text": "It takes 6 months to run", "isCorrect": false },
+        { "id": "opt4", "text": "It relies on outcome bias", "isCorrect": false }
       ],
-      "explanation": "De Bono used the hole metaphor: vertical logic deepens existing premises, while lateral thinking shifts perspectives to generate new frameworks.",
+      "explanation": "Prospective hindsight frees dissenters from sounding disloyal or pessimistic.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q12",
       "type": "multiple_choice",
-      "question": "In Edward de Bono's 'Six Thinking Hats' framework, what cognitive perspective is represented by the 'Green Hat'?",
+      "question": "What does setting 'precommitted kill-criteria' (e.g., 'If metric X is not met by Month 6, we pivot') prevent?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Cold, objective data, statistics, and facts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Creativity, novel ideas, lateral alternatives, and provocations",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Critical judgment, caution, and risk assessment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Emotional hunches and gut reactions without justification",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Sunk cost escalation of commitment", "isCorrect": true },
+        { "id": "opt2", "text": "Reference-class forecasting", "isCorrect": false },
+        { "id": "opt3", "text": "Dialectical bootstrapping", "isCorrect": false },
+        { "id": "opt4", "text": "Statistical power", "isCorrect": false }
       ],
-      "explanation": "The Green Hat designates the creative, lateral thinking role, where participants focus exclusively on generating novel ideas and alternative options.",
+      "explanation": "Pre-agreed exit thresholds let teams walk away cleanly without ego paralysis.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch8_q13",
       "type": "multiple_choice",
-      "question": "What is the primary role of the 'Blue Hat' in De Bono's Six Thinking Hats system?",
+      "question": "What does 'outcome bias' cause people to do when reviewing past decisions?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Optimistic appraisal of profitability",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Process control, metacognitive facilitation, setting agendas, and synthesizing final conclusions",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Legal review for copyright infringement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Expressing anger and aggressive debate",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Judge a choice as smart or foolish based on lucky/unlucky hindsight results rather than the decision quality at the time", "isCorrect": true },
+        { "id": "opt2", "text": "Evaluate only the process used before the outcome was known", "isCorrect": false },
+        { "id": "opt3", "text": "Apply Bayes' theorem accurately", "isCorrect": false },
+        { "id": "opt4", "text": "Use checklists consistently", "isCorrect": false }
       ],
-      "explanation": "The Blue Hat is the master conductor (metacognition): it manages the thinking process, dictates which hat is worn when, and summarizes results.",
+      "explanation": "In uncertain worlds, good decisions can still hit unlucky tails and bad decisions can get lucky.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q14",
       "type": "multiple_choice",
-      "question": "What is 'Conceptual Blending' (Gilles Fauconnier & Mark Turner, 2002)?",
+      "question": "What is the '10-10-10 rule' (Suzy Welch) for cooling down hot emotional impulses?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Blending two colors of paint on an easel",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Projecting elements and relational structures from two separate mental input spaces into a unified blended space to produce novel emergent structure",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Forgetting which concept belongs to which category",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Translating spoken language into sign language",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Ask how you will feel about the choice in 10 minutes, 10 months, and 10 years—broadening temporal perspective", "isCorrect": true },
+        { "id": "opt2", "text": "Spend 10% on 10 different stocks", "isCorrect": false },
+        { "id": "opt3", "text": "Wait 10 years before making any small purchase", "isCorrect": false },
+        { "id": "opt4", "text": "Count to 10 backward", "isCorrect": false }
       ],
-      "explanation": "Conceptual blending integrates distinct conceptual spaces into a hybrid blend (e.g., the computer 'desktop' metaphor), unlocking emergent creative utility.",
+      "explanation": "Zooming out across time horizons counters present bias and short-term emotional spikes.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q15",
-      "type": "multiple_choice",
-      "question": "In William Chase and Herbert Simon's (1973) landmark chess memory study, what happened when chess pieces were placed randomly on the board instead of real game positions?",
+      "type": "true_false",
+      "question": "Widening your framing from a narrow 'Should I do X or not?' to 'What are 3 distinct alternatives to X?' significantly improves decision outcomes (Nutt, 1993).",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Grandmasters still recalled 100% of the pieces due to photographic memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Grandmasters' memory advantage completely vanished, dropping their recall down to the exact same level as casual novices (3 to 4 pieces)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Novices outperformed Grandmasters by 50%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Grandmasters refused to look at the board",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Without meaningful game relationships, Grandmasters could not deploy their stored 50,000+ pattern chunks, proving that expertise is domain-specific schema recognition.",
+      "explanation": "Paul Nutt found binary yes/no framing failed ~50% of the time in organizations, whereas multi-option search succeeded far more often.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q16",
       "type": "multiple_choice",
-      "question": "How does 'cognitive chunking' allow experts to circumvent the universal biological limits of working memory (7±2 items)?",
+      "question": "What does 'decision hygiene' (parallel to handwashing in medicine) aim to do?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It physically doubles the number of neurons in the prefrontal cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "It packages vast amounts of low-level information into a single high-level conceptual unit (chunk), allowing complex patterns to occupy only 1 working memory slot",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It shifts all working memory storage into peripheral finger muscles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It eliminates the need for sleep in expert performers",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Use routine structured practices (independent scoring, checklists, base rates) to prevent invisible bias and noise before they strike", "isCorrect": true },
+        { "id": "opt2", "text": "Identify exactly which single bias happened after a disaster", "isCorrect": false },
+        { "id": "opt3", "text": "Eliminate all Type 1 intuition completely", "isCorrect": false },
+        { "id": "opt4", "text": "Replace teams with groupthink", "isCorrect": false }
       ],
-      "explanation": "Chunking reorganizes individual bits into rich, meaningful representations in long-term memory, enabling working memory to manipulate complex systems effortlessly.",
+      "explanation": "Like medical hygiene, preventive habits block errors you can't see directly in the moment.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q17",
       "type": "multiple_choice",
-      "question": "What is K. Anders Ericsson's defining criteria for 'Deliberate Practice'?",
+      "question": "Why do Chip and Dan Heath's 'vanishing options test' ('If none of your current options were allowed, what else could you do?') help stuck decision makers?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Mindlessly repeating a comfortable routine for 10,000 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Highly structured, effortful practice explicitly targeting specific weaknesses at the frontier of competence, paired with immediate informative feedback and mental modeling",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Playing casual recreational games with friends on weekends",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Watching instructional videos without active participation",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It breaks narrow false-dilemma framing and sparks creative alternative generation", "isCorrect": true },
+        { "id": "opt2", "text": "It induces choice overload with 100 options", "isCorrect": false },
+        { "id": "opt3", "text": "It reinforces sunk costs", "isCorrect": false },
+        { "id": "opt4", "text": "It forces instant gut guessing", "isCorrect": false }
       ],
-      "explanation": "Deliberate practice is not mere repetition; it requires focused effort at the edge of skill, targeted drills to eliminate errors, and immediate feedback.",
+      "explanation": "Removing familiar choices forces divergent exploration of overlooked alternatives.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q18",
       "type": "multiple_choice",
-      "question": "Why does routine professional job experience (e.g., 20 years in general medical practice or driving a car) rarely produce expert-level performance?",
+      "question": "Which combination best protects a hiring committee from halo bias, conformity, and noise?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Once performance reaches an acceptable automated baseline, autonomous execution takes over and deliberate cognitive adaptation stops (arrested development)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Memory automatically purges all experiences older than 5 years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Routine jobs physically destroy the motor cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Only individuals under age 18 can acquire expertise",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Structured criteria + blind/horizontal scoring + independent silent ratings before discussion", "isCorrect": true },
+        { "id": "opt2", "text": "Unstructured coffee chats + senior manager speaks first + open show-of-hands", "isCorrect": false },
+        { "id": "opt3", "text": "Trusting gut 'culture fit' within 60 seconds", "isCorrect": false },
+        { "id": "opt4", "text": "Skipping rubrics completely", "isCorrect": false }
       ],
-      "explanation": "Ericsson showed that routine practice leads to automaticity. Unless an individual deliberately stretches beyond their comfort zone with feedback, skills plateau indefinitely.",
+      "explanation": "Structured independent evaluation before discussion preserves diversity and reduces noise.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch8_q19",
       "type": "multiple_choice",
-      "question": "In cognitive studies comparing physics novices and expert professors (Michelene Chi et al.), how do experts categorize physics problems?",
+      "question": "When is it wise to trust fast Type 1 intuition rather than slow calculation?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By surface features (e.g., 'problems with pulleys' or 'problems with ramps')",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "By deep underlying physical principles and governing laws (e.g., 'Conservation of Energy' or 'Newton's Second Law')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "By the alphabetical order of the problem text",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By how many numbers are printed in bold",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "When you have deep expertise in a regular, predictable domain with timely feedback—or when choosing among low-stakes subjective preferences", "isCorrect": true },
+        { "id": "opt2", "text": "When interpreting rare medical test base rates for the first time", "isCorrect": false },
+        { "id": "opt3", "text": "When negotiating with arbitrary price anchors", "isCorrect": false },
+        { "id": "opt4", "text": "Never—Type 1 is always wrong", "isCorrect": false }
       ],
-      "explanation": "Novices classify problems by superficial physical objects (ramps, pulleys); experts categorize problems by the deep governing structural laws of physics.",
+      "explanation": "Trained domain intuition shines under time pressure in high-validity environments.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch8_q20",
-      "type": "multiple_choice",
-      "question": "What is 'Creative Metacognition'?",
+      "type": "true_false",
+      "question": "Combining human judgment for spotting novel context with structured checklists and statistical baselines produces better decisions than either alone.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The ability to accurately monitor, evaluate, and regulate one's own creative thinking processes and discriminate viable ideas from bad ones",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A poetic writing style used in psychoanalysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Believing that all your ideas are divinely inspired masterpieces",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An unconscious dream state during sleepwalking",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Creative metacognition is the critical executive ability to evaluate which divergent ideas are truly novel and useful versus those that are simply bizarre or impractical.",
+      "explanation": "Structured decision hygiene pairs human insight with disciplined baselines and debiasing safeguards.",
       "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q21",
-      "type": "multiple_choice",
-      "question": "What brain network interaction characterizes highly creative individuals during creative task execution in neuroimaging studies?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Complete deactivation of both cerebral hemispheres",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Flexible co-activation and dynamic coupling between the Default Mode Network (spontaneous ideation) and the Central Executive Network (goal-directed evaluation)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Exclusive activation of the primary visual cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Suppression of all frontal lobe activity",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Creativity requires rare cooperation between normally antagonistic networks: the Default Mode Network generates wild associations while the Executive Network guides and shapes them.",
-      "xpReward": 10,
-      "difficulty": 3
-    },
-    {
-      "id": "ch8_q22",
-      "type": "multiple_choice",
-      "question": "What is Dean Keith Simonton's 'Equal-Odds Rule' of creative genius?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Every human is born with the exact same genetic potential for painting",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The proportion of a creator's works that are major masterpieces is statistically constant relative to their total volume; genius creators simply produce vastly more total works (including more failures)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Scientific discoveries have a 50% chance of being disproven every year",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Divergent thinking and convergent thinking cancel each other out",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Simonton's equal-odds rule proves that creative geniuses (like Picasso, Mozart, or Edison) do not have higher success rates per work; they simply produce an overwhelming volume of work, maximizing breakthrough hits.",
-      "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 1
     }
   ]
 }

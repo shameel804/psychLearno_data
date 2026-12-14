@@ -2,63 +2,47 @@
   "id": "l1",
   "chapterId": "ch_5",
   "title": "Ivan Pavlov & Classical Conditioning",
-  "description": "Discover Pavlov's physiological experiments, psychic secretions, CS/UCS pairings, and extinction curves.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Conditioning Foundations",
+  "description": "Discover how Russian physiology uncovered conditioned reflexes, extinction, and generalization.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Classical Conditioning",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Serendipity in St. Petersburg \ud83d\udc15",
-      "content": "# The Nobel Physiologist\n\nRussian physiologist **Ivan Petrovich Pavlov** (1849\u20131936) was not trying to invent a psychological paradigm. In 1904, he won the Nobel Prize in Physiology or Medicine for his research on digestive enzymes.\n\nWhile measuring gastric juices in dogs using surgical fistula tubes, Pavlov noticed an annoying complication: dogs began salivating *before* food was placed in their mouths\u2014when they merely saw the laboratory assistant's white coat or heard the footsteps approaching!\n\nPavlov initially termed this **'psychic secretions'**. Recognizing its profound scientific significance, he spent the next three decades rigorously investigating the laws of **Classical Conditioning**."
+      "title": "A Nobel Physiologist's Accidental Discovery",
+      "content": "While studying canine digestion (earning the 1904 Nobel Prize), Russian physiologist **Ivan Pavlov** (1849–1936) noticed dogs began salivating at footsteps or lab coats before food ever touched their tongues. He realized organisms learn predictive associations between neutral cues and biologically significant events."
     },
     {
-      "id": "s_l1_2",
+      "id": "s2",
+      "type": "text",
+      "title": "The Grammar of Classical Conditioning",
+      "content": "Pavlov mapped exact terms for associative learning:\n\n- **Unconditioned Stimulus (US)** & **Unconditioned Response (UR):** Food automatically triggers salivation.\n- **Conditioned Stimulus (CS):** A neutral tone paired repeatedly before food.\n- **Conditioned Response (CR):** Learned salivation to the tone alone.\n- **Extinction & Spontaneous Recovery:** Presenting the CS without the US weakens the CR, though it can briefly reappear after rest."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Why Pavlov Mattered to Psychology",
+      "content": "Pavlov gave psychologists a purely objective, laboratory-controlled method for studying learning and association without relying on subjective introspection."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check Your Understanding \ud83e\udde0",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Identify Pavlov's conditioning components.",
       "quizData": {
-        "id": "q_l1_1",
+        "id": "l1_q1",
         "type": "multiple_choice",
-        "question": "What phenomenon did Ivan Pavlov initially observe that led to his discovery of classical conditioning?",
+        "question": "In Pavlov's classic experiment, once a dog learns to salivate upon hearing a metronome or tone alone, what is the tone?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Dogs salivating at the mere sight of laboratory assistants or sounds associated with feeding",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Chimpanzees using sticks to reach suspended bananas",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Rats pressing levers for food pellets",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Pigeons displaying superstitious dance movements",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Conditioned stimulus (CS)", "isCorrect": true },
+          { "id": "opt2", "text": "Unconditioned stimulus (US)", "isCorrect": false },
+          { "id": "opt3", "text": "Unconditioned response (UR)", "isCorrect": false },
+          { "id": "opt4", "text": "Operant reinforcer", "isCorrect": false }
         ],
-        "explanation": "Pavlov observed anticipatory salivation triggered by neutral cues (white coats, footsteps) predicting food delivery.",
+        "explanation": "Originally neutral, the tone becomes a conditioned stimulus (CS) after predictive pairing with food.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l1_3",
-      "type": "text",
-      "title": "The Four Components of Conditioning \ud83d\udd14",
-      "content": "## Anatomy of a Learned Reflex\n\nPavlov established four fundamental elements present in classical conditioning:\n\n1. **Unconditioned Stimulus (UCS)**: An environmental stimulus that automatically and naturally triggers a response without prior training (e.g., meat powder).\n2. **Unconditioned Response (UCR)**: The unlearned, automatic physiological reflex to the UCS (e.g., salivation to meat).\n3. **Conditioned Stimulus (CS)**: A previously neutral stimulus (e.g., a ticking metronome or buzzer) that, after repeated pairing with the UCS, comes to trigger a conditioned response.\n4. **Conditioned Response (CR)**: The learned physiological response to the previously neutral CS (e.g., salivation to the metronome alone).\n\n### Key Principles of Conditioning\n* **Acquisition**: Initial phase where CS and UCS are paired.\n* **Extinction**: Gradual weakening and disappearance of the CR when the CS is repeatedly presented without the UCS.\n* **Spontaneous Recovery**: Reappearance of an extinguished CR after a rest period.\n* **Stimulus Generalization**: Eliciting the CR with stimuli similar to the original CS (e.g., salivating to a bell of slightly different pitch)."
-    },
-    {
-      "id": "s_l1_4",
-      "type": "tip",
-      "title": "Did Pavlov Use a Bell? \ud83d\udd14",
-      "content": "## A Common Historical Myth!\n\nPopular culture almost always claims Pavlov used a ringing handbell. In reality, handbells produce acoustic harmonics that are difficult to control experimentally. Pavlov primarily utilized **metronomes, harmonium tones, electrical buzzers, and light flashes** inside his soundproof 'Tower of Silence' laboratory in St. Petersburg!"
     }
   ]
 }

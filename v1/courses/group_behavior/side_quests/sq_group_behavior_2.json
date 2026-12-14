@@ -1,220 +1,78 @@
 {
   "id": "sq_group_behavior_2",
-  "title": "The Whistleblower's Trial: Conformity, Obedience & Groupthink",
-  "triggerChapterIndex": 4,
+  "title": "Groupthink & Mob Dynamics Clinic",
+  "triggerChapterIndex": 3,
   "metadata": {
     "type": "scenario_analysis"
   },
   "questions": [
     {
-      "id": "sq2_q1",
+      "id": "sq_gb_2_q1",
       "type": "multiple_choice",
-      "question": "Scenario: An aerospace safety board convenes to clear an orbital rocket for flight. Sensor data shows a fuel valve leak risk under high humidity. The Chief Mission Director, an imposing retired general, opens the review: 'NASA and the White House expect a launch tomorrow morning; this board has never failed a schedule deadline.' How does this opening induce Groupthink antecedents (Chapter 5)?",
+      "question": "What is 'group polarization'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It activates directive leadership and acute time pressure in an insulated group, establishing the classic breeding ground for Groupthink",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It establishes a Nominal Group Technique protocol",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It eliminates all possibility of conformity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It prompts an immediate Pre-Mortem analysis",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Group discussion strengthens members' pre-existing average inclination, making the group more extreme in its initial direction", "isCorrect": true },
+        { "id": "b", "text": "Group members always split 50/50 into hostile camps", "isCorrect": false },
+        { "id": "c", "text": "Groups always become more moderate and cautious", "isCorrect": false },
+        { "id": "d", "text": "Group discussion erases all personal opinions", "isCorrect": false }
       ],
-      "explanation": "Directive leadership combined with severe external pressure and high in-group cohesion are the primary antecedents of Janis's Groupthink.",
-      "xpReward": 25,
+      "explanation": "Persuasive arguments and social comparison push like-minded groups further toward whichever pole they already favored.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_gb_2_q2",
+      "type": "multiple_choice",
+      "question": "In Irving Janis's Groupthink model, what role do 'mindguards' play?",
+      "options": [
+        { "id": "a", "text": "Self-appointed members who shield the leader and group from dissenting facts or warnings", "isCorrect": true },
+        { "id": "b", "text": "External auditors hired to challenge consensus", "isCorrect": false },
+        { "id": "c", "text": "Neutral stenographers recording minutes", "isCorrect": false },
+        { "id": "d", "text": "Whistleblowers calling the press", "isCorrect": false }
+      ],
+      "explanation": "Mindguards suppress or filter out contradictory information to protect group harmony.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq2_q2",
+      "id": "sq_gb_2_q3",
       "type": "multiple_choice",
-      "question": "Scenario Continuation: During the review, the five senior flight controllers vote sequentially and aloud in clockwise order around the table, unanimously voting 'Go for launch.' Junior safety analyst Elena, sitting at the end of the table, knows the valve calculations indicate a 25% failure probability, but when her turn comes, she votes 'Go for launch.' What conformity paradigm (Chapter 3) best explains Elena's public compliance?",
+      "question": "How does the Social Identity Model of Deindividuation Effects (SIDE) reinterpret anonymity in crowds?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Solomon Asch's Normative Social Influence, where public verbal responding to a unanimous majority forces compliance despite private doubts",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The autokinetic optical illusion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Social compensation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Ringelmann rope effect",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Anonymity does not make people mindless; it shifts focus from personal identity to salient group norms—promoting prosocial OR antisocial behavior depending on the norm", "isCorrect": true },
+        { "id": "b", "text": "Anonymity always causes violent rioting in every group", "isCorrect": false },
+        { "id": "c", "text": "Anonymity destroys all awareness of group membership", "isCorrect": false },
+        { "id": "d", "text": "Crowd members lose all ability to reason", "isCorrect": false }
       ],
-      "explanation": "Asch proved that public, verbal responding in front of a unanimous group creates overwhelming normative pressure to conform.",
-      "xpReward": 25,
+      "explanation": "In Johnson and Downing's famous study, anonymous participants dressed as nurses became MORE helpful, whereas KKK robes increased shocks—showing norm salience drives deindividuation.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq2_q3",
-      "type": "multiple_choice",
-      "question": "Scenario Continuation: When Elena privately approaches the Mission Director after the meeting to voice her valve concerns, he glares at her and says: 'The board has decided. Sign the clearance certificate immediately. I assume full legal responsibility.' Elena signs. In Stanley Milgram's framework (Chapter 4), what psychological shift did Elena experience?",
+      "id": "sq_gb_2_q4",
+      "type": "true_false",
+      "question": "In Stasser and Titus's hidden-profile studies, groups naturally spend most of their time discussing unique unshared facts known to only one member.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Agentic Shift, relinquishing personal moral autonomy to become an executive instrument of perceived legitimate authority",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A transition to the autonomous moral state",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A sudden surge of deindividuation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Social facilitation dominant response execution",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "When authority absorbs responsibility, individuals shift into the agentic state, obeying destructive commands without personal accountability.",
-      "xpReward": 25,
+      "explanation": "False. Groups disproportionately rehash already-shared information, often missing crucial unshared clues unless structured facilitation draws them out.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq2_q4",
+      "id": "sq_gb_2_q5",
       "type": "multiple_choice",
-      "question": "Scenario Continuation: Later that evening, board member Dr. Aris discovers Elena's valve report. Instead of alerting the rest of the committee, Dr. Aris locks the report in his office drawer, reasoning: 'Elena is just an anxious newcomer. Raising this now will only demoralize the team before launch.' Which Groupthink symptom (Chapter 5) is Dr. Aris exhibiting?",
+      "question": "Which anti-groupthink practice helps prevent leader-driven conformity?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Self-Appointed Mindguard",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Illusion of Invulnerability",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Sucker Effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Evaluation Apprehension",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Having the leader withhold their preference initially and assigning an official devil's advocate", "isCorrect": true },
+        { "id": "b", "text": "Requiring unanimous public hand-raises in the first 5 minutes", "isCorrect": false },
+        { "id": "c", "text": "Banning outside experts from the meeting", "isCorrect": false },
+        { "id": "d", "text": "Insulating the committee under extreme time pressure", "isCorrect": false }
       ],
-      "explanation": "Mindguards actively protect the leader and group from contradictory information to preserve harmony and consensus.",
-      "xpReward": 25,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q5",
-      "type": "multiple_choice",
-      "question": "Scenario Continuation: In a separate propulsion sub-committee meeting, members began with moderate confidence in the fuel seals. After 45 minutes of discussing only positive test data while ignoring anomaly reports, the sub-committee declared the seals '100% indestructible and flawless.' What phenomenon (Chapter 5) explains this radicalization of opinion?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Group Polarization driven by Persuasive Arguments Theory (PAT) and Common Knowledge information sampling bias",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Audience inhibition",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The bystander apathy effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Triplett's dynamogenic factor",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Pooling one-sided persuasive arguments polarizes group decisions toward extreme, uncritical confidence.",
-      "xpReward": 25,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q6",
-      "type": "multiple_choice",
-      "question": "Scenario Continuation: If just ONE other senior engineer had stood up beside Elena during the board review and declared: 'The valve calculations are flawed and I refuse to launch,' what would Milgram's Variation 17 and Asch's dissenter studies predict would happen?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Elena's conformity would plummet and the authority's coercive hold would collapse, empowering others to speak up",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The entire room would attack the dissenter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Obedience would rise to 100%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The dissenter would be instantly forgotten",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "A single peer dissenter shatters unanimity, reducing conformity by 85% and dropping obedience to authority down to 10%.",
-      "xpReward": 25,
-      "difficulty": 2
-    },
-    {
-      "id": "sq2_q7",
-      "type": "multiple_choice",
-      "question": "Mastery Synthesis: What structured decision protocol from Chapter 5 should the aerospace agency mandate to guarantee that critical unshared data like Elena's valve report is never suppressed in future mission reviews?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A Gary Klein Pre-Mortem combined with Nominal Group Technique private voting before verbal debate",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A mandatory open-voice vote led by the Chief Director",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Allowing only executives with over 20 years of seniority to speak",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Conducting all reviews in total darkness using anonymous avatars",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "A pre-mortem legitimizes risk identification, while NGT ensures private independent evaluation before social pressure can intervene.",
-      "xpReward": 25,
-      "difficulty": 2
+      "explanation": "Open leadership, structured dissent, and outside review counter groupthink pressures.",
+      "xpReward": 15,
+      "difficulty": 1
     }
   ]
 }

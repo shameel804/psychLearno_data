@@ -1,99 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_8",
-  "title": "The Medial Temporal Lobe Circuitry & Patient H.M.",
-  "description": "Deconstruct Scoville & Milner's anatomical findings, the trisynaptic circuit, and relational memory binding in the hippocampus.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Neural Anatomy",
+  "title": "Classical Mnemonics: Method of Loci, Pegs & Keywords",
+  "description": "Harness spatial memory, bizarre imagery, acronyms, and phonetic links.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Mnemonic Systems",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Anatomy of the Medial Temporal Lobe (MTL) 🧠",
-      "content": "# The Crossroads of Memory\n\nWhen neurosurgeon William Scoville and neuropsychologist Brenda Milner published their 1957 case study of **Patient H.M.**, they localized the biological epicenter of conscious memory to the **Medial Temporal Lobe (MTL)**.\n\nThe MTL is not a single structure; it is an integrated cortical hierarchy:\n1. **Hippocampus Proper**: Composed of Cornu Ammonis subfields (CA1, CA2, CA3) and the Dentate Gyrus.\n2. **Entorhinal Cortex (EC)**: The major bidirectional gateway bridging neocortex and hippocampus.\n3. **Perirhinal Cortex (PRC)**: Processes 'what' an item is (object identity, familiarity).\n4. **Parahippocampal Cortex (PHC)**: Processes 'where' an item is (spatial layout, environmental context).\n\n### The Classical Trisynaptic Circuit:\nInformation flows in an orderly loop through the hippocampus:\n* **Neocortical Inputs** -> Perirhinal / Parahippocampal Cortex -> Entorhinal Cortex.\n* **Synapse 1 (Perforant Path)**: Entorhinal neurons project to granule cells in the **Dentate Gyrus**.\n* **Synapse 2 (Mossy Fibers)**: Dentate Gyrus granule cells project to pyramidal neurons in **CA3**.\n* **Synapse 3 (Schaffer Collaterals)**: CA3 pyramidal neurons project to pyramidal neurons in **CA1**.\n* **Output**: CA1 projects to the **Subiculum**, which sends consolidated outputs back through the Entorhinal Cortex to the Neocortex!"
+      "title": "Why Mnemonics Work",
+      "content": "**Mnemonics** are not magic—they convert arbitrary, hard-to-remember items into **organized, visual, and distinctive retrieval cues**:\n\n- **Method of Loci (Memory Palace):** Anchors vivid images onto familiar spatial landmarks along a mental route (recruiting hippocampal spatial-navigation circuits).\n- **Peg-Word System:** Links numbers to rhyming pegs (*1 = bun, 2 = shoe, 3 = tree...*) for random-access numbered lists.\n- **Keyword Method:** Links foreign vocabulary sound + meaning via an interactive picture."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Check: The Trisynaptic Circuit ⚡",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "What is the correct sequential pathway of neural transmission through the hippocampal trisynaptic circuit?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Entorhinal Cortex (Perforant Path) -> Dentate Gyrus (Mossy Fibers) -> CA3 (Schaffer Collaterals) -> CA1 -> Subiculum",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Dentate Gyrus -> Entorhinal Cortex -> Spinal Cord -> CA1",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "CA1 -> Dentate Gyrus -> Cerebellum -> Optic Nerve",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Occipital Cortex -> Amygdala -> Caudate Nucleus -> CA3",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Information enters from the entorhinal cortex via the perforant path to dentate gyrus, projects via mossy fibers to CA3, and then via Schaffer collaterals to CA1.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Binding Function: Binding Items in Context (BIC) 🔗",
-      "content": "## How the MTL Constructs an Episode\n\nHow does your brain bind the image of your friend's face with the coffee shop you were sitting in yesterday? Neuroscientists explain this via the **Binding of Items and Context (BIC) Model** (Diana, Yonelinas, & Ranganath, 2007):\n\n* **Perirhinal Cortex (PRC)** receives processed sensory inputs from ventral visual pathways, representing **Item Information** ('Who/What'). Damage to PRC disrupts item familiarity.\n* **Parahippocampal Cortex (PHC)** receives spatial inputs from dorsal pathways, representing **Context Information** ('Where/When'). Damage to PHC disrupts spatial scene recognition.\n* **Hippocampus** acts as the master relational binder: it receives convergent item and context streams and **binds them into an integrated episodic event**! Upon partial cue presentation, the hippocampus executes **Pattern Completion**, reactivating the entire original neocortical sensory ensemble!"
+      "title": "What Memory Champions Actually Do",
+      "content": "Eleanor Maguire's fMRI scans of World Memory Champions showed they had **normal brain anatomy**, not photographic brains—instead, 90% used the **method of loci**, activating spatial-navigation areas (parietal cortex & posterior hippocampus) even while memorizing playing cards or digits!"
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Check: The BIC Model 🧭",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "According to the Binding of Items and Context (BIC) model of medial temporal lobe function, what specific computational role is executed by the hippocampus proper?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Binding item representations from the perirhinal cortex with spatial contextual representations from the parahippocampal cortex",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Controlling reflexive pupillary dilation in response to light",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Storing long-term motor skills like bicycle riding",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Generating olfactory pheromones",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The hippocampus binds divergent 'item' and 'context' streams into a unified relational episodic representation.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Pattern Separation vs. Pattern Completion 🧩",
-      "content": "## Two Miracles of Hippocampal Computation\n\n* **Pattern Separation (Dentate Gyrus)**: Taking two highly similar experiences (e.g., parking your car in parking lot row 4 today vs row 5 yesterday) and transforming them into distinctly non-overlapping neural codes so they do not blur together.\n* **Pattern Completion (CA3 Auto-Associative Network)**: Taking a tiny partial sensory cue (hearing two seconds of a song) and instantly reconstructing the entire memory of your summer road trip!"
+      "title": "Acronyms vs. Deep Comprehension",
+      "content": "Acronyms (like *OCEAN* for the Big Five) are great retrieval hooks for lists, yet they must be paired with deep conceptual understanding so you know *what* each letter means."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Test mnemonic principles.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "What did Eleanor Maguire's fMRI study of World Memory Champions reveal?",
+        "options": [
+          { "id": "opt1", "text": "They possessed normal intelligence and brain structure, yet recruited spatial-navigation regions via the method of loci", "isCorrect": true },
+          { "id": "opt2", "text": "They had twice as many neurons as average humans", "isCorrect": false },
+          { "id": "opt3", "text": "They used passive rereading exclusively", "isCorrect": false },
+          { "id": "opt4", "text": "They relied only on iconic memory", "isCorrect": false }
+        ],
+        "explanation": "Training in spatial mnemonic strategies—not innate structural freakishness—drove their extraordinary recall.",
+        "xpReward": 10
+      }
     }
   ]
 }

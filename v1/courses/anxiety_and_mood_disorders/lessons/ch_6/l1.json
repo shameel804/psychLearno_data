@@ -1,91 +1,40 @@
 {
   "id": "l1",
   "chapterId": "ch_6",
-  "title": "Mania vs. Hypomania: The Bipolar Spectrum",
-  "description": "Deconstruct the DIG FAST symptom framework, compare manic vs hypomanic thresholds, and master Bipolar I vs Bipolar II differentiation.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Bipolar Phenomenology",
+  "title": "HPA Axis Dysregulation & Chronic Stress Neurotoxicity",
+  "description": "Trace CRH, ACTH, cortisol feedback loops, and hippocampal glucocorticoid receptor impairment.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Neuroendocrinology",
   "slides": [
     {
-      "id": "s_ch6_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "Deconstructing Mania: The DIG FAST Mnemonic 🚀",
-      "content": "# The Phenomenology of Mania\n\nA **Manic Episode** is defined by a distinct period of abnormally and persistently elevated, expansive, or irritable mood and abnormally and persistently increased goal-directed activity or energy, lasting **at least 1 week** (or any duration if hospitalization is necessary).\n\n### The Clinical DIG FAST Diagnostic Mnemonic:\n| Letter | Manic Symptom | Clinical Manifestation |\n| :--- | :--- | :--- |\n| **D** | **Distractibility** | Attention easily drawn to irrelevant, trivial external stimuli |\n| **I** | **Indiscretion** | Excessive involvement in high-risk activities with painful consequences (buying sprees, sexual indiscretions, reckless investments) |\n| **G** | **Grandiosity** | Inflated self-esteem ranging from uncritical self-confidence to grandiose delusions (e.g., claiming to possess divine messages) |\n| **F** | **Flight of Ideas** | Subjective experience that thoughts are racing; rapid shifts from topic to topic |\n| **A** | **Activity** Increase | Surge in goal-directed activity (working 20 hours straight on inventions) or psychomotor agitation |\n| **S** | **Sleep** Deficit | **Decreased need for sleep** (feels fully refreshed, energized, and buzzing after only 2 hours) |\n| **T** | **Talkativeness** | Rapid, loud, unstoppable **pressured speech** that resists interruption |"
+      "title": "The Hypothalamic-Pituitary-Adrenal (HPA) Axis",
+      "content": "When a stressor is perceived, the amygdala activates the paraventricular nucleus of the hypothalamus, initiating a three-step endocrine cascade:\n1. Hypothalamus releases Corticotropin-Releasing Hormone (CRH).\n2. Anterior pituitary releases Adrenocorticotropic Hormone (ACTH) into the bloodstream.\n3. Adrenal cortex secretes Cortisol (glucocorticoid), mobilizing glucose, suppressing non-essential digestion/immunity, and sharpening short-term vigilance.\n\nNormally, rising cortisol binds to glucocorticoid receptors (GR) in the hippocampus and hypothalamus, shutting off CRH and ACTH via negative feedback."
     },
     {
-      "id": "s_ch6_l1_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Glucocorticoid Resistance & Hippocampal Atrophy",
+      "content": "In severe melancholic depression and chronic anxiety/PTSD, prolonged stress causes HPA axis dysregulation:\n• Glucocorticoid receptors in the hippocampus desensitize or downregulate, impairing negative feedback (demonstrated by non-suppression on the Dexamethasone Suppression Test).\n• Sustained hypercortisolemia retracts dendritic branches in the CA3 region of the hippocampus and suppresses adult neurogenesis, producing measurable hippocampal volume reductions in recurrent MDD.\n\nImportantly, successful antidepressant treatment or remission restores hippocampal neurogenesis and normalizes HPA feedback."
+    },
+    {
+      "id": "s3",
       "type": "quiz",
-      "title": "Quick Check: Sleep Deficit in Mania ⚡",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your grasp of HPA axis feedback in mood disorders.",
       "quizData": {
         "id": "q_ch6_l1_1",
         "type": "multiple_choice",
-        "question": "What is the critical clinical difference between the sleep disturbance seen in Major Depression versus that seen in a Manic Episode?",
+        "question": "Which brain region normally provides key negative-feedback inhibition to shut down the HPA axis when cortisol levels rise?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Depressed patients suffer insomnia and feel exhausted, whereas manic patients experience a decreased NEED for sleep and feel fully energized on 2 hours",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Manic patients sleep 18 hours per day without waking",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Depressed patients never experience any changes in sleep architecture",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "There is zero clinical difference between the two presentations",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Hippocampus", "isCorrect": true },
+          { "id": "b", "text": "Cerebellar tonsils", "isCorrect": false },
+          { "id": "c", "text": "Primary visual cortex", "isCorrect": false },
+          { "id": "d", "text": "Medullary pyramids", "isCorrect": false }
         ],
-        "explanation": "Depressed insomnia involves longing for sleep but inability to rest, leaving the patient exhausted. Mania involves a true decreased need for sleep—the individual feels vibrantly energetic despite minimal rest.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch6_l1_3",
-      "type": "text",
-      "title": "Bipolar I vs. Bipolar II: The Definitive Thresholds ⚖️",
-      "content": "## Navigating the Bipolar Spectrum\n\n| Diagnostic Category | Core Manic / Hypomanic Requirements | Depressive Episode Requirements | Functional Impact & Psychosis |\n| :--- | :--- | :--- | :--- |\n| **Bipolar I Disorder** | At least **ONE full Manic Episode** (lasting $\\ge 1$ week or requiring hospitalization) | Major depressive episodes are common but **NOT strictly required** by DSM-5 | Severe impairment in work/social life; **psychotic features** may occur; hospitalization often needed |\n| **Bipolar II Disorder** | At least one **Hypomanic Episode** (lasting $\\ge 4$ consecutive days) | At least **ONE Major Depressive Episode is strictly MANDATORY** | Hypomania causes uncharacteristic change without severe impairment; **NO psychosis during hypomania** |\n\n### The Golden Diagnostic Rules:\n1. If a patient has **ever experienced psychosis** during an elevated mood episode $\\rightarrow$ Diagnosed as **Bipolar I** (hypomania by definition cannot have psychosis).\n2. If an elevated mood episode **requires hospitalization** $\\rightarrow$ Automatically classified as **Bipolar I**."
-    },
-    {
-      "id": "s_ch6_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Bipolar I vs. Bipolar II 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch6_l1_2",
-        "type": "multiple_choice",
-        "question": "A patient experiences an elevated mood episode with racing thoughts and grandiose ideas, but begins hearing auditory hallucinations of angels commanding them to buy skyscrapers. Why can this NOT be diagnosed as Bipolar II?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The presence of psychotic features automatically categorizes the episode as full mania, establishing a diagnosis of Bipolar I",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Bipolar II can only be diagnosed in patients over age 65",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Hallucinations prove the patient has generalized anxiety disorder",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Auditory hallucinations are exclusively seen in unipolar dysthymia",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "By definition in DSM-5-TR, if psychotic symptoms (delusions or hallucinations) occur during an elevated mood episode, the episode is classified as manic, which confers a diagnosis of Bipolar I.",
+        "explanation": "Hippocampal glucocorticoid receptors sense rising cortisol and inhibit hypothalamic CRH release; chronic stress impairs this brake.",
         "xpReward": 10
       }
     }

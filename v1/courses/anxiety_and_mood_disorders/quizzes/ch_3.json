@@ -1,668 +1,284 @@
 {
   "id": "quiz_ch_3",
   "chapterId": "ch_3",
-  "title": "Chapter 3 Mastery Quiz: Panic Disorder & Interoceptive Conditioning",
-  "description": "Assess your knowledge of panic attack phenomenology, Clark's cognitive spiral, interoceptive exposure, and medical rule-outs.",
+  "title": "Chapter 3 Mastery Quiz",
+  "description": "Assess your mastery of Specific Phobias, Social Anxiety Disorder, Separation Anxiety, Selective Mutism, and Exposure Science.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch3_q1",
+      "id": "q1",
       "type": "multiple_choice",
-      "question": "What is the defining clinical temporal profile of a panic attack according to DSM-5-TR?",
+      "question": "Which of the following is NOT one of the five DSM-5 Specific Phobia specifiers?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "An abrupt surge of intense fear or intense discomfort that peaks within minutes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A low-grade feeling of dread that builds gradually over 72 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A continuous physiological tremor that lasts for 6 months without stopping",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An acute confusional state occurring exclusively during REM dreaming",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Social Evaluation", "isCorrect": true },
+        { "id": "b", "text": "Animal", "isCorrect": false },
+        { "id": "c", "text": "Natural Environment", "isCorrect": false },
+        { "id": "d", "text": "Blood-Injection-Injury", "isCorrect": false }
       ],
-      "explanation": "A panic attack is defined as an abrupt surge of fear reaching its peak crescendo within minutes.",
+      "explanation": "The five DSM-5 Specific Phobia specifiers are Animal, Natural Environment, Blood-Injection-Injury, Situational, and Other; social evaluation fear is Social Anxiety Disorder.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q2",
+      "id": "q2",
       "type": "multiple_choice",
-      "question": "How many of the 13 DSM-5-TR somatic and cognitive symptoms are required to classify an episode as a full panic attack?",
+      "question": "What does Seligman's Preparedness Theory explain?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "At least 4 symptoms",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "At least 10 symptoms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Only 1 symptom if it involves chest pain",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All 13 symptoms simultaneously",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Why humans rapidly acquire fears of evolutionarily dangerous stimuli (snakes, heights) more easily than modern hazards (cars, outlets)", "isCorrect": true },
+        { "id": "b", "text": "Why all phobias are caused by prenatal vitamin deficiency", "isCorrect": false },
+        { "id": "c", "text": "Why exposure therapy always fails for animal phobias", "isCorrect": false },
+        { "id": "d", "text": "Why adult separation anxiety lasts under 2 weeks", "isCorrect": false }
       ],
-      "explanation": "A full-symptom panic attack requires at least 4 of the 13 characteristic symptoms; fewer than 4 is classified as a limited-symptom attack.",
+      "explanation": "Evolutionary preparedness biases associative fear learning toward ancestral survival threats.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q3",
+      "id": "q3",
       "type": "multiple_choice",
-      "question": "Which of the following is considered a cognitive symptom of a panic attack rather than a somatic symptom?",
+      "question": "In Mineka's classic rhesus monkey experiments, lab-reared monkeys learned to fear snakes by watching wild monkeys react fearfully, but did NOT learn to fear:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Fear of losing control or 'going crazy'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Palpitations and accelerated heart rate",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Paresthesias (numbness or tingling)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Shortness of breath (dyspnea)",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Flowers", "isCorrect": true },
+        { "id": "b", "text": "Toy crocodiles", "isCorrect": false },
+        { "id": "c", "text": "Other snakes", "isCorrect": false },
+        { "id": "d", "text": "Predatory reptiles", "isCorrect": false }
       ],
-      "explanation": "Fear of dying and fear of losing control/going crazy are the two primary cognitive symptoms in the 13 DSM criteria.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q4",
-      "type": "multiple_choice",
-      "question": "What distinguishes 'Unexpected' (uncued) panic attacks from 'Expected' (cued) panic attacks?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Unexpected attacks strike out of the blue with no identifiable situational trigger, while expected attacks have an obvious trigger",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Unexpected attacks only occur in veterinary medicine",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Expected attacks have zero autonomic physical symptoms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Unexpected attacks only occur after ingesting poison",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Recurrent unexpected panic attacks are mandatory for the diagnosis of Panic Disorder.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch3_q5",
-      "type": "multiple_choice",
-      "question": "During which sleep stage do nocturnal panic attacks typically erupt?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Non-REM Stage 3 (slow-wave delta) sleep",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Vivid REM (rapid eye movement) dream sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The transition between waking and Stage 1 sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Only during daytime naps",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Nocturnal panic attacks occur during deep non-REM delta sleep, distinguishing them from REM nightmare awakenings.",
+      "explanation": "Monkeys rapidly acquired observational fear to snakes/crocodiles but not to evolutionarily neutral stimuli like flowers.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q6",
+      "id": "q4",
       "type": "multiple_choice",
-      "question": "According to Donald Klein's Suffocation False Alarm Theory, what triggers the brainstem suffocation monitor to fire a panic surge?",
+      "question": "What physiological sequence characterizes the diphasic response in Blood-Injection-Injury (BII) phobia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hypersensitive medullary chemoreceptors detecting transient elevations in arterial carbon dioxide (CO2) or brain lactate",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sudden drops in room air temperature below freezing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Excessive oxygen saturation above 100% in muscle tissue",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A sudden loss of all cerebrospinal fluid",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Brief initial increase in heart rate/blood pressure followed by an abrupt vasovagal drop leading to fainting", "isCorrect": true },
+        { "id": "b", "text": "Steady, sustained hypertension for 4 hours", "isCorrect": false },
+        { "id": "c", "text": "Immediate vasovagal drop with zero initial sympathetic rise", "isCorrect": false },
+        { "id": "d", "text": "Acute hyperglycemia followed by fever", "isCorrect": false }
       ],
-      "explanation": "Klein proposed that hypersensitive brainstem CO2 monitors misinterpret minor metabolic shifts as impending suffocation.",
+      "explanation": "BII phobia uniquely features an initial sympathetic surge followed by parasympathetic vasovagal rebound.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q7",
+      "id": "q5",
       "type": "multiple_choice",
-      "question": "In David M. Clark's cognitive model of panic, what is the critical cognitive catalyst that triggers the panic spiral?",
+      "question": "What is the core feared outcome in Social Anxiety Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Catastrophically misinterpreting benign bodily sensations as signs of immediate medical or mental disaster",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Suppression of all memories related to childhood",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A total lack of interest in social activities",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Believing that one is destined to win a lottery",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Negative evaluation, scrutiny, humiliation, or rejection by others", "isCorrect": true },
+        { "id": "b", "text": "Inability to escape a bridge during a sudden heart attack", "isCorrect": false },
+        { "id": "c", "text": "Contamination by invisible bacteria", "isCorrect": false },
+        { "id": "d", "text": "Losing an attachment figure in a car crash", "isCorrect": false }
       ],
-      "explanation": "Clark showed panic is ignited when normal physical sensations (e.g. skipped beat, dizziness) are appraised as impending death or stroke.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q8",
-      "type": "multiple_choice",
-      "question": "A patient walking up a flight of stairs notices their heart rate at 120 bpm and immediately thinks: 'I am having a fatal heart attack.' What cognitive process is this?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Catastrophic misinterpretation of benign physiological arousal",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Delusional parasitosis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Dissociative identity fragmentation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Normal athletic self-monitoring",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Misinterpreting exertion-induced tachycardia as acute myocardial infarction is the archetypal catastrophic cognitive appraisal.",
+      "explanation": "Fear of negative social evaluation or showing anxiety symptoms that lead to embarrassment defines Social Anxiety Disorder.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q9",
+      "id": "q6",
       "type": "multiple_choice",
-      "question": "What is 'Interoceptive Conditioning' in Panic Disorder?",
+      "question": "Which medication is sometimes prescribed PRN (as needed) strictly for the 'performance only' specifier of Social Anxiety Disorder (e.g., musicians or public speakers) to blunt tremor and tachycardia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Classical conditioning where internal visceral bodily sensations become conditioned stimuli (CS) triggering acute panic alarms",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Learning to drive an automobile while blindfolded",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Operant conditioning of skeletal muscles during Olympic gymnastics",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Conditioning an animal to salivate at the sound of a metronome",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Propranolol (a beta-blocker)", "isCorrect": true },
+        { "id": "b", "text": "Lithium carbonate", "isCorrect": false },
+        { "id": "c", "text": "Haloperidol", "isCorrect": false },
+        { "id": "d", "text": "Disulfiram", "isCorrect": false }
       ],
-      "explanation": "Interoceptive conditioning occurs when internal sensations (racing heart, dizziness) become conditioned triggers for panic.",
+      "explanation": "Beta-blockers like propranolol block peripheral beta-adrenergic receptors, reducing tremor, sweating, and palpitations during isolated performances.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q10",
+      "id": "q7",
       "type": "multiple_choice",
-      "question": "Which of the following demonstrates 'interoceptive avoidance'?",
+      "question": "In Clark and Wells's cognitive model of Social Anxiety Disorder, what is 'post-event processing'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Refusing to drink coffee, run up stairs, or enter warm saunas to avoid experiencing elevated heart rate or sweating",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Refusing to speak in public due to fear of embarrassment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Avoiding dogs due to fear of bites",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Avoiding washing dishes due to skin dryness",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Ruminative, negatively biased replaying of a social interaction afterward, reinforcing shame and future avoidance", "isCorrect": true },
+        { "id": "b", "text": "Objective video review with a therapist", "isCorrect": false },
+        { "id": "c", "text": "Memory loss following a panic attack", "isCorrect": false },
+        { "id": "d", "text": "Celebrating social successes after every party", "isCorrect": false }
       ],
-      "explanation": "Interoceptive avoidance targets activities and substances that produce internal visceral sensations resembling panic.",
+      "explanation": "Post-event processing ('the post-mortem') focuses selectively on perceived flaws, strengthening negative self-beliefs.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q8",
+      "type": "multiple_choice",
+      "question": "How long must Separation Anxiety Disorder symptoms persist to meet DSM-5 criteria in children/adolescents versus adults?",
+      "options": [
+        { "id": "a", "text": "At least 4 weeks in children/adolescents; typically ≥ 6 months in adults", "isCorrect": true },
+        { "id": "b", "text": "At least 6 months in children; ≥ 2 weeks in adults", "isCorrect": false },
+        { "id": "c", "text": "At least 1 year in both children and adults", "isCorrect": false },
+        { "id": "d", "text": "Separation anxiety cannot be diagnosed in adults", "isCorrect": false }
+      ],
+      "explanation": "DSM-5 sets a ≥ 4-week duration for youth and ≥ 6 months for adults.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q9",
+      "type": "true_false",
+      "question": "True or False: Children with Selective Mutism refuse to speak in school primarily out of oppositional defiance rather than anxiety.",
+      "options": [
+        { "id": "a", "text": "True", "isCorrect": false },
+        { "id": "b", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "Selective Mutism is an anxiety disorder closely tied to Social Anxiety Disorder, not intentional defiance.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q11",
+      "id": "q10",
       "type": "multiple_choice",
-      "question": "What physiological mechanism causes dizziness, lightheadedness, and tingling in the hands during acute hyperventilation?",
+      "question": "Why does DSM-5 exclude the first month of school when assessing Selective Mutism?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Excessive exhalation of CO2 causes respiratory alkalosis and cerebral vasoconstriction, temporarily reducing cerebral blood flow",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sudden arterial rupture in the cerebral cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Acute systemic destruction of red blood cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Instant conversion of blood glucose into lactic acid",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Transient shyness and reluctance to speak during initial school adjustment is developmentally common", "isCorrect": true },
+        { "id": "b", "text": "Children do not have vocal cords in the first month", "isCorrect": false },
+        { "id": "c", "text": "Teachers are not allowed to talk during the first month", "isCorrect": false },
+        { "id": "d", "text": "Selective Mutism only begins in adulthood", "isCorrect": false }
       ],
-      "explanation": "Blowing off carbon dioxide creates hypocapnia and blood alkalosis, causing benign cerebral vasoconstriction and paresthesias.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q12",
-      "type": "multiple_choice",
-      "question": "What is the primary objective of deliberate hyperventilation or straw-breathing exercises in interoceptive exposure therapy?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "To provoke feared somatic sensations in a safe setting so the patient learns sensations are uncomfortable but not dangerous",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "To permanently increase lung vital capacity for marathon racing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "To induce unconsciousness so the therapist can administer hypnosis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "To test whether the patient has chronic asthma",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Interoceptive exposures deliberately induce visceral cues to violate catastrophic predictions and build distress tolerance.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q13",
-      "type": "multiple_choice",
-      "question": "Why is actual vasovagal fainting (syncope) physiologically near-impossible during a typical panic attack?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Panic causes a surge in sympathetic activity and a rise in blood pressure and heart rate, whereas fainting requires a drop in blood pressure",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Fainting only occurs in individuals under the age of 10",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Panic attacks paralyze the skeletal muscles, preventing the body from falling",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Adrenaline prevents the brain from losing oxygen under any circumstances",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Fainting requires hypotension and cerebral hypoperfusion; panic sympathetic surges raise arterial pressure, preventing syncope.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q14",
-      "type": "multiple_choice",
-      "question": "Which medical condition is characterized by an abnormal re-entrant electrical pathway causing 'light-switch' sudden tachycardia of 160-220 bpm?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Paroxysmal Supraventricular Tachycardia (PSVT)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Generalized Anxiety Disorder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Major Depressive Disorder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Mitral Valve Regurgitation",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "PSVT is a true cardiac arrhythmia that starts and stops instantaneously, distinguishing it from crescendo panic tachycardia.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch3_q15",
-      "type": "multiple_choice",
-      "question": "How does a 12-lead EKG and Holter monitor help in the differential diagnosis of Panic Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They rule out true paroxysmal arrhythmias (such as PSVT, atrial fibrillation, or Wolff-Parkinson-White syndrome)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They measure the exact concentration of serotonin in the brain",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They determine whether the patient has repressed childhood memories",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They verify whether the patient is telling the truth during therapy",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Holter monitoring captures rhythm during episodes to confirm sinus tachycardia (benign panic) versus cardiac arrhythmia.",
+      "explanation": "Temporary quietness in a brand-new school environment is normative and should not be pathologized as Selective Mutism.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q16",
+      "id": "q11",
       "type": "multiple_choice",
-      "question": "What is the primary neurochemical consequence of caffeine intoxication that can precipitate panic attacks in vulnerable individuals?",
+      "question": "Which infant temperament identified by Jerome Kagan strongly predicts later Social Anxiety Disorder?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Antagonism of adenosine receptors, which stimulates central catecholamine release and adrenergic arousal",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Selective activation of GABA chloride channels",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete destruction of brainstem serotonin neurons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Depletion of blood glucose in the liver",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Behavioral inhibition (fearful withdrawal from unfamiliar people and novelty)", "isCorrect": true },
+        { "id": "b", "text": "High sensation-seeking", "isCorrect": false },
+        { "id": "c", "text": "Callous-unemotional traits", "isCorrect": false },
+        { "id": "d", "text": "Hyperthymic temperament", "isCorrect": false }
       ],
-      "explanation": "Caffeine blocks adenosine (the brain's natural calming agent), driving central nervous system adrenergic excitation.",
+      "explanation": "Behaviorally inhibited toddlers show elevated amygdala reactivity to novelty and higher rates of adolescent social anxiety.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q17",
+      "id": "q12",
       "type": "multiple_choice",
-      "question": "Why does abrupt discontinuation of long-term benzodiazepine medication produce severe rebound panic and potential seizures?",
+      "question": "In Craske's Inhibitory Learning approach to exposure therapy, what is the most important target during an exposure trial?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Chronic use downregulates GABAA receptors; sudden removal eliminates GABAergic inhibition, triggering massive uninhibited central excitability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Benzodiazepines convert into adrenaline upon cessation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The liver permanently stops metabolizing glucose",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It triggers immediate autoimmune destruction of the heart",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Maximizing expectancy violation (disconfirming the client's catastrophic prediction)", "isCorrect": true },
+        { "id": "b", "text": "Ensuring SUDS drops to zero before ending every trial", "isCorrect": false },
+        { "id": "c", "text": "Encouraging the client to use distraction and rescue pills", "isCorrect": false },
+        { "id": "d", "text": "Repeating the exact same stimulus in only one room", "isCorrect": false }
       ],
-      "explanation": "Abrupt cessation removes positive allosteric GABA modulation, leaving the hyperexcitable nervous system vulnerable to rebound storm.",
+      "explanation": "Research shows expectancy violation and stimulus/context variability predict long-term retention better than within-session SUDS habituation alone.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch3_q18",
+      "id": "q13",
       "type": "multiple_choice",
-      "question": "What additional diagnostic requirement must be met in DSM-5-TR to diagnose Panic Disorder following recurrent unexpected panic attacks?",
+      "question": "What is 'affect labeling' during exposure therapy, and how does it work?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "At least 1 month of persistent concern about additional attacks or maladaptive change in behavior related to the attacks",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "At least 6 months of continuous hospitalization in an ICU",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Documented loss of memory for all personal relationships",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A minimum of 5 emergency room visits verified by billing records",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Putting feelings into words ('I feel anxious'), which recruits right ventrolateral PFC regulation over the amygdala", "isCorrect": true },
+        { "id": "b", "text": "Ignoring all emotions and pretending to feel calm", "isCorrect": false },
+        { "id": "c", "text": "Using benzodiazepines to numb emotional awareness", "isCorrect": false },
+        { "id": "d", "text": "Diagnosing friends during social gatherings", "isCorrect": false }
       ],
-      "explanation": "Criterion B requires at least 1 month of persistent worry about future attacks/consequences or significant avoidance changes.",
+      "explanation": "Affect labeling engages prefrontal linguistic control and enhances inhibitory extinction learning.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "q14",
+      "type": "multiple_choice",
+      "question": "Which technique combines two feared conditioned cues simultaneously during exposure to strengthen extinction?",
+      "options": [
+        { "id": "a", "text": "Deepened extinction", "isCorrect": true },
+        { "id": "b", "text": "Thought suppression", "isCorrect": false },
+        { "id": "c", "text": "Systematic avoidance", "isCorrect": false },
+        { "id": "d", "text": "Aversive flooding with safety behaviors", "isCorrect": false }
+      ],
+      "explanation": "Deepened extinction pairs multiple extinguished or feared cues together to produce a larger prediction-error violation.",
+      "xpReward": 10,
+      "difficulty": 3
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "question": "Why is video feedback effective in CBT for Social Anxiety Disorder?",
+      "options": [
+        { "id": "a", "text": "It confronts the client's distorted mental self-image with objective evidence that their anxiety looks far less visible than they felt", "isCorrect": true },
+        { "id": "b", "text": "It teaches clients how to memorize scripted speeches", "isCorrect": false },
+        { "id": "c", "text": "It induces vasovagal syncope safely", "isCorrect": false },
+        { "id": "d", "text": "It replaces the need for real-world social exposures", "isCorrect": false }
+      ],
+      "explanation": "Comparing pre-viewing predictions ('I looked visibly trembling') against the actual video corrects distorted interoceptive-based self-impressions.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q16",
+      "type": "true_false",
+      "question": "True or False: Progressive muscle relaxation is the safest and most effective standalone technique to prevent fainting in Blood-Injection-Injury phobia.",
+      "options": [
+        { "id": "a", "text": "True", "isCorrect": false },
+        { "id": "b", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "Relaxation further lowers blood pressure and increases fainting risk; Applied Tension is used instead.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch3_q19",
+      "id": "q17",
       "type": "multiple_choice",
-      "question": "A patient in therapy spins in an office chair for 60 seconds to induce vestibular dizziness. What clinical technique is being applied?",
+      "question": "What is 'stimulus fading' in the behavioral treatment of Selective Mutism?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Interoceptive Exposure",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Systematic Desensitization to heights",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Eye Movement Desensitization and Reprocessing (EMDR)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Autogenic Biofeedback",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Gradually introducing a new person (e.g., teacher or peer) into a setting where the child already speaks comfortably with a parent", "isCorrect": true },
+        { "id": "b", "text": "Punishing the child whenever they whisper", "isCorrect": false },
+        { "id": "c", "text": "Removing the child from school for 2 years", "isCorrect": false },
+        { "id": "d", "text": "Administering high-dose antipsychotics", "isCorrect": false }
       ],
-      "explanation": "Chair spinning is a standardized interoceptive exposure exercise designed to induce vestibular disorientation and challenge dizziness fears.",
+      "explanation": "Stimulus fading transfers comfortable speech from a safe partner/setting to new listeners in small, low-anxiety steps.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "ch3_q20",
+      "id": "q18",
       "type": "multiple_choice",
-      "question": "What cognitive distortion is illustrated when a patient believes that feeling detached from reality (derealization) means they are developing schizophrenia?",
+      "question": "Which diagnostic feature distinguishes Situational Specific Phobia (e.g., fear of elevators) from Agoraphobia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Catastrophizing / Emotional reasoning",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Selective abstraction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Personalization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Dichotomous perfectionism",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Specific Phobia focuses on a single situation (e.g., elevators crashing), whereas Agoraphobia requires ≥ 2 of 5 situations feared due to difficulty escaping/getting help", "isCorrect": true },
+        { "id": "b", "text": "Specific Phobia never causes panic attacks", "isCorrect": false },
+        { "id": "c", "text": "Agoraphobia only involves fear of elevators", "isCorrect": false },
+        { "id": "d", "text": "Specific Phobia lasts under 1 week", "isCorrect": false }
       ],
-      "explanation": "Derealization is a harmless physiological consequence of hyperventilation; assuming it indicates impending psychosis is catastrophizing.",
+      "explanation": "Number of feared situational domains (≥ 2 of 5) and the underlying fear (escape/help vs. direct harm like crashing/falling) separate them.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "ch3_q21",
+      "id": "q19",
       "type": "multiple_choice",
-      "question": "Which of the following is considered an evidence-based first-line psychotherapeutic treatment for Panic Disorder?",
+      "question": "In Ost's One-Session Treatment for Specific Phobia, approximately what percentage of patients show clinically significant improvement after a single ~3-hour massed exposure session?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Cognitive Behavioral Therapy (CBT) incorporating interoceptive exposure and cognitive restructuring",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Long-term psychoanalysis focusing on dream symbology",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Subliminal audio recording therapy during sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Client-centered supportive therapy without behavioral exposure",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "80–90%", "isCorrect": true },
+        { "id": "b", "text": "5–10%", "isCorrect": false },
+        { "id": "c", "text": "20%", "isCorrect": false },
+        { "id": "d", "text": "0% — massed exposure never works", "isCorrect": false }
       ],
-      "explanation": "CBT combining cognitive restructuring with in vivo and interoceptive exposure is the gold-standard treatment for Panic Disorder.",
+      "explanation": "Ost's intensive 3-hour participant-modeling + exposure protocol demonstrates 80–90% response rates for circumscribed phobias.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
-      "id": "ch3_q22",
+      "id": "q20",
       "type": "multiple_choice",
-      "question": "What is the clinical term for a panic attack that presents with fewer than 4 of the 13 DSM somatic and cognitive symptoms?",
+      "question": "A 29-year-old man experiences intense panic whenever he has to leave his wife for business trips, constantly calls her to ensure she hasn't died in an accident, and refuses to sleep in hotel rooms alone for the past 10 months. What is the most accurate diagnosis?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A limited-symptom attack",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A pseudoseizure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A catatonic stupor",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An atypical manic episode",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Separation Anxiety Disorder", "isCorrect": true },
+        { "id": "b", "text": "Selective Mutism", "isCorrect": false },
+        { "id": "c", "text": "Specific Phobia, Natural Environment", "isCorrect": false },
+        { "id": "d", "text": "Social Anxiety Disorder, Performance Only", "isCorrect": false }
       ],
-      "explanation": "Episodes featuring 1 to 3 panic symptoms are classified as limited-symptom attacks.",
+      "explanation": "Excessive distress and fear of harm befalling a major attachment figure upon separation for ≥ 6 months in an adult meets DSM-5 criteria for Separation Anxiety Disorder.",
       "xpReward": 10,
       "difficulty": 1
     }

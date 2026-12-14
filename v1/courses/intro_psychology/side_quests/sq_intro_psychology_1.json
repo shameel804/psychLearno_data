@@ -1,190 +1,80 @@
 {
   "id": "sq_intro_psychology_1",
-  "title": "Midterm Challenge: Mind, Body & Scientific Rigor",
+  "title": "Research, Neurons & Brain Detective",
   "triggerChapterIndex": 1,
   "metadata": {
-    "type": "scenario_analysis"
+    "type": "case_study"
   },
   "questions": [
     {
-      "id": "sq1_q1",
+      "id": "sq_intro_psychology_1_q1",
       "type": "multiple_choice",
-      "question": "A clinical neuroscientist hypothesizes that a new memory-enhancing drug increases acetylcholine release in the hippocampus. In a double-blind trial, what serves as the Dependent Variable?",
+      "question": "A news headline claims 'Eating ice cream causes drowning!' because both rise sharply in July. What research error is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The dosage of the drug versus placebo administered",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The participants' scores on subsequent episodic memory retention tests",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The age and gender of the laboratory staff",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The brand of scanner used",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Confusing correlation with causation—summer heat is a confounding variable driving both", "isCorrect": true },
+        { "id": "opt2", "text": "Double-blind placebo bias", "isCorrect": false },
+        { "id": "opt3", "text": "Random assignment error", "isCorrect": false },
+        { "id": "opt4", "text": "Neuroplasticity", "isCorrect": false }
       ],
-      "explanation": "The dependent variable is the measured outcome behavior (memory test scores) hypothesized to be affected by the independent drug manipulation.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q2",
-      "type": "multiple_choice",
-      "question": "Scenario: Patient Marcus suffers localized brain damage following a motorcycle accident. He can easily understand everything his doctor says, but his speech is slow, halting, and missing grammar. What specific structure was damaged?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Broca's Area in the left frontal lobe",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Wernicke's Area in the left temporal lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Occipital visual association cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Medulla oblongata",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Non-fluent, telegraphic speech with intact comprehension is classic Broca's motor aphasia.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q3",
-      "type": "multiple_choice",
-      "question": "Scenario: A pharmaceutical company advertises a herbal beverage claiming it 'permanently detoxifies your synaptic vesicles without diet changes'. How would an empirical psychologist critique this claim?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Accept it immediately if a famous celebrity endorses it",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Demand peer-reviewed randomized controlled trials and check for falsifiability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Assume correlation equates to causation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Rely strictly on introspection to test it",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Scientific claims require empirical peer review, falsifiable testing, and randomized control groups.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q4",
-      "type": "multiple_choice",
-      "question": "Scenario: While exploring a dark alley, a sudden loud clang causes an immediate surge in adrenaline, dilated pupils, and tachycardia. Which branch of the nervous system orchestrated this response?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Parasympathetic Nervous System",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Sympathetic Nervous System",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Somatic Sensory division",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Central Spinal Cord reflex",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The sympathetic branch activates the physiological fight-or-flight mobilization.",
+      "explanation": "Correlation alone never proves cause-and-effect; a third variable (summer weather) explains both.",
       "xpReward": 20,
       "difficulty": 1
     },
     {
-      "id": "sq1_q5",
+      "id": "sq_intro_psychology_1_q2",
       "type": "multiple_choice",
-      "question": "Scenario: An experimental neurotoxin selectively inhibits voltage-gated sodium ($Na^+$) channels from opening on neuronal axons. What will happen to exposed neurons?",
+      "question": "In a neuron, which structure receives incoming chemical signals from neighboring cells?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They will generate constant continuous action potentials",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "They will be unable to depolarize and cannot fire action potentials",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Their myelin sheath will immediately double in thickness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They will convert into glial cells",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Dendrites", "isCorrect": true },
+        { "id": "opt2", "text": "Myelin sheath", "isCorrect": false },
+        { "id": "opt3", "text": "Axon terminal", "isCorrect": false },
+        { "id": "opt4", "text": "Cerebellum", "isCorrect": false }
       ],
-      "explanation": "Without sodium influx, the neuronal membrane cannot depolarize past threshold to initiate an action potential.",
-      "xpReward": 25,
-      "difficulty": 3
+      "explanation": "Dendrites branch outward to receive neurotransmitters across the synapse.",
+      "xpReward": 20,
+      "difficulty": 1
     },
     {
-      "id": "sq1_q6",
+      "id": "sq_intro_psychology_1_q3",
       "type": "multiple_choice",
-      "question": "Scenario: A split-brain patient is presented with the word 'RING' to their left visual field and 'KEY' to their right visual field. When asked what they saw, what will the patient verbalize?",
+      "question": "After a stressful near-miss in traffic, Maya's heart pounds and pupils widen. Which division of her nervous system activated?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'RING'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "'KEY'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "'RING-KEY'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They will be unable to speak at all",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Sympathetic nervous system", "isCorrect": true },
+        { "id": "opt2", "text": "Parasympathetic nervous system", "isCorrect": false },
+        { "id": "opt3", "text": "Somatic motor cortex only", "isCorrect": false },
+        { "id": "opt4", "text": "Visual occipital lobe", "isCorrect": false }
       ],
-      "explanation": "The right visual field sends information to the left hemisphere, where vocal speech centers reside, so the patient verbalizes 'KEY'.",
-      "xpReward": 25,
-      "difficulty": 3
+      "explanation": "The sympathetic division mobilizes fight-or-flight energy, while the parasympathetic division restores calm.",
+      "xpReward": 20,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_intro_psychology_1_q4",
+      "type": "multiple_choice",
+      "question": "Why do experiments use random assignment to place participants into treatment or control groups?",
+      "options": [
+        { "id": "opt1", "text": "To balance pre-existing differences evenly so the independent variable explains group differences", "isCorrect": true },
+        { "id": "opt2", "text": "So researchers can pick their friends", "isCorrect": false },
+        { "id": "opt3", "text": "To eliminate informed consent", "isCorrect": false },
+        { "id": "opt4", "text": "To make sample sizes zero", "isCorrect": false }
+      ],
+      "explanation": "Random assignment is what allows true experiments to infer cause and effect.",
+      "xpReward": 20,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_intro_psychology_1_q5",
+      "type": "multiple_choice",
+      "question": "Which brain region sits at the front of the cortex and handles planning, impulse control, and decision-making?",
+      "options": [
+        { "id": "opt1", "text": "Prefrontal cortex (frontal lobe)", "isCorrect": true },
+        { "id": "opt2", "text": "Medulla", "isCorrect": false },
+        { "id": "opt3", "text": "Occipital lobe", "isCorrect": false },
+        { "id": "opt4", "text": "Cochlea", "isCorrect": false }
+      ],
+      "explanation": "The prefrontal cortex coordinates executive functions and goal-directed choices.",
+      "xpReward": 20,
+      "difficulty": 1
     }
   ]
 }

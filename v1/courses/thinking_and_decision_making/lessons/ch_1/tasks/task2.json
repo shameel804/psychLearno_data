@@ -1,12 +1,12 @@
 {
   "id": "task2",
   "chapterId": "ch_1",
-  "title": "Schema Reconstruction & Memory Contamination Protocol",
-  "description": "Design an experimental protocol replicating Brewer & Treyens's classic study to test schema-driven false memory intrusions in a novel physical environment.",
+  "title": "CRT Reflection Walkthrough",
+  "description": "Trace how Type 1 intuitive lures trigger errors on Cognitive Reflection Test items unless Type 2 intervenes.",
   "estimatedMinutes": 15,
-  "problemStatement": "In 1981, William Brewer and James Treyens proved that people's memory for an office was contaminated by default schema expectations, causing false recall of non-existent books.\n\n### Your Experimental Mission:\n1. **Environment Selection & Schema Calibration**:\n   * Select a distinct modern environment with powerful schema associations (e.g., a hospital emergency triage room, an automotive mechanic garage, or a university chemistry lab).\n   * Define 5 **high-schema-typical items** that will be intentionally absent from the room.\n   * Define 3 **schema-incongruent items** (e.g., a child's teddy bear in a chemistry lab) that will be placed in plain view.\n2. **Protocol & Procedure Execution**:\n   * Detail the exact script for bringing participants into the room under a plausible cover story for exactly 45 seconds.\n   * Formulate two retrieval conditions: an open free-recall written test, followed by a cued-recognition checklist with 30 distractors.\n3. **Predicted Outcomes & Reconstructive Analysis**:\n   * Predict the false-alarm rates for the absent schema-typical items versus neutral absent items.\n   * Detail how schema-driven default fill-in explains the vulnerability of human eyewitness testimony in real-world criminal investigations.",
+  "problemStatement": "Solve this classic CRT item: 'If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?' Explain why Type 1 immediately whispers '100 minutes' and what Type 2 check reveals the true answer.",
   "hints": [
-    "Hint 1: Schema-incongruent items that violate expectations are often remembered vividly if attended to, because they require extra cognitive effort to resolve.",
-    "Hint 2: In recognition tests, participants frequently display high confidence in recognizing items that are central to their schema, even when those items were physically absent."
+    "Pattern matching ('5, 5, 5 → 100, 100, 100') is a fast Type 1 shortcut.",
+    "Checking the per-machine rate (1 machine makes 1 widget in 5 minutes) shows 100 machines working in parallel still take 5 minutes."
   ]
 }

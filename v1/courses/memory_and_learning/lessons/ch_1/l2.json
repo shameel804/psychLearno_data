@@ -1,99 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_1",
-  "title": "Pavlovian Conditioning: UCS, UCR, CS, and CR Dynamics",
-  "description": "Master the classical conditioning paradigm discovered by Ivan Pavlov, dissecting stimulus-response components and temporal contingency arrangements.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Classical Conditioning",
+  "title": "Generalization, Discrimination & Higher-Order Links",
+  "description": "Understand stimulus gradients, conditioned inhibition, and second-order conditioning.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Associative Dynamics",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Pavlov's Serendipitous Discovery 🔔",
-      "content": "# The Birth of Associative Learning\n\nAt the turn of the 20th century, Russian physiologist **Ivan Pavlov** was studying the digestive enzymes of dogs. He noticed an unexpected anomaly: laboratory dogs began salivating *before* food was placed in their mouths—at the sound of the laboratory assistants' approaching footsteps!\n\nPavlov termed these \"psychic secretions\" and realized he had discovered a fundamental mechanism of brain plasticity: **Classical Conditioning** (also called Pavlovian or Respondent Conditioning).\n\n### The Four Inviolable Elements:\n1. **Unconditioned Stimulus (UCS)**: An environmental trigger that automatically, reflexively, and innately elicits a biological reaction without prior learning (e.g., meat powder in the mouth).\n2. **Unconditioned Response (UCR)**: The unlearned, reflexive physiological reaction to the UCS (e.g., salivation to meat powder).\n3. **Conditioned Stimulus (CS)**: A previously neutral stimulus (NS) that, through repeated predictive pairing with the UCS, acquires the capacity to elicit a learned response (e.g., the sound of a metronome or tuning fork).\n4. **Conditioned Response (CR)**: The learned response elicited by the CS in the absence of the UCS (e.g., salivation upon hearing the metronome alone)."
+      "title": "Generalization vs. Discrimination",
+      "content": "**Stimulus generalization** lets a CR transfer to stimuli similar to the original CS (forming a bell-shaped generalization gradient). **Stimulus discrimination** sharpens boundaries when CS+ predicts the US while a similar CS− never does."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Check: Identifying Classical Components 🐕",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "A patient experiences severe nausea (UCR) during chemotherapy infusions (UCS). After four treatments, the distinct antiseptic smell of the oncology clinic waiting room triggers nausea before treatment starts. What is the antiseptic smell?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Unconditioned Stimulus (UCS)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Conditioned Stimulus (CS)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Conditioned Response (CR)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Operant Reinforcer",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The antiseptic smell was initially neutral, but because it reliably preceded the chemotherapeutic medication, it became a Conditioned Stimulus (CS) that triggers anticipatory nausea.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Temporal Paradigms in Conditioning ⏱️",
-      "content": "## Timing Is Everything: Temporal Arrangements\n\nNot all stimulus pairings produce equal learning. The precise millisecond timing between the onset of the CS and the onset of the UCS determines whether associative conditioning will succeed or fail:\n\n### 1. Delay Conditioning (Most Effective)\n* The CS is presented first and remains on until the UCS appears.\n* *Example*: A bell rings and continues to ring while meat powder is placed on the dog's tongue.\n* Creates the strongest, fastest associative acquisition.\n\n### 2. Trace Conditioning\n* The CS turns on and off *before* the UCS is introduced, creating a silent \"trace interval\".\n* The organism must maintain a mental memory trace across time. Critically, trace conditioning requires intact **hippocampal circuitry**, whereas short-delay conditioning can occur in the cerebellum and brainstem alone.\n\n### 3. Simultaneous Conditioning\n* The CS and UCS are presented at the exact same instant.\n* Paradoxically produces very weak learning because the CS provides zero predictive information.\n\n### 4. Backward Conditioning\n* The UCS is delivered *before* the CS.\n* *Example*: Food is presented, and after the dog eats, a bell rings.\n* Generally ineffective; often creates **conditioned inhibition** because the CS signals that the UCS has *ended*."
+      "title": "Second-Order Conditioning & Conditioned Inhibition",
+      "content": "In **second-order conditioning**, an established CS1 (a bell predicting food) is paired with a new neutral CS2 (a flash of light) until the light alone triggers salivation—explaining how secondary cues like money or brand logos acquire value. Conversely, a **conditioned inhibitor** signals the *absence* of an expected US."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Check: Temporal Effectiveness 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "Which temporal arrangement of CS and UCS consistently produces the fastest and most robust classical conditioning in laboratory animals?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Short-delay conditioning (CS precedes and overlaps UCS onset)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Backward conditioning (UCS presented prior to CS onset)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Simultaneous conditioning (CS and UCS presented at the same millisecond)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Long-trace conditioning with a 30-minute unfilled gap",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Short-delay conditioning is optimal because the CS serves as an immediate, reliable forward predictor of the impending biological stimulus (UCS).",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Contiguity vs. Contingency 💡",
-      "content": "## Crucial Theoretical Distinction: Rescorla's Insight\n\nEarly behaviorists thought classical conditioning was purely about **temporal contiguity** (two events happening close together in time).\n\nIn 1968, **Robert Rescorla** proved that contiguity alone is insufficient. What matters is **informational contingency**: Does the CS reliably predict the arrival of the UCS?\n* If a tone sounds 10 times, and food appears 10 times, the predictive contingency is high.\n* If food appears randomly whether the tone sounds or not, conditioning fails completely, even if they occasionally coincide!"
+      "title": "Latent Inhibition",
+      "content": "Repeatedly hearing a neutral sound *alone* with no consequences beforehand slows down later conditioning to that sound (**latent inhibition**)—your brain learns to ignore uninformative background cues."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Distinguish generalization, second-order conditioning, and inhibition.",
+      "quizData": {
+        "id": "l2_q1",
+        "type": "multiple_choice",
+        "question": "A dog salivates to a bell (CS1) paired with food. Next, a blue square (CS2) is paired with the bell alone, and soon the dog salivates to the blue square. What is this?",
+        "options": [
+          { "id": "opt1", "text": "Second-order (higher-order) conditioning", "isCorrect": true },
+          { "id": "opt2", "text": "Latent inhibition", "isCorrect": false },
+          { "id": "opt3", "text": "Blocking", "isCorrect": false },
+          { "id": "opt4", "text": "Spontaneous recovery", "isCorrect": false }
+        ],
+        "explanation": "An already-conditioned CS1 serves as the reinforcer to condition a new CS2.",
+        "xpReward": 10
+      }
     }
   ]
 }

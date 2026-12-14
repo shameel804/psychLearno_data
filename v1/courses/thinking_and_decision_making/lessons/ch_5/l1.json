@@ -1,99 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_5",
-  "title": "Confirmation Bias, Positive Testing & Wason's 2-4-6 Task",
-  "description": "Deconstruct Peter Wason's discovery of confirmation bias, positive test strategies, selective exposure, and the cognitive aversion to falsification.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Confirmation Architecture",
+  "title": "Expected Value, Expected Utility & Risk Aversion",
+  "description": "See why Bernoulli introduced diminishing marginal utility to solve the St. Petersburg paradox.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Normative Choice",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Master Bias: Seeking Only What Confirms 🔎",
-      "content": "# The Anatomy of Confirmation Bias\n\nPerhaps no cognitive bias is more pervasive, consequential, or resistant to education than **Confirmation Bias**—the systematic tendency to search for, interpret, favor, and recall information in a way that confirms one's preexisting beliefs or hypotheses while ignoring or discounting contradictory data.\n\n### Peter Wason's 2-4-6 Paradigm (1960)\nCognitive psychologist **Peter Wason** gave participants the number triple **2 - 4 - 6** and told them it conformed to a specific hidden mathematical rule:\n* To discover the rule, participants generated their own three-number sequences.\n* After each sequence, Wason told them whether it conformed to the rule or not.\n* Once confident, the participant stated the rule.\n\n### What Participants Did:\n* Almost everyone formed an immediate hypothesis: *'Numbers increasing by two'* or *'Consecutive even numbers'*.\n* They tested sequences like: **8 - 10 - 12** (Yes), **20 - 22 - 24** (Yes), **100 - 102 - 104** (Yes).\n* Confident they were geniuses, they declared: *'The rule is numbers increasing by two!'*\n* **Wason's Shocking Verdict**: WRONG!\n* **The Real Rule**: *'Any three numbers in ascending order'* (e.g., 1 - 2 - 3, 5 - 19 - 800, or 2 - 4 - 7 all conform).\n\nWhy did almost everyone fail? Participants deployed a **Positive Test Strategy**: they only tested instances they expected to confirm their belief. Almost no one tested sequences that could **falsify** their hypothesis (like testing 6 - 4 - 2 or 1 - 1 - 1)!"
+      "title": "Expected Value (EV)",
+      "content": "Mathematically, **Expected Value** multiplies each possible payoff by its probability and sums them: a 50% chance at $200 plus 50% at $0 has EV = 0.5 × $200 + 0.5 × $0 = **$100**. Yet most people would gladly take a guaranteed $90 over that $100-EV coin flip!"
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: The 2-4-6 Trap 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "In Wason's 2-4-6 experiment, what testing behavior would have allowed participants to discover the true rule rapidly?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Generating larger numbers that increase by two (e.g., 1000 - 1002 - 1004)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Testing sequences that deliberately violated their working hypothesis (e.g., 2 - 4 - 5 or 8 - 4 - 2) to seek falsification",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Using fractional decimals instead of whole integers",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Repeating the triple 2 - 4 - 6 five times to verify consistency",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "To discover that the rule was simply 'any ascending numbers', participants needed to test triples that violated their specific 'plus two' theory (seeking falsification).",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Triad of Confirmation: Search, Interpretation & Memory 🕸️",
-      "content": "## How Confirmation Bias Corrupts Thinking\n\nConfirmation bias does not merely influence search queries; it operates across all three tiers of information processing:\n\n1. **Selective Search (Echo Chambers)**: Seeking out news outlets, social media feeds, and colleagues who mirror our opinions. When researching a health symptom, people type *'Does coffee cause insomnia?'* rather than *'Coffee sleep clinical trials'*, guaranteeing confirmatory search results.\n2. **Selective Interpretation (Biased Assimilation)**: Ambiguous evidence is interpreted as strongly supporting our prior position, while contradictory evidence is subjected to hyper-critical scrutiny. (Charles Lord's classic 1979 study proved that reading identical mixed scientific studies caused both proponents and opponents of capital punishment to become **more polarized** in their original views!).\n3. **Selective Recall**: Stored memories that contradict our current self-image or political stance are pruned, while confirming anecdotes are remembered with crystalline clarity."
+      "title": "Bernoulli's Expected Utility & Diminishing Marginal Utility",
+      "content": "Daniel Bernoulli (1738) explained why people are **risk-averse** for gains: wealth has **diminishing marginal utility**. Going from $10,000 to $20,000 transforms your life far more than going from $1,000,000 to $1,010,000—so the subjective utility of a guaranteed $90 beats a 50/50 shot at $200."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Check: Biased Assimilation ⚖️",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "In Charles Lord's (1979) study on capital punishment attitudes, what happened when proponents and opponents read the exact same two scientific research papers (one supporting deterrence, one opposing)?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Both sides adopted a moderate, balanced consensus position",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Both sides became even more polarized and committed to their initial beliefs (attitude polarization)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Participants completely rejected scientific research in favor of astrology",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Opposition to capital punishment disappeared entirely",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because of biased assimilation, each side enthusiastically accepted the study agreeing with them while finding methodological flaws in the opposing study, widening polarization.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Karl Popper's Antidote: The Falsification Mindset 🛡️",
-      "content": "## Thinking Like a Genuine Scientist\n\nPhilosopher of science **Karl Popper** famously argued: *'No amount of observations of white swans can allow the conclusion that all swans are white, but the observation of a single black swan is sufficient to refute it.'*\n\n* Whenever you hold a cherished hypothesis (in business strategy, code architecture, or personal life), stop asking: *'What proves I am right?'*\n* Ask the lethal question: **'What specific, observable evidence would prove beyond doubt that I am wrong?'**\n* If you cannot specify what evidence would change your mind, you are operating on dogma, not reason!"
+      "title": "Where Expected Utility Falls Short",
+      "content": "Expected Utility Theory judges outcomes purely by **final total wealth**—yet Kahneman and Tversky noticed humans react primarily to **changes (gains and losses)** relative to a starting reference point!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Test Expected Value vs. Expected Utility.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "Why does Daniel Bernoulli's Expected Utility Theory predict that most people prefer a guaranteed $100,000 over a 50% chance at $250,000 (EV = $125,000)?",
+        "options": [
+          { "id": "opt1", "text": "Diminishing marginal utility of wealth means each extra dollar adds less subjective satisfaction than the previous dollar", "isCorrect": true },
+          { "id": "opt2", "text": "People cannot multiply 0.5 by $250,000", "isCorrect": false },
+          { "id": "opt3", "text": "Expected value of $100,000 is higher than $125,000", "isCorrect": false },
+          { "id": "opt4", "text": "Humans are always risk-seeking for gains", "isCorrect": false }
+        ],
+        "explanation": "A concave utility curve makes the guaranteed $100,000 deliver higher expected utility than the risky higher-EV gamble.",
+        "xpReward": 10
+      }
     }
   ]
 }

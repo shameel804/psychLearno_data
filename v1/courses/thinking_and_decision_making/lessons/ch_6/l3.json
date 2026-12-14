@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_6",
-  "title": "Framing Effects & The Fourfold Pattern of Risk",
-  "description": "Investigate the Asian Disease Problem, probability weighting dynamics, the certainty effect, and risk-seeking versus risk-averse reversals.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Framing & Risk",
+  "title": "Choice Overload, Regret & Affective Forecasting",
+  "description": "Understand impact bias, immune neglect, and why too many options paralyze action.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Choice & Emotion",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Power of Words: The Asian Disease Problem 🦠",
-      "content": "# What is Framing?\n\nA **Framing Effect** occurs when people draw different conclusions or make opposite choices from identical information depending on how the problem is presented (framed).\n\n### The Asian Disease Experiment (Tversky & Kahneman, 1981)\nParticipants were told that an unusual disease is expected to kill **600 people**, and were asked to choose between two health programs:\n\n#### The Positive Gain Frame (Lives Saved):\n* **Program A**: 200 people will be saved for certain.\n* **Program B**: 1/3 probability that 600 people will be saved, and 2/3 probability that no people will be saved.\n* **Choice Result**: **72% of participants chose Program A** (Risk-Averse: choosing the sure thing).\n\n#### The Negative Loss Frame (Lives Lost):\n* **Program C**: 400 people will die for certain.\n* **Program D**: 1/3 probability that nobody will die, and 2/3 probability that 600 people will die.\n* **Choice Result**: **78% of participants chose Program D** (Risk-Seeking: gambling to avoid certain death)!\n\nNotice that **Program A and Program C are mathematically identical** (in both, 200 live and 400 die). Yet simply shifting the linguistic focus from 'saving lives' to 'people dying' caused an overwhelming majority of people to flip from risk-averse to risk-seeking!"
+      "title": "Choice Overload & Anticipated Regret",
+      "content": "Having *some* choice boosts autonomy, yet overwhelming menus (**choice overload**, Iyengar & Lepper) can paralyze buyers, raise decision fatigue, and leave people wondering if another flavor would have been better. **Anticipated regret** also pushes people toward conventional defaults."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Framing Reversals 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "In Tversky and Kahneman's Asian Disease study, what psychological mechanism explains why participants flipped from Program A (gain frame) to Program D (loss frame)?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Participants got confused by medical terminology",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Framing options as gains induces risk aversion (locking in saved lives), while framing options as losses induces risk seeking (gambling to avoid certain deaths)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Participants in the loss frame were offered financial bribes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The sample size was too small to be statistically reliable",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because the value function is concave for gains and convex for losses, linguistic frames that emphasize gains trigger risk aversion, whereas frames emphasizing losses trigger risk-seeking gambles.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Fourfold Pattern of Risk & Probability Weighting 📊",
-      "content": "# The Non-Linear Weighting of Probability\n\nClassical economic theory assumes people multiply value by objective probability ($p$). Kahneman and Tversky proved that the human mind uses a psychological **decision weight $\\pi(p)$**:\n\n* **The Possibility Effect**: Moving from 0% to 5% (creating hope from nothing) has enormous psychological impact (overweighting rare probabilities).\n* **The Certainty Effect**: Moving from 95% to 100% (eliminating all doubt) has tremendous psychological value.\n* **Moderate Probabilities**: Moving from 40% to 45% feels relatively flat and is systematically underweighted.\n\n### Kahneman & Tversky's Fourfold Pattern:\nBy combining the S-shaped value function with non-linear probability weighting, Prospect Theory yields the celebrated **Fourfold Pattern of Risk**:\n\n| Probability & Domain | High Probability (Certainty Effect) | Low Probability (Possibility Effect) |\n| :--- | :--- | :--- |\n| **Gains (Profits)** | **Risk-Averse**<br>Prefers sure settlement<br>*Example*: Accepting lower lawsuit settlement | **Risk-Seeking**<br>Rejects sure value for lottery<br>*Example*: Buying lottery tickets; VC bets |\n| **Losses (Costs)** | **Risk-Seeking**<br>Gambles to avoid sure loss<br>*Example*: Desperate double-or-nothing trades | **Risk-Averse**<br>Pays premium to eliminate risk<br>*Example*: Buying extended flight insurance |"
+      "title": "Affective Forecasting: Impact Bias & Immune Neglect",
+      "content": "Daniel Gilbert and Timothy Wilson showed humans are surprisingly poor **affective forecasters**—predicting how long future wins or setbacks will make us happy or miserable:\n\n- **Focalism:** Focusing solely on the single big event while forgetting daily routines continue.\n- **Immune Neglect:** Underestimating our **psychological immune system**—how rapidly we rationalize, adapt, and recover after disappointments."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: The Fourfold Pattern 🎟️",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "Why do millions of rational citizens purchase lottery tickets with negative expected financial returns, while simultaneously buying flood insurance policies with negative expected returns?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "They suffer from clinical schizophrenia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "The Fourfold Pattern: The possibility effect overweights tiny probabilities, making people risk-seeking for rare huge gains (lottery) and risk-averse for rare huge losses (insurance)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Lottery tickets and flood insurance are legally mandatory in most jurisdictions",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "People fail to read the cost of the ticket",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The Fourfold Pattern explains both behaviors: overweighting low probabilities triggers risk-seeking hope for a jackpot (lottery) and risk-averse dread of catastrophe (insurance).",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Communication Hack: The Framing Audit 💬",
-      "content": "## Re-framing Persuasive Proposals\n\nWhen presenting a strategic proposal, pitch, or medical recommendation:\n* If you want someone to take a bold risk (innovate, take a calculated gamble), **frame inaction as a certain, painful loss** (*'If we stick to our old system, we are guaranteed to bleed 15% market share every quarter'*).\n* If you want someone to play it safe and sign a deal, **frame the option as a locked-in gain** (*'Signing this agreement secures 200 jobs and locks in our cash flow'*)."
+      "title": "Reversible vs. Irreversible Decisions",
+      "content": "Gilbert's surprising finding: people with *no* option to swap a chosen poster afterward actually grew *happier* with their poster than people allowed to keep exchanging it—because irrevocability triggers our psychological immune system to embrace what we picked!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Test affective forecasting and choice overload.",
+      "quizData": {
+        "id": "l3_q1",
+        "type": "multiple_choice",
+        "question": "Why do people consistently overestimate how devastated they will still feel six months after failing to get a dream job or losing a minor competition?",
+        "options": [
+          { "id": "opt1", "text": "Impact bias and immune neglect—we overlook how quickly our psychological immune system adapts and how other life events dilute focus", "isCorrect": true },
+          { "id": "opt2", "text": "People experience zero sadness initially", "isCorrect": false },
+          { "id": "opt3", "text": "Hyperbolic discounting makes future losses feel bigger", "isCorrect": false },
+          { "id": "opt4", "text": "Sunk cost fallacy", "isCorrect": false }
+        ],
+        "explanation": "Focalism and immune neglect inflate predicted emotional intensity and duration.",
+        "xpReward": 10
+      }
     }
   ]
 }

@@ -1,668 +1,284 @@
 {
   "id": "quiz_ch_8",
   "chapterId": "ch_8",
-  "title": "Chapter 8 Mastery Quiz: Evidence-Based Therapies & Integrated Management",
-  "description": "Test your mastery of Behavioral Activation, the ACT Hexaflex, psychopharmacology mechanisms, novel ketamine pathways, and relapse prevention.",
+  "title": "Chapter 8 Mastery Quiz",
+  "description": "Assess your mastery of CBT, Behavioral Activation, Unified Protocol, IPT, MBCT, and Suicide Prevention.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch8_q1",
+      "id": "q1",
       "type": "multiple_choice",
-      "question": "In Behavioral Activation (BA), what does the 'TRAP' to 'TRAC' framework describe?",
+      "question": "What did Neil Jacobson's landmark dismantling study of CBT for depression demonstrate about Behavioral Activation (BA)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Transitioning from a Trigger-Response-Avoidance Pattern to a Trigger-Response-Alternative Coping strategy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Trapping thoughts in a journal and tracking brain waves",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Transitioning from Rest And Peace to Real Acute Crisis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Tracking Resistance And Panic in exposure therapy",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "BA alone was as effective as full CBT for acute depression and even outperformed cognitive restructuring in severe MDD", "isCorrect": true },
+        { "id": "b", "text": "BA was completely ineffective without 20 sessions of dream analysis", "isCorrect": false },
+        { "id": "c", "text": "BA worsened depression in 80% of participants", "isCorrect": false },
+        { "id": "d", "text": "Only medication works for mild depression", "isCorrect": false }
       ],
-      "explanation": "TRAP represents the depressive avoidance trap; TRAC replaces withdrawal with values-based alternative coping.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q2",
-      "type": "multiple_choice",
-      "question": "In Behavioral Activation daily activity monitoring, what two primary ratings (scored 0-10) are assigned to scheduled tasks?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Mastery (sense of achievement/competence) and Pleasure (hedonic enjoyment/fun)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Fear and Disgust",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Speed and Accuracy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Financial Cost and Caloric Burn",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "BA schedules balance Mastery (competence, accomplishment) and Pleasure (sensory enjoyment, fun, connection).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q3",
-      "type": "multiple_choice",
-      "question": "What is the primary philosophical distinction between traditional Beckian CBT and third-wave Acceptance and Commitment Therapy (ACT)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "CBT restructures the literal content of distorted thoughts, while ACT changes how a person relates to thoughts via acceptance and defusion",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "ACT only uses pharmacological injections",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "CBT forbids any behavioral homework",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "ACT requires patients to eliminate all negative feelings completely",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "CBT challenges thought validity; ACT fosters cognitive defusion, teaching patients to let thoughts exist without obedience.",
+      "explanation": "Jacobson (1996) and Dimidjian (2006) showed BA alone matches full CBT and excels in severe depression.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q4",
+      "id": "q2",
       "type": "multiple_choice",
-      "question": "What model comprises the six core processes of psychological flexibility in Acceptance and Commitment Therapy (ACT)?",
+      "question": "In Behavioral Activation, what does the acronym TRAP → TRAC stand for?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The ACT Hexaflex (Acceptance, Defusion, Present Moment, Self-as-Context, Values, Committed Action)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Maslow Pyramid",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Kubler-Ross Stages",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Freudian Structural Model",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Trigger, Response, Avoidance Pattern → Trigger, Response, Alternative Coping", "isCorrect": true },
+        { "id": "b", "text": "Trauma, Rumination, Anxiety, Panic → Therapy, Rest, Acceptance, Calm", "isCorrect": false },
+        { "id": "c", "text": "Thought, Reality, Action, Plan → Test, Review, Assess, Cure", "isCorrect": false },
+        { "id": "d", "text": "Tolerance, Relapse, Addiction, Prevention → Treatment, Recovery, Care", "isCorrect": false }
       ],
-      "explanation": "The Hexaflex is the conceptual model representing the six interrelated processes of ACT.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q5",
-      "type": "multiple_choice",
-      "question": "A patient practices saying 'I am having the thought that I am an incompetent fraud' instead of 'I am an incompetent fraud.' What ACT process is this?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Cognitive Defusion",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Experiential Avoidance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Values Clarification",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Behavioral Inertia",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Cognitive defusion creates space between the conscious self and internal language, blunting the thought's literal dominance.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q6",
-      "type": "multiple_choice",
-      "question": "In ACT, how are 'Values' distinguished from 'Goals'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Values are ongoing directional qualities of action (like sailing West), whereas goals are discrete destinations that can be checked off (like reaching an island)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Values only apply to religious organizations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Goals are eternal and can never be completed",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Values and goals are completely identical synonyms in psychology",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Values are continuous lifestyle directions (e.g. being a compassionate parent); goals are specific milestone outcomes.",
+      "explanation": "TRAP-to-TRAC helps clients spot avoidance loops and substitute active, values-aligned coping.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q7",
+      "id": "q3",
       "type": "multiple_choice",
-      "question": "Which class of antidepressant selectively blocks the presynaptic serotonin transporter (SERT) without significant affinity for histaminic or cholinergic receptors?",
+      "question": "In CBT thought records, what is the primary purpose of Socratic questioning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Selective Serotonin Reuptake Inhibitors (SSRIs)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Tricyclic Antidepressants (TCAs)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Monoamine Oxidase Inhibitors (MAOIs)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Barbiturates",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Guiding the client to collaboratively examine evidence for and against automatic thoughts and form balanced alternatives", "isCorrect": true },
+        { "id": "b", "text": "Lecturing the client until they admit they are wrong", "isCorrect": false },
+        { "id": "c", "text": "Inducing hyperventilation during panic attacks", "isCorrect": false },
+        { "id": "d", "text": "Prescribing lithium carbonate", "isCorrect": false }
       ],
-      "explanation": "SSRIs selectively inhibit SERT, increasing synaptic serotonin dwell-time with fewer autonomic side effects than older drugs.",
+      "explanation": "Collaborative empiricism and Socratic inquiry help clients discover more accurate, flexible appraisals themselves.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q8",
+      "id": "q4",
       "type": "multiple_choice",
-      "question": "What severe cardiac risk makes Tricyclic Antidepressants (TCAs like Amitriptyline) exceptionally dangerous in suicidal patients?",
+      "question": "Which two categories of activities are balanced on a Behavioral Activation schedule?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "High lethality in overdose due to cardiac sodium channel blockade, widening the QRS interval and inducing fatal ventricular arrhythmias",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Instant calcification of heart valves within 2 minutes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "TCAs cause blood to turn acidic immediately upon ingestion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "TCAs have zero cardiac effects",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Mastery (accomplishment) and Pleasure (enjoyment/values) activities", "isCorrect": true },
+        { "id": "b", "text": "Avoidance and rumination activities", "isCorrect": false },
+        { "id": "c", "text": "Sleep deprivation and fasting", "isCorrect": false },
+        { "id": "d", "text": "Reassurance-seeking and pulse-checking", "isCorrect": false }
       ],
-      "explanation": "TCAs block myocardial fast sodium channels, causing lethal conduction delays, QRS prolongation, and fatal arrhythmias in overdose.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q9",
-      "type": "multiple_choice",
-      "question": "Why must patients taking Monoamine Oxidase Inhibitors (MAOIs) strictly avoid foods high in tyramine, such as aged cheeses, red wine, and cured meats?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Inhibition of intestinal MAO-A allows tyramine to enter circulation, causing massive norepinephrine release and a lethal hypertensive crisis",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Tyramine converts MAOIs into toxic cyanide",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Aged cheese completely destroys brain GABA receptors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Tyramine neutralizes all antidepressant effects permanently",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Tyramine displacement of norepinephrine causes severe vasoconstriction, leading to hypertensive stroke or myocardial infarction.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q10",
-      "type": "multiple_choice",
-      "question": "What clinical danger is associated with the long-term daily use of benzodiazepines (e.g., Xanax, Ativan) for anxiety disorders?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Rapid development of physiological tolerance, physical dependence, cognitive impairment, and severe rebound anxiety upon discontinuation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Spontaneous transformation into an autoimmune disorder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Immediate destruction of all peripheral sensory nerves",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total loss of language abilities",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Chronic benzodiazepine administration causes GABAA receptor downregulation, leading to tolerance, dependence, and severe withdrawal.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q11",
-      "type": "multiple_choice",
-      "question": "What novel pharmacological mechanism allows intravenous ketamine and intranasal esketamine to produce rapid antidepressant effects within hours?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Non-competitive NMDA receptor antagonism on GABA interneurons, triggering a glutamate burst, AMPA activation, and rapid BDNF/mTOR synaptogenesis",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Selective destruction of dopamine receptors in the ventral tegmental area",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Direct stimulation of thyroid hormone production",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total elimination of adrenal cortisol synthesis",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Ketamine blocks NMDA receptors, provoking a glutamate surge that activates AMPA and mTOR, driving rapid synaptic spine growth within hours.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q12",
-      "type": "multiple_choice",
-      "question": "Where are magnetic pulses typically directed during Transcranial Magnetic Stimulation (TMS) therapy for Major Depressive Disorder?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The left Dorsolateral Prefrontal Cortex (dlPFC)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The primary motor strip of the precentral gyrus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The occipital visual cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The cervical spinal cord",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Repetitive TMS targets the hypoactive left dlPFC to restore cortical activity and regulate downstream affective circuits.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q13",
-      "type": "multiple_choice",
-      "question": "What did large randomized clinical trials (such as the SMILE study by Blumenthal et al.) reveal regarding aerobic exercise in mild-to-moderate depression?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Regular aerobic exercise (45 mins 3-4x/week) was comparable in efficacy to SSRI monotherapy and showed lower 10-month relapse rates",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Exercise has zero effect on brain neurochemistry",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Exercise makes depression twice as severe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Exercise only works if performed in complete darkness",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Aerobic exercise drives BDNF transcription and neurogenesis, matching pharmaceutical efficacy with superior long-term relapse prevention.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch8_q14",
-      "type": "multiple_choice",
-      "question": "In Cognitive Behavioral Therapy for Insomnia (CBT-I), what is the core rule of 'Stimulus Control Therapy'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The bed is strictly reserved for sleep and sexual intimacy; if awake for more than 20 minutes, get out of bed and return only when sleepy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The patient must watch television in bed for 4 hours before sleeping",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The patient must sleep with all room lights on",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The patient is never allowed to sleep more than 1 hour per night",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Stimulus control breaks the conditioned association between the bed and tossing/turning in anxious wakefulness.",
+      "explanation": "Balancing Mastery and Pleasure tasks restores both self-efficacy and positive affect.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q15",
+      "id": "q5",
       "type": "multiple_choice",
-      "question": "How does Mindfulness-Based Cognitive Therapy (MBCT) reduce relapse risk in patients with recurrent Major Depressive Disorder?",
+      "question": "What are 'emotion-driven behaviors' (EDBs) in David Barlow's Unified Protocol?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It trains individuals to observe negative thoughts and dysphoric moods as transient mental events rather than identifying with them, reducing relapse by ~50%",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It permanently removes all sad thoughts from the mind",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It eliminates the need for all healthy food",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It requires patients to live in complete social isolation",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Actions motivated by strong negative emotions (e.g., escaping, checking, withdrawing) that provide short-term relief but maintain the disorder", "isCorrect": true },
+        { "id": "b", "text": "Mindful breathing exercises", "isCorrect": false },
+        { "id": "c", "text": "Taking SSRIs consistently", "isCorrect": false },
+        { "id": "d", "text": "Healthy assertive communication", "isCorrect": false }
       ],
-      "explanation": "MBCT decouples negative mood from automatic depressive rumination, cutting relapse rates roughly in half for patients with multiple episodes.",
+      "explanation": "UP teaches clients to recognize and act opposite to maladaptive EDBs.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q16",
+      "id": "q6",
       "type": "multiple_choice",
-      "question": "What is the critical cognitive reframe separating a 'lapse' (slip) from a 'relapse' in affective relapse prevention planning?",
+      "question": "How does imaginal worry exposure in GAD CBT directly counteract Borkovec's cognitive avoidance mechanism?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A lapse is a temporary, isolated surge of symptoms that can be navigated with coping tools, whereas a relapse is an enduring return of full syndrome criteria",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A lapse means treatment has completely failed forever",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A relapse only occurs in substance addiction, never in mood disorders",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no difference between a lapse and a relapse",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "It asks the client to vividly confront the feared worst-case scenario rather than using abstract verbal worry to suppress imagery", "isCorrect": true },
+        { "id": "b", "text": "It teaches clients to avoid thinking about any unpleasant topics", "isCorrect": false },
+        { "id": "c", "text": "It prescribes daily alprazolam before every session", "isCorrect": false },
+        { "id": "d", "text": "It replaces exposure with sleep deprivation", "isCorrect": false }
       ],
-      "explanation": "Reframing a bad weekend as a manageable lapse prevents the defeatist 'abstinence violation effect' that cascades into full clinical relapse.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch8_q17",
-      "type": "multiple_choice",
-      "question": "What cognitive technique uses progressive questioning ('If that were true, what would that mean to you?') to uncover underlying core schemas?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Downward Arrow Technique",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Interoceptive Flooding",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Free Association Catharsis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Systematic Desensitization",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The downward arrow technique peels away superficial automatic thoughts to uncover core schemas of unlovability or defectiveness.",
+      "explanation": "Vivid imaginal exposure allows full emotional processing and habituation/inhibitory learning of core catastrophic fears.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch8_q18",
+      "id": "q7",
       "type": "multiple_choice",
-      "question": "What Black Box Warning is mandated by the FDA on all SSRI and SNRI antidepressants?",
+      "question": "Which of the following is NOT one of the four focal interpersonal problem areas in Interpersonal Psychotherapy (IPT)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "An increased risk of suicidal thoughts and behaviors in children, adolescents, and young adults up to age 24 during initial treatment",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A risk of spontaneous bone fractures in athletes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A risk of developing acute green-tinted skin discoloration",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A warning against driving vehicles after age 80",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Unconscious Oedipal conflict", "isCorrect": true },
+        { "id": "b", "text": "Grief (complicated bereavement)", "isCorrect": false },
+        { "id": "c", "text": "Role disputes", "isCorrect": false },
+        { "id": "d", "text": "Role transitions", "isCorrect": false }
       ],
-      "explanation": "The FDA black box warning highlights increased suicidal thinking risk in patients under 25 during the initial weeks of pharmacotherapy.",
+      "explanation": "IPT's four problem areas are Grief, Role Disputes, Role Transitions, and Interpersonal Deficits.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q19",
+      "id": "q8",
       "type": "multiple_choice",
-      "question": "Which non-benzodiazepine anxiolytic acts as a 5-HT1A receptor partial agonist without risks of physical dependence, sedation, or cognitive impairment?",
+      "question": "A recently retired executive develops a Major Depressive Episode as she struggles to adjust to losing her daily work identity and routine. In IPT, which problem area is this?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Buspirone",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Alprazolam",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Zolpidem",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Haloperidol",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Role Transition", "isCorrect": true },
+        { "id": "b", "text": "Grief", "isCorrect": false },
+        { "id": "c", "text": "Role Dispute", "isCorrect": false },
+        { "id": "d", "text": "Interpersonal Deficit", "isCorrect": false }
       ],
-      "explanation": "Buspirone treats chronic GAD via 5-HT1A partial agonism without sedation, tolerance, or addictive abuse potential.",
+      "explanation": "Retirement, divorce, becoming a parent, or moving cities are classic IPT Role Transitions.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q20",
+      "id": "q9",
       "type": "multiple_choice",
-      "question": "What clinical term describes the phenomenon where an SSRI causes a client to report feeling emotionally flat, unable to cry, and unable to feel intense joy?",
+      "question": "What core cognitive skill does Mindfulness-Based Cognitive Therapy (MBCT) teach to prevent depressive relapse?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "SSRI-induced emotional blunting / apathy syndrome",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Serotonin syndrome",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Neuroleptic malignant syndrome",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Tardive dyskinesia",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Decentering — observing negative thoughts as transient mental events rather than literal truths", "isCorrect": true },
+        { "id": "b", "text": "Suppressing all sadness through positive affirmations only", "isCorrect": false },
+        { "id": "c", "text": "Ruminating deeply to find the root cause of every sad mood", "isCorrect": false },
+        { "id": "d", "text": "Discontinuing therapy immediately after week 1", "isCorrect": false }
       ],
-      "explanation": "Emotional blunting is a recognized dose-dependent side effect of SSRIs, often responsive to dose reduction or augmentation.",
+      "explanation": "Decentering breaks the link between transient sadness and ruminative depressive spirals.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q21",
+      "id": "q10",
       "type": "multiple_choice",
-      "question": "In CBT for anxiety, what is the purpose of conducting a 'Behavioral Experiment'?",
+      "question": "For which patient group did MBCT demonstrate relapse reduction comparable to maintenance antidepressants in clinical trials?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "To directly test the validity of a catastrophic prediction in the real world and collect objective disconfirming data",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "To prove that the therapist is always correct",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "To measure cardiovascular blood pressure changes under hypnosis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "To punish the patient for experiencing anxiety",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Remitted patients with ≥ 3 prior Major Depressive Episodes", "isCorrect": true },
+        { "id": "b", "text": "Patients experiencing acute psychotic mania", "isCorrect": false },
+        { "id": "c", "text": "Patients with Spider Phobia only", "isCorrect": false },
+        { "id": "d", "text": "Patients with acute delirium", "isCorrect": false }
       ],
-      "explanation": "Behavioral experiments treat catastrophic thoughts as testable hypotheses, collecting empirical evidence to challenge distorted beliefs.",
+      "explanation": "MBCT's strongest evidence is in recurrent MDD (≥ 3 prior episodes), where cognitive reactivity is highest.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q11",
+      "type": "true_false",
+      "question": "True or False: In mild-to-moderate Major Depressive Disorder, CBT typically produces lower post-treatment relapse rates after termination than stopping an antidepressant alone.",
+      "options": [
+        { "id": "a", "text": "True", "isCorrect": true },
+        { "id": "b", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "CBT teaches enduring cognitive and behavioral skills that protect against relapse after therapy ends, whereas stopping medication without skills carries higher relapse.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q12",
+      "type": "multiple_choice",
+      "question": "When is combining antidepressant pharmacotherapy WITH evidence-based psychotherapy most clearly superior to either monotherapy?",
+      "options": [
+        { "id": "a", "text": "Severe, chronic, or recurrent Major Depressive Disorder (such as double depression)", "isCorrect": true },
+        { "id": "b", "text": "Mild isolated spider phobia", "isCorrect": false },
+        { "id": "c", "text": "Normative 3-day grief", "isCorrect": false },
+        { "id": "d", "text": "Performance-only stage fright once a year", "isCorrect": false }
+      ],
+      "explanation": "Keller et al. and meta-analyses show combined medication + CBT/CBASP yields superior remission in chronic and severe depression.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "question": "In the Stanley-Brown Safety Planning Intervention, what comes immediately AFTER identifying personal warning signs (Step 1)?",
+      "options": [
+        { "id": "a", "text": "Internal coping strategies the individual can use independently without contacting anyone", "isCorrect": true },
+        { "id": "b", "text": "Immediate involuntary hospitalization", "isCorrect": false },
+        { "id": "c", "text": "Signing a no-suicide contract", "isCorrect": false },
+        { "id": "d", "text": "Calling 911 as the very first step for mild distress", "isCorrect": false }
+      ],
+      "explanation": "Step 2 lists self-directed internal coping strategies before escalating to social distraction (Step 3), family/friends (Step 4), and professionals/988 (Step 5).",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q14",
+      "type": "multiple_choice",
+      "question": "Why is lethal means counseling (e.g., temporarily locking or storing firearms/medications away from home) so effective in suicide prevention?",
+      "options": [
+        { "id": "a", "text": "Many suicidal crises are acute and brief; creating time and distance from highly lethal methods drastically increases survival", "isCorrect": true },
+        { "id": "b", "text": "It cures genetic vulnerability to depression", "isCorrect": false },
+        { "id": "c", "text": "It replaces the need for all psychotherapy", "isCorrect": false },
+        { "id": "d", "text": "Individuals always switch instantaneously to equally lethal methods", "isCorrect": false }
+      ],
+      "explanation": "Means-restriction research shows minimal method substitution during acute suicidal crises, making means safety one of the most effective public health interventions.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "question": "In Bipolar Disorder, why is psychotherapy (such as IPSRT or Family-Focused Therapy) always paired with mood-stabilizing medication rather than used alone?",
+      "options": [
+        { "id": "a", "text": "Bipolar Disorder has strong biological/circadian drivers where pharmacotherapy is essential to prevent mania and relapse, while therapy boosts adherence and rhythm stability", "isCorrect": true },
+        { "id": "b", "text": "Psychotherapy cannot be delivered to anyone with mood shifts", "isCorrect": false },
+        { "id": "c", "text": "Medication alone achieves 100% adherence without psychoeducation", "isCorrect": false },
+        { "id": "d", "text": "IPSRT induces mania if given without benzodiazepines", "isCorrect": false }
+      ],
+      "explanation": "Multimodal care combines biological mood stabilization with psychosocial rhythm, family, and adherence support.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q16",
+      "type": "multiple_choice",
+      "question": "What is 'worry postponement' in CBT for Generalized Anxiety Disorder?",
+      "options": [
+        { "id": "a", "text": "Noting intrusive daytime worries and deferring them to a scheduled 20-minute 'worry period' later in the day", "isCorrect": true },
+        { "id": "b", "text": "Ignoring every worry forever", "isCorrect": false },
+        { "id": "c", "text": "Worrying continuously for 8 hours before bed", "isCorrect": false },
+        { "id": "d", "text": "Checking with family members 20 times per hour", "isCorrect": false }
+      ],
+      "explanation": "Worry postponement breaks automatic all-day worry habits and demonstrates controllability over worry.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch8_q22",
-      "type": "multiple_choice",
-      "question": "What is an 'Affective Emergency Relapse Contract' in psychiatric maintenance care?",
+      "id": "q17",
+      "type": "true_false",
+      "question": "True or False: In IPT, assigning the 'sick role' is meant to encourage permanent passivity and dependence.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A pre-agreed written document specifying designated clinical contacts, early warning signs, and authorized crisis protocols to activate if severe symptoms re-emerge",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A legal document barring the patient from changing doctors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "An insurance billing form filed with the government",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A contract where the patient promises never to feel anxious",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "True", "isCorrect": false },
+        { "id": "b", "text": "False", "isCorrect": true }
       ],
-      "explanation": "A relapse blueprint pre-plans clinical actions, medication adjustments, and support activations before a crisis impairs decision-making.",
+      "explanation": "The temporary 'sick role' in IPT relieves paralyzing guilt ('You are ill, not lazy') while empowering active work toward recovery.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q18",
+      "type": "multiple_choice",
+      "question": "Which assessment tool is widely used as a brief, validated 9-item self-report measure to track depression severity and treatment response?",
+      "options": [
+        { "id": "a", "text": "PHQ-9 (Patient Health Questionnaire-9)", "isCorrect": true },
+        { "id": "b", "text": "GAD-7", "isCorrect": false },
+        { "id": "c", "text": "MMSE", "isCorrect": false },
+        { "id": "d", "text": "AUDIT", "isCorrect": false }
+      ],
+      "explanation": "PHQ-9 maps directly onto the 9 DSM-5 MDE criteria (while GAD-7 tracks generalized anxiety).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "question": "Why does 'stepped care' recommend guided self-help or brief low-intensity CBT first for mild anxiety or depression?",
+      "options": [
+        { "id": "a", "text": "To match intervention intensity to clinical need, expanding access while reserving specialist care for severe or non-responding cases", "isCorrect": true },
+        { "id": "b", "text": "Because mild depression should never receive any support", "isCorrect": false },
+        { "id": "c", "text": "Because severe bipolar mania should only receive self-help books", "isCorrect": false },
+        { "id": "d", "text": "To delay care for suicidal patients", "isCorrect": false }
+      ],
+      "explanation": "Stepped care optimizes clinical resources while stepping up immediately if risk or severity warrants.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q20",
+      "type": "multiple_choice",
+      "question": "During a collaborative behavioral experiment for Social Anxiety, a client predicts 'If I pause for 3 seconds before answering, everyone will laugh at me.' After trying it, colleagues simply wait politely. What mechanism occurred?",
+      "options": [
+        { "id": "a", "text": "Expectancy violation, updating negative social beliefs through direct disconfirming evidence", "isCorrect": true },
+        { "id": "b", "text": "Negative reinforcement of avoidance", "isCorrect": false },
+        { "id": "c", "text": "Post-event rumination", "isCorrect": false },
+        { "id": "d", "text": "Kindling sensitization", "isCorrect": false }
+      ],
+      "explanation": "Testing and disconfirming catastrophic predictions in vivo produces durable cognitive and inhibitory learning.",
       "xpReward": 10,
       "difficulty": 1
     }

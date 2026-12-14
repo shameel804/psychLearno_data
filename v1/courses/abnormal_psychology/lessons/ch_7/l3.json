@@ -1,140 +1,70 @@
 {
   "id": "l3",
   "chapterId": "ch_7",
-  "title": "Feeding & Eating Disorders: Anorexia, Bulimia & BED",
-  "description": "Analyze anorexia nervosa, bulimia, binge eating pathology, refeeding syndrome, and evidence-based Family-Based Treatment (Maudsley).",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Eating Disorders",
+  "title": "Eating Disorders: Anorexia, Bulimia & Binge-Eating",
+  "description": "Differentiate diagnostic criteria, medical complications, and cognitive-behavioral maintenance cycles.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Eating & Body Image",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Anorexia Nervosa: The Starvation Dynamic 📉",
-      "content": "# The Pursuit of Thinness\n\n**Anorexia Nervosa (AN)** is among the deadliest of all psychiatric disorders, carrying a standardized mortality rate 5 to 6 times higher than the general population.\n\n### The Diagnostic Triad (DSM-5-TR):\n1. **Restriction of energy intake** relative to requirements, leading to a **significantly low body weight** in the context of age, sex, developmental trajectory, and physical health (typically BMI $<18.5$ for adults).\n2. **Intense fear of gaining weight or becoming fat**, or persistent behavior that interferes with weight gain, even though at a significantly low weight.\n3. **Disturbance in the experience of body weight or shape**, undue influence of shape/weight on self-evaluation, or persistent lack of recognition of the seriousness of current low weight.\n\n### Subtypes:\n* **Restricting Type**: Weight loss achieved primarily through dieting, fasting, and/or excessive exercise without recurrent binge eating or purging.\n* **Binge-Eating / Purging Type**: The individual regularly engages in binge eating or purging behaviors (vomiting, misuse of laxatives) while maintaining significantly low weight.\n\n### Medical Complications:\n* Cardiac sinus bradycardia, hypotension, prolonged QTc intervals and fatal ventricular arrhythmias; **Lanugo** (fine, downy hair growth on back and arms); amenorrhea; severe osteoporosis; hypothermia."
+      "title": "Anorexia Nervosa (AN)",
+      "content": "Anorexia nervosa is characterized by three core features:\n1. Restriction of energy intake relative to requirements, leading to significantly low body weight for age, sex, developmental trajectory, and physical health.\n2. Intense fear of gaining weight or becoming fat, or persistent behavior that interferes with weight gain even at a significantly low weight.\n3. Disturbance in how body weight or shape is experienced, undue influence of weight/shape on self-evaluation, or persistent lack of recognition of the seriousness of low body weight.\n\nDSM-5 specifies two subtypes based on the past 3 months: Restricting type (weight loss via dieting, fasting, or excessive exercise without recurrent bingeing/purging) and Binge-Eating/Purging type. Anorexia nervosa carries one of the highest mortality rates of any psychiatric disorder due to cardiac arrhythmias, electrolyte collapse, and suicide."
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Bulimia Nervosa (BN) vs. Binge-Eating Disorder (BED)",
+      "content": "• Bulimia Nervosa: Recurrent episodes of binge eating (eating a markedly larger amount in a discrete period with a sense of lack of control) PLUS recurrent inappropriate compensatory behaviors (self-induced vomiting, laxatives, diuretics, fasting, or excessive exercise) occurring on average at least once per week for 3 months, alongside undue influence of body shape/weight on self-evaluation. Unlike AN, individuals with BN are typically normal weight or overweight.\n• Binge-Eating Disorder: Recurrent binge eating episodes (≥ 1/week for 3 months) associated with marked distress and at least three behavioral indicators (eating rapidly, until uncomfortably full, when not hungry, alone due to embarrassment, or feeling disgusted/guilty afterward), WITHOUT regular inappropriate compensatory behaviors."
+    },
+    {
+      "id": "s3",
+      "type": "warning",
+      "title": "The Diagnostic Hierarchy Rule",
+      "content": "If an individual meets criteria for significantly low body weight AND engages in recurrent bingeing and purging, the diagnosis is Anorexia Nervosa (Binge-Eating/Purging type) — NOT Bulimia Nervosa. Low body weight takes diagnostic precedence in DSM-5."
+    },
+    {
+      "id": "s4",
+      "type": "text",
+      "title": "Medical Complications & Evidence-Based Treatments",
+      "content": "Purging behaviors produce distinctive medical signs: hypokalemia (low potassium risking fatal cardiac arrest), parotid gland enlargement ('chipmunk cheeks'), dental enamel erosion from gastric acid, and Russell's sign (calluses on the knuckles from induced vomiting). Starvation in AN causes bradycardia, hypotension, amenorrhea, lanugo (fine downy body hair), and osteopenia.\n\nTreatments:\n• Enhanced Cognitive-Behavioral Therapy (CBT-E) targets the transdiagnostic overvaluation of shape/weight and breaks the strict-dieting → bingeing → purging maintenance cycle (highly effective for BN and BED).\n• Family-Based Treatment (FBT / Maudsley method) is the gold-standard first-line intervention for adolescents with AN, empowering parents to supervise nutritional restoration before transferring autonomy back to the adolescent."
+    },
+    {
+      "id": "s5",
       "type": "quiz",
-      "title": "Quick Check: Anorexia Nervosa Criteria 🎯",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your ability to distinguish eating disorders and their medical signs.",
       "quizData": {
         "id": "q_ch7_l3_1",
         "type": "multiple_choice",
-        "question": "What is the critical criterion that distinguishes Anorexia Nervosa (Binge-Eating/Purging Type) from Bulimia Nervosa?",
+        "question": "A 20-year-old with a BMI of 16.0 kg/m^2 reports intense fear of weight gain, restricts calories, and induces vomiting three times per week. What is the correct DSM-5 diagnosis?",
         "options": [
           {
-            "id": "opt1",
-            "text": "Significantly low body weight (underweight BMI); in Bulimia Nervosa, patients maintain normal or above-normal body weight",
+            "id": "a",
+            "text": "Anorexia Nervosa, Binge-Eating/Purging type",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "The patient must be over the age of 70",
+            "id": "b",
+            "text": "Bulimia Nervosa, Severe",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "Anorexia patients never experience body dissatisfaction",
+            "id": "c",
+            "text": "Binge-Eating Disorder",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "Bulimia nervosa is caused by a bacterial ear infection",
+            "id": "d",
+            "text": "Avoidant/Restrictive Food Intake Disorder (ARFID)",
             "isCorrect": false
           }
         ],
-        "explanation": "Significantly low body weight is the overriding clinical trump card: an individual who purges but is severely underweight is diagnosed with Anorexia Nervosa.",
+        "explanation": "Because the patient is at a significantly low body weight (BMI 16.0) with fear of weight gain, Anorexia Nervosa takes precedence over Bulimia Nervosa, and the purging behavior specifies the Binge-Eating/Purging subtype.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l3_3",
-      "type": "text",
-      "title": "Bulimia Nervosa & Binge Eating Disorder (BED) 🔄",
-      "content": "## Binging, Purging & Lack of Control\n\n### 1. Bulimia Nervosa (BN)\n* **Recurrent Binge Eating**: Eating in a discrete period (e.g., 2 hours) an amount of food definitely larger than most people would eat, with a subjective **sense of lack of control**.\n* **Inappropriate Compensatory Behaviors**: Self-induced vomiting, misuse of laxatives, diuretics, enemas, fasting, or driven compulsive exercise to prevent weight gain.\n* **Frequency**: At least **once a week for 3 months**; self-evaluation unduly influenced by body shape and weight.\n* **Physical Signs**: **Russell's Sign** (calluses on knuckles from contact with incisor teeth during vomiting), **Parotid Gland Hypertrophy** ('chipmunk cheeks'), and dental enamel erosion.\n\n### 2. Binge Eating Disorder (BED)\n* Recurrent episodes of binge eating with marked distress, occurring at least **once a week for 3 months**.\n* **Crucial Rule**: **ABSENCE of inappropriate compensatory behaviors (no purging, no fasting, no driven exercise)**.\n* Associated with $\\ge 3$ features: eating rapidly, eating until uncomfortably full, eating large amounts when not hungry, eating alone out of embarrassment, feeling disgusted/guilty afterward.\n* Strong epidemiological association with clinical obesity and metabolic syndrome."
-    },
-    {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Bulimia vs. BED 🧁",
-      "content": "",
-      "quizData": {
-        "id": "q_ch7_l3_2",
-        "type": "multiple_choice",
-        "question": "What is the defining clinical difference between Bulimia Nervosa and Binge Eating Disorder (BED)?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Binge Eating Disorder lacks the recurrent inappropriate compensatory behaviors (purging, fasting, over-exercising) seen in Bulimia",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Bulimia never involves any food intake",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "BED only strikes male weightlifters",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Bulimia patients are always legally blind",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Both disorders feature binge eating, but Binge Eating Disorder does not involve compensatory purging or extreme caloric restriction.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "text",
-      "title": "Evidence-Based Treatments: FBT & CBT-E 🛡️",
-      "content": "## Re-Feeding the Starved Mind\n\nStarvation fundamentally distorts neurochemistry; cognitive psychotherapy is ineffective when a patient's brain is starving.\n\n### 1. Family-Based Treatment (FBT / The Maudsley Method)\n* The gold standard, first-line outpatient intervention for adolescent Anorexia Nervosa.\n* **Phase 1: Full Parental Control**: Empowers parents to take complete charge of meal preparation and re-feeding. Relieves the adolescent of the agonizing burden of food decision-making; treats the eating disorder as an uninvited external intruder.\n* **Phase 2: Transitioning Control**: Gradually returns age-appropriate eating autonomy to the adolescent once healthy weight is restored.\n* **Phase 3: Adolescent Identity**: Addresses normative adolescent developmental milestones and autonomy.\n\n### 2. Enhanced CBT (CBT-E - Christopher Fairburn)\n* First-line psychotherapy for Bulimia Nervosa and BED.\n* Targets the 'core psychopathology': the extreme **over-evaluation of shape and weight**.\n* Utilizes structured eating (three planned meals plus two snacks daily) to abolish dietary restriction and eliminate the biological drive to binge."
-    },
-    {
-      "id": "s_l3_6",
-      "type": "quiz",
-      "title": "Quick Check: Family-Based Treatment 🍽️",
-      "content": "",
-      "quizData": {
-        "id": "q_ch7_l3_3",
-        "type": "multiple_choice",
-        "question": "What is the immediate priority in Phase 1 of Family-Based Treatment (FBT) for adolescent Anorexia Nervosa?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Empowering parents to take full charge of food preparation and re-feeding to restore physical weight",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Analyzing the patient's early infant dreams for repressed sexual conflicts",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Leaving the adolescent alone in restaurants to practice unrestricted intuitive eating",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Administering high-dose intravenous stimulants",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Phase 1 focuses exclusively on nutritional restoration, mobilizing parents as the primary medicine to re-feed the adolescent.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_7",
-      "type": "warning",
-      "title": "Medical Emergency: Refeeding Syndrome ⚠️",
-      "content": "## The Peril of Rapid Nutritional Restoration\n\n* When a severely malnourished patient is re-fed carbohydrates too rapidly, blood glucose spikes, prompting massive **insulin secretion**.\n* Insulin drives **phosphate, magnesium, and potassium** out of the bloodstream and into starving cells.\n* **The Catastrophe**: Precipitous drops in serum phosphate (**severe hypophosphatemia**) cause acute cardiac failure, respiratory arrest, seizures, and death.\n* *Protocol*: Start low, go slow, and rigorously monitor serum electrolytes daily!"
     }
   ]
 }

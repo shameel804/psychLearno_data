@@ -1,99 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_4",
-  "title": "Short-Term Storage: Miller's Capacity, Chunking & Duration",
-  "description": "Analyze capacity limits (7±2 vs Cowan's 4), the power of semantic chunking, and the Peterson-Peterson decay paradigm.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
+  "title": "Short-Term Memory: Duration, Chunking & Serial Position",
+  "description": "Explore Brown-Peterson decay, Miller's 7±2, Cowan's 4 chunks, and primacy/recency.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
   "section": "Short-Term Memory",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Magical Number Seven 🪄",
-      "content": "# The Bottleneck of Consciousness\n\nOnce information passes through the selective attentional filter, it enters **Short-Term Memory (STM)**. Unlike the vast sensory registers, STM has an exceptionally narrow channel capacity.\n\nIn his famous 1956 paper, Harvard psychologist **George Miller** christened this: **\"The Magical Number Seven, Plus or Minus Two\"** ($7 \\pm 2$). Across digits, letters, and words, humans can reliably hold between 5 and 9 discrete items in immediate recall.\n\n### Modern Revision: Nelson Cowan's \"Working Memory Capacity = 4\"\nWhen researchers strictly prevent rehearsal and chunking strategies, pure short-term storage capacity drops to just **$4 \\pm 1$ chunks**!\n\n### The Superpower of Chunking:\n* **Chunk**: A meaningful, integrated cognitive unit composed of strongly connected sub-elements.\n* *Example*: Try memorizing these 12 letters:\n  `I B M C I A F B I N F L` (12 discrete items -> Overwhelms STM!)\n* Now re-organize into 4 semantic chunks:\n  `IBM - CIA - FBI - NFL` (4 familiar acronyms -> Effortlessly held in STM!)."
+      "title": "Short-Term Duration & Release from Proactive Interference",
+      "content": "In the Brown-Peterson task, blocking rehearsal with backward counting drops trigram recall near zero within 18 seconds. Interestingly, switching categories on Trial 4 (from letters to numbers, or fruits to professions) produces **release from proactive interference**, snapping recall right back up!"
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Check: Chunking Mechanics 🧩",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "A chess grandmaster and a novice player are briefly shown a chessboard with 20 pieces arranged in a mid-game position from a master tournament. Why does the grandmaster recall piece positions far better than the novice?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The grandmaster chunks the board into 4-5 familiar strategic patterns based on extensive long-term memory schemas",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Grandmasters have an innate sensory iconic memory that lasts 10 minutes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The grandmaster has 20 separate short-term storage slots",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Grandmasters possess faster retinal nerve conduction velocity",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Chase & Simon (1973) proved that grandmasters use domain-specific knowledge to group pieces into strategic chunks. If pieces are placed randomly, grandmasters perform no better than novices!",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Peterson & Peterson Duration Paradigm ⏱️",
-      "content": "## How Long Does Short-Term Memory Last Without Rehearsal?\n\nIn 1959, **Lloyd and Margaret Peterson** (and independently John Brown) investigated the raw decay duration of short-term memory by blocking rehearsal:\n\n1. Participants were presented with a meaningless 3-letter consonant trigram (e.g., `C H J`).\n2. Immediately, they were given a 3-digit number (e.g., `794`) and told to **count backwards aloud by 3s** (`791, 788, 785...`) to the beat of a metronome.\n3. Counting backwards prevented **articulatory maintenance rehearsal**.\n4. Recall was tested after delays of 3, 6, 9, 12, 15, or 18 seconds.\n\n### The Dramatic Forgetting Curve:\n* At **3 seconds**: Recall was approximately 80%.\n* At **9 seconds**: Recall dropped below 30%.\n* At **18 seconds**: Recall plummeted to virtually **0%**!\n\n*Conclusion*: Without rehearsal, information in short-term storage vanishes within **15 to 20 seconds**."
+      "title": "Chunking & the Serial Position Curve",
+      "content": "**Chunking** groups individual bits into meaningful units from long-term memory, letting ~4–7 active chunks hold far more information. In free recall of a word list, the **primacy effect** reflects LTM transfer of early words, while the **recency effect** reflects final words still sitting in STM."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Check: The Peterson Experiment 📉",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "What was the purpose of having participants count backwards by threes in Peterson and Peterson's (1959) short-term memory experiment?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "To prevent mental articulatory maintenance rehearsal of the consonant trigram",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "To measure their mathematical aptitude",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "To induce physical hyperventilation and brain hypoxia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "To trigger classical autonomic fear reflexes",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Counting backwards consumed conscious cognitive processing, preventing the inner vocal rehearsal loop from sustaining the memory trace.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Maintenance vs. Elaborative Rehearsal 🔄",
-      "content": "## Repeating Isn't Learning!\n\n* **Maintenance Rehearsal**: Rote, superficial repetition (repeating a phone number over and over: \"867-5309...\"). It preserves data in STM, but does almost nothing to build lasting LTM traces.\n* **Elaborative Rehearsal**: Connecting new data to preexisting knowledge in LTM, analyzing meaning, forming visual imagery, and creating conceptual analogies. This produces deep, enduring long-term retention!"
+      "title": "Maintenance vs. Elaborative Rehearsal",
+      "content": "Rote **maintenance rehearsal** (repeating a phone number silently) keeps items alive briefly in STM, whereas **elaborative rehearsal** (linking meaning) builds lasting LTM traces."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Test short-term memory dynamics.",
+      "quizData": {
+        "id": "l2_q1",
+        "type": "multiple_choice",
+        "question": "After recalling three lists of fruit names in a row, recall drops due to proactive interference—until List 4 switches to animal names and recall jumps back up. What is this called?",
+        "options": [
+          { "id": "opt1", "text": "Release from proactive interference", "isCorrect": true },
+          { "id": "opt2", "text": "Retroactive facilitation", "isCorrect": false },
+          { "id": "opt3", "text": "Iconic persistence", "isCorrect": false },
+          { "id": "opt4", "text": "Word-length effect", "isCorrect": false }
+        ],
+        "explanation": "Changing semantic category reduces competition from earlier trials, demonstrating interference's major role in STM forgetting.",
+        "xpReward": 10
+      }
     }
   ]
 }

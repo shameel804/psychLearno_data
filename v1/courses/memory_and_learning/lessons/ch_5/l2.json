@@ -1,99 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_5",
-  "title": "Episodic Memory, Autonoetic Consciousness & Mental Time Travel",
-  "description": "Master Endel Tulving's episodic memory system, mental time travel, and the profound clinical case of amnesic Patient K.C.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Explicit Systems",
+  "title": "Synaptic Consolidation & Long-Term Potentiation",
+  "description": "Trace NMDA/AMPA plasticity, CREB protein synthesis, and memory engrams.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Cellular Storage",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Endel Tulving & The Episodic Dimension ⏳",
-      "content": "# The Personal Time Machine\n\nIn 1972, Canadian psychologist **Endel Tulving** proposed that Declarative Memory must be subdivided into two distinct worlds:\n\n* **Semantic Memory**: A mental encyclopedia of objective facts, words, concepts, and rules (e.g., \"Water boils at 100°C\"). Accompanied by **Noetic Consciousness** (knowing without personal reliving).\n* **Episodic Memory**: A personal autobiographical diary of events experienced in a specific spatial and temporal context (e.g., \"I remember spilling hot tea on my laptop yesterday at the library\").\n\n### Autonoetic Consciousness & Mental Time Travel:\n* Episodic memory is unique because it is imbued with **Autonoetic Consciousness** (self-knowing awareness).\n* It enables **Chronesthesia**—mental time travel!\n* You can mentally project yourself backwards in time to re-experience the emotional sights, sounds, and feelings of a past moment.\n* **Crucial Discovery**: The exact same brain network (the **Default Mode Network**, including hippocampus, medial prefrontal cortex, and precuneus) is used for **Episodic Future Thinking**—mentally projecting yourself into imagined future scenarios!"
+      "title": "Early vs. Late LTP: Making Memories Stick",
+      "content": "Converting fragile new traces into durable storage is **synaptic consolidation** (taking minutes to hours). During **early LTP**, glutamate activates NMDA receptors, letting Ca²⁺ insert extra AMPA receptors temporarily. For **late LTP** lasting days or months, signaling reaches the nucleus to activate **CREB**, synthesizing new proteins and growing stronger dendritic spines."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Memory Engrams Across Distributed Assemblies",
+      "content": "Karl Lashley searched in vain for a single localized 'engram' spot—finding instead that complex memories are distributed across cortex. Modern **engram tagging** (Susumu Tonegawa) uses optogenetics to label and reactivate the exact sparse assembly of hippocampal and cortical neurons active during an experience."
+    },
+    {
+      "id": "s3",
+      "type": "warning",
+      "title": "Why Protein-Synthesis Blockers Erase Recent Traces",
+      "content": "Administering a protein-synthesis inhibitor right after training blocks late LTP and prevents long-term memory formation, whereas giving it 24 hours later leaves already-consolidated memories intact."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check: Tulving's Consciousness Types 🧭",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Review cellular consolidation mechanisms.",
       "quizData": {
-        "id": "q_l2_1",
+        "id": "l2_q1",
         "type": "multiple_choice",
-        "question": "According to Endel Tulving, what form of consciousness characterizes episodic memory, allowing an individual to mentally re-experience past personal events?",
+        "question": "What cellular step is required to convert short-lived early LTP into durable late LTP lasting weeks or longer?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Autonoetic consciousness",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Anoetic consciousness",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Noetic consciousness",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Subliminal sensorimotor consciousness",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Gene transcription (e.g., CREB activation) and new protein synthesis to structurally remodel dendritic spines", "isCorrect": true },
+          { "id": "opt2", "text": "Closing all AMPA receptors permanently", "isCorrect": false },
+          { "id": "opt3", "text": "Deleting the hippocampus", "isCorrect": false },
+          { "id": "opt4", "text": "Stopping all action potentials for 24 hours", "isCorrect": false }
         ],
-        "explanation": "Autonoetic ('self-knowing') consciousness allows the subjective reliving of personally experienced events across mental time travel.",
+        "explanation": "Late-phase synaptic consolidation requires de novo protein synthesis and structural spine growth.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l2_3",
-      "type": "text",
-      "title": "The Dissociation: Patient K.C. (Kent Cochrane) 🏍️",
-      "content": "## When Episodic Memory Dies, But Semantic Lives\n\nCan a person lose their personal life story while keeping their objective knowledge of the world? The case of **Patient K.C. (Kent Cochrane)** answered with a resounding YES.\n\nIn 1981, K.C. suffered a severe motorcycle accident, resulting in bilateral hippocampal and frontal lobe damage:\n* **Preserved Semantic Memory**: K.C. knew that he had attended high school, knew how to play chess, could define complex technical terms, knew the rules of bowling, and knew historical facts about World War II.\n* **Complete Episodic Amnesia**: K.C. could not recall a **single personal episode** from his entire life! He could not recall his brother's tragic death, his high school graduation, or what he did 10 minutes ago.\n* **The Future Deficit**: When Tulving asked K.C., *\"What will you do tomorrow?\"*, K.C. went silent and described his mind as \"a complete blank, like swimming in an empty lake.\" He could not imagine future events because mental time travel in both directions uses the episodic system!"
-    },
-    {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Check: Patient K.C. 🧩",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "What critical dissociation was demonstrated by Patient K.C.?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Total loss of episodic memory with preserved semantic memory and language",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Loss of all motor skills with enhanced episodic recall",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Complete loss of vision with intact hearing",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Preserved short-term memory with destroyed sensory registers",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Patient K.C. exhibited a profound selective dissociation: complete episodic amnesia paired with preserved semantic factual knowledge.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
-      "type": "tip",
-      "title": "Episodic Memories Become Semantic Over Time 🔄",
-      "content": "## Semanticization of Memory\n\nWhen you first learn that George Washington was the first US president in 2nd grade, it is tied to an episodic memory (sitting in Ms. Smith's classroom in the afternoon).\n\nOver years of repetition, the autobiographical context fades, leaving only the crystallized fact. This transformation of episodic experiences into context-free factual schemas is called **semanticization**!"
     }
   ]
 }

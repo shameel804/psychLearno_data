@@ -1,64 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_4",
-  "title": "Psychic Structures: Id, Ego & Superego",
-  "description": "Examine the dynamic structural model of personality, pleasure and reality principles, and intrapsychic conflict.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Personality Structure",
+  "title": "Defense Mechanisms & Psychosexual Theory",
+  "description": "Explore repression, projection, transference, and historical critiques of Freud's clinical evidence.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Clinical Concepts",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Structural Model of Personality \u2696\ufe0f",
-      "content": "# The Three Battling Forces\n\nIn 1923 (*The Ego and the Id*), Freud introduced his structural model, viewing human personality not as a harmonious unity, but as an eternal battlefield among three conflicting agencies:\n\n| Agency | Guiding Principle | Characteristics & Role |\n| :--- | :--- | :--- |\n| **Id** (*Das Es*) | **Pleasure Principle** | Present at birth. Primitive, unconscious, amoral, demanding immediate gratification of sexual (*libido*) and aggressive urges. Operates via *primary process* thinking (irrational, wish-fulfilling fantasy). |\n| **Ego** (*Das Ich*) | **Reality Principle** | Develops from the id. Rational, logical, executive mediator. Balances the id's raw demands against physical reality and social rules using *secondary process* realistic problem-solving. |\n| **Superego** (*Das \u00dcber-Ich*) | **Morality Principle** | Internalized moral rules, taboos, and ethical ideals absorbed from parents and culture (consists of the *Conscience* that produces guilt and the *Ego Ideal* that produces pride). |"
+      "title": "Ego Defense Mechanisms",
+      "content": "When id impulses clash with reality or superego guilt, the ego deploys unconscious **defense mechanisms** to reduce anxiety:\n\n- **Repression:** Pushing threatening memories out of conscious awareness.\n- **Projection:** Attributing one's own unwanted urges onto others.\n- **Reaction Formation:** Expressing the exact opposite of a threatening impulse.\n- **Sublimation:** Channeling unacceptable energy into socially valued pursuits (art, science, athletics)."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Transference & Clinical Process",
+      "content": "In psychoanalytic therapy, clients often experience **transference**—unconsciously redirecting feelings from early caregivers onto the analyst. Working through transference and resistance became central to psychodynamic therapy."
+    },
+    {
+      "id": "s3",
+      "type": "warning",
+      "title": "Scientific Critiques of Classical Psychoanalysis",
+      "content": "Unlike laboratory experimentalists, Freud built theories from small, unstandardized clinical case notes. Later critics—such as Karl Popper—noted many Freudian hypotheses were hard to falsify, and cognitive memory researchers showed repressed-memory recovery techniques risk implanting false memories."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check Your Understanding \ud83e\udde0",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Identify the psychoanalytic concept.",
       "quizData": {
-        "id": "q_l2_1",
+        "id": "l2_q1",
         "type": "multiple_choice",
-        "question": "Which personality agency operates according to the 'reality principle', acting as the executive mediator between instinctual demands and moral constraints?",
+        "question": "In psychoanalytic therapy, when a patient begins reacting to the therapist as though the therapist were a critical parent, what is occurring?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "The Id",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "The Ego",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The Superego",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The Collective Unconscious",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Transference", "isCorrect": true },
+          { "id": "opt2", "text": "Sublimation", "isCorrect": false },
+          { "id": "opt3", "text": "Apperception", "isCorrect": false },
+          { "id": "opt4", "text": "Stimulus error", "isCorrect": false }
         ],
-        "explanation": "The Ego operates on the reality principle, delaying instinctual gratification until realistic and socially appropriate outlets are available.",
+        "explanation": "Transference is the unconscious redirection of relational expectations from past figures onto the therapist.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l2_3",
-      "type": "text",
-      "title": "Intrapsychic Conflict & Anxiety \u26a1",
-      "content": "## The Perilous Position of the Ego\n\nFreud famously remarked that the poor Ego serves three tyrannical masters simultaneously:\n1. The impulsive, raging demands of the **Id**.\n2. The harsh, punitive moral condemnation of the **Superego**.\n3. The unforgiving physical constraints of the **External Reality**.\n\nWhen the Ego is overwhelmed by these competing demands, it experiences **anxiety**:\n* **Reality Anxiety**: Fear of real, objective dangers in the external world (e.g., wild animal, fire).\n* **Neurotic Anxiety**: Unconscious fear that the id's impulses will break through and cause the person to do something terrible.\n* **Moral Anxiety**: Fear of the superego's internalized moral punishment (crushing guilt, shame)."
-    },
-    {
-      "id": "s_l2_4",
-      "type": "tip",
-      "title": "The Horse and Rider Metaphor \ud83d\udc0e",
-      "content": "## Who Is Really in Control?\n\nFreud compared the Ego to a rider on horseback: the rider provides direction and steerage, but the horse (the Id) provides all the raw locomotive power. If the horse bolts, the rider is often forced to guide it where it wants to go!"
     }
   ]
 }

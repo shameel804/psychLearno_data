@@ -1,99 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_7",
-  "title": "Proactive & Retroactive Interference Dynamics",
-  "description": "Master forward and backward interference, Wickens's release from proactive interference, and retrieval-induced forgetting (RIF).",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Interference Mechanics",
+  "title": "Source Monitoring, Imagination Inflation & Eyewitness Science",
+  "description": "See how imagination inflates false confidence and how cognitive interviews protect accuracy.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Source & Forensics",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Two Faces of Interference: Forward & Backward 🔀",
-      "content": "# When Memories Collide\n\nInterference occurs when competing mental associations scramble your brain's retrieval cues. Cognitive psychology identifies two primary directional vectors:\n\n### 1. Proactive Interference (Old Disrupts New)\n* **Pro = Forward**: Past, previously learned information interferes with your ability to learn or recall **new** information.\n* *Everyday Example*: In January, you repeatedly write the *old year* on checks and documents. Or when you park your car in a new spot today, but walk toward yesterday's parking spot!\n\n### 2. Retroactive Interference (New Disrupts Old)\n* **Retro = Backward**: Newly acquired information interferes with your ability to retrieve **older** established memories.\n* *Everyday Example*: After memorizing your new telephone number or password, you suddenly cannot remember your childhood phone number or previous password!\n\n| Type of Interference | Temporal Direction | What Is Impaired? | Classic Laboratory Paradigm |\n| :--- | :--- | :--- | :--- |\n| **Proactive Interference (PI)** | Old -> New | New target information | Learn List A -> Learn List B -> Test List B (List A intrudes) |\n| **Retroactive Interference (RI)** | New -> Old | Old baseline information | Learn List A -> Learn List B -> Test List A (List B intrudes) |"
+      "title": "Marcia Johnson's Source Monitoring Framework",
+      "content": "We don't store a neat label stamped 'REAL' vs. 'DREAM' on every memory. Instead, **reality monitoring** infers whether a memory came from perception or imagination by checking sensory richness vs. cognitive effort. When an imagined scene is vivid (**imagination inflation**), we can mistake it for a real event."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "The Cognitive Interview & Lineup Reform",
+      "content": "To protect eyewitness accuracy, Fisher and Geiselman designed the **Cognitive Interview**: encouraging uninterrupted open-ended recall, mental context reinstatement, and recalling from multiple perspectives without leading questions. Lineups should be **double-blind** with fair fillers and immediate confidence recording."
+    },
+    {
+      "id": "s3",
+      "type": "warning",
+      "title": "Lost-in-the-Mall False Memories",
+      "content": "Loftus and Pickrell showed that combining real family photos with a plausible fabricated story ('getting lost in a shopping mall at age 5') led roughly 25% of adults to develop partial or full false childhood memories."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check: Proactive vs Retroactive 🧠",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Apply source monitoring and forensic interview principles.",
       "quizData": {
-        "id": "q_l2_1",
+        "id": "l2_q1",
         "type": "multiple_choice",
-        "question": "A student spends four years learning Spanish in high school. In college, they begin studying French. When taking their college French exam, Spanish words constantly pop into their head instead of the requested French words. This is an example of:",
+        "question": "Repeatedly imagining breaking a window as a child makes adults rate it more likely that it really happened. What is this phenomenon?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Proactive interference",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Retroactive interference",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Sensory iconic decay",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Operant punishment",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Imagination inflation (a source monitoring error)", "isCorrect": true },
+          { "id": "opt2", "text": "Retrograde amnesia", "isCorrect": false },
+          { "id": "opt3", "text": "Release from proactive interference", "isCorrect": false },
+          { "id": "opt4", "text": "Hypermnesia", "isCorrect": false }
         ],
-        "explanation": "Because older Spanish memories are moving forward to disrupt the retrieval of newer French vocabulary, it is Proactive Interference.",
+        "explanation": "Vivid mental imagery adds perceptual fluency that gets misattributed to real episodic memory.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l2_3",
-      "type": "text",
-      "title": "Wickens's Release from Proactive Interference & RIF 🔓",
-      "content": "## Escaping the Interference Trap\n\nIn 1972, **Delos Wickens** discovered how to shatter proactive interference in short-term memory using Brown-Peterson task variations:\n\n* **Trials 1 to 3**: Participants memorized triads of **FRUITS** (e.g., `Apple, Plum, Banana`). With each trial, recall dropped sharply as PI accumulated (Trial 1 = 90%, Trial 2 = 60%, Trial 3 = 35%).\n* **Trial 4 (Control Group)**: Given another fruit triad (`Orange, Cherry, Grape`) -> Recall dropped further to **25%**.\n* **Trial 4 (Experimental Group)**: Switched to **PROFESSIONS** (`Lawyer, Teacher, Doctor`)!\n* **The Miracle**: Performance surged instantly back to **90%**!\n* **Release from Proactive Interference**: Changing the semantic category completely resets proactive interference, proving that interference is built on **semantic overlap**!\n\n### Retrieval-Induced Forgetting (RIF): Michael Anderson (1994)\n* When you practice retrieving a specific item from a category (e.g., `FRUIT - Orange`), your brain **actively suppresses competing items** in that same category (e.g., `FRUIT - Banana`).\n* On subsequent tests, unpracticed category competitors are recalled *worse* than baseline unstudied categories!"
-    },
-    {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Check: Release from PI 🍇",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "In Wickens's (1972) experiment, what manipulation produced an immediate 'release from proactive interference', returning recall accuracy to near 100%?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Switching the semantic category of the memorized items (e.g., from fruits to professions)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Giving participants electric shocks",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Making participants sleep for 24 hours",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Whispering the words into the left ear",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Switching semantic categories eliminated the competition among similar retrieval cues, completely resetting proactive interference.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
-      "type": "tip",
-      "title": "Study Strategy: Interleaving Subjects 📚",
-      "content": "## Defeat Proactive Interference While Studying!\n\nIf you study German grammar for 4 straight hours, proactive interference snowballs until your brain is mush.\n* **Cognitive Strategy**: Switch subjects every 60-90 minutes (e.g., 60 minutes of German, then 60 minutes of Statistics, then 60 minutes of Biology).\n* The categorical shift provides release from proactive interference, keeping your encoding bandwidth pristine!"
     }
   ]
 }

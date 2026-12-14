@@ -1,18 +1,23 @@
 {
   "id": "project2",
-  "title": "Forensic Cognitive Bias & Medical Diagnostic Debiasing Audit",
-  "description": "Execute an extensive forensic audit of a fatal misdiagnosis case study in emergency medicine, dissecting anchoring, availability cascades, base rate neglect, and formulating a debiased clinical decision protocol.",
-  "difficulty": "Advanced",
-  "estimatedHours": "4-6",
-  "problemStatement": "Diagnostic errors account for roughly 10% of hospital deaths and adverse events. You are a cognitive psychologist and clinical risk analyst serving on a hospital morbidity review committee investigating the death of a 42-year-old marathon runner who presented to the Emergency Department with acute dyspnea (shortness of breath) and pleuritic chest pain.\n\n### Clinical Case Summary:\n* **Initial Intake**: Triage nurse notes a history of mild asthma and records an intake note: *'Suspected acute asthma exacerbation.'*\n* **Attending Physician**: Reviews the note, observes wheezing on lung auscultation, and orders inhaled albuterol. Oxygen saturation is 91%.\n* **Diagnostic Path**: The physician anchors on asthma. A D-dimer blood test is not ordered. Over 4 hours, the patient deteriorates. The physician attributes tachycardia to albuterol side effects (confirmation bias). The patient suffers a cardiac arrest and dies; autopsy reveals a massive saddle pulmonary embolism.\n\n### Your Analytical Mission:\n1. **Cognitive Heuristic & Bias Autopsy**:\n   * **Anchoring on Triage**: Dissect how the triage nurse's label served as an initial anchor, triggering selective accessibility and premature cognitive closure.\n   * **Confirmation Bias & Positive Test Strategy**: Analyze how the physician sought symptoms confirming asthma while explaining away counter-indicators (tachycardia and refractory hypoxia).\n   * **Availability Heuristic**: The ED had treated 12 severe asthma cases earlier that shift due to high pollen counts.\n   * **Base Rate Neglect**: Explain how the patient's elite athletic fitness caused the clinician to dismiss venous thromboembolism.\n2. **Neurocognitive Error Mechanisms**:\n   * Explain the cognitive breakdown in terms of System 1 heuristic default dominance and System 2 cognitive overload/fatigue during an overnight shift.\n   * Dissect why the physician's ACC (conflict detection) failed to trigger a diagnostic pivot.\n3. **The Clinical Debiasing Protocol Architecture**:\n   * Design an operational checklist integrating Richards Heuer's Analysis of Competing Hypotheses (ACH) into the electronic health record (EHR).\n   * Mandate an automated 'Consider the Opposite / Diagnostic Pause' protocol before finalizing discharge or admission orders.\n   * Detail how natural frequencies can be used to display pre-test vs post-test Wells score probabilities for pulmonary embolism.",
+  "title": "Natural-Frequency & Prospect Framing Lab",
+  "description": "Convert confusing conditional probabilities into natural frequency trees and test framing effects.",
+  "difficulty": "Intermediate",
+  "estimatedHours": "2-3",
+  "problemStatement": "Take a medical or fraud-detection screening scenario with a 1% base rate, 90% sensitivity (true positive rate), and 5% false-positive rate. Build a natural-frequency tree for 1,000 cases to compute the exact positive predictive value, and explain how gain vs. loss framing alters patient risk choices.",
   "requirements": [
-    "Identify and deconstruct at least five distinct cognitive biases operating in the clinical case transcript.",
-    "Map the diagnostic reasoning failure onto Evans & Stanovich's Default-Interventionist cognitive model.",
-    "Formulate an operational EHR 'Diagnostic Pause' checklist protocol with explicit stopping criteria.",
-    "Translate complex Bayesian pulmonary embolism probabilities into transparent natural frequencies for clinical staff."
+    "Show step-by-step natural-frequency counts out of 1,000 individuals.",
+    "Compute the proportion of positive flags that are true cases.",
+    "Explain how loss aversion and probability weighting shape patient reactions to identical odds framed as survival vs. mortality."
   ],
   "hints": [
-    "Hint 1: Premature cognitive closure occurs when a clinician latches onto a diagnosis early in the encounter and stops gathering further data.",
-    "Hint 2: A 'Consider the Opposite' checklist prompt asks: 'If this patient does NOT have asthma, what is the single most lethal alternative condition that could produce these vital signs?'"
+    "Out of 1,000: 10 have the condition (9 test positive, 1 false negative) and 990 do not (~50 false positives).",
+    "Total positives = 9 + 50 = 59, so only 9 out of 59 (~15.3%) actually have the condition.",
+    "Loss framing induces risk-seeking; gain framing induces risk-aversion."
+  ],
+  "rubric": [
+    "Correct Bayesian/natural-frequency arithmetic",
+    "Clear explanation of base-rate neglect",
+    "Accurate Prospect Theory framing analysis"
   ]
 }

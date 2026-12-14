@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_3",
-  "title": "The Four Mediational Processes: Attention, Retention, Reproduction & Motivation",
-  "description": "Deconstruct Bandura's cognitive architecture connecting observation to execution, highlighting self-efficacy and symbolic retention.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Cognitive Subprocesses",
+  "title": "Stages of Skill Acquisition & Automatization",
+  "description": "Follow Fitts & Posner's cognitive, associative, and autonomous phases plus power-law speedups.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Skill Learning",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Cognitive Engine of Modeling ⚙️",
-      "content": "# Bandura's Four Mediational Subprocesses\n\nObservational learning is not a passive mirror; it is an active cognitive construction. Bandura outlined **four distinct mediational processes** that must occur for an observed behavior to be successfully translated into action:\n\n### 1. Attentional Processes\n* You cannot learn what you do not perceive. The observer must selectively attend to the critical features of the model's behavior.\n* Modulated by sensory capacities, emotional arousal, novelty, and the model's distinctiveness.\n\n### 2. Retention Processes\n* The observed action must be converted into internal mental representations to be remembered across time.\n* Relies on **verbal coding** (converting steps into rules, e.g., \"Shift to neutral, push clutch, press ignition\") and **imaginal coding** (vivid visual mental imagery).\n* Cognitive rehearsal dramatically increases retention!\n\n### 3. Motor Reproduction Processes\n* Translating symbolic mental codes into physical motor performance.\n* The learner executes the behavior, receives internal proprioceptive and external sensory feedback, and adjusts errors through successive physical practice.\n\n### 4. Motivational Processes\n* You may have attended, retained, and possess the physical ability to reproduce an action, but you will not emit it without an **incentive**!\n* Driven by direct reinforcement, vicarious reinforcement, or self-reinforcement."
+      "title": "Fitts & Posner's Three Stages of Skill",
+      "content": "Paul Fitts and Michael Posner (1967) mapped how clumsy conscious effort becomes effortless mastery:\n\n1. **Cognitive Stage:** Slow, verbal, rule-by-rule execution using heavy working memory ('clutch in, shift to first...').\n2. **Associative Stage:** Errors shrink, sub-steps smooth together, and feedback refines timing.\n3. **Autonomous Stage:** Fast, fluid, largely automatic execution freeing attention for strategy or conversation."
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "The Power Law of Practice & Neural Shift",
+      "content": "Across typing, cigar rolling, and mental math, reaction time improves rapidly at first and then slows into diminishing returns (**power law of practice**). Brain imaging shows control shifts from effortful prefrontal/parietal regions early on toward efficient **basal ganglia**, **cerebellar**, and motor-cortex circuits."
+    },
+    {
+      "id": "s3",
+      "type": "warning",
+      "title": "Choking Under Pressure",
+      "content": "Sian Beilock showed that overthinking an automatized skill under high-stakes stress ('monitoring every wrist angle') forces an expert back into slow cognitive-stage control, causing **choking**."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check: Four Mediational Processes 🧠",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Review Fitts and Posner's stages.",
       "quizData": {
-        "id": "q_l3_1",
+        "id": "l3_q1",
         "type": "multiple_choice",
-        "question": "A beginner golfer watches a professional swing in slow-motion, memorizes the stance in their mind, but when they try to swing, they lack the physical core flexibility and balance to execute it. Which mediational stage is failing?",
+        "question": "In which of Fitts and Posner's stages of skill acquisition can a skilled driver shift gears smoothly while holding a conversation, with minimal working-memory load?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Motor reproduction",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Attentional focus",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Retention",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Habituation",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Autonomous stage", "isCorrect": true },
+          { "id": "opt2", "text": "Cognitive stage", "isCorrect": false },
+          { "id": "opt3", "text": "Associative stage", "isCorrect": false },
+          { "id": "opt4", "text": "Overimitation stage", "isCorrect": false }
         ],
-        "explanation": "The golfer attended to the model and retained the memory, but the physical motor execution (reproduction) was constrained by biomechanical limitations.",
+        "explanation": "The autonomous stage achieves fast, low-effort procedural automaticity.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l3_3",
-      "type": "text",
-      "title": "Self-Efficacy: The Master Belief 🚀",
-      "content": "## Albert Bandura's Theory of Self-Efficacy\n\nBeyond basic motivation, Bandura identified **perceived self-efficacy**—an individual's subjective belief in their capability to execute the actions required to produce specific performance attainments.\n\nSelf-efficacy is NOT general self-esteem; it is domain-specific (e.g., high self-efficacy in calculus, low self-efficacy in public speaking).\n\n### The Four Primary Sources of Self-Efficacy:\n1. **Mastery Experiences (Most Powerful)**: Past personal successes build robust efficacy; failures undermine it (especially early in learning).\n2. **Vicarious Experiences (Social Modeling)**: Seeing similar peers succeed through sustained effort convinces the observer: \"If they can do it, so can I!\"\n3. **Social Persuasion**: Encouragement from respected mentors (\"You have the intellect to conquer this problem\").\n4. **Physiological & Affective States**: Interpreting sweaty palms and rapid heartbeats as energized readiness rather than debilitating panic."
-    },
-    {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: Sources of Self-Efficacy 📈",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "Which source of self-efficacy exerts the strongest, most enduring influence on an individual's confidence to master a challenging task?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Personal mastery experiences (past direct performance successes)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Reading an inspirational bumper sticker",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Consuming caffeine to elevate heart rate",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Watching a fantasy movie",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Direct mastery experiences provide authentic, undeniable empirical evidence of one's capability, making them the most potent source of self-efficacy.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "tip",
-      "title": "Cognitive Rehearsal in Athletic Mastery 🏌️",
-      "content": "## Mental Practice Works!\n\nNeuroimaging studies show that **mental rehearsal** (vividly visualizing yourself executing a skill during the retention stage) activates the exact same supplementary motor areas and basal ganglia circuits as actual physical execution.\n\nOlympic athletes spend up to 40% of their training time mentally visualizing race lines and routines!"
     }
   ]
 }

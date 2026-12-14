@@ -1,668 +1,280 @@
 {
   "id": "quiz_ch_7",
   "chapterId": "ch_7",
-  "title": "Chapter 7 Mastery Quiz: Adaptation, Resilience & Successful Aging",
-  "description": "Assess your understanding of Rowe & Kahn's model, the paradox of well-being, Paul & Margret Baltes' SOC framework, primary vs. secondary control, and Lawton's environmental press model.",
+  "title": "Chapter 7 Mastery Quiz",
+  "description": "Test your knowledge of MCI, Alzheimer's, vascular/Lewy body/FTD subtypes, delirium, person-centered care, and late-life mood disorders.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch7_q1",
+      "id": "q_ap_ch7_1",
       "type": "multiple_choice",
-      "question": "Which three core criteria constitute the definition of 'Successful Aging' in John Rowe and Robert Kahn's foundational 1987 model?",
+      "question": "What is the primary diagnostic boundary between Mild Cognitive Impairment (Mild NCD) and Major Neurocognitive Disorder (Dementia)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Low probability of disease/disability, high cognitive and physical functional capacity, and active engagement with life",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete wealth accumulation, solitary living, and avoidance of doctors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Living past 110 years with zero wrinkles and running marathons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Having zero emotional reactions to life events",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Whether cognitive deficits substantially interfere with independent everyday functioning (bills, medications, ADLs)", "isCorrect": true },
+        { "id": "b", "text": "Whether the person is over or under age 70", "isCorrect": false },
+        { "id": "c", "text": "Whether the person wears reading glasses", "isCorrect": false },
+        { "id": "d", "text": "Whether the person has gray hair", "isCorrect": false }
       ],
-      "explanation": "Rowe and Kahn defined successful aging at the intersection of avoiding disease, maintaining physical/cognitive function, and actively engaging socially.",
+      "explanation": "In MCI, cognitive decline is measurable beyond normal aging, but independence in daily life remains largely preserved.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q2",
+      "id": "q_ap_ch7_2",
       "type": "multiple_choice",
-      "question": "What is the primary 'ableism critique' levied against Rowe and Kahn's model by contemporary disability and gerontological scholars?",
+      "question": "Which two hallmark protein pathologies characterize Alzheimer's disease?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It sets an exclusionary, elitist standard that classifies over 85% of older adults with manageable chronic conditions as 'failed agers'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It requires all participants to speak Latin",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It claims that physical exercise is dangerous for humans",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It ignores the existence of young adults",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Beta-amyloid plaques and hyperphosphorylated tau neurofibrillary tangles", "isCorrect": true },
+        { "id": "b", "text": "Dopamine surplus and excess myelin", "isCorrect": false },
+        { "id": "c", "text": "Vitamin B12 crystals and insulin", "isCorrect": false },
+        { "id": "d", "text": "Telomerase overgrowth", "isCorrect": false }
       ],
-      "explanation": "Critics argue that Rowe & Kahn define success solely through disease-free physiology, ignoring resilience, meaning, and coping with disability.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q3",
-      "type": "multiple_choice",
-      "question": "What empirical phenomenon is known as the 'Paradox of Well-Being' in late adulthood?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Older adults frequently report high subjective life satisfaction, emotional stability, and happiness despite normative physical declines",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The wealthier an older adult is, the faster their memory decays",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Young adults are consistently happier than older adults in all clinical trials",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Hospitalization causes instantaneous psychological enlightenment",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The paradox describes how subjective life satisfaction and positive affect remain high or even increase in late life despite biological decline.",
+      "explanation": "Amyloid plaques and tau tangles disrupt synaptic communication and neuronal survival, starting early in medial temporal/hippocampal memory circuits.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q4",
+      "id": "q_ap_ch7_3",
       "type": "multiple_choice",
-      "question": "What are the three adaptive processes in Paul and Margret Baltes' Selective Optimization with Compensation (SOC) Model?",
+      "question": "Why does early Alzheimer's disease typically spare childhood memories while erasing what happened 15 minutes ago?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Selection of priority goals, Optimization of available resources/skills, and Compensation for lost capacities",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sedation, Operation, and Confinement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Socialization, Overconsumption, and Calculation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Suppression, Obstruction, and Capitulation",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Early damage hits the hippocampus and entorhinal cortex, blocking consolidation of NEW episodic memories while older neocortical traces remain", "isCorrect": true },
+        { "id": "b", "text": "Childhood memories are stored in the spinal cord", "isCorrect": false },
+        { "id": "c", "text": "Older adults refuse to pay attention to present events", "isCorrect": false },
+        { "id": "d", "text": "Alzheimer's affects only the visual retina first", "isCorrect": false }
       ],
-      "explanation": "Baltes' SOC meta-model consists of Selection (choosing domains), Optimization (investing practice/effort), and Compensation (using alternative aids).",
+      "explanation": "Hippocampal damage prevents new episodic encoding (Ribot's gradient), whereas long-consolidated remote memories are distributed across cortex.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ap_ch7_4",
+      "type": "true_false",
+      "question": "According to the Lancet Commission, roughly 40–45% of dementia cases worldwide are linked to modifiable risk factors such as hearing loss, hypertension, physical inactivity, and social isolation.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Addressing vascular, sensory, and lifestyle risk factors across the lifespan substantially lowers population dementia risk.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q5",
+      "id": "q_ap_ch7_5",
       "type": "multiple_choice",
-      "question": "In the SOC model, how does 'loss-based selection' differ from 'elective selection'?",
+      "question": "Which progression pattern is classically associated with vascular neurocognitive disorder (vascular dementia)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Loss-based selection is restructuring and narrowing goals in response to involuntary capacity declines, while elective selection is choosing goals based on personal desires",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Loss-based selection only applies to losing money in the stock market",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Elective selection is legally mandated by hospital doctors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no difference; both mean giving up entirely",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Stepwise drops in functioning following strokes or microvascular ischemic events, often with executive slowing", "isCorrect": true },
+        { "id": "b", "text": "Complete recovery every morning and confusion only at midnight", "isCorrect": false },
+        { "id": "c", "text": "Isolated loss of smell with normal MRI", "isCorrect": false },
+        { "id": "d", "text": "Rapid personality disinhibition at age 22", "isCorrect": false }
       ],
-      "explanation": "Elective selection pursues chosen passions; loss-based selection recalibrates and narrows commitments when physical/cognitive resources decline.",
+      "explanation": "Stepwise deterioration and prominent executive/speed deficits reflect cumulative cerebrovascular injury.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q6",
+      "id": "q_ap_ch7_6",
       "type": "multiple_choice",
-      "question": "How did concert pianist Arthur Rubinstein exemplify the 'Selection' component of the SOC model in his late 80s?",
+      "question": "Which clinical triad—fluctuating attention, vivid visual hallucinations, and parkinsonism (plus REM sleep behavior disorder)—points to Dementia with Lewy Bodies?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "He narrowed his concert repertoire, choosing to perform fewer musical pieces that he loved most and knew deepest",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "He refused to touch the piano keys with his fingers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "He chose to play only on toy plastic instruments",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "He selected an understudy to play his concerts from backstage",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Dementia with Lewy Bodies (DLB)", "isCorrect": true },
+        { "id": "b", "text": "Normal pressure hydrocephalus", "isCorrect": false },
+        { "id": "c", "text": "Hypothyroidism", "isCorrect": false },
+        { "id": "d", "text": "Primary presbyopia", "isCorrect": false }
       ],
-      "explanation": "Rubinstein reduced his active repertoire to a curated set of favorite masterworks, focusing his energy on pieces he could master.",
+      "explanation": "DLB involves alpha-synuclein Lewy bodies affecting attention, visual perception, REM sleep atonia, and motor control.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q7",
+      "id": "q_ap_ch7_7",
       "type": "multiple_choice",
-      "question": "What brilliant perceptual trick did Arthur Rubinstein use to exemplify 'Compensation' during fast piano movements?",
+      "question": "A 57-year-old begins making socially inappropriate remarks, loses empathy, and shows marked apathy while still remembering recent appointments fairly well. Which subtype is most likely?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "He deliberately played the preceding passage slower than normal, making the subsequent section sound exceptionally fast by contrast",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "He used pre-recorded audiotapes hidden inside the grand piano",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "He skipped all fast passages completely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "He demanded that the audience close their eyes",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Behavioral-variant Frontotemporal Dementia (FTD)", "isCorrect": true },
+        { "id": "b", "text": "Late-stage Alzheimer's only", "isCorrect": false },
+        { "id": "c", "text": "Acute urinary delirium", "isCorrect": false },
+        { "id": "d", "text": "Normal aging", "isCorrect": false }
       ],
-      "explanation": "Slowing down prior to fast runs created an auditory contrast illusion, compensating for age-related declines in maximum motor finger velocity.",
+      "explanation": "FTD often presents in midlife (45–65) with prominent behavioral disinhibition, apathy, or language changes before severe episodic amnesia.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q8",
+      "id": "q_ap_ch7_8",
       "type": "multiple_choice",
-      "question": "In the Lifespan Model of Control by Heckhausen & Schulz, what is 'Primary Control'?",
+      "question": "Which triad—gait disturbance ('magnetic' shuffling), urinary incontinence, and cognitive slowing—signals Normal Pressure Hydrocephalus (NPH), a potentially treatable mimic?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Behaviors directed at changing the external physical or social environment to fit one's personal desires and goals",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Changing internal emotional thoughts to accept defeat",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Controlling the thoughts of other human beings through hypnosis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Taking primary responsibility for criminal acts",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Gait impairment, urinary incontinence, and cognitive slowing ('wet, wobbly, wacky')", "isCorrect": true },
+        { "id": "b", "text": "Cataracts, tinnitus, and gray hair", "isCorrect": false },
+        { "id": "c", "text": "Fever, rash, and joint swelling", "isCorrect": false },
+        { "id": "d", "text": "Hyperactivity, insomnia, and rapid speech", "isCorrect": false }
       ],
-      "explanation": "Primary control alters external realities (e.g., remodeling stairs, exercising, negotiating accommodations) to achieve goals.",
+      "explanation": "Recognizing NPH, B12 deficiency, and thyroid disease prevents mislabeling reversible conditions as untreatable dementia.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q9",
+      "id": "q_ap_ch7_9",
       "type": "multiple_choice",
-      "question": "Why does 'Secondary Control' become increasingly vital for psychological well-being in late adulthood?",
+      "question": "Why are traditional antipsychotic medications especially dangerous in patients with Dementia with Lewy Bodies?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "When biological and physical constraints make external changes impossible, secondary control cognitively reframes meaning to protect self-worth and morale",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Because primary control is illegal after age 65",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Because secondary control cures physical arthritis instantly",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because older adults have no thoughts of their own",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "DLB patients can experience severe, potentially fatal neuroleptic sensitivity reactions", "isCorrect": true },
+        { "id": "b", "text": "Antipsychotics cure DLB too rapidly", "isCorrect": false },
+        { "id": "c", "text": "DLB patients are immune to all medications", "isCorrect": false },
+        { "id": "d", "text": "Antipsychotics improve parkinsonian stiffness", "isCorrect": false }
       ],
-      "explanation": "Secondary control adjusts internal standards and positive appraisals, providing essential resilience when external losses are irreversible.",
+      "explanation": "Dopamine blockade in DLB can trigger acute rigidity, autonomic instability, and profound cognitive worsening.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
-      "id": "ch7_q10",
+      "id": "q_ap_ch7_10",
       "type": "multiple_choice",
-      "question": "In Jochen Brandtstädter's dual-process model of coping, what characterizes 'Accommodative Coping'?",
+      "question": "What are the defining features of delirium?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Flexible goal adjustment: disengaging from unattainable goals, lowering aspirational bars, and reframing meaning around realistic abilities",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Tenacious goal pursuit: fighting stubbornly against impossible physical barriers until complete collapse",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Moving into a hotel accommodation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Refusing to accept medical diagnoses",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Acute onset (hours to days), fluctuating attention/awareness, and an underlying medical or medication trigger", "isCorrect": true },
+        { "id": "b", "text": "Steady, slow decline over 8 years with preserved attention", "isCorrect": false },
+        { "id": "c", "text": "Permanent genetic mutation present since birth", "isCorrect": false },
+        { "id": "d", "text": "Mild tip-of-the-tongue name slips", "isCorrect": false }
       ],
-      "explanation": "Accommodative coping flexibly shifts internal goals and aspirations to match unalterable realities, shielding the individual from chronic depression.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q11",
-      "type": "multiple_choice",
-      "question": "In M. Powell Lawton and Lucille Nahemow's Competence and Environmental Press Model, what is 'Environmental Press'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The physical, social, and psychological demands placed on an individual by their living environment",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Articles published about older adults in morning newspapers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Atmospheric barometric pressure during rainstorms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The physical weight of heavy furniture",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Environmental press represents the totality of environmental challenges, barriers, and expectations confronting an individual.",
+      "explanation": "Delirium is an acute, fluctuating disorder of attention that requires prompt medical workup.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q12",
-      "type": "multiple_choice",
-      "question": "What happens when an older adult experiences 'excessive environmental press' relative to their personal competence?",
+      "id": "q_ap_ch7_11",
+      "type": "true_false",
+      "question": "Over-the-counter anticholinergic sleep aids (such as diphenhydramine) can trigger or worsen acute delirium in older adults.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Maladaptive behavior, acute distress, panic, and heightened risk of physical accidents and falls",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Instantaneous increase in IQ by 40 points",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Extreme boredom and learned helplessness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Complete cure of chronic disease",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Excessive press overwhelms personal competence, creating severe stress, anxiety, functional failure, and injury.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q13",
-      "type": "multiple_choice",
-      "question": "What is the psychological consequence of 'deficient environmental press' in an overprotective residential care facility?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Learned helplessness, passivity, sensory deprivation, apathy, and accelerated cognitive and functional atrophy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Rapid athletic muscle growth",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete elimination of all cognitive decline",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Violent aggressive hyperactivity in all residents",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "When an environment presents no challenges and does everything for the resident, it fosters learned helplessness and functional decline.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q14",
-      "type": "multiple_choice",
-      "question": "Which of the following modifications exemplifies Universal Design in housing for 'Aging in Place'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Zero-step entrances, wide 36-inch doorways, curbless roll-in showers, and lever-style door handles",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Narrow spiral staircases with high-gloss polished marble steps",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Doorknobs that require twisting with maximum hand strength",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Low-wattage flickering lightbulbs in all hallways",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Universal design incorporates barrier-free architecture (no steps, wide doors, lever handles) that supports independent living across functional changes.",
+      "explanation": "True. Blocking central acetylcholine sharply impairs attention and precipitates delirium in vulnerable aging brains.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q15",
+      "id": "q_ap_ch7_12",
       "type": "multiple_choice",
-      "question": "Which domain is NOT one of the World Health Organization's (WHO) 8 Age-Friendly City core domains?",
+      "question": "What is the core principle of Tom Kitwood's person-centered dementia care?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Mandatory genetic testing for citizenship",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Outdoor spaces and buildings",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Transportation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Social participation and inclusion",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Recognizing preserved personhood, emotional needs, and meaningful communication rather than reducing the person to brain pathology", "isCorrect": true },
+        { "id": "b", "text": "Correcting every factual error loudly so the patient learns", "isCorrect": false },
+        { "id": "c", "text": "Using infantilizing elderspeak to save time", "isCorrect": false },
+        { "id": "d", "text": "Avoiding all social contact to keep the room quiet", "isCorrect": false }
       ],
-      "explanation": "WHO's 8 domains include outdoor spaces, transport, housing, social participation, respect, civic engagement, communication, and health services.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q16",
-      "type": "multiple_choice",
-      "question": "What is the primary psychological benefit of ambient micro-doppler radar fall-detection sensors compared to video cameras?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They provide accurate, instantaneous fall detection while preserving the older adult's personal privacy and dignity in bedrooms and bathrooms",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They broadcast live video streams to the local public news",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They physically catch the person in mid-air with robotic arms",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They prevent the older adult from ever standing up",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Radar sensors detect falls through walls without capturing intrusive video imagery, balancing safety monitoring with personal privacy.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q17",
-      "type": "multiple_choice",
-      "question": "What is 'intergenerational co-housing' in contemporary community gerontology?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Intentional housing communities where university students and older adults live together, trading affordable rent for companionship and mutual support",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Forcing children to live in nursing homes against their will",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A prison facility for juvenile delinquents",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An isolation bunker designed for biological research",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Intergenerational co-housing builds mutual interdependence: younger residents provide social contact and practical help in exchange for affordable housing.",
+      "explanation": "Kitwood emphasized dignity, emotional attachment, and understanding behavior as communication of unmet needs.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q18",
+      "id": "q_ap_ch7_13",
       "type": "multiple_choice",
-      "question": "How does 'dispositional optimism' protect health in late adulthood?",
+      "question": "When an older adult with moderate dementia insists they need to leave to pick up their young children from school, what response is most effective?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Optimistic older adults engage in more proactive health management, adhere better to medical regimens, and exhibit lower cardiovascular reactivity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Optimism makes individuals completely immune to bone fractures",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Optimistic older adults never experience physical death",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It raises body temperature by 15 degrees",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Validate their caring emotion, reassure them everyone is safe, and gently redirect to a comforting activity", "isCorrect": true },
+        { "id": "b", "text": "Argue forcefully that their children are 50 years old", "isCorrect": false },
+        { "id": "c", "text": "Lock them in a dark room without explanation", "isCorrect": false },
+        { "id": "d", "text": "Ignore them completely", "isCorrect": false }
       ],
-      "explanation": "Optimism fosters adaptive problem-focused health behaviors and buffers the autonomic system against chronic stress wear-and-tear.",
+      "explanation": "Validation + reassurance + redirection honors emotional reality and de-escalates fear without humiliating confrontation.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch7_14",
+      "type": "multiple_choice",
+      "question": "Why does 'sundowning' (late-afternoon/evening agitation in dementia) often worsen around 5:00 PM?",
+      "options": [
+        { "id": "a", "text": "Accumulated cognitive fatigue, dimmer lighting/shadows, and circadian disruption heighten confusion", "isCorrect": true },
+        { "id": "b", "text": "Gravity doubles in the evening", "isCorrect": false },
+        { "id": "c", "text": "Dementia disappears every morning at 8 AM", "isCorrect": false },
+        { "id": "d", "text": "Older adults cannot digest dinner", "isCorrect": false }
+      ],
+      "explanation": "Daytime light exposure, calm evening transitions, and reducing shadows/noise help ease sundowning.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q19",
-      "type": "multiple_choice",
-      "question": "What is the core psychological virtue of 'Ego Transcendence' described by Robert Peck in late adulthood?",
+      "id": "q_ap_ch7_15",
+      "type": "true_false",
+      "question": "Clinical depression is a normal, inevitable part of growing old.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Investing deeply in the ongoing future of children, culture, and community beyond the physical boundary of one's own mortal self",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Building a 100-foot gold statue of oneself in a public park",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Denying that other human beings have conscious minds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Accumulating fine art collections to hide in a private basement",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Ego transcendence allows individuals to accept approaching mortality by investing in enduring values, community, and future generations.",
+      "explanation": "False. Most healthy older adults are NOT depressed; late-life depression is a treatable medical/psychological condition.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch7_16",
+      "type": "multiple_choice",
+      "question": "How does late-life depression frequently present differently from depression in 20-year-olds?",
+      "options": [
+        { "id": "a", "text": "Often with greater apathy, somatic complaints, sleep/appetite shifts, and concentration slowing rather than overt tearful sadness", "isCorrect": true },
+        { "id": "b", "text": "Exclusively with euphoric mania", "isCorrect": false },
+        { "id": "c", "text": "Never involving sleep disturbance", "isCorrect": false },
+        { "id": "d", "text": "With zero risk of suicide", "isCorrect": false }
+      ],
+      "explanation": "'Depression without sadness' (apathy, fatigue, somatic aches) is common in primary care and easily missed.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q20",
+      "id": "q_ap_ch7_17",
       "type": "multiple_choice",
-      "question": "Why is the concept of 'Adaptation Zone' central to Lawton's Environmental Press Model?",
+      "question": "Which testing behavior helps distinguish depression-related 'pseudodementia' from Alzheimer's disease?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It represents the sweet spot where environmental challenge slightly stretches but matches individual competence, promoting growth and vitality",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It is a physical room in a hospital where oxygen is removed",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It is a legal zone where traffic laws do not apply",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It only applies to infants learning to crawl",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Depressed patients often say 'I don't know' quickly without trying, yet improve when given hints and recognition cues", "isCorrect": true },
+        { "id": "b", "text": "Depressed patients always score 30/30 on every timed speed test", "isCorrect": false },
+        { "id": "c", "text": "Alzheimer's patients always cry about mild forgetting while remembering everything with hints", "isCorrect": false },
+        { "id": "d", "text": "Only blood sugar separates them", "isCorrect": false }
       ],
-      "explanation": "The adaptation zone is the balanced zone where press matches competence, stimulating active participation without overwhelming stress.",
+      "explanation": "Motivational withdrawal and preserved cue-responsiveness favor depression, though long-term follow-up is wise because late-life depression can also co-occur with early NCD.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch7_q21",
+      "id": "q_ap_ch7_18",
       "type": "multiple_choice",
-      "question": "How does 'assimilative coping' differ from 'accommodative coping' when an older adult develops mild mobility limitations?",
+      "question": "Which demographic group has one of the highest suicide mortality rates in many countries?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Assimilative coping involves physical therapy and resistance training to restore walking ability; accommodative coping involves accepting the cane without shame",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Assimilative coping means giving up completely on life",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Accommodative coping means refusing to speak to physical therapists",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Both mean remaining in bed for the rest of one's life",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Older men aged 75 and older", "isCorrect": true },
+        { "id": "b", "text": "Children under age 10", "isCorrect": false },
+        { "id": "c", "text": "Healthy 25-year-old college athletes", "isCorrect": false },
+        { "id": "d", "text": "Retired volunteers in Experience Corps", "isCorrect": false }
       ],
-      "explanation": "Assimilation fights to overcome the obstacle directly; accommodation adapts internal expectations and embraces mobility aids with self-respect.",
+      "explanation": "Older men (75+) face high suicide lethality, making proactive screening for depression, pain, and social isolation essential.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
-      "id": "ch7_q22",
-      "type": "multiple_choice",
-      "question": "What is the ultimate takeaway of Paul Baltes' lifespan developmental paradigm regarding aging?",
+      "id": "q_ap_ch7_19",
+      "type": "true_false",
+      "question": "Evidence-based psychotherapies such as CBT and Problem-Solving Therapy are effective for treating late-life depression and anxiety.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Development is a lifelong, multidimensional process characterized by the simultaneous coexistence of gains and losses at every stage",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Aging is pure biological decay with zero psychological growth",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Humans stop developing at age 18",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Lifespan psychology only applies to childhood",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Baltes established that development is lifelong, plastic, and involves a continuous dynamic trade-off between gains and losses.",
+      "explanation": "True. Older adults respond very well to structured, collaborative psychotherapy alongside medical care when needed.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ap_ch7_20",
+      "type": "multiple_choice",
+      "question": "Why should familiar music sometimes be used in person-centered dementia care?",
+      "options": [
+        { "id": "a", "text": "Musical and emotional memory networks often remain relatively preserved even in moderate-to-late dementia, reducing agitation and sparking connection", "isCorrect": true },
+        { "id": "b", "text": "Music erases all amyloid plaques within 20 minutes", "isCorrect": false },
+        { "id": "c", "text": "Music works only if played at painful volume", "isCorrect": false },
+        { "id": "d", "text": "Patients with dementia cannot hear melodies", "isCorrect": false }
+      ],
+      "explanation": "Personalized playlists tap preserved autobiographical/emotional circuits to soothe anxiety and spark joyful engagement.",
       "xpReward": 10,
       "difficulty": 1
     }

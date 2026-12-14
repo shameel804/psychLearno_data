@@ -1,105 +1,60 @@
 {
   "id": "l4",
   "chapterId": "ch_1",
-  "title": "Group Anatomy: Roles, Norms, Status & Cohesion",
-  "description": "Analyze internal group architecture: task vs. socio-emotional roles, prescriptive vs. proscriptive norms, status hierarchies, and task vs. social cohesion.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Foundations & Facilitation",
+  "title": "Minority Influence, Dissent & Innovation",
+  "description": "See how consistent minorities spark private conversion, divergent thinking, and social change.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Minority Influence",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Structural Anatomy of Groups 🏛️",
-      "content": "# Behind the Curtain: Group Structure\n\nWhenever individuals gather over time, spontaneous organization crystallizes. An unstructured mob becomes a structured team. The fundamental building blocks of group architecture are **Norms**, **Roles**, **Status**, and **Cohesion**.\n\n### 1. Social Norms: The Unwritten Rulebook\nNorms are shared expectations about how group members ought to behave:\n* **Prescriptive Norms**: Behaviors that are encouraged and expected (e.g., showing up on time, applauding a speaker).\n* **Proscriptive Norms**: Behaviors that are forbidden and penalized (e.g., interrupting a client, cheating during peer reviews).\n* **Descriptive Norms**: What members *actually do* in practice (e.g., noticing everyone leaves their laptop cameras off).\n* **Injunctive Norms**: What members *morally approve or disapprove* of doing."
+      "title": "How Minorities Change Majorities",
+      "content": "If majorities always won, social norms would never evolve! Serge Moscovici argued that minorities lack numerical power to force compliance, so they succeed through conversion: sparking cognitive conflict that forces majorities to re-examine their assumptions deeply—often leading to delayed, private attitude shifts."
     },
     {
-      "id": "s_l4_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Moscovici's Blue-Green Slide Experiment",
+      "content": "In Moscovici's classic experiment, groups of 6 judged the color of clearly blue slides. Two confederates consistently called every slide 'green.' Roughly 8% of majority responses shifted publicly—and crucially, when tested privately afterward on subtle blue-green shades, majority participants shifted their perceptual threshold toward green! An inconsistent minority (calling some blue, some green) had almost zero impact."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Nemeth's Divergent Thinking Bonus",
+      "content": "Charlan Nemeth discovered that even when a consistent minority does NOT win the vote, dissent dramatically upgrades majority problem-solving! Exposure to majority pressure triggers narrow, convergent thinking ('just adopt their answer'), whereas exposure to minority dissent stimulates divergent thinking—searching multiple angles, noticing hidden flaws, and inventing creative solutions."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Norm Varieties 🧠",
-      "content": "",
+      "title": "Quick Check: Minority Influence",
+      "content": "Identify the key behavioral style required for minority influence.",
       "quizData": {
-        "id": "q_l4_1",
+        "id": "q_gb_ch1_l4_1",
         "type": "multiple_choice",
-        "question": "A student handbook states that students must never plagiarize academic essays under threat of expulsion. Which type of norm does this explicit prohibition represent?",
+        "question": "According to Serge Moscovici, what behavioral quality is MOST essential for a numerical minority to trigger genuine private conversion in the majority?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Proscriptive norm",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Descriptive norm",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Informal socio-emotional role",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Coaction index",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Consistency over time and unity among minority members, signaling principled conviction", "isCorrect": true },
+          { "id": "b", "text": "Changing their stance randomly every meeting", "isCorrect": false },
+          { "id": "c", "text": "Shouting personal insults at majority members", "isCorrect": false },
+          { "id": "d", "text": "Agreeing quietly with the majority in public", "isCorrect": false }
         ],
-        "explanation": "Proscriptive norms outline prohibited behaviors that members must refrain from doing.",
+        "explanation": "A consistent, confident—yet non-dogmatic—minority forces the majority to take their argument seriously.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l4_3",
+      "id": "s5",
       "type": "text",
-      "title": "Bales' Role Typology & Differentiation 🎭",
-      "content": "## Group Roles: Task vs. Socio-Emotional Specialists\n\nWhile norms apply to everyone in the group, **Roles** specify behaviors expected of individuals occupying specific positions within the group.\n\nHarvard social psychologist **Robert Bales (1950)** observed problem-solving groups and discovered through his **Interaction Process Analysis (IPA)** that group members naturally differentiate into two primary functional roles:\n\n| Role Category | Primary Focus | Key Behaviors | Typical Emotional Tone |\n| :--- | :--- | :--- | :--- |\n| **Task Specialist** (Instrumental) | Achieving collective goals and solving the objective problem | Giving directions, proposing plans, coordinating resources, keeping time | Focused, assertive, critical |\n| **Socio-Emotional Specialist** (Expressive) | Group harmony, morale, and interpersonal warmth | Encouraging quiet members, resolving conflicts, using humor to defuse tension | Warm, supportive, empathetic |\n\nBales discovered that rare is the individual who can occupy both roles simultaneously. Pushing hard for task deadlines creates friction, requiring the socio-emotional specialist to repair interpersonal bonds!"
+      "title": "Idiosyncrasy Credits",
+      "content": "Edwin Hollander showed that newcomers who first contribute competently and respect group norms earn 'idiosyncrasy credits'—a reserve of trust that later lets them challenge outdated practices effectively without being dismissed as outsiders."
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: Bales' Role Differentiation 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "During a heated board meeting, Maya cracks a lighthearted self-deprecating joke that eases defensive tensions and checks in on how an upset colleague is feeling. Which role from Bales' typology is Maya fulfilling?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Socio-emotional (expressive) specialist",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Task (instrumental) specialist",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Authoritarian dominant agent",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Free-rider",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Maya focuses on interpersonal harmony, relational maintenance, and emotional defusal, which epitomizes the socio-emotional role.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
-      "type": "text",
-      "title": "Status Hierarchies & Group Cohesion 🤝",
-      "content": "## Status Hierarchies & The Nature of Cohesion\n\nWithin groups, members are rarely treated as social equals. Instead, a **Status Hierarchy** rapidly emerges.\n\n### Status Characteristics Theory (Berger et al., 1977):\nMembers evaluate others and assign status based on:\n1. **Specific Status Characteristics**: Skills directly relevant to the group's mission (e.g., Python proficiency on a software team).\n2. **Diffuse Status Characteristics**: General demographic attributes culturally associated with competence or authority (e.g., age, gender, occupational prestige, speaking style).\n\n### The Anatomy of Group Cohesion:\n**Group Cohesion** represents the total field of forces binding members to the group (Festinger, 1950). Crucially, research distinguishes two types:\n* **Task Cohesion**: Shared commitment to achieving the group's specific objectives.\n* **Social Cohesion**: Interpersonal liking, mutual attraction, and camaraderie among members.\n\n**Mullen and Copper's (1994) Meta-Analysis** revealed that **Task Cohesion** is the decisive driver of high team performance. High social cohesion without task cohesion often results in pleasant socializing with zero actual productivity!"
-    },
-    {
-      "id": "s_l4_6",
+      "id": "s6",
       "type": "warning",
-      "title": "Psychology Warning: The Cohesion Trap ⚠️",
-      "content": "## When Cohesion Backfires\n\nWhile cohesion feels wonderful, excessive social cohesion without psychological safety or task discipline can pave the road toward **Groupthink**:\n\n* Members suppress valid criticisms to avoid hurting friends' feelings.\n* Dissent is viewed as disloyalty to the collective bond.\n* The group becomes insulated from external facts.\n\nHealthy teams foster **psychological safety to disagree** rather than superficial pleasantness!"
+      "title": "Rigid Dogmatism vs. Principled Flexibility",
+      "content": "Minorities who refuse all compromise on minor procedural details risk looking rigid and fanatical; combining steadfast core conviction with flexible listening maximizes conversion."
     }
   ]
 }

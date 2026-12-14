@@ -1,132 +1,46 @@
 {
   "id": "l3",
   "chapterId": "ch_3",
-  "title": "Sentence Processing & Garden-Path Ambiguity",
-  "description": "Deconstruct sentence parsing mechanisms through Frazier's Garden-Path model, Minimal Attachment, Late Closure, and eye-tracking chronometrics.",
-  "xpReward": 25,
-  "estimatedMinutes": 8,
-  "section": "Syntactic Parsing",
+  "title": "Reading Systems, Dual-Route & Visual Word Form Area",
+  "description": "Compare direct lexical vs. phonological grapheme-to-phoneme routes and eye-movement control.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Reading Science",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Garden-Path Sentences & Incremental Parsing \ud83d\udee4\ufe0f",
-      "content": "# The Mechanics of Syntactic Parsing\n\nWhen we read or hear a sentence, we do not wait until the final period to begin figuring out its grammatical structure. The human mind parses sentences **incrementally**: as each word arrives, our syntactic parser immediately integrates it into an evolving phrase structure tree.\n\nThis rapid incrementalism leads directly to **Garden-Path Sentences**\u2014sentences that temporarily mislead the parser into constructing an incorrect syntactic structure that collapses later in the sentence.\n\n### Classic Garden-Path Sentences:\n* *'The horse raced past the barn fell.'*\n* *'While the band played the song pleased the audience.'*\n* *'The old man the boats.'*\n\nWhen reading *'The horse raced past the barn fell'*, your brain initially interprets *'raced'* as the main past-tense verb of the sentence. When you hit *'fell'*, your syntactic tree crashes! You are forced to double back and re-parse *'raced past the barn'* as a reduced relative clause ('The horse *that was* raced past the barn fell')."
+      "title": "Neural Recycling: Visual Word Form Area (VWFA)",
+      "content": "Writing was invented only ~5,000 years ago—too recently for a dedicated reading gene to evolve. Stanislas Dehaene showed literacy 'recycles' a patch of left ventral occipitotemporal cortex (**Visual Word Form Area, VWFA**) originally tuned for fine object/contour recognition to recognize written letter strings rapidly."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Garden-Path Sentences \ud83d\udc34",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "Why does the sentence 'The horse raced past the barn fell' cause temporary confusion in human readers?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The reader's parser initially analyzes 'raced' as the main verb, resulting in a syntactic crash when encountering the true main verb 'fell'",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The word 'horse' has too many competing phonological rhymes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "It contains non-words that violate English phonotactics",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Horses cannot physically race past barns",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "This classic garden-path sentence demonstrates incremental parsing: readers assign the simplest active verb structure first, forcing a costly syntactic reanalysis upon reaching 'fell'.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Frazier's Garden-Path Model: The Parsing Heuristics \ud83c\udf32",
-      "content": "## Lyn Frazier's Syntax-First Model\n\nIn 1978 and 1987, psycholinguist **Lyn Frazier** formulated the **Garden-Path Model** (Syntax-First Model):\n* The sentence parser is a modular system that operates purely on syntactic word-category information initially, completely ignoring semantic plausibility and real-world context.\n* The parser follows two universal structural heuristics to minimize cognitive working-memory load:\n\n### 1. Minimal Attachment Principle:\nAttach incoming material into the phrase marker using the **fewest possible syntactic nodes**.\n* In *'The spy saw the cop with binoculars'*, the parser initially attaches *'with binoculars'* to the verb *'saw'* (one VP node) rather than building an elaborate modified noun phrase (*'the cop with binoculars'*).\n\n### 2. Late Closure Principle:\nWhenever grammatically permissible, attach incoming items into the **clause or phrase currently being processed** rather than starting a new phrase.\n* In *'Since Jay always jogs a mile seems like a short distance'*, the parser initially attaches *'a mile'* as the direct object of *'jogs'*, leading to a garden-path crash when *'seems'* arrives."
+      "title": "Dual-Route Reading Model (Coltheart)",
+      "content": "Skilled readers use two parallel routes from print to pronunciation and meaning:\n\n- **Lexical (Direct) Route:** Looks up familiar whole words directly in orthographic-semantic memory—essential for irregular spellings like *yacht, colonel, island*.\n- **Sublexical (Phonological) Route:** Sounds out letter-to-sound rules (**grapheme-to-phoneme**) step by step—essential for unfamiliar words and pseudowords like *blicket*."
     },
     {
-      "id": "s_l3_4",
+      "id": "s3",
+      "type": "tip",
+      "title": "Perceptual Span in Reading",
+      "content": "Rayner's moving-window eye-tracking showed English readers extract useful letter info ~3–4 letters left of fixation and ~14–15 letters right of fixation—whereas Hebrew/Arabic readers show the reverse leftward asymmetry!"
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Late Closure Heuristic \ud83c\udfc3",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test dual-route reading and reading neuroscience.",
       "quizData": {
-        "id": "q_l3_2",
+        "id": "l3_q1",
         "type": "multiple_choice",
-        "question": "Under Frazier's Garden-Path model, which parsing principle explains why readers initially attach 'a mile' as the object of 'jogs' in 'Since Jay always jogs a mile seems like a short distance'?",
+        "question": "Which reading route is strictly required to pronounce an irregular English exception word like 'colonel' or 'yacht' correctly?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Late Closure Principle",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Minimal Attachment Principle",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Phonemic restoration heuristic",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Categorical voicing rule",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "The direct lexical route", "isCorrect": true },
+          { "id": "opt2", "text": "The sublexical grapheme-to-phoneme assembly route", "isCorrect": false },
+          { "id": "opt3", "text": "The McGurk route", "isCorrect": false },
+          { "id": "opt4", "text": "The acoustic invariance route", "isCorrect": false }
         ],
-        "explanation": "Late Closure directs the parser to attach newly encountered words into the clause currently being processed (the 'jogs' clause) rather than closing it off.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "exercise",
-      "title": "Eye-Tracking Chronometrics in Reading \ud83d\udc41\ufe0f\ud83d\udcd6",
-      "content": "## Tracking the Mind Through the Eyes\n\nPsycholinguists use high-speed infrared eye-trackers (recording eye fixations at 1,000 Hz) to measure sentence parsing in real time:\n\n* **Fixation Duration**: How long the gaze rests on a word (typically 200-250 ms for easy words).\n* **First-Pass Reading Time**: Gaze duration during the initial encounter with a target region.\n* **Regressive Saccades (Backtracking)**: When readers hit the disambiguating word in a garden-path sentence (e.g., 'fell'), their eyes stop abruptly, fixation duration surges to 500+ ms, and their eyes make **regressive saccades** jumping backwards to the ambiguous word ('raced').\n\n### Constraint-Based Alternative Models:\nUnlike Frazier's two-stage modular model, **Constraint-Based Models** (Trueswell, Tanenhaus) argue that multiple syntactic parses are activated in parallel, and semantic plausibility and visual context can prevent the garden-path trap from ever occurring."
-    },
-    {
-      "id": "s_l3_6",
-      "type": "quiz",
-      "title": "Quick Check: Eye-Tracking Metrics \ud83d\udcca",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_3",
-        "type": "multiple_choice",
-        "question": "What eye-tracking pattern occurs when a reader hits the word 'fell' in 'The horse raced past the barn fell'?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Fixation durations increase substantially and the eyes initiate regressive saccades back to 'raced'",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The reader's eyes accelerate and skip directly to the end of the page",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The pupils constrict and no further saccades occur for 10 seconds",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The eyes make random vertical scanning motions",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The sudden syntactic mismatch triggers increased processing difficulty and regressive eye movements to re-parse the ambiguous verb phrase.",
+        "explanation": "Sounding out 'yacht' letter-by-letter gives the wrong pronunciation; whole-word lexical lookup is required.",
         "xpReward": 10
       }
     }

@@ -1,668 +1,284 @@
 {
   "id": "quiz_ch_5",
   "chapterId": "ch_5",
-  "title": "Chapter 5 Mastery Quiz: Sensory & Motor Systems",
-  "description": "Test your mastery of sensory transduction, retinal pathways, dual visual streams, audition, somatosensory homunculus, gate control theory, and motor tracts.",
+  "title": "Chapter 5 Mastery Quiz",
+  "description": "Assess your understanding of brainstem, limbic, cortical lobes, lateralization, and neuroplasticity.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch5_q1",
       "type": "multiple_choice",
-      "question": "What is the biological definition of 'sensory transduction'?",
+      "question": "Which hindbrain structure coordinates fine motor timing, balance, and procedural motor learning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The transformation of physical environmental energy into electrical receptor potentials",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The conscious emotional appraisal of a sensory memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The voluntary motor command sent to a contracting muscle",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The transport of cerebrospinal fluid through the central canal",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Cerebellum", "isCorrect": true },
+        { "id": "opt2", "text": "Amygdala", "isCorrect": false },
+        { "id": "opt3", "text": "Thalamus", "isCorrect": false },
+        { "id": "opt4", "text": "Hypothalamus", "isCorrect": false }
       ],
-      "explanation": "Transduction converts physical stimuli (light, pressure, chemicals) into neuronal graded potentials.",
+      "explanation": "The cerebellum refines motor accuracy, posture, and smooth timing.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q2",
       "type": "multiple_choice",
-      "question": "Which photoreceptors are concentrated in the central fovea and are responsible for high-acuity color vision in daylight?",
+      "question": "Damage to the reticular activating system (RAS) in the brainstem core most directly causes:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Cones",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Rods",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pacinian corpuscles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Horizontal cells",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Profound loss of arousal or coma", "isCorrect": true },
+        { "id": "opt2", "text": "Selective color blindness", "isCorrect": false },
+        { "id": "opt3", "text": "Loss of olfactory smell only", "isCorrect": false },
+        { "id": "opt4", "text": "Increased dreaming", "isCorrect": false }
       ],
-      "explanation": "Cones mediate photopic (daylight) high-acuity color vision and are packed densely in the fovea centralis.",
+      "explanation": "The RAS projects upward to maintain cortical wakefulness and alertness.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch5_q3",
       "type": "multiple_choice",
-      "question": "Rods differ fundamentally from cones in that rods:",
+      "question": "Which midbrain structures orient eye movements toward sudden visual flashes (superior) and head turns toward sudden sounds (inferior)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Possess extreme light sensitivity, operate in dim light, and exhibit high neural convergence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Contain three distinct photopigments for red, green, and blue",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Are found exclusively inside the fovea centralis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Synapse directly onto corticospinal motor neurons",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Superior and inferior colliculi (tectum)", "isCorrect": true },
+        { "id": "opt2", "text": "Hippocampus and fornix", "isCorrect": false },
+        { "id": "opt3", "text": "Broca's and Wernicke's areas", "isCorrect": false },
+        { "id": "opt4", "text": "Pons and medulla", "isCorrect": false }
       ],
-      "explanation": "Rods operate in scotopic (dim) lighting, lack color discrimination, and exhibit high convergence onto ganglion cells.",
+      "explanation": "The superior colliculi orient to visual cues and inferior colliculi to auditory cues.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch5_q4",
       "type": "multiple_choice",
-      "question": "What causes the physiological 'blind spot' in each human eye?",
+      "question": "What is the primary role of the thalamus?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The optic disc where ganglion cell axons bundle to exit the eye as the optic nerve, devoid of photoreceptors",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A natural tear in the corneal epithelium",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Excessive density of rods blocking incoming photons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The shadow cast by the iris under bright light",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Relay and filter incoming sensory signals (except smell) to appropriate regions of the cerebral cortex", "isCorrect": true },
+        { "id": "opt2", "text": "Secrete adrenaline directly into the stomach", "isCorrect": false },
+        { "id": "opt3", "text": "Store long-term procedural bicycle riding", "isCorrect": false },
+        { "id": "opt4", "text": "Generate spinal knee-jerk reflexes", "isCorrect": false }
       ],
-      "explanation": "The optic disc contains no rods or cones because it is the exit point for the optic nerve bundle.",
+      "explanation": "The thalamus acts as the cortical sensory gateway and attentional gatekeeper.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q5",
       "type": "multiple_choice",
-      "question": "At the Optic Chiasm, what happens to axons originating from the nasal hemiretinas?",
+      "question": "Which limbic structure contains 'place cells' and is essential for consolidating new episodic and spatial memories?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They cross the midline to the contralateral optic tract",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They continue straight without crossing on the ipsilateral side",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They terminate in the olfactory bulb",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They synapse directly onto the primary motor cortex",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Hippocampus", "isCorrect": true },
+        { "id": "opt2", "text": "Medulla", "isCorrect": false },
+        { "id": "opt3", "text": "Pons", "isCorrect": false },
+        { "id": "opt4", "text": "Primary motor cortex", "isCorrect": false }
       ],
-      "explanation": "Nasal hemiretina axons decussate at the chiasm, while temporal hemiretina axons stay uncrossed.",
+      "explanation": "The hippocampus encodes new declarative experiences and spatial cognitive maps.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q6",
       "type": "multiple_choice",
-      "question": "What Nobel Prize-winning feature did David Hubel and Torsten Wiesel discover about Primary Visual Cortex (V1) neurons?",
+      "question": "Which almond-shaped limbic structure rapidly evaluates emotional salience, threat, and fear conditioning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They respond selectively to bars and edges of specific orientations",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They respond exclusively to pure diffuse circular light flashes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They fire only when the subject is completely asleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They can directly synthesize glucose from sunlight",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Amygdala", "isCorrect": true },
+        { "id": "opt2", "text": "Cerebellum", "isCorrect": false },
+        { "id": "opt3", "text": "Corpus callosum", "isCorrect": false },
+        { "id": "opt4", "text": "Occipital pole", "isCorrect": false }
       ],
-      "explanation": "Hubel & Wiesel demonstrated that V1 simple and complex cortical neurons act as feature detectors tuned to oriented bars and edges.",
+      "explanation": "The amygdala coordinates rapid threat detection and emotional memory modulation.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q7",
       "type": "multiple_choice",
-      "question": "The Dorsal Visual Stream projects from V1 toward which cortical destination?",
+      "question": "Which subcortical group of nuclei (including the striatum and globus pallidus) helps initiate smooth voluntary movements and automate habits?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Posterior parietal cortex ('Where / How' pathway)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Inferior temporal cortex ('What' pathway)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Broca's area exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Primary somatosensory postcentral gyrus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Basal ganglia", "isCorrect": true },
+        { "id": "opt2", "text": "Pineal gland", "isCorrect": false },
+        { "id": "opt3", "text": "Superior colliculus", "isCorrect": false },
+        { "id": "opt4", "text": "Broca's area", "isCorrect": false }
       ],
-      "explanation": "The dorsal stream terminates in the posterior parietal cortex, governing spatial awareness and visually guided action.",
+      "explanation": "The basal ganglia select desired motor programs and suppress competing movements.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q8",
       "type": "multiple_choice",
-      "question": "Akinetopsia (the selective inability to perceive fluid visual motion) is caused by damage to which cortical visual area?",
+      "question": "In cortical anatomy, what are 'gyri' and 'sulci'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Area MT / V5",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Area V4",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Fusiform Face Area",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Primary auditory cortex",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Gyri are the raised folds/ridges and sulci are the grooves/valleys of the cerebral cortex", "isCorrect": true },
+        { "id": "opt2", "text": "Gyri are inhibitory neurons and sulci are glial cells", "isCorrect": false },
+        { "id": "opt3", "text": "Gyri are ventricles and sulci are arteries", "isCorrect": false },
+        { "id": "opt4", "text": "They are cranial nerves for vision and hearing", "isCorrect": false }
       ],
-      "explanation": "Cortical area MT/V5 in the dorsal stream is specialized for motion processing; bilateral lesions produce motion blindness (akinetopsia).",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q9",
-      "type": "multiple_choice",
-      "question": "Visual Object Agnosia (inability to recognize objects visually despite intact visual acuity) results from damage to:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The ventral visual stream in the inferior temporal cortex",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The dorsal visual stream in the parietal lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The optic chiasm exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The semicircular canals of the inner ear",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Damage to the ventral 'what' pathway in the inferior temporal cortex produces apperceptive or associative visual agnosia.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q10",
-      "type": "multiple_choice",
-      "question": "The three auditory ossicles that amplify sound pressure in the middle ear are the:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Malleus (hammer), Incus (anvil), and Stapes (stirrup)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cochlea, Vestibule, and Semicircular canal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Tympanum, Pinna, and Lobule",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Dura, Arachnoid, and Pia",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The malleus, incus, and stapes form an impedance-matching mechanical lever system amplifying airborne vibrations onto the oval window.",
+      "explanation": "Cortical folding maximizes surface area inside the limited volume of the skull.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
+      "id": "ch5_q9",
+      "type": "multiple_choice",
+      "question": "Which cortical region is located in the posterior frontal lobe just ahead of the central sulcus and sends commands to skeletal muscles?",
+      "options": [
+        { "id": "opt1", "text": "Primary motor cortex (precentral gyrus)", "isCorrect": true },
+        { "id": "opt2", "text": "Primary visual cortex", "isCorrect": false },
+        { "id": "opt3", "text": "Primary auditory cortex", "isCorrect": false },
+        { "id": "opt4", "text": "Primary somatosensory cortex", "isCorrect": false }
+      ],
+      "explanation": "The precentral gyrus contains upper motor neurons arranged somatotopically (motor homunculus).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q10",
+      "type": "multiple_choice",
+      "question": "Why do the hands and lips occupy huge areas on the primary somatosensory and motor cortex homunculus maps?",
+      "options": [
+        { "id": "opt1", "text": "Cortical territory reflects sensory receptor density and fine motor precision rather than physical body size", "isCorrect": true },
+        { "id": "opt2", "text": "Hands and lips weigh more than legs", "isCorrect": false },
+        { "id": "opt3", "text": "Legs have no cortical representation", "isCorrect": false },
+        { "id": "opt4", "text": "Only hands connect to the thalamus", "isCorrect": false }
+      ],
+      "explanation": "Fingertips and mouth require dense innervation for tactile acuity and speech/manipulation.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
       "id": "ch5_q11",
       "type": "multiple_choice",
-      "question": "What mechanically gated ion influx directly depolarizes inner hair cells in the cochlea when stereocilia deflect?",
+      "question": "Damage to the right parietal lobe often produces 'hemispatial neglect', in which patients:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Potassium (K+) influx from the high-potassium endolymph",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Chloride (Cl-) influx",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Hydrogen ion influx",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Magnesium ion efflux",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Ignore or fail to attend to the left side of space and objects", "isCorrect": true },
+        { "id": "opt2", "text": "Forget how to breathe", "isCorrect": false },
+        { "id": "opt3", "text": "Lose all childhood episodic memories", "isCorrect": false },
+        { "id": "opt4", "text": "Speak fluently with nonsense words", "isCorrect": false }
       ],
-      "explanation": "Endolymph surrounding stereocilia has an unusually high K+ concentration (~150 mM); opening tip link channels drives K+ into hair cells, causing depolarization.",
+      "explanation": "The right parietal lobe attends to both visual fields, so damage leaves attention biased toward the right side.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q12",
       "type": "multiple_choice",
-      "question": "Tonotopic organization of the basilar membrane dictates that low-frequency sounds (e.g., 50 Hz) maximally displace:",
+      "question": "Which temporal-lobe region is specialized for recognizing human faces, with damage causing prosopagnosia ('face blindness')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The wide, flexible apex of the cochlea near the helicotrema",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The narrow, stiff base near the oval window",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The ossicles in the middle ear only",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The auditory nerve sheath",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Fusiform face area (FFA)", "isCorrect": true },
+        { "id": "opt2", "text": "Broca's area", "isCorrect": false },
+        { "id": "opt3", "text": "Medulla", "isCorrect": false },
+        { "id": "opt4", "text": "Precentral gyrus", "isCorrect": false }
       ],
-      "explanation": "Low frequencies travel to the wide, floppy cochlear apex before causing peak basilar membrane displacement.",
+      "explanation": "Ventral temporal cortex contains the fusiform face area specialized for holistic face recognition.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q13",
       "type": "multiple_choice",
-      "question": "In Wilder Penfield's Sensory Homunculus, why do the human hands and lips occupy vastly more cortical area than the back or legs?",
+      "question": "Which lobe at the very back of the brain contains the primary visual cortex (V1)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They possess an exceptionally high density of sensory receptors with small receptive fields (cortical magnification)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They contain more bone mass than the trunk",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They receive direct blood flow from the carotid artery without capillaries",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Their sensory neurons have no myelin sheaths",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Occipital lobe", "isCorrect": true },
+        { "id": "opt2", "text": "Frontal lobe", "isCorrect": false },
+        { "id": "opt3", "text": "Temporal lobe", "isCorrect": false },
+        { "id": "opt4", "text": "Parietal lobe", "isCorrect": false }
       ],
-      "explanation": "Cortical magnification reflects the disproportionate number of sensory afferents and fine discrimination capacity of hands and lips.",
+      "explanation": "The occipital lobe is dedicated to early visual processing.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch5_q14",
-      "type": "multiple_choice",
-      "question": "Which cutaneous mechanoreceptor adapts rapidly and is exquisitely sensitive to high-frequency vibrations (e.g., 250 Hz)?",
+      "type": "true_false",
+      "question": "In split-brain patients whose corpus callosum was severed, an image flashed briefly to the left visual field (right hemisphere) can be pointed to with the left hand even if the patient cannot verbally name it.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Pacinian corpuscle",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Merkel disc",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Ruffini ending",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Free nerve ending",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Pacinian corpuscles have concentric lamellar onion-like capsules that filter static pressure, responding maximally to rapid vibrations.",
+      "explanation": "Because speech centers are typically left-lateralized, the isolated right hemisphere guides the left hand without verbalizing.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q15",
       "type": "multiple_choice",
-      "question": "Fast, sharp, localized 'first pain' is conducted to the central nervous system via which fibers?",
+      "question": "Which statement accurately debunks the popular 'left-brained vs. right-brained' personality myth?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A-delta (A\u03b4) fibers",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Unmyelinated C fibers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A-alpha fibers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Postganglionic sympathetic fibers",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "While some functions are lateralized, both hemispheres work together via the corpus callosum on nearly all complex tasks", "isCorrect": true },
+        { "id": "opt2", "text": "Creative artists only have a right hemisphere", "isCorrect": false },
+        { "id": "opt3", "text": "Mathematicians shut down their right hemisphere completely", "isCorrect": false },
+        { "id": "opt4", "text": "The two hemispheres have identical functions in every domain", "isCorrect": false }
       ],
-      "explanation": "Lightly myelinated A-delta fibers conduct initial sharp pain rapidly, whereas unmyelinated C fibers conduct slow, dull, burning secondary pain.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q16",
-      "type": "multiple_choice",
-      "question": "According to the Gate Control Theory of pain, descending analgesic signals from the brainstem periaqueductal gray (PAG) suppress pain by:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Releasing endogenous endorphins and activating inhibitory interneurons in the spinal cord dorsal horn",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Severing the peripheral motor nerves",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Shutting down all brain oxygen consumption",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Paralyzing the vocal cords so the person cannot complain",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "PAG activation drives descending serotonergic and noradrenergic pathways that stimulate enkephalinergic spinal interneurons to close the pain gate.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q17",
-      "type": "multiple_choice",
-      "question": "What type of neurons in the premotor cortex fire both when executing an action and when observing another individual perform that same action?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Mirror neurons",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Purkinje cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Betz cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Granule cells",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mirror neurons, discovered by Rizzolatti et al., provide a potential neural substrate for action understanding, imitation, and empathy.",
+      "explanation": "Brain imaging shows bilateral networks collaborate continuously rather than dividing people into left- or right-brain types.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
+      "id": "ch5_q16",
+      "type": "multiple_choice",
+      "question": "What does Donald Hebb's rule ('neurons that fire together, wire together') describe?",
+      "options": [
+        { "id": "opt1", "text": "Coincident pre- and postsynaptic activity strengthens the synaptic connection between two neurons", "isCorrect": true },
+        { "id": "opt2", "text": "Neurons physically fuse into one giant cell", "isCorrect": false },
+        { "id": "opt3", "text": "Myelin wraps around dendrites", "isCorrect": false },
+        { "id": "opt4", "text": "Unused synapses grow stronger automatically", "isCorrect": false }
+      ],
+      "explanation": "Hebbian plasticity underlies associative learning and long-term potentiation (LTP).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch5_q17",
+      "type": "multiple_choice",
+      "question": "What structural and functional change occurs at a synapse after long-term potentiation (LTP) is induced?",
+      "options": [
+        { "id": "opt1", "text": "More AMPA glutamate receptors are inserted into the postsynaptic membrane, making future responses larger", "isCorrect": true },
+        { "id": "opt2", "text": "All glutamate receptors are deleted", "isCorrect": false },
+        { "id": "opt3", "text": "Voltage-gated Na⁺ channels stop working", "isCorrect": false },
+        { "id": "opt4", "text": "The synaptic cleft widens to 1 millimeter", "isCorrect": false }
+      ],
+      "explanation": "Ca²⁺ influx via NMDA receptors triggers AMPA receptor trafficking and dendritic spine growth.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
       "id": "ch5_q18",
       "type": "multiple_choice",
-      "question": "Approximately what percentage of fibers in the human corticospinal tract cross the midline at the medullary pyramidal decussation?",
+      "question": "In which adult human brain region is ongoing neurogenesis (birth of new neurons) best documented, and what lifestyle factor boosts it?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Approximately 85% to 90%",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Exactly 100%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Only 10%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Fibers never cross the midline",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Hippocampal dentate gyrus; boosted by aerobic exercise", "isCorrect": true },
+        { "id": "opt2", "text": "Medulla oblongata; boosted by sleep deprivation", "isCorrect": false },
+        { "id": "opt3", "text": "Spinal cord motor horn; boosted by chronic cortisol", "isCorrect": false },
+        { "id": "opt4", "text": "Optic nerve; boosted by darkness", "isCorrect": false }
       ],
-      "explanation": "About 90% of corticospinal axons cross in the medullary pyramids to form the lateral corticospinal tract.",
+      "explanation": "Adult neurogenesis in the dentate gyrus is supported by exercise and enriched environments.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch5_q19",
       "type": "multiple_choice",
-      "question": "A patient with an Upper Motor Neuron (UMN) lesion (e.g., following a cortical stroke) typically exhibits:",
+      "question": "What happens to the brain's somatosensory map when a violin player practices intensely with their left-hand fingers for years?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Spasticity, hyperreflexia, and a positive Babinski sign",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Flaccid paralysis, absent reflexes, and severe rapid muscle fasciculations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total loss of pain sensation with completely normal motor tone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Intention tremor only without any weakness",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The cortical area representing those left-hand fingers expands", "isCorrect": true },
+        { "id": "opt2", "text": "The cortical area shrinks to zero", "isCorrect": false },
+        { "id": "opt3", "text": "The cerebellum detaches from the pons", "isCorrect": false },
+        { "id": "opt4", "text": "No cortical change occurs after age 5", "isCorrect": false }
       ],
-      "explanation": "UMN damage removes descending cortical inhibition, resulting in spastic hypertonia, hyperactive deep tendon reflexes, and an extensor plantar (Babinski) response.",
+      "explanation": "Use-dependent cortical plasticity expands representation of heavily practiced digits.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch5_q20",
-      "type": "multiple_choice",
-      "question": "A Lower Motor Neuron (LMN) lesion affecting the ventral horn motor cells produces:",
+      "type": "true_false",
+      "question": "Neuroplasticity means the brain can reorganize synaptic weights and cortical maps throughout adulthood, not only in infancy.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Flaccid paralysis, muscle atrophy, fasciculations, and hyporeflexia",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Clasp-knife spastic rigidity and hyperreflexia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Resting pill-rolling tremor and chorea",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Loss of short-term declarative memory",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "LMN lesions disconnect muscles from nervous input entirely, causing flaccid paralysis, loss of reflexes, fasciculations, and severe denervation atrophy.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q21",
-      "type": "multiple_choice",
-      "question": "What is Weber's Law in sensory psychophysics?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Just Noticeable Difference (JND) is a constant proportion of the initial stimulus intensity (\u0394I / I = k)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sensory perception increases as an exponential square of action potential velocity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "All sensory modalities travel along the exact same speed in unmyelinated axons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pain thresholds are identical in all human beings regardless of age",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Weber's Law states that the ratio of the increment threshold to the background intensity is a constant fraction across sensory dimensions.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q22",
-      "type": "multiple_choice",
-      "question": "Prosopagnosia is a selective neurovisual deficit characterized by the inability to:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Recognize familiar human faces, despite preserved ability to recognize other common objects",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Perceive visual objects moving across the visual field",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Distinguish between red and green colors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Guide the hand to reach out and grasp an object in space",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Prosopagnosia ('face blindness') results from lesions to the fusiform face area (FFA) in the ventral temporal cortex.",
+      "explanation": "While early critical periods show peak plasticity, adult brains remain plastic across the lifespan.",
       "xpReward": 10,
       "difficulty": 1
     }

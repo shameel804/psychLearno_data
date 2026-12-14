@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_5",
-  "title": "Semantic Memory: Hierarchical Networks & Spreading Activation",
-  "description": "Deconstruct Collins & Quillian's hierarchical model, spreading activation networks, typicality effects, and prototype theory.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Semantic Knowledge",
+  "title": "Systems Consolidation & Sleep Replay",
+  "description": "Understand standard consolidation vs. multiple-trace theory and NREM/REM sleep roles.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Systems Consolidation",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Organizing the Mind's Encyclopedia 📚",
-      "content": "# How Is Conceptual Knowledge Stored?\n\nYour semantic memory contains hundreds of thousands of concepts, categories, and word meanings. How does the human brain organize this vast knowledge to retrieve answers in milliseconds?\n\n### 1. Collins & Quillian's Hierarchical Network Model (1969)\nProposed that concepts are arranged in an orderly taxonomy of nodes connected by associative links:\n* **Nodes**: Represent categories or concepts (e.g., `ANIMAL` -> `BIRD` -> `CANARY`).\n* **Feature Inheritance / Cognitive Economy**: Properties are stored at the highest possible level of generality to save storage space (e.g., \"Has wings\" is stored at `BIRD`, while \"Can breathe\" is stored at `ANIMAL`).\n\n### Experimental Verification: Sentence Verification Latency\nUsing reaction-time tasks, Collins & Quillian measured how fast people verify statements:\n* *\"A canary can sing\"* (0 levels to traverse) -> **Fastest RT (~1,300 ms)**\n* *\"A canary can fly\"* (1 level up to `BIRD`) -> **Slower RT (~1,380 ms)**\n* *\"A canary has skin\"* (2 levels up to `ANIMAL`) -> **Slowest RT (~1,480 ms)**"
+      "title": "Standard Consolidation vs. Multiple-Trace Theory",
+      "content": "Why does hippocampal damage often erase recent years while sparing childhood memories (**Ribot's law**)?\n\n- **Standard Consolidation Theory:** The hippocampus acts as a temporary index; over months/years, repeated reactivation transfers memories to neocortex until they become hippocampal-independent.\n- **Multiple-Trace Theory (Nadel & Moscovitch):** Semanticized gist transfers to cortex, whereas vivid, richly detailed *episodic* memories keep needing hippocampal traces."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Check: Hierarchical Model 🌳",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "In Collins and Quillian's hierarchical network model, why is property information such as 'has feathers' stored at the category node 'BIRD' rather than replicated under robin, canary, and sparrow?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Cognitive economy: to minimize redundant memory storage across the cognitive network",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Because canaries don't actually have feathers",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "To prevent classical conditioning",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Because sensory registers cannot process feathers",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Cognitive economy dictates that shared properties are stored at the highest superordinate category node to avoid wasteful duplication.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Collins & Loftus: Spreading Activation 🕸️",
-      "content": "## Flaws in the Hierarchy & The Spreading Activation Solution\n\nCollins & Quillian's strict hierarchy failed to explain two major empirical findings:\n1. **The Typicality Effect**: People verify *\"A robin is a bird\"* much faster than *\"A penguin is a bird\"*, even though both are exactly 1 taxonomic level away!\n2. **False Hierarchy Statements**: People verify *\"A pig is an animal\"* faster than *\"A pig is a mammal\"*, violating strict logical trees.\n\n### The Spreading Activation Model (Collins & Loftus, 1975):\n* Semantic memory is organized as an interconnected, non-hierarchical semantic web where link length represents **semantic relatedness / distance**.\n* **Spreading Activation**: When a node is activated (e.g., thinking of `BREAD`), mental energy automatically spreads outward along connected pathways, pre-activating related concepts (`BUTTER`, `TOAST`, `JAM`).\n* **Semantic Priming (Meyer & Schvaneveldt, 1971)**: Participants identify `BUTTER` as a real word 100 ms faster when preceded by `BREAD` than when preceded by an unrelated word like `NURSE`!"
+      "title": "Sleep Replay: Hippocampal Sharp-Wave Ripples",
+      "content": "During deep **NREM slow-wave sleep**, the hippocampus rapidly replays waking firing sequences via **sharp-wave ripples** synchronized with cortical **sleep spindles**, strengthening cortical connections. Afterward, **REM sleep** integrates new memories with older associative schemas."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: Spreading Activation ⚡",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "In a lexical decision task, recognizing the letter string 'DOCTOR' as a word is significantly faster if the immediately preceding word was 'NURSE' rather than 'APPLE'. What cognitive mechanism causes this?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Spreading activation through semantic networks (semantic priming)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Sensory iconic decay",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Retrograde amnesia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Negative punishment",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Processing 'NURSE' sends activation spreading across associated semantic connections, lowering the recognition threshold for 'DOCTOR'.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Rosch's Prototype Theory 🐦",
-      "content": "## Categories Have Fuzzy Boundaries!\n\nEleanor Rosch demonstrated that human concepts are organized around an idealized average or **Prototype**:\n* When you think of a \"bird\", you imagine an average songbird (like a robin), not an ostrich or penguin.\n* Objects close to the prototype have high family resemblance and are classified with lightning speed!"
+      "title": "Targeted Memory Reactivation",
+      "content": "Playing a subtle odor or sound cue during slow-wave sleep that was paired with learning earlier can selectively boost memory consolidation for those cued items!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Compare systems consolidation models and sleep replay.",
+      "quizData": {
+        "id": "l3_q1",
+        "type": "multiple_choice",
+        "question": "What does Ribot's law (temporally graded retrograde amnesia) observe after hippocampal damage?",
+        "options": [
+          { "id": "opt1", "text": "Recent memories from just before injury are lost more severely than older, well-consolidated childhood memories", "isCorrect": true },
+          { "id": "opt2", "text": "Childhood memories disappear first while yesterday's memories remain", "isCorrect": false },
+          { "id": "opt3", "text": "Only procedural memories are lost", "isCorrect": false },
+          { "id": "opt4", "text": "Sleep has no role in consolidation", "isCorrect": false }
+        ],
+        "explanation": "Older memories have undergone extensive systems consolidation across neocortical networks.",
+        "xpReward": 10
+      }
     }
   ]
 }

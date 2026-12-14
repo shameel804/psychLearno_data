@@ -1,190 +1,78 @@
 {
   "id": "sq_thinking_and_decision_making_1",
-  "title": "The Apollo 13 Crisis: Problem Representation, Heuristics & Intuitive Override",
-  "triggerChapterIndex": 2,
+  "title": "Probability & Heuristic Trap Lab",
+  "triggerChapterIndex": 1,
   "metadata": {
     "type": "case_study"
   },
   "questions": [
     {
-      "id": "sq1_q1",
+      "id": "sq_thinking_and_decision_making_1_q1",
       "type": "multiple_choice",
-      "question": "When an oxygen tank exploded on Apollo 13, flight controllers initially interpreted flickering telemetry dials as instrument sensor failures. In schema theory, what cognitive error occurred?",
+      "question": "A fair coin lands Heads 6 times in a row. On flip #7, what is the true probability of Tails?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Default schema fill-in: anomalous sensor data was assimilated into a familiar, benign 'instrument glitch' schema rather than an unprecedented physical explosion",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Retrograde episodic amnesia in Houston mission control",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sensory habituation to the sound of rocket engines",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Damage to the flight controllers' medial temporal lobes",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Still exactly 50% (assuming Tails is 'due' is the gambler's fallacy)", "isCorrect": true },
+        { "id": "opt2", "text": "Greater than 90% because outcomes must balance out", "isCorrect": false },
+        { "id": "opt3", "text": "Less than 10% (hot-hand coin)", "isCorrect": false },
+        { "id": "opt4", "text": "Zero percent", "isCorrect": false }
       ],
-      "explanation": "Existing operational schemas primed flight controllers to assume faulty instrumentation defaults, leading them to misinterpret life-threatening physical anomalies.",
-      "xpReward": 20,
+      "explanation": "Independent random trials have no memory; believing a streak must reverse is the gambler's fallacy.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_thinking_and_decision_making_1_q2",
+      "type": "multiple_choice",
+      "question": "An athlete scores an unusually high 45 points in one game and scores a more normal 22 points the next game. Explaining the drop purely as 'complacency' ignores:",
+      "options": [
+        { "id": "opt1", "text": "Regression to the mean", "isCorrect": true },
+        { "id": "opt2", "text": "The conjunction fallacy", "isCorrect": false },
+        { "id": "opt3", "text": "Sunk cost fallacy", "isCorrect": false },
+        { "id": "opt4", "text": "Loss aversion", "isCorrect": false }
+      ],
+      "explanation": "Extreme outliers caused partly by luck naturally tend to drift back toward average on the next measurement.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq1_q2",
+      "id": "sq_thinking_and_decision_making_1_q3",
       "type": "multiple_choice",
-      "question": "To save the astronauts from carbon dioxide poisoning, ground engineers had to fit square lithium hydroxide canisters into round sockets using only duct tape, plastic bags, and flight manual covers. What cognitive barrier did engineers overcome?",
+      "question": "In the Cognitive Reflection Test (CRT): 'A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?' What is the correct answer?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The serial position effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Functional fixedness: they re-conceptualized manuals and plastic bags by their raw physical affordances rather than their designed uses",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The Stroop interference effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Classical operant extinction",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "$0.05 (5 cents)", "isCorrect": true },
+        { "id": "opt2", "text": "$0.10 (10 cents)", "isCorrect": false },
+        { "id": "opt3", "text": "$0.15 (15 cents)", "isCorrect": false },
+        { "id": "opt4", "text": "$0.50 (50 cents)", "isCorrect": false }
       ],
-      "explanation": "Overcoming functional fixedness allowed the team to view ordinary flight items as raw materials for an air filtration adapter.",
-      "xpReward": 20,
-      "difficulty": 2
+      "explanation": "Type 1 jumps to $0.10, which makes the total $1.10 + $0.10 = $1.20. Checking with Type 2 gives $0.05 + $1.05 = $1.10.",
+      "xpReward": 15,
+      "difficulty": 1
     },
     {
-      "id": "sq1_q3",
+      "id": "sq_thinking_and_decision_making_1_q4",
       "type": "multiple_choice",
-      "question": "Flight Director Gene Kranz instructed controllers to calculate power margins systematically: 'Check every switch, verify every ampere.' Which problem-solving and cognitive mode was enforced?",
+      "question": "Estimating that English has far more words starting with 'K' than words with 'K' as the third letter—simply because first-letter words are easier to recall—illustrates:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Exhaustive algorithmic search using effortful System 2 deliberative monitoring",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Intuitive System 1 heuristic hill-climbing",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Unconscious incubation without preparation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Random trial and error search",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The availability heuristic", "isCorrect": true },
+        { "id": "opt2", "text": "Anchoring bias", "isCorrect": false },
+        { "id": "opt3", "text": "Framing effect", "isCorrect": false },
+        { "id": "opt4", "text": "Status quo bias", "isCorrect": false }
       ],
-      "explanation": "Kranz suppressed intuitive guesswork by mandating exhaustive algorithmic accounting and deliberate System 2 computational oversight.",
-      "xpReward": 20,
-      "difficulty": 2
+      "explanation": "Tversky and Kahneman used the 'K' letter task to show retrieval ease skews frequency estimates.",
+      "xpReward": 15,
+      "difficulty": 1
     },
     {
-      "id": "sq1_q4",
-      "type": "multiple_choice",
-      "question": "In Newell and Simon's problem space theory, what strategy did the mission team use when they decomposed the survival mission into: 1. Survival trajectory; 2. Life support conservation; 3. Command module restart?",
+      "id": "sq_thinking_and_decision_making_1_q5",
+      "type": "true_false",
+      "question": "Even experts who know a wheel-of-fortune number was spun randomly still show anchoring bias toward that arbitrary number when estimating unrelated percentages.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Sensory gating",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Means-ends analysis with hierarchical subgoaling",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Classical backward conditioning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Unconditioned stimulus replacement",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Decomposing an overwhelming survival problem into achievable intermediate milestones is the classic hallmark of Means-Ends Analysis with subgoaling.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q5",
-      "type": "multiple_choice",
-      "question": "Astronauts and controllers experienced acute sleep deprivation, extreme cold, and severe stress. According to dual-process theory, what risk did this physiological state introduce?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Complete enhancement of working memory capacity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Executive control depletion and fatigue in System 2, rendering them vulnerable to impulsive heuristic errors and default bias",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Permanent loss of analogical mental imagery",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Inability to perceive shapes in 3D Euclidean space",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Exhaustion, stress, and sleep deprivation degrade prefrontal executive capacity, leaving System 2 vulnerable to cognitive errors and fatigue.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q6",
-      "type": "multiple_choice",
-      "question": "Astronaut Jack Swigert mentally rehearsed docking maneuvers in his mind, visualizing the spacecraft rotating along spatial axes. What cognitive representation format did he employ?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Pure symbolic propositional linguistic syntax",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Analogical mental imagery utilizing continuous spatial mental rotation (Shepard & Metzler paradigm)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Acoustic articulatory phonological rehearsal",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Non-associative habituation reflex",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mentally manipulating a 3D spacecraft preserves spatial and physical relations, which is the definition of analogical mental imagery.",
-      "xpReward": 20,
-      "difficulty": 2
+      "explanation": "Anchoring operates automatically even when the anchor is visibly uninformative.",
+      "xpReward": 15,
+      "difficulty": 1
     }
   ]
 }

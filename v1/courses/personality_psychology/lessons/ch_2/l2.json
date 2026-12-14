@@ -1,99 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_2",
-  "title": "Facet-Level Architecture: Exploring the 30 Facets of NEO-PI-R",
-  "description": "Look beneath broad domain scores to examine Costa and McCrae's six sub-facets per factor and how facet divergence drives behavior.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Hierarchical Structure",
+  "title": "The Big Five (OCEAN) & Its Facets",
+  "description": "Master Openness, Conscientiousness, Extraversion, Agreeableness, and Neuroticism plus their narrower facets.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "The Five-Factor Model",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Hierarchical Tree of Personality \ud83c\udf33",
-      "content": "# Why Broad Domains Are Not Enough\n\nIn Paul Costa and Robert McCrae's **NEO-PI-R** (NEO Personality Inventory-Revised), personality is structured like a hierarchical pyramid:\n* At the top sit the **5 Broad Domains** (OCEAN).\n* Beneath each domain sit **6 Specific Facets**, creating **30 distinct facet scales**.\n\n### The 30 Facets at a Glance:\n| Domain | Six Sub-Facets |\n| :--- | :--- |\n| **Neuroticism (N)** | Anxiety, Angry Hostility, Depression, Self-Consciousness, Impulsiveness, Vulnerability |\n| **Extraversion (E)** | Warmth, Gregariousness, Assertiveness, Activity, Excitement-Seeking, Positive Emotions |\n| **Openness (O)** | Fantasy, Aesthetics, Feelings, Actions, Ideas, Values |\n| **Agreeableness (A)** | Trust, Straightforwardness, Altruism, Compliance, Modesty, Tender-Mindedness |\n| **Conscientiousness (C)** | Competence, Order, Dutifulness, Achievement Striving, Self-Discipline, Deliberation |\n\nEvaluating only the broad domain is like looking at a city from an airplane at 30,000 feet: you see the broad shape, but you miss the streets and traffic."
+      "title": "Meet OCEAN: The Big Five Consensus",
+      "content": "Independently converging from Lewis Goldberg's lexical factor analyses and Paul Costa & Robert McCrae's questionnaire work (NEO-PI-R), the Big Five (OCEAN) became the gold-standard taxonomy:\n- Openness to Experience: curiosity, imagination, aesthetic appreciation, unconventional ideas.\n- Conscientiousness: organization, self-discipline, reliability, goal persistence.\n- Extraversion: sociability, positive energy, assertiveness, excitement-seeking.\n- Agreeableness: warmth, trust, empathy, cooperation.\n- Neuroticism: emotional reactivity, anxiety, vulnerability to stress."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Quick Check: Facets of Conscientiousness \ud83d\udcd0",
-      "content": "",
-      "quizData": {
-        "id": "q_ch2_l2_1",
-        "type": "multiple_choice",
-        "question": "Which of the following is an official sub-facet of Conscientiousness in Costa and McCrae's NEO-PI-R?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Assertiveness",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Achievement Striving",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Tender-Mindedness",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Excitement-Seeking",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Achievement Striving is a core facet of Conscientiousness, capturing personal ambition and high aspirational standards.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Facet Divergence: The Secret to Nuance \ud83c\udfad",
-      "content": "## When Facets Disagree\n\nTwo individuals can possess identical overall domain scores while exhibiting radically different behavioral styles due to **facet divergence**.\n\n### Example 1: The Two Faces of Extraversion\n* **Leader A**: Scores high on *Assertiveness* and *Activity*, but low on *Warmth* and *Gregariousness*. They are commanding, loud, and driven, but cold and unapproachable.\n* **Leader B**: Scores high on *Warmth* and *Positive Emotions*, but low on *Assertiveness*. They are beloved, friendly, and cheerful, but struggle to direct staff or enforce discipline.\n\n### Example 2: The Conscientiousness Split\n* Consider *Order* versus *Achievement Striving*. A researcher might be notoriously messy with an untidy desk (low *Order*), but relentlessly work 70 hours a week to solve a scientific puzzle (high *Achievement Striving* and *Self-Discipline*)."
+      "title": "Each Broad Domain Has 6 Narrower Facets",
+      "content": "In Costa and McCrae's Five-Factor Model, each Big Five trait breaks into 6 narrower facets—for example, Extraversion includes Warmth, Gregariousness, Assertiveness, Activity, Excitement-Seeking, and Positive Emotions. Two people can have identical total Extraversion yet very different facet profiles!"
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Facet Divergence in Action \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_ch2_l2_2",
-        "type": "multiple_choice",
-        "question": "How does facet-level measurement resolve the apparent paradox of an executive who works 80 hours a week to hit targets but has an unorganized, chaotic office desk?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "By showing high Achievement Striving alongside low Order within Conscientiousness",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "By demonstrating that the executive has severe borderline personality disorder",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "By proving that Conscientiousness is a meaningless construct",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "By reclassifying the executive as an extreme introvert",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Facet analysis shows that distinct facets of the same broad trait (Achievement Striving vs. Order) can vary independently within the same person.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Diagnostic Pearl: The Two Aspects \ud83d\udd2c",
-      "content": "### DeYoung's 10 Aspects Framework\nColin DeYoung and colleagues showed that each Big Five domain can be cleanly divided into **two intermediate aspects** (e.g., Extraversion = Assertiveness + Enthusiasm; Neuroticism = Volatility + Withdrawal). This aspect level provides the ideal balance between parsimony and clinical precision."
+      "title": "Low Ends Are Not Automatically 'Bad'",
+      "content": "Every Big Five pole has adaptive trade-offs! Low Openness offers practical realism; low Extraversion (introversion) supports deep solo concentration and calm listening; low Agreeableness aids tough negotiation; high Neuroticism heightens threat vigilance (though chronic distress hurts health)."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Big Five Traits",
+      "content": "Match everyday habits to the correct OCEAN factor.",
+      "quizData": {
+        "id": "q_pp_ch2_l2_1",
+        "type": "multiple_choice",
+        "question": "Which Big Five dimension captures intellectual curiosity, appreciation for art and novel ideas, and preference for variety over strict routine?",
+        "options": [
+          { "id": "a", "text": "Openness to Experience", "isCorrect": true },
+          { "id": "b", "text": "Conscientiousness", "isCorrect": false },
+          { "id": "c", "text": "Agreeableness", "isCorrect": false },
+          { "id": "d", "text": "Neuroticism", "isCorrect": false }
+        ],
+        "explanation": "Openness reflects imaginative, intellectual, and aesthetic curiosity—distinct from raw IQ, though modestly correlated with verbal/crystallized knowledge.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Big Five ≠ Everything in Personality",
+      "content": "Remember McAdams's levels: OCEAN summarizes broad traits (Level 1), yet still leaves out specific life goals, attachment histories, values, and life stories (Levels 2 & 3)."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Don't Confuse Introversion with Shyness or Neuroticism",
+      "content": "Introversion is simply preferring lower social stimulation and solitary recharge (low Extraversion); shyness involves social anxiety and fear of negative evaluation (closer to Neuroticism + low Extraversion)."
     }
   ]
 }

@@ -1,91 +1,56 @@
 {
   "id": "l3",
   "chapterId": "ch_8",
-  "title": "Psychopharmacological Foundations & Novel Therapeutics",
-  "description": "Explore SSRIs, SNRIs, tricyclics, MAOI restrictions, benzodiazepine hazards, and breakthrough glutamatergic interventions (ketamine/esketamine).",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Pharmacotherapy & Biology",
+  "title": "Interpersonal Psychotherapy (IPT) & MBCT",
+  "description": "Target IPT's four interpersonal problem areas and use Mindfulness-Based Cognitive Therapy to prevent MDD relapse.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Interpersonal & Mindfulness Models",
   "slides": [
     {
-      "id": "s_ch8_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Major Classes of Antidepressants & Anxiolytics 💊",
-      "content": "# The Pharmacological Arsenal\n\n| Drug Class | Examples | Mechanism of Action | Clinical Indications & Pitfalls |\n| :--- | :--- | :--- | :--- |\n| **SSRIs** | Sertraline, Escitalopram, Fluoxetine | Selectively blocks the Serotonin Transporter (SERT), increasing synaptic 5-HT | First-line for MDD, GAD, OCD, Panic, PTSD. Side effects: sexual dysfunction, GI distress, black box warning in youth |\n| **SNRIs** | Venlafaxine, Duloxetine | Inhibits reuptake of both 5-HT and Norepinephrine (NET) | Effective for comorbid depression and chronic neuropathic pain; can elevate blood pressure |\n| **Tricyclics (TCAs)** | Amitriptyline, Nortriptyline | Non-selectively blocks 5-HT, NE reuptake, plus histaminic and cholinergic receptors | Highly lethal in overdose due to cardiac sodium channel blockade and arrhythmias |\n| **MAOIs** | Phenelzine, Tranylcypromine | Irreversibly inhibits Monoamine Oxidase enzymes (MAO-A and MAO-B) | Requires strict low-tyramine diet (avoid aged cheeses, cured meats) to prevent lethal hypertensive crisis |\n| **Benzodiazepines** | Alprazolam, Clonazepam, Lorazepam | Positive allosteric modulator of GABAA receptors | Rapid acute relief; high risk of physical dependence, tolerance, cognitive blunting, and dangerous withdrawal |"
+      "title": "Interpersonal Psychotherapy (IPT)",
+      "content": "Developed by Gerald Klerman and Myrna Weissman, IPT is a time-limited (12–16 week), evidence-based therapy for depression that views depressive episodes as embedded in interpersonal context. After giving the patient the 'sick role' (relieving self-blame while encouraging recovery), IPT focuses on ONE or TWO of four interpersonal problem areas:\n1. Grief (complicated bereavement following a death)\n2. Role Disputes (ongoing conflict with a partner, parent, or boss)\n3. Role Transitions (adjusting to divorce, parenthood, retirement, relocation)\n4. Interpersonal Deficits (chronic loneliness, social isolation, difficulty forming relationships)"
     },
     {
-      "id": "s_ch8_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Mindfulness-Based Cognitive Therapy (MBCT)",
+      "content": "Developed by Zindel Segal, Mark Williams, and John Teasdale, MBCT integrates mindfulness meditation with CBT specifically to prevent MDD relapse in remitted patients. When a recovered person experiences a normal dip in mood, cognitive reactivity can reactivate old depressive networks and trigger rumination.\n\nMBCT trains 'decentering' — shifting from 'I am a failure' to 'I notice my mind is having the thought that I am a failure.' Randomized trials demonstrate that MBCT cuts relapse rates by roughly 40–50% in patients with ≥ 3 prior depressive episodes, performing comparably to maintenance antidepressants."
+    },
+    {
+      "id": "s3",
       "type": "quiz",
-      "title": "Quick Check: MAOI Dietary Restrictions 🧀",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of IPT problem areas and MBCT.",
       "quizData": {
         "id": "q_ch8_l3_1",
         "type": "multiple_choice",
-        "question": "Why must patients taking Monoamine Oxidase Inhibitors (MAOIs) strictly avoid foods high in tyramine, such as aged cheeses and cured meats?",
+        "question": "In which clinical population does Mindfulness-Based Cognitive Therapy (MBCT) show its strongest evidence-based benefit?",
         "options": [
           {
-            "id": "opt1",
-            "text": "Inhibited gut MAO-A allows tyramine to enter systemic circulation and displace massive amounts of norepinephrine, causing a fatal hypertensive crisis",
+            "id": "a",
+            "text": "Preventing depressive relapse in remitted patients with ≥ 3 prior Major Depressive Episodes",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "Tyramine converts the antidepressant into a powerful anesthetic",
+            "id": "b",
+            "text": "Acute inpatient manic psychosis",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "Aged cheese permanently destroys all retinal photoreceptors",
+            "id": "c",
+            "text": "Acute alcohol withdrawal seizures",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "Tyramine causes immediate bone demineralization",
+            "id": "d",
+            "text": "Blood-injection-injury fainting",
             "isCorrect": false
           }
         ],
-        "explanation": "Tyramine is normally metabolized by intestinal MAO-A. When inhibited, ingested tyramine enters circulation, provoking severe catecholamine release and catastrophic hypertensive emergencies.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch8_l3_3",
-      "type": "text",
-      "title": "Novel Rapid-Acting Therapeutics: Ketamine & Neuromodulation 🔬",
-      "content": "## Beyond the Monoamine Era\n\nFor over 50 years, psychiatric medicine had to accept the 4-6 week therapeutic lag of oral antidepressants. The last decade has witnessed a revolution in **rapid-acting glutamatergic agents**:\n\n### 1. Ketamine & Intranasal Esketamine (Spravato)\n* **Mechanism**: Non-competitive **N-methyl-D-aspartate (NMDA) receptor antagonist** on GABAergic interneurons.\n* **The Cascade**: Disinhibits pyramidal neurons $\\rightarrow$ triggers an immediate surge of **glutamate** $\\rightarrow$ activates postsynaptic AMPA receptors $\\rightarrow$ triggers rapid release of **BDNF** and stimulation of the **mTOR pathway**.\n* **Clinical Speed**: Produces robust antidepressant and anti-suicidal effects within **2 to 4 hours** of administration in treatment-resistant depression, spurring rapid dendritic spinogenesis.\n\n### 2. Transcranial Magnetic Stimulation (TMS)\n* Delivers focused magnetic pulses over the **left Dorsolateral Prefrontal Cortex (dlPFC)** to stimulate hypoactive cortical circuits non-invasively without systemic side effects."
-    },
-    {
-      "id": "s_ch8_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Ketamine's Rapid Mechanism ⚡",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l3_2",
-        "type": "multiple_choice",
-        "question": "What neurobiological pathway is responsible for ketamine's ability to relieve treatment-resistant depressive symptoms within hours?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "NMDA receptor antagonism triggering an acute glutamate surge, AMPA activation, and rapid BDNF/mTOR-mediated synaptogenesis",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Permanent depletion of all brain dopamine reserves",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Slow down-regulation of thyroid hormone receptors over 6 months",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Selective destruction of the anterior olfactory bulb",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Ketamine blocks NMDA receptors, provoking a burst of glutamate that activates AMPA receptors, spurring rapid synthesis of BDNF and synaptic spine restoration within hours.",
+        "explanation": "MBCT is specifically validated for relapse prevention in recurrent depression (especially ≥ 3 prior episodes) by interrupting ruminative spirals.",
         "xpReward": 10
       }
     }

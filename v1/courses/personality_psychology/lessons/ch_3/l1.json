@@ -1,99 +1,60 @@
 {
   "id": "l1",
   "chapterId": "ch_3",
-  "title": "Behavioral Genetics & Heritability: Nature vs. Nurture Decoded",
-  "description": "Understand twin and adoption methodologies, heritability estimates, and the surprising power of non-shared environmental influences.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Genetics",
+  "title": "Temperament & Childhood Continuity",
+  "description": "Trace infant reactivity, Kagan's inhibited temperament, and Caspi's Dunedin longitudinal findings.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Early Biological Foundations",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Genetic Architecture of Personality \ud83e\uddec",
-      "content": "# Are We Born or Made?\n\nFor centuries, philosophers argued whether the human mind begins as a blank slate (*tabula rasa*) or an innate genetic blueprint. Behavioral genetics provides empirical answers by mathematically decomposing personality variance.\n\n### The Twin Study Method:\n* **Monozygotic (MZ) Twins**: Share 100% of their genetic sequence.\n* **Dizygotic (DZ) Twins**: Share on average 50% of segregating genes, like regular biological siblings.\n* **The Logic**: If identical twins raised together are twice as similar on a trait as fraternal twins raised together, that difference is attributable to genetics.\n\n### The Landmark Minnesota Twin Study (MISTRA):\nThomas Bouchard and colleagues studied MZ twins **separated at birth and raised in completely different adoptive families**. Strikingly, MZ twins reared apart were almost as similar in personality, quirks, voice inflections, and interests as MZ twins raised in the same living room!\n\n> **The Heritability Consensus**: Across thousands of studies, the heritability ($h^2$) of Big Five personality traits is consistently between **0.40 and 0.50** (40% to 50% of the variance across people is explained by genetic variation)."
+      "title": "Temperament: The Biological Starting Line",
+      "content": "Long before babies learn words or social rules, they differ in temperament—biologically rooted tendencies in emotional reactivity, activity level, and self-regulation. Alexander Thomas and Stella Chess grouped infants into Easy (~40%), Difficult (~10%), and Slow-to-Warm-Up (~15%), noting that 'goodness of fit' between a baby's temperament and parenting patience shapes later adjustment."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Quick Check: Twin Study Logic \ud83d\udd2c",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l1_1",
-        "type": "multiple_choice",
-        "question": "What does an average heritability estimate of 0.45 for Extraversion indicate?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "45% of an individual person's extraversion came from their mother",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "45% of the total variation in extraversion across the population is attributable to genetic differences",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Extraversion is guaranteed to decline by 45% as people age",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Environment has zero impact on human personality",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Heritability is a population-level statistic describing the proportion of observable variation in a trait accounted for by genetic differences among people.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Shocking Truth About Parenting: Non-Shared Environment \ud83c\udfe1",
-      "content": "## Why Are Siblings So Different?\n\nBehavioral geneticist Robert Plomin revealed one of the most astonishing findings in social science by splitting environmental influences into two categories:\n\n### The Variance Breakdown:\n| Component | Percentage | Definition & Examples |\n| :--- | :--- | :--- |\n| **Heritability ($h^2$)** | **40 - 50%** | Additive genetic influences |\n| **Non-Shared Environment ($e^2$)** | **45 - 50%** | Unique experiences: different peer groups, idiosyncratic illnesses, birth order dynamics, unique teacher interactions |\n| **Shared Environment ($c^2$)** | **0 - 5%** | Common family factors: parental income, house books, family religion, shared neighborhood |\n\n### The Takeaway:\nGrowing up in the exact same household has almost **zero measurable influence** on making adult siblings similar in Big Five personality traits! What shapes our environmental development is the unique, non-shared slice of life we experience individually outside the family umbrella."
+      "title": "Jerome Kagan's High-Reactive Infants",
+      "content": "Jerome Kagan showed 4-month-old babies colorful mobiles and popped balloons: 'high-reactive' (~20%) infants thrashed and cried vigorously, whereas 'low-reactive' (~40%) infants stayed calm and cooed. Followed into adolescence and adulthood, high-reactive babies showed greater amygdala excitability to unfamiliar faces and were more likely to grow into cautious, behaviorally inhibited kids—though gentle encouragement helped many become confident adults!"
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Quick Check: Shared vs. Non-Shared Environment \ud83c\udfd8\ufe0f",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l1_2",
-        "type": "multiple_choice",
-        "question": "Which environmental component accounts for nearly all of the environmental variance in adult Big Five personality traits?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The shared household socioeconomic status",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "The non-shared environment (unique peer groups, distinct life events)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The parents' marital status during childhood",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The architectural layout of the childhood home",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Empirical genetic models show that shared environment accounts for under 5% of adult trait variance, while non-shared experiences explain nearly 50%.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Epigenetic Note: Genes Are Not Destiny \ud83d\udca1",
-      "content": "### Gene-Environment Interplay\nGenes do not dictate fixed behavior; they provide a **reaction norm**. Through epigenetics, environmental stress or nurturance turns specific genes on or off. Furthermore, through **active gene-environment correlation**, our inherited traits lead us to actively select environments that reinforce our biological predispositions."
+      "title": "Caspi's Dunedin Study: Age 3 → Age 26+",
+      "content": "Avshalom Caspi and Terrie Moffitt followed 1,000 New Zealand children from age 3 into adulthood: children observed for 90 minutes at age 3 as 'Undercontrolled' (impulsive, restless), 'Inhibited' (fearful, shy), or 'Well-Adjusted' showed measurable echoes in Big Five traits, career stability, and relationship patterns decades later!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Kagan & Goodness of Fit",
+      "content": "Identify how early temperament interacts with caregiving.",
+      "quizData": {
+        "id": "q_pp_ch3_l1_1",
+        "type": "multiple_choice",
+        "question": "In Jerome Kagan's longitudinal studies of 'high-reactive' (behaviorally inhibited) infants, what best describes their adult outcome?",
+        "options": [
+          { "id": "a", "text": "They show heightened amygdala sensitivity and greater odds of cautiousness/introversion, yet warm, gently encouraging parenting can foster confident adaptation", "isCorrect": true },
+          { "id": "b", "text": "100% develop severe psychosis by age 18", "isCorrect": false },
+          { "id": "c", "text": "Temperament at 4 months has zero predictive link to later childhood", "isCorrect": false },
+          { "id": "d", "text": "Overprotective hovering cures inhibition faster than gentle encouragement", "isCorrect": false }
+        ],
+        "explanation": "Temperament sets biological probabilities rather than rigid fate; supportive 'goodness of fit' parenting shapes expression.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "How Temperament Evolves into Personality",
+      "content": "Mary Rothbart showed 'effortful control' (voluntary attention shifting and impulse braking) emerges in toddlerhood—laying the developmental foundation for adult Conscientiousness!"
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Modest Continuity ≠ Determinism",
+      "content": "Age-3 temperament predicts adult traits statistically (r ≈ .20–.35), meaning plenty of shy toddlers blossom and restless toddlers learn self-discipline."
     }
   ]
 }

@@ -1,91 +1,62 @@
 {
   "id": "l2",
   "chapterId": "ch_6",
-  "title": "Cyclothymic Disorder & Mixed Features",
-  "description": "Examine chronic subsyndromal mood cycling in Cyclothymia and analyze the dangerous clinical intersection of the DSM-5 Mixed Features specifier.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Spectrum & Mixed States",
+  "title": "Beyond Monoamines: Neuroplasticity, BDNF & Glutamate",
+  "description": "Understand why monoamine depletion models fell short and how BDNF and NMDA/AMPA plasticity explain antidepressant lag.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Cellular & Synaptic Models",
   "slides": [
     {
-      "id": "s_ch6_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Cyclothymic Disorder: The Chronic Mood Pendulum 🌊",
-      "content": "# Cyclothymic Disorder\n\n**Cyclothymic Disorder** represents a chronic, fluctuating mood disturbance involving numerous periods of subsyndromal hypomanic symptoms and depressive symptoms:\n\n* **Duration Requirement**: Symptoms must persist for **at least 2 years** in adults (at least 1 year in children/adolescents).\n* **Subsyndromal Boundary**: The individual experiences periods of hypomanic symptoms that *never meet full criteria for a hypomanic episode*, and depressive symptoms that *never meet criteria for a major depressive episode*.\n* **Continuity**: Over the 2 years, symptoms are present for at least half the time, and the individual has not been without symptoms for more than **2 consecutive months** at a time.\n* **Prognosis**: Approximately 15% to 50% of individuals with cyclothymic disorder eventually progress to Bipolar I or Bipolar II Disorder."
+      "title": "Why the Simple 'Chemical Imbalance' Theory Was Replaced",
+      "content": "The classic monoamine hypothesis (1960s) proposed that depression stems simply from low serotonin, norepinephrine, or dopamine. However, two findings proved that explanation incomplete:\n1. SSRIs increase synaptic serotonin within HOURS, yet clinical mood improvement takes 2–6 WEEKS.\n2. Experimental tryptophan depletion (lowering serotonin) does not cause depression in healthy people without a personal/family history of mood disorder.\n\nModern neuroscience views monoamines as modulators that initiate slower downstream intracellular signaling cascades."
     },
     {
-      "id": "s_ch6_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "The Neurotrophic Hypothesis: BDNF & Synaptic Plasticity",
+      "content": "Chronic stress and cortisol suppress Brain-Derived Neurotrophic Factor (BDNF), causing dendritic spine loss in the prefrontal cortex and hippocampus. Antidepressants (SSRIs, SNRIs), aerobic exercise, and ECT gradually activate CREB transcription, upregulating BDNF and restoring synaptic connectivity — which aligns precisely with the 2–6 week therapeutic lag."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Glutamate & Rapid-Acting Antidepressants (Ketamine/Esketamine)",
+      "content": "Unlike monoamine drugs that take weeks, subanesthetic ketamine (an NMDA glutamate receptor antagonist) relieves severe depression and suicidal ideation within hours. By blocking NMDA receptors on inhibitory GABA interneurons, ketamine triggers a transient prefrontal glutamate burst that stimulates AMPA receptors, rapidly activating BDNF-mTOR signaling and growing new dendritic spines within 24 hours."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Cyclothymia Diagnostic Boundaries ⏱️",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of BDNF and glutamatergic plasticity.",
       "quizData": {
         "id": "q_ch6_l2_1",
         "type": "multiple_choice",
-        "question": "What happens to a diagnosis of Cyclothymic Disorder if the patient experiences a single documented Major Depressive Episode?",
+        "question": "Why do SSRIs typically take 2–6 weeks to relieve depression despite increasing synaptic serotonin within hours?",
         "options": [
           {
-            "id": "opt1",
-            "text": "The diagnosis is ruled out and updated to Bipolar II (if hypomania occurred) or Major Depressive Disorder",
+            "id": "a",
+            "text": "Therapeutic recovery depends on slower downstream gene transcription, BDNF upregulation, and synaptic remodeling",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "The diagnosis becomes 'Cyclothymia with Catatonia'",
+            "id": "b",
+            "text": "SSRIs take 4 weeks to dissolve in the stomach",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "Cyclothymia criteria are still met as long as the episode was under 3 weeks",
+            "id": "c",
+            "text": "Serotonin cannot cross into synapses until week 4",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "The patient is legally classified as having schizophrenia",
+            "id": "d",
+            "text": "SSRIs work by permanently destroying BDNF",
             "isCorrect": false
           }
         ],
-        "explanation": "Criteria for major depressive, manic, or hypomanic episodes must never have been met in cyclothymia. If a full major depressive episode occurs alongside hypomanic history, the diagnosis becomes Bipolar II.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch6_l2_3",
-      "type": "text",
-      "title": "The Mixed Features Specifier: A High-Risk State ⚠️",
-      "content": "## The Peril of Mixed Features\n\nHistorically called *'Mixed Bipolar State'*, the DSM-5 introduces the **With Mixed Features** specifier, which can be applied to Manic, Hypomanic, or Major Depressive episodes:\n\n### Presentation in a Depressive Episode:\n* The patient meets full criteria for Major Depression, but simultaneously endorses **at least 3 manic/hypomanic symptoms** (e.g., flight of ideas, pressured racing thoughts, extreme psychomotor agitation, or grandiosity).\n\n### Clinical Lethality & Crisis:\n* Pure depression often paralyzes motor activity (psychomotor retardation), keeping the person bedbound.\n* **Mixed Depression pairs black, hopeless depressive despair with explosive manic physical energy and agitation**.\n* This specific clinical state carries the **highest acute suicide completion rate** in psychiatric medicine.\n* **Antidepressant Danger**: Prescribing an antidepressant alone to a patient in a mixed state can act as fuel on fire, accelerating agitation and triggering violent suicidal crises."
-    },
-    {
-      "id": "s_ch6_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Mixed Features Suicide Risk 🚨",
-      "content": "",
-      "quizData": {
-        "id": "q_ch6_l2_2",
-        "type": "multiple_choice",
-        "question": "Why does a major depressive episode with mixed features present an exceptionally high risk for acute suicide completion?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The lethal combination of profound depressive hopelessness with manic physiological energy, agitation, and impulsivity",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Patients in mixed states experience zero physical pain",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "It instantly eliminates all sympathetic nervous system activity",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Patients are incapable of speaking or seeking psychiatric consultation",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "When severe suicidal despair is energized by manic motor agitation and impulsivity, patients acquire the physiological capability and drive to execute lethal self-harm.",
+        "explanation": "Receptor adaptations, CREB/BDNF signaling, and structural neuroplasticity require weeks to unfold downstream of acute serotonin elevation.",
         "xpReward": 10
       }
     }

@@ -1,99 +1,48 @@
 {
   "id": "l1",
   "chapterId": "ch_2",
-  "title": "Sensory Processing & Gestalt Principles of Perception",
-  "description": "Explore bottom-up versus top-down perceptual synthesis, Helmholtz's unconscious inference, and the classic Gestalt laws of visual organization.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Perceptual Organization",
+  "title": "Bottom-Up vs. Top-Down Processing",
+  "description": "See how sensory data and prior expectations collaborate in constructive perception.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Perceptual Architecture",
   "slides": [
     {
-      "id": "s_l1_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Constructive Eye: Bottom-Up vs. Top-Down Processing \ud83d\udc41\ufe0f",
-      "content": "# Constructing Visual Reality\n\nPerception is not a passive recording of photons hitting the retina. It is an active cognitive construction. Cognitive psychologists distinguish between two interacting information streams:\n\n* **Bottom-Up (Data-Driven) Processing**: Perception begins at the sensory receptors with raw physical stimulus properties (edges, wavelengths, sound frequencies) and flows upward into the cortex for integration.\n* **Top-Down (Concept-Driven) Processing**: Prior knowledge, context, expectations, and cultural concepts shape and interpret ambiguous sensory data. Hermann von Helmholtz termed this **unconscious inference**\u2014the brain rapidly calculates the most likely state of the world based on prior probabilities.\n\n### The Ames Room & Context Effects:\nWhen viewing the famous **Ames Room**, two people of identical height appear dramatically unequal. Because your brain's top-down prior strongly expects rectangular architecture, it distorts perceived human size rather than perceiving the room's trapezoidal geometry!\n\n| Feature | Bottom-Up Processing | Top-Down Processing |\n| :--- | :--- | :--- |\n| **Starting Point** | Raw physical sensory stimuli | Prior knowledge, goals, expectations |\n| **Processing Direction** | Receptors to higher association cortex | Prefrontal / parietal cortex modulating sensory cortex |\n| **Key Example** | Feature detection of lines and angles | Reading messy handwriting easily in a sentence |"
+      "title": "Two Directions of Perceptual Flow",
+      "content": "Perception is not a passive camera snapshot—it is active construction combining two streams:\n\n- **Bottom-Up (Data-Driven) Processing:** Builds perception upward from raw physical features (edges, wavelengths, sound frequencies) detected by sensory receptors.\n- **Top-Down (Conceptually Driven) Processing:** Uses prior knowledge, context, expectations, and schemas to interpret ambiguous or noisy input."
     },
     {
-      "id": "s_l1_2",
-      "type": "quiz",
-      "title": "Check: Bottom-Up vs. Top-Down \ud83d\udca1",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_1",
-        "type": "multiple_choice",
-        "question": "Reading a scribbled doctor's note easily because the word appears inside a recognizable prescription sentence is an example of:",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Pure bottom-up sensory extraction",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Top-down perceptual processing based on semantic context",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Retinal transduction latency",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Unilateral visual neglect",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Top-down processing uses linguistic expectations, semantic context, and world knowledge to resolve degraded or ambiguous sensory inputs.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_3",
+      "id": "s2",
       "type": "text",
-      "title": "Gestalt Laws of Perceptual Organization \ud83e\udde9",
-      "content": "## The Whole is Other Than the Sum of Its Parts\n\nIn early 20th-century Germany, Gestalt psychologists Max Wertheimer, Kurt Koffka, and Wolfgang K\u00f6hler demonstrated that visual perception naturally organizes raw elements into unified structural wholes (**Gestalten**).\n\n### The Fundamental Gestalt Grouping Laws:\n1. **Law of Pr\u00e4gnanz (Simplicity)**: Every visual stimulus pattern is perceived in such a way that the resulting structure is as simple, stable, and orderly as possible.\n2. **Proximity**: Objects physically close to each other are grouped into a common perceptual unit.\n3. **Similarity**: Elements sharing physical attributes (color, shape, orientation) are grouped together.\n4. **Good Continuation**: Points that, when connected, result in straight or smoothly curving lines are perceived as belonging together.\n5. **Closure**: The visual system automatically fills in gaps to perceive an enclosed, complete figure.\n6. **Common Fate**: Elements moving in the same direction at the same speed are perceived as a coherent unit (e.g., a flock of birds).\n7. **Figure-Ground Segregation**: The visual field automatically segregates into a salient, bounded object (the **figure**) against an unstructured background (the **ground**), exemplified by the Rubin Vase illusion."
+      "title": "Word Superiority & Phonemic Restoration",
+      "content": "Two classic experiments prove top-down influence:\n\n- **Word Superiority Effect:** People identify a briefly flashed letter faster and more accurately inside a real word ('WORK') than alone ('K').\n- **Phonemic Restoration (Richard Warren):** When a cough masks one phoneme in '*It was found that the [cough]eel was on the axle*', listeners literally *hear* 'wheel' because sentence context fills in the missing sound."
     },
     {
-      "id": "s_l1_4",
-      "type": "quiz",
-      "title": "Check: Gestalt Principles \ud83e\udde0",
-      "content": "",
-      "quizData": {
-        "id": "q_l1_2",
-        "type": "multiple_choice",
-        "question": "Which Gestalt principle explains why your visual system sees a complete circle even if 20% of its perimeter is broken with dashed lines?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Proximity",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Closure",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Common Fate",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Feature Integration",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The law of closure states that the perceptual system automatically fills in visual gaps to construct a complete, enclosed object contour.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l1_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Cognitive Pro Tip: Gestalt in Digital UI Design \ud83d\ude80",
-      "content": "## Gestalt Law of Proximity in UX\n\nIn modern web and mobile apps, related elements (e.g., a label and its input field) must be spaced closer to each other than to adjacent unrelated elements. Violating the Law of Proximity forces the user's visual system to expend extra cognitive effort to mentally decouple misgrouped components!"
+      "title": "Perception as Unconscious Inference",
+      "content": "Hermann von Helmholtz called perception 'unconscious inference'—our visual system automatically guesses the most likely 3D world that produced flat 2D retinal images."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Distinguish bottom-up and top-down perceptual effects.",
+      "quizData": {
+        "id": "l1_q1",
+        "type": "multiple_choice",
+        "question": "In Richard Warren's phonemic restoration study, listeners heard a missing speech sound replaced by a cough as if the word were intact. What drove this?",
+        "options": [
+          { "id": "opt1", "text": "Top-down linguistic context filling in missing acoustic input", "isCorrect": true },
+          { "id": "opt2", "text": "Purely bottom-up retinal rod activation", "isCorrect": false },
+          { "id": "opt3", "text": "Echoic memory lasting 10 minutes", "isCorrect": false },
+          { "id": "opt4", "text": "Visual template matching", "isCorrect": false }
+        ],
+        "explanation": "Sentence meaning and lexical expectations top-down restore the masked phoneme.",
+        "xpReward": 10
+      }
     }
   ]
 }

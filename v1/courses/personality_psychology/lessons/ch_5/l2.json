@@ -1,99 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_5",
-  "title": "Abraham Maslow: Need Hierarchy & Self-Actualizing Humans",
-  "description": "Master Maslow's hierarchy of needs, deficiency vs. growth motivation, peak experiences, and the Jonah Complex.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Self-Actualization",
+  "title": "Carl Rogers: Congruence & Unconditional Positive Regard",
+  "description": "Examine real vs. ideal self, conditions of worth, and the three core conditions of person-centered growth.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Person-Centered Theory",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Pyramid of Motivation: Maslow's Hierarchy \ud83d\udd3a",
-      "content": "# The Architecture of Human Motivation\n\n**Abraham Maslow** famously argued that human needs are organized in a prepotent hierarchy. Lower-level physiological and safety needs must be reasonably satisfied before higher psychological and self-fulfillment needs can take command.\n\n### The Hierarchy Tiers:\n| Tier | Need Category | Examples | Motivational Mode |\n| :--- | :--- | :--- | :--- |\n| **5. Self-Actualization** | Being Need (B-Need) | Fulfilling creative potential, pursuit of truth, beauty | **Growth Motivation** (Metamotivation) |\n| **4. Esteem** | Deficiency Need (D-Need) | Self-respect, status, mastery, recognition | Deficiency Motivation (remedying a lack) |\n| **3. Love & Belonging** | Deficiency Need (D-Need) | Intimate friendship, family, romantic partnership | Deficiency Motivation |\n| **2. Safety** | Deficiency Need (D-Need) | Physical security, financial stability, order | Deficiency Motivation |\n| **1. Physiological** | Deficiency Need (D-Need) | Oxygen, water, food, warmth, sleep | Deficiency Motivation |\n\n> **D-Needs vs. B-Needs**: D-needs operate on homeostasis: when you lack food or belonging, tension rises until you satisfy the hunger. B-needs (Growth/Being needs) do not seek tension reduction; learning, creating, and loving are endlessly self-amplifying!"
+      "title": "The Actualizing Tendency & Organismic Valuing",
+      "content": "Like an acorn striving to become an oak tree when given water and sunlight, Carl Rogers believed humans possess an innate 'actualizing tendency'—guided by an internal 'organismic valuing process' (gut intuition of what genuinely nourishes vs. drains you)."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Quick Check: D-Needs vs. B-Needs \ud83c\udf4e",
-      "content": "",
-      "quizData": {
-        "id": "q_ch5_l2_1",
-        "type": "multiple_choice",
-        "question": "In Abraham Maslow's framework, what fundamentally distinguishes a 'Being Need' (B-Need) from a 'Deficiency Need' (D-Need)?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "B-Needs are only found in non-human animals",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "B-Needs involve the self-amplifying fulfillment of human potential rather than merely reducing an unpleasant deficit",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "D-Needs can never be satisfied under any circumstances",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "B-Needs are completely controlled by the Id",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "D-Needs arise from physical or social deprivation seeking homeostasis, while B-Needs (Self-Actualization) represent growth, wisdom, and creative self-expression.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Portraits of the Self-Actualized & Peak Experiences \ud83c\udfd4\ufe0f",
-      "content": "## Studying the Best of Humanity\n\nMaslow was frustrated that psychology only studied neurotic, traumatized, or mentally ill individuals (*'cripple psychology'*). He set out to empirically study the healthiest, most exemplary humans in history (e.g., Albert Einstein, Eleanor Roosevelt, Spinoza).\n\n### Common Traits of Self-Actualizers:\n* **Accurate perception of reality**: Free from defensive illusions; comfortable with ambiguity.\n* **Spontaneity & Simplicity**: Natural and unpretentious; deeply authentic.\n* **Problem-centered rather than ego-centered**: Devoted to a mission, cause, or calling outside themselves.\n* **Detachment & Need for Solitude**: Enjoy spending extensive time alone without feeling lonely.\n\n### Peak Experiences:\nTranscendent moments of intense awe, wonder, ecstasy, and oceanic oneness with the universe. In a peak experience, time dissolves, fear vanishes, and the person feels profound clarity and gratitude."
+      "title": "Conditions of Worth & Incongruence",
+      "content": "Why do people lose touch with their authentic self? Rogers blamed 'conditions of worth': when parents or society say 'We'll love you ONLY if you are obedient, quiet, and earn top grades,' children distort their feelings to fit an external 'ideal self.' A wide gap between your lived 'real self' and rigid 'ideal self' produces incongruence, anxiety, and emptiness."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Peak Experiences \ud83c\udf0c",
-      "content": "",
-      "quizData": {
-        "id": "q_ch5_l2_2",
-        "type": "multiple_choice",
-        "question": "What did Abraham Maslow call rare, transcendent moments of intense awe, joy, and deep unity with the universe?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Cathartic Abruptions",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Peak Experiences",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Operant Epiphanies",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Superego Surges",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Peak experiences are profound states of awe and cosmic belonging frequently reported by self-actualizing individuals.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "The Jonah Complex \ud83d\udc0b",
-      "content": "### Fear of Greatness\nMaslow observed that many people actively sabotage their own self-actualization because of the **Jonah Complex** (named after the biblical prophet who fled from his divine mission): the unconscious fear of our own potential, grandeur, and the heavy responsibilities that come with greatness."
+      "title": "Rogers's Three Core Conditions for Growth",
+      "content": "In therapy, parenting, and teaching, Rogers identified three attitudes that unlock authentic growth:\n1. Unconditional Positive Regard (UPR): valuing the person's worth without strings attached—even while setting healthy limits on behavior.\n2. Empathy: accurately entering their inner world without judgment.\n3. Congruence (Genuineness): being authentic and transparent rather than hiding behind a stiff professional mask."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Rogers's Conditions of Worth",
+      "content": "Identify how conditional love creates incongruence.",
+      "quizData": {
+        "id": "q_pp_ch5_l2_1",
+        "type": "multiple_choice",
+        "question": "According to Carl Rogers, what causes psychological 'incongruence'?",
+        "options": [
+          { "id": "a", "text": "Internalizing conditional approval ('conditions of worth') that forces a gap between one's authentic organismic experience and rigid self-expectations", "isCorrect": true },
+          { "id": "b", "text": "Receiving unconditional positive regard from parents", "isCorrect": false },
+          { "id": "c", "text": "Having high self-congruence", "isCorrect": false },
+          { "id": "d", "text": "Experiencing flow in hobbies", "isCorrect": false }
+        ],
+        "explanation": "Conditions of worth teach people to deny genuine feelings in order to stay accepted.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Q-Sort Measurement of Change",
+      "content": "Rogers didn't just theorize—he pioneered recording therapy sessions and using the Q-Sort card task! Over successful client-centered therapy, the correlation between a client's 'Real Self' and 'Ideal Self' climbed markedly."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "UPR Does NOT Mean 'No Boundaries'",
+      "content": "Unconditional Positive Regard means 'I value you as a human being even when I say no to hitting your sister'—it affirms worth, not every harmful behavior."
     }
   ]
 }

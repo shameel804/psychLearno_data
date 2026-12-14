@@ -1,12 +1,12 @@
 {
   "id": "task1",
   "chapterId": "ch_8",
-  "title": "Deconstructing the Neurobiology of Addiction: Tolerance, Craving & VTA Hijacking",
-  "description": "Analyze the neurochemical progression from initial recreational drug intake to compulsive habit formation and relapse vulnerability.",
-  "estimatedMinutes": 12,
-  "problemStatement": "A substance use disorder researcher traces the neurobiological trajectory of cocaine addiction in animal and human models.\n\n### Your Mission:\n1. **Acute Pharmacodynamics**: Explain how cocaine blocks the Dopamine Transporter (DAT), elevating extracellular dopamine in the Nucleus Accumbens shell.\n2. **Neuroadaptation & Tolerance**: Describe the postsynaptic D2 receptor downregulation and cyclic AMP response element-binding protein (CREB) activation that produces hedonic tolerance (anhedonia to natural rewards).\n3. **The Ventral-to-Dorsal Striatal Shift**: Explain how compulsive drug-seeking transitions from ventral striatal goal-directed action (VTA $\\rightarrow$ NAc) to dorsal striatal automatic stimulus-response habit execution (substantia nigra $\\rightarrow$ putamen), and identify the role of the prefrontal cortex in craving relapse.",
+  "title": "Imaging Modality Selector",
+  "description": "Choose the best neuroimaging tool for four distinct clinical or research questions.",
+  "estimatedMinutes": 15,
+  "problemStatement": "Select the optimal imaging or stimulation tool (CT, structural MRI, DTI, EEG/ERP, fMRI, PET, or TMS) for each scenario and justify why: (1) an ER doctor checking within 5 minutes for an acute brain hemorrhage, (2) measuring the exact millisecond when the brain detects a mismatched word, (3) mapping white-matter fiber tracts connecting Broca's and Wernicke's areas, and (4) measuring dopamine D2 receptor occupancy of an antipsychotic drug.",
   "hints": [
-    "Hint 1: DAT blockade prevents presynaptic dopamine reuptake, resulting in continuous stimulation of postsynaptic receptors.",
-    "Hint 2: As addiction progresses, behavioral control shifts from voluntary reward pursuit to compulsive, inflexible habit loops mediated by the dorsal striatum."
+    "CT is fast and widely available for acute emergency hemorrhage detection.",
+    "EEG/ERP provides millisecond temporal resolution; DTI tracks water diffusion along white-matter axons; PET uses radioligands to measure receptor binding."
   ]
 }

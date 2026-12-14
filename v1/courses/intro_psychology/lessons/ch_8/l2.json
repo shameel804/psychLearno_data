@@ -1,105 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_8",
-  "title": "Anxiety, Obsessive-Compulsive & Trauma-Related Disorders",
-  "description": "Understand GAD, panic attacks, specific phobias, OCD behavioral cycles, and PTSD neurobiology.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Anxiety & Trauma",
+  "title": "Conformity, Obedience & Group Dynamics",
+  "description": "Analyze Asch's conformity, Milgram's obedience, bystander apathy, and groupthink.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Social Influence",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Anxiety Disorders Spectrum \u26a1",
-      "content": "# Chronic Apprehension & Panic\n\n* **Generalized Anxiety Disorder (GAD)**: Persistent, uncontrollable, free-floating worry regarding everyday life events lasting at least **6 months**; accompanied by muscle tension, restlessness, and fatigue.\n* **Panic Disorder**: Recurrent unexpected **panic attacks**\u2014sudden surges of overwhelming terror, palpitations, chest pain, and fear of dying or losing control.\n  * Frequently leads to **Agoraphobia**: Fear and avoidance of open, crowded, or enclosed spaces where escape might be difficult if panic occurs.\n* **Specific Phobia**: Persistent, irrational fear and avoidance of a specific object or situation (e.g., arachnophobia, acrophobia)."
+      "title": "Conformity & Obedience",
+      "content": "Solomon Asch showed that roughly a third of participants conformed to an obviously wrong group consensus on simple line-length judgments, driven by **normative social influence** (fitting in) or **informational social influence** (assuming the group knows better). Stanley Milgram demonstrated how strongly perceived authority shapes **obedience**, even when instructions conflict with personal conscience."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Anxiety Disorder Check \ud83e\udec0",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "A patient experiences sudden unprovoked episodes of pounding heart palpitations, dizziness, trembling, and an intense feeling of impending death. What is this clinical phenomenon?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "A Panic Attack",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Generalized Obsession",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A Dissociative Fugue",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Catatonic stupor",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Panic attacks are acute, intense episodes of autonomic sympathetic panic reaching a crescendo within minutes.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Obsessive-Compulsive Disorder (OCD) \ud83e\uddfc",
-      "content": "## The Vicious Anxiety-Reduction Loop\n\n| Component | Definition | Real-World Example |\n| :--- | :--- | :--- |\n| **Obsessions** | Repetitive, intrusive, unwanted thoughts or mental images that provoke intense anxiety | Fear that one's hands are lethal vectors of contamination |\n| **Compulsions** | Repetitive, ritualized behavioral actions executed to temporarily neutralize or prevent the obsession's distress | Washing hands meticulously 40 times in scalding water |\n\n### The Behavioral Trap\nCompulsive rituals provide temporary relief from anxiety. Because the ritual takes away the unpleasant distress, it is **Negatively Reinforced**, locking the patient in an escalating compulsive cycle."
+      "title": "Group Decisions & Helping Behavior",
+      "content": "Groups alter individual judgment and effort:\n\n- **Social Loafing:** Exerting less effort when pooling work in a group than when individually accountable.\n- **Group Polarization:** Discussion among like-minded people intensifies their initial leaning.\n- **Groupthink:** Desire for harmony overrides realistic evaluation of alternatives.\n- **Bystander Effect:** People are less likely to help in an emergency when others are present due to **diffusion of responsibility**."
     },
     {
-      "id": "s_l2_4",
-      "type": "text",
-      "title": "Post-Traumatic Stress Disorder (PTSD) \ud83c\udf96\ufe0f",
-      "content": "## Trauma & Neural Hyperreactivity\n\nTriggered by exposure to actual or threatened death, serious injury, or sexual violence.\n\n* **Four Symptom Clusters**:\n  1. **Intrusion**: Flashbacks, recurrent nightmares, intense psychological distress upon trauma cues.\n  2. **Avoidance**: Rigorously avoiding places, conversations, or thoughts linked to the trauma.\n  3. **Cognitive/Mood Alterations**: Emotional numbing, amnesia for trauma details, estrangement.\n  4. **Hyperarousal**: Exaggerated startle response, insomnia, hypervigilance, irritability.\n* **Neurobiology**: Characterized by an overactive **amygdala** and reduced volume/functioning in the **hippocampus** and prefrontal cortex."
-    },
-    {
-      "id": "s_l2_5",
-      "type": "quiz",
-      "title": "OCD Mechanics Check \ud83d\udd04",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "In Obsessive-Compulsive Disorder, what role does the compulsive ritual (such as repeatedly checking locks) serve?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "It provides temporary relief from the anxiety generated by the obsession (negative reinforcement)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "It permanently cures the underlying neurotransmitter imbalance",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "It functions as positive punishment that eliminates future thoughts",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It induces immediate REM paradoxical sleep",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Compulsions temporarily decrease obsessive distress, negatively reinforcing the habit.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_6",
+      "id": "s3",
       "type": "tip",
-      "title": "Treatment of Choice: ERP \ud83d\udca1",
-      "content": "## Exposure and Response Prevention (ERP)\n\nThe gold-standard cognitive-behavioral treatment for OCD is **ERP**: deliberately exposing the patient to their obsession (e.g., touching a public doorknob) while strictly preventing them from performing the compulsion (no handwashing). Over time, the anxiety extinguishes naturally, breaking the cycle!"
+      "title": "Breaking the Bystander Effect",
+      "content": "If you ever need help in a crowd, counter diffusion of responsibility by making direct eye contact and assigning a specific person: 'You in the blue jacket, please call emergency services right now.'"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Identify the group dynamic illustrated.",
+      "quizData": {
+        "id": "l2_q1",
+        "type": "multiple_choice",
+        "question": "A committee rushes into a flawed product launch because nobody wants to challenge the charismatic leader's consensus. Which phenomenon occurred?",
+        "options": [
+          { "id": "opt1", "text": "Groupthink", "isCorrect": true },
+          { "id": "opt2", "text": "Social facilitation", "isCorrect": false },
+          { "id": "opt3", "text": "Cognitive dissonance", "isCorrect": false },
+          { "id": "opt4", "text": "Deindividuation", "isCorrect": false }
+        ],
+        "explanation": "Groupthink happens when the desire for group harmony suppresses dissent and critical appraisal.",
+        "xpReward": 10
+      }
     }
   ]
 }

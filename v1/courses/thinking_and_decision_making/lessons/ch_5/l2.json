@@ -1,99 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_5",
-  "title": "Hindsight Bias ('I-Knew-It-All-Along') & Outcome Bias",
-  "description": "Examine Baruch Fischhoff's hindsight bias, memory creeping determinism, outcome bias in managerial evaluations, and historical inevitability illusions.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Retrospective Distortions",
+  "title": "Prospect Theory: Reference Points & Loss Aversion",
+  "description": "Explore Kahneman & Tversky's S-shaped value function and why losses loom larger than gains.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Prospect Theory",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Delusion of Inevitability: Hindsight Bias 🔮",
-      "content": "# The 'I-Knew-It-All-Along' Illusion\n\nOnce an unexpected event occurs—a stock market crash, a surprising election outcome, or a startup bankruptcy—we look back and find it almost impossible to reconstruct our prior state of uncertainty. We immediately perceive the event as having been predictable and inevitable all along. This is **Hindsight Bias** (Baruch Fischhoff, 1975).\n\n### Fischhoff's Landmark Experiment (1975)\nFischhoff gave participants historical scenarios (such as British military interventions in 19th-century Nepal) with four possible outcomes:\n* **Group 1 (Foresight Condition)**: Asked to estimate the probability of each of the 4 potential outcomes without knowing which one occurred.\n* **Groups 2–5 (Hindsight Condition)**: Told that one specific outcome had actually occurred (Outcome A, B, C, or D) and asked: *'What probability would you have assigned to this outcome if you had not been told the answer?'*\n* **The Result**: Regardless of *which* outcome was falsely asserted as the true historical fact, participants in the hindsight group rated that specific outcome as **significantly more probable and inevitable** than participants in the foresight condition!\n\n### The Three Tiers of Hindsight Distortion:\n1. **Memory Distortion**: Falsely remembering your own past predictions as matching the actual outcome (*'I told you she would win!'*).\n2. **Inevitability**: Believing that the outcome was physically or historically destined to occur (*'It was bound to happen'*).\n3. **Foreseeability**: Believing that anyone with basic competence should have foreseen the outcome (*'Any fool could have seen it coming'*)."
+      "title": "Reference Dependence",
+      "content": "In 1979, Daniel Kahneman and Amos Tversky introduced **Prospect Theory**. Just as room temperature feels hot or cold relative to the water your hand was just in, financial and personal outcomes feel like **gains or losses** relative to a **reference point** (usually the status quo or an expectation)."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Quick Check: Hindsight Bias 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "What is the defining cognitive mechanism of hindsight bias as demonstrated by Baruch Fischhoff?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Accurately recalling prior uncertainty after being informed of the actual outcome",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Knowledge of the final outcome automatically reconstructs our memory of past probabilities, making the outcome seem predictable and inevitable in retrospect",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The inability to predict future events based on linear trends",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "A total refusal to accept historical documentation",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Outcome knowledge immediately alters our mental representation of the past, creating the illusion of 'creeping determinism' where the actual outcome seems obvious in retrospect.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Outcome Bias: Blaming the Process by the Result 🎯",
-      "content": "## Baron & Hershey's Outcome Bias (1988)\n\nA closely related, lethal cognitive error is **Outcome Bias**: the tendency to evaluate the quality of a past decision **solely based on whether the eventual outcome was favorable or unfavorable**, rather than on whether the decision was sound given the information available at the time.\n\n### The Medical Surgical Experiment:\n* Jonathan Baron and John Hershey gave medical professionals and laypeople a clinical scenario:\n  * A patient has a life-threatening heart condition with an 8% natural mortality rate within five years.\n  * A complex surgery carries a **92% chance of complete cure** and an **8% chance of immediate death** on the table.\n  * Given the clinical facts, performing the surgery is objectively rational and medical standard-of-care.\n* **Condition A**: The surgery is performed and succeeds. Participants judge the physician's decision as brilliant, competent, and ethical.\n* **Condition B**: The identical surgery is performed, but the 8% probability event occurs and the patient dies. Participants judge the exact same decision as reckless, incompetent, and criminally negligent!\n\n| Evaluation Mode | Outcome Bias (Flawed) | Decision-Quality Framework (Rational) |\n| :--- | :--- | :--- |\n| **Focus of Evaluation** | Final external result (luck/variance) | Information, odds & logic at time of decision |\n| **View of Failure** | Failure = Gross Incompetence | Failure = Probabilistic variance within calculated risk |\n| **Organizational Impact** | Extreme risk aversion; hiding errors | Calculated innovation; objective post-mortems |"
+      "title": "The S-Shaped Value Function & Loss Aversion",
+      "content": "Prospect Theory's value curve has two defining shapes:\n\n1. **Concave for Gains, Convex for Losses:** Diminishing sensitivity in *both* directions—the difference between $0 and $100 feels huge, whereas $1,000 vs. $1,100 feels small.\n2. **Steeper for Losses (Loss Aversion):** Losing $100 hurts roughly **2×** as much as gaining $100 feels good!"
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Check: Outcome Bias ⚖️",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "A poker player goes all-in on an inside straight draw requiring a 9% miracle card on the river to win. Against all odds, the 9% card appears and they win a massive pot. Their coach praises them as a genius player. What cognitive bias is the coach committing?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Base rate neglect",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Outcome bias (judging a mathematically terrible decision as brilliant simply because the probabilistic outcome was lucky)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Functional fixedness",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The availability heuristic",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Outcome bias confuses quality of decision process with external luck. A terrible 9% mathematical gamble is still an atrocious decision even if it miraculously succeeds.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Leadership Strategy: Decision Journals 📓",
-      "content": "## Immunizing Against Hindsight & Outcome Bias\n\nTo protect yourself and your organization from hindsight distortions and unjust outcome bias:\n* **Implement a Decision Journal**: Before executing any major strategic decision, document:\n  1. The explicit objective probabilities considered.\n  2. The available data and key uncertainties.\n  3. The exact rationale for choosing option X over option Y.\n* When reviewing the project six months later, compare the outcome against the journal. This permanently halts hindsight revisionism (*'I knew it wouldn't work'*) and isolates luck from decision competence!"
+      "title": "Why Few People Take a Fair 50/50 Coin Toss",
+      "content": "Because losses hurt ~2× as much as gains, most people reject a 50/50 coin flip to win $120 or lose $100—even though EV is +$10!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Apply Prospect Theory's value function.",
+      "quizData": {
+        "id": "l2_q1",
+        "type": "multiple_choice",
+        "question": "If Employee A's salary rises from $60k to $70k while Employee B's drops from $80k to $70k, why is B miserable while A is thrilled even though both end at identical $70k wealth?",
+        "options": [
+          { "id": "opt1", "text": "Reference dependence and loss aversion: outcomes are evaluated as gains or losses from a starting reference point", "isCorrect": true },
+          { "id": "opt2", "text": "Expected Utility Theory predicts B should be happier", "isCorrect": false },
+          { "id": "opt3", "text": "A and B have different tax brackets only", "isCorrect": false },
+          { "id": "opt4", "text": "Gambler's fallacy", "isCorrect": false }
+        ],
+        "explanation": "Prospect Theory measures subjective value from changes relative to the reference point, not absolute final wealth.",
+        "xpReward": 10
+      }
     }
   ]
 }

@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_6",
   "chapterId": "ch_6",
-  "title": "Chapter 6 Mastery Quiz: Encoding, Consolidation & Retrieval Dynamics",
-  "description": "Test your mastery of Craik & Lockhart's Levels of Processing, synaptic and systems consolidation, sleep replay, Tulving's encoding specificity, context-dependent diving experiments, and serial position curves.",
+  "title": "Chapter 6 Mastery Quiz",
+  "description": "Assess your understanding of encoding strategies, testing effects, context cues, and forgetting.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch6_q1",
       "type": "multiple_choice",
-      "question": "What is the core premise of Craik and Lockhart's (1972) Levels of Processing framework?",
+      "question": "What does the 'generation effect' in memory research demonstrate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The depth and nature of cognitive processing during encoding determines memory durability, rather than rehearsal duration or store location",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Memory relies exclusively on electrical voltage in the skull",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "All learning is governed by classical conditioning reflexes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Short-term memory has infinite capacity",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Actively producing an answer or word yourself leads to stronger retention than passively reading it", "isCorrect": true },
+        { "id": "opt2", "text": "Younger generations remember less than older ones", "isCorrect": false },
+        { "id": "opt3", "text": "Passive rereading beats self-generation", "isCorrect": false },
+        { "id": "opt4", "text": "Generating guesses hurts memory even with feedback", "isCorrect": false }
       ],
-      "explanation": "Craik and Lockhart proposed that deep semantic analysis produces rich, persistent memory traces, while shallow structural processing fades quickly.",
+      "explanation": "Slamecka and Graf showed active generation engages deeper semantic and retrieval pathways.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch6_q2",
       "type": "multiple_choice",
-      "question": "Which of the following encoding tasks represents the shallowest level of processing for a printed word?",
+      "question": "In James Nairne's 'survival processing' experiments, why did rating words for relevance to surviving on ancestral grasslands beat deep pleasantness ratings?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Judging whether the word is printed in lowercase letters (Structural)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Judging whether the word rhymes with 'tree' (Phonemic)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Judging whether the word is a type of fruit (Semantic)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Judging whether the word describes your own personality (Self-referential)",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Survival scenarios naturally engage rich functional, self-referential, and planning elaboration", "isCorrect": true },
+        { "id": "opt2", "text": "Grassland words are shorter", "isCorrect": false },
+        { "id": "opt3", "text": "Pleasantness ratings use shallow phonemic processing", "isCorrect": false },
+        { "id": "opt4", "text": "Participants had seen the words before", "isCorrect": false }
       ],
-      "explanation": "Structural/orthographic processing evaluates surface visual features without extracting sound or meaning, representing the shallowest tier.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch6_q3",
-      "type": "multiple_choice",
-      "question": "What did Rogers, Kuiper, and Kirker (1977) discover regarding the 'Self-Reference Effect'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Relating information to one's self-concept produces significantly higher memory retention than even deep semantic processing",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Thinking about oneself triggers immediate retrograde amnesia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Self-referencing only works in narcissistic individuals",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It completely destroys episodic memory",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The self-concept is our most richly articulated, organized cognitive schema, providing superior elaborative hooks for retrieval.",
+      "explanation": "Fitness-relevant functional processing evokes rich, distinctive elaboration.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch6_q3",
+      "type": "multiple_choice",
+      "question": "What is 'elaborative interrogation' as a study strategy?",
+      "options": [
+        { "id": "opt1", "text": "Asking yourself 'why' a stated fact or relationship is true and connecting it to prior knowledge", "isCorrect": true },
+        { "id": "opt2", "text": "Highlighting every line in two colors", "isCorrect": false },
+        { "id": "opt3", "text": "Repeating a definition 20 times aloud", "isCorrect": false },
+        { "id": "opt4", "text": "Testing only after forgetting everything", "isCorrect": false }
+      ],
+      "explanation": "Generating causal explanations integrates new facts into existing semantic networks.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch6_q4",
       "type": "multiple_choice",
-      "question": "According to Craik and Tulving (1975), how does sentence elaboration affect subsequent word recall?",
+      "question": "How does 'pretesting' (trying to answer questions about an unfamiliar topic BEFORE reading) affect final learning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Target words embedded in complex, rich sentence frames are recalled more than twice as effectively as words in simple sentences",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complex sentences overwhelm working memory, reducing recall to zero",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Sentence length has zero impact on memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Elaboration only benefits visual images, not words",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Even when initial guesses are wrong, pretesting improves later retention of the correct material once read", "isCorrect": true },
+        { "id": "opt2", "text": "Wrong guesses permanently corrupt memory", "isCorrect": false },
+        { "id": "opt3", "text": "Pretesting wastes time with zero benefit", "isCorrect": false },
+        { "id": "opt4", "text": "It only helps procedural skills", "isCorrect": false }
       ],
-      "explanation": "Elaborate semantic frames create multiple associative pathways that facilitate subsequent retrieval.",
+      "explanation": "Pretesting activates semantic curiosity and highlights knowledge gaps before encoding.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch6_q5",
       "type": "multiple_choice",
-      "question": "What is the 'Generation Effect' (Slamecka & Graf, 1978)?",
+      "question": "What is the 'testing effect' (retrieval practice effect)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Actively generating target words from a prompt or rule produces superior memory compared to passively reading the words",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Older generations remember historical events better than younger generations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Generating electric sparks improves long-term potentiation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Visualizing parents enhances verbal IQ",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Actively retrieving information from memory strengthens long-term retention more than spending the same time rereading", "isCorrect": true },
+        { "id": "opt2", "text": "Frequent exams cause permanent amnesia", "isCorrect": false },
+        { "id": "opt3", "text": "Testing only measures memory without changing it", "isCorrect": false },
+        { "id": "opt4", "text": "Multiple-choice tests work better without feedback", "isCorrect": false }
       ],
-      "explanation": "The generation effect proves that active cognitive production induces deeper semantic encoding than passive reception.",
+      "explanation": "Retrieval is a powerful learning event that consolidates and strengthens accessible pathways.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch6_q6",
       "type": "multiple_choice",
-      "question": "What critical biological event characterizes synaptic (cellular) consolidation in neurons?",
+      "question": "In retrieval-induced forgetting (RIF), practicing retrieval of 'Fruit – Orange' and 'Fruit – Apple' tends to temporarily suppress recall of:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Activation of CREB transcription factors leading to gene expression and new protein synthesis that structurally remodels synapses",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Destruction of all dendritic spines in the cerebellum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Immediate calcification of the cell nucleus",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The shedding of all myelin sheaths",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Unpracticed members of the same category (like 'Fruit – Banana')", "isCorrect": true },
+        { "id": "opt2", "text": "Items from completely unrelated categories (like 'Tools – Hammer')", "isCorrect": false },
+        { "id": "opt3", "text": "The practiced items 'Orange' and 'Apple'", "isCorrect": false },
+        { "id": "opt4", "text": "Procedural riding skills", "isCorrect": false }
       ],
-      "explanation": "Synaptic consolidation requires de novo protein synthesis and structural changes at dendritic spines to stabilize synaptic strength.",
+      "explanation": "Inhibitory control suppresses competing unretrieved items sharing the same retrieval cue ('Fruit').",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch6_q7",
-      "type": "multiple_choice",
-      "question": "What is the typical time-course of synaptic consolidation compared to systems consolidation?",
+      "type": "true_false",
+      "question": "Tulving and Pearlstone's distinction between 'available' and 'accessible' memories showed that category cues often unlock memories people could not freely recall moments earlier.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Synaptic consolidation operates over hours; systems consolidation operates over weeks, months, or years",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Synaptic consolidation takes 50 years; systems consolidation takes 20 milliseconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Both processes occur within 500 milliseconds simultaneously",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Neither process requires any temporal duration",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Synaptic consolidation operates locally within minutes to hours, while systems consolidation reorganizes macroscopic brain circuits over long timeframes.",
+      "explanation": "Many apparent forgetting failures are temporary accessibility failures rather than permanent trace loss.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch6_q8",
       "type": "multiple_choice",
-      "question": "According to the Standard Consolidation Model (Squire & Alvarez), what role does the hippocampus play in early vs late memory?",
+      "question": "What does 'cue overload' predict about memory retrieval?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The hippocampus initially binds distributed cortical sensory features together; over time, direct cortico-cortical links form, rendering the memory independent of the hippocampus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The hippocampus permanently stores all memories forever without the cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The hippocampus deletes memories after 24 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The hippocampus only processes motor habits",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The more items associated with a single retrieval cue, the less effective that cue becomes for retrieving any one item", "isCorrect": true },
+        { "id": "opt2", "text": "Linking 500 facts to a single generic cue makes recall 10 times faster", "isCorrect": false },
+        { "id": "opt3", "text": "Distinctive cues hurt memory", "isCorrect": false },
+        { "id": "opt4", "text": "Cues never compete during retrieval", "isCorrect": false }
       ],
-      "explanation": "Standard consolidation posits that the hippocampus acts as a temporary coordinator until neocortical connections mature and become self-sustaining.",
+      "explanation": "Distinctive, specific cues avoid cue overload and interference.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch6_q9",
       "type": "multiple_choice",
-      "question": "What is 'Ribot's Law' of retrograde amnesia?",
+      "question": "If you study a list while feeling mildly sad, later feeling sad again helps you recall that list better regardless of whether the words were happy or sad. This is:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Recent memories immediately preceding brain injury are lost, while older, remote memories from early life are preserved",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Older memories are erased first, while yesterday's memories survive",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "All memories are erased at an equal rate across the lifespan",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Amnesia only affects memories stored in foreign languages",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Mood-dependent memory", "isCorrect": true },
+        { "id": "opt2", "text": "Mood-congruent memory", "isCorrect": false },
+        { "id": "opt3", "text": "Survival processing", "isCorrect": false },
+        { "id": "opt4", "text": "Generation effect", "isCorrect": false }
       ],
-      "explanation": "Ribot's Law describes the temporal gradient of retrograde amnesia: older memories survived because they had completed systems consolidation.",
+      "explanation": "Mood-dependent memory matches internal mood state at encoding and test; mood-congruent matches emotional content.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch6_q10",
       "type": "multiple_choice",
-      "question": "How does Multiple Trace Theory (Nadel & Moscovitch) differ from the Standard Model regarding episodic memory consolidation?",
+      "question": "Why does 'transfer-appropriate processing' explain why someone who studied by rhyming words sometimes outperforms a semantic studier on a RHYME-recognition test?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Multiple Trace Theory asserts that rich, contextual episodic memories always require the hippocampus, regardless of age",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It claims the hippocampus has no role in memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It argues that memories are stored on RNA molecules exclusively",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It states that consolidation occurs in the liver",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Memory performance peaks when the cognitive processes at test match the processes used during encoding", "isCorrect": true },
+        { "id": "opt2", "text": "Rhyming is always deeper than semantic meaning", "isCorrect": false },
+        { "id": "opt3", "text": "Semantic encoding fails on all tests", "isCorrect": false },
+        { "id": "opt4", "text": "Rhyme tests bypass long-term memory", "isCorrect": false }
       ],
-      "explanation": "Multiple Trace Theory argues that true episodic recall always depends on the hippocampus, while only semanticized gists become neocortical.",
+      "explanation": "Morris, Bransford, and Franks showed encoding-test process overlap governs retrieval success.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": "ch6_q11",
       "type": "multiple_choice",
-      "question": "What neural phenomenon observed during slow-wave sleep is directly implicated in hippocampal-to-neocortical memory replay?",
+      "question": "Which study habit creates a strong 'illusion of competence'—feeling fluent and confident while yielding weak delayed recall?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Sharp-wave ripples (SWRs)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Alpha desynchronization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Retinal saccades",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spinal cord motor twitches",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Repeatedly rereading highlighted textbook pages in one sitting", "isCorrect": true },
+        { "id": "opt2", "text": "Spaced closed-book recall quizzes", "isCorrect": false },
+        { "id": "opt3", "text": "Interleaved problem solving", "isCorrect": false },
+        { "id": "opt4", "text": "Elaborative interrogation", "isCorrect": false }
       ],
-      "explanation": "Sharp-wave ripples in CA3-CA1 replay waking spike sequences at high speed to coordinate neocortical consolidation.",
+      "explanation": "Perceptual fluency during rereading is easily mistaken for durable mastery.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 1
     },
     {
       "id": "ch6_q12",
       "type": "multiple_choice",
-      "question": "What is 'Memory Reconsolidation' (Nader et al., 2000)?",
+      "question": "What is the 'spacing effect' (distributed practice)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The biological process where retrieving a consolidated memory returns it to a fragile, labile state requiring new protein synthesis to restabilize",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Permanently locking a memory so it can never be altered",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The transfer of memories between two different people",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The conversion of short-term memory into iconic memory",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Spreading study sessions over days or weeks yields dramatically better long-term retention than massing the same hours into one cram session", "isCorrect": true },
+        { "id": "opt2", "text": "Leaving large blank margins on notebook paper", "isCorrect": false },
+        { "id": "opt3", "text": "Studying only in large empty rooms", "isCorrect": false },
+        { "id": "opt4", "text": "Cramming 6 hours straight without breaks", "isCorrect": false }
       ],
-      "explanation": "Reconsolidation proves that memory retrieval unfreezes the trace, creating a therapeutic window to update or diminish emotional associations.",
+      "explanation": "Discovered by Ebbinghaus, spacing remains one of the most robust findings in memory science.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch6_q13",
       "type": "multiple_choice",
-      "question": "What is the core premise of Endel Tulving's 'Encoding Specificity Principle'?",
+      "question": "What happens in 'retroactive interference'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Retrieval of information is optimal when the cues available at retrieval match the specific cognitive and contextual cues encoded at study",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Encoding must always happen in a silent room",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Information is only encoded if presented in alphabetical order",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Retrieval cues are effective regardless of how the memory was originally formed",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Newly learned material disrupts recall of older previously learned material", "isCorrect": true },
+        { "id": "opt2", "text": "Older material disrupts new learning", "isCorrect": false },
+        { "id": "opt3", "text": "Sleep erases new memories", "isCorrect": false },
+        { "id": "opt4", "text": "Cues match encoding context", "isCorrect": false }
       ],
-      "explanation": "Encoding specificity dictates that a cue is effective only if it reactivates the specific contextual features bound during initial encoding.",
+      "explanation": "Retro = new reaches backward to interfere with old.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch6_q14",
       "type": "multiple_choice",
-      "question": "In Godden and Baddeley's (1975) classic experiment with scuba divers, what was the primary finding?",
+      "question": "In Michael Anderson's Think/No-Think paradigm, what happens neurally when participants actively suppress an unwanted memory?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Divers who learned words underwater recalled significantly more words when tested underwater than when tested on dry land",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Divers forgot all words as soon as they entered the water",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Divers recalled 100% of words regardless of testing environment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Diving caused permanent brain damage in all subjects",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Dorsolateral prefrontal cortex increases activity to inhibit hippocampal retrieval activity", "isCorrect": true },
+        { "id": "opt2", "text": "The hippocampus doubles its firing rate", "isCorrect": false },
+        { "id": "opt3", "text": "Primary visual cortex shuts down permanently", "isCorrect": false },
+        { "id": "opt4", "text": "The cerebellum stores the unwanted thought", "isCorrect": false }
       ],
-      "explanation": "This classic study demonstrated context-dependent memory: matching external physical environments between learning and test boosted recall by 40%.",
+      "explanation": "Top-down PFC control suppresses hippocampal retrieval, reducing later accessibility.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch6_q15",
-      "type": "multiple_choice",
-      "question": "A student drinks three cups of strong espresso while studying for an exam. According to 'State-Dependent Memory', under what physiological condition will their exam recall be maximized?",
+      "type": "true_false",
+      "question": "Directed forgetting studies show that when participants are cued 'FORGET List 1' before learning List 2, List 2 recall improves because List 1 interference is reduced.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "When they consume a similar amount of caffeine before taking the exam",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "When they are completely caffeine-free and exhausted",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "When they take a heavy sedative before the exam",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "State-dependent effects never apply to pharmacological substances",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "State-dependent memory demonstrates that matching internal physiological arousal states facilitates memory retrieval.",
+      "explanation": "List-method directed forgetting shifts internal context and inhibits outdated items to protect new learning.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch6_q16",
       "type": "multiple_choice",
-      "question": "How does 'Mood-Congruent Memory' differ from 'Mood-Dependent Memory'?",
+      "question": "Why does 'hyper-accessibility' (thinking of a forbidden 'white bear' even more) sometimes happen under high cognitive load?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Mood-congruent refers to the emotional valence of the material matching current mood; mood-dependent refers to recall being enhanced when current mood matches encoding mood",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "There is no theoretical difference between them",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Mood-congruent only occurs in bipolar disorder",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Mood-dependent memory is an involuntary Pavlovian reflex",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Wegner's ironic process theory: the automatic monitoring process keeps scanning for the unwanted thought while tired conscious control fails", "isCorrect": true },
+        { "id": "opt2", "text": "Bears are biologically prepared stimuli", "isCorrect": false },
+        { "id": "opt3", "text": "Proactive interference boosts white bears", "isCorrect": false },
+        { "id": "opt4", "text": "Iconic memory holds bears for 10 minutes", "isCorrect": false }
       ],
-      "explanation": "Mood-congruent memory is about matching the content's valence to mood; mood-dependent memory is about matching internal emotional context across time.",
+      "explanation": "Suppressing a thought under stress can ironically rebound when cognitive control is taxed.",
       "xpReward": 10,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": "ch6_q17",
       "type": "multiple_choice",
-      "question": "In a standard free-recall task of a 20-word list, what is the 'Serial Position Curve'?",
+      "question": "Why is 'part-set cuing' (giving someone half the items from a studied list as 'hints') often surprisingly counterproductive for recalling the remaining items?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A U-shaped curve showing high recall for early and late list items, with poor recall for items in the middle",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A straight flat line where every word has equal recall probability",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A downward slope where only the first word is recalled",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An inverted-U curve with maximum recall for middle items",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The provided items dominate and disrupt the person's own idiosyncratic retrieval organization", "isCorrect": true },
+        { "id": "opt2", "text": "Hints cause anterograde amnesia", "isCorrect": false },
+        { "id": "opt3", "text": "People refuse to read hints", "isCorrect": false },
+        { "id": "opt4", "text": "Part-set cuing doubles recall every time", "isCorrect": false }
       ],
-      "explanation": "The serial position curve exhibits distinct primacy and recency peaks with a dip in the middle.",
+      "explanation": "Part-set cuing inhibition occurs when external cues interfere with self-generated retrieval routes.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 3
     },
     {
       "id": "ch6_q18",
       "type": "multiple_choice",
-      "question": "In Glanzer and Cunitz's (1966) experiment, which experimental manipulation selectively eliminated the Recency Effect while leaving the Primacy Effect intact?",
+      "question": "What does 'hypermnesia' refer to in memory testing?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Inserting a 30-second filled distractor task (counting backwards by 3s) between list presentation and recall",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Presenting words at a faster rate (1 second per word)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Using rhyming words instead of semantic words",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Turning off room lights during encoding",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Net cumulative recall increasing across repeated recall attempts (reminiscence exceeding forgetting)", "isCorrect": true },
+        { "id": "opt2", "text": "Total inability to recall childhood", "isCorrect": false },
+        { "id": "opt3", "text": "Forgetting caused by sleep", "isCorrect": false },
+        { "id": "opt4", "text": "False recognition of DRM lures", "isCorrect": false }
       ],
-      "explanation": "The filled distractor task flushes the short-term working memory buffer, abolishing recency without affecting long-term storage.",
+      "explanation": "Repeated retrieval attempts can recover previously inaccessible items ('reminiscence'), especially with imagery.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": "ch6_q19",
       "type": "multiple_choice",
-      "question": "Which manipulation selectively reduces the Primacy Effect without altering the immediate Recency Effect?",
+      "question": "Which encoding strategy pairs concrete mental pictures with verbal definitions to create two retrieval paths?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Increasing the presentation speed of list items, reducing opportunity for elaborative rehearsal into LTM",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A 30-second delay counting backwards",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Offering participants money after the test",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Testing recall under general anesthesia",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Dual coding", "isCorrect": true },
+        { "id": "opt2", "text": "Maintenance rehearsal", "isCorrect": false },
+        { "id": "opt3", "text": "Directed forgetting", "isCorrect": false },
+        { "id": "opt4", "text": "Cue overload", "isCorrect": false }
       ],
-      "explanation": "Rapid presentation deprives early items of rehearsal time, selectively blunting transfer into LTM (primacy).",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q20",
-      "type": "multiple_choice",
-      "question": "What is the 'Von Restorff Effect' (Isolation Effect)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A distinct, anomalous, or bizarre item presented in the middle of a list stands out and is recalled significantly better than surrounding items",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Isolating a patient in a white room erases all memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Items presented last are always forgotten",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Amnesia caused by eating contaminated fish",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Perceptual or semantic distinctiveness protects an item from surrounding interference, elevating recall.",
+      "explanation": "Paivio's dual coding harnesses both visual and verbal memory codes.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q21",
-      "type": "multiple_choice",
-      "question": "Why do middle items in a long list suffer the lowest recall probability in serial position tests?",
+      "id": "ch6_q20",
+      "type": "true_false",
+      "question": "Wait-time or a brief delay before checking the answer key during flashcard practice can enhance learning compared to flipping the card instantaneously.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They suffer from BOTH proactive interference from preceding items AND retroactive interference from following items",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They are physically deleted by the brainstem",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The retina shuts down during the middle of an experiment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Middle items have fewer vowels than start or end items",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Middle list positions are crushed by dual-direction interference: proactive interference from earlier items and retroactive interference from later items.",
+      "explanation": "Effortful retrieval search before feedback deepens memory traces.",
       "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q22",
-      "type": "multiple_choice",
-      "question": "A clinical patient can freely recall 20 words if tested with semantic category cues ('furniture', 'animals'), but can only recall 5 words when tested with free unassisted recall. This proves that:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The memory deficit is a failure of retrieval accessibility rather than a deficit in storage availability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The words were never consolidated into long-term memory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The patient has complete destruction of the neocortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Cued recall is an involuntary motor reflex",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Successful cued recall demonstrates that the traces were available in long-term storage, but required category cues for conscious access.",
-      "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     }
   ]
 }

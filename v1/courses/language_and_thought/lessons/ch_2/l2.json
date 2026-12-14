@@ -1,132 +1,46 @@
 {
   "id": "l2",
   "chapterId": "ch_2",
-  "title": "Modern Neurobiology: Hickok & Poeppel's Dual-Stream Architecture",
-  "description": "Deconstruct modern cognitive neuroscience of speech processing through the bilateral ventral ('what') stream and the left-dominant dorsal ('how') sensorimotor stream.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Functional Systems",
+  "title": "Babbling, Vocabulary Spurt & Fast Mapping",
+  "description": "Explore whole-object, mutual exclusivity, and syntactic bootstrapping in word learning.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Word Learning",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Dual-Stream Revolution in Speech Processing \ud83c\udf0a",
-      "content": "# The Dual-Stream Model\n\nIn 2004 and 2007, cognitive neuroscientists **Gregory Hickok and David Poeppel** revolutionized the field by introducing the **Dual-Stream Model of Speech Processing**, modeled after the visual ventral ('what') and dorsal ('where/how') pathways.\n\nEarly auditory processing occurs bilaterally in the superior temporal gyrus (STG). From there, speech signals diverge into two functionally distinct anatomical streams:\n\n### 1. The Ventral Stream ('What' Pathway):\n* **Function**: Maps acoustic speech signals onto conceptual semantic representations (speech comprehension).\n* **Anatomy**: Originates in the STG and projects anteriorly and ventrally to the middle temporal gyrus (MTG), inferior temporal cortex, and anterior temporal lobe (ATL).\n* **Organization**: **Bilateral** (both left and right hemispheres participate in speech comprehension, explaining why unilateral stroke rarely causes total word comprehension loss).\n\n### 2. The Dorsal Stream ('How' / Sensorimotor Pathway):\n* **Function**: Maps acoustic speech signals onto motor articulatory networks in the frontal lobe (speech production, phonological working memory, vocal imitation).\n* **Anatomy**: Projects posteriorly via area Spt (Sylvian parietal temporal junction) into dorsal premotor cortex and Broca's area.\n* **Organization**: **Strongly left-lateralized**."
+      "title": "From Canonical Babbling to First Words",
+      "content": "Around 6–7 months, babies begin **canonical babbling** (*bababa, dadada*)—and deaf babies exposed to sign language babble rhythmically with their hands! First words appear around 12 months, followed by rapid **fast mapping** (grasping a rough meaning after just 1–2 exposures)."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Quick Check: Ventral vs. Dorsal Stream \ud83e\udded",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "According to Hickok and Poeppel's Dual-Stream Model, which stream is organized bilaterally and responsible for mapping speech sounds to semantic meaning?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The ventral stream ('What' pathway)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The dorsal stream ('How' pathway)",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The corticospinal motor tract",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The posterior corpus callosum",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The ventral stream runs bilaterally through the temporal lobes, mapping auditory phonological representations onto distributed conceptual networks.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Sensorimotor Integration & Area Spt \ud83c\udf99\ufe0f",
-      "content": "## Area Spt: The Sensorimotor Hub\n\nAt the boundary of the temporal and parietal lobes within the Sylvian fissure lies **Area Spt** (Sylvian parietal temporal).\n\nArea Spt functions as a critical **sensorimotor interface**:\n* It contains neurons that fire both when listening to speech sounds and when silently rehearsing or speaking those same words (similar to mirror neuron properties).\n* When you hear a novel foreign word and immediately repeat it aloud, Area Spt translates the auditory sensory pattern into an articulatory motor plan.\n\n### Internal Forward Models & Efference Copies:\nWhen the brain plans speech, the motor cortex sends an **efference copy** (a copy of the motor command) to the auditory cortex. This predictive signal anticipates what your voice will sound like, suppressing the sensory response to self-generated speech and instantly detecting vocal pitch errors for rapid real-time correction."
+      "title": "Smart Constraints Solving Word Reference",
+      "content": "Children solve word ambiguity using multiple cues:\n\n- **Joint Attention:** Tracking where the speaker is looking.\n- **Whole-Object Bias:** Assuming a new label names the whole object, not its tail or color.\n- **Mutual Exclusivity:** If shown a spoon and a weird gadget and asked 'Hand me the blicket!', toddlers pick the unfamiliar gadget.\n- **Syntactic Bootstrapping:** Using sentence grammar (*'She is blicking him'* vs. *'Look at a blick'*) to infer verbs vs. nouns."
     },
     {
-      "id": "s_l2_4",
+      "id": "s3",
+      "type": "tip",
+      "title": "Overextension vs. Underextension",
+      "content": "Toddlers show **overextension** (calling all four-legged animals 'doggy') or **underextension** (thinking 'dog' only means the family pet) as they refine word boundaries."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Area Spt & Efference Copies \u26a1",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Identify early word-learning constraints.",
       "quizData": {
-        "id": "q_l2_2",
+        "id": "l2_q1",
         "type": "multiple_choice",
-        "question": "What is the primary role of Area Spt in the left Sylvian fissure?",
+        "question": "A toddler sees a familiar banana and an unfamiliar whisk. When an adult says 'Point to the zav!', the toddler points to the whisk. Which constraint guided this?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Acting as a sensorimotor interface that translates auditory speech representations into articulatory motor commands",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Storing the dictionary definitions of abstract nouns",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Controlling the peripheral muscles of the diaphragm during sleep",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Processing binocular visual disparity for reading",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Mutual exclusivity bias", "isCorrect": true },
+          { "id": "opt2", "text": "Underextension", "isCorrect": false },
+          { "id": "opt3", "text": "Overregularization", "isCorrect": false },
+          { "id": "opt4", "text": "Perceptual narrowing", "isCorrect": false }
         ],
-        "explanation": "Area Spt serves as the computational bridge in the dorsal stream, coordinating acoustic sensory representations with frontal articulatory motor programs.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
-      "type": "warning",
-      "title": "Clinical Implication Warning \u26a0\ufe0f",
-      "content": "## Explaining Conduction Aphasia with the Dual-Stream Model\n\nUnder classical neurology, conduction aphasia was blamed solely on severed arcuate fasciculus fibers.\n\nModern fMRI and lesion-symptom mapping demonstrate that damage to **Area Spt** or the dorsal stream cortical hubs disrupts the sensorimotor translation of sounds to motor commands. Because the ventral stream remains intact, the patient understands words perfectly; but because the dorsal sensorimotor loop is disrupted, verbatim repetition fails catastrophically."
-    },
-    {
-      "id": "s_l2_6",
-      "type": "quiz",
-      "title": "Quick Check: Conduction Aphasia Revisited \ud83e\udde9",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_3",
-        "type": "multiple_choice",
-        "question": "Why does a patient with dorsal stream disruption retain intact speech comprehension while failing repetition tasks?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Because speech comprehension relies on the intact bilateral ventral stream, while repetition requires the damaged left dorsal sensorimotor stream",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Because repetition requires visual reading networks in the occipital lobe",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Because the ventral stream controls vocal cord motor execution",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Because the hippocampus is selectively destroyed in conduction aphasia",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The dual-stream architecture explains this classic dissociation: comprehension is preserved via the bilateral ventral pathway, while the dorsal sensorimotor pathway required for repetition is damaged.",
+        "explanation": "Mutual exclusivity assumes an object that already has a name ('banana') is unlikely to take a brand-new label.",
         "xpReward": 10
       }
     }

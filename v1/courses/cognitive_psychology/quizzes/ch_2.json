@@ -1,668 +1,282 @@
 {
   "id": "quiz_ch_2",
   "chapterId": "ch_2",
-  "title": "Chapter 2 Mastery Quiz: Perception, Pattern Recognition & Attention",
-  "description": "Assess your mastery of perceptual organization, Gestalt grouping, object recognition models, selective auditory attention, and automaticity.",
+  "title": "Chapter 2 Mastery Quiz",
+  "description": "Assess your understanding of bottom-up/top-down perception, object recognition, Gestalt grouping, and face processing.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch2_q1",
       "type": "multiple_choice",
-      "question": "What term did Hermann von Helmholtz use to describe how the brain uses prior experience and probability to unconsciously deduce the most likely state of the physical world?",
+      "question": "Which type of perceptual processing starts with raw physical features from sensory receptors and builds upward toward meaning?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Unconscious inference",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Feature integration",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Graceful degradation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pure insertion",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Bottom-up (data-driven) processing", "isCorrect": true },
+        { "id": "opt2", "text": "Top-down (concept-driven) processing", "isCorrect": false },
+        { "id": "opt3", "text": "Predictive suppression", "isCorrect": false },
+        { "id": "opt4", "text": "Holistic configural priming", "isCorrect": false }
       ],
-      "explanation": "Helmholtz's concept of unconscious inference posits that perception is a process of rapid, automatic hypothesis testing based on environmental probabilities and past knowledge.",
+      "explanation": "Bottom-up processing is driven by incoming sensory energy from receptors.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch2_q2",
       "type": "multiple_choice",
-      "question": "Which Gestalt law states that visual elements moving in the same direction at the same velocity are perceived as a single coherent group?",
+      "question": "Who described visual perception as 'unconscious inference'—the brain's rapid best guess about 3D reality from 2D retinal cues?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Law of Proximity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Law of Common Fate",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Law of Similarity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Law of Closure",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Hermann von Helmholtz", "isCorrect": true },
+        { "id": "opt2", "text": "Irving Biederman", "isCorrect": false },
+        { "id": "opt3", "text": "B. F. Skinner", "isCorrect": false },
+        { "id": "opt4", "text": "Saul Sternberg", "isCorrect": false }
       ],
-      "explanation": "The Law of Common Fate states that visual objects that move together along the same trajectory are grouped into a unified perceptual entity (such as a swarm of insects or flock of geese).",
+      "explanation": "Helmholtz argued our perceptual system uses implicit assumptions about lighting and depth.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch2_q3",
       "type": "multiple_choice",
-      "question": "The Rubin vase illusion demonstrates which foundational perceptual organization process?",
+      "question": "In the Reicher-Wheeler task, participants identify a briefly flashed target letter ('K' vs. 'D') more accurately when it appears inside 'WORK' than when shown alone. This demonstrates:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Dichotic attenuation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Figure-ground segregation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Viewpoint-dependent mental rotation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Serial memory scanning",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The word superiority effect", "isCorrect": true },
+        { "id": "opt2", "text": "Template matching", "isCorrect": false },
+        { "id": "opt3", "text": "Size constancy", "isCorrect": false },
+        { "id": "opt4", "text": "Optic ataxia", "isCorrect": false }
       ],
-      "explanation": "The Rubin vase illustrates figure-ground segregation, where the visual system alternates between interpreting the black regions as two facing profiles (figure) or the central white region as a vase (figure).",
+      "explanation": "Top-down lexical activation boosts recognition of constituent letters.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch2_q4",
       "type": "multiple_choice",
-      "question": "Why did early template matching theories prove inadequate as models of human visual pattern recognition?",
+      "question": "What does Richard Warren's phonemic restoration effect prove about speech perception?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Human brains cannot store any memory representations of visual shapes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "They cannot account for human ability to effortlessly recognize patterns across endless variations in font, size, rotation, and distortion",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Hubel and Wiesel proved that template matching occurs exclusively in the spinal cord",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Templates require radioactive isotope imaging to activate",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Top-down sentence context seamlessly fills in masked acoustic phonemes", "isCorrect": true },
+        { "id": "opt2", "text": "Listeners notice every tiny gap in audio recordings", "isCorrect": false },
+        { "id": "opt3", "text": "Speech perception is 100% bottom-up", "isCorrect": false },
+        { "id": "opt4", "text": "Coughs activate the visual cortex", "isCorrect": false }
       ],
-      "explanation": "Template matching requires an exact pixel-by-pixel match. Humans easily recognize handwritten letters across infinite variations, which would require an impossibly infinite library of rigid templates.",
+      "explanation": "Context restores missing speech sounds before conscious awareness.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch2_q5",
       "type": "multiple_choice",
-      "question": "In Oliver Selfridge's Pandemonium model, which 'demons' are responsible for identifying visual primitives like horizontal bars, vertical lines, and right angles?",
+      "question": "Why does strict template-matching theory struggle to explain everyday human object and letter recognition?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Decision demons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Feature demons",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Cognitive demons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Attenuator demons",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It would require an impossibly huge library of rigid cutouts for every size, font, tilt, and viewpoint", "isCorrect": true },
+        { "id": "opt2", "text": "Templates cannot recognize printed digits on checks", "isCorrect": false },
+        { "id": "opt3", "text": "Humans have no visual memory", "isCorrect": false },
+        { "id": "opt4", "text": "Templates work only for upside-down faces", "isCorrect": false }
       ],
-      "explanation": "Feature demons examine the stimulus image and detect basic component features like lines, curves, and angles, shouting to cognitive demons.",
+      "explanation": "People recognize objects smoothly across rotation, scaling, and distortion, unlike rigid templates.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch2_q6",
       "type": "multiple_choice",
-      "question": "In Irving Biederman's Recognition-by-Components (RBC) theory, what are 'geons'?",
+      "question": "In Oliver Selfridge's Pandemonium model, how does pattern recognition proceed?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Photoreceptors located in the peripheral retina",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "A fundamental set of 3D geometric volumetric primitives (cylinders, blocks, cones) used to construct all objects",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Synaptic neurotransmitters that inhibit visual hallucinations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Auditory phonemes used to parse spoken syllables",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Hierarchically—image features trigger specialized feature detectors ('demons'), which activate letter/object representations", "isCorrect": true },
+        { "id": "opt2", "text": "By rotating 2D templates endlessly", "isCorrect": false },
+        { "id": "opt3", "text": "By ignoring edges and curves", "isCorrect": false },
+        { "id": "opt4", "text": "Solely through auditory feedback", "isCorrect": false }
       ],
-      "explanation": "Geons (geometric ions) are a set of roughly 36 basic volumetric shapes (e.g., cylinders, bricks, wedges) that combine to form mental representations of 3D objects.",
+      "explanation": "Pandemonium modeled parallel hierarchical feature detection.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch2_q7",
       "type": "multiple_choice",
-      "question": "What property of geons allows them to be recognized from almost any viewing angle, providing viewpoint invariance?",
+      "question": "Why are 'nonaccidental properties' (like parallel edges, symmetry, and vertices) so useful in Biederman's geon theory?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Non-accidental properties (e.g., parallelism, curvilinearity, cotermination)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Dynamic BOLD contrast modulation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Unconscious saccadic eye movements",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Stroop interference suppression",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "They stay recognizable across most viewing angles, enabling viewpoint-invariant 3D object recognition", "isCorrect": true },
+        { "id": "opt2", "text": "They change completely every time you tilt your head 5 degrees", "isCorrect": false },
+        { "id": "opt3", "text": "They exist only in color photographs", "isCorrect": false },
+        { "id": "opt4", "text": "They bypass primary visual cortex", "isCorrect": false }
       ],
-      "explanation": "Non-accidental properties are visual features in the 2D image (like parallel lines or vertex cotermination) that reflect genuine 3D properties in the world regardless of vantage point.",
+      "explanation": "View-invariant edge properties let us identify geons even from novel angles or partial occlusion.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch2_q8",
       "type": "multiple_choice",
-      "question": "The ventral visual pathway extends from the primary visual cortex to the inferior temporal cortex and is specialized for:",
+      "question": "In Biederman's occlusion tests, why is an object harder to recognize when its line-drawing vertices/corners are erased than when mid-segments of straight lines are erased?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Conscious object identification and form perception ('what')",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Spatial motion detection and visually guided motor grasping ('where/how')",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Vestibular balance and acoustic pitch tuning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Autonomic pupil constriction",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Vertices carry crucial structural information about how geons join together", "isCorrect": true },
+        { "id": "opt2", "text": "Straight lines are invisible to cones", "isCorrect": false },
+        { "id": "opt3", "text": "Corners are processed only in the temporal lobe", "isCorrect": false },
+        { "id": "opt4", "text": "Erasing mid-segments creates the Thatcher illusion", "isCorrect": false }
       ],
-      "explanation": "The ventral stream ('what' pathway) analyzes form, color, and texture to identify objects and recognize faces in the inferior temporal lobe.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch2_q9",
-      "type": "multiple_choice",
-      "question": "A patient who can see visual lines and describe colors but cannot integrate them to copy a simple drawing or recognize the shape of an apple has:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Apperceptive agnosia",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Associative agnosia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Broca's aphasia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Optic ataxia",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Apperceptive agnosia is a perceptual deficit where patients fail to bind low-level features into unified object percepts, preventing them from copying drawings or identifying forms.",
+      "explanation": "Vertices define geon boundaries and spatial relations; mid-segments are easily filled in by closure.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch2_q9",
+      "type": "multiple_choice",
+      "question": "Which Gestalt principle explains why we perceive an intersecting 'X' as two continuous crossed lines rather than two 'V' shapes touching at tips?",
+      "options": [
+        { "id": "opt1", "text": "Good continuation", "isCorrect": true },
+        { "id": "opt2", "text": "Common fate", "isCorrect": false },
+        { "id": "opt3", "text": "Proximity", "isCorrect": false },
+        { "id": "opt4", "text": "Lightness constancy", "isCorrect": false }
+      ],
+      "explanation": "Good continuation favors smooth, continuous contours over abrupt directional breaks.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch2_q10",
       "type": "multiple_choice",
-      "question": "In Colin Cherry's classic dichotic listening experiments, what task were participants instructed to perform?",
+      "question": "When looking at Rubin's famous ambiguous vase/faces image, you can see either a white vase or two dark faces, but not both simultaneously as figure. This illustrates:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Shadowing: repeating aloud word-for-word the message played in the attended ear",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Memorizing both messages simultaneously without speaking",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pressing a button whenever a digit appeared visually on a screen",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Translating the unattended ear into a foreign language",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Figure-ground segregation", "isCorrect": true },
+        { "id": "opt2", "text": "Size constancy", "isCorrect": false },
+        { "id": "opt3", "text": "Feature integration", "isCorrect": false },
+        { "id": "opt4", "text": "Phonemic restoration", "isCorrect": false }
       ],
-      "explanation": "Shadowing ensures the participant focuses their attention strictly on the designated ear by speaking its message aloud in real time as it is heard.",
+      "explanation": "The visual system assigns a shared contour to either the focal figure or the background at any moment.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch2_q11",
       "type": "multiple_choice",
-      "question": "Which of the following findings proved that Broadbent's strict early filter model was incorrect in asserting that unattended inputs receive zero semantic analysis?",
+      "question": "Even though a coin turned sideways projects an ellipse onto your retina, you still perceive it as circular. This is:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Cocktail Party Effect (hearing your own name spoken in the unattended channel)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The discovery of simple cells in V1",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Ames Room illusion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The capacity limit of working memory being 7 items",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Shape constancy", "isCorrect": true },
+        { "id": "opt2", "text": "Color constancy", "isCorrect": false },
+        { "id": "opt3", "text": "Visual agnosia", "isCorrect": false },
+        { "id": "opt4", "text": "Common fate", "isCorrect": false }
       ],
-      "explanation": "If the filter completely blocked unattended signals prior to semantic evaluation as Broadbent claimed, a participant could never recognize the meaning of their own name uttered across the room.",
+      "explanation": "Shape constancy accounts for viewing angle/slant to preserve stable object shape.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch2_q12",
       "type": "multiple_choice",
-      "question": "How does Anne Treisman's Attenuation Model explain how unattended messages are processed?",
+      "question": "Why does the Ponzo illusion make two physically identical horizontal bars between converging railroad tracks look unequal in length?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Unattended messages are completely eradicated at the tympanic membrane",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Unattended messages are weakened in signal strength rather than totally blocked, and can activate low-threshold words",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "All words in the language receive identical neural amplification",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Information is delayed by 5 seconds before entering the thalamus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Linear perspective depth cues trigger size constancy scaling, making the 'farther' bar look larger", "isCorrect": true },
+        { "id": "opt2", "text": "One bar is printed in red ink", "isCorrect": false },
+        { "id": "opt3", "text": "The fusiform face area distorts straight lines", "isCorrect": false },
+        { "id": "opt4", "text": "Retinal rods shrink near the top of the page", "isCorrect": false }
       ],
-      "explanation": "Treisman proposed an attenuator that acts as a volume dial, reducing the intensity of unattended inputs. Words with low thresholds (like one's name or danger cues) can still trigger recognition.",
+      "explanation": "Normally helpful 3D depth-scaling mechanisms mis-scale a flat 2D drawing.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch2_q13",
-      "type": "multiple_choice",
-      "question": "According to the Late Selection model proposed by Deutsch & Deutsch and Norman, where does the attentional bottleneck occur?",
+      "type": "true_false",
+      "question": "Color constancy allows us to perceive a red apple as roughly the same red hue under both warm indoor bulbs and cool outdoor daylight.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Before any sensory transduction in the cochlea",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "After all sensory stimuli have been fully analyzed for semantic meaning, at the stage of response selection and memory entry",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "In the primary visual cortex simple cells",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Only when the subject is asleep",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Late selection models assert that all sensory inputs are automatically processed for semantic meaning; the bottleneck only determines which inputs gain access to consciousness and behavioral action.",
+      "explanation": "The visual system discounts overall ambient illumination by comparing surrounding surface reflectances.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch2_q14",
       "type": "multiple_choice",
-      "question": "In Simons and Chabris's (1999) famous 'Invisible Gorilla' experiment, why did half the observers fail to notice a person in a gorilla suit walking across the scene?",
+      "question": "What does 'holistic processing' in face perception mean?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Retroactive amnesia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Inattentional blindness resulting from focused visual tracking of basketball passes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The gorilla suit was cloaked in optical camouflage",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Damage to their ventral visual stream",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Integrating facial features and their spatial spacing into a unified whole rather than analyzing eyes, nose, and mouth independently", "isCorrect": true },
+        { "id": "opt2", "text": "Recognizing faces only by hair color", "isCorrect": false },
+        { "id": "opt3", "text": "Using only auditory voice cues", "isCorrect": false },
+        { "id": "opt4", "text": "Ignoring the spatial distance between eyes", "isCorrect": false }
       ],
-      "explanation": "Inattentional blindness occurs when conscious attention is so intensely engaged in a primary task that obvious, unexpected stimuli are never consciously registered.",
+      "explanation": "Composite-face and inversion effects show upright faces are perceived as integrated configural wholes.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch2_q15",
       "type": "multiple_choice",
-      "question": "What phenomenon occurs when people fail to notice a large visual alteration in a scene because it coincides with an eye saccade, screen flicker, or occluding object?",
+      "question": "Which neurological condition impairs face recognition while leaving general object recognition and intelligence intact?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Change blindness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Stroop effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Prosopagnosia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Aphasia",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Prosopagnosia", "isCorrect": true },
+        { "id": "opt2", "text": "Broca's aphasia", "isCorrect": false },
+        { "id": "opt3", "text": "Optic ataxia", "isCorrect": false },
+        { "id": "opt4", "text": "Phonemic restoration", "isCorrect": false }
       ],
-      "explanation": "Change blindness is the inability to detect changes to an object or scene when the change occurs simultaneously with a brief visual disruption.",
+      "explanation": "Prosopagnosia ('face blindness') is linked to fusiform face area/ventral temporal network dysfunction.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch2_q16",
       "type": "multiple_choice",
-      "question": "Which of the following characteristics distinguishes automatic processing from controlled processing?",
+      "question": "In predictive coding models of perception, what signals are sent UPWARD from lower sensory areas to higher cortical areas?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Automatic processing requires high conscious mental effort and is easily interrupted",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Automatic processing occurs rapidly, with minimal attentional demand, and is difficult to suppress",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Controlled processing runs without conscious awareness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Controlled processing requires zero working memory capacity",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Prediction errors (mismatches between top-down expectations and actual sensory input)", "isCorrect": true },
+        { "id": "opt2", "text": "Only fully confirmed predictions", "isCorrect": false },
+        { "id": "opt3", "text": "Motor commands to skeletal muscles", "isCorrect": false },
+        { "id": "opt4", "text": "Random noise", "isCorrect": false }
       ],
-      "explanation": "Automatic processes are fast, demand little attentional capacity, and run involuntarily, whereas controlled processes are deliberate, capacity-limited, and flexible.",
+      "explanation": "Predictive coding passes residuals/prediction errors upward to update internal models efficiently.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch2_q17",
       "type": "multiple_choice",
-      "question": "In the Stroop task, what conflict occurs when a participant tries to name the ink color of the word 'GREEN' printed in red ink?",
+      "question": "According to scene-schema research (e.g., Stephen Palmer), why do people identify a loaf of bread faster when it follows a kitchen scene than a mailbox?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The automatic process of reading the word interferes with the controlled process of naming the ink color",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The visual retina cannot transduce red and green wavelengths simultaneously",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The phonological loop becomes permanently blocked",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Hearing the experimenter's voice causes acoustic shadowing interference",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Contextual scene schemas pre-activate likely objects, aiding top-down recognition", "isCorrect": true },
+        { "id": "opt2", "text": "Bread has simpler geons than mailboxes", "isCorrect": false },
+        { "id": "opt3", "text": "Kitchen scenes disable size constancy", "isCorrect": false },
+        { "id": "opt4", "text": "Mailboxes cannot be processed by V1", "isCorrect": false }
       ],
-      "explanation": "The Stroop effect demonstrates competition between an automatic, overlearned behavior (reading) and a controlled, intentional behavior (color naming), requiring cognitive inhibition.",
+      "explanation": "Scene expectations prime context-consistent objects.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch2_q18",
-      "type": "multiple_choice",
-      "question": "Which brain structure shows heightened activation during the Stroop task to monitor and resolve response conflict between competing representations?",
+      "type": "true_false",
+      "question": "J. J. Gibson's 'direct perception' ecological approach emphasized rich invariant information available directly in the moving optic array, such as texture gradients and optic flow.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Anterior Cingulate Cortex (ACC)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Primary visual cortex (V1)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Cerebellar vermis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Superior temporal gyrus",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The Anterior Cingulate Cortex (ACC) works alongside the dorsolateral prefrontal cortex to detect cognitive conflict and recruit attentional control during incongruent trials.",
+      "explanation": "Gibson highlighted how active movement through rich environments provides direct affordances and optic flow cues.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch2_q19",
       "type": "multiple_choice",
-      "question": "According to Anne Treisman's Feature Integration Theory (FIT), what is required to bind individual visual features (e.g., color and shape) into a unified object percept?",
+      "question": "In the Thatcher illusion, turning an altered face right-side up suddenly reveals bizarre inverted eyes and mouth because:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Focused spatial attention directed to the object's location",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Auditory shadowing in the left ear",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Unconscious bottom-up retinal transduction alone",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Complete deactivation of the frontal lobes",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Upright orientation re-engages holistic configural face processing, exposing local feature violations", "isCorrect": true },
+        { "id": "opt2", "text": "The viewer's cones fatigue", "isCorrect": false },
+        { "id": "opt3", "text": "The image physically changes when rotated", "isCorrect": false },
+        { "id": "opt4", "text": "Lightness constancy reverses", "isCorrect": false }
       ],
-      "explanation": "In FIT, features are extracted preattentively and automatically in parallel, but binding them into a coherent object requires focused spatial attention acting as the 'glue.'",
+      "explanation": "Inverted faces disable holistic detection, whereas upright faces immediately spot configural anomalies.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch2_q20",
-      "type": "multiple_choice",
-      "question": "What perceptual error occurs in Feature Integration experiments when brief presentation prevents focused attention, causing features of different objects to combine mistakenly (e.g., seeing a red circle and green square as a green circle)?",
+      "type": "true_false",
+      "question": "Real-world perception relies on continuous interaction between bottom-up sensory evidence and top-down expectations rather than one alone.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Illusory conjunction",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Graceful degradation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Pure insertion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Optic ataxia",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Illusory conjunctions occur when attention cannot be focused in time, causing free-floating features from different visual stimuli to bind incorrectly into illusory objects.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q21",
-      "type": "multiple_choice",
-      "question": "According to Christopher Wickens' Multiple Resource Theory, multitasking is most successful when two concurrent tasks:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Utilize completely different input modalities, processing codes, and response mechanisms",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Compete directly for the exact same visual spatial channel",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Both involve high-difficulty controlled verbal reasoning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Require simultaneous manual motor tracking of two separate joysticks with the same hand",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Multiple Resource Theory demonstrates that tasks can be executed simultaneously with minimal interference if they draw from distinct, independent pools of cognitive resources.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch2_q22",
-      "type": "multiple_choice",
-      "question": "Why does using a hands-free mobile phone impair driving performance just as severely as holding a handheld phone?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The primary bottleneck is cognitive and attentional, drawing central executive resources away from hazard detection",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hands-free devices emit ultrasonic signals that disrupt the vestibular system",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The motor cortex cannot grip a steering wheel while vocal cords vibrate",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Retinal transduction slows down by 80% when hearing speech",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Cognitive research confirms that the danger of mobile phone use while driving is caused by cognitive distraction in working memory and the central executive, not physical hand placement.",
+      "explanation": "Bidirectional bottom-up and top-down loops allow fast, accurate perception even in noisy environments.",
       "xpReward": 10,
       "difficulty": 1
     }

@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_5",
-  "title": "Overconfidence, Calibration & The Dunning-Kruger Effect",
-  "description": "Investigate overprecision, overplacement, overestimation, subjective confidence calibration curves, and Justin Kruger & David Dunning's meta-ignorance.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Confidence & Competence",
+  "title": "Probability Weighting, Certainty & Framing",
+  "description": "Understand why we overweight tiny lottery odds and flip choices under gain vs. loss frames.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Framing & Weighting",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Illusion of Certainty: Overconfidence 👑",
-      "content": "# The Overconfidence Phenomenon\n\nWhen asked *'Are you an above-average driver?'*, between **80% and 93% of motorists** in the United States answer 'Yes'—a mathematical impossibility. Cognitive psychologists **Don Moore and Paul Healy (2008)** clarified the study of overconfidence by dissecting it into three distinct varieties:\n\n1. **Overestimation**: Believing you are objectively better, faster, or more productive than you actually are (e.g., estimating an essay will take 3 hours when it takes 8 hours).\n2. **Overplacement (The Better-Than-Average Effect)**: Rating yourself as superior relative to peers or competitors (e.g., 90% of university professors rating their teaching in the top 10% of their department).\n3. **Overprecision (Excessive Certainty)**: An unjustified conviction that one knows the truth, typically manifested by setting 90% confidence intervals that are far too narrow.\n\n### The Calibration Curve:\nIn subjective probability experiments, participants answer trivia questions (e.g., *'Is Ankara or Istanbul the capital of Turkey?'*) and assign a subjective confidence rating from 50% to 100%:\n* **Perfect Calibration**: When you are 80% confident, you should be correct 80% of the time.\n* **Human Reality**: When people say they are **99% or 100% sure**, they are typically correct only **75% to 82% of the time**! Extreme confidence rarely matches empirical truth."
+      "title": "Non-Linear Probability Weighting",
+      "content": "Humans do not weight probabilities linearly! Prospect Theory's **probability weighting function** shows people **overweight very small probabilities** (explaining why we buy lottery tickets AND buy overpriced flight insurance) while **underweighting moderate-to-high probabilities** (90% feels less than 90% compared to 100% certainty—the **certainty effect**)."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Overconfidence Dimensions 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "An investor states: 'I am 98% confident that this stock will trade between $140 and $145 by next Friday.' When the stock price drops to $110, which dimension of overconfidence did the investor exhibit?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Overplacement",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Overprecision (excessive, unjustified certainty in the narrowness of one's estimate)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The serial position effect",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Subliminal anchoring",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Overprecision is the excessive, unwarranted certainty in the precision of one's estimates, characterized by setting confidence bands that are far too narrow to capture real-world variance.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Unskilled and Unaware: The Dunning-Kruger Effect 🎭",
-      "content": "## Justin Kruger & David Dunning (1999)\n\nIn 1995, a bank robber named McArthur Wheeler robbed two Pittsburgh banks in broad daylight with no disguise. When arrested that evening, he stared in shock at the surveillance footage and muttered: *'But I wore the juice!'* He believed that rubbing lemon juice on his face made him invisible to security cameras because lemon juice can be used as invisible ink!\n\nThis bizarre incident prompted social psychologists **Justin Kruger and David Dunning** to test cognitive performance across humor, logical reasoning, and grammar:\n\n### The Dual Burden of Incompetence:\n1. **Performance Deficit**: Individuals in the bottom 25th percentile make severe, frequent errors due to a lack of domain skills.\n2. **Metacognitive Deficit**: The exact same lack of skills **deprives them of the metacognitive ability to recognize what competence looks like**! Consequently, they rate their own performance in the 60th to 70th percentile.\n\n### The Expert Distortion (Curse of Knowledge):\nConversely, individuals in the top 10th percentile accurately gauge their own skill, but **underestimate their relative standing** because of the *false consensus effect*: assuming that because a task was easy for them, it must be easy for everyone else!"
+      "title": "The Fourfold Pattern of Risk Attitudes",
+      "content": "Combining the S-shaped value curve with probability weighting creates Kahneman and Tversky's **fourfold pattern**:\n\n- **High-prob Gain:** Risk-averse (take sure $900 over 90% at $1,000).\n- **High-prob Loss:** Risk-seeking (gamble to avoid sure loss).\n- **Low-prob Gain:** Risk-seeking (buy lottery tickets).\n- **Low-prob Loss:** Risk-averse (buy insurance)."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: The Dunning-Kruger Effect 📉",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "What is the primary psychological driver of the Dunning-Kruger effect among low-performing individuals?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Deliberate dishonesty intended to deceive superiors",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "A metacognitive deficit: lacking domain competence prevents them from recognizing their own errors and assessing competence in others",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "High IQ coupled with low emotional intelligence",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "A physical lesion in the occipital visual cortex",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Dunning and Kruger showed that incompetence carries a double burden: not only do poor performers make bad choices, but their incompetence robs them of the metacognitive capacity to realize it.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Epistemic Humility Protocol: Calibration Training 🎯",
-      "content": "## Becoming Well-Calibrated\n\nHow do professional weather forecasters achieve near-perfect probability calibration (when they forecast an 80% chance of rain, it rains exactly 80 out of 100 days)?\n\n* **Rapid, Clear Feedback**: Weather forecasters get immediate, unambiguous daily feedback.\n* **Confidence Range Expansion**: When setting an estimate range (e.g., project costs or completion dates), deliberately **widen your interval by a factor of 2 or 3**.\n* **Embrace Epistemic Humility**: Regularly admit: *'I have a working hypothesis, but my confidence interval is wide.'* True intellectual mastery is knowing the exact perimeter of your ignorance!"
+      "title": "Reframing Neutralizes Framing",
+      "content": "Whenever you face a high-stakes choice framed in terms of lives lost or money saved, deliberately translate it into the **opposite frame** to test whether your preference stays consistent."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Interpret the fourfold pattern and probability weighting.",
+      "quizData": {
+        "id": "l3_q1",
+        "type": "multiple_choice",
+        "question": "Why do many people simultaneously buy lottery tickets (a tiny chance of a huge gain) AND buy comprehensive extended warranties (a tiny chance of a big repair loss)?",
+        "options": [
+          { "id": "opt1", "text": "Overweighting small probabilities makes tiny odds feel much larger in both gains (risk-seeking) and losses (risk-averse)", "isCorrect": true },
+          { "id": "opt2", "text": "People never overweight small probabilities", "isCorrect": false },
+          { "id": "opt3", "text": "Both have positive expected monetary value", "isCorrect": false },
+          { "id": "opt4", "text": "Both rely on expected value maximization", "isCorrect": false }
+        ],
+        "explanation": "Overweighting rare probabilities produces risk-seeking for small-chance gains and risk-aversion for small-chance losses.",
+        "xpReward": 10
+      }
     }
   ]
 }

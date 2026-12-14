@@ -1,250 +1,78 @@
 {
   "id": "sq_thinking_and_decision_making_3",
-  "title": "Cognitive Gauntlet: Rapid Logic, Fallacy Interception & Neurobiology",
-  "triggerChapterIndex": 7,
+  "title": "Superforecasting & Debiasing Blitz",
+  "triggerChapterIndex": 6,
   "metadata": {
     "type": "speed"
   },
   "questions": [
     {
-      "id": "sq3_q1",
+      "id": "sq_thinking_and_decision_making_3_q1",
       "type": "multiple_choice",
-      "question": "FAST CHECK: In formal deductive logic, if 'If P then Q' is true, and Q is false (not-Q), what must logically follow?",
+      "question": "In Philip Tetlock's forecasting tournaments, what habit best distinguished accurate 'superforecasters' (foxes) from confident TV pundits (hedgehogs)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "P is definitely false (not-P) via Modus Tollens",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "P is definitely true via Modus Ponens",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Nothing can be deduced (invalid form)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Q must become true through cognitive dissonance",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Starting from outside-view base rates and updating probabilities incrementally as new evidence arrives", "isCorrect": true },
+        { "id": "opt2", "text": "Relying on one grand ideological theory and never changing predictions", "isCorrect": false },
+        { "id": "opt3", "text": "Always predicting 0% or 100%", "isCorrect": false },
+        { "id": "opt4", "text": "Ignoring disconfirming news", "isCorrect": false }
       ],
-      "explanation": "Modus Tollens is a valid deductive inference: denying the consequent guarantees that the antecedent is false.",
+      "explanation": "Foxes synthesize diverse cues, embrace nuance, and calibrate probabilities carefully.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_thinking_and_decision_making_3_q2",
+      "type": "multiple_choice",
+      "question": "How does Daniel Kahneman define 'decision noise' as distinct from 'bias'?",
+      "options": [
+        { "id": "opt1", "text": "Noise is unwanted random scatter/variability across judgments that should be identical; bias is systematic error in one direction", "isCorrect": true },
+        { "id": "opt2", "text": "Noise is loud background music only", "isCorrect": false },
+        { "id": "opt3", "text": "Bias is random scatter while noise is systematic", "isCorrect": false },
+        { "id": "opt4", "text": "They are identical", "isCorrect": false }
+      ],
+      "explanation": "Two judges giving wildly different sentences for the exact same offense illustrate decision noise.",
+      "xpReward": 15,
+      "difficulty": 2
+    },
+    {
+      "id": "sq_thinking_and_decision_making_3_q3",
+      "type": "multiple_choice",
+      "question": "Using 'opt-out' automatic enrollment for organ donation or retirement savings dramatically raises participation without banning choice. Thaler and Sunstein call this:",
+      "options": [
+        { "id": "opt1", "text": "Libertarian paternalism / choice architecture (a nudge)", "isCorrect": true },
+        { "id": "opt2", "text": "Sunk cost coercion", "isCorrect": false },
+        { "id": "opt3", "text": "Conjunctive framing", "isCorrect": false },
+        { "id": "opt4", "text": "Belief bias", "isCorrect": false }
+      ],
+      "explanation": "Default nudges leverage status quo inertia while preserving freedom to opt out.",
       "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq3_q2",
+      "id": "sq_thinking_and_decision_making_3_q4",
       "type": "multiple_choice",
-      "question": "FAST CHECK: What did Chase & Simon discover happens to chess Grandmasters when pieces are placed on the board in random illegal configurations?",
+      "question": "Why does 'considering the opposite' (actively generating reasons why your initial hunch could be wrong) reduce anchoring and overconfidence?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Their memory advantage completely vanishes and matches novices",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Their memory increases due to novelty effects",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They solve the puzzle using backward induction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They suffer an immediate mental set impasse",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "It recruits Type 2 search for counter-evidence rather than one-sided confirmatory retrieval", "isCorrect": true },
+        { "id": "opt2", "text": "It erases working memory", "isCorrect": false },
+        { "id": "opt3", "text": "It increases sunk cost", "isCorrect": false },
+        { "id": "opt4", "text": "It reinforces the halo effect", "isCorrect": false }
       ],
-      "explanation": "Without legal game configurations, Grandmasters cannot access stored long-term memory chunk schemas, dropping their memory to novice levels.",
+      "explanation": "Lord, Lepper, and Preston showed 'consider the opposite' consistently curbs biased assimilation.",
       "xpReward": 15,
       "difficulty": 1
     },
     {
-      "id": "sq3_q3",
-      "type": "multiple_choice",
-      "question": "FAST CHECK: Which logical fallacy attacks the person making the claim rather than addressing the substance of their argument?",
+      "id": "sq_thinking_and_decision_making_3_q5",
+      "type": "true_false",
+      "question": "Simple mechanical checklists and linear scoring rules often match or outperform holistic unstructured expert intuition in clinical and hiring predictions (Paul Meehl).",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Ad Hominem",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Straw Man",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Post Hoc Ergo Propter Hoc",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Affirming the Consequent",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "An Ad Hominem fallacy targets the individual's character or motives rather than the validity of their logical argument.",
+      "explanation": "Consistent rules eliminate random mood/fatigue noise while weighting valid predictors reliably.",
       "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q4",
-      "type": "multiple_choice",
-      "question": "FAST CHECK: In Karl Duncker's Candle Problem, what cognitive obstacle prevented participants from seeing the thumbtack box as a candle shelf?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Functional Fixedness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Stroop Effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Base Rate Neglect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Retroactive Inhibition",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Functional fixedness restricted participants to viewing the box solely in its conventional role as a container for tacks.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q5",
-      "type": "multiple_choice",
-      "question": "FAST CHECK: What physiological response did Kahneman and Beatty prove linearly tracks working memory load and System 2 cognitive effort?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Pupil dilation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Pupil constriction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Ear canal temperature drops",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Fingernail growth deceleration",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Pupillometry demonstrates that the pupils dilate in direct linear proportion to cognitive effort and working memory strain.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q6",
-      "type": "multiple_choice",
-      "question": "FAST CHECK: In De Bono's Six Thinking Hats system, which colored hat represents cold, neutral data, facts, and statistics?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "White Hat",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Black Hat",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Red Hat",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Green Hat",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The White Hat focuses purely on objective facts, data, missing information, and verifiable evidence.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q7",
-      "type": "multiple_choice",
-      "question": "FAST CHECK: What is the primary operational rule of K. Anders Ericsson's Deliberate Practice?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Practicing comfortably within your automated skill zone for 10,000 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Effortful training at the frontier of current competence targeting specific weaknesses with immediate corrective feedback",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Reading autobiographies of famous athletes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Consuming glucose drinks every 30 minutes",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Deliberate practice requires targeting specific weaknesses at the edge of competence, coupled with immediate feedback and mental representation.",
-      "xpReward": 15,
-      "difficulty": 1
-    },
-    {
-      "id": "sq3_q8",
-      "type": "multiple_choice",
-      "question": "FAST CHECK: In Graham Wallas's creative cycle, what is the stage where conscious work on a problem is suspended, allowing subconscious associative processing?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Incubation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Verification",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Preparation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Illumination",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Incubation is the stage of conscious detachment that allows mental fixations to decay and subconscious associative integration to proceed.",
-      "xpReward": 15,
-      "difficulty": 1
+      "difficulty": 2
     }
   ]
 }

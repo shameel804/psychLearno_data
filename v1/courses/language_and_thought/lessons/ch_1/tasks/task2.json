@@ -1,12 +1,12 @@
 {
   "id": "task2",
   "chapterId": "ch_1",
-  "title": "Morphological Parsing & Structural Ambiguity Deconstruction",
-  "description": "Deconstruct complex polysyllabic words into inflectional and derivational morphemes, and diagram alternative phrase-structure parse trees for ambiguous sentences.",
+  "title": "Structural Ambiguity Tree Sketch",
+  "description": "Show two distinct phrase-structure meanings for 'The teacher saw the student with binoculars.'",
   "estimatedMinutes": 15,
-  "problemStatement": "As a cognitive linguistics researcher, conduct a two-part structural analysis on lexical and syntactic representations:\n\n### Part A: Morphological Decomposition\nBreak down the following words into their constituent morphemes, classifying each morpheme as free root, bound derivational, or bound inflectional:\n* `disproportionately`\n* `misunderstandings`\n* `institutionalized`\n\n### Part B: Syntactic Structural Disambiguation\nAnalyze the syntactically ambiguous sentence: *'The professor discussed the exam with the nervous student.'*\n1. Provide the two distinct structural interpretations permitted by phrase-structure grammar.\n2. Identify which constituent attachment (verb-phrase attachment vs. noun-phrase attachment) corresponds to each interpretation.\n3. Explain how cognitive psycholinguists use the 'Minimal Attachment Principle' to predict which interpretation the human brain constructs first during real-time reading.",
+  "problemStatement": "Write out the two different hierarchical groupings for 'The teacher saw the student with binoculars.' Explain why this proves syntax relies on nested tree structure rather than flat left-to-right word chains.",
   "hints": [
-    "Hint 1: Check whether 'with the nervous student' attaches to the verb phrase 'discussed' (the student was present in the conversation) or the noun phrase 'the exam' (the student possessed the exam).",
-    "Hint 2: Minimal attachment posits that parsers initially build the simplest syntactic tree with the fewest cognitive nodes."
+    "Grouping 1: [saw [the student with binoculars]] → the student was holding binoculars.",
+    "Grouping 2: [[saw the student] [with binoculars]] → the teacher used binoculars as the viewing instrument."
   ]
 }

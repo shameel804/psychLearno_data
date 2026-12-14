@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_5",
   "chapterId": "ch_5",
-  "title": "Chapter 5 Mastery Quiz: Schizophrenia Spectrum",
-  "description": "Test your mastery of Criterion A symptoms, dopamine pathways, NMDA hypofunction, atypical antipsychotics, and family Expressed Emotion.",
+  "title": "Chapter 5 Mastery Quiz",
+  "description": "Test your knowledge of schizophrenia symptom clusters, spectrum timelines, dopamine/glutamate hypotheses, Expressed Emotion, and Coordinated Specialty Care.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch5_q1",
-      "type": "multiple_choice",
-      "question": "Under DSM-5-TR Criterion A for Schizophrenia, which three symptoms form the mandatory trio (at least one must be present)?",
+      "id": "q_ab_ch5_1",
+      "type": "true_false",
+      "question": "Schizophrenia is characterized by having multiple alternating 'split personalities' (like Dr. Jekyll and Mr. Hyde).",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Delusions, Hallucinations, or Disorganized Speech",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Catatonia, Avolition, or Asociality",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Depression, Mania, or Panic attacks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Insomnia, Weight loss, or Anhedonia",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Criterion A requires at least one of the core triad: delusions, hallucinations, or disorganized speech.",
+      "explanation": "False! Multiple identity states belong to Dissociative Identity Disorder; schizophrenia is a psychotic disorder involving disrupted reality testing, speech, motivation, and cognition.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q2",
+      "id": "q_ab_ch5_2",
       "type": "multiple_choice",
-      "question": "A patient firmly believes that a famous news anchor's choice of red tie is a secret warning specifically directed at him. This is an example of:",
+      "question": "Which is the MOST common type of hallucination in schizophrenia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A referential delusion (delusion of reference)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "An erotomanic delusion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A somatic delusion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A grandiose delusion",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Auditory hallucinations (hearing voices)", "isCorrect": true },
+        { "id": "b", "text": "Taste hallucinations", "isCorrect": false },
+        { "id": "c", "text": "Smell hallucinations", "isCorrect": false },
+        { "id": "d", "text": "Visual hallucinations exclusively", "isCorrect": false }
       ],
-      "explanation": "Delusions of reference involve believing that neutral environmental cues are directed specifically at oneself.",
+      "explanation": "Auditory hallucinations—often experienced as voices commenting or conversing—are the most frequent.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q3",
+      "id": "q_ab_ch5_3",
       "type": "multiple_choice",
-      "question": "During active auditory verbal hallucinations in schizophrenia, fMRI neuroimaging reveals heightened metabolic activation in:",
+      "question": "Which symptom cluster in schizophrenia includes flat affect, alogia (poverty of speech), and avolition?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Broca's area (speech production), indicating misattributed self-generated inner speech",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The primary visual cortex of the occipital lobe",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The motor cortex of the foot",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The peripheral eardrum receptors",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Negative symptoms", "isCorrect": true },
+        { "id": "b", "text": "Positive symptoms", "isCorrect": false },
+        { "id": "c", "text": "Manic symptoms", "isCorrect": false },
+        { "id": "d", "text": "Obsessive compulsions", "isCorrect": false }
       ],
-      "explanation": "Activation of Broca's area demonstrates that auditory hallucinations originate from self-generated subvocalizations that fail source-monitoring.",
+      "explanation": "Negative symptoms represent diminished normal emotional, verbal, and motivational capacities.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q4",
+      "id": "q_ab_ch5_4",
       "type": "multiple_choice",
-      "question": "What formal thought disorder is characterized by slipping from one topic to another completely unrelated topic without logical transitions?",
+      "question": "Why are 'cognitive symptoms' (working memory, attention, processing speed) especially important to target in schizophrenia rehabilitation?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Derailment (Loose Associations)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Circumstantiality",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Neologism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Clanging",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "They strongly predict everyday independent living, school, and job functioning—and don't resolve from antipsychotics alone", "isCorrect": true },
+        { "id": "b", "text": "Because they only last 2 days", "isCorrect": false },
+        { "id": "c", "text": "Because cognitive deficits never occur in schizophrenia", "isCorrect": false },
+        { "id": "d", "text": "Because they are positive symptoms", "isCorrect": false }
       ],
-      "explanation": "Derailment (loosening of associations) involves spontaneous shifts between disconnected topics.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q5",
-      "type": "multiple_choice",
-      "question": "The catatonic sign where an examiner moves a patient's limbs into an awkward posture and the patient holds it rigidly for hours is called:",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Waxy flexibility (catalepsy)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Tardive dyskinesia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Akathisia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Echopraxia",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Waxy flexibility is the catatonic phenomenon where a patient's limbs maintain externally imposed positions.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q6",
-      "type": "multiple_choice",
-      "question": "Which of the following is classified as a 'negative symptom' of Schizophrenia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Avolition (inability to initiate goal-directed action)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Persecutory delusions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Auditory command hallucinations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Disorganized word salad speech",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Avolition represents a diminution or absence of normal motivated behavior, making it a classic negative symptom.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q7",
-      "type": "multiple_choice",
-      "question": "What distinction separates 'anticipatory anhedonia' from 'consummatory anhedonia' in schizophrenia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Anticipatory is the inability to look forward to future rewarding events (severely impaired in schizophrenia); Consummatory is pleasure in the moment",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Anticipatory occurs only in dreams; Consummatory occurs while walking",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Consummatory anhedonia only applies to mathematical calculations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Anticipatory anhedonia is caused by ear infections",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Schizophrenia patients display severe deficits in anticipating future pleasure, while in-the-moment consummatory enjoyment is relatively intact.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q8",
-      "type": "multiple_choice",
-      "question": "Which symptom dimension in schizophrenia is empirically the strongest predictor of long-term vocational disability and independent living failure?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Cognitive symptoms (deficits in working memory, executive function, and processing speed)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The frequency of auditory hallucinations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The severity of persecutory delusions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The presence of catatonic posturing",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Cognitive deficits are the primary drivers of real-world functional impairment in schizophrenia.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q9",
-      "type": "multiple_choice",
-      "question": "What is a 'secondary negative symptom' in schizophrenia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A negative symptom caused by external factors like antipsychotic sedation, depression, or institutional isolation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A symptom that only appears in secondary high school",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A genetic defect on chromosome 2",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A symptom that only lasts for two seconds",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Secondary negative symptoms arise from external causes (medication side effects, depression, paranoid withdrawal) rather than core disease pathology.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q10",
-      "type": "multiple_choice",
-      "question": "According to the refined Dopamine Hypothesis, what neurochemical imbalance produces positive vs. negative symptoms in schizophrenia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Hyperactive dopamine in the mesolimbic pathway (positive symptoms) and hypoactive dopamine in the mesocortical pathway (negative symptoms)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Hyperactive dopamine uniformly across all brain structures",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Total depletion of dopamine across the entire central nervous system",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Dopamine is normal; only norepinephrine is altered",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mesolimbic dopamine hyperactivity drives positive hallucinations, while mesocortical dopamine hypoactivity underlies cognitive and negative symptoms.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q11",
-      "type": "multiple_choice",
-      "question": "Why did research on NMDA receptor antagonists like PCP and ketamine revolutionize the neurobiology of schizophrenia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They reproduce both positive symptoms and profound negative/cognitive symptoms in healthy humans",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They proved that schizophrenia is caused by dietary sugar",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They cured all institutionalized patients within 24 hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They demonstrated that dopamine has zero biological function in the brain",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "NMDA blockers replicate the full spectrum of schizophrenia (including deficit symptoms), pointing to upstream glutamate pathology.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q12",
-      "type": "multiple_choice",
-      "question": "What structural neuroanatomical finding is most consistently observed on MRI/CT scans of patients with chronic schizophrenia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Ventriculomegaly (enlargement of lateral and third ventricles reflecting cortical gray matter loss)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Massive overgrowth of the frontal lobe cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete absence of the cerebellum",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Hypercalcification of the skull bones",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Enlarged cerebral ventricles (ventriculomegaly) reflect loss of adjacent cortical and subcortical gray matter volume.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q13",
-      "type": "multiple_choice",
-      "question": "How does over-expression of the Complement Component 4 (C4) gene contribute to the onset of schizophrenia in late adolescence?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "It mediates excessive, hyperactive synaptic pruning that eliminates cortical synapses during adolescent brain maturation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It causes premature fusion of cranial sutures in the womb",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It destroys all red blood cells in the spinal cord",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It accelerates metabolic digestion of carbohydrates",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Overactive C4 tags excessive synapses for elimination by microglia during adolescent brain remodeling.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q14",
-      "type": "multiple_choice",
-      "question": "What is the primary duration difference between Brief Psychotic Disorder, Schizophreniform Disorder, and Schizophrenia?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Brief Psychotic: <1 month; Schizophreniform: 1 to 6 months; Schizophrenia: at least 6 continuous months",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Brief Psychotic: 5 years; Schizophreniform: 10 years; Schizophrenia: 20 years",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "All three have identical duration requirements of exactly 2 weeks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Brief Psychotic only occurs in infants under 12 months",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Duration thresholds demarcate the spectrum: $<1$ month for Brief Psychotic, 1–6 months for Schizophreniform, and $\\ge 6$ months for Schizophrenia.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q15",
-      "type": "multiple_choice",
-      "question": "What is the critical diagnostic rule that establishes Schizoaffective Disorder over Major Depressive Disorder with Psychotic Features?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Delusions or hallucinations must persist for at least 2 weeks in the absence of a major mood episode",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Mood symptoms must never occur at any point in the patient's life",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The patient must have a legal record of felony theft",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Psychotic symptoms only occur during deep sleep",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Schizoaffective disorder requires that psychotic symptoms exist independently for $\\ge 2$ weeks without prominent mood disturbance.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q16",
-      "type": "multiple_choice",
-      "question": "What irreversible motor disorder of the face and tongue is associated with long-term use of first-generation antipsychotics?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Tardive Dyskinesia (TD)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Acute Dystonia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Akathisia",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Catalepsy",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Tardive dyskinesia involves involuntary choreoathetoid movements resulting from chronic D2 receptor supersensitivity.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q17",
-      "type": "multiple_choice",
-      "question": "Why does treatment with Clozapine require mandatory, regular absolute neutrophil count (ANC) blood monitoring?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Risk of potentially fatal agranulocytosis (depletion of white blood cells)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Risk of rapid blood clotting in the fingertips",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "To ensure the patient has not developed sickle cell trait",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "To track weekly levels of blood alcohol",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Clozapine carries a 1–2% risk of agranulocytosis, necessitating strict hematological safety monitoring.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q18",
-      "type": "multiple_choice",
-      "question": "What three interpersonal communication dimensions constitute high 'Expressed Emotion' (EE) within a family?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Critical comments, Hostility, and Emotional Over-Involvement (EOI)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Warmth, Empathy, and Unconditional Positive Regard",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Silence, Solitude, and Passive Acceptance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Physical exercise, Dietary restriction, and Medication compliance",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "High EE is characterized by critical comments, generalized hostility, and intrusive emotional over-involvement.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q19",
-      "type": "multiple_choice",
-      "question": "What is the statistical effect on relapse rates when a recovering schizophrenia patient returns to a high Expressed Emotion household?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Relapse rates significantly increase (often exceeding 50% within 9 months) even with medication adherence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Relapse rates drop to zero percent permanently",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "High EE has no measurable effect on psychiatric relapse",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "High EE immediately eliminates all negative symptoms",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "High family stress and criticism overwhelm vulnerable neurocircuits, dramatically accelerating psychotic relapse.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q20",
-      "type": "multiple_choice",
-      "question": "What is the primary objective of Coordinated Specialty Care (CSC) in first-episode psychosis?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Early, multidisciplinary intervention (low-dose medication, CBTp, family education, supported work) to improve long-term functional trajectory",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Permanent locked institutionalization in a state hospital",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Immediate surgical resection of the temporal lobes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total avoidance of all psychotherapy and social support",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Coordinated Specialty Care provides holistic, early-stage interventions to preserve cognitive and vocational functioning.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q21",
-      "type": "multiple_choice",
-      "question": "What is 'aberrant salience' in Kapur's neurochemical model of psychosis?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Hyperactive dopamine firing causes the brain to attach intense, urgent personal significance to neutral, irrelevant stimuli",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Complete loss of physical taste buds on the tongue",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The ability to see ultraviolet light waves",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Severe reduction in cerebral spinal fluid production",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Aberrant salience explains how hyperdopaminergic signaling forces the brain to construct delusional explanations for random occurrences.",
+      "explanation": "Cognitive remediation and supported employment help bridge persistent executive/memory hurdles.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q22",
+      "id": "q_ab_ch5_5",
       "type": "multiple_choice",
-      "question": "Which genetic copy number variant (CNV) on chromosome 22 carries a 25-30% lifetime risk of developing schizophrenia?",
+      "question": "What total duration of disturbance is required in DSM-5-TR to diagnose Schizophrenia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "22q11.2 deletion syndrome (DiGeorge / Velocardiofacial syndrome)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Trisomy 21 (Down syndrome)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Huntington's triplet repeat expansion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Fragile X CGG expansion",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "At least 6 months (including >=1 month of active-phase symptoms)", "isCorrect": true },
+        { "id": "b", "text": "At least 3 days", "isCorrect": false },
+        { "id": "c", "text": "1 to 6 months", "isCorrect": false },
+        { "id": "d", "text": "2 weeks", "isCorrect": false }
       ],
-      "explanation": "22q11.2 deletion syndrome is one of the strongest single genetic risk factors for developing schizophrenia spectrum psychosis.",
+      "explanation": "<1 month = Brief Psychotic Disorder; 1–6 months = Schizophreniform Disorder; >=6 months = Schizophrenia.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch5_6",
+      "type": "multiple_choice",
+      "question": "How does Schizoaffective Disorder differ from Major Depressive Disorder with psychotic features?",
+      "options": [
+        { "id": "a", "text": "Schizoaffective Disorder requires at least 2 weeks of delusions or hallucinations WITHOUT prominent mood symptoms at some point in the illness", "isCorrect": true },
+        { "id": "b", "text": "Schizoaffective Disorder has zero mood episodes", "isCorrect": false },
+        { "id": "c", "text": "MDD with psychosis lasts only 2 days", "isCorrect": false },
+        { "id": "d", "text": "They are identical diagnoses", "isCorrect": false }
+      ],
+      "explanation": "Psychosis occurring strictly during mood episodes belongs to MDD/Bipolar with psychotic features.",
       "xpReward": 10,
       "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch5_7",
+      "type": "multiple_choice",
+      "question": "What characterizes 'Delusional Disorder'?",
+      "options": [
+        { "id": "a", "text": "One or more persistent delusions (>=1 month) without prominent hallucinations, disorganized speech, or severe functional collapse outside the delusion", "isCorrect": true },
+        { "id": "b", "text": "Severe word salad and catatonia", "isCorrect": false },
+        { "id": "c", "text": "Daily visual and auditory hallucinations only", "isCorrect": false },
+        { "id": "d", "text": "Obsessive handwashing", "isCorrect": false }
+      ],
+      "explanation": "Outside the encapsulated delusional theme, behavior often appears quite ordinary.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch5_8",
+      "type": "multiple_choice",
+      "question": "Roughly what is the concordance rate for schizophrenia in identical (monozygotic) twins?",
+      "options": [
+        { "id": "a", "text": "About 45–50% (showing strong genetic liability alongside crucial environmental/developmental factors)", "isCorrect": true },
+        { "id": "b", "text": "100%", "isCorrect": false },
+        { "id": "c", "text": "1% (same as strangers)", "isCorrect": false },
+        { "id": "d", "text": "0%", "isCorrect": false }
+      ],
+      "explanation": "Since identical twins share 100% of DNA yet aren't 100% concordant, non-genetic triggers and chance play real roles.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch5_9",
+      "type": "multiple_choice",
+      "question": "According to Shitij Kapur's 'aberrant salience' hypothesis, how does excess striatal dopamine contribute to delusions?",
+      "options": [
+        { "id": "a", "text": "It tags ordinary neutral events with intense, false urgency/meaning, prompting the mind to invent delusional explanations", "isCorrect": true },
+        { "id": "b", "text": "It causes complete emotional flatness", "isCorrect": false },
+        { "id": "c", "text": "It eliminates all visual perception", "isCorrect": false },
+        { "id": "d", "text": "It cures hallucinations immediately", "isCorrect": false }
+      ],
+      "explanation": "Dopamine D2 blockade dampens aberrant salience so delusions lose emotional urgency.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch5_10",
+      "type": "multiple_choice",
+      "question": "Why do researchers also study glutamate NMDA receptors alongside dopamine in schizophrenia?",
+      "options": [
+        { "id": "a", "text": "NMDA antagonists (like ketamine/PCP) reproduce BOTH positive AND negative/cognitive symptoms, unlike dopamine stimulants alone", "isCorrect": true },
+        { "id": "b", "text": "Because dopamine plays zero role in psychosis", "isCorrect": false },
+        { "id": "c", "text": "Because glutamate only exists in the stomach", "isCorrect": false },
+        { "id": "d", "text": "Because NMDA blockers cure schizophrenia instantly", "isCorrect": false }
+      ],
+      "explanation": "Glutamate hypofunction helps explain cognitive and negative symptoms alongside downstream dopamine shifts.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch5_11",
+      "type": "multiple_choice",
+      "question": "How does the 'neurodevelopmental model' explain why schizophrenia usually appears in late adolescence or early 20s?",
+      "options": [
+        { "id": "a", "text": "Early prenatal/genetic vulnerabilities (like excessive C4-linked synaptic pruning) interact with adolescent brain maturation and second-hit stressors", "isCorrect": true },
+        { "id": "b", "text": "Because teenagers never sleep", "isCorrect": false },
+        { "id": "c", "text": "Because neurons stop pruning at age 2", "isCorrect": false },
+        { "id": "d", "text": "Because cold parenting causes schizophrenia at age 19", "isCorrect": false }
+      ],
+      "explanation": "Adolescent prefrontal pruning unmasks earlier developmental vulnerabilities.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch5_12",
+      "type": "true_false",
+      "question": "Heavy use of high-potency THC cannabis in adolescence increases the risk of earlier onset and psychosis in genetically vulnerable individuals.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Longitudinal and case-control studies consistently identify heavy adolescent cannabis use as an environmental risk amplifier.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch5_13",
+      "type": "multiple_choice",
+      "question": "What is 'tardive dyskinesia,' a potential long-term side effect especially of older first-generation (typical) antipsychotics?",
+      "options": [
+        { "id": "a", "text": "Involuntary repetitive movements of the lips, tongue, face, or limbs due to chronic dopamine D2 blockade", "isCorrect": true },
+        { "id": "b", "text": "Sudden euphoria and mania", "isCorrect": false },
+        { "id": "c", "text": "Improved working memory", "isCorrect": false },
+        { "id": "d", "text": "Loss of hearing", "isCorrect": false }
+      ],
+      "explanation": "Monitoring movement side effects and using atypical options when appropriate reduces tardive dyskinesia risk.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch5_14",
+      "type": "multiple_choice",
+      "question": "Which side-effect cluster requires regular medical monitoring with several second-generation (atypical) antipsychotics like olanzapine?",
+      "options": [
+        { "id": "a", "text": "Weight gain, elevated blood sugar/diabetes risk, and lipid changes (metabolic syndrome)", "isCorrect": true },
+        { "id": "b", "text": "Extreme weight loss and anorexia", "isCorrect": false },
+        { "id": "c", "text": "Presbyopia", "isCorrect": false },
+        { "id": "d", "text": "Zero side effects ever", "isCorrect": false }
+      ],
+      "explanation": "Proactive metabolic monitoring and lifestyle support protect physical health alongside symptom control.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch5_15",
+      "type": "multiple_choice",
+      "question": "What does 'Expressed Emotion' (EE) measure in family recovery research?",
+      "options": [
+        { "id": "a", "text": "Levels of criticism, hostility, and emotional over-involvement in the household—which predict higher relapse rates", "isCorrect": true },
+        { "id": "b", "text": "Warm, supportive encouragement", "isCorrect": false },
+        { "id": "c", "text": "Whether the patient smiles in photos", "isCorrect": false },
+        { "id": "d", "text": "Genetic heritability", "isCorrect": false }
+      ],
+      "explanation": "High EE increases stress on vulnerable recovery; family psychoeducation helps families communicate calmly.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch5_16",
+      "type": "multiple_choice",
+      "question": "What did the NIMH RAISE trial show about Coordinated Specialty Care (CSC) for first-episode psychosis?",
+      "options": [
+        { "id": "a", "text": "Combining low-dose medication, CBTp, family education, and supported school/work placement significantly improved symptoms and real-world functioning", "isCorrect": true },
+        { "id": "b", "text": "Only long-term hospital isolation helped", "isCorrect": false },
+        { "id": "c", "text": "Supported employment worsened psychosis", "isCorrect": false },
+        { "id": "d", "text": "CSC had zero benefit over usual care", "isCorrect": false }
+      ],
+      "explanation": "Early, hopeful, team-based CSC changes life trajectories.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch5_17",
+      "type": "true_false",
+      "question": "Long-term follow-up studies show that roughly half or more of people diagnosed with schizophrenia experience substantial recovery or symptom remission over time.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Schizophrenia is NOT uniformly hopeless progressive deterioration.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_ab_ch5_18",
+      "type": "multiple_choice",
+      "question": "How does CBT for Psychosis (CBTp) approach distressing delusions or voices?",
+      "options": [
+        { "id": "a", "text": "By building a trusting alliance, normalizing stress reactions, and gently testing reality/coping strategies without harsh confrontation", "isCorrect": true },
+        { "id": "b", "text": "By yelling 'You're crazy, stop imagining things!'", "isCorrect": false },
+        { "id": "c", "text": "By agreeing that spies are real", "isCorrect": false },
+        { "id": "d", "text": "By banning all conversation", "isCorrect": false }
+      ],
+      "explanation": "Collaborative curiosity lowers distress and empowers coping.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch5_19",
+      "type": "multiple_choice",
+      "question": "Which structural MRI finding appears on average in group comparisons of people with schizophrenia vs. controls?",
+      "options": [
+        { "id": "a", "text": "Modestly enlarged lateral ventricles and subtle prefrontal/temporal gray-matter reduction", "isCorrect": true },
+        { "id": "b", "text": "Missing cerebellum", "isCorrect": false },
+        { "id": "c", "text": "Doubled brain weight", "isCorrect": false },
+        { "id": "d", "text": "Complete absence of dopamine receptors", "isCorrect": false }
+      ],
+      "explanation": "Subtle ventricular enlargement reflects neurodevelopmental tissue differences.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_ab_ch5_20",
+      "type": "multiple_choice",
+      "question": "Why is 'clozapine' reserved mainly for treatment-resistant schizophrenia despite being uniquely effective?",
+      "options": [
+        { "id": "a", "text": "It requires regular blood monitoring for rare white-blood-cell drops (agranulocytosis) alongside metabolic checks", "isCorrect": true },
+        { "id": "b", "text": "Because it never works on hallucinations", "isCorrect": false },
+        { "id": "c", "text": "Because it is an over-the-counter vitamin", "isCorrect": false },
+        { "id": "d", "text": "Because it causes instant mania", "isCorrect": false }
+      ],
+      "explanation": "With proper blood monitoring, clozapine can be life-changing when other antipsychotics fail.",
+      "xpReward": 10,
+      "difficulty": 3
     }
   ]
 }

@@ -1,99 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_2",
-  "title": "Insight Problem Solving, Incubation & The Eureka Mechanism",
-  "description": "Examine Kohler's chimpanzee experiments, Wallas's incubation stage, restructuring in Gestalt psychology, and the right temporal gamma-band 'Aha!' moment.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Insight & Incubation",
+  "title": "Randomness Illusions, Gambler's Fallacy & Regression",
+  "description": "Untangle streaks, the hot-hand debate, law of small numbers, and regression to the mean.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Misreading Randomness",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "The 'Aha!' Flash: Wolfgang Köhler's Insight 💡",
-      "content": "# The Nature of Insight\n\nWhile analytical problems are solved through incremental, step-by-step progress, certain problems resist linear logic until a sudden, spontaneous flash of comprehension occurs—the **'Aha!' moment** or **Insight**.\n\n### Wolfgang Köhler's Primates (1925)\nGestalt psychologist **Wolfgang Köhler** placed a chimpanzee named **Sultan** in an enclosure with bananas suspended out of reach overhead and scattered wooden crates around the room:\n* Sultan tried jumping, threw sticks, and grew frustrated.\n* Then Sultan sat quietly in contemplation, suddenly looked at the crates, ran directly to them, stacked one on top of another, climbed up, and grabbed the bananas!\n* Sultan did not engage in blind trial and error; he mentally reorganized the perceptual elements of his environment into a new unified whole—a process Gestaltists called **restructuring**.\n\n### Feeling of Warmth: Metcalfe & Wiebe (1987)\nJanet Metcalfe and David Wiebe had participants solve algebra problems (non-insight) versus classic riddles (insight), asking them to rate how close they felt to the solution ('warmth' from 1 to 10) every 15 seconds:\n* **Non-Insight (Algebra)**: Warmth ratings increased in a **steady, linear slope** (3 $\\rightarrow$ 5 $\\rightarrow$ 7 $\\rightarrow$ 10).\n* **Insight (Riddles)**: Warmth ratings remained flat at 1 or 2 right up until the final seconds, when they abruptly skyrocketed to 10!"
+      "title": "Gambler's Fallacy vs. Hot-Hand Fallacy",
+      "content": "Human pattern-seeking misreads random streaks in two opposite ways:\n\n- **Gambler's Fallacy:** Believing an independent random process (coin flips, roulette) must self-correct after a streak ('Red hit 5 times, so Black is due!').\n- **Hot-Hand Perception:** Seeing a streak of random hits as proof a player is 'in the zone'—often overinterpreting random clusters, though modern NBA tracking shows modest real hot-hand effects once shot difficulty is controlled."
     },
     {
-      "id": "s_l4_2",
-      "type": "quiz",
-      "title": "Quick Check: Warmth Dynamics 🌡️",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_1",
-        "type": "multiple_choice",
-        "question": "In Metcalfe and Wiebe's (1987) experiment tracking 'feelings of warmth', how did participant confidence ratings differ between insight problems and non-insight analytical problems?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Insight problems showed a gradual, linear warmth climb across several minutes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "Insight problems showed flat warmth ratings followed by a sudden, explosive jump immediately prior to the solution",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Non-insight math problems showed random oscillatory warmth patterns",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Warmth ratings were entirely identical between problem types",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Non-insight problems show gradual linear progress as steps are executed, whereas insight problems remain completely flat until cognitive restructuring occurs, causing an abrupt jump to the solution.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_3",
+      "id": "s2",
       "type": "text",
-      "title": "Incubation & The Neurobiology of Eureka 🧠",
-      "content": "## Graham Wallas's Incubation Stage (1926)\n\nWhen thinkers reach an **impasse** (a mental block where all conscious avenues fail), stepping away from the problem often produces the solution later while walking, showering, or sleeping. This is the **incubation effect**.\n\n### Why Does Incubation Work?\n1. **Forgetting Fixation**: Consciously stepping away allows dominant, incorrect mental sets and misleading cues to decay in working memory.\n2. **Unconscious Spreading Activation**: Subconscious neural networks continue to propagate weak associative activation across distant semantic nodes.\n3. **Opportunistic Assimilation**: Incidental environmental cues in the new environment (like seeing water swirl down a drain) trigger the correct restructuring.\n\n## The Neural Circuit: Mark Jung-Beeman & John Kounios (2004)\nUsing simultaneous fMRI and high-density EEG, cognitive neuroscientists captured the physical moment of insight:\n* Exactly **300 milliseconds before** the participant reported conscious awareness of the solution, a distinct burst of **high-frequency Gamma-band oscillations (~40 Hz)** erupted over the **right anterior Superior Temporal Gyrus (aSTG)**!\n* The right aSTG integrates distant, weakly associated semantic information across both cerebral hemispheres, forging novel conceptual bridges."
+      "title": "Regression to the Mean",
+      "content": "Whenever performance combines skill + luck, an unusually extreme high score is statistically likely to be followed by a more average score—**regression to the mean**. Kahneman famously taught flight instructors that praising a trainee after a brilliant landing didn't 'cause' a worse landing next time, nor did yelling 'cause' improvement after a terrible one—both were natural regression to the mean!"
     },
     {
-      "id": "s_l4_4",
-      "type": "quiz",
-      "title": "Check: Neural Correlates of Insight ⚡",
-      "content": "",
-      "quizData": {
-        "id": "q_l4_2",
-        "type": "multiple_choice",
-        "question": "What neural signature did Jung-Beeman and Kounios discover occurring roughly 300 milliseconds before a conscious insight solution?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "A sudden burst of high-frequency gamma-band waves in the right anterior superior temporal gyrus (aSTG)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Complete deactivation of the occipital visual cortex",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "A massive surge in cerebellar motor tremors",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Deep delta-wave coma state in the brainstem",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Jung-Beeman and Kounios demonstrated that a sudden surge of 40 Hz gamma oscillations in the right anterior superior temporal gyrus signals the binding of distant semantic associations into conscious insight.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l4_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Creative Insight Protocol: The Incubation Walk 🌿",
-      "content": "## Engineering the Incubation Effect\n\nWhen you hit an intractable intellectual block:\n1. **Intense Preparation**: Exhaust all deliberate analytical avenues first so your brain has all necessary problem elements.\n2. **Strategic Detachment**: Stop consciously grinding. Engage in a low-demand sensory activity (a brisk walk in nature, a warm shower, or sleep).\n3. **Be Ready to Capture**: Keep a notebook or voice recorder nearby, as the sudden right-hemisphere gamma burst will surface when your prefrontal executive control relaxes!"
+      "title": "Real Randomness Looks Clumpy",
+      "content": "True random sequences (like H-H-H-T-H-T) contain more streaks and clusters than people intuitively expect—which is why music shuffle apps use 'smart shuffle' to spread artists out artificially."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Spot randomness and regression traps.",
+      "quizData": {
+        "id": "l4_q1",
+        "type": "multiple_choice",
+        "question": "A rookie baseball player hits .420 in his first month and drops to .280 in month two; fans blame a magazine cover 'jinx'. What statistical phenomenon best explains this drop?",
+        "options": [
+          { "id": "opt1", "text": "Regression to the mean", "isCorrect": true },
+          { "id": "opt2", "text": "The availability heuristic", "isCorrect": false },
+          { "id": "opt3", "text": "The conjunction fallacy", "isCorrect": false },
+          { "id": "opt4", "text": "Anchoring bias", "isCorrect": false }
+        ],
+        "explanation": "Extreme early streaks regress naturally toward true average skill over larger samples.",
+        "xpReward": 10
+      }
     }
   ]
 }

@@ -1,190 +1,78 @@
 {
   "id": "sq_attraction_relationships_1",
-  "title": "The Speed-Dating Experiment: Proximity, Phenotypes & Olfaction",
+  "title": "Attraction Myths & Mere Exposure Lab",
   "triggerChapterIndex": 1,
   "metadata": {
     "type": "case_study"
   },
   "questions": [
     {
-      "id": "sq1_q1",
-      "type": "multiple_choice",
-      "question": "Case Background: At an experimental university speed-dating event, researchers arrange 40 participants. Half the participants are seated at adjacent tables where they have seen each other studying in the library for three months, while the other half are students visiting from a rival campus. Observers note that participants rate the familiar campus students as 35% more attractive and warm before a single word is spoken. According to Chapter 1, what phenomenon accounts for this elevation?",
+      "id": "sq_ar_1_q1",
+      "type": "true_false",
+      "question": "Research generally supports the folk saying 'opposites attract' for long-term values, attitudes, and personality.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Mere Exposure Effect and Perceptual Fluency",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Bystander Apathy Effect",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Groupthink and normative conformity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Deindividuation caused by darkness",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Repeated incidental sightings in the library established mere exposure; the brain processes familiar faces with greater cognitive ease (perceptual fluency), producing subtle positive affect.",
-      "xpReward": 20,
+      "explanation": "False. Similarity—in attitudes, values, background, and communication—is one of the most robust predictors of lasting attraction.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_ar_1_q2",
+      "type": "multiple_choice",
+      "question": "In Festinger, Schachter, and Back's Westgate West housing study, which residents were MOST likely to become close friends?",
+      "options": [
+        { "id": "a", "text": "Those living in apartments next door or near shared stairways/mailboxes (functional distance)", "isCorrect": true },
+        { "id": "b", "text": "Those living at opposite ends of the complex", "isCorrect": false },
+        { "id": "c", "text": "Those with identical birthdays", "isCorrect": false },
+        { "id": "d", "text": "Those who never crossed paths", "isCorrect": false }
+      ],
+      "explanation": "Functional distance—how often architectural layout causes people to cross paths—strongly predicts friendship and attraction.",
+      "xpReward": 15,
+      "difficulty": 1
+    },
+    {
+      "id": "sq_ar_1_q3",
+      "type": "multiple_choice",
+      "question": "What did Dutton and Aron's Capilano suspension bridge study demonstrate about passionate attraction?",
+      "options": [
+        { "id": "a", "text": "Excitation transfer—physiological arousal from crossing a swaying bridge was partially misattributed as romantic attraction to an attractive interviewer", "isCorrect": true },
+        { "id": "b", "text": "Fear of heights completely destroys attraction", "isCorrect": false },
+        { "id": "c", "text": "Only sturdy low bridges spark romance", "isCorrect": false },
+        { "id": "d", "text": "Companionate love forms in 30 seconds", "isCorrect": false }
+      ],
+      "explanation": "Misattribution of physiological arousal can amplify initial romantic spark.",
+      "xpReward": 15,
       "difficulty": 2
     },
     {
-      "id": "sq1_q2",
+      "id": "sq_ar_1_q4",
       "type": "multiple_choice",
-      "question": "Case Continuation: Participant Maya (24) is interacting with Liam. When Liam expresses passionate support for animal rights and classical literature—identical to Maya's own stated passions—Maya's galvanic skin response stabilizes and she rates Liam with the highest score of the evening. According to Donn Byrne's Law of Attraction (Chapter 1), what psychological reward drove this reaction?",
+      "question": "In Robert Sternberg's Triangular Theory of Love, which combination of components defines 'consummate love'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Consensual validation: shared attitudes confirmed her worldview and enhanced self-esteem",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Extreme misattribution of physiological fear",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Social loafing and free-riding",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Compliance with perceived legitimate authority",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Intimacy + Passion + Commitment", "isCorrect": true },
+        { "id": "b", "text": "Passion + Commitment without Intimacy", "isCorrect": false },
+        { "id": "c", "text": "Intimacy alone", "isCorrect": false },
+        { "id": "d", "text": "Commitment alone", "isCorrect": false }
       ],
-      "explanation": "Byrne's Law states that attraction is a linear function of shared attitudes; consensual validation reassures the individual of their own competence and correctness.",
-      "xpReward": 20,
-      "difficulty": 2
+      "explanation": "Consummate love integrates all three vertices: emotional closeness, romantic passion, and enduring commitment.",
+      "xpReward": 15,
+      "difficulty": 1
     },
     {
-      "id": "sq1_q3",
+      "id": "sq_ar_1_q5",
       "type": "multiple_choice",
-      "question": "Case Continuation: The researchers introduce an olfactory component: participants sniff unperfumed T-shirts worn by opposite-sex participants for two nights. Naturally cycling female participants overwhelmingly rank the shirts of men whose Major Histocompatibility Complex (MHC) genes are dissimilar from their own as smelling 'clean, masculine, and intoxicating.' What evolutionary benefit explains this preference (Wedekind, 1995; Chapter 2)?",
+      "question": "How does Robert Zajonc's 'mere exposure effect' explain why familiarity breeds fondness?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It guarantees that the partner will have high financial income",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "It prevents inbreeding and endows potential offspring with a broader, more robust immunocompetence against pathogens",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "It forces both partners to adopt identical political views",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It activates the vestibular balance system",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Repeated neutral exposure increases perceptual fluency and safety, boosting positive liking—unless initial hostility exists", "isCorrect": true },
+        { "id": "b", "text": "Familiarity always breeds contempt", "isCorrect": false },
+        { "id": "c", "text": "People only like strangers they see once", "isCorrect": false },
+        { "id": "d", "text": "Exposure works only for food, never faces", "isCorrect": false }
       ],
-      "explanation": "MHC dissimilarity promotes genetic diversity in offspring immune defenses and functions as an evolved incest-avoidance mechanism.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q4",
-      "type": "multiple_choice",
-      "question": "Case Continuation: Two female participants are taking oral hormonal contraceptives. Unlike the naturally ovulating women, they rate the shirts of MHC-similar men as most pleasant. What evolutionary explanation from Chapter 2 accounts for this reversal?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Hormonal birth control mimics the physiological state of pregnancy, biologically shifting preferences toward kin for family support and safety",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The birth control pill permanently destroys the olfactory olfactory bulb",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "MHC genes mutate within 20 minutes of taking medication",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Synthetic hormones eliminate all human social preferences",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Oral contraceptives simulate pregnancy, shifting adaptive female preferences from dissimilar mating genetics toward kin-like genetic similarity for protective caregiving.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q5",
-      "type": "multiple_choice",
-      "question": "Case Continuation: During the post-event mixer, participant Derek experiences racing heartbeats, sleeplessness, and compulsive checking of his phone after matching with Sophia. Brain imaging reveals massive activation in his Ventral Tegmental Area (VTA) and depleted serotonin. According to Helen Fisher and Donatella Marazziti (Chapter 2), which stage of romantic neurochemistry is Derek undergoing?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Deep Oxytocin Attachment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Dopamine-driven Romantic Attraction (infatuation with OCD-like obsession)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Pure Testosterone-driven Lust without romance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Post-Traumatic Growth phase",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Elevated dopamine in the VTA coupled with depleted serotonin produces the obsessive focus, euphoria, and craving characteristic of early romantic attraction.",
-      "xpReward": 20,
-      "difficulty": 2
-    },
-    {
-      "id": "sq1_q6",
-      "type": "multiple_choice",
-      "question": "Case Synthesis: Across the 40 participants, final pairing data shows that participants consistently matched with partners who possessed comparable perceived physical attractiveness. According to Chapter 1, what foundational hypothesis in relationship science does this real-world pairing confirm?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Matching Hypothesis (Walster et al., 1966)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Fundamental Attribution Error",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Frustration-Aggression Hypothesis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Autokinetic Effect",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Matching Hypothesis demonstrates that while individuals desire highly attractive mates, realistic relationship formation occurs between individuals of similar perceived attractiveness to balance rejection risk.",
-      "xpReward": 20,
-      "difficulty": 2
+      "explanation": "Smooth cognitive processing of familiar faces and voices generates warm liking.",
+      "xpReward": 15,
+      "difficulty": 1
     }
   ]
 }

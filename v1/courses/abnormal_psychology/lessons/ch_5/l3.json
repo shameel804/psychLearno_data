@@ -1,140 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_5",
-  "title": "Etiology: Dopamine, Glutamate & Neurodevelopment",
-  "description": "Deconstruct mesolimbic vs mesocortical dopamine pathways, NMDA hypofunction, adolescent C4 synaptic pruning, and ventriculomegaly.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Neurobiology & Genetics",
+  "title": "Genetics, Aberrant Salience & Neurodevelopment",
+  "description": "Examine dopamine/glutamate mechanisms, synaptic pruning, and environmental risk factors.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Etiology & Brain",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Dopamine Hypothesis & Pathway Divergence 🧠",
-      "content": "# The Neurochemistry of Psychosis\n\nThe classical **Dopamine Hypothesis** arose from two key pharmacological discoveries:\n1. Drugs that block dopamine D2 receptors (e.g., chlorpromazine, haloperidol) alleviate positive psychotic symptoms.\n2. Drugs that elevate dopamine transmission (e.g., amphetamines, L-DOPA) can induce florid paranoid psychosis in healthy individuals.\n\n### The Modern Pathway Divergence:\nContemporary neuroscience proves that dopamine is not uniformly elevated throughout the brain; rather, there is an anatomical **imbalance across distinct pathways**:\n\n```\n[ Mesolimbic Pathway (VTA → Nucleus Accumbens) ]   ===> HYPERACTIVE Dopamine (Positive Symptoms: Hallucinations / Delusions)\n[ Mesocortical Pathway (VTA → Prefrontal Cortex) ] ===> HYPOACTIVE Dopamine  (Negative & Cognitive Symptoms)\n```\n\n* **Aberrant Salience**: Hyperactive mesolimbic dopamine firing causes the brain to assign intense, urgent personal significance (**salience**) to irrelevant neutral environmental stimuli (e.g., a parked red car), driving delusional explanations."
+      "title": "Strong Genetics—Yet Not 100% Genetic",
+      "content": "Schizophrenia runs strongly in families: if an identical (MZ) twin has schizophrenia, the co-twin's risk is roughly 45–50% (vs. ~1% in the general population). Because MZ twins share 100% of DNA yet aren't 100% concordant, environment and development clearly interact with polygenic risk!"
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Mesolimbic vs. Mesocortical ⚡",
-      "content": "",
-      "quizData": {
-        "id": "q_ch5_l3_1",
-        "type": "multiple_choice",
-        "question": "According to the refined dopamine pathway model of schizophrenia, which neurochemical state produces negative and cognitive symptoms?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Hypoactive dopamine transmission in the mesocortical pathway projecting to the prefrontal cortex",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Massive hyperactive dopamine release in the visual retina",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Total absence of all acetylcholine in the neuromuscular junction",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Complete necrosis of the spinal cord",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Hypoactive dopaminergic signaling in prefrontal mesocortical projections underlies cognitive deficits and negative symptoms, while mesolimbic hyperactivity generates positive symptoms.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Beyond Dopamine: Glutamate & NMDA Hypofunction 🔬",
-      "content": "## The Upstream Conductor: Glutamate\n\nWhile dopamine explains the acute psychotic alarm, **Glutamate** is the brain's master excitatory neurotransmitter, operating upstream of dopamine circuits:\n\n### The NMDA Receptor Hypofunction Model:\n* When healthy human volunteers take **Phencyclidine (PCP)** or **Ketamine** (which block **NMDA glutamate receptors**), they develop a clinical presentation that mimics schizophrenia **far more accurately than amphetamines**—including positive hallucinations, profound negative symptoms (apathy, mutism), and severe cognitive disorganization!\n\n### The Cortical Microcircuit Breakdown:\n1. NMDA receptors on inhibitory **GABAergic parvalbumin-positive interneurons** in the prefrontal cortex are structurally hypofunctional.\n2. Because these inhibitory interneurons fail to fire, they lose the ability to brake downstream pyramidal glutamate neurons.\n3. The resulting disinhibited, noisy glutamate firing causes excitotoxic cortical damage and dysregulates downstream brainstem dopamine firing!"
+      "title": "Dopamine Aberrant Salience & Glutamate Hypotheses",
+      "content": "Neurobiology integrates two complementary neurotransmitter stories:\n1. Dopamine & Aberrant Salience (Shitij Kapur): excess striatal dopamine D2 signaling fires inappropriately on neutral cues ('That red car license plate must be a secret warning about ME!'), turning ordinary events into hyper-meaningful delusions; meanwhile, hypoactive frontal dopamine contributes to negative/cognitive symptoms.\n2. Glutamate NMDA hypofunction: drugs like ketamine/PCP block NMDA glutamate receptors and reproduce BOTH positive AND negative/cognitive symptoms."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: NMDA Hypofunction Model 🧪",
-      "content": "",
-      "quizData": {
-        "id": "q_ch5_l3_2",
-        "type": "multiple_choice",
-        "question": "Why did research with NMDA receptor antagonists like PCP and ketamine revolutionize the neurobiology of schizophrenia?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Blocking NMDA receptors reproduces both positive and negative/cognitive symptoms, unlike amphetamine which only mimics positive symptoms",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "PCP immediately cured all schizophrenia patients in early clinical trials",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "NMDA receptors are only found in cardiac muscle tissue",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Glutamate was proven to be biologically non-existent in primates",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "PCP and ketamine uniquely mimic the entire clinical syndrome of schizophrenia, pointing to upstream NMDA glutamate receptor pathology.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "text",
-      "title": "Neurodevelopment: Ventriculomegaly & C4 Pruning 🧬",
-      "content": "## Structural Neuropathology & Adolescent Pruning\n\nSchizophrenia is fundamentally a **neurodevelopmental disorder** with roots reaching back to gestation:\n\n### 1. Structural Brain Alterations\n* **Ventriculomegaly**: Enlargement of the lateral and third ventricles. This is not due to active fluid pressure (hydrocephalus), but represents **ex vacuo enlargement**—cerebrospinal fluid filling the space left by diminished gray matter volume in adjacent cortical and subcortical structures.\n* Gray matter reductions are most pronounced in the **superior temporal gyrus, hippocampus, and prefrontal cortex**.\n\n### 2. Genetics & The Complement C4 Gene\n* Genome-Wide Association Studies (GWAS) pinpointed the Major Histocompatibility Complex (MHC) locus on chromosome 6, specifically the **Complement Component 4 (C4)** gene.\n* During normal human late adolescence, the brain undergoes developmental **synaptic pruning** (microglia eliminate redundant synapses).\n* Over-expression of the C4A allele causes **hyperactive, excessive synaptic pruning**, shearing away excessive dendritic spines across the prefrontal cortex—explaining why schizophrenia symptoms typically erupt in late teens to early twenties!"
-    },
-    {
-      "id": "s_l3_6",
-      "type": "quiz",
-      "title": "Quick Check: The C4 Pruning Model ✂️",
-      "content": "",
-      "quizData": {
-        "id": "q_ch5_l3_3",
-        "type": "multiple_choice",
-        "question": "How does excessive genetic expression of Complement Component 4 (C4) explain the typical emergence of schizophrenia in late adolescence?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "It triggers hyperactive, excessive synaptic pruning during late adolescent brain maturation, destroying cortical synaptic connections",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "It prevents the liver from synthesizing dietary glucose",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "It causes skull bones to fuse prematurely at birth",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It turns cerebrospinal fluid into pure serotonin",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "C4 tags synapses for elimination by microglia. Overactive C4 leads to excessive pruning during late adolescence, precipitating clinical onset.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_7",
+      "id": "s3",
       "type": "tip",
-      "title": "Pro Tip: Environmental Two-Hit Model 🥊",
-      "content": "## The Two-Hit Neurodevelopmental Hypothesis\n\n* **Hit 1 (Early Development)**: Genetic vulnerability (e.g., C4 overexpression, 22q11 deletion) combined with prenatal insults (maternal infection, nutritional famine, obstetric hypoxia) disrupts early neural wiring.\n* **Hit 2 (Late Adolescence)**: Adolescent hormonal surges, heavy cannabis consumption (which accelerates psychotic onset in vulnerable genotypes), and acute social stress trigger the full clinical break."
+      "title": "Neurodevelopmental Two-Hit Model & Synaptic Pruning",
+      "content": "Why do symptoms usually emerge in late adolescence or early 20s? The neurodevelopmental model combines:\n- Early vulnerabilities: prenatal viral/nutritional stress, obstetric hypoxia, and excess adolescent synaptic pruning (linked to complement C4 immune genes).\n- Second-hit triggers: severe chronic social stress, urban adversity, or heavy high-THC cannabis use in genetically vulnerable teens!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Aberrant Salience",
+      "content": "Connect dopamine dysregulation to delusion formation.",
+      "quizData": {
+        "id": "q_ab_ch5_l3_1",
+        "type": "multiple_choice",
+        "question": "What does Shitij Kapur's 'aberrant salience' hypothesis propose happens when striatal dopamine fires excessively in psychosis?",
+        "options": [
+          { "id": "a", "text": "Ordinary neutral stimuli (a passing car, a stranger's cough) feel intensely urgent and meaningful, prompting delusions to explain why", "isCorrect": true },
+          { "id": "b", "text": "Dopamine erases all sensory perception", "isCorrect": false },
+          { "id": "c", "text": "People ignore all threats completely", "isCorrect": false },
+          { "id": "d", "text": "Parenting style alone causes hallucinations", "isCorrect": false }
+        ],
+        "explanation": "Delusions act as top-down stories constructed to make sense of misfiring dopamine salience signals.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Structural Brain Findings",
+      "content": "Group MRI studies show slightly enlarged lateral ventricles and modest prefrontal/temporal gray-matter thinning in schizophrenia—though again with huge individual overlap."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Reject the 'Schizophrenogenic Mother' Myth",
+      "content": "Mid-20th-century theorists cruelly blamed cold mothers for causing schizophrenia—a completely debunked myth replaced by biological-developmental science."
     }
   ]
 }

@@ -1,670 +1,284 @@
 {
   "id": "quiz_ch_5",
   "chapterId": "ch_5",
-  "title": "Chapter 5 Mastery Quiz: Groupthink & Group Polarization",
-  "description": "Demonstrate comprehensive mastery of Stoner's risky shift, Moscovici's polarization, Janis's groupthink symptoms, the hidden profile paradigm, and debiasing architectures.",
+  "title": "Chapter 5 Mastery Quiz",
+  "description": "Test your knowledge of Latané and Darley's 5-step model, pluralistic ignorance, diffusion of responsibility, empathy-altruism, and upstander action.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch5_q1",
+      "id": "q_gb_ch5_1",
       "type": "multiple_choice",
-      "question": "What surprising phenomenon was discovered by James Stoner (1961) in his MIT master's thesis on collective decision making?",
+      "question": "What did modern historical review (Manning, Levine, & Collins, 2007) reveal about the famous 1964 Kitty Genovese story?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Risky Shift (groups make decisions that are significantly more willing to embrace risk than the average of individual choices)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Groups always make identical choices to the oldest member",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Groups are incapable of reaching agreement on any financial scenario",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Individual decision makers always take greater risks than groups",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The '38 silent passive witnesses' headline was exaggerated; few could see clearly, several shouted or called police, and a neighbor comforted her", "isCorrect": true },
+        { "id": "b", "text": "All 38 neighbors watched clearly from front-row chairs and laughed", "isCorrect": false },
+        { "id": "c", "text": "The bystander effect never occurs in laboratory experiments", "isCorrect": false },
+        { "id": "d", "text": "Kitty Genovese was part of a psychology experiment", "isCorrect": false }
       ],
-      "explanation": "Stoner discovered that group discussion shifted collective decisions toward higher risk tolerance.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q2",
-      "type": "multiple_choice",
-      "question": "Which survey instrument did Wallach, Kogan, and Bem (1962) utilize to test the risky shift across diverse hypothetical life decisions?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Choice Dilemmas Questionnaire (CDQ)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Stanford Binet IQ Test",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Minnesota Multiphasic Personality Inventory",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Implicit Association Test",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Choice Dilemmas Questionnaire presented life-choice dilemmas assessing probability thresholds.",
+      "explanation": "While the newspaper parable was flawed, Latané and Darley's experimental work uncovered real mechanisms of group inhibition.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q3",
+      "id": "q_gb_ch5_2",
       "type": "multiple_choice",
-      "question": "How did Serge Moscovici and Marisa Zavalloni (1969) redefine Stoner's risky shift?",
+      "question": "In Latané and Darley's 5-step bystander model, what is Step 2?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "As Group Polarization (discussion strengthens the pre-existing average tendency of members, toward either risk OR caution)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "As a purely mathematical error in statistical variance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "As an artifact found only in American undergraduate males",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "As proof that all human groups are inherently destructive",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Interpreting the event as an emergency", "isCorrect": true },
+        { "id": "b", "text": "Assuming personal responsibility", "isCorrect": false },
+        { "id": "c", "text": "Knowing how to perform CPR", "isCorrect": false },
+        { "id": "d", "text": "Receiving a medal afterward", "isCorrect": false }
       ],
-      "explanation": "Moscovici & Zavalloni proved that groups polarize toward whatever initial direction the group leaned.",
+      "explanation": "The 5 steps are: (1) Notice, (2) Interpret as emergency, (3) Assume responsibility, (4) Know how to help, (5) Decide to act.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q4",
+      "id": "q_gb_ch5_3",
       "type": "multiple_choice",
-      "question": "In Persuasive Arguments Theory (PAT), what drives the polarization of opinions during group discussion?",
+      "question": "Which step in Latané and Darley's model is most directly disrupted by 'pluralistic ignorance'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Exposure to a disproportionate pool of novel, compelling arguments supporting the dominant initial inclination",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Direct physical threats made by the group leader",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Hypnotic induction caused by prolonged eye contact",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Depletion of blood glucose in the frontal lobes",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Step 2: Interpreting an ambiguous situation as an emergency", "isCorrect": true },
+        { "id": "b", "text": "Step 4: Physical CPR training", "isCorrect": false },
+        { "id": "c", "text": "Step 1: Having functional eyesight", "isCorrect": false },
+        { "id": "d", "text": "Step 5: Dialing 911 after deciding", "isCorrect": false }
       ],
-      "explanation": "Hearing novel arguments favoring the prevailing viewpoint intellectually convinces members to adopt more extreme positions.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q5",
-      "type": "multiple_choice",
-      "question": "According to Social Comparison Theory, why do individuals adopt more extreme positions during group discussions?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "To be perceived favorably as exemplary, virtuous representatives of the group's core values",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Because they want to be ejected from the group",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "To confuse opposing debaters with erratic logic",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because they forget their original opinions",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Social comparison drives members to position themselves slightly ahead of the group norm to claim social virtue.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q6",
-      "type": "multiple_choice",
-      "question": "Who authored the 1972 classic 'Victims of Groupthink' analyzing historical political and military fiascoes?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Irving Janis",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Stanley Milgram",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Robert Cialdini",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Philip Zimbardo",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Irving Janis pioneered the concept and systematic study of Groupthink in 1972.",
+      "explanation": "Seeing others keep calm leads each bystander to misinterpret an ambiguous event as harmless.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q7",
+      "id": "q_gb_ch5_4",
       "type": "multiple_choice",
-      "question": "Which historical fiasco did Irving Janis analyze where President Kennedy's advisors approved a disastrous amphibious invasion of Cuba?",
+      "question": "In Latané and Darley's smoke-filled room experiment, what percentage of participants reported the smoke when sitting ALONE vs. with two calm confederates?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Bay of Pigs Invasion (1961)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Battle of Waterloo (1815)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Cuban Missile Crisis (1962)",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Suez Canal Crisis (1956)",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "75% alone vs. only 10% with two calm confederates", "isCorrect": true },
+        { "id": "b", "text": "10% alone vs. 90% in groups", "isCorrect": false },
+        { "id": "c", "text": "100% in both conditions", "isCorrect": false },
+        { "id": "d", "text": "0% in both conditions", "isCorrect": false }
       ],
-      "explanation": "Janis used the Bay of Pigs invasion as the quintessential case study of groupthink among brilliant leaders.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q8",
-      "type": "multiple_choice",
-      "question": "Which of the following is NOT an antecedent condition of Groupthink identified by Janis?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A leader who remains strictly neutral and encourages external audits",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "High in-group cohesiveness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Insulation of the group from outside experts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "High stress from external threats and tight time constraints",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "A neutral leader who encourages external audits prevents groupthink rather than causing it.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q9",
-      "type": "multiple_choice",
-      "question": "What is the 'Illusion of Invulnerability' in Janis's groupthink taxonomy?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Excessive optimism that leads members to ignore obvious dangers and take extreme risks",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Believing one is physically immune to bullet wounds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Thinking that all out-groups are friendly allies",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Assuming the group is financially broke",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The illusion of invulnerability creates reckless over-confidence, causing groups to disregard glaring risks.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q10",
-      "type": "multiple_choice",
-      "question": "Which symptom of Groupthink involves members actively explaining away warnings or contradictory evidence rather than questioning their course of action?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Collective Rationalization",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Social Compensation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Deindividuation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Sucker Effect",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Collective rationalization involves fabricating justifications to discount legitimate warnings.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q11",
-      "type": "multiple_choice",
-      "question": "What is 'Self-Censorship' in group decision making?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Group members voluntarily withholding their own doubts, objections, and counterarguments to maintain harmony",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The government banning controversial books",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Deleting text messages after reading them",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Forgetting what you wanted to say in a meeting",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Self-censorship occurs when members suppress their misgivings to avoid rocking the boat.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q12",
-      "type": "multiple_choice",
-      "question": "What is the 'Illusion of Unanimity' in Janis's model?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The false belief that everyone agrees with the decision, created because dissenting members remain silent",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A legal contract signed by every citizen in a country",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A psychological state where all members share identical DNA",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "When a vote ends in a perfect tie",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Silence is misconstrued as consensus, reinforcing the illusion that the group is in 100% agreement.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q13",
-      "type": "multiple_choice",
-      "question": "What is a 'Self-Appointed Mindguard' in Janis's groupthink taxonomy?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A member who takes it upon themselves to shield the leader and group from contradictory information or dissent",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "An armed bodyguard protecting physical premises",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A licensed clinical psychotherapist",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A designated software firewall",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Mindguards actively suppress or filter out dissenting data to keep leadership insulated.",
+      "explanation": "Social comparison with impassive peers dramatically suppressed emergency interpretation.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q14",
+      "id": "q_gb_ch5_5",
       "type": "multiple_choice",
-      "question": "What mechanical defect caused the 1986 Space Shuttle Challenger explosion, which engineers unsuccessfully warned managers about?",
+      "question": "Which mechanism explained why helping dropped from 85% (alone) to 31% (believing 4 others heard) in Darley and Latané's intercom seizure study?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Failure of the rubber O-ring seals in the solid rocket boosters due to freezing temperatures",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A cracked cockpit windshield",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Failure of the main landing gear tires",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An electrical short in the galley microwave",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Diffusion of responsibility", "isCorrect": true },
+        { "id": "b", "text": "Facial pluralistic ignorance", "isCorrect": false },
+        { "id": "c", "text": "Social facilitation of dominant speech", "isCorrect": false },
+        { "id": "d", "text": "Group polarization", "isCorrect": false }
       ],
-      "explanation": "The O-ring seals lost elasticity in the freezing cold, permitting hot combustion gases to escape.",
+      "explanation": "When people think others also hear an unmistakable emergency, personal responsibility feels shared and diluted.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q15",
-      "type": "multiple_choice",
-      "question": "What phrase did Morton Thiokol executive Jerald Mason tell VP Robert Lund to force agreement on the Challenger launch?",
+      "id": "q_gb_ch5_6",
+      "type": "true_false",
+      "question": "Participants who failed to leave their booth during Darley and Latané's seizure study showed signs of anxiety and concern afterward, indicating social paralysis rather than cold apathy.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'Take off your engineering hat and put on your management hat.'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "'You are fired effective immediately.'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "'The President has ordered this launch.'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "'Let's flip a coin to decide.'",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Mason explicitly urged Lund to ignore physical engineering data and prioritize commercial/managerial interests.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q16",
-      "type": "multiple_choice",
-      "question": "What is the 'Hidden Profile Paradigm' introduced by Garold Stasser and William Titus (1985)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "An experimental setup where the best decision option can only be detected if members pool their unshared, unique information",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A method for encrypting personal user profiles on social media",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A clinical diagnostic tool for detecting hidden sociopathy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A secret ballot voting machine",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "A hidden profile exists when individual fragments look misleading, but collective pooling reveals the superior choice.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q17",
-      "type": "multiple_choice",
-      "question": "Why does the 'Common Knowledge Effect' cause groups to discuss shared information rather than unshared information?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Shared facts are statistically more likely to be retrieved, and mentioning them brings mutual social validation and perceived competence",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Unshared facts are illegal to disclose under federal trade secret laws",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Group members are genetically incapable of remembering unshared data",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Shared information is always more objectively true",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Shared data is statistically sampled more frequently and offers mutual validation, while unshared data meets skepticism.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q18",
-      "type": "multiple_choice",
-      "question": "What did Charlan Nemeth (2001) discover regarding authentic dissent vs. role-playing Devil's Advocacy in groups?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Authentic dissent stimulates divergent thinking and superior problem-solving, whereas artificial devil's advocacy is easily dismissed",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Role-playing is vastly superior because it causes zero interpersonal friction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Authentic dissent causes permanent group dissolution in 95% of cases",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is zero measurable cognitive difference between the two",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Nemeth proved that genuine conviction in dissent forces groups to reconsider multiple alternatives seriously.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q19",
-      "type": "multiple_choice",
-      "question": "In the Nominal Group Technique (NGT), how are ideas evaluated and prioritized in the final step?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Through private, independent rank-order voting aggregated mathematically",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "By open voice acclimation led by the senior executive",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "By selecting whichever idea was proposed first",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Through a random lottery draw",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "NGT concludes with private, independent rank-voting to prevent public conformity pressures.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q20",
-      "type": "multiple_choice",
-      "question": "What is the defining feature of the Delphi Method developed by Dalkey and Helmer (1963)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Geographically dispersed experts provide anonymous feedback across multiple rounds through a central facilitator without ever meeting face-to-face",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Participants must drink Greek wine before debating military strategy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Decisions are made by consulting ancient astronomical charts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All participants are required to shout their opinions simultaneously",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Delphi Method achieves expert consensus anonymously through iterative questionnaires, stripping away status and peer pressure.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q21",
-      "type": "multiple_choice",
-      "question": "In Gary Klein's (2007) 'Pre-Mortem' technique, what premise are group members instructed to accept before beginning the exercise?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They must assume that the proposed plan has ALREADY been implemented and resulted in an absolute, catastrophic failure",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They must assume that the company has won an international innovation award",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They must assume all competitors have declared bankruptcy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They must assume they have only 24 hours to live",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The Pre-Mortem uses prospective hindsight: assuming failure has already happened unlocks candid generation of risk factors.",
+      "explanation": "True. Physiological arousal and nervous questioning showed they cared, yet felt conflicted and frozen.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q22",
+      "id": "q_gb_ch5_7",
       "type": "multiple_choice",
-      "question": "Why is the Pre-Mortem technique so effective at overcoming Groupthink in corporate settings?",
+      "question": "What did Richard Philpot and Mark Levine's (2020) study of 219 real-world CCTV street conflicts find?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It flips the social incentive: identifying flaws becomes a celebrated demonstration of foresight rather than an act of disloyalty",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It requires the immediate termination of the project manager",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It eliminates the need for financial budgets",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It replaces human managers with artificial intelligence algorithms",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "In 91% of real public conflicts, at least one bystander intervened to help", "isCorrect": true },
+        { "id": "b", "text": "Nobody ever helped in any real-world video", "isCorrect": false },
+        { "id": "c", "text": "Helping occurred only when 1 person was present", "isCorrect": false },
+        { "id": "d", "text": "Bystanders attacked victims in 80% of cases", "isCorrect": false }
       ],
-      "explanation": "Pre-mortems legitimize criticism, making the identification of failure points a high-status contribution.",
+      "explanation": "In real public emergencies, larger crowds often increase the chance that at least one person steps in!",
       "xpReward": 10,
       "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch5_8",
+      "type": "multiple_choice",
+      "question": "According to Peter Fischer's meta-analysis, when does the classic bystander effect shrink or even REVERSE?",
+      "options": [
+        { "id": "a", "text": "In clear, high-danger emergencies where extra bystanders provide physical safety and backup", "isCorrect": true },
+        { "id": "b", "text": "In ambiguous, mild, non-dangerous situations", "isCorrect": false },
+        { "id": "c", "text": "When everyone wears noise-canceling headphones", "isCorrect": false },
+        { "id": "d", "text": "When nobody knows how to call 911", "isCorrect": false }
+      ],
+      "explanation": "High unambiguous danger lowers pluralistic ignorance and makes fellow bystanders valuable allies.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch5_9",
+      "type": "multiple_choice",
+      "question": "In Darley and Batson's (1973) Good Samaritan experiment with seminary students, what predicted whether a student stopped to help a groaning stranger?",
+      "options": [
+        { "id": "a", "text": "Whether the student was in a hurry (running late vs. having spare time)", "isCorrect": true },
+        { "id": "b", "text": "Whether they were preparing a talk on the Good Samaritan parable", "isCorrect": false },
+        { "id": "c", "text": "Their personal religiosity orientation score", "isCorrect": false },
+        { "id": "d", "text": "Their age in months", "isCorrect": false }
+      ],
+      "explanation": "Time pressure (63% unhurried vs. 10% late) overwhelmed moral topic priming and personality.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch5_10",
+      "type": "multiple_choice",
+      "question": "What does C. Daniel Batson's Empathy-Altruism Hypothesis claim?",
+      "options": [
+        { "id": "a", "text": "When we feel genuine empathic concern for someone in need, we help primarily to relieve their suffering—even if escaping unseen is easy", "isCorrect": true },
+        { "id": "b", "text": "All helping is strictly selfish egoism", "isCorrect": false },
+        { "id": "c", "text": "Empathy prevents people from helping", "isCorrect": false },
+        { "id": "d", "text": "People only help when paid cash", "isCorrect": false }
+      ],
+      "explanation": "High empathy motivates true other-oriented altruism, whereas low empathy triggers egoistic escape when possible.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch5_11",
+      "type": "multiple_choice",
+      "question": "In Mark Levine's soccer-shirt study, how did priming fans to think of their shared love of football (rather than rival team loyalty) affect helping a fallen jogger?",
+      "options": [
+        { "id": "a", "text": "Helping expanded across team lines—fans helped the rival-shirt jogger just like an ingroup member", "isCorrect": true },
+        { "id": "b", "text": "Helping dropped to zero for all joggers", "isCorrect": false },
+        { "id": "c", "text": "Only Manchester United fans could run", "isCorrect": false },
+        { "id": "d", "text": "Fans started fighting the jogger", "isCorrect": false }
+      ],
+      "explanation": "Expanding inclusive social identity turns former outgroup members into 'one of us' worthy of aid.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_gb_ch5_12",
+      "type": "true_false",
+      "question": "Simply teaching students about the bystander effect in psychology lectures measurably increases their likelihood of helping in later real-life situations.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Beaman et al. (1978) showed awareness of bystander barriers doubled real-world helping weeks later!",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch5_13",
+      "type": "multiple_choice",
+      "question": "If you collapse or witness someone collapsing in a crowded plaza, what is the best way to defeat diffusion of responsibility?",
+      "options": [
+        { "id": "a", "text": "Point directly to one specific person by clothing/eye contact and give a clear command ('You in the green jacket, call 911!')", "isCorrect": true },
+        { "id": "b", "text": "Yell vaguely 'Someone do something!' into the air", "isCorrect": false },
+        { "id": "c", "text": "Wait silently for 10 minutes", "isCorrect": false },
+        { "id": "d", "text": "Film a video for social media first", "isCorrect": false }
+      ],
+      "explanation": "Assigning explicit individual responsibility eliminates ambiguity and spurs immediate action.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch5_14",
+      "type": "multiple_choice",
+      "question": "In the '5 D's' of bystander intervention, what does 'Delegate' mean?",
+      "options": [
+        { "id": "a", "text": "Enlisting a third party—such as a transit driver, store manager, security, or a specific bystander—to help intervene or call aid", "isCorrect": true },
+        { "id": "b", "text": "Walking away and assuming someone else will notice", "isCorrect": false },
+        { "id": "c", "text": "Escalating into a fistfight alone", "isCorrect": false },
+        { "id": "d", "text": "Waiting until the next day", "isCorrect": false }
+      ],
+      "explanation": "Delegating empowers bystanders who feel unsafe intervening directly.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch5_15",
+      "type": "multiple_choice",
+      "question": "Why does 'evaluation apprehension' (Step 5) sometimes keep bystanders from stepping forward?",
+      "options": [
+        { "id": "a", "text": "Fear of looking foolish, overreacting, or making a mistake in front of watching strangers", "isCorrect": true },
+        { "id": "b", "text": "Not noticing the victim at all", "isCorrect": false },
+        { "id": "c", "text": "Having too much free time", "isCorrect": false },
+        { "id": "d", "text": "Lacking eyesight", "isCorrect": false }
+      ],
+      "explanation": "Audience inhibition makes people hesitant to act boldly until someone breaks the ice.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch5_16",
+      "type": "true_false",
+      "question": "Positive moods ('feel good, do good') consistently increase everyday helping behaviors.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Pleasant mood lowers threat focus and promotes generosity.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch5_17",
+      "type": "multiple_choice",
+      "question": "What does 'Delay' mean in the 5 D's of bystander intervention?",
+      "options": [
+        { "id": "a", "text": "If you couldn't intervene during a fast incident, checking in with the targeted person afterward to offer support and validate their experience", "isCorrect": true },
+        { "id": "b", "text": "Never helping at all", "isCorrect": false },
+        { "id": "c", "text": "Arriving late to appointments on purpose", "isCorrect": false },
+        { "id": "d", "text": "Blaming the victim afterward", "isCorrect": false }
+      ],
+      "explanation": "Post-incident support reminds a targeted person they are not alone and reduces trauma.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch5_18",
+      "type": "multiple_choice",
+      "question": "How does one brave bystander stepping in affect other bystanders nearby?",
+      "options": [
+        { "id": "a", "text": "It breaks pluralistic ignorance and often triggers a cascade of other bystanders joining in to help", "isCorrect": true },
+        { "id": "b", "text": "It forces everyone else to run away", "isCorrect": false },
+        { "id": "c", "text": "It increases diffusion of responsibility", "isCorrect": false },
+        { "id": "d", "text": "It makes the emergency invisible", "isCorrect": false }
+      ],
+      "explanation": "Just as one dissenter breaks Asch conformity, one upstander establishes a new prosocial norm.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch5_19",
+      "type": "multiple_choice",
+      "question": "Why is taking CPR/first-aid training or practicing bystander scripts effective against bystander inaction?",
+      "options": [
+        { "id": "a", "text": "It directly resolves Step 4 (knowing how to help) and lowers Step 5 anxiety about making errors", "isCorrect": true },
+        { "id": "b", "text": "It prevents you from ever noticing emergencies", "isCorrect": false },
+        { "id": "c", "text": "It increases pluralistic ignorance", "isCorrect": false },
+        { "id": "d", "text": "It eliminates all time pressure", "isCorrect": false }
+      ],
+      "explanation": "Rehearsed competence turns intentions into swift action under stress.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_gb_ch5_20",
+      "type": "multiple_choice",
+      "question": "According to Ervin Staub, how is everyday 'moral courage' cultivated?",
+      "options": [
+        { "id": "a", "text": "Through practicing small prosocial acts and speaking up early, which builds confidence and responsibility for larger crises", "isCorrect": true },
+        { "id": "b", "text": "By staying silent on minor injustices until a massive catastrophe happens", "isCorrect": false },
+        { "id": "c", "text": "By avoiding all strangers permanently", "isCorrect": false },
+        { "id": "d", "text": "Only through genetic inheritance", "isCorrect": false }
+      ],
+      "explanation": "Active bystandership is a learnable habit strengthened through repeated practice.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

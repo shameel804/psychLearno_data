@@ -1,670 +1,282 @@
 {
   "id": "quiz_ch_5",
   "chapterId": "ch_5",
-  "title": "Chapter 5 Mastery Quiz: Humanistic & Existential",
-  "description": "Test your knowledge of Rogers, Maslow, Self-Determination Theory, and Frankl's Logotherapy.",
+  "title": "Chapter 5 Mastery Quiz",
+  "description": "Test your knowledge of Maslow, Rogers, Frankl, Terror Management, Self-Determination Theory, Kelly, and McAdams's narrative identity.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch5_q1",
+      "id": "q_pp_ch5_1",
       "type": "multiple_choice",
-      "question": "Why was humanistic psychology referred to as the 'Third Force' in psychology?",
+      "question": "Why was humanistic psychology called the 'Third Force' in 20th-century psychology?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Because it combined physics, chemistry, and biology",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Because it offered an optimistic alternative to both Freudian psychoanalysis and behaviorist reductionism",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Because it only studied three personality dimensions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because it was founded by three military officers",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "It offered an optimistic, growth-oriented alternative to both classical psychoanalysis and strict behaviorism", "isCorrect": true },
+        { "id": "b", "text": "It studied only three Big Five traits", "isCorrect": false },
+        { "id": "c", "text": "It rejected human consciousness completely", "isCorrect": false },
+        { "id": "d", "text": "It focused solely on animal conditioning", "isCorrect": false }
       ],
-      "explanation": "Humanism arose as the third major paradigm after psychoanalysis and behaviorism.",
+      "explanation": "Maslow, Rogers, and May emphasized free choice, subjective experience, and human flourishing.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q2",
-      "type": "multiple_choice",
-      "question": "In Carl Rogers' theory, what is the innate biological drive toward growth and fulfillment called?",
+      "id": "q_pp_ch5_2",
+      "type": "true_false",
+      "question": "Abraham Maslow himself drew a rigid pyramid insisting people can never pursue love, art, or self-actualization until 100% of lower needs are permanently satisfied.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Libidinal Cathexis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Self-Actualizing Tendency",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The Operant Drive",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The ARAS Gating Reflex",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "Rogers posited an organismic self-actualizing tendency that motivates growth and potential fulfillment.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q3",
-      "type": "multiple_choice",
-      "question": "What is the 'Phenomenal Field' in Person-Centered Theory?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "An agricultural field used for sensory deprivation experiments",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "An individual's unique, subjective private world of conscious and unconscious experience",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The total number of external reinforcements available in an environment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The physical brain structures located in the temporal lobe",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "The phenomenal field is the private perceptual reality through which each person views life.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q4",
-      "type": "multiple_choice",
-      "question": "What occurs when there is a large discrepancy between the Real Self and the Ideal Self?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Congruence and self-actualization",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Incongruence, creating anxiety, vulnerability, and defensive distortion",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Immediate eradication of the Superego",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spontaneous high Extraversion",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Incongruence is the painful mismatch between authentic experience (Real Self) and internalized standards (Ideal Self).",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q5",
-      "type": "multiple_choice",
-      "question": "What are 'Conditions of Worth' in Rogerian theory?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Financial requirements to enroll in university",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Parental and social messages indicating that a person is only loved and accepted when meeting specific standards",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Biological genetic preconditions for human speech",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The price of therapy sessions",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Conditions of worth teach children that their value is conditional upon pleasing others.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q6",
-      "type": "multiple_choice",
-      "question": "What is Unconditional Positive Regard (UPR)?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Praising every single bad behavior without boundaries",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Warm, non-judgmental acceptance and prizing of an individual's fundamental human worth",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Continuous monetary payments during clinical treatment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Strict operant behavioral reinforcement",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "UPR provides non-possessive prizing and acceptance, freeing individuals from defensive facades.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q7",
-      "type": "multiple_choice",
-      "question": "Which of the following is an attribute of Carl Rogers' 'Fully Functioning Person'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Rigid adherence to conventional social dogmas",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Existential living (living fully and richly in each present moment)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Total reliance on external authority for all decisions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Suppression of all negative emotions",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Existential living allows the fully functioning person to participate organically in the present moment.",
+      "explanation": "False! Maslow never drew the famous pyramid diagram and explicitly noted that needs overlap dynamically.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q8",
+      "id": "q_pp_ch5_3",
       "type": "multiple_choice",
-      "question": "What need sits at the highest tier of Abraham Maslow's original Hierarchy of Needs?",
+      "question": "What characterizes Mihaly Csikszentmihalyi's state of 'flow'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Physiological Needs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Safety Needs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Esteem Needs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Self-Actualization",
-          "isCorrect": true
-        }
+        { "id": "a", "text": "Effortless, deep absorption in an activity where high skill meets clear challenge and time seems to fly", "isCorrect": true },
+        { "id": "b", "text": "Boredom from tasks that are far too easy", "isCorrect": false },
+        { "id": "c", "text": "Panic from tasks far beyond your ability", "isCorrect": false },
+        { "id": "d", "text": "Passive television watching", "isCorrect": false }
       ],
-      "explanation": "Self-Actualization represents the highest pinnacle of Maslow's hierarchy of needs.",
+      "explanation": "Flow occurs in the sweet spot between boredom and anxiety, echoing Maslow's peak experiences.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q9",
+      "id": "q_pp_ch5_4",
       "type": "multiple_choice",
-      "question": "How do Deficiency Needs (D-Needs) operate in Maslow's motivational model?",
+      "question": "What did Abraham Maslow add above personal self-actualization later in his career?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Through homeostatic tension reduction: a deficit generates tension that drives behavior until satisfied",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They grow stronger the more they are satisfied",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They are only present in wealthy societies",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They have zero biological survival value",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Self-transcendence (dedicating oneself to a cause, community, or truth beyond one's own ego)", "isCorrect": true },
+        { "id": "b", "text": "Financial hoarding", "isCorrect": false },
+        { "id": "c", "text": "Narcissistic fame", "isCorrect": false },
+        { "id": "d", "text": "Behavioral inhibition", "isCorrect": false }
       ],
-      "explanation": "D-Needs (physiological, safety, belonging, esteem) operate like hunger: deprivation creates tension.",
+      "explanation": "Self-transcendence connects personal growth to service and awe beyond the self.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q10",
+      "id": "q_pp_ch5_5",
       "type": "multiple_choice",
-      "question": "What term describes the motivation of self-actualizing individuals pursuing Being-values (B-values like truth and beauty)?",
+      "question": "In Carl Rogers's theory, what is the 'organismic valuing process'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Operant Conditioning",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Metamotivation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Deficiency Drive",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Ego Defense",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "An internal, intuitive compass signaling which experiences genuinely nourish vs. thwart our growth", "isCorrect": true },
+        { "id": "b", "text": "External rules forced by peers", "isCorrect": false },
+        { "id": "c", "text": "Measuring body weight", "isCorrect": false },
+        { "id": "d", "text": "Conditioned fear responses", "isCorrect": false }
       ],
-      "explanation": "Metamotivation (B-motivation) characterizes self-actualizers devoted to growth rather than deficit repair.",
+      "explanation": "Listening to authentic organismic feedback supports congruence and vitality.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q11",
+      "id": "q_pp_ch5_6",
       "type": "multiple_choice",
-      "question": "Which of the following was identified by Maslow as a prominent trait of self-actualizing people?",
+      "question": "What are Carl Rogers's three core conditions for therapeutic and personal growth?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Continuous anxiety about social status",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Problem-centered orientation (devoted to a mission outside oneself)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Complete intolerance for solitude or quiet time",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Blind conformity to cultural peer pressure",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Unconditional positive regard, accurate empathy, and congruence (genuineness)", "isCorrect": true },
+        { "id": "b", "text": "Strict punishment, conditional praise, and aloofness", "isCorrect": false },
+        { "id": "c", "text": "Free association, dream analysis, and hypnosis", "isCorrect": false },
+        { "id": "d", "text": "Financial reward, competition, and status", "isCorrect": false }
       ],
-      "explanation": "Self-actualizers focus on external missions, causes, and problems rather than petty ego defense.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q12",
-      "type": "multiple_choice",
-      "question": "What did Maslow call transcendent moments of intense awe, profound joy, and oceanic unity with the universe?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Peak Experiences",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Cathartic Discharges",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Superego Surges",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Sensory Illusions",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Peak experiences are moments of ecstasy and sublime awe characteristic of self-actualizers.",
+      "explanation": "These three relational conditions create safety for people to drop defensive masks.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q13",
+      "id": "q_pp_ch5_7",
       "type": "multiple_choice",
-      "question": "What is the 'Jonah Complex' in Maslow's writings?",
+      "question": "How did Carl Rogers empirically measure whether client-centered therapy reduced incongruence?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The fear of large marine mammals",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The fear and avoidance of one's own greatness, potential, and destiny",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "An insatiable craving for corporate wealth",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A fixation on oral erogenous zones",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Using the Q-Sort task to track increasing overlap between a client's Real Self and Ideal Self ratings", "isCorrect": true },
+        { "id": "b", "text": "Using Rorschach inkblots exclusively", "isCorrect": false },
+        { "id": "c", "text": "Checking twin DNA", "isCorrect": false },
+        { "id": "d", "text": "Never measuring outcomes at all", "isCorrect": false }
       ],
-      "explanation": "The Jonah complex is the defensive evasion of our highest potentials and responsibilities.",
+      "explanation": "Rogers pioneered recording therapy sessions and quantifying Real–Ideal Self convergence.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q14",
-      "type": "multiple_choice",
-      "question": "Which three universal psychological needs form the foundation of Deci and Ryan's Self-Determination Theory (SDT)?",
+      "id": "q_pp_ch5_8",
+      "type": "true_false",
+      "question": "Unconditional positive regard means approving of harmful behaviors and never setting boundaries.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Power, Affiliation, and Achievement",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Autonomy, Competence, and Relatedness",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Safety, Esteem, and Pleasure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Extraversion, Openness, and Conscientiousness",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
       ],
-      "explanation": "SDT demonstrates that autonomy, competence, and relatedness are fundamental human nutrients.",
+      "explanation": "False. UPR affirms a person's intrinsic human worth while still holding clear behavioral boundaries.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q15",
+      "id": "q_pp_ch5_9",
       "type": "multiple_choice",
-      "question": "In SDT, what does the need for 'Autonomy' specifically mean?",
+      "question": "In Viktor Frankl's existential psychology (logotherapy), what is the primary human motivational force?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Being totally isolated from all other human beings",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Experiencing one's behavior as self-endorsed, volitional, and congruent with personal values",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Accumulating enough wealth to break civil laws",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Having complete genetic dominance over others",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The 'will to meaning'—finding purpose through work, love, and attitude toward unavoidable suffering", "isCorrect": true },
+        { "id": "b", "text": "Pure sexual gratification", "isCorrect": false },
+        { "id": "c", "text": "Avoiding all responsibility", "isCorrect": false },
+        { "id": "d", "text": "Chasing external wealth", "isCorrect": false }
       ],
-      "explanation": "Autonomy means feeling volition and agency\u2014being the author of one's actions rather than a pawn.",
+      "explanation": "Frankl emphasized that having a 'why' to live enables enduring almost any 'how.'",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q16",
+      "id": "q_pp_ch5_10",
       "type": "multiple_choice",
-      "question": "What is 'Introjected Regulation' on the Organismic Integration Continuum?",
+      "question": "According to Terror Management Theory (Greenberg, Solomon, Pyszczynski), what happens when people are subtly reminded of their own mortality ('mortality salience')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Doing an activity for the pure, unadulterated joy of it",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Behaving to avoid internal guilt, shame, or anxiety, or to bolster ego pride",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Behaving purely in response to immediate physical electric shocks",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Total amotivation and behavioral paralysis",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "They cling more strongly to their cultural worldviews and self-esteem buffers to manage existential anxiety", "isCorrect": true },
+        { "id": "b", "text": "They abandon all cultural values immediately", "isCorrect": false },
+        { "id": "c", "text": "They experience zero behavioral change", "isCorrect": false },
+        { "id": "d", "text": "They forget their own names", "isCorrect": false }
       ],
-      "explanation": "Introjected regulation is internally pressured behavior driven by 'shoulds', guilt, and pride.",
+      "explanation": "Symbolic immortality via cultural values and esteem shields against death anxiety.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q17",
+      "id": "q_pp_ch5_11",
       "type": "multiple_choice",
-      "question": "What happens during the 'Overjustification Effect'?",
+      "question": "Which three basic psychological needs define Deci and Ryan's Self-Determination Theory (SDT)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Introducing tangible extrinsic rewards for an already enjoyable task undermines intrinsic motivation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Giving people constructive feedback increases their work speed by 500%",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Paying students money causes spontaneous brain lesions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Extrinsic rewards permanently cure depression",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Autonomy, Competence, and Relatedness", "isCorrect": true },
+        { "id": "b", "text": "Power, Greed, and Status", "isCorrect": false },
+        { "id": "c", "text": "Openness, Extraversion, and Neuroticism", "isCorrect": false },
+        { "id": "d", "text": "Safety, Food, and Shelter only", "isCorrect": false }
       ],
-      "explanation": "Extrinsic incentives can shift the perceived locus of causality from internal passion to external reward.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch5_q18",
-      "type": "multiple_choice",
-      "question": "What was Viktor Frankl's school of psychotherapy named?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Dialectical Behavior Therapy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Logotherapy",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Transactional Analysis",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Primal Scream Therapy",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Frankl founded Logotherapy, focusing on the human search for meaning (logos).",
+      "explanation": "SDT demonstrates these three nutrients drive intrinsic motivation and mental health worldwide.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q19",
+      "id": "q_pp_ch5_12",
       "type": "multiple_choice",
-      "question": "According to Frankl, what are the three members of the 'Tragic Triad'?",
+      "question": "What did Tim Kasser's research find when comparing people who prioritize intrinsic goals (growth, relationships, community) vs. extrinsic goals (fame, image, wealth)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Id, Ego, and Superego",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Pain, Guilt, and Death",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Hunger, Thirst, and Cold",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Past, Present, and Future",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Intrinsic goal pursuit predicts significantly higher vitality and well-being, whereas chasing extrinsic image/wealth predicts lower satisfaction", "isCorrect": true },
+        { "id": "b", "text": "Chasing fame guarantees lasting happiness", "isCorrect": false },
+        { "id": "c", "text": "Intrinsic goals cause depression", "isCorrect": false },
+        { "id": "d", "text": "Both goal types produce identical outcomes", "isCorrect": false }
       ],
-      "explanation": "The tragic triad comprises pain, guilt, and death\u2014inescapable facets of human existence.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch5_q20",
-      "type": "multiple_choice",
-      "question": "What pathway to meaning did Frankl highlight when an individual faces unavoidable, unchangeable suffering?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Creative Values",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Experiential Values",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Attitudinal Values",
-          "isCorrect": true
-        },
-        {
-          "id": "opt4",
-          "text": "Financial Values",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Attitudinal values involve exercising the ultimate freedom: choosing one's attitude in the face of suffering.",
+      "explanation": "Extrinsic pursuits often leave basic SDT needs for autonomy and relatedness unfulfilled.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch5_q21",
-      "type": "multiple_choice",
-      "question": "What term describes the pervasive modern void of boredom, apathy, and nihilism resulting from lack of meaning?",
+      "id": "q_pp_ch5_13",
+      "type": "true_false",
+      "question": "Offering controlling cash rewards for an activity a child already loves for fun can undermine intrinsic motivation (the overjustification effect).",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The Oedipal Stupor",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Existential Vacuum",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The Melancholic Reflex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The Thanatos Sinkhole",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The existential vacuum is the inner emptiness felt when life lacks overarching meaning and purpose.",
+      "explanation": "True. Controlling rewards shift attribution from 'I do this because I love it' to 'I do it for the payoff.'",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch5_q22",
+      "id": "q_pp_ch5_14",
       "type": "multiple_choice",
-      "question": "According to existential psychologist Rollo May, what is authentic courage?",
+      "question": "In George Kelly's Personal Construct Theory, how does he view everyday people?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The total absence of fear or anxiety",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The capacity to move forward and make authentic choices despite experiencing existential anxiety",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Physical muscular dominance over competitors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Blindly obeying military commanders without question",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "As intuitive scientists who build and test bipolar mental 'constructs' (e.g., kind–cruel) to predict and interpret events", "isCorrect": true },
+        { "id": "b", "text": "As passive blank slates conditioned purely by bells", "isCorrect": false },
+        { "id": "c", "text": "As prisoners of unconscious Oedipal drives", "isCorrect": false },
+        { "id": "d", "text": "As identical robots", "isCorrect": false }
       ],
-      "explanation": "Rollo May defined courage not as the absence of anxiety, but as the capacity to act authentically in spite of it.",
+      "explanation": "Kelly's Rep Test maps each person's unique idiographic construct system.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch5_15",
+      "type": "multiple_choice",
+      "question": "In Dan McAdams's narrative identity research, what are the two overarching motivational themes in life stories?",
+      "options": [
+        { "id": "a", "text": "Agency (achievement, autonomy, mastery) and Communion (love, intimacy, belonging)", "isCorrect": true },
+        { "id": "b", "text": "Denial and projection", "isCorrect": false },
+        { "id": "c", "text": "Extraversion and Openness", "isCorrect": false },
+        { "id": "d", "text": "BAS and BIS", "isCorrect": false }
+      ],
+      "explanation": "Thriving life stories weave together both personal agency and warm communion.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch5_16",
+      "type": "multiple_choice",
+      "question": "What is a 'contamination sequence' in McAdams's life-story coding?",
+      "options": [
+        { "id": "a", "text": "A narrative pattern where a positive, happy scene is ruined or spoiled by a negative outcome", "isCorrect": true },
+        { "id": "b", "text": "Turning a painful loss into meaningful growth", "isCorrect": false },
+        { "id": "c", "text": "Catching a cold during an experiment", "isCorrect": false },
+        { "id": "d", "text": "High Conscientiousness", "isCorrect": false }
+      ],
+      "explanation": "Frequent contamination narratives correlate with lower well-being and higher depression.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch5_17",
+      "type": "true_false",
+      "question": "A healthy redemption narrative requires pretending traumatic events weren't painful at all ('toxic positivity').",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": false },
+        { "id": "false", "text": "False", "isCorrect": true }
+      ],
+      "explanation": "False. Authentic redemption acknowledges real pain honestly while integrating subsequent growth and purpose.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch5_18",
+      "type": "multiple_choice",
+      "question": "Which theorist is famous for both 'client-centered therapy' and emphasizing 'congruence' between real self and ideal self?",
+      "options": [
+        { "id": "a", "text": "Carl Rogers", "isCorrect": true },
+        { "id": "b", "text": "Sigmund Freud", "isCorrect": false },
+        { "id": "c", "text": "Hans Eysenck", "isCorrect": false },
+        { "id": "d", "text": "Walter Mischel", "isCorrect": false }
+      ],
+      "explanation": "Carl Rogers pioneered person-centered therapy and empirical outcome measurement.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch5_19",
+      "type": "multiple_choice",
+      "question": "Why does a college freshman who chooses biology out of genuine curiosity usually outperform and feel happier than one pressured by parents into biology?",
+      "options": [
+        { "id": "a", "text": "Higher Autonomy and intrinsic motivation under Self-Determination Theory", "isCorrect": true },
+        { "id": "b", "text": "Because conditions of worth boost flow", "isCorrect": false },
+        { "id": "c", "text": "Because biology requires zero competence", "isCorrect": false },
+        { "id": "d", "text": "Because contamination sequences boost GPA", "isCorrect": false }
+      ],
+      "explanation": "Autonomous endorsement fuels persistence, deeper learning, and vitality.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch5_20",
+      "type": "multiple_choice",
+      "question": "How do humanistic and narrative approaches complement Big Five trait psychology?",
+      "options": [
+        { "id": "a", "text": "Traits describe general behavioral tendencies, while humanistic and narrative approaches explain personal meaning, free choice, and how people author their life stories", "isCorrect": true },
+        { "id": "b", "text": "They prove traits never exist", "isCorrect": false },
+        { "id": "c", "text": "They replace all measurement with astrology", "isCorrect": false },
+        { "id": "d", "text": "They focus exclusively on infant reflexes", "isCorrect": false }
+      ],
+      "explanation": "Integrating traits, adaptations, and life stories captures the whole person.",
+      "xpReward": 10,
+      "difficulty": 1
     }
   ]
 }

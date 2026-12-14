@@ -1,91 +1,46 @@
 {
   "id": "l4",
   "chapterId": "ch_3",
-  "title": "Differential Diagnosis & Medical Mimics",
-  "description": "Differentiate panic disorder from arrhythmias (PSVT), mitral valve prolapse, hyperthyroidism, pheochromocytoma, and substance withdrawal.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Medical Differential",
+  "title": "Inhibitory Learning & Exposure Optimization",
+  "description": "Apply Craske's inhibitory learning strategies — expectancy violation, variability, and applied tension — to clinical phobias.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Exposure Science",
   "slides": [
     {
-      "id": "s_ch3_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Cardiovascular & Endocrine Mimics 🏥",
-      "content": "# Ruling Out Organic Pathologies\n\nBecause panic attacks manifest with violent somatic symptoms, a comprehensive clinical evaluation must rigorously distinguish panic disorder from medical conditions:\n\n### 1. Paroxysmal Supraventricular Tachycardia (PSVT)\n* **Pathology**: An abnormal electrical re-entrant circuit in the heart triggering abrupt ventricular heart rates of 160–220 bpm.\n* **Diagnostic Distinction**: PSVT begins and terminates abruptly with 'light-switch' suddenness (instant on, instant off). Panic tachycardia builds in a rapid crescendo over 2–5 minutes and decelerates gradually.\n* **Assessment**: 24-48 hour Holter cardiac monitor or event recorder.\n\n### 2. Pheochromocytoma\n* **Pathology**: A rare neuroendocrine tumor of the adrenal medulla chromaffin cells that episodically hypersecretes catecholamines (epinephrine, norepinephrine).\n* **Diagnostic Distinction**: Manifests with the classic clinical triad: episodic headache, profuse sweating, and severe refractory hypertension. Diagnosed via 24-hour urinary fractionated metanephrines."
+      "title": "From Habituation to Inhibitory Learning (Craske)",
+      "content": "Traditional Emotional Processing Theory focused on within-session fear reduction (habituation) as the marker of successful exposure. Michelle Craske's Inhibitory Learning Model showed that within-session SUDS drop is NOT required for long-term recovery — what predicts durable extinction is the strength of new non-threat learning ('CS → no disaster').\n\nKey inhibitory learning techniques:\n1. Expectancy Violation: Explicitly state the feared prediction ('If I give a 3-minute talk without notes, I will freeze and everyone will laugh') and stay in the situation to test whether it actually occurs.\n2. Deepened Extinction: Combine two feared cues simultaneously (e.g., drinking coffee + riding a crowded elevator).\n3. Variability: Vary exposure stimuli, durations, and contexts (multiple rooms, multiple dogs, unpredictable order) to prevent context-bound relapse.\n4. Affect Labeling: Verbally naming emotions ('I notice I feel anxious right now') engages right ventrolateral PFC regulation over the amygdala."
     },
     {
-      "id": "s_ch3_l4_2",
+      "id": "s2",
+      "type": "tip",
+      "title": "Applied Tension for BII Phobia (Lars-Goran Ost)",
+      "content": "Standard relaxation is CONTRAINDICATED during blood/needle exposure for BII phobia because lowering blood pressure accelerates vasovagal fainting. Instead, Ost's Applied Tension teaches patients to tense large muscle groups (arms, legs, chest) for 10–15 seconds until they feel warmth in the face, then release to normal tension (not deep relaxation) for 20–30 seconds, repeating while confronting needles or blood. This keeps blood pressure elevated and prevents syncope."
+    },
+    {
+      "id": "s3",
+      "type": "text",
+      "title": "Ost's One-Session Treatment & Virtual Reality Exposure",
+      "content": "For circumscribed Specific Phobias (spiders, heights, flying), concentrated massed exposure (such as Ost's 3-hour One-Session Treatment) achieves 80–90% clinically significant improvement. Virtual Reality Exposure Therapy (VRET) offers controllable, repeatable exposure for hard-to-arrange stimuli like turbulent flights, combat scenarios, or public speaking audiences."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: PSVT vs. Panic Tachycardia 💓",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Verify your grasp of inhibitory learning and Applied Tension.",
       "quizData": {
         "id": "q_ch3_l4_1",
         "type": "multiple_choice",
-        "question": "Which clinical presentation feature strongly favors a cardiac arrhythmia like PSVT over a psychiatric panic attack?",
+        "question": "Why is Lars-Goran Ost's Applied Tension preferred over progressive muscle relaxation during exposure for Blood-Injection-Injury phobia?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Instantaneous 'light-switch' onset and sudden termination of extreme tachycardia (180+ bpm) documented on an EKG trace",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Gradual crescendo of autonomic symptoms over 3-5 minutes accompanied by catastrophic thoughts of dying",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Complete remission of tachycardia following cognitive reassurance",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Occurrence exclusively following an intense interpersonal argument",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Tensing large muscles raises blood pressure to counteract the vasovagal drop and prevent fainting", "isCorrect": true },
+          { "id": "b", "text": "Tensing muscles induces deep sleep during blood draws", "isCorrect": false },
+          { "id": "c", "text": "Relaxation increases blood pressure dangerously", "isCorrect": false },
+          { "id": "d", "text": "Applied Tension eliminates the need to ever see needles", "isCorrect": false }
         ],
-        "explanation": "Cardiac arrhythmias like PSVT switch on and off instantly due to re-entrant electrical pathways, whereas panic-driven adrenergic tachycardia follows a neurochemical crescendo and gradual clearance.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch3_l4_3",
-      "type": "text",
-      "title": "Substances, Medications, and Withdrawal Syndromes 💊",
-      "content": "## Exogenous Triggers of Panic\n\nDiagnostic criteria state that symptoms cannot be attributable to the direct physiological effects of a substance:\n\n* **Caffeine Intoxication**: Consumption exceeding 250–500 mg acts as an adenosine receptor antagonist, stimulating central catecholamine release and precipitating panic in vulnerable individuals.\n* **Sympathomimetics**: Amphetamines, methylphenidate, cocaine, and OTC decongestants containing pseudoephedrine directly stimulate alpha and beta adrenergic receptors.\n* **Sedative / Alcohol Withdrawal**: Abrupt cessation of heavy alcohol or benzodiazepine use removes chronic positive allosteric modulation of GABAA receptors, triggering life-threatening adrenergic rebound, profound panic surges, and potential seizure activity (delirium tremens)."
-    },
-    {
-      "id": "s_ch3_l4_4",
-      "type": "quiz",
-      "title": "Quick Check: Substance-Induced Panic ⚡",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l4_2",
-        "type": "multiple_choice",
-        "question": "Why does abrupt discontinuation of chronic benzodiazepine medication frequently trigger severe rebound panic attacks?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "GABA receptors are down-regulated, and without the drug's inhibitory allosteric enhancement, central adrenergic excitability rebounds unchecked",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The patient's thyroid gland instantly enlarges five-fold",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Benzodiazepines permanently convert into toxic adrenaline compounds upon cessation",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It eliminates all acetylcholine production in the parasympathetic vagal nerve",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Chronic benzodiazepine use causes adaptive neuroreceptor downregulation; abrupt cessation removes GABAergic brake tone, precipitating acute rebound hyperexcitability and panic.",
+        "explanation": "Applied Tension counteracts the vasovagal hypotension of BII phobia so the patient remains conscious and completes exposure.",
         "xpReward": 10
       }
     }

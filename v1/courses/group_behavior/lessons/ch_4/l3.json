@@ -1,105 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_4",
-  "title": "The Agentic State & The Banality of Evil",
-  "description": "Master Milgram's agentic shift, Hannah Arendt's Eichmann analysis, legitimate authority, and Bandura's moral disengagement mechanisms.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Obedience & Power",
+  "title": "The SIDE Model & Online Anonymity",
+  "description": "See why anonymity amplifies group norms—both prosocial and toxic—rather than erasing identity.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Social Identity in Crowds",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Agentic Shift 🔄",
-      "content": "# Milgram's Agentic State Theory\n\nTo explain how decent citizens could commit atrocities without losing their minds, Milgram proposed that humans operate in two distinct psychological modes:\n\n### 1. The Autonomous State:\n* The individual directs their own actions and assumes personal, moral responsibility for the consequences.\n\n### 2. The Agentic State:\n* The individual views themselves as an **agent for carrying out another person's desires**.\n* They no longer consider themselves responsible for the morality of the act, but only for the **competence with which they execute the order**.\n\n```\nAutonomous State (Self-directed, morally responsible)\n                     ↓ [Legitimate Authority Cues]\nAgentic Shift\n                     ↓\nAgentic State (Instrument of the system, responsibility transferred)\n```\n\nWhen a participant asked: *'Who is responsible if Mr. Wallace is injured?'* and the experimenter calmly answered: *'I assume full responsibility,'* participants visibly relaxed and resumed flipping switches!"
+      "title": "The SIDE Challenge to Zimbardo",
+      "content": "Does anonymity ALWAYS breed cruelty? Tom Postmes and Russell Spears's meta-analysis of 60+ deindividuation studies uncovered a crucial surprise: anonymity did NOT consistently cause antisocial chaos! Instead, anonymous people followed whichever local group norm was salient—sometimes becoming MORE helpful and cooperative!"
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Johnson & Downing's Nurse vs. KKK Study",
+      "content": "In 1979, Robert Johnson and Leslie Downing dressed anonymous participants in either KKK-style hoods or nurse uniforms. Hooded 'KKK' participants gave stronger shocks—yet hooded 'nurses' gave WEAKER shocks than unmasked controls! Why? According to the Social Identity Model of Deindividuation Effects (SIDE, Reicher, Spears, & Postmes), visual anonymity blurs personal identity and heightens adherence to the shared group identity and its norms."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Online Disinhibition & Digital Crowds",
+      "content": "John Suler noted that online anonymity, invisibility, and asynchronous delay create 'online disinhibition'—producing BOTH toxic disinhibition (trolling, cyberbullying when forum norms reward cruelty) AND benign disinhibition (deep vulnerability, mutual aid, and peer support in supportive health or hobby communities)."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: The Agentic Shift 🧠",
-      "content": "",
+      "title": "Quick Check: SIDE Theory",
+      "content": "Apply the SIDE model to anonymous group behavior.",
       "quizData": {
-        "id": "q_l3_1",
+        "id": "q_gb_ch4_l3_1",
         "type": "multiple_choice",
-        "question": "What defines the 'Agentic State' in Stanley Milgram's theoretical framework?",
+        "question": "According to the Social Identity Model of Deindividuation Effects (SIDE), what happens when people become visually anonymous inside a group?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Viewing oneself as an instrument carrying out another person's wishes, transferring moral responsibility to the authority",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Experiencing sudden paranoid delusions of grandeur",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Operating with hyper-autonomous moral conviction in defiance of all rules",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "An unconscious biological drive to inflict physical pain on others",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Personal uniqueness recedes and salient group identity/norms become MORE influential—steering behavior prosocial or antisocial depending on the norm", "isCorrect": true },
+          { "id": "b", "text": "All social norms vanish and people always act violently", "isCorrect": false },
+          { "id": "c", "text": "People become completely immune to peer influence", "isCorrect": false },
+          { "id": "d", "text": "Anonymity works only in offline rooms, never online", "isCorrect": false }
         ],
-        "explanation": "In the agentic state, an individual relinquishes personal moral agency, acting purely as an instrument for authority.",
+        "explanation": "Anonymity shifts self-categorization from 'me as an individual' to 'us as a group,' amplifying whatever norm defines the group.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l3_3",
+      "id": "s5",
       "type": "text",
-      "title": "Hannah Arendt & The 'Banality of Evil' 🏛️",
-      "content": "## Ordinary Men Doing Monstrous Things\n\nPhilosopher **Hannah Arendt**, covering Adolf Eichmann's trial for *The New Yorker*, coined the immortal phrase **'The Banality of Evil'**.\n\nArendt observed that Eichmann was not a rabid, demonic sadist. He was a terrifyingly normal, uninspired, middle-class bureaucrat whose primary ambition was career advancement, pleasing superiors, and making the train schedules run punctually.\n\n### Albert Bandura's Moral Disengagement:\nStanford psychologist **Albert Bandura** later mapped the psychological mechanisms that facilitate this agentic detachment:\n1. **Displacement of Responsibility**: Blaming authority ('The boss ordered me to do it').\n2. **Diffusion of Responsibility**: Diluting guilt across a division ('Everyone in our department signed off on the memo').\n3. **Euphemistic Labeling**: Sanitizing brutal acts with corporate or clinical jargon ('collateral damage', 'downsizing', 'enhanced interrogation').\n4. **Dehumanization**: Stripping victims of human dignity to neutralize empathy."
+      "title": "Why Comment Sections Turn Toxic—or Civil",
+      "content": "Under SIDE, if a website's visible early comments are hostile, anonymous newcomers perceive hostility as the group norm and pile on. Clear community moderation and visible prosocial examples flip that same anonymity toward helpfulness!"
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Moral Disengagement 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "An accountant refers to shredding incriminating audit evidence as 'routine document lifecycle optimization.' Which of Bandura's moral disengagement mechanisms does this exemplify?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Euphemistic Labeling",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Social Loafing",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Autokinetic Convergence",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Deindividuation Feedback",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Euphemistic labeling uses sanitized, neutral language to mask harmful actions and avoid moral guilt.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "text",
-      "title": "The Legitimacy of the Authority Figure 🎖️",
-      "content": "## What Makes an Authority Legitimate?\n\nPeople do not obey just anyone. Obedience requires perceived **Legitimate Authority**:\n* When Milgram had the experimenter step out to take a phone call, and a confederate dressed in ordinary street clothes ('an ordinary bystander') suggested increasing the voltage, **80% of participants refused**.\n* When the ordinary man tried to take over the shock generator himself, several participants physically wrestled him away from the machine!\n\nLegitimate authority depends on societal consensus that a particular person has the right to issue directives within a specific institutional domain."
-    },
-    {
-      "id": "s_l3_6",
+      "id": "s6",
       "type": "warning",
-      "title": "Psychology Warning: The 'Nuremberg Defense' ⚠️",
-      "content": "## Why International Law Rejects the Agentic Excuse\n\nFollowing World War II, the **Nuremberg Principles** established a cornerstone of international law:\n\n> *'The fact that a person acted pursuant to order of his Government or of a superior does not relieve him from responsibility under international law, provided a moral choice was in fact possible to him.'*\n\nPsychology explains *why* the agentic shift occurs; ethics and law demand that you *resist* it!"
+      "title": "Real-Name Policies Aren't Magic",
+      "content": "Even with real names on social media, strong partisan group identity can still fuel outrage if the ingroup rewards dunking on outgroups."
     }
   ]
 }

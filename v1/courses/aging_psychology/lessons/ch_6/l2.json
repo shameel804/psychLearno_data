@@ -1,99 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_6",
-  "title": "Mild Cognitive Impairment (MCI): Diagnosis & Trajectories",
-  "description": "Master the Petersen diagnostic criteria, distinguish amnestic from non-amnestic MCI, evaluate biomarker progression, and track annual conversion rates.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Cognitive Decline Trajectories",
+  "title": "Identity Continuity & Couples in Retirement",
+  "description": "Apply Continuity Theory to role transitions, marital renegotiation, and financial/health readiness.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Identity & Relationships",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Boundary Zone: Mild Cognitive Impairment 🔍",
-      "content": "# Between Normal Aging and Dementia\n\nFor decades, medicine recognized only two states: 'normal healthy brain' and 'full dementia'. In the late 1990s, Mayo Clinic neurologist **Ronald Petersen** formalized the diagnostic concept of **Mild Cognitive Impairment (MCI)** as a crucial transitional zone.\n\n### The Core Petersen Diagnostic Criteria for MCI:\n1. **Cognitive Complaint**: Subjective cognitive concern reported by the patient, family informant, or clinician.\n2. **Objective Cognitive Impairment**: Documented impairment in one or more cognitive domains on standardized neuropsychological testing (typically **1.5 standard deviations below age- and education-matched norms**).\n3. **Preserved Independence in Functional Daily Activities**: The patient remains fundamentally independent in basic Activities of Daily Living (ADLs) and instrumental activities (IADLs), though complex tasks (e.g., balancing checkbooks, tax filing) may take longer or require extra effort.\n4. **Absence of Dementia**: Does not meet criteria for Major Neurocognitive Disorder."
+      "title": "Atchley's Continuity Theory",
+      "content": "How do people stay psychologically grounded when a 40-year career ends? Robert Atchley's Continuity Theory proposes that adults adapt best when they preserve internal continuity (core values, temperament, self-concept) and external continuity (familiar activities, relationships, and environments) while adapting how they express them—rather than trying to erase their past self overnight."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Quick Check: Petersen Criteria for MCI 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_1",
-        "type": "multiple_choice",
-        "question": "What is the critical boundary condition that distinguishes Mild Cognitive Impairment (MCI) from Major Neurocognitive Disorder (Dementia)?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Individuals with MCI retain their overall independence in basic and instrumental activities of daily living, whereas dementia impairs functional independence",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "MCI only occurs in patients under age 30",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Dementia patients perform 100% perfectly on all memory tests",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "MCI can only be diagnosed after the patient has passed away",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Functional independence in daily living (IADLs/ADLs) is the defining boundary: MCI patients manage daily life independently despite objective cognitive test drops.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "Amnestic vs. Non-Amnestic Subtypes 🧩",
-      "content": "## Subtypes and Conversion Trajectories\n\nNot all MCI looks the same. Neuropsychologists classify MCI into two primary subtypes, each further divided into single-domain or multi-domain:\n\n### 1. Amnestic MCI (aMCI)\n* **Profile**: Memory is significantly impaired, while other cognitive functions (language, executive function, visuospatial) remain relatively intact.\n* **Underlying Pathology**: Medial temporal lobe and hippocampal neurodegeneration.\n* **Prognosis**: High risk of progressive conversion to **Alzheimer's Disease** (conversion rate of approximately **10% to 15% per year**, compared to 1–2% per year in healthy older adults).\n\n### 2. Non-Amnestic MCI (naMCI)\n* **Profile**: Memory is intact, but objective deficits appear in executive function, attention, processing speed, or language.\n* **Underlying Pathology**: Frontal subcortical ischemic lesions, Lewy bodies, or frontotemporal tau.\n* **Prognosis**: Higher likelihood of converting to **Vascular Dementia, Dementia with Lewy Bodies**, or Frontotemporal Lobar Degeneration.\n\n### Biomarkers of Progression:\n* Positive Amyloid PET scan (fluorodeoxyglucose FDG-PET / PiB)\n* Elevated CSF or plasma **phospho-tau (p-tau181 / p-tau217)**\n* Hippocampal volumetric atrophy on volumetric MRI"
+      "title": "Work Identity & Role Loss",
+      "content": "Work supplies more than a paycheck: it provides time structure, shared goals, social contact, and status ('Who am I if I'm no longer Dr. Kim or Coach Rivera?'). Adults whose entire identity was fused with one job title face sharper disorientation at retirement than those who cultivated multiple roles (friend, artist, mentor, community member) throughout midlife."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Amnestic MCI & Conversion 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l2_2",
-        "type": "multiple_choice",
-        "question": "Which subtype of Mild Cognitive Impairment carries the highest statistical probability of progressing to Alzheimer's Disease?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Amnestic MCI, characterized by predominant deficits in episodic memory encoding and consolidation",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Isolated visuospatial non-amnestic MCI",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Childhood developmental dyslexia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Sensory presbyopia with intact cognition",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Amnestic MCI reflects early hippocampal and medial temporal synaptic dysfunction, making it the primary prodromal precursor to Alzheimer's disease.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Geropsychology Hope Tip: Reversion and Stabilization 🚀",
-      "content": "## MCI Is Not a Guaranteed One-Way Street!\n\nWhile MCI is a major risk factor, longitudinal studies show that **15% to 25% of individuals diagnosed with MCI revert to normal cognition** or remain stable for many years:\n* Many temporary MCI flags are caused by reversible factors: medication polypharmacy, sleep apnea, severe vitamin B12 deficiency, thyroid dysfunction, or untreated depression.\n* Aggressive multidomain lifestyle interventions (Mediterranean-DASH Diet Intervention for Neurodegenerative Delay [MIND diet], daily aerobic exercise, cognitive stimulation) significantly reduce conversion rates!"
+      "title": "Negotiating Space & Chores as a Couple",
+      "content": "When one or both partners retire, couples suddenly share 24/7 household space! Research shows marital satisfaction stays high when partners explicitly renegotiate household routines, respect each other's 'alone time' and separate hobbies, and coordinate retirement timing thoughtfully—whereas mismatched expectations ('I thought we'd travel, you want to stay home') spark friction."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Continuity Theory",
+      "content": "Apply Continuity Theory to post-retirement adaptation.",
+      "quizData": {
+        "id": "q_ap_ch6_l2_1",
+        "type": "multiple_choice",
+        "question": "According to Atchley's Continuity Theory, which adjustment strategy usually predicts the smoothest retirement transition?",
+        "options": [
+          { "id": "a", "text": "Maintaining core values, skills, and social ties in adapted, lower-pressure forms", "isCorrect": true },
+          { "id": "b", "text": "Abandoning every past hobby, friend, and skill to start from scratch", "isCorrect": false },
+          { "id": "c", "text": "Disengaging completely from all community activity", "isCorrect": false },
+          { "id": "d", "text": "Refusing to ever acknowledge one's former career", "isCorrect": false }
+        ],
+        "explanation": "Continuity Theory emphasizes adaptive evolution—carrying forward enduring interests and strengths into new retirement roles.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Diverse Pathways Across Gender & Class",
+      "content": "Retirement is not uniform across groups: workers in physically demanding jobs often feel immediate health relief upon retiring, whereas low-income elders or caregivers with interrupted work histories may face financial insecurity that forces continued labor well into their 70s."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "The 'Too-Busy' vs. 'Too-Empty' Traps",
+      "content": "Some new retirees panic at free time and over-schedule every hour with obligations; others drift into passive isolation. Intentional pacing balances structure with genuine rest."
     }
   ]
 }

@@ -1,12 +1,13 @@
 {
   "id": "task1",
   "chapterId": "ch_1",
-  "title": "Simulating the Action Potential & Refractory Thresholds",
-  "description": "Analyze voltage-gated ion channels, predict membrane potential shifts, and calculate refractory thresholds under altered extracellular ion concentrations.",
-  "estimatedMinutes": 12,
-  "problemStatement": "A clinical neurobiologist administers a novel marine toxin that selectively blocks voltage-gated potassium ($K^+$) channels without affecting voltage-gated sodium ($Na^+$) channels.\n\n### Your Mission:\n1. **Membrane Potential Prediction**: Explain in detail what will happen to the resting membrane potential, the depolarization phase, and the repolarization phase of the action potential.\n2. **Refractory Dynamics**: How will the absolute refractory period and relative refractory period be affected by the failure of potassium channels to open?\n3. **Tetrodotoxin Comparison**: Contrast this with the effects of **Tetrodotoxin (TTX)** from pufferfish, which selectively blocks voltage-gated $Na^+$ channels.\n4. **Clinical Consequence**: Why would prolonged depolarization from potassium blockade lead to neural excitotoxicity and cardiac arrest?",
+  "title": "Heritability Misconception Fixer",
+  "description": "Explain why a 60% heritability estimate applies to population variance, not an individual person.",
+  "estimatedMinutes": 15,
+  "problemStatement": "A friend reads that 'trait X is 60% heritable' and concludes '60% of my own personality comes from DNA and 40% from my parents.' Write a clear explanation correcting this misconception using twin-study logic and an example of how changing the environment can shift heritability.",
   "hints": [
-    "Hint 1: Recall that potassium efflux is primarily responsible for restoring the negative resting potential during repolarization.",
-    "Hint 2: Without repolarization, voltage-gated sodium channels cannot reset from their inactivated state to their closed-activatable state."
+    "Heritability (h²) measures the proportion of variation across a specific population due to genetic differences, not how much of one person's trait is 'genetic'.",
+    "If everyone in a group grows up in identical environments, almost all remaining variation is genetic, raising heritability.",
+    "Conversely, large environmental inequalities lower heritability estimates even for strongly biological traits."
   ]
 }

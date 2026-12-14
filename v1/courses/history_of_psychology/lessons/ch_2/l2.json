@@ -1,64 +1,48 @@
 {
   "id": "l2",
   "chapterId": "ch_2",
-  "title": "The Method of Experimental Introspection",
-  "description": "Understand Wundt's rigorous experimental self-observation, stimulus control, and the tridimensional theory of feeling.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Methodology",
+  "title": "Weber & Fechner: Birth of Psychophysics",
+  "description": "Discover just-noticeable differences, Weber's law, and Fechner's sensory thresholds.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Psychophysics",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "Experimental Self-Observation \ud83d\udd2c",
-      "content": "# Rigorous Introspection (*Selbstbeobachtung*)\n\nCritics often mistake introspection for casual daydreaming or unstructured personal diary entries. In Wundt's Leipzig lab, however, **experimental introspection** followed strict laboratory protocols:\n\n### Wundt's 4 Rules for Valid Introspection\n1. **Observer readiness**: Observers had to be in a state of anticipatory preparation before stimulus presentation.\n2. **Immediate reporting**: Observations had to be made and recorded immediately to prevent memory distortion.\n3. **Strict repeatability**: The experimental trial had to be repeated many times under identical conditions.\n4. **Systematic variation**: The experimenter systematically varied the physical properties of the stimulus (e.g., brightness, pitch, duration).\n\nWundt's observers were trained through as many as **10,000 individual practice trials** before their experimental data was considered reliable!"
+      "title": "Ernst Weber & the Just-Noticeable Difference",
+      "content": "Physiologist Ernst Weber studied touch and lifted weights to ask how much a physical stimulus must change before a person notices. He found that the **just-noticeable difference (JND)** is not a fixed amount—it is a constant fraction of the starting stimulus (**Weber's law**)."
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Gustav Fechner: Bridging Matter and Mind",
+      "content": "In *Elements of Psychophysics* (1860), Gustav Fechner systematically measured **absolute thresholds** (minimum detectable stimulus) and **difference thresholds**. He showed that subjective sensation grows roughly logarithmically as physical intensity increases—directly answering Kant's claim that mental experience could never be quantified."
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "Why Psychophysics Was Revolutionary",
+      "content": "Psychophysics gave psychology experimental methods (method of limits, constant stimuli, adjustment) that are still used in vision science, audiology, and human-factors engineering today."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check Your Understanding \ud83e\udde0",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Check your grasp of Weber and Fechner.",
       "quizData": {
-        "id": "q_l2_1",
+        "id": "l2_q1",
         "type": "multiple_choice",
-        "question": "How did Wundt's experimental introspection differ from casual personal self-reflection?",
+        "question": "Which statement best captures Weber's law?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "It relied solely on interpreting nighttime dreams",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "It utilized tightly controlled sensory stimuli, thousands of trained trials, and immediate reporting",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "It excluded all instruments, clocks, and physical stimuli",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It focused exclusively on clinical abnormal patients",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "The just-noticeable difference between two stimuli is a constant proportion of the original stimulus intensity", "isCorrect": true },
+          { "id": "opt2", "text": "Every sensory nerve conducts impulses at infinite speed", "isCorrect": false },
+          { "id": "opt3", "text": "Bump patterns on the skull predict perceptual thresholds", "isCorrect": false },
+          { "id": "opt4", "text": "Absolute thresholds never vary across people", "isCorrect": false }
         ],
-        "explanation": "Wundt insisted on rigorous laboratory controls, repeated trials, trained observers, and precise sensory stimulus variation.",
+        "explanation": "Weber's law shows that detectable change depends on a relative ratio to the baseline stimulus.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l2_3",
-      "type": "text",
-      "title": "The Tridimensional Theory of Feeling \ud83d\udcca",
-      "content": "## Mapping the Emotional Spectrum\n\nWundt observed that sensory impressions (e.g., hearing a metronome beat) produce not only raw sensations (pitch, loudness) but also accompanying **feelings** (*Gef\u00fchle*).\n\nTo systematize emotions, Wundt proposed that all feelings can be mapped along **three independent continuum axes**:\n\n| Axis Dimension | Extremes of the Continuum | Experimental Example |\n| :--- | :--- | :--- |\n| **Pleasure \u2014 Displeasure** | *Lust \u2014 Unlust* | Sweet sugar taste vs. bitter quinine |\n| **Tension \u2014 Relaxation** | *Spannung \u2014 L\u00f6sung* | Anticipating a loud gunshot vs. the relief after it fires |\n| **Excitement \u2014 Depression (Calm)** | *Erregung \u2014 Beruhigung* | Rapid metronome pulse vs. slow, gentle rhythm |\n\nUsing a kymograph and pneumograph, Wundt simultaneously recorded breathing and pulse changes, attempting to discover physiological correlates for each affective dimension."
-    },
-    {
-      "id": "s_l2_4",
-      "type": "tip",
-      "title": "Modern Echoes: Affective Circumplex \ud83d\udd04",
-      "content": "## Did Wundt Get Emotions Right?\n\nRemarkably, modern affective neuroscience still utilizes dimensional emotion models! Contemporary psychologist James Russell's famous **Circumplex Model of Affect** (plotting emotions along Valence: Pleasant/Unpleasant and Arousal: High/Low) directly descends from Wundt's tridimensional framework."
     }
   ]
 }

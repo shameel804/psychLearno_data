@@ -1,105 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_5",
-  "title": "The Common Knowledge Effect & Hidden Profiles",
-  "description": "Deconstruct Stasser & Titus's hidden profile paradigm and discover why groups systematically suppress unshared critical information.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Decision Making & Groupthink",
+  "title": "Empathy, Hurry & Situational Barriers to Helping",
+  "description": "Explore Batson's Empathy-Altruism Hypothesis and Darley and Batson's Good Samaritan study.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Prosocial Motivation",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Paradox of Group Information Sharing 🧩",
-      "content": "# Why Do Smart Groups Ignore Critical Facts?\n\nOrganizations hire multi-disciplinary teams for a clear reason: each specialist brings unique, unshared knowledge. A surgeon, an anesthesiologist, and a pharmacist each know something others do not.\n\nYet empirical research reveals a stunning cognitive pathology: **groups spend the overwhelming majority of their time discussing information everyone already knows**, while systematically failing to share or weight unique, vital facts!\n\nIn 1985, **Garold Stasser and William Titus** proved this in a classic paper introducing the **Hidden Profile Paradigm**."
+      "title": "Darley & Batson's 'Good Samaritan' Study (1973)",
+      "content": "Does religious or moral training predict who stops to help? John Darley and C. Daniel Batson tested Princeton seminary students walking between buildings—some assigned to give a talk on the Good Samaritan parable! Along the way, a slumped confederate coughed and groaned. What predicted helping? NOT their topic or personal religiosity—it was HOW MUCH OF A HURRY they were in! 63% with extra time stopped, vs. only 10% who were told they were already late!"
     },
     {
-      "id": "s_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Batson's Empathy-Altruism Hypothesis",
+      "content": "When people DO help, is it purely selfish (to relieve their own discomfort) or genuinely altruistic? Daniel Batson's Empathy-Altruism Hypothesis showed both exist: when empathy is LOW, people help mainly to escape personal distress (and walk away if escape is easy). When empathic concern is HIGH, people help even when they could easily walk away unseen—seeking the other person's welfare!"
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "The Cost-Reward Model & Shared Identity",
+      "content": "Mark Levine and colleagues also showed how social identity expands helping: soccer fans wearing Manchester United shirts helped a fallen jogger far more often when the jogger ALSO wore a Manchester United shirt than a rival Liverpool shirt—and priming a broader shared identity ('we are all football fans') boosted helping across rivals!"
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Information Sampling Paradox 🧠",
-      "content": "",
+      "title": "Quick Check: Good Samaritan Hurry Study",
+      "content": "Recall the strongest predictor of helping in Darley and Batson's seminary experiment.",
       "quizData": {
-        "id": "q_l3_1",
+        "id": "q_gb_ch5_l3_1",
         "type": "multiple_choice",
-        "question": "What is the Common Knowledge Effect in group decision-making (Stasser & Titus, 1985)?",
+        "question": "In Darley and Batson's (1973) Good Samaritan study, which factor most strongly determined whether seminary students stopped to help a groaning stranger?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Groups tend to spend disproportionate time discussing information already known to all members, while neglecting unshared, unique information",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Groups always select the candidate with the highest IQ score",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "All group members naturally share their deepest secrets within 10 minutes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Shared knowledge causes instant physical amnesia",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Situational time pressure (whether they were running late vs. had spare time)", "isCorrect": true },
+          { "id": "b", "text": "Whether their assigned speech was about the Good Samaritan vs. job prospects", "isCorrect": false },
+          { "id": "c", "text": "Their score on a personal religiosity questionnaire", "isCorrect": false },
+          { "id": "d", "text": "The color of the hallway walls", "isCorrect": false }
         ],
-        "explanation": "The Common Knowledge Effect describes the strong group bias toward repeating widely known facts rather than pooling unique pieces of data.",
+        "explanation": "Time pressure narrowed attention so much that late students literally stepped past the victim without processing the need.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l3_3",
+      "id": "s5",
       "type": "text",
-      "title": "The Hidden Profile Paradigm (1985) 🔍",
-      "content": "## Stasser & Titus's Experimental Design\n\nStasser and Titus asked 4-person groups to evaluate three candidates (A, B, and C) for Student Body President:\n\n* **Candidate A was objectively superior**: having 8 positive qualities, 4 neutral, and 4 negative qualities.\n* **Candidates B and C were mediocre**: having only 4 positive qualities each.\n\n### The Information Distribution Trap:\n* **Shared Condition**: All participants received all 8 positive facts about Candidate A. (Result: 85% correctly chose Candidate A).\n* **Hidden Profile Condition**: The experimenters fragmented the information:\n  * The 4 negative facts about Candidate A were **shared with everyone**.\n  * But the 8 positive facts were **divided up as unshared data** (each member received only 2 unique positive facts).\n  * In individual isolation, Candidate A appeared flawed to each member (2 positive vs. 4 negative).\n  * However, if the group had simply pooled all their unique unshared positive facts during discussion, Candidate A's superiority (8 positive vs. 4 negative) would have been crystal clear!\n\n### The Failure:\nIn the hidden profile condition, **only 18% of groups chose Candidate A**! Why? Because during discussion, members spent all their time rehashing the shared negative facts, while unique positive facts were never mentioned or dismissed as irrelevant."
+      "title": "Mood & Helping: Feel Good, Do Good",
+      "content": "People in a positive mood (having just found a coin or heard good news) consistently help more—and interestingly, people in mild guilt or sadness sometimes help too as 'negative state relief' if helping feels rewarding."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Hidden Profile Outcomes 💡",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "Why did groups in Stasser and Titus's hidden profile condition fail to elect the objectively superior Candidate A?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Members repeatedly discussed shared negative facts and failed to surface or value the unshared positive facts distributed across members",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Candidate A gave an offensive speech during the experiment",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "The experimenters forbade participants from speaking to each other",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Candidate B offered financial bribes to the participants",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Because each member held only a fragment of positive data, the group focused exclusively on the shared negative data, reaching an erroneous decision.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "text",
-      "title": "Why Shared Information Dominates 🧠",
-      "content": "## The Psychological Drivers of Information Neglect\n\nWhy do humans prefer discussing shared knowledge?\n\n1. **Statistical Probability**: In an 8-person team, an item known to all 8 has eight times the mathematical probability of being mentioned compared to an item known to only one.\n2. **Mutual Enhancement & Perceived Competence**: When Member A mentions a fact that Member B already knows, Member B nods and agrees: *'Excellent point!'* Both feel smart, competent, and validated. Conversely, bringing up an obscure, unshared fact often provokes skeptical silence: *'Where did you hear that? Is that source even reliable?'*\n3. **Cognitive Ease**: Retrieving well-known shared narratives requires less mental exertion than synthesizing novel information from an outlier."
-    },
-    {
-      "id": "s_l3_6",
-      "type": "exercise",
-      "title": "Practical Exercise: The Unshared Information Audit 📋",
-      "content": "## Surfacing Hidden Profiles in Meetings\n\nBefore taking a vote on any consequential strategic decision, execute this 3-step audit:\n1. **Ask for the 'Silent File'**: Specifically prompt: *'What is one piece of data, observation, or concern that only your department possesses that hasn't been brought up yet?'*\n2. **Appoint an Information Manager**: Assign a moderator whose sole job is not to argue, but to log and highlight unshared domain knowledge.\n3. **Pre-Meeting Information Matrices**: Distribute a shared structured table where each domain expert inputs their findings before the verbal discussion begins!"
+      "id": "s6",
+      "type": "warning",
+      "title": "Fundamental Attribution Error in Helping",
+      "content": "We often judge non-helpers as 'callous people' while overlooking situational traps like extreme rush, sensory overload, and pluralistic ignorance."
     }
   ]
 }

@@ -1,140 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_3",
-  "title": "Dissociative Amnesia, Fugue & Depersonalization",
-  "description": "Distinguish depersonalization from derealization, analyze localized dissociative amnesia, and contrast psychogenic vs organic memory loss.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Dissociative States",
+  "title": "OCD & Related Disorders: Loops & ERP",
+  "description": "Distinguish obsessions from compulsions, trace CSTC loops, and apply Exposure and Response Prevention (ERP).",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Obsessive-Compulsive Spectrum",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Dissociative Spectrum: An Overview 🌫️",
-      "content": "# The Splitting of Consciousness\n\n**Dissociation** is a disruption of and/or discontinuity in the normal, subjective integration of consciousness, memory, identity, emotion, perception, body representation, motor control, and behavior.\n\n* **The Survival Function**: Dissociation is nature's psychological escape hatch. When physical flight is impossible during catastrophic violence, consciousness decouples from bodily pain and sensory awareness.\n\n### Depersonalization / Derealization Disorder:\n* **Depersonalization**: Experiences of unreality, detachment, or being an outside observer with respect to one's thoughts, feelings, sensations, body, or actions (e.g., feeling like a robot, perceptual alterations, distorted sense of time).\n* **Derealization**: Experiences of unreality or detachment with respect to surroundings (e.g., individuals or objects are experienced as unreal, dreamlike, foggy, lifeless, or visually two-dimensional).\n* **Crucial Rule**: **Intact Reality Testing**. The individual remains fully aware that their perceptual detachment is internal and subjective—they do *not* hold a psychotic delusion that the world has physically transformed into cardboard."
+      "title": "Obsessions vs. Compulsions",
+      "content": "OCD is NOT 'liking a neat desk'! It is a distressing, time-consuming cycle (>1 hour/day or marked impairment) of:\n- Obsessions: unwanted, intrusive, ego-dystonic thoughts, images, or urges (contamination, harming a loved one, blasphemy, 'just-right' symmetry) that violate the person's own values.\n- Compulsions: repetitive physical acts (washing, checking, ordering) or covert mental rituals (counting, praying silently, neutralizing) performed to reduce dread."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Depersonalization vs. Psychosis 👁️",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l3_1",
-        "type": "multiple_choice",
-        "question": "What critical clinical feature distinguishes Depersonalization/Derealization Disorder from a psychotic delusional disorder?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Reality testing remains completely intact; the patient knows their sensations are subjective distortions",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Depersonalization only occurs in patients who are biologically deaf",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Psychotic patients never experience any changes in sensory perception",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Depersonalization is caused exclusively by bacterial pneumonia",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "In depersonalization/derealization disorder, reality testing is preserved. If the person truly believes they are literally an alien android, it crosses into a delusion.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Dissociative Amnesia & Dissociative Fugue 🧳",
-      "content": "## Erasing the Unbearable\n\n**Dissociative Amnesia** is an inability to recall important autobiographical information, usually of a traumatic or stressful nature, that is inconsistent with ordinary forgetfulness.\n\n### Typologies of Dissociative Amnesia:\n1. **Localized Amnesia** (Most Common): Total failure to recall all events that occurred during a circumscribed period (e.g., the 4 hours following a fatal vehicle collision).\n2. **Selective Amnesia**: Recalling some, but not all, events during a circumscribed traumatic period.\n3. **Generalized Amnesia** (Rare): Complete loss of memory for one's entire life history, identity, and personal biography.\n\n### With Dissociative Fugue:\n* A rare, dramatic subtype characterized by **apparently purposeful travel or bewildered wandering** that is associated with amnesia for one's identity or other autobiographical information.\n* Individuals in a fugue may relocate to a new town hundreds of miles away, assume a new name, start a new occupation, and display no overt outward signs of psychopathology until the fugue suddenly remits."
+      "title": "Thought-Action Fusion & CSTC Brain Loops",
+      "content": "Nearly 90% of healthy people have occasional weird intrusive thoughts—yet people with OCD get trapped by 'thought-action fusion' ('Having a scary thought means I secretly want it or might cause it!'). Neuroimaging shows hyperactivity in Cortico-Striato-Thalamo-Cortical (CSTC) error-detection loops (orbitofrontal cortex, anterior cingulate, caudate nucleus)—a stuck 'something is wrong!' alarm."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Dissociative Fugue 🗺️",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l3_2",
-        "type": "multiple_choice",
-        "question": "A middle-aged man disappears following a corporate bankruptcy, is found 1,000 miles away working as a dishwasher under a new alias, and has no memory of his previous life. What is the clinical specification?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Dissociative Amnesia with Dissociative Fugue",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Retrograde vascular aphasia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Transient global ischemia with hemiplegia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Catatonic excitement",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Purposeful travel or bewildered wandering combined with autobiographical amnesia and identity assumption defines Dissociative Amnesia with Dissociative Fugue.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "text",
-      "title": "Differential Diagnosis: Dissociative vs. Organic Amnesia 🔬",
-      "content": "## Distinguishing Mind from Brain Injury\n\nClinicians must rigorously distinguish psychogenic dissociative amnesia from neurological conditions (concussion, Alzheimer's, Korsakoff's syndrome, herpes simplex encephalitis):\n\n| Clinical Metric | Psychogenic Dissociative Amnesia | Organic Neurological Amnesia |\n| :--- | :--- | :--- |\n| **Type of Memory Loss** | Predominantly **Retrograde** (loss of past personal identity & events) | Predominantly **Anterograde** (inability to form new long-term memories) |\n| **Memory Content** | Selective for autobiographical, emotionally charged trauma data | Global deficit across all factual semantic data, nouns, and names |\n| **Procedural Memory** | Fully intact (can still type, drive, play piano, speak languages) | Fully intact (procedural basal ganglia circuits are typically spared) |\n| **Recovery Dynamic** | Often abrupt and complete recovery following therapeutic relief | Gradual, partial, or irreversible neurological degeneration |\n| **Orientation** | Patient may forget their own name, but remain oriented to reality | Patient knows their name, but is disoriented to date, hospital, and year |"
-    },
-    {
-      "id": "s_l3_6",
-      "type": "quiz",
-      "title": "Quick Check: Organic vs. Psychogenic Memory 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_ch3_l3_3",
-        "type": "multiple_choice",
-        "question": "Which memory feature strongly suggests a psychogenic dissociative amnesia rather than an organic neurological brain lesion?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The patient forgets their personal identity and trauma history while retaining the ability to learn new facts and drive a vehicle",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "The patient cannot form any new memories for the rest of their lifespan",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Brain CT reveals massive subdural hematoma and midline shift",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The patient loses the ability to speak their native mother tongue",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Psychogenic amnesia selectively affects autobiographical past identity while preserving anterograde learning and procedural motor skills.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_7",
+      "id": "s3",
       "type": "tip",
-      "title": "Pro Tip: Grounding for Acute Dissociation ⚓",
-      "content": "## Re-Anchoring into the Present\n\nWhen a patient enters a severe depersonalization or dissociative freeze in the clinic, use the **5-4-3-2-1 Sensory Grounding Protocol**:\n* **5 things you can see**: Notice small physical textures in the room.\n* **4 things you can physically touch**: The cool arms of the chair, rough jeans, wooden desk.\n* **3 things you can hear**: Air conditioner hum, birds outside, clock ticking.\n* **2 things you can smell**: Peppermint oil, freshly ground coffee.\n* **1 thing you can taste**: A sour lemon candy or cold water.\n\n*Sensory input re-activates prefrontal and insular circuits, shutting down the dissociative dorsal vagal loop!*"
+      "title": "Exposure and Response Prevention (ERP) & Spectrum",
+      "content": "First-line therapy for OCD is Exposure and Response Prevention (ERP): deliberately facing obsessional triggers (touching a doorknob) while REFRAINING from rituals (not washing for 2 hours)—teaching the brain anxiety subsides on its own! DSM-5-TR groups related disorders nearby: Body Dysmorphic Disorder (imagined/slight appearance flaw preoccupation), Hoarding Disorder, Trichotillomania (hair-pulling), and Excoriation (skin-picking)."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Ego-Dystonic OCD & ERP",
+      "content": "Distinguish OCD obsessions from desires and apply ERP.",
+      "quizData": {
+        "id": "q_ab_ch3_l3_1",
+        "type": "multiple_choice",
+        "question": "A devoted new mother is terrified by unwanted, horrifying intrusive thoughts that she might accidentally drop her baby, and therefore avoids holding the baby or hides kitchen knives. What does this illustrate?",
+        "options": [
+          { "id": "a", "text": "Ego-dystonic harm-OCD obsessions accompanied by avoidance/compulsive safety rituals—NOT genuine violent intent", "isCorrect": true },
+          { "id": "b", "text": "Psychopathic lack of empathy", "isCorrect": false },
+          { "id": "c", "text": "Manic grandiosity", "isCorrect": false },
+          { "id": "d", "text": "Hoarding disorder", "isCorrect": false }
+        ],
+        "explanation": "Harm-OCD thoughts are ego-dystonic—deeply horrifying precisely because they contradict the person's loving values.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Why Traditional Talk Analysis Fails OCD",
+      "content": "Debating the content of an OCD obsession ('Let's analyze why you thought of germs') acts like reassurance and feeds the loop; ERP changes the behavioral response."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "OCD ≠ OCPD",
+      "content": "OCD involves distressing, unwanted obsessions (ego-dystonic), whereas Obsessive-Compulsive Personality Disorder (OCPD) involves rigid, ego-syntonic perfectionism and control that the person often views as 'just the right way to live.'"
     }
   ]
 }

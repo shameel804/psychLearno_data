@@ -1,91 +1,56 @@
 {
   "id": "l3",
   "chapterId": "ch_5",
-  "title": "Neurobiological Paradigms: Monoamines & Neuroplasticity",
-  "description": "Analyze the monoamine hypothesis, the therapeutic lag paradox, and BDNF downregulation leading to hippocampal dendritic atrophy.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Neurobiology of Depression",
+  "title": "Differential Diagnosis: Bipolar vs. BPD, ADHD & Schizoaffective",
+  "description": "Distinguish episodic bipolar mood shifts from borderline affective instability, chronic ADHD, and psychotic disorders.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Differential Diagnosis",
   "slides": [
     {
-      "id": "s_ch5_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Monoamine Hypothesis & The Therapeutic Lag Paradox 🧬",
-      "content": "# The Evolution of Biological Models\n\n### 1. The Classical Monoamine Hypothesis (1960s)\n* Postulated that depression is caused by a simple chemical deficit of monoamine neurotransmitters: **Serotonin (5-HT)**, **Norepinephrine (NE)**, and **Dopamine (DA)** in the synaptic cleft.\n* Supported by early observations that reserpine (which depletes monoamines) caused depression, whereas iproniazid (an MAO inhibitor) elevated mood.\n\n### 2. The Therapeutic Lag Paradox (Why the Simple Deficit Model Failed)\n* Modern SSRIs and SNRIs block neurotransmitter reuptake transporters within **hours of the first dose**, flooding the synaptic cleft with serotonin.\n* Yet, clinical mood improvement and relief from depression routinely requires **3 to 6 weeks of continuous administration**.\n* **Scientific Resolution**: Depression is not a simple 'chemical imbalance'. The delayed therapeutic benefit is driven by downstream changes in **gene expression, receptor sensitivity, and neuroplasticity**."
+      "title": "Bipolar Disorder vs. Borderline Personality Disorder (BPD)",
+      "content": "Rapid mood swings in BPD are frequently mislabeled 'bipolar,' yet their clinical signatures differ sharply:\n• Time-Course: Bipolar episodes last days to weeks/months; BPD affective shifts typically last hours to a couple of days.\n• Triggers: BPD mood shifts are almost always reactive to interpersonal triggers (perceived rejection, abandonment, conflict); bipolar episodes often arise autonomously or after sleep loss.\n• Sleep & Energy: Mania/hypomania features sustained decreased need for sleep (feeling energized on 2 hours of sleep) and grandiosity; BPD features chronic emptiness, identity disturbance, and abandonment fears."
     },
     {
-      "id": "s_ch5_l3_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Bipolar Disorder vs. ADHD & Schizoaffective Disorder",
+      "content": "• Bipolar vs. ADHD: ADHD is chronic and non-episodic, with onset before age 12 and persistent distractibility/impulsivity. Bipolar disorder is episodic, representing a clear departure from baseline mood, sleep need, and grandiosity (note: genuine comorbidity can occur).\n• Bipolar I with Psychotic Features vs. Schizoaffective Disorder: In Bipolar I with psychotic features, delusions or hallucinations occur EXCLUSIVELY during mood episodes (mania or MDE). In Schizoaffective Disorder, there must be ≥ 2 weeks of delusions or hallucinations in the ABSENCE of a major mood episode, even though mood episodes are present for the majority of the illness."
+    },
+    {
+      "id": "s3",
       "type": "quiz",
-      "title": "Quick Check: The Therapeutic Lag Paradox ⏱️",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your differential diagnosis across bipolar, BPD, and schizoaffective presentations.",
       "quizData": {
         "id": "q_ch5_l3_1",
         "type": "multiple_choice",
-        "question": "Why does the 'therapeutic lag' observed in antidepressant treatment challenge the simplistic chemical imbalance theory of depression?",
+        "question": "How does Bipolar I Disorder with Psychotic Features differ from Schizoaffective Disorder?",
         "options": [
           {
-            "id": "opt1",
-            "text": "Synaptic monoamine levels increase within hours, yet clinical symptom remission takes weeks, pointing to delayed neuroplastic adaptations",
+            "id": "a",
+            "text": "In Bipolar I, psychotic symptoms occur only during mood episodes; in Schizoaffective Disorder, psychosis persists for ≥ 2 weeks without mood symptoms",
             "isCorrect": true
           },
           {
-            "id": "opt2",
-            "text": "Antidepressants destroy all serotonin receptors permanently",
+            "id": "b",
+            "text": "Bipolar I never includes hallucinations",
             "isCorrect": false
           },
           {
-            "id": "opt3",
-            "text": "Monoamines cannot cross the blood-brain barrier under any circumstances",
+            "id": "c",
+            "text": "Schizoaffective Disorder has no depressive or manic episodes",
             "isCorrect": false
           },
           {
-            "id": "opt4",
-            "text": "Depression only occurs in patients with zero brain serotonin",
+            "id": "d",
+            "text": "Bipolar I lasts fewer than 24 hours",
             "isCorrect": false
           }
         ],
-        "explanation": "If depression were simply a deficiency of synaptic monoamines, raising them within hours via SSRIs would cure depression instantly. The weeks-long lag proves neuroplastic structural remodeling is required.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_ch5_l3_3",
-      "type": "text",
-      "title": "Neuroplasticity, BDNF & Hippocampal Remodeling 🔬",
-      "content": "## The Neurogenic Hypothesis of Depression\n\nModern neuropsychiatry conceptualizes depression as a disorder of **neuroplasticity and cellular resilience**:\n\n* **Brain-Derived Neurotrophic Factor (BDNF)**: A critical growth factor that supports neuron survival, synaptic dendritic branching, and adult neurogenesis in the subgranular zone of the **hippocampus**.\n* **Stress & BDNF Suppression**: Chronic unmitigated stress and hypercortisolemia suppress the BDNF gene, leading to dendritic atrophy, spine loss, and volume reduction in the hippocampus and prefrontal cortex (PFC).\n* **Antidepressant & Exercise Restoration**: Chronic administration of SSRIs, ketamine infusions, and vigorous aerobic exercise stimulate intracellular signaling cascades (cAMP $\\rightarrow$ CREB), upregulating BDNF transcription and restoring hippocampal dendritic density."
-    },
-    {
-      "id": "s_ch5_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: BDNF and Neuroplasticity 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_ch5_l3_2",
-        "type": "multiple_choice",
-        "question": "What cellular event is observed in the hippocampus following successful, sustained antidepressant treatment or aerobic exercise?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Upregulation of Brain-Derived Neurotrophic Factor (BDNF), increased dendritic arborization, and restored adult neurogenesis",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Complete calcification of hippocampal CA1 pyramidal neurons",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Massive shrinkage of the dentate gyrus and loss of synaptic connectivity",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Permanent elimination of all microglial immune cells",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Sustained treatment enhances BDNF expression, which promotes synaptic repair, dendritic spine outgrowth, and neurogenesis in the dentate gyrus, reversing stress-induced atrophy.",
+        "explanation": "The ≥ 2-week window of psychosis without prominent mood symptoms is the hallmark separating Schizoaffective Disorder from psychotic mood disorders.",
         "xpReward": 10
       }
     }

@@ -1,668 +1,282 @@
 {
   "id": "quiz_ch_6",
   "chapterId": "ch_6",
-  "title": "Chapter 6 Mastery Quiz: Social-Cognitive & Behavioral",
-  "description": "Test your knowledge of Bandura's modeling, self-efficacy, Rotter's locus of control, and Mischel's CAPS.",
+  "title": "Chapter 6 Mastery Quiz",
+  "description": "Test your knowledge of Mischel's person-situation debate, CAPS if-then signatures, Bandura's self-efficacy, delay of gratification, and locus of control.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
-      "id": "ch6_q1",
+      "id": "q_pp_ch6_1",
       "type": "multiple_choice",
-      "question": "What are the three interacting vertices of Albert Bandura's Triadic Reciprocal Determinism?",
+      "question": "What was the famous 'personality coefficient' (~r = .30) highlighted by Walter Mischel in 1968?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Id, Ego, and Superego",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Person/Cognitive factors, Behavior, and Environment",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Genes, Hormones, and Neurons",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Stimulus, Organism, and Response",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "The typical correlation between a broad trait score and behavior in a single isolated situation", "isCorrect": true },
+        { "id": "b", "text": "The heritability of Big Five traits", "isCorrect": false },
+        { "id": "c", "text": "The correlation between identical twins", "isCorrect": false },
+        { "id": "d", "text": "Test-retest reliability of the Big Five", "isCorrect": false }
       ],
-      "explanation": "Bandura's model posits continuous, bidirectional interaction between cognitive factors, behavior, and environment.",
+      "explanation": "Mischel noted single-act correlations hover around .30, sparking the person-situation debate.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q2",
+      "id": "q_pp_ch6_2",
       "type": "multiple_choice",
-      "question": "What did the classic 1961 Bobo Doll experiment demonstrate?",
+      "question": "How did David Funder and Daniel Ozer counter claims that an r = .30 trait effect meant situations control everything?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Children can only learn aggressive behaviors if physically rewarded with candy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Children acquire novel aggressive behavioral repertoires purely through observational modeling without direct reinforcement",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Inflatable toys induce biological neurological seizures",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Aggression is entirely dictated by chromosomal genetics",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "They showed classic social-psychology situational manipulations ALSO average around r = .30–.40—so both person and situation matter substantially", "isCorrect": true },
+        { "id": "b", "text": "They proved situations have 0.00 correlation with behavior", "isCorrect": false },
+        { "id": "c", "text": "They banned situational research", "isCorrect": false },
+        { "id": "d", "text": "They claimed single acts correlate at r = .99", "isCorrect": false }
       ],
-      "explanation": "The Bobo doll study proved that observational modeling transmits complex behaviors without direct reinforcement.",
+      "explanation": "Person and situation effect sizes are remarkably comparable in magnitude.",
+      "xpReward": 10,
+      "difficulty": 2
+    },
+    {
+      "id": "q_pp_ch6_3",
+      "type": "multiple_choice",
+      "question": "What did Seymour Epstein's 'principle of aggregation' prove about personality prediction?",
+      "options": [
+        { "id": "a", "text": "Averaging behavior across many situations raises trait-behavior correlations dramatically (often above r = .60–.70)", "isCorrect": true },
+        { "id": "b", "text": "Single observations are more reliable than aggregated averages", "isCorrect": false },
+        { "id": "c", "text": "Aggregation destroys validity", "isCorrect": false },
+        { "id": "d", "text": "Traits predict only single moments", "isCorrect": false }
+      ],
+      "explanation": "Just as one batting at-bat is noisy while a season average reflects skill, traits predict long-run trends strongly.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q3",
+      "id": "q_pp_ch6_4",
       "type": "multiple_choice",
-      "question": "What is 'Vicarious Reinforcement' in observational learning?",
+      "question": "Which is an example of a 'weak situation' where individual personality traits show up most clearly?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Being physically handed cash for an exam grade",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "An observer's tendency to repeat a behavior increases after seeing a model rewarded for that behavior",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Experiencing a pleasant sensation after drinking warm tea",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Classical autonomic salivation",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "An unstructured free afternoon with no rules or expectations", "isCorrect": true },
+        { "id": "b", "text": "A strict military parade", "isCorrect": false },
+        { "id": "c", "text": "Stopping at a red traffic light", "isCorrect": false },
+        { "id": "d", "text": "Following an airport TSA security line", "isCorrect": false }
       ],
-      "explanation": "Vicarious reinforcement occurs when witnessing others rewarded increases the likelihood of imitation.",
+      "explanation": "Weak situations offer wide behavioral latitude, letting traits guide choices.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q4",
+      "id": "q_pp_ch6_5",
       "type": "multiple_choice",
-      "question": "What are Bandura's four sequential cognitive stages of observational modeling?",
+      "question": "In Mischel and Shoda's CAPS model, what is an 'if-then behavioral signature'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Hunger, Thirst, Satiety, Sleep",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Attention, Retention, Production (Reproduction), and Motivation",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Encoding, Storage, Retrieval, Extinction",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Id, Ego, Superego, Defense",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "A stable, predictable pattern linking specific psychological situations ('if teased by peers') to characteristic responses ('then react defensively')", "isCorrect": true },
+        { "id": "b", "text": "Acting 100% identically in every setting", "isCorrect": false },
+        { "id": "c", "text": "A random coin-flip guess", "isCorrect": false },
+        { "id": "d", "text": "Signing a legal contract", "isCorrect": false }
       ],
-      "explanation": "Modeling requires paying attention, retaining the memory, possessing reproduction capability, and having motivation.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q5",
-      "type": "multiple_choice",
-      "question": "How is Self-Efficacy defined by Albert Bandura?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "An emotional feeling of global love for oneself",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "An individual's belief in their capability to organize and execute actions required to achieve specific performance goals",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "A genetic predisposition toward high extraversion",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The total number of skills listed on a resume",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Self-efficacy is domain-specific confidence in one's capability to execute performance demands.",
+      "explanation": "CAPS explains cross-situational variability as coherent, stable personality organization.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q6",
-      "type": "multiple_choice",
-      "question": "How does self-efficacy differ scientifically from self-esteem?",
+      "id": "q_pp_ch6_6",
+      "type": "true_false",
+      "question": "Two people can have the exact same overall average Extraversion score yet completely opposite CAPS 'if-then' profiles across work vs. family settings.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Self-efficacy evaluates task-specific capability; self-esteem evaluates overall personal self-worth",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Self-efficacy is unconscious, while self-esteem is conscious",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Self-efficacy only applies to athletic sports",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is zero scientific distinction between them",
-          "isCorrect": false
-        }
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Self-efficacy reflects competence appraisals in specific domains; self-esteem reflects general self-worth.",
+      "explanation": "True. If-then profiles capture contextual nuance that broad trait averages smooth over.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q7",
+      "id": "q_pp_ch6_7",
       "type": "multiple_choice",
-      "question": "Which source of self-efficacy is empirically documented as the single most powerful and durable?",
+      "question": "What does Albert Bandura's 'reciprocal determinism' state?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Verbal cheerleading from family",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Mastery experiences (past personal successes achieved through perseverant effort)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Reading inspirational self-help books",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Consuming nutritional supplements",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Personal cognitive/affective factors, behavior, and the environment continuously influence one another in a mutual three-way loop", "isCorrect": true },
+        { "id": "b", "text": "Environment strictly controls passive humans one way", "isCorrect": false },
+        { "id": "c", "text": "Behavior never affects the environment", "isCorrect": false },
+        { "id": "d", "text": "Genes alone determine every choice", "isCorrect": false }
       ],
-      "explanation": "Authentic enactive mastery experiences provide firsthand evidence of capability, cementing self-efficacy.",
+      "explanation": "People are both products and active producers of their social environments.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q8",
+      "id": "q_pp_ch6_8",
       "type": "multiple_choice",
-      "question": "What makes a 'Coping Model' more effective at boosting a learner's efficacy than a 'Mastery Model'?",
+      "question": "How does 'self-efficacy' differ from global 'self-esteem'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The coping model is physically more attractive",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The coping model demonstrates initial difficulty and perseveres through mistakes, fostering greater perceived similarity",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The coping model never makes any errors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The coping model offers financial incentives",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Self-efficacy is your task-specific confidence in your ability to execute a skill, whereas self-esteem is your overall emotional evaluation of self-worth", "isCorrect": true },
+        { "id": "b", "text": "Self-efficacy is global self-love; self-esteem is math skill", "isCorrect": false },
+        { "id": "c", "text": "They are strictly identical", "isCorrect": false },
+        { "id": "d", "text": "Self-efficacy cannot change through experience", "isCorrect": false }
       ],
-      "explanation": "Watching a similar peer struggle and succeed through effort inspires higher efficacy than observing an effortless expert.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q9",
-      "type": "multiple_choice",
-      "question": "How does cognitive somatic reframing boost self-efficacy before a high-stakes exam?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "By pretending the exam does not exist",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "By interpreting rapid heart rate and arousal as 'readiness and excitement' rather than 'terrified panic'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "By taking strong sedatives to eliminate all heartbeats",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By blaming instructors in advance",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Reframing sympathetic arousal as energizing readiness prevents debilitating performance anxiety.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q10",
-      "type": "multiple_choice",
-      "question": "In Julian Rotter's social learning theory, what is 'Locus of Control'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "A surgical incision point in the frontal cortex",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "A generalized expectancy regarding whether life outcomes are controlled by personal actions or external forces",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The exact geographical coordinates of a classroom",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A method for calculating factor analysis rotations",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Locus of control reflects beliefs about whether outcomes depend on personal effort (internal) vs. luck/fate (external).",
+      "explanation": "Someone can feel worthy as a person (high self-esteem) while doubting their coding ability (low coding self-efficacy).",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q11",
+      "id": "q_pp_ch6_9",
       "type": "multiple_choice",
-      "question": "An athlete who blames a loss on referee bias, bad luck, and humid weather is exhibiting an:",
+      "question": "Which is the STRONGEST of Bandura's four sources of self-efficacy?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Internal Locus of Control",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "External Locus of Control",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Unconscious Phallic Regression",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Organismic Congruence",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Mastery experiences (succeeding through real effort)", "isCorrect": true },
+        { "id": "b", "text": "Vicarious observation alone", "isCorrect": false },
+        { "id": "c", "text": "Empty flattery", "isCorrect": false },
+        { "id": "d", "text": "Ignoring physiological arousal", "isCorrect": false }
       ],
-      "explanation": "Attributing outcomes to external agents, luck, or environment reflects an external locus of control.",
+      "explanation": "Direct authentic success provides the most compelling evidence of capability.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q12",
+      "id": "q_pp_ch6_10",
       "type": "multiple_choice",
-      "question": "What is the core formula in Julian Rotter's behavioral potential model?",
+      "question": "In Walter Mischel's classic Marshmallow Test, which cognitive strategy helped preschoolers wait longer for two marshmallows?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "BP = Id + Ego + Superego",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Behavior Potential = f(Expectancy x Reinforcement Value)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "BP = Genetic Heritability / Non-shared Environment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "BP = Chronological Age x Cortical Arousal",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Using 'cool' abstract distraction (picturing the marshmallow as a fluffy white cloud) rather than focusing on its 'hot' sweet taste", "isCorrect": true },
+        { "id": "b", "text": "Staring closely at how chewy and delicious the marshmallow looks", "isCorrect": false },
+        { "id": "c", "text": "Licking the marshmallow while waiting", "isCorrect": false },
+        { "id": "d", "text": "Only genetics mattered; cognitive framing did nothing", "isCorrect": false }
       ],
-      "explanation": "Behavior potential is a function of expectancy of reinforcement multiplied by the subjective value of that reinforcement.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q13",
-      "type": "multiple_choice",
-      "question": "If an individual values a job promotion immensely (high RV) but believes company nepotism guarantees they will never get it (zero E), what is the Behavior Potential to apply?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "100% maximum effort",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Near zero",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "50% random chance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Exponentially multiplied",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Because the formula is multiplicative, a zero expectancy reduces behavior potential to near zero.",
+      "explanation": "Cooling down hot stimulus cues via attentional distraction dramatically lengthened waiting.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q14",
+      "id": "q_pp_ch6_11",
       "type": "multiple_choice",
-      "question": "What is a potential psychological vulnerability of an extreme, rigid Internal Locus of Control?",
+      "question": "What crucial contextual nuance did Celeste Kidd and Tyler Watts add to modern Marshmallow Test findings?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Excessive laziness and apathy",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Severe, inappropriate self-blame when facing genuine uncontrollable systemic catastrophes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Inability to feel guilt",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Spontaneous development of schizophrenia",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Children's willingness to wait reflects not just innate willpower, but also whether their environment feels trustworthy and resource-stable", "isCorrect": true },
+        { "id": "b", "text": "Preschool wait time predicts 90% of adult SAT scores regardless of family income", "isCorrect": false },
+        { "id": "c", "text": "Trust in adults has zero effect on waiting", "isCorrect": false },
+        { "id": "d", "text": "Rich and poor children face identical future-reward reliability", "isCorrect": false }
       ],
-      "explanation": "Extreme internality can lead to toxic self-blame during genuine natural disasters or structural inequalities.",
+      "explanation": "In Kidd's study, children exposed to an unreliable researcher ate the marshmallow much sooner—showing rational adaptation!",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q15",
+      "id": "q_pp_ch6_12",
       "type": "multiple_choice",
-      "question": "What meta-theory did Walter Mischel and Yuichi Shoda introduce in 1995 to reconcile traits with situations?",
+      "question": "What characterizes an 'internal locus of control' (Julian Rotter)?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The PEN Biological Model",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "The Cognitive-Affective Processing System (CAPS)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "The Psychosexual Vector Framework",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The 16PF Oblique Matrix",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Believing your own effort, choices, and actions largely shape your life outcomes", "isCorrect": true },
+        { "id": "b", "text": "Believing outcomes are controlled solely by luck, fate, or powerful others", "isCorrect": false },
+        { "id": "c", "text": "Blaming the weather for every exam score", "isCorrect": false },
+        { "id": "d", "text": "Refusing to study because fate decides", "isCorrect": false }
       ],
-      "explanation": "CAPS conceptualizes personality as a dynamic network of cognitive-affective units that respond to situational cues.",
+      "explanation": "Internal locus of control fuels proactive problem-solving and persistence.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch6_q16",
+      "id": "q_pp_ch6_13",
       "type": "multiple_choice",
-      "question": "In CAPS, what are 'Encodings'?",
+      "question": "In Martin Seligman's explanatory style model, how does an optimistic person explain a failed job interview?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Computer programming scripts",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Cognitive categories, appraisals, and schemas used to construe the self, other people, and events",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Biochemical DNA methylation tags",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Involuntary motor nerve pulses",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "As temporary, specific, and changeable ('I didn't prep well for that technical round—I'll practice before the next one')", "isCorrect": true },
+        { "id": "b", "text": "As permanent, global, and hopeless ('I'm a failure at everything forever')", "isCorrect": false },
+        { "id": "c", "text": "By projecting hostility onto strangers", "isCorrect": false },
+        { "id": "d", "text": "By denying the interview ever happened", "isCorrect": false }
       ],
-      "explanation": "Encodings are the subjective interpretations and cognitive frames used to categorize situational events.",
+      "explanation": "Treating setbacks as specific and modifiable preserves motivation.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch6_14",
+      "type": "true_false",
+      "question": "Meta-analyses of Carol Dweck's growth-mindset interventions find they are most helpful for struggling students in supportive learning environments, rather than acting as a magic fix in under-resourced classrooms alone.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. Mindset beliefs interact with real instructional support and opportunity.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q17",
+      "id": "q_pp_ch6_15",
       "type": "multiple_choice",
-      "question": "What are the five Cognitive-Affective Units (CAUs) in Mischel's CAPS model?",
+      "question": "What are Peter Gollwitzer's 'implementation intentions'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Id, Ego, Superego, Libido, Thanatos",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Encodings, Expectancies/Beliefs, Affects, Goals/Values, Competencies/Self-Regulatory Plans",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Attention, Retention, Reproduction, Motivation, Extinction",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "Specific 'If [situation], then I will [action]' plans that automate goal initiation", "isCorrect": true },
+        { "id": "b", "text": "Vague New Year's wishes without triggers", "isCorrect": false },
+        { "id": "c", "text": "Freudian defense mechanisms", "isCorrect": false },
+        { "id": "d", "text": "External locus of control excuses", "isCorrect": false }
       ],
-      "explanation": "CAPS comprises Encodings, Expectancies, Affects, Goals/Values, and Competencies/Self-Regulatory scripts.",
+      "explanation": "Pairing a concrete cue with an action greatly boosts follow-through.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch6_16",
+      "type": "multiple_choice",
+      "question": "If you want to study consistently without burning through willpower, what does Hofmann and Galla's self-regulation research suggest?",
+      "options": [
+        { "id": "a", "text": "Remove distractions upfront (phone in another room) and link studying to a consistent daily routine", "isCorrect": true },
+        { "id": "b", "text": "Keep social media notifications blinking beside your textbook to train resistance", "isCorrect": false },
+        { "id": "c", "text": "Wait until midnight when tired to force willpower", "isCorrect": false },
+        { "id": "d", "text": "Avoid habits completely", "isCorrect": false }
+      ],
+      "explanation": "Designing low-friction environments prevents temptation battles before they start.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch6_17",
+      "type": "multiple_choice",
+      "question": "Which Bandura self-efficacy source is used when a nervous runner sees a teammate with similar pace finish a 10K and thinks, 'If she can do it, I can too'?",
+      "options": [
+        { "id": "a", "text": "Vicarious modeling", "isCorrect": true },
+        { "id": "b", "text": "Mastery experience", "isCorrect": false },
+        { "id": "c", "text": "Physiological reinterpretation", "isCorrect": false },
+        { "id": "d", "text": "Reciprocal determinism only", "isCorrect": false }
+      ],
+      "explanation": "Watching relatable peers succeed boosts belief in our own capability.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch6_18",
+      "type": "true_false",
+      "question": "In Bandura's reciprocal determinism, choosing which friend group or hobby club you join is an example of how Person factors shape your Environment.",
+      "options": [
+        { "id": "true", "text": "True", "isCorrect": true },
+        { "id": "false", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "True. People actively select and alter their environments.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "q_pp_ch6_19",
+      "type": "multiple_choice",
+      "question": "Why does 'cool' cognitive framing help people resist immediate temptations?",
+      "options": [
+        { "id": "a", "text": "It shifts processing from emotional, impulsive stimulus-pull toward reflective, goal-oriented executive control", "isCorrect": true },
+        { "id": "b", "text": "It increases heart-pounding panic", "isCorrect": false },
+        { "id": "c", "text": "It relies on external locus of control", "isCorrect": false },
+        { "id": "d", "text": "It erases all personal goals", "isCorrect": false }
+      ],
+      "explanation": "Psychological distance cools emotional urgency.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
-      "id": "ch6_q18",
+      "id": "q_pp_ch6_20",
       "type": "multiple_choice",
-      "question": "What did Mischel and Shoda discover regarding 'If... Then...' Behavioral Signatures?",
+      "question": "How did Mischel and Shoda's CAPS model ultimately unify the person-situation debate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Behavior is completely erratic with zero statistical regularity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Individuals show distinctive, stable intra-individual patterns of variability across specific situations",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "People behave identically in every environment",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Behavioral signatures only exist in non-human primates",
-          "isCorrect": false
-        }
+        { "id": "a", "text": "By showing personality isn't context-blind rigidity—it is a stable, organized system of situation-contingent 'if-then' responses", "isCorrect": true },
+        { "id": "b", "text": "By proving traits don't exist at all", "isCorrect": false },
+        { "id": "c", "text": "By proving situations never matter", "isCorrect": false },
+        { "id": "d", "text": "By replacing psychology with horoscopes", "isCorrect": false }
       ],
-      "explanation": "Behavioral signatures demonstrate that people have stable 'If [Situation X] -> Then [Behavior Y]' profiles over time.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q19",
-      "type": "multiple_choice",
-      "question": "Why does averaging an employee's aggression across all situations obscure their true personality?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Because mathematical averages are illegal in organizational psychology",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "Because it conceals stable situational patterns (e.g., deferential to authority, but aggressive to peers)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "Because aggression cannot be observed by peers",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Because all employees are equally agreeable",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Global averages erase contextual nuance; two people with identical average aggression may express it in opposite contexts.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q20",
-      "type": "multiple_choice",
-      "question": "In the famous Stanford Marshmallow Test, what distinguished children who successfully delayed gratification?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "They possessed higher physical running stamina",
-          "isCorrect": false
-        },
-        {
-          "id": "opt2",
-          "text": "They used 'cool' cognitive distraction strategies (e.g., imagining the treat as a cloud) to dampen the 'hot' emotional impulse",
-          "isCorrect": true
-        },
-        {
-          "id": "opt3",
-          "text": "They had completely numb tastebuds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They were threatened with physical punishment",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Successful delay relies on cool cognitive reframing to down-regulate the hot amygdalar emotional system.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q21",
-      "type": "multiple_choice",
-      "question": "What long-term outcomes in adolescence and adulthood were predicted by preschool delay of gratification?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Higher SAT scores, better educational attainment, lower BMI, and superior emotional coping",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Zero correlation with any future life metrics",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Higher rates of criminal incarceration",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Early onset of dementia",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Longitudinal follow-ups showed that early delay capability predicted academic success, health, and coping.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch6_q22",
-      "type": "multiple_choice",
-      "question": "How does Bandura define 'Human Agency'?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The human capacity to make choices and take intentional actions that shape life circumstances",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Being an involuntary instrument of biological genetic code",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Relying entirely on government institutions for survival",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The legal representation provided by an attorney",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Agency is the human capacity to exercise self-regulation, intentionality, forethought, and self-reflectiveness.",
+      "explanation": "CAPS integrates trait stability with situational sensitivity.",
       "xpReward": 10,
       "difficulty": 1
     }

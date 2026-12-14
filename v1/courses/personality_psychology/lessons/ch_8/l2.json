@@ -1,99 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_8",
-  "title": "Objective Inventories vs. Projective Tests",
-  "description": "Evaluate empirical objective tests (MMPI-3, NEO-PI-3), critique the popular MBTI, and assess projective tests like the Rorschach and TAT.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Assessment Instruments",
+  "title": "Culture, Self-Construal & Gender Similarities",
+  "description": "Compare independent vs. interdependent selves and evaluate cross-cultural gender patterns.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Culture & Diversity",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Gold Standards: MMPI & NEO-PI \ud83d\udccb",
-      "content": "# Objective Personality Instruments\n\nObjective tests utilize standardized, unambiguous test items with fixed response options (e.g., True/False, 5-point Likert scales):\n\n### 1. The Minnesota Multiphasic Personality Inventory (MMPI-3):\n* Developed via **empirical criterion keying** (questions were kept only if diagnosed clinical groups answered differently from healthy control groups, regardless of theoretical sense!).\n* **Sophisticated Validity Scales**:\n  - **L (Lie) Scale**: Catches individuals trying to present an impossible moral perfection.\n  - **F (Infrequency) Scale**: Catches individuals claiming bizarre, impossible symptoms (faking bad / malingering).\n  - **K (Correction) Scale**: Detects subtle defensiveness.\n\n### 2. The NEO-PI-3:\n* The premier instrument for assessing normal Big Five traits and their 30 facets in clinical and organizational settings."
+      "title": "Independent vs. Interdependent Self-Construal",
+      "content": "Hazel Markus and Shinobu Kitayama showed culture shapes how we define the self:\n- Independent self-construal (common in Western individualist cultures): sees the self as bounded, unique, and consistent across situations ('Be true to yourself!').\n- Interdependent self-construal (common in East Asian, Latin American, and African collectivist cultures): sees the self as fundamentally relational and context-responsive ('How do I harmonize with family and role duties?')."
     },
     {
-      "id": "s_l2_2",
-      "type": "quiz",
-      "title": "Quick Check: MMPI Validity Scales \ud83d\udee1\ufe0f",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l2_1",
-        "type": "multiple_choice",
-        "question": "On the MMPI, which validity scale is specifically designed to detect individuals who are intentionally 'faking bad' or exaggerating bizarre psychiatric symptoms?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "The L (Lie) Scale",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "The F (Infrequency) Scale",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "The K Scale",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "The Conscientiousness Scale",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The F (Infrequency) scale contains items rarely endorsed by the general population; high scores indicate malingering or random responding.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_3",
+      "id": "s2",
       "type": "text",
-      "title": "The Scientific Truth About the Myers-Briggs (MBTI) \u26a0\ufe0f",
-      "content": "## Why Academic Psychology Discards the MBTI\n\nWhile the **Myers-Briggs Type Indicator (MBTI)** is beloved in corporate workshops, academic personality psychologists universally reject it. Why?\n\n### Four Fatal Scientific Flaws:\n1. **False Bimodality**: The MBTI forces people into artificial either/or categories (Introvert vs. Extravert). Real human traits are **continuous bell curves**; splitting the normal distribution at the 50% line misclassifies ambiverts.\n2. **Shockingly Low Test-Retest Reliability**: Studies reveal that up to **50% of people receive a completely different 4-letter type** when retested just five weeks later!\n3. **Misses Neuroticism**: The MBTI completely omits Neuroticism\u2014the single most potent predictor of clinical anxiety, depression, and relationship breakdown\u2014because corporate buyers dislike negative labels.\n4. **Zero Independent Predictive Validity**: It does not predict managerial effectiveness or job performance beyond chance."
+      "title": "Self-Enhancement vs. Self-Criticism Across Cultures",
+      "content": "Steven Heine showed North Americans often self-enhance ('I'm above average!'), whereas East Asian cultures more often practice 'self-effacement' and self-improvement—reflecting on flaws to fit harmoniously and grow."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Critique of the MBTI \ud83d\udcc9",
-      "content": "",
-      "quizData": {
-        "id": "q_ch8_l2_2",
-        "type": "multiple_choice",
-        "question": "What is one of the primary psychometric reasons academic personality psychologists reject the MBTI for employee hiring?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "It takes over 40 hours to administer",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "It forces continuous normal distributions into false dichotomous types and exhibits poor test-retest reliability",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "It only measures biological neurotransmitters",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It requires physical blood draws",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "The MBTI manufactures artificial binary types from continuous traits and has notorious test-retest instability, with up to half of test-takers changing types within weeks.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Projective Tests: Rorschach & TAT \ud83c\udfad",
-      "content": "### The Projective Hypothesis\nPresenting an ambiguous stimulus (e.g., inkblots in the Rorschach, ambiguous paintings in the TAT) prompts the test-taker to project their unconscious motives and conflicts onto the image. While the TAT reliably measures **implicit motives** (Need for Achievement, Power, Affiliation) when scored by trained experts, the Rorschach has faced decades of controversy over low incremental validity."
+      "title": "Gender Similarities & Cross-Cultural Nuances",
+      "content": "Janet Shibley Hyde's 'Gender Similarities Hypothesis' shows men and women overlap ~80–90% on most psychological traits! Where small-to-moderate average differences appear—women averaging slightly higher on Agreeableness facets (nurturance) and Neuroticism (anxiety), men averaging slightly higher on Assertiveness—David Schmitt and Paul Costa found a surprising twist: those average gaps are slightly LARGER in egalitarian Western nations than in traditional nations, likely due to differing social comparison reference groups!"
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Culture & Self-Construal",
+      "content": "Distinguish independent and interdependent self-construals.",
+      "quizData": {
+        "id": "q_pp_ch8_l2_1",
+        "type": "multiple_choice",
+        "question": "In Markus and Kitayama's cultural psychology model, why might someone with an interdependent self-construal adjust their behavior more across work vs. family contexts?",
+        "options": [
+          { "id": "a", "text": "Because relational harmony and fulfilling specific social role duties are central to their authentic identity", "isCorrect": true },
+          { "id": "b", "text": "Because they lack any personal personality traits", "isCorrect": false },
+          { "id": "c", "text": "Because interdependent cultures forbid friendships", "isCorrect": false },
+          { "id": "d", "text": "Because of genetic differences in the MMPI", "isCorrect": false }
+        ],
+        "explanation": "Context-sensitive adaptation is valued as mature social responsiveness rather than 'hypocrisy.'",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Avoid Ecological Fallacy",
+      "content": "Never stereotype an individual by their country's average: huge within-culture variation exists in Tokyo, Nairobi, and New York alike."
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "WEIRD Sampling Bias",
+      "content": "Traditional psychology drew heavily from WEIRD (Western, Educated, Industrialized, Rich, Democratic) college students—global research continues expanding representation."
     }
   ]
 }

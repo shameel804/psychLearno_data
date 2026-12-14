@@ -1,608 +1,280 @@
 {
   "id": "quiz_ch_3",
   "chapterId": "ch_3",
-  "title": "Chapter 3 Mastery Quiz: Psycholinguistics & Language Processing",
-  "description": "Assess your mastery of acoustic coarticulation, phonemic restoration, the McGurk effect, Cohort and TRACE models, garden-path parsing, and N400/P600 ERP components.",
+  "title": "Chapter 3 Mastery Quiz",
+  "description": "Assess your understanding of speech perception, lexical access, speech production, reading routes, and dyslexia.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch3_q1",
       "type": "multiple_choice",
-      "question": "What is the 'problem of invariance' in acoustic speech perception?",
+      "question": "What causes 'coarticulation' in spoken language?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "There is no constant, one-to-one acoustic pattern corresponding to a perceived phoneme due to coarticulation and speaker variability",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Speakers are unable to vary their pitch during emotional conversations",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Speech waves cannot travel through air at room temperature",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "All world languages share the exact same 10 phonemes",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The vocal tract begins shaping upcoming speech sounds while still finishing the current sound, overlapping adjacent phonemes", "isCorrect": true },
+        { "id": "opt2", "text": "Two people talking at the exact same time", "isCorrect": false },
+        { "id": "opt3", "text": "Reading words aloud slowly", "isCorrect": false },
+        { "id": "opt4", "text": "Visual lip-reading illusions", "isCorrect": false }
       ],
-      "explanation": "Because articulators move continuously, the physical sound of any phoneme shifts dramatically depending on adjacent sounds and speaker differences.",
+      "explanation": "Coarticulation speeds speech production while creating context-dependent acoustic variation.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q2",
       "type": "multiple_choice",
-      "question": "In Richard Warren's phonemic restoration experiment, when a single phoneme in a word was replaced by a cough, what did listeners report hearing?",
+      "question": "How do listeners compensate for huge vocal-tract pitch and formant differences between a 5-year-old child and an adult bass speaker ('speaker normalization')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They heard the complete, intact word clearly, and heard the cough occurring simultaneously in the background",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They heard a silent gap and could not identify the word",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They perceived the speaker as coughing without any words at all",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They heard only high-pitched beeps",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The auditory system rapidly calibrates to the speaker's overall vowel space and pitch range from preceding context", "isCorrect": true },
+        { "id": "opt2", "text": "Listeners only understand people with identical pitch", "isCorrect": false },
+        { "id": "opt3", "text": "It uses the Visual Word Form Area", "isCorrect": false },
+        { "id": "opt4", "text": "It relies on surface dyslexia", "isCorrect": false }
       ],
-      "explanation": "Top-down linguistic context fills in the missing auditory signal, creating a perceptual restoration of the absent phoneme.",
+      "explanation": "Ladefoged and Broadbent showed preceding context vowels shift how listeners categorize subsequent vowels.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q3",
       "type": "multiple_choice",
-      "question": "What occurs during the classic McGurk effect when a visual video of a face saying 'GA' is paired with an auditory audio track of 'BA'?",
+      "question": "How does the TRACE model of spoken word recognition differ from the classic Cohort model?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The brain integrates the conflicting visual and auditory inputs, producing the fused perception of 'DA'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The listener always perceives 'BA' and ignores the video completely",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The listener reports hearing complete silence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The listener perceives the word 'DOG'",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "TRACE includes bidirectional top-down feedback from word nodes back to phoneme nodes and handles word-initial errors more flexibly", "isCorrect": true },
+        { "id": "opt2", "text": "TRACE forbids top-down feedback completely", "isCorrect": false },
+        { "id": "opt3", "text": "Cohort model cannot process English", "isCorrect": false },
+        { "id": "opt4", "text": "TRACE operates only on written text", "isCorrect": false }
       ],
-      "explanation": "The McGurk effect demonstrates that speech perception is multisensory; conflicting auditory and visual cues fuse into an intermediate phonemic perception ('DA').",
+      "explanation": "TRACE's interactive activation explains Ganong lexical effects and recovery from noisy word beginnings.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q4",
       "type": "multiple_choice",
-      "question": "What does the Ganong effect demonstrate about phoneme categorization?",
+      "question": "In Willem Levelt's model of speech production, what is the 'lemma' level?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Listeners are biased to classify an acoustically ambiguous sound as whichever phoneme produces a real word in that context",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Listeners always prefer non-words over real words in testing conditions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Vowels are categorized purely by visual cues",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Consonants cannot be processed unless followed by a stop consonant",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "An abstract word representation storing semantic meaning and grammatical properties (like part of speech/gender) BEFORE exact sounds are retrieved", "isCorrect": true },
+        { "id": "opt2", "text": "The physical movement of the tongue and lips", "isCorrect": false },
+        { "id": "opt3", "text": "Visual spelling on paper", "isCorrect": false },
+        { "id": "opt4", "text": "The auditory cochlea", "isCorrect": false }
       ],
-      "explanation": "The Ganong effect proves that lexical status exerts a top-down influence on phonetic decision boundaries, converting ambiguous sounds into real words.",
+      "explanation": "Tip-of-the-tongue studies show speakers often access grammatical gender/lemma info while phonological form is blocked.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q5",
       "type": "multiple_choice",
-      "question": "In William Marslen-Wilson's Cohort Model, what happens during the initial 'Access Stage' of spoken word recognition?",
+      "question": "In speech-error research, why do word-exchange errors ('I left my briefcase in my cigar' for 'cigar in my briefcase') almost always swap NOUNS with NOUNS or VERBS with VERBS?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The initial phonemes activate all words in the mental lexicon matching those beginning sounds into a candidate cohort",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The listener searches alphabetically starting with words beginning with the letter A",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The listener suppresses all words until the speaker pauses",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Only the single most frequent word in the language is retrieved",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Syntactic phrase frames assign grammatical slots before specific lexical items are inserted", "isCorrect": true },
+        { "id": "opt2", "text": "Nouns and verbs sound identical", "isCorrect": false },
+        { "id": "opt3", "text": "Speakers forget their whole message", "isCorrect": false },
+        { "id": "opt4", "text": "It reflects phonological dyslexia", "isCorrect": false }
       ],
-      "explanation": "The Cohort Model posits that initial acoustic phonemes immediately activate a cohort of potential candidates sharing that onset.",
+      "explanation": "Garrett and Dell showed whole-word swaps obey syntactic category across phrases, whereas sound swaps stay local.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q6",
-      "type": "multiple_choice",
-      "question": "What is the 'uniqueness point' of a word in psycholinguistics?",
+      "type": "true_false",
+      "question": "High-frequency words ('water', 'time') are recognized faster in both spoken lexical decision and eye-tracked reading than rare words ('zephyr', 'abode').",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The point in time during spoken word presentation where the word diverges from all other lexical competitors in the language",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The rare syllable that cannot be rhymed in poetry",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The moment an infant utters their first intelligible noun",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The loudest decibel peak in a sentence",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "At the uniqueness point, incoming phonological input eliminates the last remaining competitor, securing word identification.",
+      "explanation": "Word frequency is one of the strongest predictors of lexical access speed.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q7",
       "type": "multiple_choice",
-      "question": "How does the TRACE model differ fundamentally from the Cohort model regarding phoneme and word interaction?",
+      "question": "Where is the Visual Word Form Area (VWFA) located, and what does Stanislas Dehaene's 'neuronal recycling' hypothesis propose about it?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "TRACE incorporates bidirectional excitatory and inhibitory feedback loops between feature, phoneme, and word levels",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "TRACE does not recognize phonemes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "TRACE only operates on printed written text",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "TRACE requires conscious introspection by the listener",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "In the left ventral occipitotemporal cortex (fusiform gyrus); literacy repurposes object/contour circuits to recognize written letter strings", "isCorrect": true },
+        { "id": "opt2", "text": "In the cerebellum; humans evolved a dedicated reading organ 2 million years ago", "isCorrect": false },
+        { "id": "opt3", "text": "In the right parietal lobe; it processes spoken prosody only", "isCorrect": false },
+        { "id": "opt4", "text": "In the medulla; it controls eye blinks", "isCorrect": false }
       ],
-      "explanation": "TRACE is a fully interactive connectionist model featuring top-down feedback from word units to phonemes and lateral inhibition between competitors.",
+      "explanation": "Because writing is culturally recent, learning to read recycles plastic visual shape-recognition cortex.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q8",
       "type": "multiple_choice",
-      "question": "What did David Swinney's (1979) cross-modal priming experiment reveal about how the brain initially processes ambiguous words like 'bug'?",
+      "question": "In eye-tracking studies of reading, what does Keith Rayner's 'moving window' technique reveal about the perceptual span in English?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Both meanings ('insect' and 'surveillance microphone') are automatically activated initially, even in a strongly biased sentence context",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Only the contextually appropriate meaning is ever activated",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Listeners are paralyzed by indecision and fail to recognize the word",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Neither meaning is activated until 3 seconds after the sentence ends",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Readers process ~3–4 characters to the left and ~14–15 characters to the right of fixation, skewed in the direction of reading", "isCorrect": true },
+        { "id": "opt2", "text": "Readers read an entire 500-word page in a single fixation", "isCorrect": false },
+        { "id": "opt3", "text": "Readers see only 1 letter at a time", "isCorrect": false },
+        { "id": "opt4", "text": "Perceptual span is identical to the left and right in all languages", "isCorrect": false }
       ],
-      "explanation": "Swinney proved that initial lexical access is modular and exhaustive: all meanings are momentarily primed before contextual selection occurs within 200 ms.",
+      "explanation": "Parafoveal preview to the right helps plan upcoming saccades and word skipping.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q9",
       "type": "multiple_choice",
-      "question": "What is a 'garden-path sentence'?",
+      "question": "Why does Max Coltheart's Dual-Route model propose TWO pathways for reading aloud?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A sentence that leads the reader toward an initial plausible syntactic parse that turns out to be grammatically incorrect upon further reading",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A sentence describing agricultural or botanical landscaping",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A sentence that contains no verbs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A sentence spoken exclusively in quiet outdoor environments",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The lexical route is needed for irregular exception words ('colonel'), while the sublexical grapheme-to-phoneme route is needed for novel words/pseudowords ('blint')", "isCorrect": true },
+        { "id": "opt2", "text": "One route reads capital letters and the other reads lowercase letters", "isCorrect": false },
+        { "id": "opt3", "text": "Left eye uses one route and right eye uses the other", "isCorrect": false },
+        { "id": "opt4", "text": "Both routes are identical", "isCorrect": false }
       ],
-      "explanation": "Garden-path sentences temporarily mislead incremental syntactic parsing, necessitating a structural reanalysis upon encountering disambiguating words.",
+      "explanation": "Phonological vs. surface dyslexia double dissociations support dual pathways.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q10",
       "type": "multiple_choice",
-      "question": "According to the Minimal Attachment Principle in Frazier's Garden-Path model, how does the parser resolve syntactic ambiguity?",
+      "question": "Which symptom is the hallmark of PHONOLOGICAL dyslexia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "It constructs the simplest possible phrase-structure tree containing the fewest syntactic nodes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "It attaches words to the longest phrase available",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "It waits until the end of the paragraph before constructing any tree",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "It chooses the parse that has the most poetic rhythm",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Intact reading of familiar real words (even irregular ones) paired with severe difficulty sounding out unfamiliar pseudowords like 'flirp'", "isCorrect": true },
+        { "id": "opt2", "text": "Reading 'pint' to rhyme with 'mint'", "isCorrect": false },
+        { "id": "opt3", "text": "Inability to recognize faces", "isCorrect": false },
+        { "id": "opt4", "text": "Fluent nonsense speech", "isCorrect": false }
       ],
-      "explanation": "Minimal Attachment is a cognitive economy heuristic: build the simplest syntactic tree with the minimal number of structural nodes.",
+      "explanation": "Damage to the sublexical grapheme-to-phoneme conversion route impairs novel nonword decoding.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q11",
       "type": "multiple_choice",
-      "question": "What does the Late Closure Principle dictate during sentence parsing?",
+      "question": "What is the primary underlying cognitive difficulty in most cases of developmental dyslexia?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Incoming words should be attached into the clause or phrase currently being processed whenever grammatically permissible",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Sentences should always end with a period",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The main verb must always appear at the very end of the sentence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Parsing is delayed until the entire sentence has closed",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Impaired phonological awareness (difficulty segmenting and manipulating speech phonemes and mapping letters to sounds)", "isCorrect": true },
+        { "id": "opt2", "text": "Low general intelligence", "isCorrect": false },
+        { "id": "opt3", "text": "Eyes seeing letters upside down", "isCorrect": false },
+        { "id": "opt4", "text": "Lack of parental love", "isCorrect": false }
       ],
-      "explanation": "Late Closure keeps currently active phrase structures open to receive new words, reducing working memory load.",
+      "explanation": "Developmental dyslexia is a specific language-based phonological deficit independent of general IQ.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q12",
-      "type": "multiple_choice",
-      "question": "In eye-tracking reading studies, what behavioral metric increases dramatically when readers encounter a garden-path syntactic mismatch?",
+      "type": "true_false",
+      "question": "In transparent orthographies with consistent letter-sound rules (like Finnish, Italian, or Spanish), beginning readers master decoding much faster than in deep/opaque orthographies like English.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Fixation duration and the proportion of regressive saccades (backtracking) to the ambiguous region",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Blink frequency while reading speed doubles",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete cessation of eye movements for over 30 seconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Rapid forward saccades skipping to the next paragraph",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Syntactic breakdown causes gaze fixation duration to surge and triggers regressive saccades back to re-parse the ambiguous phrase.",
+      "explanation": "Seymour et al. showed orthographic transparency dramatically speeds early decoding acquisition.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q13",
       "type": "multiple_choice",
-      "question": "How do Constraint-Based Models of parsing differ from Frazier's Garden-Path model?",
+      "question": "What does 'phonological recoding' mean during silent reading?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Constraint-Based Models propose that semantic plausibility, visual context, and frequency immediately influence initial parsing in parallel",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Constraint-Based Models deny that syntax exists",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Constraint-Based Models only apply to spoken speech, not reading",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Constraint-Based Models claim the brain processes words backwards",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Automatically activating speech-sound codes from printed words, which aids working-memory retention of complex sentences", "isCorrect": true },
+        { "id": "opt2", "text": "Translating English into sign language", "isCorrect": false },
+        { "id": "opt3", "text": "Skipping every vowel", "isCorrect": false },
+        { "id": "opt4", "text": "Reading only backward", "isCorrect": false }
       ],
-      "explanation": "Constraint-Based models allow non-syntactic cues (semantic plausibility, animacy, visual scene context) to guide the initial parse immediately.",
+      "explanation": "Even skilled silent readers activate phonological representations rapidly (e.g., tongue-twister sentences slow silent reading too!).",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q14",
       "type": "multiple_choice",
-      "question": "What electrophysiological brainwave was discovered by Marta Kutas and Steven Hillyard in 1980 in response to semantic anomalies?",
+      "question": "Why do 'speed-reading' claims of reading 1,000+ words per minute with full comprehension fail eye-tracking tests?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The N400: a negative voltage deflection peaking around 400 milliseconds post-stimulus",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The P600: a positive wave peaking at 600 milliseconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The Alpha wave rhythm of relaxed wakefulness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The auditory brainstem response at 5 milliseconds",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Visual acuity limits force readers to fixate most content words; skipping too many words reduces reading to skimming gist with missed detail", "isCorrect": true },
+        { "id": "opt2", "text": "People can read 20 lines in one fixation with 100% accuracy", "isCorrect": false },
+        { "id": "opt3", "text": "Phonological recoding doubles speed", "isCorrect": false },
+        { "id": "opt4", "text": "Eyes never make regressions", "isCorrect": false }
       ],
-      "explanation": "Kutas and Hillyard identified the N400 as a negative centroparietal voltage wave elicited by semantically anomalous words.",
+      "explanation": "Rayner et al. (2016) showed there is a fundamental trade-off between reading speed and comprehension accuracy.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q15",
       "type": "multiple_choice",
-      "question": "In the sentence 'The coffee was very hot so she took a sip from the car', which word will trigger a pronounced N400 ERP component?",
+      "question": "In the 'Simple View of Reading' (Gough & Tunmer), what two components multiply to produce skilled reading comprehension?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'car'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "'coffee'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "'hot'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "'took'",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Decoding (word recognition) × Linguistic comprehension (vocabulary & spoken language understanding)", "isCorrect": true },
+        { "id": "opt2", "text": "Font size × Eye speed", "isCorrect": false },
+        { "id": "opt3", "text": "IQ × Handwriting neatness", "isCorrect": false },
+        { "id": "opt4", "text": "Iconic memory × Echoic memory", "isCorrect": false }
       ],
-      "explanation": "'Car' violates semantic predictability and contextual plausibility, eliciting a large N400 wave reflecting integration difficulty.",
+      "explanation": "Both accurate decoding and strong background/language comprehension are necessary for reading comprehension.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch3_q16",
       "type": "multiple_choice",
-      "question": "What is 'Cloze probability' and how does it relate to the N400 ERP amplitude?",
+      "question": "What does 'lexical neighborhood density' measure?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The percentage of people who complete a sentence fragment with a specific word; higher Cloze probability produces smaller N400 amplitude",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The probability that a speaker will stutter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The mathematical ratio of vowels to consonants in a sentence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The likelihood that an ERP electrode will detach from the scalp",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "How many other words in the language differ from a target word by only one phoneme or letter", "isCorrect": true },
+        { "id": "opt2", "text": "How many libraries are in a city", "isCorrect": false },
+        { "id": "opt3", "text": "How many syllables a word has", "isCorrect": false },
+        { "id": "opt4", "text": "How emotionally positive a word is", "isCorrect": false }
       ],
-      "explanation": "N400 amplitude is inversely correlated with Cloze probability: highly expected words elicit minimal N400, while unexpected words elicit large N400s.",
+      "explanation": "Dense neighborhoods create more candidate competition during spoken word recognition.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q17",
-      "type": "multiple_choice",
-      "question": "What linguistic violation classically elicits a P600 ERP wave?",
+      "type": "true_false",
+      "question": "Evidence-based 'structured literacy' combines explicit systematic phonics with vocabulary, fluency, and background-knowledge comprehension.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A syntactic or grammatical violation, such as a subject-verb agreement error",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A completely nonsensical metaphor",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A loud auditory acoustic beep during reading",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Misidentifying a familiar face",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The P600 is an index of syntactic reanalysis, repair, and structural violation (e.g., 'The child throw the toy').",
+      "explanation": "Guessing words from picture cues alone ('three-cueing') is far less effective than systematic decoding + comprehension.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch3_q18",
       "type": "multiple_choice",
-      "question": "Consider the sentence: 'The pizza was too hot to sleep.' What ERP pattern will be observed at the word 'sleep'?",
+      "question": "When skilled readers encounter a difficult or ambiguous word in a sentence, their eyes often make a brief backward jump called a:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "A robust N400 wave with no significant P600, reflecting semantic anomaly with intact syntax",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A massive P600 wave with zero N400",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete absence of any electrical brain activity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A Left Anterior Negativity (LAN) only",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Regression", "isCorrect": true },
+        { "id": "opt2", "text": "Spoonerism", "isCorrect": false },
+        { "id": "opt3", "text": "Lemma", "isCorrect": false },
+        { "id": "opt4", "text": "Allophone", "isCorrect": false }
       ],
-      "explanation": "'Sleep' is grammatically correct as an infinitive verb (NP + VP structure is valid), but conceptually anomalous, eliciting an N400 without a P600.",
+      "explanation": "Regressive saccades (~10%–15% of eye movements) re-check confusing syntax or misread words.",
       "xpReward": 10,
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "id": "ch3_q19",
       "type": "multiple_choice",
-      "question": "What is the Left Anterior Negativity (LAN) component in language neurophysiology?",
+      "question": "Why do 'mirror-letter reversals' (confusing 'b' and 'd') happen commonly in normal 5–6-year-old beginning readers?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "An early negative ERP wave (300-500 ms) over left frontal electrodes indexing morphosyntactic and word-category violations",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A positive wave indexing emotional happiness",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "An acoustic reflex originating in the cochlea",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "An ERP signature found only in sleep-deprived participants",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The visual cortex naturally evolved 'mirror invariance' (treating left-facing and right-facing objects as identical) and must unlearn it for letters", "isCorrect": true },
+        { "id": "opt2", "text": "Because 6-year-olds have damaged retinas", "isCorrect": false },
+        { "id": "opt3", "text": "Because 'b' and 'd' sound identical", "isCorrect": false },
+        { "id": "opt4", "text": "Only children with dyslexia ever confuse b and d", "isCorrect": false }
       ],
-      "explanation": "The LAN reflects automatic, early morphosyntactic processing (e.g., gender, number, or case agreement errors) over left anterior scalp locations.",
+      "explanation": "Dehaene showed breaking mirror generalization is a normal developmental milestone of VWFA literacy training.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch3_q20",
-      "type": "multiple_choice",
-      "question": "The double dissociation between the N400 and P600 provides empirical cognitive neuroscience evidence that:",
+      "type": "true_false",
+      "question": "Both spoken and written word recognition activate morphological decomposition—breaking 'un-happy-ness' into constituent morphemes automatically.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Semantic processing and syntactic processing rely on distinct neurocognitive mechanisms with separate time-courses",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Language processing is a single homogeneous general cognitive ability without modules",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The human brain cannot process grammar until age 20",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Reading and listening use completely opposite hemispheres",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Because semantic anomalies elicit N400s without P600s, and syntactic violations elicit P600s without N400s, the brain dissociates syntax from semantics.",
+      "explanation": "Masked priming shows even 'pseudo-complex' words like 'corner' briefly prime 'corn' via rapid visual morpheme parsing.",
       "xpReward": 10,
       "difficulty": 2
     }

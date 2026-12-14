@@ -1,99 +1,48 @@
 {
   "id": "l3",
   "chapterId": "ch_3",
-  "title": "Default-Interventionist Architecture & Conflict Detection",
-  "description": "Examine Jonathan Evans's default-interventionist model, Wim De Neys's conflict monitoring discoveries, and how System 2 overrides intuitive defaults.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Override Dynamics",
+  "title": "Wason's Selection Task & Deontic Schemas",
+  "description": "Compare abstract falsification failures with effortless social-rule detection.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Testing Rules",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Default-Interventionist Framework 🕹️",
-      "content": "# How Do the Two Systems Coordinate?\n\nHow does the brain orchestrate the handover between automatic intuition and deliberate analysis? In cognitive psychology, two major architectures were proposed:\n\n1. **Parallel-Competitive Architecture (Steven Sloman)**: System 1 and System 2 compute responses simultaneously from the moment a problem is presented, competing for motor control.\n2. **Default-Interventionist Architecture (Jonathan Evans & Keith Stanovich)**: Today's dominant model. System 1 automatically generates an intuitive **default response** first. System 2 monitors the output and decides whether to **intervene and override** the default or simply allow it to execute.\n\n### The Three Stages of Default-Interventionism:\n1. **Intuitive Default Generation**: System 1 rapidly produces an initial candidate belief or action based on heuristic shortcuts.\n2. **Conflict Monitoring**: Brain monitoring regions (notably the **Anterior Cingulate Cortex, ACC**) evaluate whether the intuitive default conflicts with logical rules or objective facts.\n3. **Intervention / Override**: If a conflict is detected and cognitive resources are sufficient, System 2 inhibits the default response, engages working memory, and computes an alternative solution."
+      "title": "Why Abstract Falsification Is Rare",
+      "content": "In Peter Wason's 1966 four-card task (*If vowel, then even number*: **E, K, 4, 7**), fewer than 10%–20% of college students pick the correct pair (**E and 7**). Most pick **E and 4**—looking for confirming matches (**matching bias**) rather than potential falsifiers."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Default-Interventionism 🧠",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_1",
-        "type": "multiple_choice",
-        "question": "In Evans and Stanovich's Default-Interventionist model, what is the temporal sequence of cognitive processing?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "System 2 computes the solution first, then translates it into System 1 reflexes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt2",
-            "text": "System 1 automatically outputs an intuitive default, which System 2 may subsequently evaluate, endorse, or override",
-            "isCorrect": true
-          },
-          {
-            "id": "opt3",
-            "text": "Both systems run strictly in parallel without ever communicating",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "System 1 is only activated if System 2 crashes due to sleep deprivation",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Default-interventionism posits that System 1 provides rapid default responses, and System 2 acts as a supervisor that intervenes when an error or conflict is detected.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Do We Know When We're Biased? Conflict Detection 🚨",
-      "content": "## Wim De Neys's Conflict Detection Breakthrough\n\nWhen people give the intuitive, incorrect answer to problems like the bat-and-ball, are they blissfully oblivious, or does the brain realize something is wrong?\n\nCognitive neuroscientist **Wim De Neys** conducted fMRI and physiological studies on participants solving conflict versus non-conflict reasoning problems:\n\n* **The Subconscious Alarm**: Even when participants gave the **incorrect, biased answer**, neuroimaging revealed heightened activation in the **Anterior Cingulate Cortex (ACC)**—the brain's conflict-monitoring hub!\n* **Galvanic Skin Response (GSR)**: Participants showed micro-spikes in skin conductance (subconscious autonomic arousal) when answering conflict questions incorrectly compared to neutral questions.\n* **Reaction Time Delay**: Biased answers to conflict problems took roughly 200–400 ms longer than answers to non-conflict control problems.\n\n> [!NOTE]\n> This proves that the human brain frequently detects the conflict between intuition and logic at a subconscious level! The failure is not in conflict detection—it is an **override failure**: System 2 senses the discrepancy but lacks the executive stamina or motivation to compute the correction."
+      "title": "Deontic Rules & Cheater Detection",
+      "content": "Flip the exact same logical structure into a permission or obligation rule (**deontic reasoning**)—like *'If drinking beer, must be 21+'* (Beer, Soda, 25, 16)—and ~75%–90% immediately flip **Beer** and **16**! Patricia Cheng and Keith Holyoak credited **pragmatic reasoning schemas**, while Leda Cosmides highlighted evolved **social-contract cheater detection**."
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Check: The Subconscious Conflict Signal ⚡",
-      "content": "",
-      "quizData": {
-        "id": "q_l3_2",
-        "type": "multiple_choice",
-        "question": "In Wim De Neys's neuroimaging experiments, what evidence demonstrated that people subconsciously register cognitive conflict even when giving biased answers?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Heightened activation of the Anterior Cingulate Cortex (ACC) and elevated galvanic skin conductance",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Immediate loss of verbal fluency",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Total inhibition of the motor cortex",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Pupil constriction to less than 1 millimeter",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "De Neys found that even when participants deliver the wrong intuitive answer, the ACC fires and autonomic arousal spikes, demonstrating subconscious conflict detection.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
+      "id": "s3",
       "type": "tip",
-      "title": "Metacognitive Practice: Listening to the Whisper 💡",
-      "content": "## Tuning into Cognitive Unease\n\nThat faint, nagging feeling of 'something doesn't add up here' is not random anxiety; it is your **Anterior Cingulate Cortex signaling a computational conflict** between your intuitive default and underlying logical rules.\n\n* Whenever you feel a micro-twinge of hesitation, do not silence it to save time.\n* Treat it as an emergency brake: pause, unpack the premises, and let System 2 perform the complete check!"
+      "title": "Wason's 2-4-6 Rule-Discovery Task",
+      "content": "When Wason gave '2, 4, 6' and asked people to discover his rule ('any ascending numbers'), most tested only confirming triples like '8, 10, 12' instead of trying '1, 2, 3' or '6, 4, 2' to falsify their narrower 'even +2' hunch."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Check Your Understanding",
+      "content": "Test rule-testing and falsification logic.",
+      "quizData": {
+        "id": "l3_q1",
+        "type": "multiple_choice",
+        "question": "In Wason's 2-4-6 task, why do most participants struggle to discover the true rule ('any three numbers in ascending order')?",
+        "options": [
+          { "id": "opt1", "text": "They test only examples that confirm their narrower hypothesis ('even numbers increasing by 2') instead of trying falsifying examples like '1, 2, 3'", "isCorrect": true },
+          { "id": "opt2", "text": "They cannot add 2 to 6", "isCorrect": false },
+          { "id": "opt3", "text": "Wason changed the rule every trial", "isCorrect": false },
+          { "id": "opt4", "text": "They used modus tollens too much", "isCorrect": false }
+        ],
+        "explanation": "Positive-test confirmation bias keeps narrow hypotheses alive when broader rules also fit those examples.",
+        "xpReward": 10
+      }
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "id": "task1",
   "chapterId": "ch_6",
-  "title": "Prospect Theory Value Function Curve Construction & Loss Aversion Ratio Audit",
-  "description": "Construct empirical utility curves by administering lottery choice experiments to quantify individual loss aversion coefficients and certainty premiums.",
-  "estimatedMinutes": 12,
-  "problemStatement": "Kahneman and Tversky proved that the human value function is reference-dependent, S-shaped, and roughly 2x steeper for losses than for gains.\n\n### Your Analytical Mission:\n1. **Empirical Coin-Flip Gamble Battery**:\n   * Formulate a sequential lottery staircase to determine a subject's exact Loss Aversion Coefficient ($\\lambda$):\n     * 'Coin flip: Tails = -$100. Heads = +$120. Accept or Reject?'\n     * 'Tails = -$100. Heads = +$150. Accept or Reject?'\n     * 'Tails = -$100. Heads = +$200. Accept or Reject?'\n     * 'Tails = -$100. Heads = +$250. Accept or Reject?'\n   * Calculate $\\lambda$ based on the indifference point where the subject switches from Reject to Accept.\n2. **Certainty Effect vs. Possibility Effect Measurement**:\n   * Design two lottery choices that isolate the certainty premium: Option 1: 100% chance of $3,000 vs 80% chance of $4,000; Option 2: 25% chance of $3,000 vs 20% chance of $4,000.\n   * Calculate the expected values and explain why people switch preferences between the pairs (The Allais Paradox).\n3. **Visualizing the S-Curve**:\n   * Graphically map out the expected coordinates of the subjective value function across -$500, -$200, -$100, $0, +$100, +$200, +$500.",
+  "title": "Zero-Based Sunk Cost Reset",
+  "description": "Apply the 'if I were starting from zero today, would I still invest?' test to a lingering commitment.",
+  "estimatedMinutes": 15,
+  "problemStatement": "Think of a book you dislike after 150 pages, a nonrefundable ticket to an event on a stormy night, or a failing side project you've poured 40 hours into. Apply the zero-based reset question ('If I hadn't already spent the money/hours, would I choose to spend the next 3 hours here today?') and explain why loss aversion and self-justification resist quitting.",
   "hints": [
-    "Hint 1: If a person is indifferent to a 50/50 bet of losing $100 vs winning $220, their loss aversion coefficient is $\\lambda = 220 / 100 = 2.2$.",
-    "Hint 2: In Option 1, the certainty of $3,000 carries an irrational psychological premium; in Option 2, because both are probabilistic, people revert to maximizing expected value ($4,000 * 0.20 = $800 vs $3,000 * 0.25 = $750)."
+    "Past time and nonrefundable money are gone regardless of what you choose next.",
+    "Quitting a bad path early frees future hours for better alternatives (opportunity cost)."
   ]
 }

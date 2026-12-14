@@ -1,70 +1,48 @@
 {
   "id": "l4",
   "chapterId": "ch_7",
-  "title": "Causal Interventions: TMS, Lesion Studies, & Optogenetic Control",
-  "description": "Move from correlation to causation: patient double dissociations, TMS 'virtual lesions', and cell-type specific optogenetic opsins.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Causal Methods",
+  "title": "Chronic Stress, Allostatic Load & Hippocampal Health",
+  "description": "Understand how prolonged cortisol exposure reshapes prefrontal, amygdala, and hippocampal circuits.",
+  "xpReward": 40,
+  "estimatedMinutes": 15,
+  "section": "Stress Neurobiology",
   "slides": [
     {
-      "id": "s_l4_1",
+      "id": "s1",
       "type": "text",
-      "title": "Correlation vs. Causation in Neuroscience \u2694\ufe0f",
-      "content": "# Proving Necessity vs. Mere Correlation\n\nA critical distinction in cognitive neuroscience:\n* **Correlational Methods** (fMRI, PET, EEG, MEG): Show that a brain region *lights up* during a cognitive task. However, this does not prove the region is essential; it could be an epiphenomenon or bystander effect!\n* **Causal Perturbation Methods** (Lesion studies, TMS, Optogenetics): Selectively disrupt or stimulate a target region to demonstrate whether it is **causally necessary** for the behavior."
+      "title": "Allostasis vs. Allostatic Load",
+      "content": "Bruce McEwen introduced **allostasis**—achieving stability through active physiological change (such as temporary sympathetic and cortisol surges during acute danger). When stress is chronic and unrelieved, the cumulative wear-and-tear on brain and body is called **allostatic load**."
     },
     {
-      "id": "s_l4_2",
-      "type": "text",
-      "title": "Transcranial Magnetic Stimulation (TMS): The Virtual Lesion \u26a1",
-      "content": "## Reversible Perturbation in Awake Humans\n\n**Transcranial Magnetic Stimulation (TMS)** uses Faraday's principle of electromagnetic induction:\n\n* A figure-eight copper coil held against the scalp passes a rapid, high-intensity electrical pulse (up to 5,000 amperes in under 1 millisecond).\n* This generates a localized magnetic field (1.5 - 2 Tesla) that passes painlessly through the skull.\n* The fluctuating magnetic field induces an electrical current in the underlying cortical tissue (~1-2 cm deep), depolarizing neurons in a synchronized burst.\n* **The 'Virtual Lesion'**: A single pulse or repetitive train temporarily disrupts organized neural computation in that focal area for milliseconds, testing whether task performance degrades."
+      "id": "s2",
+      "type": "warning",
+      "title": "How Chronic Cortisol Reshapes Brain Circuits",
+      "content": "Prolonged elevated glucocorticoids (cortisol) have striking regional effects:\n\n- **Hippocampus & Prefrontal Cortex:** Dendritic branching shrinks and neurogenesis slows, impairing working memory and HPA negative feedback.\n- **Amygdala:** Dendritic arborization actually *expands*, heightening threat vigilance and anxiety."
     },
     {
-      "id": "s_l4_3",
+      "id": "s3",
+      "type": "tip",
+      "title": "Reversibility & Resilience",
+      "content": "Encouragingly, aerobic exercise, restorative sleep, social support, and cognitive stress-reduction help restore BDNF (brain-derived neurotrophic factor) and reverse stress-induced dendritic remodeling."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Check: Transcranial Magnetic Stimulation \ud83e\uddf2",
-      "content": "",
+      "title": "Check Your Understanding",
+      "content": "Test your grasp of stress neurobiology.",
       "quizData": {
-        "id": "q_l4_1",
+        "id": "l4_q1",
         "type": "multiple_choice",
-        "question": "How does TMS establish causal necessity of a brain region during a cognitive task?",
+        "question": "How does prolonged chronic cortisol exposure typically affect dendritic structure in the hippocampus versus the amygdala?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "By delivering a focal electromagnetic pulse that temporarily disrupts local cortical computation (creating a 'virtual lesion')",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "By permanently ablating the underlying cortical tissue",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "By recording BOLD hemodynamic responses across the entire brain",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "By measuring radioactive glucose uptake in the ventricles",
-            "isCorrect": false
-          }
+          { "id": "opt1", "text": "Shrinks hippocampal dendrites while expanding amygdala dendrites", "isCorrect": true },
+          { "id": "opt2", "text": "Doubles hippocampal volume while erasing the amygdala", "isCorrect": false },
+          { "id": "opt3", "text": "Has zero effect on either brain region", "isCorrect": false },
+          { "id": "opt4", "text": "Destroys myelin only in the occipital lobe", "isCorrect": false }
         ],
-        "explanation": "TMS temporarily and reversibly perturbs local cortical activity, testing whether that specific brain area is causally essential for task execution.",
+        "explanation": "Chronic stress weakens top-down hippocampal/PFC control while strengthening amygdala reactivity.",
         "xpReward": 10
       }
-    },
-    {
-      "id": "s_l4_4",
-      "type": "text",
-      "title": "Optogenetics: Controlling Neurons with Light \ud83d\udca1",
-      "content": "## Millisecond Cell-Type Specificity\n\nPioneered by Karl Deisseroth and Ed Boyden, **Optogenetics** revolutionized neuroscience by enabling researchers to turn specific genetically targeted neurons ON or OFF with pulses of light:\n\n1. **Gene Delivery**: A viral vector introduces genes encoding light-sensitive microbial **opsin** ion channels under cell-type-specific promoters:\n   * **Channelrhodopsin-2 (ChR2)**: Activated by **blue light (470 nm)**; opens a non-specific cation channel, driving $Na^+$ influx to trigger action potentials (EXCITATION).\n   * **Halorhodopsin (NpHR)**: Activated by **yellow light (580 nm)**; pumps chloride ($Cl^-$) ions into the cell, hyperpolarizing the neuron and silencing it (INHIBITION).\n2. **Optical Fiber Implant**: Laser light delivered via an implanted optic fiber activates or silences targeted neural circuits in behaving animals in real time!"
-    },
-    {
-      "id": "s_l4_5",
-      "type": "tip",
-      "title": "Neuroscience Pro Tip \ud83d\ude80",
-      "content": "### The Power of Optogenetics\n\nUnlike pharmacological drugs (which take minutes to diffuse and affect all nearby cell types) or electrical stimulation (which stimulates all axons passing through a region), optogenetics allows researchers to activate *only* dopamine neurons, or *only* GABAergic interneurons, with millisecond temporal precision!"
     }
   ]
 }

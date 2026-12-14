@@ -1,140 +1,60 @@
 {
   "id": "l3",
   "chapterId": "ch_2",
-  "title": "Social Anxiety Disorder & Selective Mutism",
-  "description": "Investigate self-focused attention, post-event processing, safety behaviors, and behavioral interventions for social anxiety and selective mutism.",
-  "xpReward": 25,
-  "estimatedMinutes": 6,
-  "section": "Social Fear",
+  "title": "Cultural Formulation & Diagnostic Fairness",
+  "description": "Apply the DSM Cultural Formulation Interview and recognize cultural idioms of distress and clinician bias.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Cultural Humility",
   "slides": [
     {
-      "id": "s_l3_1",
+      "id": "s1",
       "type": "text",
-      "title": "Social Anxiety Disorder (SAD): The Spotlight Trap 🔦",
-      "content": "# The Terror of Scrutiny\n\n**Social Anxiety Disorder (Social Phobia)** is characterized by marked, persistent fear of one or more social or performance situations in which the individual is exposed to potential scrutiny by others.\n\n* **Core Fears**: Being judged as anxious, weak, boring, unintelligent, or clumsy; showing visible physical signs of anxiety (blushing, trembling, sweating, stumbling over words).\n\n### The Clark & Wells Cognitive Model of SAD (1995)\nWhen entering a social situation, individuals with SAD shift their attention inward into **Self-Focused Attention**:\n\n1. **The Internal Observer**: They construct a distorted mental image of themselves from an external spectator perspective (e.g., imagining their face is glowing bright crimson).\n2. **Using Feelings as Facts**: *'Because I feel awkward and trembling inside, I must look like a trembling disaster to everyone in the room.'*\n3. **Post-Event Processing ('The Post-Mortem')**: Hours or days after a social interaction, they obsessively review every second of the interaction, filtering for perceived flaws and magnifying minor pauses into fatal social blunders."
+      "title": "Cultural Idioms of Distress",
+      "content": "People express suffering through cultural vocabularies! In many communities, distress surfaces physically ('heavy heart,' 'heat in the head,' fatigue) rather than Western 'I feel depressed' phrasing. Cultural concepts of distress include 'ataque de nervios' (acute trembling, shouting, heat following family shock in Latino communities) and 'taijin kyofusho' (fear of offending others via one's gaze or odor in Japan)."
     },
     {
-      "id": "s_l3_2",
-      "type": "quiz",
-      "title": "Quick Check: Social Anxiety Architecture 🎯",
-      "content": "",
-      "quizData": {
-        "id": "q_ch2_l3_1",
-        "type": "multiple_choice",
-        "question": "What cognitive phenomenon occurs when an individual with Social Anxiety Disorder mentally reviews a dinner conversation for hours afterward, magnifying minor pauses into catastrophic humiliations?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Post-event processing ('the post-mortem')",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Retrograde psychogenic amnesia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Circumstantial flight of ideas",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Sensory preconditioning habituation",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Post-event processing involves rumination on social interactions that selectively recalls negative details and cements social inadequacy beliefs.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_3",
+      "id": "s2",
       "type": "text",
-      "title": "Safety Behaviors in Social Anxiety 🛡️",
-      "content": "## How 'Helpful' Tactics Preserve Fear\n\nTo prevent catastrophic social humiliation, socially anxious individuals deploy subtle **Safety Behaviors**:\n\n* Clutched glasses with both hands to hide finger tremors.\n* Rehearsing conversational sentences multiple times silently before speaking.\n* Wearing high turtlenecks or heavy makeup to disguise neck blushing.\n* Avoiding eye contact or checking smartphones incessantly to appear occupied.\n\n### Why Safety Behaviors Are Toxic to Recovery:\n1. **Disconfirmation Blockade**: When the social disaster fails to occur, the person attributes safety to their defense: *'They didn't laugh at me only because I gripped my cup so tightly!'*\n2. **Increased Awkwardness**: Safety behaviors consume executive bandwidth, making the person appear stiff, aloof, or detached—inadvertently eliciting the cool social distance they dread!"
+      "title": "The DSM-5-TR Cultural Formulation Interview (CFI)",
+      "content": "To prevent misdiagnosis, DSM-5-TR includes the Cultural Formulation Interview—16 respectful questions asking:\n- 'How would you describe this problem in your own words or to your family?'\n- 'What do people in your community think causes problems like this?'\n- 'What kinds of help or spiritual/family support have you tried?'"
     },
     {
-      "id": "s_l3_4",
-      "type": "quiz",
-      "title": "Quick Check: Safety Behaviors 🎭",
-      "content": "",
-      "quizData": {
-        "id": "q_ch2_l3_2",
-        "type": "multiple_choice",
-        "question": "Why do clinical psychologists require patients with Social Anxiety Disorder to drop their safety behaviors during exposure exercises?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Safety behaviors prevent the patient from realizing they are safe without performing protective rituals",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Safety behaviors are illegal under state psychological board statutes",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Dropping safety behaviors immediately elevates blood pressure to fatal levels",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Safety behaviors cure the disorder within three minutes",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Abandoning safety behaviors allows authentic disconfirmation: the patient discovers that even if they blush or stutter, catastrophe does not occur.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_5",
-      "type": "text",
-      "title": "Selective Mutism: The Paralysis of Speech 🤐",
-      "content": "## When Children Cannot Speak\n\n**Selective Mutism** is a rare childhood anxiety disorder characterized by consistent failure to speak in specific social situations where speech is expected (e.g., at school), despite speaking comfortably in other settings (e.g., at home with parents).\n\n* **Diagnostic Requirement**: Duration of at least 1 month (not limited to the first month of school).\n* **Differential Diagnosis**: Must not be due to a lack of knowledge of the spoken language or a communication disorder (e.g., stuttering).\n\n### Evidence-Based Behavioral Interventions:\n* **Stimulus Fading**: The child begins talking to a parent in an empty classroom. Gradually, the teacher enters the room at a distance, inching closer over multiple sessions while the child continues talking.\n* **Shaping**: Reinforcing successive approximations of speech (pointing $\\rightarrow$ whispering $\\rightarrow$ vocalizing single syllables $\\rightarrow$ full sentences)."
-    },
-    {
-      "id": "s_l3_6",
-      "type": "quiz",
-      "title": "Quick Check: Selective Mutism 🏫",
-      "content": "",
-      "quizData": {
-        "id": "q_ch2_l3_3",
-        "type": "multiple_choice",
-        "question": "A 6-year-old child chatters constantly at home with parents and siblings, but has remained completely silent at school with teachers and peers for 4 months. What is the most accurate diagnosis?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Selective Mutism",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Expressive Language Disorder",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Childhood Schizophrenia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Catatonic stupor",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Consistent failure to speak in specific social settings despite fluid speech at home is the hallmark of Selective Mutism.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l3_7",
+      "id": "s3",
       "type": "tip",
-      "title": "Clinical Tip: Video Feedback Experiments 📹",
-      "content": "## Re-Calibrating the Internal Mirror\n\nIn CBT for Social Anxiety, therapists use **Video Feedback**:\n1. Have the patient give an impromptu 3-minute speech while predicting how visibly anxious they look on a scale of 0-100.\n2. Record the speech on video.\n3. Have the patient watch the recording objectively.\n* **The Breakthrough**: Patients are astonished to see that their perceived inner turmoil ('My face was shaking like an earthquake!') is virtually imperceptible to outside observers."
+      "title": "Diagnostic Bias: Race, Gender & Anchoring",
+      "content": "Decades of clinical studies document real diagnostic biases: Black patients presenting with mood/affective symptoms have historically been OVER-diagnosed with schizophrenia and UNDER-diagnosed with depression compared with White patients showing identical symptoms! Meanwhile, women are more often diagnosed with borderline/histrionic traits while men with identical emotionality get labeled antisocial."
+    },
+    {
+      "id": "s4",
+      "type": "quiz",
+      "title": "Quick Check: Cultural Formulation",
+      "content": "Apply cultural humility in clinical assessment.",
+      "quizData": {
+        "id": "q_ab_ch2_l3_1",
+        "type": "multiple_choice",
+        "question": "Why does DSM-5-TR recommend using the Cultural Formulation Interview (CFI) during clinical intake?",
+        "options": [
+          { "id": "a", "text": "To understand the client's own cultural idioms of distress, explanatory beliefs, and support systems, preventing misdiagnosis of culturally normative experiences", "isCorrect": true },
+          { "id": "b", "text": "To prove every culture experiences depression identically", "isCorrect": false },
+          { "id": "c", "text": "To replace medical screening", "isCorrect": false },
+          { "id": "d", "text": "To enforce Western idioms on every client", "isCorrect": false }
+        ],
+        "explanation": "The CFI centers the client's lived cultural meaning and reduces ethnocentric diagnostic error.",
+        "xpReward": 10
+      }
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "title": "Structured Interviews Reduce Racial Diagnostic Disparities",
+      "content": "Encouragingly, using standardized structured interviews (SCID-5) alongside cultural humility sharply reduces clinician bias and improves diagnostic equity!"
+    },
+    {
+      "id": "s6",
+      "type": "warning",
+      "title": "Don't Dismiss Somatic Complaints as 'Fake'",
+      "content": "Somatic distress ('stomach knots, exhaustion, headaches') is real physiological suffering—treat it respectfully rather than assuming psychological distress must sound purely verbal."
     }
   ]
 }

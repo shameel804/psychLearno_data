@@ -1,668 +1,282 @@
 {
   "id": "quiz_ch_7",
   "chapterId": "ch_7",
-  "title": "Chapter 7 Mastery Quiz: Language, Psycholinguistics & Thought",
-  "description": "Assess your mastery of language hierarchy, phonemes and morphemes, speech perception, categorical perception, syntactic parsing, and linguistic relativity.",
+  "title": "Chapter 7 Mastery Quiz",
+  "description": "Assess your understanding of speech perception, lexical access, syntactic parsing, and discourse pragmatics.",
   "passingScore": 70,
   "xpReward": 50,
   "questions": [
     {
       "id": "ch7_q1",
       "type": "multiple_choice",
-      "question": "What is a 'phoneme' in the linguistic hierarchy?",
+      "question": "Why does natural spoken speech lack clean acoustic pauses between every word, making speech segmentation challenging?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The smallest contrastive unit of sound in a language that can distinguish one word from another",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "A full dictionary word with multiple syllables",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The grammatical rule governing passive voice sentences",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A written punctuation mark such as a comma",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Coarticulation overlaps adjacent speech sounds and acoustic energy flows continuously across word boundaries", "isCorrect": true },
+        { "id": "opt2", "text": "Speakers whisper every other word", "isCorrect": false },
+        { "id": "opt3", "text": "Human ears cannot detect consonants", "isCorrect": false },
+        { "id": "opt4", "text": "Echoic memory deletes spaces", "isCorrect": false }
       ],
-      "explanation": "Phonemes are the fundamental building blocks of spoken sound (e.g., /b/, /p/, /t/) that signal meaningful contrast between words.",
+      "explanation": "Coarticulation and continuous airflow require listeners to use statistical, stress, and lexical cues to segment words.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch7_q2",
       "type": "multiple_choice",
-      "question": "In the word 'UNHAPPINESS', what is the root free morpheme?",
+      "question": "What does 'categorical perception' of speech sounds (like /ba/ vs. /pa/) demonstrate?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'happy'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "'un-'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "'-ness'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "'unhappy'",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Even when acoustic voice-onset time varies continuously, listeners hear a sharp boundary separating two phoneme categories", "isCorrect": true },
+        { "id": "opt2", "text": "Every voice sounds identical to listeners", "isCorrect": false },
+        { "id": "opt3", "text": "People only perceive words they have never heard", "isCorrect": false },
+        { "id": "opt4", "text": "Visual lip cues have zero effect on speech", "isCorrect": false }
       ],
-      "explanation": "'Happy' is the central free morpheme capable of standing alone as a word, modified by the bound prefix 'un-' and suffix '-ness'.",
+      "explanation": "Speech perception bins continuous acoustic cues into discrete phoneme categories.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch7_q3",
       "type": "multiple_choice",
-      "question": "What core design feature of human language allows speakers to communicate about events displaced in time and space (such as past history or hypothetical futures)?",
+      "question": "What does the McGurk effect prove about speech perception?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Displacement",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Coarticulation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Categorical boundary shift",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pure insertion",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Visual lip movements and auditory sound cues automatically fuse to shape what phoneme we hear", "isCorrect": true },
+        { "id": "opt2", "text": "Only blindfolded listeners can understand speech", "isCorrect": false },
+        { "id": "opt3", "text": "Vision and hearing never interact in the cortex", "isCorrect": false },
+        { "id": "opt4", "text": "Grammar overrides phoneme boundaries", "isCorrect": false }
       ],
-      "explanation": "Displacement is the linguistic property that allows human communication to refer to things that are absent, in the distant past, or in the future.",
+      "explanation": "Mismatched audio /ba/ + visual /ga/ fuses into perceived /da/.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch7_q4",
       "type": "multiple_choice",
-      "question": "In Paul Grice's Cooperative Principle of pragmatics, which maxim is violated when a speaker lies deliberately or makes claims without evidence?",
+      "question": "In Marslen-Wilson's Cohort Model of spoken word recognition, what is the 'uniqueness point'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Maxim of Quality",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Maxim of Quantity",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Maxim of Relation",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Maxim of Manner",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "The earliest phoneme in a spoken word where only one matching candidate remains in the mental lexicon", "isCorrect": true },
+        { "id": "opt2", "text": "The final letter of a paragraph", "isCorrect": false },
+        { "id": "opt3", "text": "A garden-path syntactic break", "isCorrect": false },
+        { "id": "opt4", "text": "The moment an ambiguous word activates two meanings", "isCorrect": false }
       ],
-      "explanation": "The Maxim of Quality demands truthfulness: do not say what you believe to be false or that for which you lack adequate evidence.",
+      "explanation": "Once incoming phonemes narrow the cohort to a single candidate, word recognition completes rapidly.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch7_q5",
       "type": "multiple_choice",
-      "question": "What is 'Voice Onset Time' (VOT) in speech science?",
+      "question": "What did David Swinney's cross-modal priming studies reveal about ambiguous words like 'bug' in sentences?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The time interval between the acoustic release of a consonantal stop burst and the onset of vocal fold vibration",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The age at which a toddler speaks their first word",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The total duration of an opera singer's performance",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The time delay before an echo returns across a canyon",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Both meanings ('insect' and 'microphone') activate briefly at first, then context selects the fitting meaning within ~200 ms", "isCorrect": true },
+        { "id": "opt2", "text": "Context prevents the wrong meaning from ever activating even for 1 millisecond", "isCorrect": false },
+        { "id": "opt3", "text": "Listeners never resolve ambiguous words", "isCorrect": false },
+        { "id": "opt4", "text": "Rare meanings always beat dominant meanings", "isCorrect": false }
       ],
-      "explanation": "VOT measures the precise millisecond latency between opening the lips/articulators and the onset of vocal cord periodic oscillation.",
+      "explanation": "Lexical access is initially exhaustive/multiple, followed rapidly by contextual selection.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch7_q6",
       "type": "multiple_choice",
-      "question": "Why is human perception of phonemes like /ba/ and /pa/ described as 'categorical perception'?",
+      "question": "When reading 'The florist sent the flowers was pleased,' why do readers momentarily stumble at 'was pleased'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Listeners perceive continuous acoustic variations in VOT as discrete, all-or-nothing phonemic categories with a sharp perceptual boundary",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Vowels are only processed during nighttime hours",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Consonants are verified using alphabetical lookup tables",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Every person perceives phonemes completely uniquely without shared categories",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Incremental parsing initially treated 'sent' as the main active verb rather than a reduced relative clause (a garden-path sentence)", "isCorrect": true },
+        { "id": "opt2", "text": "'Florist' is a low-frequency word", "isCorrect": false },
+        { "id": "opt3", "text": "The sentence violates Grice's Maxim of Quality", "isCorrect": false },
+        { "id": "opt4", "text": "Echoic memory decayed", "isCorrect": false }
       ],
-      "explanation": "Categorical perception means that equal acoustic steps along a continuum are heard as the same phoneme until crossing a sharp boundary, where perception abruptly shifts.",
+      "explanation": "Minimal attachment favors the simpler main-clause parse until 'was pleased' forces syntactic reanalysis.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch7_q7",
       "type": "multiple_choice",
-      "question": "What occurs in the classic McGurk Effect when an observer watches a visual speaker mouth 'ga-ga' while listening to audio of 'ba-ba'?",
+      "question": "In Lyn Frazier's syntax-first parsing theory, what does the 'late closure' heuristic do?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "The observer experiences an integrated auditory illusion, hearing 'da-da'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The observer hears loud static noise",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The observer becomes temporarily deaf",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The observer correctly hears 'ba-ba' without any visual influence",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Whenever possible, attaches incoming new words to the phrase or clause currently being processed", "isCorrect": true },
+        { "id": "opt2", "text": "Waits until the end of the book to parse any sentence", "isCorrect": false },
+        { "id": "opt3", "text": "Closes the eyes at every comma", "isCorrect": false },
+        { "id": "opt4", "text": "Selects the rarest word meaning first", "isCorrect": false }
       ],
-      "explanation": "The McGurk effect demonstrates multisensory speech integration: visual input from the mouth dynamically combines with acoustic signals to forge a fused percept ('da-da').",
+      "explanation": "Late closure keeps working-memory demands low by attaching new constituents locally.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch7_q8",
       "type": "multiple_choice",
-      "question": "In Richard Warren's (1970) Phonemic Restoration experiment, what happened when an acoustic phoneme in the word 'legislatures' was deleted and replaced by a loud cough?",
+      "question": "Which ERP brainwave component (~600 ms positive shift) typically spikes when a reader encounters a syntactic violation or garden-path reanalysis?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Listeners heard the missing phoneme as completely present, using top-down context to restore the missing sound",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Listeners could not understand any part of the sentence",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Listeners broke out into coughing fits themselves",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Listeners instantly identified the exact millisecond where the gap occurred",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "P600", "isCorrect": true },
+        { "id": "opt2", "text": "N400", "isCorrect": false },
+        { "id": "opt3", "text": "Alpha spindle", "isCorrect": false },
+        { "id": "opt4", "text": "Delta burst", "isCorrect": false }
       ],
-      "explanation": "Phonemic restoration is a top-down perceptual illusion where the brain inserts the missing phoneme based on surrounding semantic and syntactic expectations.",
+      "explanation": "The N400 indexes semantic surprise, whereas the P600 indexes syntactic anomaly/reanalysis.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch7_q9",
-      "type": "multiple_choice",
-      "question": "What is the 'Word Superiority Effect' discovered by Reicher (1969) and Wheeler (1970)?",
+      "type": "true_false",
+      "question": "Constraint-based models of sentence parsing propose that grammar, word meaning, and visual context interact immediately rather than in strict isolated stages.",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Target letters are identified faster and more accurately when presented within a real word than when presented in isolation or within a nonword",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Words with more syllables are always preferred by children",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Spoken words are remembered better than visual photographs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Long words are processed faster than short words",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "The Word Superiority Effect demonstrates top-down facilitation: real word context accelerates identification of component letters in neural networks.",
+      "explanation": "Tanenhaus's visual-world eye-tracking studies demonstrated rapid integration of visual and semantic constraints.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch7_q10",
       "type": "multiple_choice",
-      "question": "In McClelland and Rumelhart's (1981) Interactive Activation Model of word reading, what connects word-level nodes to letter-level nodes?",
+      "question": "What does Fernanda Ferreira's 'good-enough' approach to language processing reveal?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Top-down excitatory and inhibitory feedback connections running in parallel with bottom-up inputs",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "One-way acoustic nerves only",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "A central executive clock that ticks every 500 milliseconds",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Purely random synaptic firings",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Listeners sometimes rely on quick semantic plausibility heuristics and fail to compute exact passive/complex syntax", "isCorrect": true },
+        { "id": "opt2", "text": "People always parse every sentence with 100% formal perfection", "isCorrect": false },
+        { "id": "opt3", "text": "Only children make syntactic errors", "isCorrect": false },
+        { "id": "opt4", "text": "Passive sentences are easier than active sentences", "isCorrect": false }
       ],
-      "explanation": "The Interactive Activation Model features bidirectional feedback: feature nodes feed letter nodes, which feed word nodes, which feed back down to reinforce letter nodes.",
+      "explanation": "For example, readers often misinterpret 'The dog was bitten by the man' as the dog biting the man.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch7_q11",
       "type": "multiple_choice",
-      "question": "Which of the following sentences represents a classic psycholinguistic 'garden-path sentence'?",
+      "question": "Reading 'Lena grabbed a bowl and spoon; she poured milk over the cereal' requires which discourse inference to link 'she' to 'Lena'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "'The horse raced past the barn fell.'",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "'The boy ate a delicious red apple.'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "'Birds fly south during cold winter months.'",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "'Water boils at one hundred degrees Celsius.'",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Anaphoric inference", "isCorrect": true },
+        { "id": "opt2", "text": "Instrument inference", "isCorrect": false },
+        { "id": "opt3", "text": "Phonemic restoration", "isCorrect": false },
+        { "id": "opt4", "text": "McGurk inference", "isCorrect": false }
       ],
-      "explanation": "This sentence leads the parser to interpret 'raced' as the main verb until the unexpected appearance of 'fell' forces a syntactic reanalysis.",
+      "explanation": "Anaphoric inferences connect pronouns or referring expressions back to earlier antecedents.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
       "id": "ch7_q12",
       "type": "multiple_choice",
-      "question": "According to Lyn Frazier's Minimal Attachment heuristic, how does the syntactic parser initially construct sentence structure?",
+      "question": "In discourse comprehension, what is a 'situation model'?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "By building the simplest grammatical tree structure with the fewest possible syntactic nodes",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "By waiting until the entire paragraph is read before building any nodes",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "By creating complex nested subordinate clauses on every word",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "By selecting words that have the lowest acoustic pitch",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "A mental simulation of the characters, spatial layout, goals, and events described in a text", "isCorrect": true },
+        { "id": "opt2", "text": "A verbatim list of exact font sizes on the page", "isCorrect": false },
+        { "id": "opt3", "text": "A purely phonetic transcript", "isCorrect": false },
+        { "id": "opt4", "text": "A syntactic parse tree without meaning", "isCorrect": false }
       ],
-      "explanation": "Minimal attachment is an economy heuristic: the parser builds the structural tree that requires adding the minimum number of syntactic nodes.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q13",
-      "type": "multiple_choice",
-      "question": "What is the primary difference between the modular Garden-Path parsing model and interactive Constraint-Based parsing models?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The Garden-Path model relies on syntax alone in the first pass; Constraint-Based models integrate semantic plausibility, frequency, and visual context simultaneously",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Constraint-based models reject the existence of verbs",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Garden-path models only apply to spoken speech, never written text",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "There is no difference in their empirical predictions",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Modular models separate syntax from semantics in a two-stage process; constraint-based models argue all information streams interact immediately in parallel.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q14",
-      "type": "multiple_choice",
-      "question": "In Michael Tanenhaus's (1995) Visual World eye-tracking experiments, what demonstrated that visual context immediately guides syntactic parsing?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Eye movements to physical objects in a scene occurred immediately upon hearing ambiguous prepositional phrases, preventing the garden-path misunderstanding",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Participants closed their eyes whenever a noun was spoken",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Eye tracking showed reading is 100% random",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Visual objects had zero effect on parsing speed",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Tanenhaus showed that visual environment directly constrains incremental parsing in real time, supporting interactive constraint-based architectures.",
-      "xpReward": 10,
-      "difficulty": 2
-    },
-    {
-      "id": "ch7_q15",
-      "type": "multiple_choice",
-      "question": "What is 'Linguistic Determinism', the strong version of the Sapir-Whorf hypothesis?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "The claim that the language one speaks completely dictates, determines, and limits the boundaries of what one can think",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The belief that children learn grammar without any environmental exposure",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The rule that all sentences must contain a subject and predicate",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "The theory that English will become the only language spoken on Earth",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Linguistic determinism claims thought is totally imprisoned by language; cognitive science has overwhelmingly rejected this extreme claim.",
+      "explanation": "Readers remember the underlying situation model long after forgetting exact surface wording.",
       "xpReward": 10,
       "difficulty": 1
     },
     {
-      "id": "ch7_q16",
+      "id": "ch7_q13",
       "type": "multiple_choice",
-      "question": "Why did Eleanor Rosch's study of the Dani people of Papua New Guinea challenge strong linguistic determinism?",
+      "question": "If someone asks 'Can you open the window?' and you open it instead of just answering 'Yes, I am physically able to,' you are using:",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Although their language only had two color words ('mili' and 'mola'), they perceived and discriminated universal focal colors just as accurately as English speakers",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The Dani people could speak fluent Latin without study",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They had over 50 words for snow",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They lacked visual iconic sensory memory",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Pragmatics (understanding indirect speech acts)", "isCorrect": true },
+        { "id": "opt2", "text": "Categorical phoneme perception", "isCorrect": false },
+        { "id": "opt3", "text": "Minimal attachment", "isCorrect": false },
+        { "id": "opt4", "text": "Lexical ambiguity blocking", "isCorrect": false }
       ],
-      "explanation": "Rosch showed that lacking lexical color names does not prevent people from perceiving, remembering, or categorizing universal focal colors.",
+      "explanation": "Pragmatics interprets speaker intention in social context rather than literal syntax alone.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q14",
+      "type": "multiple_choice",
+      "question": "Which of Paul Grice's conversational maxims instructs speakers to be truthful and avoid saying what they believe is false or unsupported?",
+      "options": [
+        { "id": "opt1", "text": "Maxim of Quality", "isCorrect": true },
+        { "id": "opt2", "text": "Maxim of Quantity", "isCorrect": false },
+        { "id": "opt3", "text": "Maxim of Relation", "isCorrect": false },
+        { "id": "opt4", "text": "Maxim of Manner", "isCorrect": false }
+      ],
+      "explanation": "Grice's four maxims are Quantity (informativeness), Quality (truthfulness), Relation (relevance), and Manner (clarity).",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
+      "id": "ch7_q15",
+      "type": "multiple_choice",
+      "question": "In Herbert Clark's 'common ground' model of conversation, what happens when two people share mutual knowledge and refer to objects repeatedly?",
+      "options": [
+        { "id": "opt1", "text": "They establish shorter, shared referring expressions ('the tiny dancer') that speed up communication", "isCorrect": true },
+        { "id": "opt2", "text": "Descriptions get longer every turn", "isCorrect": false },
+        { "id": "opt3", "text": "Common ground slows comprehension", "isCorrect": false },
+        { "id": "opt4", "text": "Listeners ignore speaker perspective", "isCorrect": false }
+      ],
+      "explanation": "Conversational partners collaborate to build common ground and streamline references.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
+      "id": "ch7_q16",
+      "type": "true_false",
+      "question": "In fluent bilinguals, both languages remain partially active in the brain even when speaking only one language.",
+      "options": [
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
+      ],
+      "explanation": "Eye-tracking and ERP studies show parallel co-activation of both lexicons, managed by executive control.",
+      "xpReward": 10,
+      "difficulty": 1
+    },
+    {
       "id": "ch7_q17",
       "type": "multiple_choice",
-      "question": "In Jonathan Winawer et al.'s (2007) study, why were native Russian speakers faster than English speakers at discriminating shades of blue spanning the 'goluboy' (light blue) and 'siniy' (dark blue) boundary?",
+      "question": "What does 'syntactic priming' in conversation show?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Russian makes an obligatory lexical distinction between light and dark blue, facilitating faster perceptual categorization across linguistic boundaries",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Russian speakers have different photoreceptor cones in the retina",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The English alphabet lacks vowels for blue colors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Russian speakers spent more time practicing painting",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Hearing a speaker use a particular grammatical structure (like a passive sentence) makes you more likely to use that same structure next", "isCorrect": true },
+        { "id": "opt2", "text": "People never imitate each other's grammar", "isCorrect": false },
+        { "id": "opt3", "text": "Only nouns can prime verbs", "isCorrect": false },
+        { "id": "opt4", "text": "Syntax cannot be primed implicitly", "isCorrect": false }
       ],
-      "explanation": "Having distinct linguistic categories across the light/dark blue spectrum provided Russian speakers with an automatic cognitive advantage at category boundaries.",
+      "explanation": "Kathryn Bock showed structural alignment occurs automatically across speakers.",
       "xpReward": 10,
       "difficulty": 2
     },
     {
       "id": "ch7_q18",
       "type": "multiple_choice",
-      "question": "How do speakers of the Australian Aboriginal language Guugu Yimithirr represent spatial orientation differently from English speakers?",
+      "question": "Why do eye-tracking fixations pause longer at the end of sentences and clauses ('wrap-up effects')?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "They use absolute geocentric cardinal directions (north, south, east, west) rather than egocentric relative coordinates (left, right, front, back)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "They can only navigate when looking through mirrors",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "They have no concept of physical space",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "They navigate exclusively using GPS satellites",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Readers integrate meaning across the clause, resolve ambiguities, and update their situation model", "isCorrect": true },
+        { "id": "opt2", "text": "Eye muscles fatigue only at periods", "isCorrect": false },
+        { "id": "opt3", "text": "Iconic memory resets at commas", "isCorrect": false },
+        { "id": "opt4", "text": "Letters are smaller near periods", "isCorrect": false }
       ],
-      "explanation": "Guugu Yimithirr speakers anchor space to geographic cardinals rather than bodily coordinates, requiring continuous automatic environmental tracking.",
+      "explanation": "Sentence wrap-up reflects integrative semantic and discourse updating.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch7_q19",
       "type": "multiple_choice",
-      "question": "In Lera Boroditsky's research on grammatical gender, how did German versus Spanish speakers describe a 'bridge' (which is feminine in German and masculine in Spanish)?",
+      "question": "In Hickok and Poeppel's dual-stream speech model, which pathway maps heard speech sounds onto conceptual word meanings?",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Germans described bridges using feminine adjectives (slender, elegant, beautiful), while Spaniards used masculine adjectives (strong, sturdy, towering)",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Both groups gave completely identical descriptions",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Neither group knew what a bridge was",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Germans refused to answer questions about architecture",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "Ventral stream (temporal lobe)", "isCorrect": true },
+        { "id": "opt2", "text": "Dorsal stream (parietal-frontal)", "isCorrect": false },
+        { "id": "opt3", "text": "Corticospinal tract", "isCorrect": false },
+        { "id": "opt4", "text": "Optic radiation", "isCorrect": false }
       ],
-      "explanation": "Grammatical gender subtly primes semantic features, demonstrating that language categories can bias conceptual associations.",
+      "explanation": "The ventral speech stream supports sound-to-meaning comprehension; the dorsal stream supports sound-to-articulation.",
       "xpReward": 10,
-      "difficulty": 1
+      "difficulty": 2
     },
     {
       "id": "ch7_q20",
-      "type": "multiple_choice",
-      "question": "What is 'Broca's Aphasia' primarily characterized by in clinical neuropsychology?",
+      "type": "true_false",
+      "question": "In reading, skilled readers' eyes do not glide smoothly—they make rapid jumps (saccades) separated by brief pauses (fixations).",
       "options": [
-        {
-          "id": "opt1",
-          "text": "Non-fluent, halting, agrammatic speech production with relatively intact comprehension",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Fluent, rapid, meaningless jargon speech with profound comprehension deficits",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Complete visual blindness for printed text",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Inability to recognize familiar human faces",
-          "isCorrect": false
-        }
+        { "id": "opt1", "text": "True", "isCorrect": true },
+        { "id": "opt2", "text": "False", "isCorrect": false }
       ],
-      "explanation": "Damage to Broca's area in the left posterior inferior frontal gyrus impairs expressive grammatical speech production while sparing comprehension.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q21",
-      "type": "multiple_choice",
-      "question": "What is 'Wernicke's Aphasia' primarily characterized by in clinical neuropsychology?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Fluent, effortless, but semantically empty jargon speech with severe language comprehension impairment",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "Halting, painful, telegraphic speech with preserved understanding",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "Inability to write with the left hand only",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "A complete loss of episodic memories before age 10",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Damage to Wernicke's area in the left superior temporal gyrus disrupts receptive language comprehension and semantic selection, producing fluent jargon.",
-      "xpReward": 10,
-      "difficulty": 1
-    },
-    {
-      "id": "ch7_q22",
-      "type": "multiple_choice",
-      "question": "What happens during reading when the eyes land on an anomalous or confusing word in a garden-path sentence?",
-      "options": [
-        {
-          "id": "opt1",
-          "text": "Fixation durations lengthen significantly and the eyes make regressive saccades back to earlier ambiguous words",
-          "isCorrect": true
-        },
-        {
-          "id": "opt2",
-          "text": "The eyes instantly jump forward to the end of the chapter",
-          "isCorrect": false
-        },
-        {
-          "id": "opt3",
-          "text": "The retina temporarily loses blood supply",
-          "isCorrect": false
-        },
-        {
-          "id": "opt4",
-          "text": "Pupils constrict to pinpoint size",
-          "isCorrect": false
-        }
-      ],
-      "explanation": "Eye-tracking reveals that syntactic breakdown triggers prolonged fixation pauses and regressive backward saccades as the reader attempts structural repair.",
+      "explanation": "Information is extracted during ~200–250 ms fixations between rapid ballistic saccades.",
       "xpReward": 10,
       "difficulty": 1
     }

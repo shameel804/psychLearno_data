@@ -1,140 +1,60 @@
 {
   "id": "l2",
   "chapterId": "ch_4",
-  "title": "Bipolar I, Bipolar II & Cyclothymic Disorder",
-  "description": "Deconstruct manic vs hypomanic episodes, genetic concordance, circadian disruption, mood stabilizers, and interpersonal social rhythm therapy.",
-  "xpReward": 25,
-  "estimatedMinutes": 7,
-  "section": "Bipolar Spectrum",
+  "title": "Causes & Treatments of Depression",
+  "description": "Examine Beck's cognitive triad, rumination, behavioral activation, neuroplasticity, and combined care.",
+  "xpReward": 35,
+  "estimatedMinutes": 15,
+  "section": "Depression Mechanisms",
   "slides": [
     {
-      "id": "s_l2_1",
+      "id": "s1",
       "type": "text",
-      "title": "The Bipolar Spectrum: Mania vs. Hypomania ⚡",
-      "content": "# The Pendulum of Mood\n\nBipolar disorders represent severe cyclic mood dysregulation characterized by dramatic swings between depressive lows and expansive, manic highs.\n\n### The Manic Episode (The Defining Criterion for Bipolar I):\nA distinct period of abnormally and persistently elevated, expansive, or irritable mood and abnormally and persistently increased activity or energy, lasting **at least 1 week** (or any duration if hospitalization is necessary).\n* Must exhibit $\\ge 3$ of 7 symptoms ($\\ge 4$ if mood is only irritable):\n  1. **Grandiosity**: Inflated self-esteem or delusion of omnipotence.\n  2. **Decreased Need for Sleep**: Feeling rested after only 2 hours of sleep.\n  3. **Pressured Speech**: More talkative than usual or pressure to keep talking.\n  4. **Flight of Ideas**: Subjective experience that thoughts are racing.\n  5. **Distractibility**: Attention easily drawn to irrelevant external stimuli.\n  6. **Goal-Directed Activity**: Excessive planning, social activity, or psychomotor agitation.\n  7. **High-Risk Activities**: Unrestrained buying sprees, sexual indiscretions, foolish investments.\n\n| Clinical Metric | Manic Episode (Bipolar I) | Hypomanic Episode (Bipolar II) |\n| :--- | :--- | :--- |\n| **Minimum Duration** | **At least 1 full week** (or hospitalization) | **At least 4 consecutive days** |\n| **Functional Impact** | Severe impairment in work/social life; may require hospitalization | Observable change in functioning, but **no marked impairment** |\n| **Psychotic Features** | Delusions/hallucinations may be present | **Psychotic features automatically classify the episode as MANIA** |\n| **Depression Requirement**| Major depressive episodes are common, but **not required** | **At least one lifetime Major Depressive Episode is REQUIRED** |"
+      "title": "Cognitive & Behavioral Traps",
+      "content": "Two classic psychological models explain how depression locks in:\n- Aaron Beck's Cognitive Triad: negative automatic views of Self, World, and Future maintained by cognitive distortions (all-or-nothing thinking, overgeneralization).\n- Susan Nolen-Hoeksema's Rumination: passively brooding 'Why am I so broken?' magnifies sadness and blocks action.\n- Peter Lewinsohn's Behavioral Model: pulling back from enjoyable/meaningful activities starves the brain of positive reinforcement!"
     },
     {
-      "id": "s_l2_2",
+      "id": "s2",
+      "type": "text",
+      "title": "Neurobiology: HPA Axis, Inflammation & Neuroplasticity",
+      "content": "Modern neuroscience moved far beyond the simplistic 'low serotonin' slogan! Chronic stress hyperactivates the HPA axis (elevated cortisol), raises inflammatory cytokines, and suppresses BDNF (brain-derived neurotrophic factor), shrinking hippocampal synaptic density. Effective treatments—antidepressants, CBT, aerobic exercise, and sleep repair—all restore neuroplasticity over weeks!"
+    },
+    {
+      "id": "s3",
+      "type": "tip",
+      "title": "What Works Best? CBT, Behavioral Activation & Combined Care",
+      "content": "Meta-analyses (Cuijpers) show Cognitive Behavioral Therapy (CBT), Behavioral Activation (BA—acting first via small scheduled mastery/pleasure steps rather than waiting for motivation!), and Interpersonal Therapy (IPT) match antidepressants for mild-to-moderate depression AND cut relapse rates in half afterward! For severe/chronic depression, COMBINING psychotherapy + medication works best."
+    },
+    {
+      "id": "s4",
       "type": "quiz",
-      "title": "Quick Check: Bipolar I vs. Bipolar II ⚖️",
-      "content": "",
+      "title": "Quick Check: Behavioral Activation",
+      "content": "Understand the core principle of Behavioral Activation.",
       "quizData": {
-        "id": "q_ch4_l2_1",
+        "id": "q_ab_ch4_l2_1",
         "type": "multiple_choice",
-        "question": "A patient experiences a 5-day period of elevated energy, decreased sleep, and increased productivity without any psychotic features and with no marked social impairment. She also has a history of severe major depressive episodes. What is the diagnosis?",
+        "question": "Why does Behavioral Activation encourage depressed clients to take small scheduled actions BEFORE they 'feel motivated'?",
         "options": [
-          {
-            "id": "opt1",
-            "text": "Bipolar II Disorder (hypomanic episode plus major depressive episode)",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Bipolar I Disorder with catatonia",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Schizophrenia, paranoid subtype",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Major Depressive Disorder only",
-            "isCorrect": false
-          }
+          { "id": "a", "text": "Waiting for energy keeps people isolated; small outward actions restore contact with positive reinforcement and gradually lift mood and motivation", "isCorrect": true },
+          { "id": "b", "text": "Because motivation always precedes behavior in depression", "isCorrect": false },
+          { "id": "c", "text": "Because rumination in bed cures anhedonia", "isCorrect": false },
+          { "id": "d", "text": "Because CBT ignores behavior completely", "isCorrect": false }
         ],
-        "explanation": "Hypomania (lasting $\\ge 4$ days without marked impairment or psychosis) combined with a history of Major Depressive Episodes defines Bipolar II Disorder.",
+        "explanation": "Re-engaging with valued activities breaks the inactivity-anhedonia feedback loop.",
         "xpReward": 10
       }
     },
     {
-      "id": "s_l2_3",
+      "id": "s5",
       "type": "text",
-      "title": "Etiology: Genetics & The Social Zeitgeber Hypothesis 🧬",
-      "content": "## Biological Architecture of Bipolar Disorder\n\nBipolar disorder is among the most biologically driven and heritable of all psychiatric conditions:\n\n### 1. Massive Genetic Heritability\n* Twin studies demonstrate concordance rates of **70% to 80%** in monozygotic (identical) twins, compared to only 10% to 20% in dizygotic (fraternal) twins.\n* Polygenic architecture: Shared genetic risk alleles with schizophrenia, including genes regulating voltage-gated calcium channels (CACNA1C) and lithium-sensitive pathways (GSK-3beta).\n\n### 2. Circadian Rhythms & The Social Zeitgeber Theory\n* **Zeitgebers (Time-Givers)**: Environmental cues (sunlight, meal times, social interactions) that entrain the body's master circadian pacemaker in the **suprachiasmatic nucleus (SCN)**.\n* Individuals with bipolar disorder possess fragile, hyper-reactive circadian pacemakers.\n* A single night of total sleep deprivation (e.g., international travel across time zones or all-night cramming) can rapidly trigger an acute manic switch!"
+      "title": "Rapid & Neuromodulation Options for Severe Cases",
+      "content": "For treatment-resistant or life-threatening severe depression, Electroconvulsive Therapy (ECT), Transcranial Magnetic Stimulation (TMS), and supervised ketamine/esketamine offer rapid relief when standard options stall."
     },
     {
-      "id": "s_l2_4",
-      "type": "quiz",
-      "title": "Quick Check: Circadian Vulnerability 🌙",
-      "content": "",
-      "quizData": {
-        "id": "q_ch4_l2_2",
-        "type": "multiple_choice",
-        "question": "What common behavioral trigger can rapidly precipitate an acute manic episode in a biologically vulnerable individual with Bipolar I Disorder?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "Severe sleep deprivation or disruption of regular circadian social rhythms",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "Drinking one glass of tap water at lunchtime",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "Taking a standard vitamin C tablet",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "Sleeping for 10 hours on a quiet weekend",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Disruption of the sleep-wake cycle and circadian zeitgebers destabilizes suprachiasmatic pacemakers, triggering manic switching.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_5",
-      "type": "text",
-      "title": "Pharmacotherapy & IPSRT 💊",
-      "content": "## Stabilizing the Pendulum\n\nUnlike unipolar depression, psychotherapy alone is insufficient for Bipolar I Disorder; medical mood stabilization is foundational.\n\n### 1. Lithium Carbonate: The Gold Standard\n* Discovered clinically by John Cade in 1949.\n* Modulates second-messenger systems (G-proteins, inositol depletion, glycogen synthase kinase-3 [GSK-3]).\n* Unique property: Demonstrates **anti-suicidal properties** independent of its mood stabilizing effect.\n* *Requirement*: Narrow therapeutic window (0.6–1.2 mEq/L); requires regular blood monitoring to avoid renal or thyroid toxicity.\n\n### 2. Anticonvulsants & Atypical Antipsychotics\n* **Valproate (Depakote)**: Enhances GABAergic tone; potent for mixed episodes and rapid cycling.\n* **Lamotrigine (Lamictal)**: Particularly effective for bipolar depression; carries risk of Stevens-Johnson syndrome.\n\n### 3. Interpersonal and Social Rhythm Therapy (IPSRT - Ellen Frank)\n* An evidence-based psychotherapy that trains patients to maintain strict, invariant daily schedules for waking, meals, work, and sleep to protect fragile circadian rhythms."
-    },
-    {
-      "id": "s_l2_6",
-      "type": "quiz",
-      "title": "Quick Check: Pharmacotherapy & Safety 🩺",
-      "content": "",
-      "quizData": {
-        "id": "q_ch4_l2_3",
-        "type": "multiple_choice",
-        "question": "Why is prescribing antidepressant monotherapy (e.g., an SSRI without a mood stabilizer) dangerous in patients with Bipolar Disorder?",
-        "options": [
-          {
-            "id": "opt1",
-            "text": "It can trigger a rapid manic switch, rapid cycling, or severe mixed affective states",
-            "isCorrect": true
-          },
-          {
-            "id": "opt2",
-            "text": "It immediately turns the patient's teeth fluorescent yellow",
-            "isCorrect": false
-          },
-          {
-            "id": "opt3",
-            "text": "It eliminates the patient's capacity to digest dietary proteins",
-            "isCorrect": false
-          },
-          {
-            "id": "opt4",
-            "text": "It permanently cures the disorder within 30 minutes",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Unchecked monoaminergic stimulation can precipitate treatment-emergent manic switches or dangerous mixed states.",
-        "xpReward": 10
-      }
-    },
-    {
-      "id": "s_l2_7",
+      "id": "s6",
       "type": "warning",
-      "title": "Clinical Warning: Lithium Toxicity Symptoms ⚠️",
-      "content": "## Recognizing Acute Danger\n\nBecause lithium has a narrow therapeutic index, clinicians and patients must recognize early signs of toxicity:\n* **Mild Toxicity** (1.5 mEq/L): Coarse hand tremors, nausea, vomiting, diarrhea, lethargy.\n* **Severe Toxicity** (>2.0 mEq/L): Ataxia, dysarthria, hyperreflexia, seizures, coma, and irreversible renal failure!\n* *Rule*: Dehydration (e.g., heavy exercise or hot climates) causes the kidneys to reabsorb lithium as if it were sodium, spiking serum levels to lethal concentrations."
+      "title": "Never Stop Antidepressants Abruptly",
+      "content": "Stopping SSRIs/SNRIs suddenly can trigger uncomfortable discontinuation symptoms—always taper gradually with a prescriber."
     }
   ]
 }
